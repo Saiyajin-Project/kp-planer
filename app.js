@@ -49,6 +49,19 @@ const TIPS = window.STUDY_TIPS || [];
 const PUBLIC = !!window.KP_PUBLIC;
 const PDF_BASE = (function () { try { return window.STUDY_PDF_BASE || 'pdf/'; } catch (e) { return 'pdf/'; } })();
 function pdfUrl(f) { const file = (LIB.pdfs || {})[f.quelle]; return file ? PDF_BASE + encodeURIComponent(file) + '#page=' + f.von : ''; }
+// MCQ-Erklärung: Liste = je Option eine Erklärung; Text = eine gemeinsame Erklärung (wird einmal unter den Antworten gezeigt)
+// Nur KP-Sicherungen einspielen (Version 1, nur bekannte Themen) – nie die der alten Study-Planner-App (v2, andere IDs)
+function isKpBackup(o, known) {
+  if (!o || typeof o !== 'object' || !o.settings || typeof o.settings !== 'object') return false;
+  if (o.v !== 1 && o.app !== 'kp-planer') return false;
+  return Object.keys(o.units || {}).every(k => known.has(k));
+}
+function explainFor(q, oi) {
+  return Array.isArray(q.explain) ? String(q.explain[oi] || '') : '';
+}
+function explainAll(q) {
+  return Array.isArray(q.explain) ? q.explain.filter(Boolean).join(' ') : typeof q.explain === 'string' ? q.explain : '';
+}
 function fundLabel(f) { return (QUELLE[f.quelle] || f.quelle) + ' S. ' + f.von + (f.bis && f.bis !== f.von ? '–' + f.bis : ''); }
 function fundstellenHtml(it) {
   return it && it.files.length ? it.files.map(f => { const u = pdfUrl(f);
@@ -828,7 +841,7 @@ function vUnit(m) {
       ${st ? `<button class="btn" id="unstudy">↩ Als nicht gelernt markieren</button>` : `<button class="btn primary" id="study">✔ Heute gelernt</button>`}
       ${nC ? `<button class="btn" id="uc">🃏 Karteikarten (${nC})</button>` : ''}${nQ ? `<button class="btn" id="uq">✅ MCQs (${nQ})</button>` : ''}
       <button class="btn ghost small" id="skip">${S.skip[it.id] ? 'Wieder einplanen' : 'Thema überspringen'}</button>
-      <button class="btn ghost small" id="report" title="Fehler oder veraltete Angabe in diesem Thema melden">⚠ Fehler melden</button></div>`;
+      ${PUBLIC ? '' : '<button class="btn ghost small" id="report" title="Fehler oder veraltete Angabe in diesem Thema melden">⚠ Fehler melden</button>'}</div>`;
   let body = '';
   if (unitTab === 'read') {
     body = `<div class="reader-wrap"><div>
@@ -887,7 +900,7 @@ function vUnit(m) {
   if ($('#study')) $('#study').onclick = () => { markStudied(it.id); const d = S.days[today()]; if (d && d.plan && d.plan.tasks.some(t => t.k === 'new:' + it.id)) d.done['new:' + it.id] = 1; save(); render(); toast('Erste Wiederholung: ' + fmtDate(S.units[it.id].next)); };
   if ($('#unstudy')) $('#unstudy').onclick = () => { delete S.units[it.id]; const d = S.days[today()]; if (d) delete d.done['new:' + it.id]; save(); render(); };
   $('#skip').onclick = () => { if (S.skip[it.id]) delete S.skip[it.id]; else S.skip[it.id] = 1; const d = S.days[today()]; if (d) d.plan = null; save(); render(); };
-  $('#report').onclick = () => reportError(it);
+  if ($('#report')) $('#report').onclick = () => reportError(it);
   if ($('#note')) $('#note').oninput = e => { S.notes[it.id] = e.target.value; save(); };
   if ($('#uc')) $('#uc').onclick = () => go('cards', { item: it.id });
   if ($('#uq')) $('#uq').onclick = () => go('mcq', { item: it.id });
@@ -1055,12 +1068,13 @@ function vMcq(m) {
   ${multi ? `<div class="banner info small" style="margin:.4rem 0">Mehrere Antworten können richtig sein: wähle <b>alle</b> richtigen aus und klicke dann auf <b>Antwort prüfen</b>.</div>` : ''}
   ${order.map((oi, pos) => {
     let cls = '', why = '';
-    if (ans != null) { if (isRight(oi)) cls = 'right'; else if (chosen(oi)) cls = 'wrong'; const ex = q.explain ? q.explain[oi] || '' : '', verdict = isRight(oi) ? 'Richtig.' : 'Falsch.';
+    if (ans != null) { if (isRight(oi)) cls = 'right'; else if (chosen(oi)) cls = 'wrong'; const ex = explainFor(q, oi), verdict = isRight(oi) ? 'Richtig.' : 'Falsch.';
       why = `<div class="why"><b>${verdict}</b> ${ex}</div>`; }
     else if (multi && sel.includes(oi)) cls = 'sel';
     return `<button class="opt ${cls}" data-o="${oi}" ${ans != null ? 'disabled' : ''}>${multi ? (ans != null ? (chosen(oi) ? '☑ ' : '☐ ') : sel.includes(oi) ? '☑ ' : '☐ ') : ''}${String.fromCharCode(65 + pos)}. ${q.options[oi]}${why}</button>`;
   }).join('')}
   ${multi && ans == null ? `<div class="row" style="margin-top:10px"><button class="btn primary" id="chk" ${sel.length ? '' : 'disabled'}>Antwort prüfen</button></div>` : ''}
+  ${ans != null && typeof q.explain === 'string' && q.explain ? `<div class="banner info" style="margin-top:10px"><b>Erklärung:</b> ${q.explain}</div>` : ''}
   ${ans != null ? `${q.point ? `<div class="banner info" style="margin-top:10px"><b>Merke:</b> ${q.point}</div>` : ''}<div class="ref">${q.ref ? 'Quelle: ' + esc(q.ref) + ' · ' : ''}Thema: <a href="#" id="lect">${itemName(it.uid)}</a></div>` : '<p class="small muted">Wähle eine Antwort, dann siehst du die Erklärung zu jeder Option.</p>'}
   </div>
   ${stepRow(z.i > 0, !last || open < 0, last && open < 0 ? 'Fertig' : 'Weiter', ans != null && open >= 0 && nextOpen(z.list, z.i, isDone) !== z.i + 1 ? `Weiter bei ${nextOpen(z.list, z.i, isDone) + 1}` : '')}
@@ -1193,7 +1207,7 @@ function buildIndex() {
     (c.updates || []).forEach(x => idx.push({ kind: 'Leitlinie neu', text: strip(x.text) + ' ' + x.ref, title: strip(x.text), sub: nm, go: ['unit', iid] }));
     (c.flashcards || []).forEach(f => idx.push({ kind: 'Karteikarte', text: strip(f.q) + ' ' + strip(f.a), title: strip(f.q) + ' — ' + strip(f.a), sub: nm, go: ['cards', { item: iid }] }));
     (c.pruefung || []).forEach(f => idx.push({ kind: 'Prüferfrage', text: strip(f.q) + ' ' + strip(f.a), title: strip(f.q), sub: nm, go: ['pruefung', { item: iid }] }));
-    (c.mcqs || []).forEach(q => idx.push({ kind: 'MCQ', text: strip(q.q) + ' ' + q.options.join(' ') + ' ' + (q.explain || []).map(strip).join(' '), title: strip(q.q), sub: nm, go: ['mcq', { item: iid }] }));
+    (c.mcqs || []).forEach(q => idx.push({ kind: 'MCQ', text: strip(q.q) + ' ' + q.options.join(' ') + ' ' + strip(explainAll(q)), title: strip(q.q), sub: nm, go: ['mcq', { item: iid }] }));
   }
   for (const [iid, n] of Object.entries(S.notes)) if (n && ITEM[iid]) idx.push({ kind: 'Meine Notiz', text: n, title: n.slice(0, 160), sub: itemName(iid), go: ['unit', iid] });
   TIPS.forEach(t => idx.push({ kind: 'Tipp', text: t.title + ' ' + strip(t.body), title: t.title, sub: 'Lerntipps', go: ['tips'] }));
@@ -1274,8 +1288,8 @@ function vSettings(m) {
     .forEach(([id, f]) => $('#' + id).onchange = e => { f(Math.max(1, +e.target.value || 1)); re(); });
   m.querySelectorAll('[data-subj]').forEach(c => c.onchange = () => { const s = c.dataset.subj; st.disabledSubjects = st.disabledSubjects.filter(x => x !== s); if (!c.checked) st.disabledSubjects.push(s); re(); });
   m.querySelectorAll('[data-rep]').forEach(c => c.onchange = () => { S.reports[c.dataset.rep].done = c.checked; save(); render(); });
-  $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = 'kp-fortschritt-' + today() + '.json'; a.click(); };
-  $('#imp').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!o.settings) throw 0; S = o; normalise(); save(); toast('Sicherung eingespielt'); render(); } catch (x) { toast('Diese Datei ist keine gültige Sicherung'); } }); };
+  $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.assign({ app: 'kp-planer' }, S), null, 1)], { type: 'application/json' })); a.download = 'kp-fortschritt-' + today() + '.json'; a.click(); };
+  $('#imp').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!isKpBackup(o, new Set(Object.keys(ITEM)))) { toast('Diese Datei ist keine Sicherung des KP-Planers (z. B. aus der alten App) und wurde nicht eingespielt'); return; } delete o.app; S = o; normalise(); save(); toast('Sicherung eingespielt'); render(); } catch (x) { toast('Diese Datei ist keine gültige Sicherung'); } }); };
   $('#rst').onclick = () => { if (confirm('Wirklich den GESAMTEN Fortschritt löschen (gelernte Themen, Karteikarten, Prüferfragen, MCQs, Notizen)? Im Zweifel vorher eine Sicherung exportieren.')) { S = JSON.parse(JSON.stringify(DEFAULTS)); save(); render(); } };
   $('#syncSave').onclick = () => { const v = $('#syncUrl').value.trim().replace(/\/+$/, ''); try { if (v) localStorage.setItem('kp_sync_url', v); else localStorage.removeItem('kp_sync_url'); } catch (e) {} $('#syncMsg').textContent = 'Verbinde neu …'; setTimeout(() => location.reload(), 500); };
   $('#syncFind').onclick = () => { $('#syncMsg').textContent = 'Suche den PC im WLAN …'; discoverPC(); };
