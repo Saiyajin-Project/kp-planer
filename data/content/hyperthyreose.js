@@ -1,0 +1,85 @@
+STUDY_CONTENT.add({
+  units: ['hyperthyreose'],
+  title: 'Hyperthyreose',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'ETA-Leitlinie Management der Basedow-Hyperthyreose (European Thyroid Association, 2018)',
+    'EUGOGO/ETA-Leitlinie Management der endokrinen Orbitopathie (2021)',
+    'ETA-Leitlinie Amiodaron-assoziierte Schilddrüsenfunktionsstörungen (European Thyroid Association, 2018)',
+    'S2k-Leitlinie Operative Therapie benigner Schilddrüsenerkrankungen (CAEK/DGAV, AWMF 088-007, 2015)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 164–165', 'Lernkarten S. 74–77', '444 S. 420–428'],
+  summary: [
+    { h: 'Ursachen & Pathophysiologie', points: [
+      'Morbus Basedow (häufigste Ursache bei Jüngeren, Frauen ≫ Männer): stimulierende TSH-Rezeptor-Autoantikörper (TRAK) → diffuse Struma, Hyperthyreose; extrathyreoidal endokrine Orbitopathie und selten prätibiales Myxödem',
+      'Funktionelle Autonomie (häufigste Ursache bei Älteren im Jodmangelgebiet): unifokal (autonomes Adenom), multifokal oder disseminiert; manifest oft erst nach Jodexposition (Kontrastmittel, Amiodaron)',
+      'Thyreoiditis mit Zerfallshyperthyreose (passager): subakute Thyreoiditis de Quervain (schmerzhaft, nach Virusinfekt, BSG ↑), Hashitoxikose, Postpartum-/„silent“ Thyreoiditis',
+      'Iatrogen: Hyperthyreosis factitia (Levothyroxin), Jodexzess, Amiodaron (Typ 1 jodinduziert, Typ 2 destruierende Thyreoiditis); selten TSH-produzierendes Hypophysenadenom, hCG (Blasenmole), Karzinom'
+    ] },
+    { h: 'Klinik', points: [
+      'Hypermetabolismus: Gewichtsverlust trotz Heißhunger, Wärmeintoleranz, Schwitzen, warme feuchte Haut, Diarrhö, Haarausfall, Hyperglykämie',
+      'Kardial: Sinustachykardie, Vorhofflimmern (bei Älteren oft einziges Zeichen), Hypertonie mit großer Amplitude, Angina pectoris, Herzinsuffizienz',
+      'Neuromuskulär/psychisch: feinschlägiger Tremor, Hyperreflexie, Unruhe, Reizbarkeit, Schlafstörungen, proximale Myopathie; Osteoporose; Zyklusstörungen',
+      'Merseburger Trias (Basedow): Struma, Tachykardie, Exophthalmus; Basedow-Struma mit Schwirren',
+      'Endokrine Orbitopathie: Lidretraktion (Dalrymple-Zeichen), Lidschlag selten, Exophthalmus, Doppelbilder, Fremdkörpergefühl, Bindehautreizung; Rauchen verschlechtert sie stark; Optikuskompression → Visusverlust (Notfall)',
+      'Apathische Hyperthyreose bei alten Menschen: Gewichtsverlust, Schwäche, Vorhofflimmern ohne typische Zeichen'
+    ] },
+    { h: 'Diagnostik', points: [
+      'Basis-TSH ist der beste Suchtest; manifest: TSH ↓ + fT4 und/oder fT3 ↑; latent (subklinisch): TSH ↓, fT4/fT3 normal; bei Verdacht immer auch fT3 (isolierte T3-Hyperthyreose)',
+      'Antikörper: TRAK (Basedow, > 90 %, beweisend und Verlaufsparameter), TPO-AK (Basedow häufig, Hashimoto sehr häufig)',
+      'Sonographie (Volumen: Frauen ≤ 18 ml, Männer ≤ 25 ml): Basedow diffus echoarm mit starker Hypervaskularisation („Inferno“); Autonomie: Knoten; de Quervain: unscharf begrenzte echoarme, schmerzhafte Areale',
+      'Szintigraphie (⁹⁹ᵐTc-Pertechnetat): Uptake diffus ↑ bei Basedow, fokal „heiß“ beim autonomen Adenom; Uptake ↓ bei Thyreoiditis, Jodexzess und Hyperthyreosis factitia (dann Thyreoglobulin ↓)',
+      'Vor jodhaltigem Kontrastmittel bei älteren Patienten TSH bestimmen; Begleitdiagnostik: EKG (Vorhofflimmern), Blutbild und Leberwerte vor Thyreostatika'
+    ] },
+    { h: 'Therapie', points: [
+      'Symptomatisch: nicht-selektiver β-Blocker (Propranolol, hemmt zusätzlich T4→T3-Konversion) gegen Tachykardie und Tremor',
+      'Thyreostatika (Thionamide): Thiamazol initial etwa 10–30 mg/d (Carbimazol entsprechend höher), nach Euthyreose Erhaltungsdosis etwa 2,5–10 mg/d; Wirkung erst nach 1–2 Wochen (gespeichertes Hormon); Hypothyreose vermeiden (verschlechtert Orbitopathie)',
+      'Nebenwirkungen: Exanthem, Pruritus, Arthralgien, Cholestase/Hepatitis, Agranulozytose (selten, meist in den ersten Monaten: Fieber, Halsschmerzen, Aphthen → sofort absetzen und Blutbild); Propylthiouracil: schwere Hepatotoxizität',
+      'Basedow: Thyreostatika 12–18 Monate, dann Auslassversuch; Remission bei etwa der Hälfte; hoher TRAK, große Struma, Rauchen, Rezidiv → definitive Therapie (totale Thyreoidektomie oder Radiojodtherapie), danach lebenslang Levothyroxin; langfristige niedrig dosierte Thiamazol-Therapie ist eine Alternative',
+      'Funktionelle Autonomie: nach Euthyreose definitive Therapie (Radiojod oder Operation), da keine Spontanremission; OP bei großer Struma mit Kompression oder Malignomverdacht (kalter Knoten)',
+      'Radiojodtherapie (¹³¹I): Wirkung nach Wochen bis Monaten; kontraindiziert in Schwangerschaft/Stillzeit, Schwangerschaft erst nach mehreren Monaten; kann eine aktive Orbitopathie verschlechtern (Steroidprophylaxe); Operation nur in Euthyreose',
+      'Thyreoiditis de Quervain: keine Thyreostatika – NSAR, bei starken Beschwerden Prednisolon, β-Blocker'
+    ] },
+    { h: 'Thyreotoxische Krise & Jodkontamination', points: [
+      'Lebensbedrohliche Dekompensation (Letalität hoch), Auslöser v. a. Jod (Kontrastmittel, Amiodaron), Infektionen, Operation in Hyperthyreose, Absetzen der Thyreostatika',
+      'Stadien nach Herrmann: I Tachykardie/Vorhofflimmern, Fieber, Schwitzen, Erbrechen, Diarrhö, Exsikkose, Tremor, Agitation · II zusätzlich Bewusstseinsstörung, Desorientierung, Psychose · III Koma, Kreislaufversagen',
+      'Therapie Intensivstation: Thiamazol hochdosiert i. v. + Natriumperchlorat (hemmt Jodaufnahme), Propranolol (bzw. kurz wirksamer β-Blocker i. v.), Hydrocortison i. v. (relative NNR-Insuffizienz, hemmt Konversion), Volumen, Kühlung und Antipyrese (Paracetamol; kein ASS, da es T4 aus der Eiweißbindung verdrängt), Thromboseprophylaxe',
+      'Bei Versagen: frühe totale Thyreoidektomie, ggf. Plasmapherese',
+      'Jodhaltiges Kontrastmittel bei latenter Hyperthyreose/Autonomie: Prophylaxe mit Natriumperchlorat (vor bis einige Tage nach KM), bei manifester Hyperthyreose zusätzlich Thiamazol; Alternative MRT mit Gadolinium (jodfrei)'
+    ] },
+    { h: 'Schwangerschaft, Orbitopathie & Prüfungsfalle', points: [
+      'Schwangerschaft: niedrigste wirksame Dosis; im 1. Trimenon Propylthiouracil (Thiamazol/Carbimazol embryopathisch), danach ggf. Wechsel auf Thiamazol; Ziel fT4 im oberen Normbereich; TRAK plazentagängig → fetale/neonatale Hyperthyreose; keine Radiojodtherapie',
+      'Endokrine Orbitopathie: Rauchstopp, Euthyreose, Tränenersatz, Selen bei leichter Form; aktive mittelschwere bis schwere Form → i. v. Methylprednisolon-Pulstherapie, ggf. plus Mycophenolat; Orbitabestrahlung, Dekompression bei Optikuskompression',
+      'Falle: Szintigraphie unterscheidet Basedow/Autonomie (Uptake ↑) von Thyreoiditis/Factitia (Uptake ↓) – Thyreostatika helfen bei Thyreoiditis nicht',
+      'Falle: Bei jedem neuen Vorhofflimmern und unklarem Gewichtsverlust im Alter TSH bestimmen',
+      'Falle: Keine OP und kein jodhaltiges Kontrastmittel bei unbehandelter Hyperthyreose'
+    ] }
+  ],
+  updates: [
+    { text: 'Lernkarten: „keine Thionamide in der Schwangerschaft“. Richtig ist: Hyperthyreose in der Schwangerschaft wird thyreostatisch behandelt – im 1. Trimenon bevorzugt mit Propylthiouracil, danach kann auf Thiamazol gewechselt werden; jeweils in der niedrigsten wirksamen Dosis.', ref: 'ETA-Leitlinie Basedow-Hyperthyreose (2018)' },
+    { text: 'Amboss gibt Carbimazol in 3 Einzeldosen an. Thiamazol/Carbimazol können wegen langer intrathyreoidaler Wirkdauer einmal täglich gegeben werden.', ref: 'ETA-Leitlinie Basedow-Hyperthyreose (2018)' },
+    { text: 'Neben dem Auslassversuch nach 12–18 Monaten ist laut ETA auch eine langfristige niedrig dosierte Thiamazol-Therapie eine vertretbare Option bei Patienten mit hoher Rezidivwahrscheinlichkeit, die keine definitive Therapie wünschen.', ref: 'ETA-Leitlinie Basedow-Hyperthyreose (2018)' }
+  ],
+  flashcards: [
+    { q: 'Laborkonstellation der manifesten Hyperthyreose?', a: 'TSH ↓, fT4 und/oder fT3 ↑.' },
+    { q: 'Welcher Antikörper beweist einen Morbus Basedow?', a: 'TSH-Rezeptor-Antikörper (TRAK).' },
+    { q: 'Was ist die Merseburger Trias?', a: 'Struma, Tachykardie, Exophthalmus (Morbus Basedow).' },
+    { q: 'Szintigraphiebefund bei Thyreoiditis de Quervain?', a: 'Verminderter Technetium-Uptake (Zerfallshyperthyreose).' },
+    { q: 'Gefährlichste Nebenwirkung der Thionamide?', a: 'Agranulozytose (Fieber, Halsschmerzen → sofort Blutbild, Absetzen).' },
+    { q: 'Wie lange behandelt man einen Morbus Basedow thyreostatisch?', a: '12–18 Monate, dann Auslassversuch (Remission bei ca. 50 %).' },
+    { q: 'Thyreostatikum im 1. Trimenon der Schwangerschaft?', a: 'Propylthiouracil.' },
+    { q: 'Prophylaxe vor Jodkontrastmittel bei Autonomie?', a: 'Natriumperchlorat (ggf. plus Thiamazol).' },
+    { q: 'Welcher β-Blocker bei Hyperthyreose und warum?', a: 'Propranolol – nicht selektiv, hemmt zusätzlich die Konversion von T4 zu T3.' },
+    { q: 'Warum kein ASS in der thyreotoxischen Krise?', a: 'Es verdrängt Schilddrüsenhormon aus der Proteinbindung – mehr freies Hormon.' },
+    { q: 'Definitive Therapie bei funktioneller Autonomie?', a: 'Radiojodtherapie oder Operation nach Erreichen der Euthyreose.' }
+  ],
+  pruefung: [
+    { q: 'Eine 32-jährige Frau hat Gewichtsverlust, Herzrasen, Schwitzen und hervortretende Augen. Wie gehen Sie vor?', a: 'Meine Verdachtsdiagnose ist eine Hyperthyreose bei Morbus Basedow mit endokriner Orbitopathie. Ich bestimme TSH, fT4 und fT3 sowie TRAK und TPO-Antikörper, schreibe ein EKG und kontrolliere Blutbild und Leberwerte vor Therapiebeginn. Sonographisch erwarte ich eine diffus vergrößerte, echoarme und stark durchblutete Schilddrüse; bei positivem TRAK ist eine Szintigraphie meist nicht nötig. Ich beginne Thiamazol und Propranolol, rate dringend zum Rauchstopp und überweise zur augenärztlichen Untersuchung. Ich kläre über Agranulozytose auf: bei Fieber oder Halsschmerzen sofort Blutbild. Nach 12 bis 18 Monaten erfolgt ein Auslassversuch, bei Rezidiv eine definitive Therapie mit Radiojod oder Thyreoidektomie.' },
+    { q: 'Ein 78-jähriger Patient mit latenter Hyperthyreose soll ein CT mit Kontrastmittel bekommen. Was tun Sie?', a: 'Bei latenter Hyperthyreose, meist durch eine funktionelle Autonomie, kann jodhaltiges Kontrastmittel eine manifeste Hyperthyreose bis zur thyreotoxischen Krise auslösen. Zunächst prüfe ich, ob die Untersuchung wirklich ein jodhaltiges Kontrastmittel braucht oder ob ein MRT mit Gadolinium oder eine Sonographie reicht. Ist das CT nötig, gebe ich prophylaktisch Natriumperchlorat ab einige Stunden vor bis etwa eine bis zwei Wochen danach, bei manifester Hyperthyreose zusätzlich Thiamazol. Danach kontrolliere ich die Schilddrüsenwerte. Langfristig empfehle ich bei Autonomie eine definitive Therapie mit Radiojod.' },
+    { q: 'Was ist eine thyreotoxische Krise und wie behandeln Sie sie?', a: 'Die thyreotoxische Krise ist eine lebensbedrohliche Dekompensation einer Hyperthyreose, häufig ausgelöst durch Jodexposition, Infektionen oder Operationen. Typisch sind Fieber, Tachykardie oder Vorhofflimmern, Erbrechen, Durchfälle mit Exsikkose und eine zunehmende Bewusstseinsstörung bis zum Koma. Ich behandle auf der Intensivstation mit hochdosiertem Thiamazol i. v., Natriumperchlorat, Propranolol und Hydrocortison sowie mit Volumen, Kühlung und Paracetamol, kein ASS, und Thromboseprophylaxe. Bessert sich der Zustand nicht rasch, ist eine frühe Thyreoidektomie oder Plasmapherese zu erwägen.' }
+  ],
+  mcqs: [
+    { q: 'Patientin mit schmerzhafter Schilddrüse nach Virusinfekt, TSH ↓, fT4 ↑, BSG 80 mm/h, Szintigraphie: Uptake stark vermindert. Therapie?', options: ['Thiamazol', 'Radiojodtherapie', 'NSAR bzw. Prednisolon, ggf. β-Blocker', 'Thyreoidektomie'], answer: 2, explain: 'Es liegt eine Thyreoiditis de Quervain mit Zerfallshyperthyreose vor. A falsch: keine gesteigerte Synthese, Thyreostatika wirken nicht. B falsch: kein Jod-Uptake, nicht indiziert. C richtig: antiinflammatorisch und symptomatisch. D falsch: selbstlimitierende Erkrankung.' }
+  ]
+});

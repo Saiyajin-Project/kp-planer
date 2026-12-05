@@ -1,0 +1,74 @@
+STUDY_CONTENT.add({
+  units: ['radius'],
+  title: 'Distale Radiusfraktur und Skaphoidfraktur',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'S2e-Leitlinie Distale Radiusfraktur (AWMF 012-015, DGU/DGOU/DGH, 2021; Nachfolge unter AWMF 187-019 in Arbeit)',
+    'AO/OTA Fracture and Dislocation Classification Compendium (2018)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 458–460', 'Lernkarten S. 210–212', '444 S. 641–642'],
+  summary: [
+    { h: 'Distale Radiusfraktur: Definition & Einteilung', points: [
+      'Häufigste Fraktur des Menschen (ca. 20–25 %); Gipfel Kinder und postmenopausale Frauen (Osteoporose-Indikatorfraktur)',
+      'Extensionsfraktur (Colles, häufig): Sturz auf die dorsalextendierte Hand, distales Fragment nach dorsoradial – Fourchette- (seitlich) und Bajonett-Stellung (von oben)',
+      'Flexionsfraktur (Smith): Sturz auf die palmarflektierte Hand, Fragment nach palmar – instabil',
+      'Partiell intraartikuläre Kantenfrakturen: Barton (dorsal), reversed Barton (palmar); Chauffeur-Fraktur (Processus styloideus radii); AO 23-A extra-, B partiell, C vollständig intraartikulär',
+      'Begleitverletzungen: Processus-styloideus-ulnae-Abriss, skapholunäre Bandverletzung, Skaphoidfraktur, DRUG-Instabilität, N. medianus'
+    ] },
+    { h: 'Diagnostik & Instabilitätskriterien', points: [
+      'Frakturzeichen, pDMS (v. a. N. medianus), Hautmantel; Tabatière und Ellenbogen mituntersuchen',
+      'Röntgen Handgelenk in 2 Ebenen (d.p. und streng seitlich); CT bei intraartikulärer bzw. komplexer Fraktur',
+      'Normwerte: radioulnare Inklination ca. 22–23°, palmare Inklination ca. 10–12°, Ulnavarianz etwa neutral',
+      'Hinweise auf Instabilität: dorsale Abkippung > ca. 20°, dorsale Trümmerzone, Verkürzung (Ulnavorschub), intraartikuläre Stufe, begleitende Ulnafraktur, Flexionsfraktur'
+    ] },
+    { h: 'Therapie distale Radiusfraktur', points: [
+      'Stabil, nicht/gering disloziert: konservativ in dorsopalmarer Unterarmschiene/-gips (ohne Daumeneinschluss), ca. 4–6 Wochen; Röntgenkontrollen nach ca. 1 und 2 Wochen (sekundäre Dislokation)',
+      'Disloziert: geschlossene Reposition (Bruchspalt- oder Plexusanästhesie, Längszug z. B. im Mädchenfänger); Mehrfachrepositionen vermeiden (CRPS-Risiko)',
+      'Operativ: instabile oder nicht haltbare Reposition, intraartikuläre Stufe, Smith/Barton, offene Fraktur, Nerven-/Gefäßverletzung → Standard palmare winkelstabile Plattenosteosynthese; K-Drähte (v. a. Kinder), Fixateur externe bei Trümmer-/offener Fraktur',
+      'Ältere Patienten mit geringem Anspruch: auch dislozierte Frakturen oft konservativ mit gutem funktionellem Ergebnis – individuelle Entscheidung',
+      'Kinder: hohes Korrekturpotenzial (je jünger, desto mehr); Wulstfraktur 3–4 Wochen Unterarmschiene; außerhalb der Toleranzgrenzen Reposition + K-Draht',
+      'Immer: Hochlagern, Fingerbewegung, Osteoporosediagnostik beim älteren Patienten'
+    ] },
+    { h: 'Komplikationen', points: [
+      'Sekundäre Dislokation, Fehlheilung (Ulnavorschub, Handgelenksschmerz), Arthrose',
+      'Ruptur der Extensor-pollicis-longus-Sehne (oft Wochen nach nicht dislozierter Fraktur; plötzlicher Streckausfall des Daumenendglieds)',
+      'Akutes oder posttraumatisches Karpaltunnelsyndrom, CRPS (komplexes regionales Schmerzsyndrom)',
+      'Implantatbedingt: Beugesehnenirritation/-ruptur bei zu distal liegender palmarer Platte, Schraubenüberstand dorsal'
+    ] },
+    { h: 'Skaphoidfraktur', points: [
+      'Häufigste Handwurzelfraktur, junge Männer, Sturz auf die dorsalextendierte Hand; meist mittleres Drittel (Taille)',
+      'Klinik: Druckschmerz in der Tabatière, axialer Stauchungsschmerz des Daumens, Schwellung',
+      'Röntgen: Skaphoidserie (Kahnbeinquartett); bei klinischem Verdacht und negativem Röntgen CT (Frakturverlauf/Dislokation) bzw. MRT (okkulte Fraktur)',
+      'Blutversorgung von distal nach proximal → proximale Frakturen mit hohem Risiko für Pseudarthrose und Nekrose des proximalen Pols',
+      'Therapie: nicht dislozierte stabile Fraktur des mittleren/distalen Drittels konservativ im Unterarmgips (ca. 6 Wochen, Daumeneinschluss nicht zwingend), CT-Kontrolle der Heilung; disloziert, instabil, proximales Drittel → Schraubenosteosynthese (z. B. Herbert-Schraube, perkutan möglich)',
+      'Pseudarthrose → Spongiosaplastik + Schraube; unbehandelt karpaler Kollaps (SNAC wrist) mit Arthrose'
+    ] },
+    { h: 'Prüfungsfalle', points: [
+      'Sturz auf die Hand mit Tabatièreschmerz und normalem Röntgen: nicht nach Hause schicken ohne Ruhigstellung und weitere Bildgebung (CT/MRT)',
+      'Pronatio dolorosa (Chassaignac) beim Kleinkind nach Zug am Arm: Subluxation des Radiusköpfchens – Reposition durch Supination/Flexion, keine Fraktur, keine Ruhigstellung',
+      'Distale Radiusfraktur beim älteren Menschen = Osteoporose-Indikatorfraktur → DXA und ggf. Therapie'
+    ] }
+  ],
+  updates: [
+    { text: 'Ältere, wenig anspruchsvolle Patienten profitieren bei dislozierter Fraktur nicht immer von einer Operation; die Leitlinie empfiehlt eine individuelle Entscheidung. Konservativ wird in der Regel ohne Daumeneinschluss ruhiggestellt (Quellen: mit Daumeneinschluss).', ref: 'S2e-Leitlinie Distale Radiusfraktur (AWMF 012-015, 2021)' },
+    { text: 'Okkulte Skaphoidfraktur: CT bzw. MRT anstelle wiederholter Röntgenaufnahmen nach 10–14 Tagen.', ref: 'Aktueller unfallchirurgischer/handchirurgischer Standard' }
+  ],
+  flashcards: [
+    { q: 'Häufigste Fraktur des Menschen?', a: 'Distale Radiusfraktur.' },
+    { q: 'Colles- vs. Smith-Fraktur?', a: 'Colles: Extensionsfraktur, Fragment dorsoradial; Smith: Flexionsfraktur, Fragment palmar.' },
+    { q: 'Was ist eine Barton-Fraktur?', a: 'Partiell intraartikuläre Radiusfraktur mit dorsalem Kantenfragment (reversed Barton: palmar).' },
+    { q: 'Normwert der palmaren Inklination der Radiusgelenkfläche?', a: 'Ca. 10–12°.' },
+    { q: 'Normwert der radioulnaren Inklination?', a: 'Ca. 22–23°.' },
+    { q: 'Standardosteosynthese der instabilen distalen Radiusfraktur?', a: 'Palmare winkelstabile Plattenosteosynthese.' },
+    { q: 'Typische Sehnenkomplikation nach distaler Radiusfraktur?', a: 'Ruptur der Extensor-pollicis-longus-Sehne.' },
+    { q: 'Klinisches Leitzeichen der Skaphoidfraktur?', a: 'Druckschmerz in der Tabatière, Stauchungsschmerz des Daumens.' },
+    { q: 'Warum heilen proximale Skaphoidfrakturen schlecht?', a: 'Retrograde Blutversorgung von distal nach proximal → Pseudarthrose/Nekrose.' },
+    { q: 'Bildgebung bei Verdacht auf Skaphoidfraktur und negativem Röntgen?', a: 'CT oder MRT.' }
+  ],
+  pruefung: [
+    { q: 'Eine 68-jährige Frau ist auf die ausgestreckte Hand gestürzt; das Handgelenk zeigt eine Fourchette-Stellung. Wie gehen Sie vor?', a: 'Ich vermute eine distale Radiusextensionsfraktur vom Colles-Typ. Ich prüfe den Hautmantel und pDMS, besonders den N. medianus, und röntge das Handgelenk in zwei Ebenen. Bei Dislokation reponiere ich in Bruchspaltanästhesie unter Längszug und stelle in einer Unterarmschiene ruhig, mit Röntgenkontrolle nach Reposition und im Verlauf. Bei Instabilitätszeichen wie starker dorsaler Abkippung, Trümmerzone oder Gelenkstufe empfehle ich, abhängig von Anspruch und Allgemeinzustand, eine palmare winkelstabile Platte. Da es sich um eine typische Osteoporose-Indikatorfraktur handelt, veranlasse ich zusätzlich eine Osteoporosediagnostik.' },
+    { q: 'Ein junger Mann hat nach Sturz auf die Hand Schmerzen in der Tabatière, das Röntgen ist unauffällig. Was tun Sie?', a: 'Ich muss an eine okkulte Skaphoidfraktur denken, die im Röntgen häufig nicht sichtbar ist. Ich stelle das Handgelenk vorsorglich im Unterarmgips ruhig und veranlasse eine Schnittbildgebung, also ein MRT zum Nachweis bzw. Ausschluss oder ein CT zur Beurteilung des Frakturverlaufs. Eine nicht dislozierte Fraktur im mittleren oder distalen Drittel behandle ich etwa sechs Wochen im Gips, eine dislozierte oder proximale Fraktur operativ mit einer Kompressionsschraube. Ich kläre den Patienten auf, dass eine übersehene Fraktur zu einer Pseudarthrose und später zu einer Arthrose der Handwurzel führen kann.' },
+    { q: 'Welche Komplikationen der distalen Radiusfraktur kennen Sie?', a: 'Häufig sind eine sekundäre Dislokation im Gips und eine Fehlheilung mit Verkürzung, die zu Schmerzen im ulnaren Handgelenk führt. Typisch ist auch die Ruptur der Extensor-pollicis-longus-Sehne, oft einige Wochen nach einer wenig dislozierten Fraktur. Durch Schwellung kann ein Karpaltunnelsyndrom entstehen, außerdem ein komplexes regionales Schmerzsyndrom. Nach Plattenosteosynthese können Beuge- oder Strecksehnen irritiert werden, langfristig droht bei Gelenkstufen eine Arthrose.' }
+  ]
+});

@@ -1,0 +1,77 @@
+STUDY_CONTENT.add({
+  units: ['cml'],
+  title: 'Chronische myeloische Leukämie (CML)',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'ELN-Empfehlungen zur Behandlung der chronischen myeloischen Leukämie (European LeukemiaNet 2020)',
+    'Onkopedia-Leitlinie Chronische Myeloische Leukämie (DGHO 2018)',
+    'WHO-Klassifikation hämatolymphatischer Neoplasien, 5. Auflage (WHO 2022)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 195–196', 'Lernkarten S. 149–152'],
+  summary: [
+    { h: 'Definition & Pathogenese', points: [
+      'Myeloproliferative Neoplasie einer pluripotenten Stammzelle mit erhaltener Ausreifung: massive Vermehrung v. a. der Granulopoese.',
+      'Ursache: Philadelphia-Chromosom t(9;22) – Fusion von BCR (Chr. 22) und ABL1 (Chr. 9) zum BCR::ABL1-Gen → dauerhaft aktive Tyrosinkinase → Proliferation, gehemmte Apoptose. Nachweis definiert die CML.',
+      'Inzidenz ca. 1,2–1,5/100.000/Jahr, Gipfel im 6. Lebensjahrzehnt; Risikofaktoren ionisierende Strahlung, Benzol.',
+      'Philadelphia-Chromosom kommt auch bei ca. 20–25 % der ALL des Erwachsenen vor.'
+    ]},
+    { h: 'Phasen & Klinik', points: [
+      'Chronische Phase (ca. 90 % bei Diagnose): oft Zufallsbefund; Müdigkeit, Gewichtsverlust, Nachtschweiß, Druckgefühl im linken Oberbauch durch (teils massive) Splenomegalie, Milzinfarkte.',
+      'Akzelerationsphase (ELN: 15–29 % Blasten, Basophile ≥ 20 %, therapieunabhängige Thrombozytopenie, neue klonale Aberrationen): zunehmende Anämie, Thrombozytopenie. Nach WHO 2022 wird diese Phase nicht mehr abgegrenzt („Hochrisiko-Merkmale“).',
+      'Blastenkrise/Blastenphase (WHO ≥ 20 %, ELN ≥ 30 % Blasten oder extramedulläre Blasten): Bild einer akuten Leukämie, ca. ⅔ myeloisch, ⅓ lymphatisch – Prognose schlecht.',
+      'Leukostase bei extremer Leukozytose: Sehstörungen, Dyspnoe, Priapismus, Thrombosen.',
+      'Lymphknotenschwellungen sind untypisch („CML: M wie Milz“).'
+    ]},
+    { h: 'Diagnostik', points: [
+      'Blutbild: Leukozytose (oft > 100.000/µl) mit pathologischer Linksverschiebung bis zum Myeloblasten (alle Reifungsstufen), Basophilie (wichtiges Zeichen), Eosinophilie; Thrombozyten anfangs oft erhöht, später erniedrigt; Anämie.',
+      'LDH und Harnsäure ↑; alkalische Leukozytenphosphatase erniedrigt (historischer Test, Abgrenzung zur leukämoiden Reaktion).',
+      'Beweisend: Nachweis von BCR::ABL1 mittels quantitativer PCR (Transkripttyp, Ausgangswert) und des Philadelphia-Chromosoms (Zytogenetik/FISH).',
+      'Knochenmarkpunktion mit Zytologie und Zytogenetik bei Diagnose (Phase, zusätzliche Aberrationen); Sonografie der Milz.',
+      'Risiko-Score: ELTS-Score (Alter, Milzgröße, Blasten, Thrombozyten) – von ELN 2020 empfohlen.'
+    ]},
+    { h: 'Therapie', points: [
+      'Bis zur Bestätigung ggf. Zytoreduktion mit Hydroxyurea; Fertilitätsberatung vor TKI.',
+      'Standard: Tyrosinkinaseinhibitor (TKI) lebenslang bzw. bis zum Absetzversuch. Erstlinie: Imatinib 400 mg/Tag oder Zweitgenerations-TKI (Nilotinib, Dasatinib, Bosutinib) – Letztere führen schneller zu tiefen Remissionen.',
+      'Bei Versagen: Resistenzmutation bestimmen (ABL1-Kinasedomäne) und TKI wechseln; bei T315I-Mutation Ponatinib oder Asciminib (allosterischer ABL1-Inhibitor).',
+      'Allogene Stammzelltransplantation: nur bei Versagen mehrerer TKI oder in der Blastenphase.',
+      'Typische Nebenwirkungen: Imatinib – Ödeme, Muskelkrämpfe, Übelkeit; Nilotinib – arterielle Gefäßereignisse, QT-Verlängerung, Hyperglykämie; Dasatinib – Pleuraergüsse, pulmonale Hypertonie; Bosutinib – Diarrhö; Ponatinib – arterielle Verschlüsse.'
+    ]},
+    { h: 'Verlaufskontrolle (ELN 2020)', points: [
+      'Quantitative BCR::ABL1-PCR (internationale Skala, IS) alle 3 Monate bis zur stabilen guten Remission.',
+      'Meilensteine (optimal): ≤ 10 % nach 3 Monaten, ≤ 1 % nach 6 Monaten, ≤ 0,1 % (= gute molekulare Remission, MMR) nach 12 Monaten.',
+      'Versagen z. B. bei > 10 % nach 6 Monaten oder > 1 % nach 12 Monaten → Therapieadhärenz prüfen, Mutationsanalyse, TKI-Wechsel.',
+      'Therapiefreie Remission: Absetzversuch möglich nach mehrjähriger TKI-Therapie (ELN: mind. 5 Jahre, bei Zweitgenerations-TKI ca. 4 Jahre) und stabiler tiefer molekularer Remission (≥ MR4 über > 2 Jahre) bei engmaschiger PCR-Kontrolle; ca. die Hälfte bleibt in Remission.'
+    ]},
+    { h: 'Prognose & Prüfungsfalle', points: [
+      'Unter TKI nahezu normale Lebenserwartung bei gutem Ansprechen; Haupttodesursachen sind heute Begleiterkrankungen.',
+      'DD Leukozytose: leukämoide Reaktion bei Infektion (keine Basophilie, toxische Granulation, CRP ↑), andere myeloproliferative Neoplasien (Polycythaemia vera, essenzielle Thrombozythämie, Myelofibrose – JAK2/CALR/MPL statt BCR::ABL1), chronische myelomonozytäre Leukämie.',
+      'Prüfungsfalle: Basophilie + Linksverschiebung + Splenomegalie → an CML denken und BCR::ABL1 bestimmen.',
+      'Prüfungsfalle: Zytogenetische Remission (kein Ph-Chromosom mehr) ist nicht dasselbe wie molekulare Remission (PCR) – Verlaufskontrolle erfolgt per PCR.'
+    ]}
+  ],
+  updates: [
+    { text: 'Die Quellen teilen in drei Phasen mit festen Blastengrenzen (10/20/30 %) ein. WHO 2022 kennt nur noch chronische Phase und Blastenphase (≥ 20 %); ELN 2020 nutzt weiter Akzelerationsphase (15–29 %) und Blastenkrise (≥ 30 %).', ref: 'WHO 2022; ELN 2020' },
+    { text: 'Neu gegenüber den Quellen: Absetzversuch (therapiefreie Remission) bei stabiler tiefer molekularer Remission; Asciminib als weitere Option bei Vorbehandlung bzw. T315I.', ref: 'ELN 2020' }
+  ],
+  flashcards: [
+    { q: 'Welche Translokation liegt der CML zugrunde?', a: 't(9;22), Philadelphia-Chromosom mit BCR::ABL1-Fusion.' },
+    { q: 'Wodurch wird die CML-Diagnose bewiesen?', a: 'Nachweis von BCR::ABL1 (PCR) bzw. Philadelphia-Chromosom (Zytogenetik/FISH).' },
+    { q: 'Typisches Differenzialblutbild bei CML?', a: 'Leukozytose mit Linksverschiebung aller Reifungsstufen, Basophilie, Eosinophilie.' },
+    { q: 'Leitbefund der körperlichen Untersuchung?', a: 'Massive Splenomegalie.' },
+    { q: 'Standardtherapie der CML in chronischer Phase?', a: 'Tyrosinkinaseinhibitor, z. B. Imatinib 400 mg/Tag oder Nilotinib/Dasatinib/Bosutinib.' },
+    { q: 'Welche TKI wirken bei T315I-Mutation?', a: 'Ponatinib, Asciminib.' },
+    { q: 'Wie oft wird BCR::ABL1 kontrolliert?', a: 'Quantitative PCR alle 3 Monate.' },
+    { q: 'Optimales Ansprechen nach 12 Monaten?', a: 'BCR::ABL1 ≤ 0,1 % IS (gute molekulare Remission, MMR).' },
+    { q: 'Typische Nebenwirkung von Dasatinib?', a: 'Pleuraerguss.' },
+    { q: 'Was ist die alkalische Leukozytenphosphatase bei CML?', a: 'Erniedrigt (bei leukämoider Reaktion und anderen MPN erhöht).' }
+  ],
+  pruefung: [
+    { q: 'Ein 55-jähriger Mann hat ein Völlegefühl im linken Oberbauch. Die Milz ist bis zum Nabel tastbar, Leukozyten 145.000/µl mit Basophilie. Was vermuten Sie und wie gehen Sie vor?', a: 'Die Kombination aus massiver Splenomegalie und extremer Leukozytose mit Basophilie spricht für eine chronische myeloische Leukämie. Ich lasse ein Differenzialblutbild mit Ausstrich anfertigen, in dem ich alle Reifungsstufen der Granulopoese erwarte, und bestimme LDH, Harnsäure und Nierenwerte. Beweisend ist der Nachweis von BCR::ABL1 mittels PCR aus dem Blut; zusätzlich erfolgt eine Knochenmarkpunktion mit Zytogenetik zur Phasenbestimmung. Bis zur Bestätigung kann ich die Zellzahl mit Hydroxyurea senken und achte auf Hydrierung und Allopurinol. Danach beginne ich eine Therapie mit einem Tyrosinkinaseinhibitor und kontrolliere das Ansprechen alle drei Monate per quantitativer PCR.' },
+    { q: 'Wie überwachen Sie die Therapie einer CML?', a: 'Die Therapie wird über die quantitative BCR::ABL1-PCR auf der internationalen Skala gesteuert, anfangs alle drei Monate. Optimal sind Werte von höchstens 10 Prozent nach drei Monaten, höchstens 1 Prozent nach sechs Monaten und höchstens 0,1 Prozent nach zwölf Monaten, das ist die gute molekulare Remission. Werden diese Meilensteine verfehlt, prüfe ich zuerst die Einnahmetreue und Wechselwirkungen, lasse eine Mutationsanalyse durchführen und wechsle den Tyrosinkinaseinhibitor. Bei langjähriger stabiler tiefer Remission kann ein Absetzversuch unter monatlicher PCR-Kontrolle angeboten werden.' },
+    { q: 'Wie grenzen Sie eine CML von einer reaktiven Leukozytose ab?', a: 'Eine reaktive oder leukämoide Leukozytose tritt bei schweren Infektionen oder Entzündungen auf, meist mit erhöhtem CRP und toxischer Granulation, aber ohne Basophilie und ohne massive Splenomegalie. Bei der CML finden sich dagegen alle Reifungsstufen bis zum Myeloblasten, eine Basophilie und eine große Milz. Die alkalische Leukozytenphosphatase ist bei der CML erniedrigt und bei reaktiven Zuständen erhöht, dieser Test ist aber heute weitgehend ersetzt. Entscheidend ist der Nachweis von BCR::ABL1, der bei einer reaktiven Leukozytose fehlt.' }
+  ],
+  mcqs: [
+    { q: 'Welcher Befund ist für die CML beweisend?', options: ['JAK2-V617F-Mutation', 'BCR::ABL1-Fusionstranskript', 'Erniedrigte alkalische Leukozytenphosphatase', 'Splenomegalie mit Basophilie'], answer: 1, explain: 'B richtig: BCR::ABL1 definiert die CML. A falsch: typisch für Polycythaemia vera, ET, Myelofibrose. C falsch: unterstützend, aber nicht beweisend. D falsch: typischer klinischer Hinweis, aber nicht spezifisch.' }
+  ]
+});

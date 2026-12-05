@@ -1,0 +1,71 @@
+STUDY_CONTENT.add({
+  units: ['roe-thorax'],
+  title: 'Röntgen-Thorax-Befundung',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'Leitlinie der Bundesärztekammer zur Qualitätssicherung in der Röntgendiagnostik – Qualitätskriterien röntgendiagnostischer Untersuchungen (BÄK, 2023)',
+    'Strahlenschutzgesetz § 83 – rechtfertigende Indikation (StrlSchG, 2017) und Strahlenschutzverordnung (StrlSchV, 2018)'
+  ],
+  sources: ['444 S. 229–233 (S. 227–228 nur Bild/Handschrift)'],
+  summary: [
+    { h: 'Vorbereitung & Technik', points: [
+      'Rechtfertigende Indikation durch fachkundigen Arzt (§ 83 StrlSchG); Schwangerschaft bei Frauen im gebärfähigen Alter erfragen',
+      'Standard: Aufnahme im Stehen p.a. (posterior-anterior) + seitlich in tiefer Inspiration; Bettaufnahme a.p. im Liegen → Herz wirkt vergrößert, Ergüsse laufen nach dorsal aus, Pneumothorax liegt ventral',
+      'Patientendaten, Datum, Seitenmarkierung, Voraufnahmen zum Vergleich prüfen',
+      'Qualität: vollständige Abbildung (Spitzen bis Recessus), keine Rotation (Dornfortsätze mittig zwischen den sternalen Klavikulaenden), ausreichende Inspiration (rechte Zwerchfellkuppe in MCL ca. auf Höhe der 10. dorsalen bzw. 6. ventralen Rippe), richtige Belichtung (Wirbelkörper hinter dem Herzen gerade erkennbar)'
+    ] },
+    { h: 'Systematische Befundung', points: [
+      'Weichteile: Emphysem, Mammaschatten (Z. n. Mastektomie → einseitige Transparenzerhöhung)',
+      'Knochen: Rippenfrakturen, Osteolysen, Rippenusuren (Aortenisthmusstenose), Skoliose, Halsrippe',
+      'Zwerchfell & Oberbauch: rechts 1–3 cm höher als links, glatt und konvex; freie Luft unter dem Zwerchfell; Magenblase links',
+      'Pleura: Randwinkel spitz und frei, keine sichtbare Pleuralinie',
+      'Mediastinum & Herz: Trachea mittelständig, Herz-Thorax-Quotient im p.a.-Bild < 0,5, Aortenknopf',
+      'Hili: links meist 1–2 cm höher als rechts, scharf begrenzt; Lunge: seitengleiche Transparenz, Gefäße nach peripher abnehmend'
+    ] },
+    { h: 'Pathologien beschreiben', points: [
+      'Seite und Lokalisation (Lappen/Feld), Anzahl, Verteilung (fokal/diffus), Dichte (Verschattung/Aufhellung), Größe, Begrenzung, Form, Muster (alveolär/interstitiell)',
+      'Silhouettenzeichen: Verschattung löscht eine Grenze aus, wenn sie in derselben Ebene liegt – rechter Herzrand ↔ Mittellappen, linker Herzrand ↔ Lingula, Zwerchfell ↔ Unterlappen',
+      'Positives Aerobronchogramm = luftgefüllte Bronchien in verdichtetem Lungengewebe → alveoläre Verschattung (Pneumonie, Ödem)',
+      'Musterformulierung: „Röntgen-Thorax p.a. und seitlich im Stehen, keine Voraufnahmen. Aufnahme nicht rotiert, gut inspiriert …“'
+    ] },
+    { h: 'Typische Befunde', points: [
+      'Pneumonie: segment-/lappenbegrenzte Verschattung mit Aerobronchogramm; interstitiell: retikuläre Zeichnung',
+      'Pleuraerguss: verstrichener Randwinkel, lateral ansteigende Meniskuslinie; sichtbar p.a. ab ca. 200 ml, seitlich ab ca. 50–75 ml, im Liegen nur diffuse Transparenzminderung',
+      'Lungenstauung: Kranialisation der Gefäße → interstitielles Ödem (Kerley-B-Linien, peribronchiales Cuffing) → alveoläres Ödem („Schmetterling“), Ergüsse, Kardiomegalie',
+      'Pneumothorax: feine viszerale Pleuralinie, lateral davon keine Gefäßzeichnung; Spannungspneu → Mediastinalverlagerung zur Gegenseite, Zwerchfelltiefstand',
+      'Atelektase: Verschattung mit Volumenminderung, Verlagerung von Mediastinum/Zwerchfell/Fissur zur Seite des Befundes',
+      'Rundherd: solitär, scharf/spikuliert, Größe angeben; Emphysem: tiefstehende, abgeflachte Zwerchfelle, Überblähung, rarefizierte Gefäße'
+    ] },
+    { h: 'Fremdmaterial (Lagekontrolle)', points: [
+      'Endotrachealtubus: Spitze ca. 3–5 cm oberhalb der Carina',
+      'ZVK (V. jugularis/subclavia): Spitze im unteren Drittel der V. cava superior, etwa auf Höhe der Carina bzw. am kavoatrialen Übergang; nach Anlage Pneumothorax ausschließen',
+      'Magensonde: Spitze sicher im Magen, ca. 10 cm unterhalb des ösophagogastralen Übergangs',
+      'Thoraxdrainage: alle Seitlöcher intrathorakal; Pneumothorax → ventral-apikal, Erguss → dorsal-basal',
+      'Schrittmacher/ICD: Aggregat und Elektrodenlage (rechter Vorhof/Ventrikel), Elektrodenbruch'
+    ] },
+    { h: 'Prüfungsfalle & Artefakte', points: [
+      'a.p.-Liegendaufnahme: Herzgröße nicht beurteilbar, Erguss und Pneumothorax leicht übersehen',
+      'Hautfalten täuschen eine Pleuralinie vor (verlaufen über die Thoraxgrenze hinaus, Gefäße sichtbar)',
+      'Adipositas/Mammae täuschen basale Verschattungen vor; Kleidungsknöpfe oder Mamillen täuschen Rundherde vor',
+      'Mangelnde Inspiration täuscht Kardiomegalie und basale Infiltrate vor und kann Rundherde verdecken'
+    ] }
+  ],
+  flashcards: [
+    { q: 'Standardprojektion des Röntgen-Thorax?', a: 'p.a. und seitlich im Stehen in tiefer Inspiration.' },
+    { q: 'Normalwert des Herz-Thorax-Quotienten?', a: '< 0,5 (nur im p.a.-Bild verwertbar).' },
+    { q: 'Wie erkennt man eine rotierte Aufnahme?', a: 'Dornfortsätze liegen nicht mittig zwischen den sternalen Klavikulaenden.' },
+    { q: 'Ab welcher Menge ist ein Erguss im p.a.-Bild sichtbar?', a: 'Ab etwa 200 ml (seitlich schon ab ca. 50–75 ml, sonographisch noch früher).' },
+    { q: 'Welche Struktur grenzt der Mittellappen (Silhouettenzeichen)?', a: 'Den rechten Herzrand.' },
+    { q: 'Was zeigt ein positives Aerobronchogramm an?', a: 'Alveoläre Verdichtung (z. B. Pneumonie) mit noch belüfteten Bronchien.' },
+    { q: 'Radiologische Zeichen der Lungenstauung?', a: 'Kranialisation, Kerley-B-Linien, unscharfe Hili, peribronchiales Cuffing, Ergüsse, alveoläres Ödem.' },
+    { q: 'Richtige Lage der ZVK-Spitze?', a: 'Unteres Drittel der V. cava superior, etwa auf Höhe der Carina.' },
+    { q: 'Richtige Lage der Tubusspitze?', a: 'Ca. 3–5 cm oberhalb der Carina.' },
+    { q: 'Wohin verlagert sich das Mediastinum bei Atelektase bzw. Spannungspneumothorax?', a: 'Atelektase: zur kranken Seite; Spannungspneumothorax: zur Gegenseite.' }
+  ],
+  pruefung: [
+    { q: 'Wie befunden Sie systematisch ein Röntgen-Thorax?', a: 'Zuerst prüfe ich Patientendaten, Datum, Projektion und Voraufnahmen sowie die Qualität: Vollständigkeit, Rotation, Inspirationstiefe und Belichtung. Dann gehe ich von außen nach innen vor: Weichteile, knöcherner Thorax, Zwerchfell und Oberbauch mit Frage nach freier Luft, Pleura mit Randwinkeln, Mediastinum mit Trachea, Herzgröße und Aorta, dann Hili und schließlich beide Lungen seitenvergleichend. Zuletzt kontrolliere ich Fremdmaterial wie Tubus, ZVK, Drainagen oder Schrittmacher. Auffällige Befunde beschreibe ich nach Lokalisation, Größe, Dichte, Begrenzung und Muster und ordne sie mit dem Silhouettenzeichen einem Lappen zu.' },
+    { q: 'Nach ZVK-Anlage über die rechte V. jugularis interna fordern Sie ein Röntgenbild an. Worauf achten Sie?', a: 'Ich prüfe, ob die Katheterspitze im unteren Drittel der oberen Hohlvene liegt, also etwa auf Höhe der Carina bzw. kurz vor dem rechten Vorhof, und nicht in der V. subclavia, der Gegenseite oder zu tief im Vorhof. Außerdem schließe ich einen Pneumothorax aus, indem ich nach einer Pleuralinie und fehlender Gefäßzeichnung in der Lungenspitze suche. Auch ein Hämatothorax oder ein Mediastinalhämatom wären relevante Komplikationen. Den Befund dokumentiere ich, bevor der Katheter freigegeben wird.' },
+    { q: 'Welche Befunde sprechen im Röntgenbild für eine kardiale Stauung?', a: 'Typisch ist eine Herzvergrößerung mit einem Herz-Thorax-Quotienten über 0,5. Früh zeigt sich eine Umverteilung der Lungengefäße in die Oberfelder, die Kranialisation. Im interstitiellen Stadium kommen unscharfe Hili, Kerley-B-Linien und peribronchiale Manschetten hinzu, beim alveolären Lungenödem schmetterlingsförmige perihiläre Verschattungen. Häufig finden sich zusätzlich beidseitige, rechts betonte Pleuraergüsse.' }
+  ]
+});

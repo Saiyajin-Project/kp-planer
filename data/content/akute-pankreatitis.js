@@ -1,0 +1,85 @@
+STUDY_CONTENT.add({
+  units: ['akute-pankreatitis'],
+  title: 'Akute Pankreatitis',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'S3-Leitlinie Pankreatitis (DGVS, AWMF 021-003, 2021)',
+    'Revidierte Atlanta-Klassifikation der akuten Pankreatitis (2012)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 414–415', 'Lernkarten S. 316–319', '444 S. 303–309 (Atlanta, Ranson-Score, kalkulierte Antibiose)'],
+  summary: [
+    { h: 'Definition & Ätiologie', points: [
+      'Akute, primär nicht infektiöse Entzündung des Pankreas durch vorzeitige intrapankreatische Aktivierung von Verdauungsenzymen (Autodigestion) → Ödem, Fettgewebsnekrosen, Kapillarleck mit Volumenverlust in den „dritten Raum“',
+      'Häufigste Ursachen: biliär (Gallensteine, etwa 40–50 %) und Alkohol (etwa 30–40 %); idiopathisch ca. 10–15 %',
+      'Seltener: Post-ERCP, Hypertriglyzeridämie (meist > 1000 mg/dl), Hyperkalzämie (Hyperparathyreoidismus), Medikamente (Azathioprin, Valproat, Asparaginase, Thiazide, Östrogene), Trauma, Pankreas divisum, Tumor (Pankreaskarzinom, IPMN!), Infektionen (Mumps), Autoimmunpankreatitis, hereditär',
+      'Merkhilfe: „I GET SMASHED“ (idiopathisch, Gallensteine, Ethanol, Trauma, Steroide, Mumps, Autoimmun, Skorpiongift, Hyperkalzämie/-lipidämie, ERCP, Drugs)'
+    ] },
+    { h: 'Klinik', points: [
+      'Plötzlicher, heftiger, oft gürtelförmiger Oberbauchschmerz mit Ausstrahlung in den Rücken; Übelkeit, Erbrechen, Fieber',
+      'Prall-elastischer „Gummibauch“, Meteorismus, paralytischer Ileus (spärliche Darmgeräusche); Ikterus bei biliärer Genese',
+      'Zeichen des schweren Verlaufs: Tachykardie, Hypotonie, Oligurie, Dyspnoe (Pleuraerguss, ARDS), Bewusstseinsstörung',
+      'Spät und selten: Hautverfärbungen periumbilikal (Cullen-Zeichen), an den Flanken (Grey-Turner-Zeichen) oder in der Leiste (Fox-Zeichen) – Hinweis auf hämorrhagisch-nekrotisierenden Verlauf'
+    ] },
+    { h: 'Diagnostik', points: [
+      'Diagnose bei 2 von 3 Kriterien: typischer Schmerz, Lipase > 3-Fache der Norm, typischer Befund in der Bildgebung; die Höhe der Lipase sagt nichts über den Schweregrad',
+      'Ursachensuche: Sonographie bei Aufnahme (Gallensteine, erweiterter DHC), ALT ↑ spricht für biliäre Genese; Triglyzeride, Kalzium, Alkoholanamnese, Medikamente; bei unklarer Ursache Endosonographie/MRCP',
+      'Risikoeinschätzung: klinische Organfunktion (Kreislauf, Niere, Lunge), Hämatokrit, Harnstoff/Kreatinin (steigend = ungünstig), CRP > 150 mg/l nach 48 h; Scores z. B. BISAP, Ranson, APACHE II; persistierendes SIRS',
+      'Kontrastmittel-CT nicht routinemäßig bei Aufnahme, sondern bei diagnostischer Unsicherheit oder bei schwerem/verschlechtertem Verlauf, sinnvoll frühestens nach 72–96 h (Nekrosen erst dann abgrenzbar)',
+      'Labor sonst: Blutbild, Elektrolyte, Kalzium (↓ = ungünstig, Kalkseifen), Glukose, LDH, Gerinnung, BGA mit Laktat'
+    ] },
+    { h: 'Klassifikation (Atlanta 2012)', points: [
+      'Mild: keine Organinsuffizienz, keine lokalen Komplikationen – häufigste Form, Letalität sehr gering',
+      'Mittelschwer: transiente Organinsuffizienz (< 48 h) und/oder lokale/systemische Komplikationen',
+      'Schwer: persistierende Organinsuffizienz > 48 h (eines oder mehrerer Organe) – hohe Letalität',
+      'Morphologie: interstitiell-ödematös vs. nekrotisierend; Flüssigkeitskollektionen < 4 Wochen (akute peripankreatische Flüssigkeit, akute nekrotische Kollektion), ≥ 4 Wochen abgekapselt: Pseudozyste bzw. „walled-off necrosis“ (WON)'
+    ] },
+    { h: 'Therapie', points: [
+      'Stationäre Überwachung, bei Organversagen Intensivstation; frühe, zielgerichtete Volumentherapie mit balancierter Vollelektrolytlösung (bevorzugt Ringer-Laktat) – an Herzfrequenz, MAP ≥ 65 mmHg, Diurese ≥ 0,5 ml/kg/h, Hämatokrit und Harnstoff steuern; Überwässerung vermeiden',
+      'Analgesie konsequent: Metamizol, Paracetamol, bei Bedarf Opioide (z. B. Piritramid); Thromboseprophylaxe',
+      'Ernährung: oral beginnen, sobald toleriert (ohne strenge Nahrungskarenz); wenn nicht möglich, enteral per Sonde (nasogastral oder nasojejunal); parenteral nur ergänzend',
+      'Keine prophylaktische Antibiose (auch nicht bei sterilen Nekrosen); Antibiotika nur bei Cholangitis, infizierten Nekrosen oder anderen Infektionen – nekrosegängig z. B. Carbapenem (Meropenem), Piperacillin/Tazobactam oder Chinolon + Metronidazol',
+      'Biliäre Pankreatitis: ERCP mit Papillotomie dringlich (innerhalb von 24 h) bei begleitender Cholangitis, zeitnah bei persistierender Gallengangsobstruktion; ohne beides keine frühe ERCP',
+      'Cholezystektomie bei milder biliärer Pankreatitis noch im selben stationären Aufenthalt; bei nekrotisierendem Verlauf nach Abklingen der Entzündung (nach etwa 6 Wochen)'
+    ] },
+    { h: 'Komplikationen', points: [
+      'Systemisch: SIRS, hypovolämischer Schock, akutes Nierenversagen, ARDS, Verbrauchskoagulopathie, Hypokalzämie, Hyperglykämie, abdominelles Kompartmentsyndrom (Blasendruck messen)',
+      'Infizierte Nekrose (Fieber, Gasblasen im CT, ggf. Feinnadelpunktion): „Step-up“ – Antibiose, Intervention möglichst erst nach Demarkierung (≥ 4 Wochen), bevorzugt endoskopisch transluminale Drainage/Nekrosektomie oder perkutane Drainage; offene Nekrosektomie nur als letzte Stufe',
+      'Pseudozyste: oft spontane Rückbildung; Drainage (bevorzugt endoskopisch) nur bei Symptomen oder Komplikationen (Infektion, Kompression, Blutung)',
+      'Gefäßkomplikationen: Pseudoaneurysma mit Arrosionsblutung (→ Angioembolisation), Milz-/Pfortaderthrombose; Fisteln, Duodenalstenose; später exo- und endokrine Insuffizienz'
+    ] },
+    { h: 'Prüfungsfalle', points: [
+      'Lipasehöhe korreliert nicht mit dem Schweregrad; Amylase ist unspezifisch',
+      'Frühes CT bei Aufnahme unterschätzt Nekrosen und ändert die Therapie meist nicht',
+      'Sterile Nekrosen werden nicht operiert und nicht antibiotisch behandelt',
+      'DD: Hinterwandinfarkt (EKG, Troponin), Ulkusperforation (freie Luft), Mesenterialischämie (Laktat, CT-Angiographie), Gallenkolik/Cholezystitis, rupturiertes Aortenaneurysma'
+    ] }
+  ],
+  updates: [
+    { text: 'Amboss und Lernkarten empfehlen pauschal mindestens 3–4 l Flüssigkeit pro Tag. Laut S3-Leitlinie erfolgt die Volumentherapie früh, aber zielgerichtet an Kreislauf, Diurese, Hämatokrit und Harnstoff; eine aggressive Volumengabe erhöht das Risiko von Überwässerung und Kompartmentsyndrom.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
+    { text: 'Lernkarten nennen eine Antibiose bei Nekrosenachweis und Nahrungskarenz bis zur Schmerzfreiheit. Laut S3-Leitlinie keine prophylaktische Antibiose bei sterilen Nekrosen und frühzeitiger oraler bzw. enteraler Kostaufbau ohne Abwarten der Schmerzfreiheit.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
+    { text: 'Amboss nennt die alte Atlanta-Einteilung (ödematös – partiell nekrotisierend – nekrotisierend). Gültig ist die revidierte Atlanta-Klassifikation 2012 (mild – mittelschwer – schwer nach Dauer des Organversagens).', ref: 'Revidierte Atlanta-Klassifikation (2012)' }
+  ],
+  flashcards: [
+    { q: 'Häufigste Ursachen der akuten Pankreatitis?', a: 'Gallensteine (biliär) und Alkohol.' },
+    { q: 'Diagnosekriterien der akuten Pankreatitis?', a: '2 von 3: typischer Schmerz, Lipase > 3-Fache der Norm, typische Bildgebung.' },
+    { q: 'Was definiert eine schwere Pankreatitis nach Atlanta 2012?', a: 'Persistierendes Organversagen > 48 h.' },
+    { q: 'Laborwert, der für biliäre Genese spricht?', a: 'ALT-Erhöhung (plus Cholestaseparameter).' },
+    { q: 'Wichtigste Akuttherapie?', a: 'Frühe zielgerichtete Volumentherapie mit Ringer-Laktat plus Analgesie.' },
+    { q: 'Wann ERCP bei biliärer Pankreatitis?', a: 'Dringlich (< 24 h) bei Cholangitis; zeitnah bei persistierender Gallengangsobstruktion.' },
+    { q: 'Prophylaktische Antibiose bei Nekrosen?', a: 'Nein – nur bei nachgewiesener/vermuteter Infektion.' },
+    { q: 'Wann ist ein KM-CT sinnvoll?', a: 'Bei unklarer Diagnose oder schwerem Verlauf, frühestens nach 72–96 h.' },
+    { q: 'Cullen- und Grey-Turner-Zeichen?', a: 'Periumbilikale bzw. Flanken-Einblutung bei hämorrhagisch-nekrotisierender Pankreatitis.' },
+    { q: 'Zeitpunkt der Cholezystektomie bei milder biliärer Pankreatitis?', a: 'Im selben stationären Aufenthalt.' },
+    { q: 'Was ist das Step-up-Prinzip?', a: 'Infizierte Nekrose: erst Antibiose, dann Drainage (endoskopisch/perkutan), dann Nekrosektomie – möglichst nach Demarkierung ≥ 4 Wochen.' }
+  ],
+  pruefung: [
+    { q: 'Ein 52-jähriger Patient mit Alkoholanamnese kommt mit gürtelförmigen Oberbauchschmerzen und Erbrechen. Wie gehen Sie vor?', a: 'Ich denke an eine akute Pankreatitis. Ich erhebe Vitalparameter, untersuche das Abdomen und bestimme Lipase, Blutbild, CRP, Leber- und Cholestasewerte, Nierenwerte, Elektrolyte mit Kalzium, Glukose, Triglyzeride und eine BGA mit Laktat; außerdem schreibe ich ein EKG. Mit der Sonographie suche ich nach Gallensteinen und einem erweiterten Gallengang. Die Diagnose stelle ich bei zwei von drei Kriterien, also typischem Schmerz und Lipase über dem Dreifachen der Norm. Dann schätze ich den Schweregrad anhand der Organfunktion, Hämatokrit und Harnstoff ab und entscheide über Normal- oder Intensivstation.' },
+    { q: 'Wie behandeln Sie die akute Pankreatitis?', a: 'Die Basis ist eine frühe, zielgerichtete Volumentherapie mit Ringer-Laktat, gesteuert nach Herzfrequenz, Blutdruck, Urinausscheidung und Laborwerten, ohne den Patienten zu überwässern. Dazu kommen eine ausreichende Analgesie, gegebenenfalls mit Opioiden, und eine Thromboseprophylaxe. Der Patient darf essen, sobald er es verträgt; sonst ernähre ich enteral über eine Sonde. Antibiotika gebe ich nicht prophylaktisch, sondern nur bei Cholangitis oder infizierten Nekrosen. Bei biliärer Genese mit Cholangitis erfolgt innerhalb von 24 Stunden eine ERCP, und nach milder biliärer Pankreatitis wird die Gallenblase noch im selben Aufenthalt entfernt.' },
+    { q: 'Nach drei Wochen bekommt ein Patient mit nekrotisierender Pankreatitis erneut Fieber. Was vermuten Sie und was tun Sie?', a: 'Ich vermute eine Infektion der Nekrosen. Ich mache ein kontrastverstärktes CT, in dem Gaseinschlüsse in der Nekrose die Infektion nahelegen, nehme Blutkulturen ab und schließe andere Fokusse wie Katheterinfektion, Pneumonie oder Harnwegsinfekt aus. Ich beginne eine nekrosegängige Antibiose, zum Beispiel mit Meropenem. Weitere Maßnahmen folgen nach dem Step-up-Prinzip: möglichst erst nach Demarkierung nach etwa vier Wochen eine endoskopisch transluminale oder perkutane Drainage, bei Versagen eine endoskopische Nekrosektomie. Eine offene Operation ist die letzte Option.' }
+  ],
+  mcqs: [
+    { q: 'Welche Maßnahme ist bei milder akuter biliärer Pankreatitis ohne Cholangitis und ohne Gallengangsobstruktion indiziert?', options: ['Notfall-ERCP innerhalb von 24 h', 'Prophylaktische Gabe von Meropenem', 'Cholezystektomie im selben stationären Aufenthalt', 'Nahrungskarenz für mindestens 7 Tage'], answer: 2, explain: 'A falsch: ERCP nur bei Cholangitis bzw. persistierender Obstruktion. B falsch: keine prophylaktische Antibiose. C richtig: verhindert Rezidive. D falsch: frühe orale Ernährung, sobald toleriert.' },
+    { q: 'Welcher Befund spricht am meisten für einen schweren Verlauf?', options: ['Lipase 30-Fache der Norm', 'Persistierendes Nierenversagen über 72 h', 'Amylase im Urin erhöht', 'Gallenblasensteine in der Sonographie'], answer: 1, explain: 'A falsch: Lipasehöhe korreliert nicht mit Schwere. B richtig: persistierendes Organversagen > 48 h definiert die schwere Pankreatitis. C unspezifisch. D Hinweis auf Ursache, nicht Schweregrad.' }
+  ]
+});

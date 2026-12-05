@@ -1,0 +1,82 @@
+STUDY_CONTENT.add({
+  units: ['abdomen-untersuchung'],
+  title: 'Körperliche Untersuchung Abdomen',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'S2k-Leitlinie Komplikationen der Leberzirrhose – Aszites, spontan bakterielle Peritonitis (DGVS, AWMF 021-017, 2019)',
+    'Internationale Leitlinie zur Behandlung der Leistenhernie (HerniaSurge Group, 2018)'
+  ],
+  sources: ['Lernkarten S. 65–73'],
+  summary: [
+    { h: 'Setting & Reihenfolge', points: [
+      'Händedesinfektion, Vorstellung, Einverständnis; Rückenlage, Oberkörper frei, Arme neben dem Körper, Knierolle bzw. Beine angewinkelt (entspannt die Bauchdecke)',
+      'Reihenfolge: Inspektion → Auskultation → Perkussion → Palpation – Auskultation vor Perkussion und Palpation, damit die Darmgeräusche nicht verändert werden',
+      'Schmerzfern beginnen, zuerst oberflächlich, dann tief palpieren, dabei immer ins Gesicht des Patienten schauen',
+      'Zum vollständigen Abdomenbefund gehören Bruchpforten und der Hinweis auf die digitale rektale Untersuchung (DRU)'
+    ] },
+    { h: 'Inspektion', points: [
+      'Allgemeinzustand (AZ) und Ernährungszustand (EZ: normal, adipös, kachektisch)',
+      'Verhalten: ruhig liegend mit Schonhaltung bei Peritonitis (somatischer Schmerz: scharf, gut lokalisierbar, Erschütterung verstärkt) – unruhig, sich krümmend bei Kolik (viszeraler Schmerz: wellenförmig, dumpf, schlecht lokalisierbar, mit Übelkeit und Schwitzen)',
+      'Narben (z. B. nach Appendektomie → Appendizitis unwahrscheinlich; Briden als Ileusursache), Hernien (Vorwölbung beim Husten/Pressen), Vorwölbung, Venenzeichnung',
+      'Leberhautzeichen: Ikterus (Sklerenikterus ab Bilirubin > ca. 2 mg/dl), Spider naevi, Palmarerythem, Lacklippen/-zunge, Gynäkomastie, Bauchglatze, Caput medusae, Weißnägel, Dupuytren-Kontraktur, Kratzspuren',
+      'Akute nekrotisierende Pankreatitis (selten, prognostisch ungünstig): Cullen-Zeichen (periumbilikale livide Verfärbung), Grey-Turner-Zeichen (Flanken)'
+    ] },
+    { h: 'Auskultation & Perkussion', points: [
+      'Darmgeräusche in allen vier Quadranten: normal regelmäßige, glucksende Geräusche',
+      'Mechanischer Ileus: hochgestellte, „metallisch“ klingende, spritzende Geräusche, Koliken, schwallartiges Erbrechen bis Miserere',
+      'Paralytischer Ileus: „Totenstille“ (keine Geräusche über mehrere Minuten), z. B. bei Peritonitis, postoperativ, Opioide, Hypokaliämie',
+      'Strömungsgeräusche über Aorta und Nierenarterien (Aneurysma, Nierenarterienstenose); Kratzauskultation zur Lebergrößenbestimmung (über Leber lauter)',
+      'Perkussion: tympanitisch über Darm, gedämpft über Leber, Tumoren und Flüssigkeit; Lebergröße in der Medioklavikularlinie (MCL) normal etwa 7–12 cm',
+      'Aszites: Flankendämpfung in Rückenlage, die sich in Seitenlage verschiebt („wandernde Dämpfung“); Undulationsphänomen (Fluktuationswelle) erst bei großen Mengen; klinisch erst ab etwa 1–2 l erkennbar, Sonographie weist schon kleine Mengen nach'
+    ] },
+    { h: 'Palpation & Organe', points: [
+      'Abwehrspannung (reflektorisch, „bretthart“ bei generalisierter Peritonitis), Druckschmerz, Loslassschmerz, Resistenzen',
+      'Leber: Hand unterhalb des rechten Rippenbogens, Patient atmet tief ein; Rand weich und glatt, ggf. knapp unter dem Rippenbogen tastbar; hart und knotig bei Zirrhose/Metastasen; Palpation im rechten Unterbauch beginnen, damit eine große Leber nicht übersehen wird; Emphysem kann eine Hepatomegalie vortäuschen',
+      'Gallenblase normal nicht tastbar; Murphy-Zeichen: schmerzbedingter Inspirationsstopp bei Palpation unter dem rechten Rippenbogen (Cholezystitis); Courvoisier-Zeichen: prall tastbare, schmerzlose Gallenblase mit Ikterus (Verschluss distal, z. B. Pankreaskopfkarzinom)',
+      'Milz: linke Hand unter die linke Flanke, Palpation vom linken Unterbauch zum Rippenbogen in tiefer Inspiration; normal nicht tastbar – tastbar = Splenomegalie (z. B. portale Hypertension, CML, Lymphome, Mononukleose)',
+      'Nierenlager: Klopfschmerz bei Pyelonephritis, Urolithiasis'
+    ] },
+    { h: 'Appendizitis- & Peritonitiszeichen', points: [
+      'McBurney-Punkt: Grenze äußeres/mittleres Drittel zwischen Spina iliaca anterior superior rechts und Nabel',
+      'Lanz-Punkt: Grenze rechtes/mittleres Drittel der Verbindungslinie beider Spinae iliacae anteriores superiores',
+      'Blumberg: kontralateraler Loslassschmerz (links eindrücken, rechts Schmerz beim Loslassen) · Rovsing: Schmerz rechts beim retrograden Ausstreichen des Kolons zum Zökum',
+      'Psoaszeichen: Schmerz beim Anheben des rechten Beins gegen Widerstand (retrozökale Appendix) · Erschütterungsschmerz (Hüpfen auf dem rechten Bein) · Douglas-Schmerz bei der DRU',
+      'Kein Zeichen ist für sich beweisend – Diagnose aus Klinik, Labor, Sonographie (ggf. Score)'
+    ] },
+    { h: 'DRU & Bruchpforten', points: [
+      'DRU: Linksseitenlage mit angezogenen Beinen (alternativ Steinschnittlage); Inspektion (Fisteln, Hämorrhoiden, Fissuren), Sphinktertonus, Prostata, Raumforderungen, Douglas-Schmerz, Blut am Fingerling; Lageangabe nach der Uhr in Steinschnittlage (12 Uhr = Richtung Skrotum/Symphyse)',
+      'Leistenhernie im Stehen: Inspektion beim Husten/Pressen; Kleinfinger über die Skrotalhaut in den äußeren Leistenring, Patient husten lassen',
+      'Indirekte Hernie: Anprall an der Fingerspitze (Bruchpforte lateral der Vasa epigastrica inferiora, innerer Leistenring, oft angeboren) · direkte Hernie: Anprall an der Fingerbeere (medial der epigastrischen Gefäße, Hinterwand, erworben)',
+      'Schenkelhernie: Vorwölbung unterhalb des Leistenbandes, medial der Femoralgefäße, v. a. ältere Frauen; hohes Inkarzerationsrisiko',
+      'Inkarzeration: schmerzhafte, nicht reponible, ggf. gerötete Vorwölbung + Ileuszeichen → Notfall-OP'
+    ] },
+    { h: 'Normalbefund & Prüfungsfalle', points: [
+      'Normalbefund: „Abdomen weich, kein Druckschmerz, keine Abwehrspannung, keine Resistenzen; Darmgeräusche regelrecht über allen Quadranten; Leber und Milz nicht vergrößert tastbar; Nierenlager frei; Bruchpforten geschlossen; DRU nicht durchgeführt“',
+      'In der mündlichen Prüfung die DRU nur nennen, nicht durchführen',
+      'Falle: Bei Abdomen-Untersuchung erst auskultieren, dann palpieren (Gegensatz zu anderen Organsystemen)',
+      'Falle: Fehlende Abwehrspannung schließt Peritonitis bei Älteren, unter Steroiden oder bei Adipositas nicht aus'
+    ] }
+  ],
+  updates: [
+    { text: 'Für den Sklerenikterus wird in den Lernkarten eine Grenze von Bilirubin > 1 mg/dl genannt; gängig ist ein sichtbarer Sklerenikterus erst ab etwa 2 mg/dl (Hautikterus meist erst ab etwa 2,5–3 mg/dl).', ref: 'Lehrbuchwerte Innere Medizin; S2k-Leitlinie Komplikationen der Leberzirrhose (DGVS 2019)' }
+  ],
+  flashcards: [
+    { q: 'In welcher Reihenfolge wird das Abdomen untersucht?', a: 'Inspektion – Auskultation – Perkussion – Palpation.' },
+    { q: 'Welcher Auskultationsbefund passt zum mechanischen Ileus?', a: 'Hochgestellte, metallisch klingende Darmgeräusche.' },
+    { q: 'Welcher Auskultationsbefund passt zum paralytischen Ileus?', a: '„Totenstille“ – keine Darmgeräusche.' },
+    { q: 'Was ist das Murphy-Zeichen?', a: 'Schmerzbedingter Abbruch der tiefen Einatmung bei Palpation unter dem rechten Rippenbogen – Cholezystitis.' },
+    { q: 'Was ist das Courvoisier-Zeichen?', a: 'Prall tastbare, schmerzlose Gallenblase mit Ikterus – Hinweis auf distalen Gallengangsverschluss, z. B. Pankreaskopfkarzinom.' },
+    { q: 'Wo liegt der McBurney-Punkt?', a: 'Am Übergang vom äußeren zum mittleren Drittel der Linie Spina iliaca anterior superior rechts – Nabel.' },
+    { q: 'Was ist das Blumberg-Zeichen?', a: 'Kontralateraler Loslassschmerz: Eindrücken links, Schmerz rechts beim Loslassen.' },
+    { q: 'Was ist das Rovsing-Zeichen?', a: 'Schmerz im rechten Unterbauch beim retrograden Ausstreichen des Kolonrahmens Richtung Zökum.' },
+    { q: 'Wie unterscheidet man indirekte und direkte Leistenhernie bei der Palpation?', a: 'Indirekt: Anprall an der Fingerspitze; direkt: Anprall an der Fingerbeere.' },
+    { q: 'Wie weist man Aszites klinisch nach?', a: 'Wandernde Flankendämpfung bei Lagewechsel; Undulationsphänomen bei großen Mengen.' },
+    { q: 'Was sind Cullen- und Grey-Turner-Zeichen?', a: 'Livide Verfärbung periumbilikal bzw. an den Flanken – Hinweis auf hämorrhagisch-nekrotisierende Pankreatitis.' }
+  ],
+  pruefung: [
+    { q: 'Bitte untersuchen Sie das Abdomen und erklären Sie dabei Ihr Vorgehen.', a: 'Nach Händedesinfektion und Einverständnis lagere ich den Patienten flach auf dem Rücken mit Knierolle, damit die Bauchdecke entspannt ist. Zuerst inspiziere ich Allgemeinzustand, Haut auf Ikterus und Leberhautzeichen, Narben und Vorwölbungen. Dann auskultiere ich alle vier Quadranten auf Darmgeräusche und Strömungsgeräusche, danach perkutiere ich und bestimme die Lebergröße. Anschließend palpiere ich schmerzfern beginnend erst oberflächlich, dann tief auf Druckschmerz, Abwehrspannung und Resistenzen und taste Leber und Milz in tiefer Inspiration. Zum Schluss prüfe ich Nierenlager und Bruchpforten und würde eine digitale rektale Untersuchung ergänzen.' },
+    { q: 'Ein Patient hat Schmerzen im rechten Unterbauch. Welche Untersuchungszeichen prüfen Sie?', a: 'Ich prüfe Druckschmerz am McBurney- und Lanz-Punkt, den kontralateralen Loslassschmerz nach Blumberg und das Rovsing-Zeichen. Bei retrozökaler Lage kann das Psoaszeichen positiv sein, außerdem achte ich auf Erschütterungsschmerz und Abwehrspannung als Zeichen der Peritonitis. Die digitale rektale Untersuchung kann einen Douglas-Schmerz zeigen. Bei Frauen denke ich immer an gynäkologische Differenzialdiagnosen wie Extrauteringravidität oder Adnexitis und veranlasse einen Schwangerschaftstest. Die Zeichen sind nicht beweisend, deshalb ergänze ich Labor und Sonographie.' },
+    { q: 'Wie untersuchen Sie einen Patienten mit Verdacht auf Aszites und was ist das weitere Vorgehen?', a: 'Klinisch perkutiere ich in Rückenlage von der Flanke zum Nabel und markiere den Übergang von gedämpft zu tympanitisch; dreht sich der Patient zur Seite, wandert diese Dämpfungsgrenze bei freier Flüssigkeit. Bei großen Mengen ist eine Fluktuationswelle tastbar. Die klinische Untersuchung ist aber erst bei größeren Mengen zuverlässig, deshalb sichere ich den Befund mit der Sonographie. Bei neu aufgetretenem Aszites oder Verschlechterung führe ich eine diagnostische Parazentese durch, um eine spontan bakterielle Peritonitis auszuschließen und die Ursache zu klären.' }
+  ]
+});

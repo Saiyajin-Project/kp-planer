@@ -1,0 +1,72 @@
+STUDY_CONTENT.add({
+  units: ['oedeme'],
+  title: 'Ödeme',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'ESC-Leitlinie Akute und chronische Herzinsuffizienz (ESC 2021, fokussiertes Update 2023)',
+    'KDIGO-Leitlinie Glomeruläre Erkrankungen (KDIGO 2021)',
+    'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002, 2023)',
+    'EASL-Leitlinie Dekompensierte Leberzirrhose (EASL 2018)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 177', '444 S. 158'],
+  summary: [
+    { h: 'Definition & Pathophysiologie', points: [
+      'Ödem = Flüssigkeitsansammlung im Interstitium; periphere Ödeme werden klinisch erst ab ca. 2–3 l Mehrflüssigkeit sichtbar. Innere Ödeme/Höhlenergüsse: Lungenödem, Hirnödem, Aszites, Pleuraerguss.',
+      'Starling-Mechanismus – vier Ursachen: hydrostatischer Druck ↑ (Herzinsuffizienz, Niereninsuffizienz, venöse Abflussstörung), onkotischer Druck ↓ (Hypalbuminämie), Kapillarpermeabilität ↑ (Entzündung, Allergie, Verbrennung, Sepsis), Lymphabfluss ↓ (Lymphödem).',
+      'Natrium- und Wasserretention über RAAS-Aktivierung verstärkt kardiale, renale und hepatische Ödeme.'
+    ]},
+    { h: 'Ursachen nach Verteilung', points: [
+      'Generalisiert, beidseitig: Herzinsuffizienz (Rechtsherz: Unterschenkel, Anasarka), Niereninsuffizienz/nephrotisches Syndrom (typisch Lidödeme morgens), Leberzirrhose (Aszites, Hypalbuminämie), Malnutrition, enterales Eiweißverlustsyndrom, Hypothyreose (Myxödem), Medikamente, Schwangerschaft/Präeklampsie.',
+      'Lokalisiert, einseitig: tiefe Venenthrombose (bis zum Beweis des Gegenteils), postthrombotisches Syndrom, chronisch-venöse Insuffizienz, Erysipel/Entzündung, Trauma, Baker-Zyste, sekundäres Lymphödem (nach Lymphadenektomie, Bestrahlung, Tumor), allergisches Quincke-Ödem.',
+      'Medikamente: Dihydropyridin-Kalziumantagonisten (Amlodipin), NSAR, Glukokortikoide, Glitazone, Pregabalin/Gabapentin, Östrogene, Minoxidil.',
+      'Myxödem: generalisiert bei Hypothyreose, prätibial bei Morbus Basedow (Hyperthyreose) – nicht eindrückbar.',
+      'Lipödem (Frauen, symmetrische Fettverteilungsstörung, druckschmerzhaft, Füße ausgespart) ist kein echtes Ödem – wichtige DD.'
+    ]},
+    { h: 'Klinische Untersuchung', points: [
+      'Eindrückbar (Dellen bleiben stehen): kardial, renal, hepatisch, venös, medikamentös.',
+      'Nicht eindrückbar: Lymphödem (spätes Stadium), Myxödem, Lipödem.',
+      'Stemmer-Zeichen positiv (Hautfalte über 2. Zehe nicht abhebbar) = Lymphödem; Kastenzehen, Beginn distal.',
+      'Begleitbefunde: gestaute Halsvenen, Rasselgeräusche, hepatojugulärer Reflux (kardial); Leberhautzeichen, Aszites (hepatisch); schäumender Urin, Lidödeme (nephrotisch); Rötung, Überwärmung, Druckschmerz (TVT/Erysipel); Hyperpigmentierung, Ulcus cruris (CVI).',
+      'Gewichtsverlauf (tägliches Wiegen) ist der beste Verlaufsparameter für Flüssigkeitsretention.'
+    ]},
+    { h: 'Diagnostik', points: [
+      'Labor: Blutbild, Kreatinin/eGFR, Elektrolyte, Albumin/Gesamteiweiß, Leberwerte, INR, TSH, NT-proBNP, Urinstix und Albumin-Kreatinin-Quotient im Urin (Proteinurie).',
+      'Nephrotisches Syndrom: Proteinurie > 3,5 g/Tag, Hypalbuminämie (< 30 g/l), Ödeme, Hyperlipidämie, Thromboseneigung.',
+      'Einseitiges Beinödem: Wells-Score → bei niedriger Wahrscheinlichkeit D-Dimere, sonst direkt Kompressionssonographie.',
+      'Bildgebung je nach Verdacht: Echokardiographie, Abdomensonographie (Leber, Aszites, Nieren), Röntgen-Thorax (Stauung, Erguss), Duplexsonographie der Venen.'
+    ]},
+    { h: 'Therapie', points: [
+      'Immer die Ursache behandeln; Medikamente überprüfen (Amlodipin-Ödeme sprechen schlecht auf Diuretika an – Dosis reduzieren oder Substanz wechseln).',
+      'Kardial/renal: Kochsalzrestriktion, Schleifendiuretikum (z. B. Furosemid, Torasemid), tägliche Gewichtskontrolle; bei Herzinsuffizienz zusätzlich prognoseverbessernde Therapie.',
+      'Hepatisch (Aszites): Kochsalzrestriktion, Spironolacton als Basis, ggf. plus Furosemid; Punktion bei großem Aszites.',
+      'Venös/lymphatisch: Kompressionstherapie, Hochlagern, Bewegung; Lymphödem: komplexe physikalische Entstauungstherapie (manuelle Lymphdrainage + Kompression + Hautpflege + Bewegung). Diuretika beim Lymphödem nicht wirksam.',
+      'Kompression ist kontraindiziert bei fortgeschrittener pAVK (Knöchel-Arm-Index < 0,5 bzw. kritische Ischämie), dekompensierter Herzinsuffizienz und septischer Phlebitis.'
+    ]},
+    { h: 'Prüfungsfalle', points: [
+      'Einseitiges Beinödem = TVT, bis das Gegenteil bewiesen ist.',
+      'Lidödeme am Morgen + schäumender Urin → an nephrotisches Syndrom denken.',
+      'Diuretika nicht bei Lip- oder Lymphödem; Diuretikaabusus kann ein „idiopathisches“ Ödem unterhalten.',
+      'Akutes Lungenödem ist ein Notfall (Oberkörperhoch, Sauerstoff, Furosemid i. v., Nitrate, ggf. CPAP).'
+    ]}
+  ],
+  flashcards: [
+    { q: 'Ab welcher Flüssigkeitsmenge sind periphere Ödeme sichtbar?', a: 'Ab ca. 2–3 l.' },
+    { q: 'Die vier Starling-Mechanismen der Ödementstehung?', a: 'Hydrostatischer Druck ↑, onkotischer Druck ↓, Kapillarpermeabilität ↑, Lymphabfluss ↓.' },
+    { q: 'Stemmer-Zeichen positiv – Bedeutung?', a: 'Lymphödem (Hautfalte über der 2. Zehe nicht abhebbar).' },
+    { q: 'Welche Ödeme sind nicht eindrückbar?', a: 'Lymphödem (spät), Myxödem, Lipödem.' },
+    { q: 'Kriterien des nephrotischen Syndroms?', a: 'Proteinurie > 3,5 g/Tag, Hypalbuminämie, Ödeme, Hyperlipidämie.' },
+    { q: 'Welches Antihypertensivum verursacht typischerweise Knöchelödeme?', a: 'Dihydropyridin-Kalziumantagonisten wie Amlodipin.' },
+    { q: 'Wie unterscheidet sich das Lipödem vom Lymphödem?', a: 'Lipödem: symmetrisch, Frauen, druckschmerzhaft, Füße ausgespart, Stemmer negativ; Lymphödem: oft einseitig, Füße/Zehen betroffen, Stemmer positiv.' },
+    { q: 'Prätibiales Myxödem – bei welcher Erkrankung?', a: 'Morbus Basedow.' },
+    { q: 'Therapie des Lymphödems?', a: 'Komplexe physikalische Entstauungstherapie (Lymphdrainage, Kompression, Hautpflege, Bewegung).' }
+  ],
+  pruefung: [
+    { q: 'Ein 70-jähriger Patient hat beidseitige Beinödeme. Wie gehen Sie diagnostisch vor?', a: 'Zuerst frage ich nach Dyspnoe, Orthopnoe, Gewichtszunahme, Alkoholkonsum, Nierenerkrankungen und vor allem nach Medikamenten wie Kalziumantagonisten, NSAR oder Glukokortikoiden. Bei der Untersuchung achte ich darauf, ob die Ödeme eindrückbar sind, und suche nach gestauten Halsvenen, Rasselgeräuschen, Leberhautzeichen, Aszites und Hautveränderungen einer chronisch-venösen Insuffizienz. Im Labor bestimme ich Blutbild, Kreatinin, Elektrolyte, Albumin, Leberwerte, TSH und NT-proBNP und untersuche den Urin auf Eiweiß. Bildgebend folgen je nach Verdacht Echokardiographie, Abdomensonographie und Röntgen-Thorax.' },
+    { q: 'Eine Patientin hat seit zwei Tagen ein geschwollenes linkes Bein. Was ist Ihre Verdachtsdiagnose und was tun Sie?', a: 'Ein akutes einseitiges Beinödem spricht bis zum Beweis des Gegenteils für eine tiefe Beinvenenthrombose. Ich schätze die klinische Wahrscheinlichkeit mit dem Wells-Score ein. Bei niedriger Wahrscheinlichkeit bestimme ich die D-Dimere und kann bei negativem Ergebnis eine Thrombose weitgehend ausschließen; bei hoher Wahrscheinlichkeit oder positiven D-Dimeren folgt die Kompressionssonographie. Differenzialdiagnostisch denke ich an Erysipel, rupturierte Baker-Zyste, Muskelfaserriss und Lymphödem.' },
+    { q: 'Welche Ursachen generalisierter Ödeme kennen Sie und wie unterscheiden Sie sie?', a: 'Die wichtigsten Ursachen sind Herzinsuffizienz, Niereninsuffizienz bzw. nephrotisches Syndrom, Leberzirrhose, Eiweißmangel durch Malnutrition oder enteralen Verlust und die Hypothyreose. Bei der Herzinsuffizienz finde ich Dyspnoe, Halsvenenstauung und ein erhöhtes NT-proBNP. Beim nephrotischen Syndrom stehen Lidödeme, massive Proteinurie und Hypalbuminämie im Vordergrund. Bei der Zirrhose sehe ich Leberhautzeichen, Aszites und eine eingeschränkte Syntheseleistung. Medikamente, vor allem Kalziumantagonisten, muss ich immer abfragen.' }
+  ],
+  mcqs: [
+    { q: 'Welcher Befund spricht am ehesten für ein Lymphödem?', options: ['Beidseitige Schwellung mit Aussparung der Füße', 'Positives Stemmer-Zeichen', 'Gut eindrückbares Ödem, das über Nacht verschwindet', 'Prätibiale, rötlich-livide Plaques bei Struma'], answer: 1, explain: 'B richtig: positives Stemmer-Zeichen ist typisch für das Lymphödem. A passt zum Lipödem, C zu einem orthostatischen/venösen Ödem, D zum prätibialen Myxödem bei Morbus Basedow.' }
+  ]
+});
