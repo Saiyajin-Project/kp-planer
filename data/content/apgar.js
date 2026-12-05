@@ -1,0 +1,73 @@
+STUDY_CONTENT.add({
+  units: ['apgar'],
+  title: 'Neugeborenenversorgung und Apgar-Score',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'ERC-Leitlinien Versorgung und Reanimation des Neugeborenen (Newborn Life Support, ERC/GRC 2021)',
+    'ERC-Leitlinien Reanimation – Aktualisierung (ERC/GRC 2025)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 331'],
+  summary: [
+    { h: 'Apgar-Score', points: [
+      'Beurteilt die postnatale Anpassung des Neugeborenen nach 1, 5 und 10 Minuten; 5 Kriterien mit je 0–2 Punkten (max. 10)',
+      'A – Aussehen/Hautfarbe: 0 blau oder blass; 1 Stamm rosig, Extremitäten blau (Akrozyanose); 2 ganz rosig',
+      'P – Puls: 0 kein; 1 < 100/min; 2 ≥ 100/min',
+      'G – Grimassieren/Reflexe (beim Absaugen): 0 keine; 1 Grimassieren; 2 Schreien, Niesen, Husten',
+      'A – Aktivität/Muskeltonus: 0 schlaff; 1 leichte Beugung; 2 aktive Bewegung',
+      'R – Respiration: 0 keine; 1 langsam, unregelmäßig, Schnappatmung; 2 regelmäßig, kräftiges Schreien'
+    ] },
+    { h: 'Bewertung', points: [
+      '8/9–10 Punkte: lebensfrisch, ungestörte Anpassung',
+      'Mittlere Werte (ca. 4/5–7): Anpassungsstörung, Unterstützung (Stimulation, Atemhilfe) nötig',
+      '≤ 3 Punkte: schwere Depression, Reanimationsbereitschaft; die genauen Grenzwerte unterscheiden sich je nach Lehrbuch leicht',
+      'Der 5- und 10-Minuten-Wert ist prognostisch aussagekräftiger als der 1-Minuten-Wert',
+      'Der Apgar-Score entscheidet nicht über den Beginn der Reanimation – dafür zählen Atmung, Herzfrequenz und Tonus in den ersten 30–60 Sekunden'
+    ] },
+    { h: 'Ergänzende Befunde', points: [
+      'Nabelschnurarterien-pH (Säure-Basen-Status unter der Geburt): normal > 7,20; < 7,10 Azidose; < 7,00 schwere Azidose mit Risiko einer hypoxisch-ischämischen Enzephalopathie',
+      'Base Excess und Laktat aus der Nabelarterie ergänzen die Einschätzung',
+      'Normalwerte Neugeborenes: Herzfrequenz ca. 110–160/min, Atemfrequenz ca. 40–60/min, präduktale SpO₂ steigt in den ersten 10 Minuten langsam an (ca. 60–65 % nach 2 min, 85 % nach 5 min, 90 % nach 10 min)'
+    ] },
+    { h: 'Erstversorgung nach ERC (Newborn Life Support)', points: [
+      'Abnabeln bei vitalem Neugeborenem verzögert (mind. 60 s); Wärmeerhalt (abtrocknen, warme Tücher, Mütze; Frühgeborene < 32 SSW in Plastikfolie), Ziel 36,5–37,5 °C',
+      'Beurteilung von Tonus, Atmung und Herzfrequenz (Stethoskop; EKG am genauesten); Stimulation durch Abtrocknen',
+      'Keine suffiziente Atmung: Atemweg öffnen (Kopf in Neutralposition), 5 Blähbeatmungen (je 2–3 s, ca. 30 cmH₂O beim Reifgeborenen), dann Beatmung mit ca. 30/min; Reifgeborene mit Raumluft (21 % O₂) beginnen',
+      'Herzfrequenz < 60/min trotz 30 s effektiver Beatmung → Thoraxkompressionen 3:1 (Daumentechnik, unteres Sternumdrittel) mit 100 % O₂',
+      'Persistierend < 60/min: Nabelvenenkatheter oder intraossärer Zugang, Adrenalin 10–30 µg/kgKG i. v.; Volumen bei Blutverlust 10 ml/kgKG; Glukose bei Hypoglykämie',
+      'Routinemäßiges Absaugen wird nicht empfohlen (auch nicht bei Mekonium, solange das Kind vital ist)'
+    ] },
+    { h: 'Routine nach der Geburt', points: [
+      'U1 unmittelbar nach der Geburt (Apgar, Reifezeichen, Fehlbildungen), U2 am 3.–10. Lebenstag',
+      'Vitamin-K-Prophylaxe 2 mg oral bei U1, U2 und U3 (gegen Vitamin-K-Mangelblutung)',
+      'Neugeborenen-Screening (Stoffwechsel, Mukoviszidose u. a.) idealerweise in der 36.–72. Lebensstunde, Hörscreening, Pulsoxymetrie-Screening auf kritische Herzfehler',
+      'Hypoxisch-ischämische Enzephalopathie ab ca. 36 SSW: therapeutische Hypothermie (33,5 °C für 72 h) innerhalb von 6 h nach Geburt in einem Perinatalzentrum'
+    ] },
+    { h: 'Prüfungsfallen', points: [
+      'Häufigste Ursache einer Bradykardie beim Neugeborenen ist Hypoxie – deshalb hat die Beatmung Vorrang vor Kompressionen und Medikamenten',
+      'Akrozyanose in den ersten Minuten ist normal (1 Punkt Hautfarbe)',
+      'Ein niedriger 1-Minuten-Apgar allein ist kein Beweis für eine Asphyxie – Nabelarterien-pH und Verlauf beachten',
+      'Merkhilfe: Aussehen – Puls – Grimassieren – Aktivität – Respiration'
+    ] }
+  ],
+  updates: [
+    { text: 'Routinemäßiges Absaugen von Mund/Nase bzw. tracheales Absaugen bei Mekonium wird bei vitalen Neugeborenen nicht mehr empfohlen.', ref: 'ERC Newborn Life Support 2021' },
+    { text: 'Reifgeborene werden initial mit Raumluft (21 % O₂) beatmet; O₂ nach präduktaler SpO₂ titrieren.', ref: 'ERC Newborn Life Support 2021' }
+  ],
+  flashcards: [
+    { q: 'Zu welchen Zeitpunkten wird der Apgar-Score erhoben?', a: '1, 5 und 10 Minuten nach der Geburt.' },
+    { q: 'Welche fünf Kriterien hat der Apgar-Score?', a: 'Aussehen (Hautfarbe), Puls, Grimassieren (Reflexe), Aktivität (Tonus), Respiration.' },
+    { q: 'Wie viele Punkte gibt eine Herzfrequenz von 90/min?', a: '1 Punkt (< 100/min).' },
+    { q: 'Ab welchem Wert spricht man von einem lebensfrischen Neugeborenen?', a: 'Ab ca. 8–9 Punkten (Maximum 10).' },
+    { q: 'Normaler Nabelarterien-pH?', a: '> 7,20.' },
+    { q: 'Wie viele initiale Blähbeatmungen beim Neugeborenen?', a: '5 Beatmungen à 2–3 s.' },
+    { q: 'Wann Thoraxkompressionen beim Neugeborenen?', a: 'Herzfrequenz < 60/min trotz 30 s effektiver Beatmung; Verhältnis 3:1.' },
+    { q: 'Adrenalindosis beim Neugeborenen?', a: '10–30 µg/kgKG i. v. (Nabelvene) oder intraossär.' },
+    { q: 'Vitamin-K-Prophylaxe beim Neugeborenen?', a: '2 mg oral bei U1, U2 und U3.' }
+  ],
+  pruefung: [
+    { q: 'Was ist der Apgar-Score und wie wird er erhoben?', a: 'Der Apgar-Score beurteilt die Anpassung des Neugeborenen an das extrauterine Leben 1, 5 und 10 Minuten nach der Geburt. Bewertet werden Hautfarbe, Herzfrequenz, Reflexe beim Absaugen bzw. Stimulieren, Muskeltonus und Atmung mit jeweils 0 bis 2 Punkten. Ein Wert ab etwa 8 bis 10 spricht für ein lebensfrisches Kind, niedrige Werte zeigen eine gestörte Anpassung. Der 5- und 10-Minuten-Wert sind prognostisch wichtiger; zusammen mit dem Nabelarterien-pH dokumentiert er den Geburtszustand.' },
+    { q: 'Ein Neugeborenes atmet nach der Geburt nicht. Wie gehen Sie vor?', a: 'Ich trockne das Kind ab, halte es warm und stimuliere es, und beurteile Tonus, Atmung und Herzfrequenz. Atmet es nicht ausreichend, öffne ich den Atemweg in Neutralposition und gebe fünf Blähbeatmungen über je 2–3 Sekunden mit Raumluft. Danach beatme ich mit etwa 30 Atemzügen pro Minute und kontrolliere den Anstieg der Herzfrequenz. Bleibt sie trotz 30 Sekunden effektiver Beatmung unter 60 pro Minute, beginne ich Thoraxkompressionen im Verhältnis 3:1 mit 100 % Sauerstoff und rufe den Neonatologen; bei persistierender Bradykardie gebe ich Adrenalin über die Nabelvene.' },
+    { q: 'Welche Untersuchungen erhält ein gesundes Neugeborenes in den ersten Tagen?', a: 'Direkt nach der Geburt erfolgt die U1 mit Apgar-Score, Reifezeichen und Suche nach Fehlbildungen; das Kind erhält die erste Vitamin-K-Gabe. Zwischen dem 3. und 10. Lebenstag folgt die U2 mit ausführlicher Untersuchung. Dazu kommen das erweiterte Neugeborenen-Screening aus Fersenblut, das Hörscreening und das Pulsoxymetrie-Screening auf kritische Herzfehler. Die Eltern werden zu Vitamin-D- und Fluoridprophylaxe und zur U3 beraten.' }
+  ]
+});

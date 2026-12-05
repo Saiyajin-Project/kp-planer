@@ -1,0 +1,84 @@
+STUDY_CONTENT.add({
+  units: ['reanimation'],
+  title: 'Reanimation (ERC)',
+  verified: '2026-12-05',
+  tiefe: 'kompakt',
+  guidelines: [
+    'ERC-Leitlinien Reanimation: Basismaßnahmen, Erweiterte Maßnahmen, Postreanimationsbehandlung (ERC/GRC 2021)',
+    'ERC-Leitlinien Reanimation – Aktualisierung (ERC/GRC 2025)',
+    'ERC/ESICM-Leitlinien Postreanimationsbehandlung (2021)'
+  ],
+  sources: ['Amboss-Zusammenfassung S. 287–292', 'Lernkarten S. 199–200', '444 S. 95–98'],
+  summary: [
+    { h: 'Überlebenskette & Basismaßnahmen (BLS)', points: [
+      'Überlebenskette: frühes Erkennen und Notruf → frühe Herzdruckmassage → frühe Defibrillation → Postreanimationsbehandlung',
+      'Prüfen – Rufen – Drücken: Ansprechen und an den Schultern rütteln, Atemweg öffnen (Kopf überstrecken, Kinn anheben), Atmung max. 10 s prüfen (sehen, hören, fühlen); Schnappatmung = keine normale Atmung',
+      'Notruf 112 bzw. Rea-Team, AED holen lassen; sofort 30 Thoraxkompressionen : 2 Beatmungen',
+      'Kompression: Mitte des Brustkorbs (untere Sternumhälfte), 5–6 cm tief, 100–120/min, vollständige Entlastung, Helferwechsel alle 2 min; Beatmung je ca. 1 s bis sichtbare Thoraxhebung',
+      'Will/kann ein Laie nicht beatmen: durchgehende Herzdruckmassage (Compression-only-CPR); AED anbringen, sobald verfügbar, und den Anweisungen folgen'
+    ] },
+    { h: 'Erweiterte Maßnahmen (ALS)', points: [
+      'CPR 30:2 weiter, Defi-Elektroden anlegen (sternal–apikal oder anterior–posterior, ≥ 8 cm Abstand zu Schrittmacheraggregat), Rhythmusanalyse alle 2 min mit möglichst kurzer Pause (< 5 s vor Schock)',
+      'Defibrillierbar (Kammerflimmern, pulslose VT): 1 Schock (biphasisch ≥ 150 J, eskalierend möglich; monophasisch 360 J), sofort 2 min CPR ohne Pulskontrolle',
+      'Nicht defibrillierbar (Asystolie, PEA): CPR und Adrenalin 1 mg i. v./i. o. so früh wie möglich',
+      'Zugang: i. v.; gelingt das nicht rasch → intraossär',
+      'Atemweg: Beutel-Maske mit 100 % O₂, dann supraglottischer Atemweg oder Intubation nur durch Geübte (Unterbrechung < 5 s); Lagekontrolle mit Kapnographie; danach kontinuierliche Kompressionen und Beatmung ca. 10/min',
+      'Kapnographie: Tubuslage, Qualität der CPR, plötzlicher etCO₂-Anstieg als früher ROSC-Hinweis'
+    ] },
+    { h: 'Medikamente', points: [
+      'Adrenalin 1 mg i. v./i. o.: bei VF/pVT nach dem 3. Schock, dann alle 3–5 min (praktisch jeder 2. Zyklus); bei Asystolie/PEA sofort, dann alle 3–5 min',
+      'Amiodaron 300 mg i. v. nach dem 3. Schock, 150 mg nach dem 5. Schock; Alternative Lidocain 1 mg/kgKG (Zusatz 0,5 mg/kgKG nach dem 5. Schock)',
+      'Natriumbicarbonat nicht routinemäßig – nur bei Hyperkaliämie oder Intoxikation mit trizyklischen Antidepressiva',
+      'Thrombolyse bei vermuteter/gesicherter Lungenembolie erwägen; dann CPR 60–90 min fortsetzen'
+    ] },
+    { h: 'Reversible Ursachen (4 H – HITS)', points: [
+      '4 H: Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie und andere metabolische Störungen, Hypo-/Hyperthermie',
+      'HITS: Herzbeuteltamponade, Intoxikation, Thrombose (Koronarien oder Lungenarterien), Spannungspneumothorax',
+      'Point-of-Care-Sonographie (nur von Erfahrenen, ohne längere Pausen) hilft bei Tamponade, Pneumothorax, Rechtsherzbelastung',
+      'Mechanische Reanimationshilfen und eCPR (extrakorporale Reanimation) in ausgewählten Fällen (z. B. Transport ins Herzkatheterlabor, Hypothermie, refraktäres Kammerflimmern)'
+    ] },
+    { h: 'Postreanimationsbehandlung', points: [
+      'ROSC-Zeichen: tastbarer Puls, Blutdruck, etCO₂-Anstieg, Spontanatmung/Abwehrbewegungen',
+      'ABCDE: SpO₂ 94–98 % (Hyperoxie vermeiden), Normokapnie (PaCO₂ 35–45 mmHg), MAP > 65 mmHg, Diurese > 0,5 ml/kgKG/h, Laktat fallend; Normoglykämie, Normokaliämie',
+      '12-Kanal-EKG und Echokardiographie; bei ST-Hebung sofortige Koronarangiographie, bei hohem Verdacht auf kardiale Ursache ohne ST-Hebung individuell; CT Kopf/Thorax bei unklarer Ursache',
+      'Temperaturkontrolle: Fieber (> 37,7 °C) mind. 72 h aktiv vermeiden; keine routinemäßige Kühlung auf 32–34 °C mehr',
+      'Prognoseeinschätzung multimodal (Klinik, EEG, NSE, CT/MRT, SSEP) frühestens 72 h nach ROSC'
+    ] },
+    { h: 'Kinder, Neugeborene & Prüfungsfallen', points: [
+      'Kinder: Ursache meist hypoxisch → 5 initiale Beatmungen, dann 15:2 (professionelle Helfer); Laien dürfen 30:2 durchführen; Defibrillation mit 4 J/kgKG, Adrenalin 10 µg/kgKG',
+      'Neugeborene: Beatmung steht im Vordergrund, Kompression:Beatmung 3:1',
+      'Falle: präkordialer Faustschlag wird nicht mehr empfohlen',
+      'Falle: nach Schockabgabe nicht den Puls tasten, sondern sofort 2 min weiter drücken',
+      'Komplikationen: Rippen-/Sternumfrakturen, Pneumothorax, Leber-/Milzverletzung, Aspiration; frühe Myoklonien (Status myoclonicus) als Hinweis auf schwere hypoxische Hirnschädigung'
+    ] }
+  ],
+  updates: [
+    { text: 'Notiz aus 444: „milde Hypothermie 32–34 °C für 12–24 h nach Kammerflimmern“ – laut Leitlinie nur noch Fiebervermeidung (≤ 37,7 °C) für mindestens 72 h, keine routinemäßige Kühlung.', ref: 'ERC/ESICM Postreanimationsbehandlung 2021' },
+    { text: 'Notiz aus 444: präkordialer Faustschlag „kann durchgeführt werden“ – laut Leitlinie nicht mehr empfohlen.', ref: 'ERC 2021' },
+    { text: 'Lernkarten nennen „Frequenz 100/min, Tiefe 5 cm“ – aktuell 100–120/min und 5–6 cm.', ref: 'ERC 2021' },
+    { text: 'Amiodaron: zusätzlich 150 mg nach dem 5. Schock; Lidocain als Alternative.', ref: 'ERC 2021' }
+  ],
+  flashcards: [
+    { q: 'Verhältnis Kompression zu Beatmung beim Erwachsenen?', a: '30:2.' },
+    { q: 'Kompressionstiefe und -frequenz beim Erwachsenen?', a: '5–6 cm, 100–120/min.' },
+    { q: 'Wann gibt man Adrenalin bei Kammerflimmern?', a: '1 mg nach dem 3. Schock, dann alle 3–5 min.' },
+    { q: 'Wann gibt man Adrenalin bei Asystolie/PEA?', a: 'So früh wie möglich (sobald Zugang liegt), dann alle 3–5 min.' },
+    { q: 'Amiodaron-Dosis in der Reanimation?', a: '300 mg nach dem 3. Schock, 150 mg nach dem 5. Schock.' },
+    { q: 'Welche Rhythmen sind defibrillierbar?', a: 'Kammerflimmern und pulslose ventrikuläre Tachykardie.' },
+    { q: 'Sicherstes Zeichen der korrekten Tubuslage?', a: 'Kapnographie mit Kurve über mehrere Atemzüge.' },
+    { q: 'Nenne die HITS.', a: 'Herzbeuteltamponade, Intoxikation, Thrombose (koronar/pulmonal), Spannungspneumothorax.' },
+    { q: 'SpO₂-Ziel nach ROSC?', a: '94–98 %.' },
+    { q: 'Wann frühestens Prognoseeinschätzung nach Reanimation?', a: '72 h nach ROSC, multimodal.' },
+    { q: 'Verhältnis Kompression:Beatmung beim Neugeborenen?', a: '3:1.' }
+  ],
+  pruefung: [
+    { q: 'Ein Patient auf Station ist plötzlich bewusstlos. Wie gehen Sie vor?', a: 'Ich spreche ihn laut an und rüttle an den Schultern, öffne den Atemweg und prüfe höchstens 10 Sekunden die Atmung. Wenn er nicht normal atmet, lasse ich das Reanimationsteam alarmieren und den Defibrillator bringen und beginne sofort mit 30 Kompressionen zu 2 Beatmungen. Sobald der Defibrillator da ist, klebe ich die Elektroden und analysiere den Rhythmus. Bei Kammerflimmern gebe ich einen Schock und setze die CPR sofort für 2 Minuten fort; bei Asystolie oder PEA gebe ich so früh wie möglich 1 mg Adrenalin. Parallel lege ich einen Zugang, sichere den Atemweg und suche die reversiblen Ursachen nach 4 H und HITS.' },
+    { q: 'Welche Medikamente geben Sie bei Kammerflimmern und wann?', a: 'Nach dem dritten erfolglosen Schock gebe ich 1 mg Adrenalin und 300 mg Amiodaron intravenös oder intraossär. Adrenalin wiederhole ich alle 3–5 Minuten, also etwa jeden zweiten Zyklus. Nach dem fünften Schock folgen noch einmal 150 mg Amiodaron; alternativ ist Lidocain möglich. Wichtig ist, dass die Medikamente die Kompressionen nicht unterbrechen.' },
+    { q: 'Der Patient hat wieder einen Spontankreislauf. Wie geht es weiter?', a: 'Ich behandle nach ABCDE weiter: gesicherter Atemweg, kontrollierte Beatmung mit Ziel-SpO₂ 94–98 % und Normokapnie, MAP über 65 mmHg mit Volumen und Noradrenalin. Ich schreibe ein 12-Kanal-EKG und mache eine Echokardiographie; bei ST-Hebung geht der Patient sofort ins Herzkatheterlabor. Auf der Intensivstation vermeide ich Fieber für mindestens 72 Stunden, kontrolliere Blutzucker und Elektrolyte und schätze die neurologische Prognose erst nach 72 Stunden multimodal ein.' },
+    { q: 'Wann beenden Sie eine Reanimation?', a: 'Die Entscheidung ist individuell und wird im Team getroffen. Gründe sind eine anhaltende Asystolie über längere Zeit trotz aller erweiterten Maßnahmen ohne behandelbare Ursache, ein bekannter Patientenwille gegen Reanimation oder sichere Todeszeichen. Vorher müssen reversible Ursachen bedacht sein; bei Hypothermie oder Intoxikation wird deutlich länger reanimiert, ggf. mit extrakorporalen Verfahren. Ein niedriges etCO₂ allein ist kein Abbruchkriterium.' }
+  ],
+  mcqs: [
+    { q: 'Nach dem ersten Schock bei Kammerflimmern – was ist der nächste Schritt?', options: ['Pulskontrolle', 'Sofort 2 min CPR', '1 mg Adrenalin', 'Zweiter Schock'], answer: 1, explain: 'B richtig: CPR sofort fortsetzen, erst nach 2 min Rhythmuskontrolle. A falsch: kostet Zeit, Pulskontrolle nur bei organisiertem Rhythmus. C falsch: Adrenalin erst nach dem 3. Schock. D falsch: kein Stacked Shock außer im Herzkatheterlabor bzw. bei beobachtetem Kammerflimmern am Monitor.' },
+    { q: 'Welche Aussage zur Postreanimationsphase stimmt?', options: ['Routinemäßige Kühlung auf 32 °C für 24 h', 'Ziel-SpO₂ 100 %', 'Fieber mind. 72 h vermeiden', 'Prognose nach 24 h festlegen'], answer: 2, explain: 'C richtig: aktive Fiebervermeidung (> 37,7 °C) für mind. 72 h. A falsch: keine routinemäßige Hypothermie mehr. B falsch: Hyperoxie vermeiden, Ziel 94–98 %. D falsch: Prognose frühestens nach 72 h.' }
+  ]
+});
