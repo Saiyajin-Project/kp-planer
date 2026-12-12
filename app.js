@@ -78,7 +78,7 @@ const DEFAULTS = {
     weekday: [120, 120, 120, 120, 120, 180, 180],
     unitMin: { theory: 50 },
     reviewMin: 12, mcqPerDay: 15, newCardsPerDay: 30, newPruefPerDay: 10, simMin: 15, order: 'alternate',
-    disabledSubjects: [], theme: 'auto', zoom: 1, readFont: 'serif', readWidth: 44
+    disabledSubjects: [], anki: true, theme: 'auto', zoom: 1, readFont: 'serif', readWidth: 44, readMode: 'bite'
   },
   units: {}, cards: {}, mcq: {}, days: {}, notes: {}, skip: {}, read: {}, reports: {}, faelle: {}
 };
@@ -372,8 +372,16 @@ const itemUnits = ids => ids.flatMap(iid => ITEM[iid] ? ITEM[iid].units : []);
 const itemPacks = it => uniqCanon(it.units).map(k => CONTENT[k]);
 // Karten-IDs: Karteikarte  <thema>:f<i>   Prüferfrage  <thema>:p<i>   Übungsfall  <thema>:fall
 function cardIds(uid) { const k = canon(uid), c = CONTENT[k]; return c && c.flashcards ? c.flashcards.map((_, i) => k + ':f' + i) : []; }
+// Anki-Karten (privat, aus Ankizin/Ankiphil, nur KP-Themen; nie in der Freunde-Version):  <thema>:a<notiz>_<lücke>
+const ANKI = {};
+function ankiIds(uid) { const k = canon(uid), a = ANKI[k]; return a && !PUBLIC && S.settings.anki !== false ? a.map(c => k + ':a' + c.id) : []; }
 function pruefIds(uid) { const k = canon(uid), c = CONTENT[k]; return c && c.pruefung ? c.pruefung.map((_, i) => k + ':p' + i) : []; }
 function cardData(cid) {
+  const am = /^(.*):a(\d+_\d+)$/.exec(cid);
+  if (am) {
+    const x = (ANKI[am[1]] || []).find(c => c.id === am[2]);
+    return x ? { uid: am[1], q: x.q, a: x.a, ref: 'Anki · ' + (x.src === 'Ankiphil' ? 'AMBOSS feat. Ankiphil' : 'Ankizin'), anki: true, y: x.y } : null;
+  }
   const m = /^(.*):(f|p)(\d+)$/.exec(cid); if (!m) return null;
   const c = CONTENT[m[1]]; if (!c) return null;
   const x = (m[2] === 'f' ? c.flashcards : c.pruefung || [])[+m[3]];
@@ -396,12 +404,14 @@ function gradeCard(cid, q) {
 function studiedIds() { return Object.keys(S.units).filter(id => S.units[id].st === 'done' && ITEM[id]); }
 // fällige Karten (kind 'karten') oder Prüferfragen (kind 'pruefung') der gelernten Themen
 function dueOf(kind, limitNew) {
-  const t = today(), due = [], fresh = [], ids = kind === 'pruefung' ? pruefIds : cardIds, tag = kind === 'pruefung' ? ':p' : ':f';
-  for (const uid of uniqCanon(itemUnits(studiedIds()))) for (const cid of ids(uid)) {
-    const c = S.cards[cid];
-    if (!c) fresh.push(cid); else if (!c.due || c.due <= t) due.push(cid);
+  const t = today(), due = [], fresh = [], freshAnki = [], isP = kind === 'pruefung', ids = isP ? pruefIds : cardIds;
+  for (const uid of uniqCanon(itemUnits(studiedIds()))) {
+    for (const cid of ids(uid)) { const c = S.cards[cid]; if (!c) fresh.push(cid); else if (!c.due || c.due <= t) due.push(cid); }
+    if (!isP) ankiIds(uid).forEach((cid, i) => { const c = S.cards[cid]; if (!c) freshAnki.push([cid, ANKI[canon(uid)][i].y ? 0 : 1, freshAnki.length]); else if (!c.due || c.due <= t) due.push(cid); });
   }
-  const introducedToday = Object.entries(S.cards).filter(([k, c]) => c.firstSeen === t && k.includes(tag)).length;
+  // neue Karten: erst die eigenen der Themenpakete, dann Anki (prüfungsrelevante zuerst)
+  freshAnki.sort((a, b) => a[1] - b[1] || a[2] - b[2]); fresh.push(...freshAnki.map(x => x[0]));
+  const introducedToday = Object.entries(S.cards).filter(([k, c]) => c.firstSeen === t && (isP ? k.includes(':p') : /:[fa]/.test(k))).length;
   const lim = limitNew == null ? (kind === 'pruefung' ? S.settings.newPruefPerDay : S.settings.newCardsPerDay) : limitNew;
   const room = Math.max(0, lim - introducedToday);
   return { due, fresh: fresh.slice(0, room), totalFresh: fresh.length };
@@ -830,6 +840,79 @@ function itemLine(it) {
     <span class="row" style="flex-shrink:0">${tief ? `<span class="pk" title="Inhaltspaket: ${tief}">${nC} Karten · ${nP} Prüferfragen${tief === 'kompakt' ? ' · kompakt' : ''}</span>` : '<span class="pk" title="Noch kein Inhaltspaket: lerne aus den PDF-Seiten">nur PDF</span>'}${tag}</span></div>`;
 }
 
+// --- Häppchen-Modus: ein Abschnitt nach dem anderen, Merksätze zuerst, danach eine kurze Frage
+let bite = { for: null, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false };
+function splitSec(html) {
+  const d = document.createElement('div'); d.innerHTML = html;
+  const kt = [...d.querySelectorAll('.kt')].map(e => { e.remove(); return e.innerHTML.replace(/^\s*<b>\s*Merke\s*:?\s*<\/b>\s*:?\s*/i, ''); });
+  return { kt, rest: d.innerHTML };
+}
+function wordsOf(s) { return new Set(strip(s).toLowerCase().match(/[a-zäöüß0-9-]{6,}/g) || []); }
+// Jedem Abschnitt die Frage aus dem Paket zuordnen, die am meisten Begriffe mit ihm teilt (jede nur einmal)
+function quizFor(secs, packs) {
+  const pool = packs.flatMap(c => (c.mcqs || []).filter(x => typeof x.answer === 'number' && Array.isArray(x.options)).map(x => ({ t: 'mcq', x, w: wordsOf(x.q + ' ' + x.options.join(' ') + ' ' + (x.explain || '')) }))
+    .concat((c.flashcards || []).map(x => ({ t: 'fc', x, w: wordsOf(x.q + ' ' + x.a) }))));
+  const used = new Set();
+  return secs.map(s => {
+    const w = wordsOf(s.html); let best = -1, bs = 0;
+    pool.forEach((p, j) => { if (used.has(j)) return; let sc = p.t === 'mcq' ? .5 : 0; p.w.forEach(x => { if (w.has(x)) sc++; }); if (sc > bs) { bs = sc; best = j; } });
+    if (best < 0 || bs < 2) return null; used.add(best); return pool[best];
+  });
+}
+function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
+  const n = secs.length, i = Math.min(bite.i, n - 1), cleanH = h => esc(h.replace(/^\d+\.\s*/, ''));
+  const mins = secs.map(s => Math.max(1, Math.round(strip(s.html).split(/\s+/).length / 160)));
+  if (bite.fin) {
+    const nr = secs.filter((_, k) => rd[k]).length;
+    return `<div class="bite"><div class="bite-done">
+      <div class="ring"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><path d="M15 27l7 7 15-16"/></svg></div>
+      <h2>Geschafft: ${esc(it.t)}</h2>
+      <p class="muted">${nr} von ${n} Häppchen gelesen${bite.asked ? ` · ${bite.ok} von ${bite.asked} Fragen richtig` : ''} · <b class="xpn">${bite.xp} Punkte</b></p>
+      <div class="row" style="justify-content:center;margin-top:1rem">${st ? '' : '<button class="btn primary" id="study2">Heute gelernt</button>'}
+        ${nC || nA ? `<button class="btn ${st ? 'primary' : ''}" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? '<button class="btn" data-tabgo="pf">Prüferfragen</button>' : ''}
+        <button class="btn ghost" id="bAgain">Nochmal von vorn</button></div></div></div>`;
+  }
+  const s = secs[i], { kt, rest } = splitSec(s.html), q = (quizFor(secs, packs))[i], a = bite.ans[i];
+  const left = mins.slice(i).reduce((x, y) => x + y, 0);
+  let quiz = '';
+  if (q && q.t === 'mcq') {
+    quiz = `<div class="quiz"><div class="quiz-h">Kurz gecheckt</div><div class="qstem">${q.x.q}</div>
+      ${q.x.options.map((o, k) => `<button class="opt ${a != null ? (k === q.x.answer ? 'right' : k === a ? 'wrong' : '') : ''}" data-qo="${k}" ${a != null ? 'disabled' : ''}>${o}</button>`).join('')}
+      ${a != null ? `<div class="why">${a === q.x.answer ? '<b>Richtig, +10 Punkte.</b>' : '<b>Nicht ganz.</b>'} ${q.x.explain || ''}</div>` : ''}</div>`;
+  } else if (q) {
+    quiz = `<div class="quiz"><div class="quiz-h">Kurz gecheckt</div><div class="qstem">${q.x.q}</div>
+      ${a == null ? '<button class="btn small" data-qf="show">Antwort zeigen</button>'
+        : `<div class="quiz-a">${q.x.a}</div>${a === 'shown' ? '<div class="row"><button class="btn small primary" data-qf="1">Wusste ich</button><button class="btn small" data-qf="0">Noch nicht</button></div>' : `<div class="why"><b>${a === 1 ? 'Stark, +10 Punkte.' : 'Kommt in den Karteikarten wieder.'}</b></div>`}`}</div>`;
+  }
+  return `<div class="bite">
+    <div class="bite-top"><div class="dots">${secs.map((x, k) => `<button class="dot ${rd[k] ? 'ok' : ''} ${k === i ? 'cur' : ''}" data-bj="${k}" title="${cleanH(x.h)}" aria-label="Häppchen ${k + 1}: ${cleanH(x.h)}"></button>`).join('')}</div>
+      <div class="bite-meta"><span>Häppchen ${i + 1} von ${n}</span><span>noch ≈ ${left} Min.</span><span class="xpn">${bite.xp} Punkte</span></div></div>
+    <article class="rsec bite-card ${rd[i] ? 'read' : ''}" id="biteCard"><div class="rh"><div class="num">${i + 1}</div><h3>${cleanH(s.h)}</h3><span class="bmin">≈ ${mins[i]} Min.</span></div>
+      ${kt.length ? `<div class="tldr"><div class="tldr-h">Das Wichtigste in 10 Sekunden</div><ul>${kt.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}
+      <div class="bite-body">${rest}</div>${quiz}</article>
+    <div class="bite-nav"><button class="btn" id="bPrev" ${i ? '' : 'disabled'}>← Zurück</button>
+      <button class="btn primary" id="bNext">${i === n - 1 ? 'Fertig' : 'Verstanden, weiter →'}</button></div>
+    <p class="small muted" style="text-align:center">Pfeiltasten ← → blättern · <a href="#" id="bAll">Alles auf einer Seite lesen</a></p></div>`;
+}
+function bindBite(m, it, secs, packs) {
+  const n = secs.length, rd = () => (S.read[it.id] = S.read[it.id] || {});
+  const top = () => { const c = $('.bite'); if (c && c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: 'start' }); };
+  const goI = k => { bite.i = Math.max(0, Math.min(n - 1, k)); bite.fin = false; render(); top(); };
+  const next = () => { const r = rd(); if (!r[bite.i]) { r[bite.i] = 1; bite.xp += 5; save(); } if (bite.i >= n - 1) { bite.fin = true; render(); top(); } else goI(bite.i + 1); };
+  m.querySelectorAll('[data-bj]').forEach(b => b.onclick = () => goI(+b.dataset.bj));
+  if ($('#bNext')) $('#bNext').onclick = next;
+  if ($('#bPrev')) $('#bPrev').onclick = () => goI(bite.i - 1);
+  if ($('#bAgain')) $('#bAgain').onclick = () => { bite = { for: it.id, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false }; render(); top(); };
+  if ($('#bAll')) $('#bAll').onclick = e => { e.preventDefault(); S.settings.readMode = 'all'; save(); render(); };
+  const q = (quizFor(secs, packs))[bite.i];
+  m.querySelectorAll('[data-qo]').forEach(b => b.onclick = () => { const k = +b.dataset.qo; bite.ans[bite.i] = k; bite.asked++; if (k === q.x.answer) { bite.ok++; bite.xp += 10; } const y = scrollY; render(); scrollTo(0, y); });
+  m.querySelectorAll('[data-qf]').forEach(b => b.onclick = () => { const v = b.dataset.qf; if (v === 'show') bite.ans[bite.i] = 'shown'; else { bite.ans[bite.i] = +v; bite.asked++; if (v === '1') { bite.ok++; bite.xp += 10; } } const y = scrollY; render(); scrollTo(0, y); });
+  if (!bite.fin) document.onkeydown = e => {
+    if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test((e.target || {}).tagName || '')) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); next(); } else if (e.key === 'ArrowLeft' && bite.i) { e.preventDefault(); goI(bite.i - 1); }
+  };
+}
+
 // --- Einzelnes Thema
 let unitTab = 'read', unitTabFor = null, unitTabNext = null, fallStep = 0;
 function vUnit(m) {
@@ -838,6 +921,7 @@ function vUnit(m) {
   if (unitTabNext) { unitTab = unitTabNext; unitTabNext = null; }
   const st = S.units[it.id], packs = itemPacks(it);
   const nC = packs.reduce((a, c) => a + (c.flashcards || []).length, 0), nQ = packs.reduce((a, c) => a + (c.mcqs || []).length, 0);
+  const nA = uniqCanon(it.units).reduce((a, u) => a + ankiIds(u).length, 0), cLabel = `Karteikarten (${nC}${nA ? ' + ' + nA + ' Anki' : ''})`;
   const pf = packs.flatMap(c => (c.pruefung || []).map((x, i) => ({ x, cid: canon(c.units[0]) + ':p' + i })));
   const fall = (packs.find(c => c.fall) || {}).fall;
   // Abschnitte: ausführliche Zusammenfassung, sonst die Kurzfassung als Abschnitte
@@ -860,13 +944,17 @@ function vUnit(m) {
   if (!tabs.some(t => t[0] === unitTab)) unitTab = tabs[0][0];
   const actions = `<div class="row" style="margin-top:.9rem">
       ${st ? `<button class="btn" id="unstudy">Als nicht gelernt markieren</button>` : `<button class="btn primary" id="study">Heute gelernt</button>`}
-      ${nC ? `<button class="btn" id="uc">Karteikarten (${nC})</button>` : ''}${nQ ? `<button class="btn" id="uq">MCQs (${nQ})</button>` : ''}
+      ${nC || nA ? `<button class="btn" id="uc">${cLabel}</button>` : ''}${nQ ? `<button class="btn" id="uq">MCQs (${nQ})</button>` : ''}
       <button class="btn ghost small" id="skip">${S.skip[it.id] ? 'Wieder einplanen' : 'Thema überspringen'}</button>
       ${PUBLIC ? '' : '<button class="btn ghost small" id="report" title="Fehler oder veraltete Angabe in diesem Thema melden">Fehler melden</button>'}</div>`;
   let body = '';
-  if (unitTab === 'read') {
+  const biteOn = unitTab === 'read' && secs.length > 1 && S.settings.readMode !== 'all';
+  if (biteOn && bite.for !== it.id) { const f = secs.findIndex((_, i) => !rd[i]); bite = { for: it.id, i: f < 0 ? 0 : f, ans: {}, xp: 0, ok: 0, asked: 0, fin: false }; }
+  if (biteOn) {
+    body = biteHtml(it, secs, packs, rd, st, nC, nA, pf);
+  } else if (unitTab === 'read') {
     body = `<div class="reader-wrap"><div>
-      <div class="callout good"><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? `:<span class="glist">${guide.map(g => `<span>${esc(g)}</span>`).join('')}</span>` : '. '}<span class="tag new">Neu</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.</div></div>
+      <div class="callout good"><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? `:<span class="glist">${guide.map(g => `<span>${esc(g)}</span>`).join('')}</span>` : '. '}<span class="tag new">Neu</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.${secs.length > 1 ? ' <a href="#" id="bOn">Lieber in Häppchen lernen</a>' : ''}</div></div>
       <div class="reader ${S.settings.readFont === 'sans' ? 'sans' : ''}">${secs.map((s, i) => `<section class="rsec ${rd[i] ? 'read' : ''}" id="sec${i}">
         <div class="rh"><div class="num">${rd[i] ? '✓' : i + 1}</div><h3>${cleanH(s.h)}</h3></div>${s.html}
         <div class="readbtn"><button class="btn small ${rd[i] ? '' : 'primary'}" data-rd="${i}">${rd[i] ? 'Gelesen, rückgängig' : 'Abschnitt gelesen'}</button></div></section>`).join('')}</div>
@@ -879,7 +967,7 @@ function vUnit(m) {
     body = `<div style="max-width:var(--readw);margin:0 auto">
       <div class="callout key"><div>Das Wichtigste zum schnellen Wiederholen, auch am Abend vor der Prüfung.</div></div>
       ${kp.map(s => `<div class="kp"><h3>${esc(s.h)}</h3><ul class="hy">${s.points.map(p => `<li>${p}</li>`).join('')}</ul></div>`).join('')}
-      <div class="row" style="justify-content:center;margin-top:1rem">${nC ? `<button class="btn primary" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? `<button class="btn" data-tabgo="pf">Prüferfragen</button>` : ''}</div></div>`;
+      <div class="row" style="justify-content:center;margin-top:1rem">${nC || nA ? `<button class="btn primary" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? `<button class="btn" data-tabgo="pf">Prüferfragen</button>` : ''}</div></div>`;
   } else if (unitTab === 'chg') {
     body = `<div style="max-width:var(--readw);margin:0 auto">
       <div class="callout chg"><div>Wo ältere Quellen (auch die PDFs) veraltet sind und was die aktuelle Leitlinie stattdessen sagt.</div></div>
@@ -914,6 +1002,8 @@ function vUnit(m) {
   });
   m.querySelectorAll('[data-toc]').forEach(a => a.onclick = e => { e.preventDefault(); $('#sec' + a.dataset.toc).scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   if (unitTab === 'fall') bindFall(m, fall, it);
+  if (biteOn) bindBite(m, it, secs, packs);
+  if ($('#bOn')) $('#bOn').onclick = e => { e.preventDefault(); S.settings.readMode = 'bite'; bite.for = null; save(); render(); };
   if ($('#study2')) $('#study2').onclick = () => $('#study').click();
   if ($('#uc2')) $('#uc2').onclick = () => go('cards', { item: it.id });
   if ($('#pfAll')) $('#pfAll').onclick = () => go('pruefung', { item: it.id });
@@ -973,7 +1063,7 @@ function vCards(m, kind) {
   const isP = kind === 'pruefung', title = isP ? 'Prüferfragen' : 'Karteikarten', ids = isP ? pruefIds : cardIds;
   if (!cardSess[kind] || (arg && arg.item) || (arg && arg.fromToday)) {
     let list, label, item = null;
-    if (arg && arg.item) { item = arg.item; list = uniqCanon(ITEM[item].units).flatMap(ids); label = ITEM[item].t; }
+    if (arg && arg.item) { item = arg.item; list = uniqCanon(ITEM[item].units).flatMap(u => isP ? ids(u) : ids(u).concat(ankiIds(u))); label = ITEM[item].t; }
     else { const fc = dueOf(isP ? 'pruefung' : 'karten'); list = shuffle(fc.due).concat(fc.fresh); label = 'Heute fällig'; }
     cardSess[kind] = keepSession({ list, i: 0, show: false, label, item, graded: [], base: list.length, stats: { 1: 0, 2: 0, 3: 0, 4: 0 } });
     arg = null;
@@ -1002,7 +1092,7 @@ function vCards(m, kind) {
   const open = s.list.findIndex((_, i) => !s.graded[i]), last = s.i === s.list.length - 1;
   m.innerHTML = `<h1>${title}</h1><p class="sub">${esc(s.label)} · ${s.i + 1} von ${s.list.length} ${rec ? '' : '<span class="tag new">neu</span>'}${s.i >= s.base ? '<span class="tag late">Wiederholung</span>' : ''}</p>
   ${stripH}
-  <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
+  <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
   <div class="row rates">${rated ? `<span class="rated r${rated}">Bewertet mit <b>${RATE[rated]}</b></span>`
     : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">(${q})</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
   ${stepRow(s.i > 0, !last || open < 0, last && open < 0 ? 'Fertig' : 'Weiter', rated && open >= 0 ? `Weiter bei ${open + 1}` : '')}
@@ -1279,6 +1369,7 @@ function vSettings(m) {
     <label class="small">pro Wiederholung<br><input type="number" id="rm" value="${st.reviewMin}" style="width:90px"></label>
     <label class="small">MCQs pro Tag<br><input type="number" id="mq" value="${st.mcqPerDay}" style="width:90px"></label>
     <label class="small">Neue Karteikarten pro Tag<br><input type="number" id="nc" value="${st.newCardsPerDay}" style="width:90px"></label>
+    ${!PUBLIC && Object.keys(ANKI).length ? `<label class="small" title="Nur Karten zu den KP-Themen; zählen zu den neuen Karteikarten pro Tag"><input type="checkbox" id="ankiOn" ${st.anki !== false ? 'checked' : ''}> Anki-Karten mitlernen (Ankizin, Ankiphil: ${Object.values(ANKI).reduce((a, x) => a + x.length, 0)} Karten)</label>` : ''}
     <label class="small">Neue Prüferfragen pro Tag<br><input type="number" id="np" value="${st.newPruefPerDay}" style="width:90px"></label>
     <label class="small">Simulation (Min.)<br><input type="number" id="sm" value="${st.simMin}" style="width:90px"></label></div></div>
   <div class="card"><h2 style="margin-top:0">Fächer im Plan</h2>${TRACKS.map(s => `<label class="row"><input type="checkbox" data-subj="${esc(s)}" ${st.disabledSubjects.includes(s) ? '' : 'checked'}> ${esc(s)} <span class="small muted">(${ITEMS.filter(it => it.track === s).length} Themen)</span></label>`).join('')}</div>
@@ -1287,6 +1378,7 @@ function vSettings(m) {
     <div class="grid g2">
       <label>Farbschema<br><select id="thSel">${THEMES.map(t => `<option value="${t[0]}" ${st.theme === t[0] ? 'selected' : ''}>${t[2]}</option>`).join('')}</select></label>
       <label>Schriftgröße: <b id="zLbl">${Math.round(st.zoom * 100)}%</b><br><input type="range" id="zRange" min="0.8" max="1.8" step="0.05" value="${st.zoom}" style="width:100%"></label>
+      <label>Lesen<br><select id="rmSel"><option value="bite" ${st.readMode !== 'all' ? 'selected' : ''}>Häppchen: ein Abschnitt nach dem anderen, mit Kurzfrage</option><option value="all" ${st.readMode === 'all' ? 'selected' : ''}>Alles auf einer Seite</option></select></label>
       <label>Schrift beim Lesen<br><select id="rfSel"><option value="serif" ${st.readFont === 'serif' ? 'selected' : ''}>Buchschrift (Serifen), angenehm bei langen Texten</option><option value="sans" ${st.readFont === 'sans' ? 'selected' : ''}>Schlicht (serifenlos)</option></select></label>
       <label>Zeilenbreite: <b id="rwLbl">${st.readWidth}</b><br><input type="range" id="rwRange" min="34" max="60" step="2" value="${st.readWidth}" style="width:100%"></label>
     </div>
@@ -1300,6 +1392,7 @@ function vSettings(m) {
   $('#thSel').onchange = e => { st.theme = e.target.value; save(); applyLook(); renderToolbar(); };
   $('#zRange').oninput = e => { setZoom(+e.target.value); $('#zLbl').textContent = Math.round(st.zoom * 100) + '%'; };
   $('#rfSel').onchange = e => { st.readFont = e.target.value; save(); };
+  $('#rmSel').onchange = e => { st.readMode = e.target.value; save(); };
   $('#rwRange').oninput = e => { st.readWidth = +e.target.value; $('#rwLbl').textContent = st.readWidth; save(); applyLook(); };
   const re = () => { const d = S.days[today()]; if (d && d.plan) { const kept = d.plan.tasks.filter(x => d.done[x.k]); d.plan = null; todayPlan(); d.plan.tasks = kept.concat(d.plan.tasks.filter(x => !kept.some(k => k.k === x.k))); } save(); };
   $('#ex').onchange = e => { st.examDate = e.target.value; re(); };
@@ -1307,6 +1400,7 @@ function vSettings(m) {
   m.querySelectorAll('[data-wd]').forEach(i => i.onchange = () => { st.weekday[+i.dataset.wd] = Math.max(0, +i.value || 0); re(); });
   [['ut', v => st.unitMin.theory = v], ['rm', v => st.reviewMin = v], ['mq', v => st.mcqPerDay = v], ['nc', v => st.newCardsPerDay = v], ['np', v => st.newPruefPerDay = v], ['sm', v => st.simMin = v]]
     .forEach(([id, f]) => $('#' + id).onchange = e => { f(Math.max(1, +e.target.value || 1)); re(); });
+  if ($('#ankiOn')) $('#ankiOn').onchange = e => { st.anki = e.target.checked; re(); };
   m.querySelectorAll('[data-subj]').forEach(c => c.onchange = () => { const s = c.dataset.subj; st.disabledSubjects = st.disabledSubjects.filter(x => x !== s); if (!c.checked) st.disabledSubjects.push(s); re(); });
   m.querySelectorAll('[data-rep]').forEach(c => c.onchange = () => { S.reports[c.dataset.rep].done = c.checked; save(); render(); });
   $('#exp').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.assign({ app: 'kp-planer' }, S), null, 1)], { type: 'application/json' })); a.download = 'kp-fortschritt-' + today() + '.json'; a.click(); };
@@ -1322,11 +1416,13 @@ document.addEventListener('click', e => { if (e.target && e.target.id === 'hinwe
 
 // ---------- Start: Inhaltspakete laden, dann anzeigen ----------
 window.STUDY_CONTENT = { add(pack) { for (const id of pack.units) CONTENT[id] = pack; } };
+window.STUDY_ANKI = { add(uid, cards) { if (typeof uid === 'string' && Array.isArray(cards)) ANKI[uid] = cards; } };
 load();
 const files = (window.CONTENT_FILES || []).map(f => 'data/content/' + f);
 if (BG) files.length = 0;      // Hintergrund-Abgleich braucht keine Inhalte
-let pending = files.length;
+let pending = files.length + 1;
 const done = () => { if (--pending <= 0) start(); };
+const addScript = (src, cb) => { const s = document.createElement('script'); s.src = src; s.onload = cb; s.onerror = cb; document.head.appendChild(s); };
 async function start() {
   if (BG) { await window.studySyncAll(); return; }
   loadStoredPacks();
@@ -1342,6 +1438,8 @@ async function start() {
   // neue Inhaltspakete vom PC (nur Tablet-App): nach dem Laden neu anzeigen
   if (window.STUDY_SYNC) setTimeout(async () => { try { if (await fetchPacks()) { toast('Neue Inhalte geladen'); setTimeout(() => location.reload(), 1500); } } catch (e) {} }, 4000);
 }
-if (!pending) start();
-else files.forEach(f => { const s = document.createElement('script'); s.src = f; s.onload = done; s.onerror = done; document.head.appendChild(s); });
+files.forEach(f => addScript(f, done));
+// private Anki-Karten (gibt es nur auf PC und Tablet; die Freunde-Version lädt sie nie)
+if (BG || PUBLIC) done();
+else addScript('data/anki/manifest.js', () => { const af = (window.ANKI_FILES || []).filter(f => /^[\w-]+\.js$/.test(f)).map(f => 'data/anki/' + f); pending += af.length; af.forEach(f => addScript(f, done)); done(); });
 })();

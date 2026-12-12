@@ -164,6 +164,7 @@ details[open]>summary::before{transform:rotate(45deg)}
 .opt.right .why b{color:var(--ok)} .opt.wrong .why b{color:var(--bad)}
 .qstem{font-family:var(--read);font-size:1.125rem;line-height:1.65}
 .ref{font-size:.75rem;color:var(--muted);margin-top:.5rem}
+.cloze{color:var(--accent);font-weight:600} .flash .extra{margin-top:.75rem;font-size:.9375rem;color:var(--muted);text-align:left}
 mark{background:var(--mark);color:inherit;padding:0 .125rem;border-radius:.125rem}
 .hit{padding:.75rem .5rem;border-top:1px solid var(--line);cursor:pointer;border-radius:.375rem;transition:background-color .15s var(--ease)} .hit:first-child{border-top:0} .hit:hover{background:var(--panel2)}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.5rem}
@@ -235,6 +236,40 @@ ul.hy{margin:.5rem 0;padding-left:1.25rem} ul.hy li{margin:.25rem 0}
 .rsec .mix td:first-child{font-weight:600}
 .rsec dl.abbr{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem;margin:.5rem 0} .rsec dl.abbr dt{font-weight:600} .rsec dl.abbr dd{margin:0}
 .rsec .readbtn{margin-top:1rem;display:flex;justify-content:flex-end}
+/* Häppchen-Modus */
+.bite{max-width:var(--readw);margin:0 auto;scroll-margin-top:4.5rem}
+.bite-top{position:sticky;top:3.5rem;z-index:5;background:var(--bg);padding:.5rem 0 .75rem;margin-bottom:.25rem}
+.bite .dots{display:flex;gap:.25rem}
+.bite .dot{flex:1;height:.4375rem;min-width:.5rem;padding:0;border:0;border-radius:99px;background:var(--panel2);cursor:pointer;transition:background-color .2s var(--ease),transform .2s var(--ease)}
+.bite .dot.ok{background:var(--ok)} .bite .dot.cur{background:var(--accent);transform:scaleY(1.45)}
+.bite .dot:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bite-meta{display:flex;gap:1rem;margin-top:.5rem;font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.xpn{margin-left:auto;color:var(--gold);font-weight:600}
+.bite-done .xpn{margin:0}
+.bite-card{font-family:var(--read);font-size:1.0625rem;line-height:1.75;animation:biteIn .28s var(--ease)}
+.bite-card .bmin{margin-left:auto;font:500 .75rem var(--mono);color:var(--muted)}
+@keyframes biteIn{from{opacity:0;transform:translateY(.5rem)}to{opacity:1;transform:none}}
+.tldr{background:var(--accent-soft);border-radius:.75rem;padding:.875rem 1.125rem;margin:.75rem 0 1rem;font-family:var(--ui);font-size:.9688rem;line-height:1.55}
+.tldr-h{font-size:.75rem;font-weight:600;color:var(--accent);margin-bottom:.25rem}
+.tldr ul{margin:0!important} .tldr li{margin:.25rem 0!important}
+.tldr b{background:none!important}
+.bite-body p{margin:.75rem 0}
+.quiz{margin-top:1.5rem;padding-top:1.25rem;border-top:1px dashed var(--line2);font-family:var(--ui)}
+.quiz-h{font-size:.75rem;font-weight:600;color:var(--gold);margin-bottom:.375rem}
+.quiz .qstem{margin-bottom:.5rem;font-size:1.0625rem}
+.quiz .opt{font-size:.9688rem;padding:.625rem .875rem}
+.quiz .opt b,.quiz-a b{background:none}
+.quiz-a{background:var(--panel2);border-radius:.625rem;padding:.75rem 1rem;margin:.5rem 0 .75rem;line-height:1.6}
+.bite-nav{display:flex;justify-content:space-between;gap:.75rem;margin:1rem 0 .5rem}
+.bite-nav .btn.primary{padding-left:1.5rem;padding-right:1.5rem}
+.bite-done{background:var(--panel);border:1px solid var(--line);border-radius:.875rem;padding:2.5rem 1.5rem;text-align:center;box-shadow:var(--shadow)}
+.bite-done h2{margin:.75rem 0 .25rem}
+.bite-done .ring{width:4.5rem;height:4.5rem;margin:0 auto}
+.bite-done svg{width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.bite-done circle{stroke:var(--ok);stroke-width:3;stroke-dasharray:145;stroke-dashoffset:145;animation:draw .6s var(--ease) forwards}
+.bite-done path{stroke:var(--ok);stroke-width:4;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .35s .45s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.bite-card{animation:none}.bite-done circle,.bite-done path{animation:none;stroke-dashoffset:0}}
 .callout{border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:1rem;background:var(--panel2);color:var(--text2);line-height:1.55}
 .callout b{color:var(--text);font-weight:600}
 .callout .ic{display:none}
