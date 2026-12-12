@@ -65,8 +65,8 @@ function explainAll(q) {
 function fundLabel(f) { return (QUELLE[f.quelle] || f.quelle) + ' S. ' + f.von + (f.bis && f.bis !== f.von ? '–' + f.bis : ''); }
 function fundstellenHtml(it) {
   return it && it.files.length ? it.files.map(f => { const u = pdfUrl(f);
-    return u ? `<a class="btn small" href="${esc(u)}" target="_blank" title="PDF an dieser Stelle öffnen">📄 ${esc(fundLabel(f))}</a>`
-      : `<span class="tag" title="Fundstelle im Lernmaterial (PDF hier nicht verfügbar)">📄 ${esc(fundLabel(f))}</span>`; }).join(' ') : '';
+    return u ? `<a class="btn small" href="${esc(u)}" target="_blank" title="PDF an dieser Stelle öffnen">${icon('file', 14)}${esc(fundLabel(f))}</a>`
+      : `<span class="tag" title="Fundstelle im Lernmaterial (PDF hier nicht verfügbar)">${esc(fundLabel(f))}</span>`; }).join(' ') : '';
 }
 
 // ---------- Zustand ----------
@@ -252,7 +252,7 @@ function syncBannerHtml() {
   if (!SYNC_BASE || LOCAL_SERVER || syncStat !== 'offline') return '';
   const when = syncOkAt ? new Date(syncOkAt).toLocaleString('de-DE', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : 'noch nie';
   return syncWhy === 'refused'
-    ? `<div class="banner warn">⚠ <b>Der PC hat den Abgleich abgelehnt</b> (zuletzt abgeglichen: ${when}). Verbinde das Tablet per USB mit dem PC und führe „Tablet-App aktualisieren.cmd“ aus. Deine Arbeit hier ist gespeichert und wird zusammengeführt.</div>`
+    ? `<div class="banner warn"><b>Der PC hat den Abgleich abgelehnt</b> (zuletzt abgeglichen: ${when}). Verbinde das Tablet per USB mit dem PC und führe „Tablet-App aktualisieren.cmd“ aus. Deine Arbeit hier ist gespeichert und wird zusammengeführt.</div>`
     : `<div class="banner ${Date.now() - syncOkAt > 12 * 3600e3 ? 'warn' : 'info'}">Keine Verbindung zum PC. Zuletzt abgeglichen: <b>${when}</b>. Was danach am PC erledigt wurde, ist hier noch nicht zu sehen. Deine Arbeit ist gespeichert und wird automatisch zusammengeführt, sobald eine Verbindung besteht.</div>`;
 }
 function syncBanner() { const el = document.getElementById('syncBanner'); if (el) el.innerHTML = syncBannerHtml(); }
@@ -534,8 +534,29 @@ function forecast() {
 
 // ---------- Darstellung ----------
 const VIEWS = { today: 'Heute', plan: 'Wochenplan', library: 'Themen', cards: 'Karteikarten', pruefung: 'Prüferfragen', mcq: 'MCQs', sim: 'Simulation', vorlagen: 'Vorlagen', search: 'Suche', tips: 'Lerntipps', settings: 'Einstellungen' };
-const ICONS = { today: '☀️', plan: '🗓️', library: '📚', cards: '🃏', pruefung: '🎙️', mcq: '✅', sim: '⏱️', vorlagen: '📋', search: '🔎', tips: '💡', settings: '⚙️' };
-const THEMES = [['auto', '🌓', 'Wie das System'], ['light', '☀️', 'Hell'], ['sepia', '📜', 'Sepia'], ['dark', '🌙', 'Dunkel']];
+// Linien-Icons nach lucide (ISC-Lizenz), eine Größe, Strich 1,5, Farbe der Schrift
+const SVG = {
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+  calendar: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+  book: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+  cards: '<rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+  mic: '<path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/>',
+  check: '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>',
+  timer: '<path d="M10 2h4"/><path d="m12 14 3-3"/><circle cx="12" cy="14" r="8"/>',
+  clipboard: '<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M8 11h8"/><path d="M8 15h5"/>',
+  search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+  bulb: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+  sliders: '<path d="M21 4h-7"/><path d="M10 4H3"/><path d="M21 12h-9"/><path d="M8 12H3"/><path d="M21 20h-5"/><path d="M12 20H3"/><path d="M14 2v4"/><path d="M8 10v4"/><path d="M16 18v4"/>',
+  file: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+  contrast: '<circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/>',
+  moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+  paper: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+  maximize: '<path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/>',
+  minimize: '<path d="M8 3v3a2 2 0 0 1-2 2H3"/><path d="M21 8h-3a2 2 0 0 1-2-2V3"/><path d="M3 16h3a2 2 0 0 1 2 2v3"/><path d="M16 21v-3a2 2 0 0 1 2-2h3"/>'
+};
+const icon = (n, px) => `<svg class="i" viewBox="0 0 24 24" width="${px || 18}" height="${px || 18}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SVG[n]}</svg>`;
+const ICONS = { today: 'sun', plan: 'calendar', library: 'book', cards: 'cards', pruefung: 'mic', mcq: 'check', sim: 'timer', vorlagen: 'clipboard', search: 'search', tips: 'bulb', settings: 'sliders' };
+const THEMES = [['auto', 'contrast', 'Wie das System'], ['light', 'sun', 'Hell'], ['sepia', 'paper', 'Sepia'], ['dark', 'moon', 'Dunkel']];
 const RATE = { 1: 'Nochmal', 2: 'Schwer', 3: 'Gut', 4: 'Leicht' };
 const RATE_REV = { again: 'Nochmal', hard: 'Schwer', good: 'Gut', easy: 'Leicht' };
 let view = 'today', arg = null, focusMode = false;
@@ -590,11 +611,11 @@ function setZoom(z) { S.settings.zoom = Math.round(Math.min(1.8, Math.max(0.8, z
 function renderToolbar() {
   const st = S.settings, th = THEMES.find(t => t[0] === st.theme) || THEMES[0];
   $('#toolbar').innerHTML = `
-    ${hist.i > 0 ? `<div class="grp backgrp"><button id="goback" title="Zurück zur vorigen Seite (Alt + ←)" aria-label="Zurück"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Zurück</span></button></div>` : ''}
+    ${hist.i > 0 ? `<div class="grp backgrp"><button id="goback" title="Zurück zur vorigen Seite (Alt + ←)" aria-label="Zurück"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Zurück</span></button></div>` : ''}
     <div class="grp" title="Schriftgröße"><button id="zm" aria-label="Kleinere Schrift">A−</button><span class="zv">${Math.round(st.zoom * 100)}%</span><button id="zp" aria-label="Größere Schrift" style="font-size:1.05rem">A+</button></div>
-    <div class="grp"><button id="th" title="Farbschema: ${th[2]} (klicken zum Wechseln)">${th[1]} <span class="tl">${th[2]}</span></button></div>
-    ${SYNC_BASE ? `<div class="grp" title="Abgleich mit dem PC"><span id="syncDot" style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#bbb;margin:0 3px;vertical-align:middle"></span></div>` : ''}
-    ${view === 'unit' ? `<div class="grp"><button id="fm" title="Der Fokusmodus blendet das Menü aus">${focusMode ? '↩ <span class="tl">Fokus beenden</span>' : '🎯 <span class="tl">Fokus</span>'}</button></div>` : ''}`;
+    <div class="grp"><button id="th" title="Farbschema: ${th[2]} (klicken zum Wechseln)">${icon(th[1], 16)}<span class="tl">${th[2]}</span></button></div>
+    ${SYNC_BASE ? `<div class="grp" title="Abgleich mit dem PC"><span id="syncDot" style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#bbb;margin:0 12px"></span></div>` : ''}
+    ${view === 'unit' ? `<div class="grp"><button id="fm" title="Der Fokusmodus blendet das Menü aus">${focusMode ? icon('minimize', 16) + '<span class="tl">Fokus beenden</span>' : icon('maximize', 16) + '<span class="tl">Fokus</span>'}</button></div>` : ''}`;
   if ($('#goback')) $('#goback').onclick = () => history.back();
   $('#zm').onclick = () => setZoom(st.zoom - 0.1);
   $('#zp').onclick = () => setZoom(st.zoom + 0.1);
@@ -621,8 +642,8 @@ function renderNav() {
   for (const [k, label] of Object.entries(VIEWS)) {
     const b = document.createElement('button');
     b.className = 'nav' + (view === k || (k === 'library' && view === 'unit') ? ' active' : '');
-    b.title = label;
-    b.innerHTML = `<span class="ic">${ICONS[k]}</span><span class="lbl">${label}</span>${n[k] !== undefined && n[k] !== '' ? `<span class="pill${k === 'library' ? ' soft' : ''}">${n[k]}</span>` : ''}`;
+    b.title = label; b.setAttribute('aria-label', label);
+    b.innerHTML = `<span class="ic">${icon(ICONS[k])}</span><span class="lbl">${label}</span>${n[k] !== undefined && n[k] !== '' ? `<span class="pill${k === 'library' ? ' soft' : ''}">${n[k]}</span>` : ''}`;
     b.onclick = () => go(k);
     $('#nav').appendChild(b);
   }
@@ -654,18 +675,18 @@ function vToday(m) {
   if (fc.neededPerDay && fc.neededPerDay > avgCap() * 1.1) banners += `<div class="banner warn">Um den ersten Durchgang zwei Wochen vor der Prüfung abzuschließen, brauchst du etwa <b>${fc.neededPerDay} Min./Tag</b>. Geplant sind im Schnitt ${avgCap()} Min./Tag. Erhöhe die Lernzeit an einigen Tagen in den Einstellungen oder überspringe weniger wichtige Themen.</div>`;
   const ccp = cc ? chapterProgress(cc) : null;
   m.innerHTML = `
-  <div class="hero"><div class="eyebrow">${fmtDate(t)}</div>
-    <h1 style="margin-top:.3rem">${(h => h < 5 ? 'Nachtschicht 🌙' : h < 12 ? 'Guten Morgen ☀️' : h < 17 ? 'Guten Tag 🌤️' : 'Guten Abend 🌆')(new Date().getHours())}</h1>
-    <div class="muted">${done === p.tasks.length && p.tasks.length ? 'Alles für heute erledigt. Sehr gut! 🎉' : p.cap === 0 ? 'Lernfreier Tag. Erhol dich und mach morgen weiter.' : `Heute noch <b>${left}</b> Aufgabe(n), etwa ${leftMin} Minuten.`}</div>
-    <div class="bar" style="margin-top:.8rem"><i style="width:${p.tasks.length ? done / p.tasks.length * 100 : 0}%"></i></div></div>
+  <div class="today-head"><div class="eyebrow">Heute · ${done}/${p.tasks.length} erledigt</div>
+    <h1>${parse(t).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' })}</h1>
+    <div class="lead">${done === p.tasks.length && p.tasks.length ? 'Alles für heute erledigt' : p.cap === 0 ? 'Lernfreier Tag. Erhol dich und mach morgen weiter.' : `Noch ${left} Aufgabe(n), etwa ${leftMin} Minuten`}</div>
+    ${p.tasks.length ? `<div class="dayline" title="${done} von ${p.tasks.length} Aufgaben erledigt">${p.tasks.map(x => `<i class="${d.done[x.k] ? 'on' : ''}"></i>`).join('')}</div>` : ''}</div>
   <div id="syncBanner">${syncBannerHtml()}</div>
   ${banners}
-  ${cc ? `<div class="card"><div class="row" style="justify-content:space-between"><div><span class="small muted">Aktuelles Kapitel · <bdi>${esc(cc.track)}</bdi></span><div style="font-size:17px;font-weight:600">${esc(cc.title)}</div></div>
+  ${cc ? `<div class="card ch-card"><div class="row" style="justify-content:space-between"><div><span class="small muted">Aktuelles Kapitel · <bdi>${esc(cc.track)}</bdi></span><div class="ttl">${esc(cc.title)}</div></div>
     <a href="#" data-go="library" class="small">Alle Themen →</a></div>
-    <div class="bar" style="margin-top:8px"><i style="width:${Math.round(ccp.done / ccp.total * 100)}%"></i></div><div class="small muted" style="margin-top:4px">${ccp.done} von ${ccp.total} Themen dieses Kapitels gelernt</div></div>` : ''}
+    <div class="bar" style="margin-top:12px"><i style="width:${Math.round(ccp.done / ccp.total * 100)}%"></i></div><div class="small muted" style="margin-top:8px">${ccp.done} von ${ccp.total} Themen dieses Kapitels gelernt</div></div>` : ''}
   <div class="card">
     <div class="row" style="justify-content:space-between">
-      <div><b>Wie viel Zeit lernst du pro Tag?</b><div class="small muted">${capOnlyToday ? 'Gilt <b>nur heute</b> (einmalige Änderung).' : 'Gilt <b>ab heute für jeden Tag</b>; Plan und voraussichtliches Ende passen sich an.'} Unterschiedliche Zeiten je Wochentag: <a href="#" data-go="settings">Einstellungen</a>.</div></div>
+      <div><b>Lernzeit pro Tag</b><div class="small muted" style="margin-top:2px">${capOnlyToday ? 'Gilt <b>nur heute</b> (einmalige Änderung).' : 'Gilt <b>ab heute für jeden Tag</b>; Plan und voraussichtliches Ende passen sich an.'} Unterschiedliche Zeiten je Wochentag: <a href="#" data-go="settings">Einstellungen</a>.</div></div>
       <div class="row">
         ${[0, 60, 120, 180, 240, 360].map(v => `<button class="btn small ${p.cap === v ? 'primary' : ''}" data-cap="${v}">${v === 0 ? 'Kein Lernen' : v / 60 + ' Std.'}</button>`).join('')}
         <input type="number" id="capIn" min="0" max="900" step="15" value="${p.cap}" style="width:80px"> <span class="small muted">Min.</span>
@@ -674,16 +695,16 @@ function vToday(m) {
     </div>
   </div>
   <div class="grid g4">
-    <div class="card stat"><div class="ic">✅</div><div><div class="n">${done}/${p.tasks.length}</div><div class="l">Aufgaben heute erledigt</div></div></div>
-    <div class="card stat"><div class="ic">📚</div><div><div class="n">${studiedIds().length}</div><div class="l">von ${ITEMS.length} Themen gelernt</div></div></div>
-    <div class="card stat"><div class="ic">🎙️</div><div><div class="n">${fcn.due.length + fcn.fresh.length} / ${pfn.due.length + pfn.fresh.length}</div><div class="l">Karteikarten / Prüferfragen heute</div></div></div>
-    <div class="card stat"><div class="ic">🏁</div><div><div class="n" style="font-size:1.1rem">${fc.finish ? fmtDate(fc.finish) : '—'}</div><div class="l">erster Durchgang fertig</div></div></div>
+    <div class="card stat"><div class="l">Aufgaben heute</div><div class="n">${done}/${p.tasks.length}</div></div>
+    <div class="card stat"><div class="l">Themen gelernt</div><div class="n">${studiedIds().length}<span class="muted" style="font-size:.875rem"> von ${ITEMS.length}</span></div></div>
+    <div class="card stat"><div class="l">Karteikarten · Prüferfragen fällig</div><div class="n">${fcn.due.length + fcn.fresh.length} · ${pfn.due.length + pfn.fresh.length}</div></div>
+    <div class="card stat"><div class="l">Erster Durchgang fertig</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
   </div>
   <div class="card">
     <h2 style="margin-top:0">Aufgaben für heute</h2>
     ${p.cap === 0 ? `<p class="muted">Lernfreier Tag. Nichts ist Pflicht. Wer mag, macht 5–10 Minuten fällige Karteikarten; der Plan von morgen übernimmt alles Fällige.</p>` : ''}
     <div id="tasks">${p.tasks.map(taskRow).join('') || (p.cap ? '<p class="muted">Alle Themen sind gelernt und nichts ist fällig. Mach eine Simulation oder einen gemischten MCQ-Test.</p>' : '')}</div>
-    <div class="small muted" style="margin-top:10px">Geplant ≈ ${p.tasks.reduce((a, x) => a + x.min, 0)} von ${p.cap} Min. <a href="#" id="rebuild">Plan neu erstellen</a></div>
+    <div class="small muted" style="margin-top:12px">Geplant ≈ ${p.tasks.reduce((a, x) => a + x.min, 0)} von ${p.cap} Min. <a href="#" id="rebuild">Plan neu erstellen</a></div>
   </div>
   ${ms.missedDays ? `<p class="small muted">Verlauf: ${ms.missedTasks} Aufgabe(n) an ${ms.missedDays} früheren Tag(en) blieben offen und wurden automatisch neu eingeplant.</p>` : ''}`;
   m.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => setCap(+b.dataset.cap));
@@ -718,16 +739,16 @@ function taskRow(x) {
     act = done ? '' : `<span class="small muted">Wie gut saß es?</span> ${['again', 'hard', 'good', 'easy'].map(r => `<button class="btn small" data-rate="${r}" data-id="${x.id}">${RATE_REV[r]}</button>`).join(' ')} <button class="btn small ghost" data-open="${x.id}">Öffnen</button>`;
   } else if (x.type === 'cards') {
     title = `<b>Karteikarten</b> · ${x.n} Karte(n)`; meta = `~${x.min} Min.`;
-    act = `<button class="btn small primary" data-goto="cards">Los geht's</button>`;
+    act = `<button class="btn small primary" data-goto="cards">Starten</button>`;
   } else if (x.type === 'pruefung') {
     title = `<b>Prüferfragen</b> · ${x.n} Frage(n) laut beantworten`; meta = `~${x.min} Min. · antworte laut wie in der Prüfung, dann Musterantwort aufdecken`;
-    act = `<button class="btn small primary" data-goto="pruefung">Los geht's</button>`;
+    act = `<button class="btn small primary" data-goto="pruefung">Starten</button>`;
   } else if (x.type === 'mcq') {
     title = `<b>MCQs</b> · ${x.n} Fragen aus gelernten Themen`; meta = `~${x.min} Min. · schwache und falsch beantwortete Fragen zuerst`;
-    act = `<button class="btn small primary" data-goto="mcq">Los geht's</button>`;
+    act = `<button class="btn small primary" data-goto="mcq">Starten</button>`;
   }
   return `<div class="task ${done ? 'done' : ''}"><input type="checkbox" data-k="${esc(x.k)}" ${done ? 'checked' : ''} title="Als erledigt markieren">
-    <div class="t">${title}${x.carried ? ' <span class="tag late">übertragen</span>' : ''}<div class="small muted">${meta}</div><div class="row" style="margin-top:6px">${act}</div></div></div>`;
+    <div class="t">${title}${x.carried ? ' <span class="tag late">übertragen</span>' : ''}<div class="small muted">${meta}</div><div class="row" style="margin-top:8px">${act}</div></div></div>`;
 }
 function bindTaskRows(m, tasks) {
   m.querySelectorAll('.task input[type=checkbox]').forEach(cb => cb.onchange = () => {
@@ -761,13 +782,13 @@ function vPlan(m) {
     const chs = [...new Set(news.map(it => it.ch))].map(c => CHAPTER[c] ? CHAPTER[c].title : '');
     cells.push(`<div class="d ${i === 0 ? 'today' : ''} ${cap === 0 ? 'rest' : ''}"><b>${fmtDate(dte)}</b>
       <span class="muted">${cap ? Math.round(cap / 6) / 10 + ' Std.' : 'frei'}</span><br>
-      ${revs ? `<span class="tag rev">${revs} wiederholen</span>` : ''}${chs.map(c => `<div class="small" style="color:var(--accent)">${esc(c)}</div>`).join('')}
+      ${revs ? `<span class="tag rev">${revs} wiederholen</span>` : ''}${chs.map(c => `<div class="small" style="color:var(--accent);font-weight:500">${esc(c)}</div>`).join('')}
       ${news.map(it => `<div title="${esc(it.t)}">• ${esc(it.t.slice(0, 30))}</div>`).join('')}
-      ${S.settings.examDate === dte ? '<span class="tag bad">PRÜFUNG</span>' : ''}</div>`);
+      ${S.settings.examDate === dte ? '<span class="tag bad">Prüfung</span>' : ''}</div>`);
   }
   const hist = Object.entries(S.days).filter(([d, r]) => d < t && r.plan).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 21);
   m.innerHTML = `<h1>Wochenplan</h1><p class="sub">Die nächsten 4 Wochen nach heutigem Stand, Kapitel für Kapitel. Der Plan passt sich von selbst an, wenn du etwas erledigst, verpasst oder die Lernzeit eines Tages änderst.</p>
-  <div class="card"><div class="row"><b>Einen Tag ändern:</b><input type="date" id="dDate" value="${addDays(t, 1)}"><input type="number" id="dMin" min="0" step="15" placeholder="Minuten" style="width:110px"><button class="btn" id="dSet">Übernehmen</button><button class="btn ghost" id="dClr">Standard des Wochentags</button></div>
+  <div class="card"><div class="row"><b>Einen Tag ändern</b><input type="date" id="dDate" value="${addDays(t, 1)}"><input type="number" id="dMin" min="0" step="15" placeholder="Minuten" style="width:110px"><button class="btn" id="dSet">Übernehmen</button><button class="btn ghost" id="dClr">Standard des Wochentags</button></div>
   <div class="small muted" style="margin-top:6px">Beispiel: an einem Arbeitstag 120, an einem freien Tag 0. Die Themen verschieben sich automatisch.</div></div>
   <div class="cal">${cells.join('')}</div>
   <h2>Vergangene Tage</h2><div class="card">${hist.length ? hist.map(([d, r]) => { const n = r.plan.tasks.length, k = r.plan.tasks.filter(x => r.done[x.k]).length; return `<div class="row" style="justify-content:space-between;padding:4px 0"><span>${fmtDate(d)}</span><span class="tag ${k === n ? 'rev' : 'late'}">${k}/${n} erledigt</span></div>`; }).join('') : '<p class="muted">Noch kein Verlauf.</p>'}</div>`;
@@ -806,7 +827,7 @@ function itemLine(it) {
   const tief = packs.some(c => c.tiefe === 'voll') ? 'voll' : packs.length ? 'kompakt' : '';
   const tag = S.skip[it.id] ? '<span class="tag">übersprungen</span>' : st ? `<span class="tag rev">gelernt · nächste ${fmtDate(st.next)}</span>` : '<span class="tag">offen</span>';
   return `<div class="unit" data-unit="${it.id}"><span class="nm">${esc(it.t)}</span>
-    <span class="row" style="flex-shrink:0">${tief ? `<span class="tag new" title="Inhaltspaket: ${tief}">${nC} Karten · ${nP} Prüferfragen${tief === 'kompakt' ? ' · kompakt' : ''}</span>` : '<span class="tag" title="Noch kein Inhaltspaket: lerne aus den PDF-Seiten">nur PDF</span>'}${tag}</span></div>`;
+    <span class="row" style="flex-shrink:0">${tief ? `<span class="pk" title="Inhaltspaket: ${tief}">${nC} Karten · ${nP} Prüferfragen${tief === 'kompakt' ? ' · kompakt' : ''}</span>` : '<span class="pk" title="Noch kein Inhaltspaket: lerne aus den PDF-Seiten">nur PDF</span>'}${tag}</span></div>`;
 }
 
 // --- Einzelnes Thema
@@ -830,56 +851,56 @@ function vUnit(m) {
   const upd = packs.flatMap(c => c.updates || []);
   const keyPts = packs.flatMap(c => c.lecture ? (c.summary || []) : []);
   const verified = packs.map(c => c.verified).filter(Boolean).sort().pop();
-  const status = st ? `<span class="chip">✅ Gelernt am ${fmtDate(st.studied)}</span><span class="chip">🔁 Nächste Wiederholung ${fmtDate(st.next)}</span>`
-    : S.skip[it.id] ? '<span class="chip">⏭ Übersprungen</span>' : '<span class="chip">🆕 Noch nicht gelernt</span>';
-  const tabs = [['read', '📖 Lesen'], ['key', '⭐ Kurz & knapp'], ['chg', `✨ Neu in der Leitlinie${upd.length ? ' (' + upd.length + ')' : ''}`]].filter(() => packs.length);
-  if (pf.length) tabs.push(['pf', `🎙️ Prüferfragen (${pf.length})`]);
-  if (fall) tabs.push(['fall', '🩺 Fall üben']);
-  tabs.push(['files', '📄 Fundstellen & Notizen']);
+  const status = st ? `<span class="chip" style="background:var(--ok-soft);color:var(--ok)">Gelernt am ${fmtDate(st.studied)}</span><span class="chip">Nächste Wiederholung ${fmtDate(st.next)}</span>`
+    : S.skip[it.id] ? '<span class="chip">Übersprungen</span>' : '<span class="chip">Noch nicht gelernt</span>';
+  const tabs = [['read', 'Lesen'], ['key', 'Kurz & knapp'], ['chg', `Neu in der Leitlinie${upd.length ? ' (' + upd.length + ')' : ''}`]].filter(() => packs.length);
+  if (pf.length) tabs.push(['pf', `Prüferfragen (${pf.length})`]);
+  if (fall) tabs.push(['fall', 'Fall üben']);
+  tabs.push(['files', 'Fundstellen & Notizen']);
   if (!tabs.some(t => t[0] === unitTab)) unitTab = tabs[0][0];
   const actions = `<div class="row" style="margin-top:.9rem">
-      ${st ? `<button class="btn" id="unstudy">↩ Als nicht gelernt markieren</button>` : `<button class="btn primary" id="study">✔ Heute gelernt</button>`}
-      ${nC ? `<button class="btn" id="uc">🃏 Karteikarten (${nC})</button>` : ''}${nQ ? `<button class="btn" id="uq">✅ MCQs (${nQ})</button>` : ''}
+      ${st ? `<button class="btn" id="unstudy">Als nicht gelernt markieren</button>` : `<button class="btn primary" id="study">Heute gelernt</button>`}
+      ${nC ? `<button class="btn" id="uc">Karteikarten (${nC})</button>` : ''}${nQ ? `<button class="btn" id="uq">MCQs (${nQ})</button>` : ''}
       <button class="btn ghost small" id="skip">${S.skip[it.id] ? 'Wieder einplanen' : 'Thema überspringen'}</button>
-      ${PUBLIC ? '' : '<button class="btn ghost small" id="report" title="Fehler oder veraltete Angabe in diesem Thema melden">⚠ Fehler melden</button>'}</div>`;
+      ${PUBLIC ? '' : '<button class="btn ghost small" id="report" title="Fehler oder veraltete Angabe in diesem Thema melden">Fehler melden</button>'}</div>`;
   let body = '';
   if (unitTab === 'read') {
     body = `<div class="reader-wrap"><div>
-      <div class="callout good"><div class="ic">🌿</div><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? ': ' + guide.map(g => `<span class="tag rev">${esc(g)}</span>`).join(' ') : ''}. <span class="tag new">✨ NEU</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.</div></div>
+      <div class="callout good"><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? `:<span class="glist">${guide.map(g => `<span>${esc(g)}</span>`).join('')}</span>` : '. '}<span class="tag new">Neu</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.</div></div>
       <div class="reader ${S.settings.readFont === 'sans' ? 'sans' : ''}">${secs.map((s, i) => `<section class="rsec ${rd[i] ? 'read' : ''}" id="sec${i}">
         <div class="rh"><div class="num">${rd[i] ? '✓' : i + 1}</div><h3>${cleanH(s.h)}</h3></div>${s.html}
-        <div class="readbtn"><button class="btn small ${rd[i] ? '' : 'primary'}" data-rd="${i}">${rd[i] ? '✓ Gelesen, rückgängig' : 'Abschnitt gelesen'}</button></div></section>`).join('')}</div>
-      ${nRead === secs.length && secs.length && !st ? `<div class="callout good"><div class="ic">🎉</div><div><b>Alle Abschnitte gelesen.</b> Markiere das Thema als gelernt, damit die erste Wiederholung eingeplant wird. Danach: Karteikarten und Prüferfragen.<div class="row" style="margin-top:.6rem"><button class="btn primary" id="study2">✔ Heute gelernt</button></div></div></div>` : ''}
+        <div class="readbtn"><button class="btn small ${rd[i] ? '' : 'primary'}" data-rd="${i}">${rd[i] ? 'Gelesen, rückgängig' : 'Abschnitt gelesen'}</button></div></section>`).join('')}</div>
+      ${nRead === secs.length && secs.length && !st ? `<div class="callout good"><div><b>Alle Abschnitte gelesen.</b> Markiere das Thema als gelernt, damit die erste Wiederholung eingeplant wird. Danach: Karteikarten und Prüferfragen.<div class="row" style="margin-top:.6rem"><button class="btn primary" id="study2">Heute gelernt</button></div></div></div>` : ''}
       </div>
       <aside class="toc"><b>Inhalt · ${nRead}/${secs.length} gelesen</b><div class="bar" style="margin:.5rem 0 .6rem"><i style="width:${secs.length ? nRead / secs.length * 100 : 0}%"></i></div>
         ${secs.map((s, i) => `<a href="#sec${i}" data-toc="${i}" class="${rd[i] ? 'done' : ''}"><span class="ck">${rd[i] ? '✓' : '○'}</span><span>${cleanH(s.h)}</span></a>`).join('')}</aside></div>`;
   } else if (unitTab === 'key') {
     const kp = keyPts.length ? keyPts : packs.flatMap(c => c.summary || []);
     body = `<div style="max-width:var(--readw);margin:0 auto">
-      <div class="callout key"><div class="ic">⭐</div><div>Das Wichtigste zum schnellen Wiederholen, auch am Abend vor der Prüfung.</div></div>
+      <div class="callout key"><div>Das Wichtigste zum schnellen Wiederholen, auch am Abend vor der Prüfung.</div></div>
       ${kp.map(s => `<div class="kp"><h3>${esc(s.h)}</h3><ul class="hy">${s.points.map(p => `<li>${p}</li>`).join('')}</ul></div>`).join('')}
-      <div class="row" style="justify-content:center;margin-top:1rem">${nC ? `<button class="btn primary" id="uc2">🃏 Karteikarten üben</button>` : ''}${pf.length ? `<button class="btn primary" data-tabgo="pf">🎙️ Prüferfragen</button>` : ''}</div></div>`;
+      <div class="row" style="justify-content:center;margin-top:1rem">${nC ? `<button class="btn primary" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? `<button class="btn" data-tabgo="pf">Prüferfragen</button>` : ''}</div></div>`;
   } else if (unitTab === 'chg') {
     body = `<div style="max-width:var(--readw);margin:0 auto">
-      <div class="callout chg"><div class="ic">✨</div><div>Wo ältere Quellen (auch die PDFs) veraltet sind und was die aktuelle Leitlinie stattdessen sagt.</div></div>
-      ${upd.length ? upd.map(x => `<div class="chg-item"><div style="font-size:1.2rem">🔄</div><div>${x.text}<div class="ref">📚 ${esc(x.ref)}</div></div></div>`).join('') : '<p class="muted">Keine Änderungen vermerkt.</p>'}</div>`;
+      <div class="callout chg"><div>Wo ältere Quellen (auch die PDFs) veraltet sind und was die aktuelle Leitlinie stattdessen sagt.</div></div>
+      ${upd.length ? upd.map(x => `<div class="chg-item">${x.text}<div class="ref">Quelle: ${esc(x.ref)}</div></div>`).join('') : '<p class="muted">Keine Änderungen vermerkt.</p>'}</div>`;
   } else if (unitTab === 'pf') {
     body = `<div style="max-width:var(--readw);margin:0 auto">
-      <div class="callout key"><div class="ic">🎙️</div><div>So fragen Prüfer. <b>Antworte zuerst laut</b> in ganzen Sätzen, dann klappe die Musterantwort auf. Im Bereich „Prüferfragen“ laufen sie im Wiederholungsplan mit.</div></div>
+      <div class="callout key"><div>So fragen Prüfer. <b>Antworte zuerst laut</b> in ganzen Sätzen, dann klappe die Musterantwort auf. Im Bereich „Prüferfragen“ laufen sie im Wiederholungsplan mit.</div></div>
       ${pf.map(({ x }, i) => `<div class="pq"><div class="qstem"><b>${i + 1}.</b> ${x.q}</div><details class="pq-a"><summary>Musterantwort zeigen</summary><div class="pq-m">${x.a}</div></details></div>`).join('')}
-      <div class="row" style="justify-content:center;margin-top:1rem"><button class="btn primary" id="pfAll">🎙️ Alle als Übung starten</button></div></div>`;
+      <div class="row" style="justify-content:center;margin-top:1rem"><button class="btn primary" id="pfAll">Alle als Übung starten</button></div></div>`;
   } else if (unitTab === 'fall') {
     body = fallHtml(fall, it, fallStep);
   } else {
-    body = `<div class="card"><h3 style="margin-top:0">📄 Fundstellen ${PUBLIC ? 'im Lernmaterial' : 'in deinen PDFs'}</h3><div class="small muted">${PUBLIC ? 'Seiten in den Lernunterlagen, aus denen das Thema zusammengestellt wurde (die PDFs selbst sind hier nicht enthalten).' : 'Ein Klick öffnet das PDF auf der Seite.'}</div><div class="row" style="margin-top:.6rem">${fundstellenHtml(it) || '<span class="muted">Keine Fundstellen.</span>'}</div></div>
-      <div class="card"><h3 style="margin-top:0">📝 Meine Notizen</h3><textarea id="note" placeholder="Eigene Notizen und Eselsbrücken zu diesem Thema …">${esc(S.notes[it.id] || '')}</textarea></div>
-      ${packs.length ? `<div class="card"><h3 style="margin-top:0">📚 Verwendete Quellen</h3><ul class="hy small">${[...new Set(packs.flatMap(c => c.sources || []))].map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`
+    body = `<div class="card"><h3 style="margin-top:0">Fundstellen ${PUBLIC ? 'im Lernmaterial' : 'in deinen PDFs'}</h3><div class="small muted">${PUBLIC ? 'Seiten in den Lernunterlagen, aus denen das Thema zusammengestellt wurde (die PDFs selbst sind hier nicht enthalten).' : 'Ein Klick öffnet das PDF auf der Seite.'}</div><div class="row" style="margin-top:.6rem">${fundstellenHtml(it) || '<span class="muted">Keine Fundstellen.</span>'}</div></div>
+      <div class="card"><h3 style="margin-top:0">Meine Notizen</h3><textarea id="note" placeholder="Eigene Notizen und Eselsbrücken zu diesem Thema …">${esc(S.notes[it.id] || '')}</textarea></div>
+      ${packs.length ? `<div class="card"><h3 style="margin-top:0">Verwendete Quellen</h3><ul class="hy small">${[...new Set(packs.flatMap(c => c.sources || []))].map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`
         : `<div class="banner info">Für dieses Thema gibt es noch kein Inhaltspaket. Es steht trotzdem im Plan und in der Wiederholung; lerne bis dahin aus den PDF-Seiten oben.</div>`}`;
   }
-  m.innerHTML = `<p style="margin:.2rem 0 .8rem"><a href="#" id="back">← Themen</a></p>
+  m.innerHTML = `<p style="margin:0 0 .75rem" class="small"><a href="#" id="back">← Themen</a></p>
   <div class="hero"><div class="eyebrow"><bdi>${esc(it.track)}</bdi> · <bdi>${esc(it.chTitle)}</bdi></div>
-    <h1 style="margin-top:.3rem">${esc(it.t)}</h1>
-    <div class="chips">${status}${packs.length ? `<span class="chip">⏱ ≈ ${readMin} Min. Lesezeit</span><span class="chip">📖 ${secs.length} Abschnitte</span>` : '<span class="chip">📄 nur PDF-Fundstellen</span>'}${guide.length ? `<span class="chip">🩺 ${esc(guide[0])}${guide.length > 1 ? ' +' + (guide.length - 1) : ''}</span>` : ''}</div>
+    <h1>${esc(it.t)}</h1>
+    <div class="chips">${status}${packs.length ? `<span class="chip">≈ ${readMin} Min. Lesezeit</span><span class="chip">${secs.length} Abschnitte</span>` : '<span class="chip">nur PDF-Fundstellen</span>'}${guide.length ? `<span class="chip">${guide.length} Leitlinie${guide.length > 1 ? 'n' : ''}</span>` : ''}</div>
     ${actions}</div>
   <div class="tabs">${tabs.map(t => `<button data-tab="${t[0]}" class="${unitTab === t[0] ? 'on' : ''}">${t[1]}</button>`).join('')}</div>
   ${body}`;
@@ -911,7 +932,7 @@ function reportError(it) {
   if (!text || !text.trim()) return;
   const id = Date.now().toString(36);
   S.reports[id] = { uid: it.id, text: text.trim(), date: today(), done: false };
-  save(); toast('Danke! Die Meldung wird beim nächsten Inhaltsdurchgang bearbeitet.');
+  save(); toast('Danke, die Meldung wird beim nächsten Inhaltsdurchgang bearbeitet.');
 }
 
 // --- Übungsfall: Schritt für Schritt aufdecken, selbst vorstellen, Musterlösung vergleichen
@@ -921,13 +942,13 @@ function fallHtml(f, it, step) {
   const shown = FALL_STEPS.slice(0, Math.min(step + 1, FALL_STEPS.length)).filter(([k]) => f[k]);
   const L = f.loesung || {};
   return `<div style="max-width:var(--readw);margin:0 auto">
-    <div class="callout key"><div class="ic">🩺</div><div><b>${esc(f.titel || 'Übungsfall')}</b><br>Decke den Fall Schritt für Schritt auf. Überlege bei jedem Schritt, was du als Nächstes fragen oder untersuchen würdest. Am Ende stellst du den Fall vor wie in der Prüfung, laut oder schriftlich.${rec ? ` <span class="tag rev">zuletzt geübt ${fmtDate(rec.last)}</span>` : ''}</div></div>
+    <div class="callout key"><div><b>${esc(f.titel || 'Übungsfall')}</b><br>Decke den Fall Schritt für Schritt auf. Überlege bei jedem Schritt, was du als Nächstes fragen oder untersuchen würdest. Am Ende stellst du den Fall vor wie in der Prüfung, laut oder schriftlich.${rec ? ` <span class="tag rev">zuletzt geübt ${fmtDate(rec.last)}</span>` : ''}</div></div>
     ${shown.map(([k, l]) => `<div class="card"><h3 style="margin-top:0">${l}</h3><div>${f[k]}</div></div>`).join('')}
     ${step < FALL_STEPS.length - 1 ? `<div class="row" style="justify-content:center"><button class="btn primary" id="fallNext">Weiter: ${FALL_STEPS[step + 1][1]} →</button></div>`
-      : step === FALL_STEPS.length - 1 ? `<div class="card"><h3 style="margin-top:0">🎤 Deine Fallvorstellung</h3><p class="small muted">Beginne z. B. mit „Ich möchte Ihnen Frau/Herrn … vorstellen, … Jahre alt, die/der sich mit … vorstellt.“ Dann: Anamnese, Befunde, Verdachtsdiagnose, Differenzialdiagnosen, Diagnostik, Therapie.</p>
+      : step === FALL_STEPS.length - 1 ? `<div class="card"><h3 style="margin-top:0">Deine Fallvorstellung</h3><p class="small muted">Beginne z. B. mit „Ich möchte Ihnen Frau/Herrn … vorstellen, … Jahre alt, die/der sich mit … vorstellt.“ Dann: Anamnese, Befunde, Verdachtsdiagnose, Differenzialdiagnosen, Diagnostik, Therapie.</p>
           <textarea id="fallTxt" style="min-height:10rem" placeholder="Hier schreiben oder laut sprechen …">${esc(S.faelle[it.id] || '')}</textarea>
           <div class="row" style="margin-top:.6rem"><button class="btn primary" id="fallShow">Musterlösung zeigen</button></div></div>`
-      : `<div class="card" style="border-color:var(--ok)"><h3 style="margin-top:0">✅ Musterlösung</h3>
+      : `<div class="card" style="border-color:var(--ok)"><h3 style="margin-top:0">Musterlösung</h3>
           ${L.vorstellung ? `<h4>Fallvorstellung</h4><div class="pq-m">${L.vorstellung}</div>` : ''}
           ${L.diagnose ? `<h4>Verdachtsdiagnose</h4><div>${L.diagnose}</div>` : ''}
           ${L.ddx ? `<h4>Differenzialdiagnosen</h4><div>${L.ddx}</div>` : ''}
@@ -979,7 +1000,7 @@ function vCards(m, kind) {
   if (!card) { s.list.splice(s.i, 1); return vCards(m, kind); }
   const rec = S.cards[cid], rated = s.graded[s.i], shown = s.show || !!rated;
   const open = s.list.findIndex((_, i) => !s.graded[i]), last = s.i === s.list.length - 1;
-  m.innerHTML = `<h1>${title}</h1><p class="sub">${esc(s.label)} · ${s.i + 1} von ${s.list.length} ${rec ? '' : '<span class="tag new">neu</span>'}${s.i >= s.base ? '<span class="tag late">↻ Wiederholung</span>' : ''}</p>
+  m.innerHTML = `<h1>${title}</h1><p class="sub">${esc(s.label)} · ${s.i + 1} von ${s.list.length} ${rec ? '' : '<span class="tag new">neu</span>'}${s.i >= s.base ? '<span class="tag late">Wiederholung</span>' : ''}</p>
   ${stripH}
   <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
   <div class="row rates">${rated ? `<span class="rated r${rated}">Bewertet mit <b>${RATE[rated]}</b></span>`
@@ -1071,7 +1092,7 @@ function vMcq(m) {
     if (ans != null) { if (isRight(oi)) cls = 'right'; else if (chosen(oi)) cls = 'wrong'; const ex = explainFor(q, oi), verdict = isRight(oi) ? 'Richtig.' : 'Falsch.';
       why = `<div class="why"><b>${verdict}</b> ${ex}</div>`; }
     else if (multi && sel.includes(oi)) cls = 'sel';
-    return `<button class="opt ${cls}" data-o="${oi}" ${ans != null ? 'disabled' : ''}>${multi ? (ans != null ? (chosen(oi) ? '☑ ' : '☐ ') : sel.includes(oi) ? '☑ ' : '☐ ') : ''}${String.fromCharCode(65 + pos)}. ${q.options[oi]}${why}</button>`;
+    return `<button class="opt ${cls}" data-o="${oi}" ${ans != null ? 'disabled' : ''}>${multi ? `<span class="cb${(ans != null ? chosen(oi) : sel.includes(oi)) ? ' on' : ''}"></span>` : ''}${String.fromCharCode(65 + pos)}. ${q.options[oi]}${why}</button>`;
   }).join('')}
   ${multi && ans == null ? `<div class="row" style="margin-top:10px"><button class="btn primary" id="chk" ${sel.length ? '' : 'disabled'}>Antwort prüfen</button></div>` : ''}
   ${ans != null && typeof q.explain === 'string' && q.explain ? `<div class="banner info" style="margin-top:10px"><b>Erklärung:</b> ${q.explain}</div>` : ''}
@@ -1155,12 +1176,12 @@ function vSim(m) {
   const it = ITEM[sim.it], f = sim.fall, L = f.loesung || {};
   const clock = () => { const s = Math.max(0, Math.round((sim.end - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
   if (sim.phase === 'fall') {
-    m.innerHTML = `<h1>Prüfungssimulation</h1><div class="card row" style="justify-content:space-between"><b>Fall: Bitte stellen Sie den Patienten vor.</b><span class="tag late" id="clk" style="font-size:1.1rem">⏱ ${clock()}</span></div>
+    m.innerHTML = `<h1>Prüfungssimulation</h1><div class="card row" style="justify-content:space-between"><b>Fall: Bitte stellen Sie den Patienten vor.</b><span class="tag late clock" id="clk">${clock()}</span></div>
       ${FALL_STEPS.filter(([k]) => f[k]).map(([k, l]) => `<div class="card"><h3 style="margin-top:0">${l}</h3>${f[k]}</div>`).join('')}
-      <div class="card"><h3 style="margin-top:0">🎤 Ihre Fallvorstellung</h3><textarea id="simTxt" style="min-height:12rem" placeholder="Laut sprechen und/oder Stichpunkte notieren …">${esc(sim.text)}</textarea>
+      <div class="card"><h3 style="margin-top:0">Ihre Fallvorstellung</h3><textarea id="simTxt" style="min-height:12rem" placeholder="Laut sprechen und/oder Stichpunkte notieren …">${esc(sim.text)}</textarea>
       <div class="row" style="margin-top:.6rem"><button class="btn primary" id="simDone">Fertig, weiter zu den Prüferfragen</button><button class="btn ghost" id="simQuit">Abbrechen</button></div></div>`;
     $('#simTxt').oninput = e => { sim.text = e.target.value; };
-    simTimer = setInterval(() => { const el = $('#clk'); if (!el || view !== 'sim') return stopSimTimer(); el.textContent = '⏱ ' + clock(); if (Date.now() >= sim.end) { el.textContent = '⏱ Zeit ist um'; el.classList.add('bad'); } }, 1000);
+    simTimer = setInterval(() => { const el = $('#clk'); if (!el || view !== 'sim') return stopSimTimer(); el.textContent = clock(); if (Date.now() >= sim.end) { el.textContent = 'Zeit ist um'; el.classList.add('bad'); } }, 1000);
     $('#simDone').onclick = () => { sim.phase = sim.qs.length ? 'fragen' : 'ende'; sim.qi = 0; render(); window.scrollTo(0, 0); };
     $('#simQuit').onclick = () => { sim = null; render(); };
     return;
@@ -1177,7 +1198,7 @@ function vSim(m) {
   const avg = sim.grades.length ? sim.grades.reduce((a, b) => a + b, 0) / sim.grades.length : 0;
   m.innerHTML = `<h1>Prüfungssimulation</h1><div class="card"><h2 style="margin-top:0">Thema: ${esc(it.t)}</h2>
       <p>${sim.grades.length ? `Prüferfragen: ${sim.grades.map(g => RATE[g]).join(' · ')} (Durchschnitt ${avg.toFixed(1)} von 4)` : ''}</p></div>
-    <div class="card" style="border-color:var(--ok)"><h3 style="margin-top:0">✅ Musterlösung zum Fall</h3>
+    <div class="card" style="border-color:var(--ok)"><h3 style="margin-top:0">Musterlösung zum Fall</h3>
       ${L.vorstellung ? `<h4>Fallvorstellung</h4><div class="pq-m">${L.vorstellung}</div>` : ''}${L.diagnose ? `<h4>Verdachtsdiagnose</h4><div>${L.diagnose}</div>` : ''}${L.ddx ? `<h4>Differenzialdiagnosen</h4><div>${L.ddx}</div>` : ''}${L.vorgehen ? `<h4>Weiteres Vorgehen</h4><div>${L.vorgehen}</div>` : ''}${L.therapie ? `<h4>Therapie</h4><div>${L.therapie}</div>` : ''}</div>
     ${sim.text ? `<div class="card"><h3 style="margin-top:0">Ihre Vorstellung</h3><div style="white-space:pre-wrap">${esc(sim.text)}</div></div>` : ''}
     <div class="row rates"><span class="small muted">Wie gut war die Fallvorstellung?</span>${[1, 2, 3, 4].map(n => `<button class="btn" data-fg="${n}">${RATE[n]}</button>`).join('')}</div>
@@ -1261,10 +1282,10 @@ function vSettings(m) {
     <label class="small">Neue Prüferfragen pro Tag<br><input type="number" id="np" value="${st.newPruefPerDay}" style="width:90px"></label>
     <label class="small">Simulation (Min.)<br><input type="number" id="sm" value="${st.simMin}" style="width:90px"></label></div></div>
   <div class="card"><h2 style="margin-top:0">Fächer im Plan</h2>${TRACKS.map(s => `<label class="row"><input type="checkbox" data-subj="${esc(s)}" ${st.disabledSubjects.includes(s) ? '' : 'checked'}> ${esc(s)} <span class="small muted">(${ITEMS.filter(it => it.track === s).length} Themen)</span></label>`).join('')}</div>
-  <div class="card"><h2 style="margin-top:0">⚠ Gemeldete Fehler</h2>${reps.length ? reps.map(([id, r]) => `<label class="row" style="align-items:flex-start;padding:.3rem 0;border-top:1px dashed var(--line)"><input type="checkbox" data-rep="${id}" ${r.done ? 'checked' : ''}> <span><b>${itemName(r.uid)}</b> <span class="small muted">${fmtDate(r.date)}${r.done ? ' · bearbeitet' : ''}</span><br>${esc(r.text)}</span></label>`).join('') : '<p class="small muted">Noch keine Meldungen. Im Thema gibt es dafür den Knopf „⚠ Fehler melden“.</p>'}</div>
-  <div class="card"><h2 style="margin-top:0">🎨 Darstellung & Lesekomfort</h2>
+  <div class="card"><h2 style="margin-top:0">Gemeldete Fehler</h2>${reps.length ? reps.map(([id, r]) => `<label class="row" style="align-items:flex-start;padding:.3rem 0;border-top:1px dashed var(--line)"><input type="checkbox" data-rep="${id}" ${r.done ? 'checked' : ''}> <span><b>${itemName(r.uid)}</b> <span class="small muted">${fmtDate(r.date)}${r.done ? ' · bearbeitet' : ''}</span><br>${esc(r.text)}</span></label>`).join('') : '<p class="small muted">Noch keine Meldungen. Im Thema gibt es dafür den Knopf „Fehler melden“.</p>'}</div>
+  <div class="card"><h2 style="margin-top:0">Darstellung und Lesekomfort</h2>
     <div class="grid g2">
-      <label>Farbschema<br><select id="thSel">${THEMES.map(t => `<option value="${t[0]}" ${st.theme === t[0] ? 'selected' : ''}>${t[1]} ${t[2]}</option>`).join('')}</select></label>
+      <label>Farbschema<br><select id="thSel">${THEMES.map(t => `<option value="${t[0]}" ${st.theme === t[0] ? 'selected' : ''}>${t[2]}</option>`).join('')}</select></label>
       <label>Schriftgröße: <b id="zLbl">${Math.round(st.zoom * 100)}%</b><br><input type="range" id="zRange" min="0.8" max="1.8" step="0.05" value="${st.zoom}" style="width:100%"></label>
       <label>Schrift beim Lesen<br><select id="rfSel"><option value="serif" ${st.readFont === 'serif' ? 'selected' : ''}>Buchschrift (Serifen), angenehm bei langen Texten</option><option value="sans" ${st.readFont === 'sans' ? 'selected' : ''}>Schlicht (serifenlos)</option></select></label>
       <label>Zeilenbreite: <b id="rwLbl">${st.readWidth}</b><br><input type="range" id="rwRange" min="34" max="60" step="2" value="${st.readWidth}" style="width:100%"></label>
