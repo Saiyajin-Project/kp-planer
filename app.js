@@ -56,6 +56,14 @@ function isKpBackup(o, known) {
   if (o.v !== 1 && o.app !== 'kp-planer') return false;
   return Object.keys(o.units || {}).every(k => known.has(k));
 }
+// Reihenfolge der Antwortoptionen: nur mischen, wenn nichts auf Position oder Buchstaben verweist
+// (Erklärungen sagen z. B. „B richtig, A und C falsch“; gemischt passten die Buchstaben nicht mehr)
+function optionOrder(q, mix) {
+  const idx = q.options.map((_, i) => i), ex = strip(Array.isArray(q.explain) ? q.explain.join(' ') : q.explain);
+  const fixed = q.options.some(o => /\b(alle|keine) (der )?(genannten|oben)|beide|[a-e] und [a-e]\b/i.test(strip(o)))
+    || /(^|[\s.;:(])[A-E](\s*,\s*[A-E])*(\s+und\s+[A-E])?(\)|\s*:|\s+(richtig|falsch|ist|sind|wäre|spricht|sprechen|kein|nicht|eher|typisch|zu|für|bei|nur|hilft|helfen|wird|werden))/.test(ex);
+  return fixed ? idx : mix(idx);
+}
 function explainFor(q, oi) {
   return Array.isArray(q.explain) ? String(q.explain[oi] || '') : '';
 }
@@ -877,7 +885,7 @@ function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
   let quiz = '';
   if (q && q.t === 'mcq') {
     quiz = `<div class="quiz"><div class="quiz-h">Kurz gecheckt</div><div class="qstem">${q.x.q}</div>
-      ${q.x.options.map((o, k) => `<button class="opt ${a != null ? (k === q.x.answer ? 'right' : k === a ? 'wrong' : '') : ''}" data-qo="${k}" ${a != null ? 'disabled' : ''}>${o}</button>`).join('')}
+      ${q.x.options.map((o, k) => `<button class="opt ${a != null ? (k === q.x.answer ? 'right' : k === a ? 'wrong' : '') : ''}" data-qo="${k}" ${a != null ? 'disabled' : ''}>${String.fromCharCode(65 + k)}. ${o}</button>`).join('')}
       ${a != null ? `<div class="why">${a === q.x.answer ? '<b>Richtig, +10 Punkte.</b>' : '<b>Nicht ganz.</b>'} ${q.x.explain || ''}</div>` : ''}</div>`;
   } else if (q) {
     quiz = `<div class="quiz"><div class="quiz-h">Kurz gecheckt</div><div class="qstem">${q.x.q}</div>
@@ -1217,7 +1225,7 @@ function pickDaily(n) { return allMcqs(itemUnits(studiedIds())).map(x => ({ x, p
 function startQuiz(list, label, daily) {
   quiz = keepSession({ list: daily ? list : shuffle(list), i: 0, right: 0, ans: [], ok: [], sels: [], label, daily });
   // Reihenfolge behalten, wenn Optionen aufeinander verweisen („alle genannten“, „A und B“ …)
-  quiz.order = quiz.list.map(it => { const idx = it.q.options.map((_, i) => i); return it.q.options.some(o => /\b(alle|keine) (der )?(genannten|oben)|beide|[a-e] und [a-e]\b/i.test(strip(o))) ? idx : shuffle(idx); });
+  quiz.order = quiz.list.map(it => optionOrder(it.q, shuffle));
 }
 function mcqHome(m) {
   const studied = allMcqs(itemUnits(studiedIds())), all = allMcqs(Object.keys(CONTENT));
