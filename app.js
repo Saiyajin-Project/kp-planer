@@ -848,6 +848,34 @@ function itemLine(it) {
     <span class="row" style="flex-shrink:0">${tief ? `<span class="pk" title="Inhaltspaket: ${tief}">${nC} Karten · ${nP} Prüferfragen${tief === 'kompakt' ? ' · kompakt' : ''}</span>` : '<span class="pk" title="Noch kein Inhaltspaket: lerne aus den PDF-Seiten">nur PDF</span>'}${tag}</span></div>`;
 }
 
+// Erklär-Notizen: Pakete können `notes: { 'Begriff im Text': 'Erklärung' }` mitbringen.
+// Das erste Vorkommen wird unterstrichen; antippen öffnet die Erklärung wie einen Kommentar unter der Zeile.
+function applyNotes(root, notes) {
+  const keys = Object.keys(notes || {}).filter(Boolean).sort((a, b) => b.length - a.length);
+  if (!root || !keys.length) return 0;
+  const done = new Set(), skip = '.exw, .exbox, button, .quiz, .readbtn, textarea, script, style';
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const queue = []; while (walker.nextNode()) if (!walker.currentNode.parentElement.closest(skip)) queue.push(walker.currentNode);
+  while (queue.length) {
+    const node = queue.shift(), txt = node.nodeValue;
+    const k = keys.find(x => !done.has(x) && txt.includes(x)); if (!k) continue;
+    const mid = node.splitText(txt.indexOf(k)), rest = mid.splitText(k.length);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'exw'; b.dataset.ex = k; b.textContent = k;
+    b.setAttribute('aria-expanded', 'false'); mid.replaceWith(b); done.add(k);
+    queue.unshift(node, rest);
+  }
+  root.querySelectorAll('.exw').forEach(b => b.onclick = e => {
+    e.preventDefault(); e.stopPropagation();
+    const host = b.closest('li, p, td, dd, .tldr, .kt') || b.parentElement, open = b.classList.contains('on');
+    root.querySelectorAll('.exw.on').forEach(x => { x.classList.remove('on'); x.setAttribute('aria-expanded', 'false'); });
+    root.querySelectorAll('.exbox').forEach(x => x.remove());
+    if (open) return;
+    const box = document.createElement('div'); box.className = 'exbox'; box.setAttribute('role', 'note');
+    box.innerHTML = `<div class="exk">${esc(b.dataset.ex)}</div><div>${notes[b.dataset.ex]}</div>`;
+    host.appendChild(box); b.classList.add('on'); b.setAttribute('aria-expanded', 'true');
+  });
+  return done.size;
+}
 // --- Häppchen-Modus: ein Abschnitt nach dem anderen, Merksätze zuerst, danach eine kurze Frage
 let bite = { for: null, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false };
 function splitSec(html) {
@@ -894,7 +922,7 @@ function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
   }
   return `<div class="bite">
     <div class="bite-top"><div class="dots">${secs.map((x, k) => `<button class="dot ${rd[k] ? 'ok' : ''} ${k === i ? 'cur' : ''}" data-bj="${k}" title="${cleanH(x.h)}" aria-label="Häppchen ${k + 1}: ${cleanH(x.h)}"></button>`).join('')}</div>
-      <div class="bite-meta"><span>Häppchen ${i + 1} von ${n}</span><span>noch ≈ ${left} Min.</span><span class="xpn">${bite.xp} Punkte</span></div></div>
+      <div class="bite-meta"><span>Häppchen ${i + 1} von ${n}</span><span>noch ≈ ${left} Min.</span><span id="exhint" class="exhint" hidden>Unterstrichenes antippen = Erklärung</span><span class="xpn">${bite.xp} Punkte</span></div></div>
     <article class="rsec bite-card ${rd[i] ? 'read' : ''}" id="biteCard"><div class="rh"><div class="num">${i + 1}</div><h3>${cleanH(s.h)}</h3><span class="bmin">≈ ${mins[i]} Min.</span></div>
       ${kt.length ? `<div class="tldr"><div class="tldr-h">Das Wichtigste in 10 Sekunden</div><ul>${kt.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}
       <div class="bite-body">${rest}</div>${quiz}</article>
@@ -962,7 +990,7 @@ function vUnit(m) {
     body = biteHtml(it, secs, packs, rd, st, nC, nA, pf);
   } else if (unitTab === 'read') {
     body = `<div class="reader-wrap"><div>
-      <div class="callout good"><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? `:<span class="glist">${guide.map(g => `<span>${esc(g)}</span>`).join('')}</span>` : '. '}<span class="tag new">Neu</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.${secs.length > 1 ? ' <a href="#" id="bOn">Lieber in Häppchen lernen</a>' : ''}</div></div>
+      <div class="callout good"><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? `:<span class="glist">${guide.map(g => `<span>${esc(g)}</span>`).join('')}</span>` : '. '}<span class="tag new">Neu</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.<span id="exhint" hidden> Gepunktet unterstrichene Begriffe antippen: kurze Erklärung.</span>${secs.length > 1 ? ' <a href="#" id="bOn">Lieber in Häppchen lernen</a>' : ''}</div></div>
       <div class="reader ${S.settings.readFont === 'sans' ? 'sans' : ''}">${secs.map((s, i) => `<section class="rsec ${rd[i] ? 'read' : ''}" id="sec${i}">
         <div class="rh"><div class="num">${rd[i] ? '✓' : i + 1}</div><h3>${cleanH(s.h)}</h3></div>${s.html}
         <div class="readbtn"><button class="btn small ${rd[i] ? '' : 'primary'}" data-rd="${i}">${rd[i] ? 'Gelesen, rückgängig' : 'Abschnitt gelesen'}</button></div></section>`).join('')}</div>
@@ -973,7 +1001,7 @@ function vUnit(m) {
   } else if (unitTab === 'key') {
     const kp = keyPts.length ? keyPts : packs.flatMap(c => c.summary || []);
     body = `<div style="max-width:var(--readw);margin:0 auto">
-      <div class="callout key"><div>Das Wichtigste zum schnellen Wiederholen, auch am Abend vor der Prüfung.</div></div>
+      <div class="callout key"><div>Das Wichtigste zum schnellen Wiederholen, auch am Abend vor der Prüfung.<span id="exhint" hidden> Gepunktet unterstrichene Begriffe antippen: kurze Erklärung.</span></div></div>
       ${kp.map(s => `<div class="kp"><h3>${esc(s.h)}</h3><ul class="hy">${s.points.map(p => `<li>${p}</li>`).join('')}</ul></div>`).join('')}
       <div class="row" style="justify-content:center;margin-top:1rem">${nC || nA ? `<button class="btn primary" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? `<button class="btn" data-tabgo="pf">Prüferfragen</button>` : ''}</div></div>`;
   } else if (unitTab === 'chg') {
@@ -999,7 +1027,9 @@ function vUnit(m) {
     <div class="chips">${status}${packs.length ? `<span class="chip">≈ ${readMin} Min. Lesezeit</span><span class="chip">${secs.length} Abschnitte</span>` : '<span class="chip">nur PDF-Fundstellen</span>'}${guide.length ? `<span class="chip">${guide.length} Leitlinie${guide.length > 1 ? 'n' : ''}</span>` : ''}</div>
     ${actions}</div>
   <div class="tabs">${tabs.map(t => `<button data-tab="${t[0]}" class="${unitTab === t[0] ? 'on' : ''}">${t[1]}</button>`).join('')}</div>
-  ${body}`;
+  <div id="ubody">${body}</div>`;
+  const nNotes = ['read', 'key'].includes(unitTab) ? applyNotes($('#ubody'), Object.assign({}, ...packs.map(c => c.notes || {}))) : 0;
+  if (nNotes && $('#exhint')) $('#exhint').hidden = false;
   m.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => { unitTab = b.dataset.tab; render(); });
   m.querySelectorAll('[data-tabgo]').forEach(b => b.onclick = e => { e.preventDefault(); unitTab = b.dataset.tabgo; render(); window.scrollTo(0, 0); });
   m.querySelectorAll('[data-rd]').forEach(b => b.onclick = () => {

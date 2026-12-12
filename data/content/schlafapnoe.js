@@ -54,6 +54,25 @@ STUDY_CONTENT.add({
     { text: 'Hypopnoe heute definiert als Flussminderung ≥ 30 % mit Entsättigung ≥ 3 % oder Arousal (Quelle: ≥ 50 %). Diagnose OSA: AHI ≥ 15/h oder AHI ≥ 5/h mit typischen Symptomen.', ref: 'S3-Leitlinie Schlafbezogene Atmungsstörungen (AWMF 063-001, 2017/2020)' },
     { text: 'Neue Therapieoptionen in der Quelle nicht genannt: Unterkieferprotrusionsschiene und Hypoglossusnerv-Stimulation als Alternativen bei CPAP-Unverträglichkeit.', ref: 'S3-Leitlinie Schlafbezogene Atmungsstörungen (AWMF 063-001, 2020)' }
   ],
+  notes: {
+    'Arousal': 'Kurzes Aufwachen im Gehirn (im EEG sichtbar), an das sich der Patient nicht erinnert. Es zerstückelt den Schlaf.',
+    'Kollaps der Pharynxmuskulatur trotz Atemanstrengung': 'Im Schlaf erschlafft die Rachenmuskulatur, der Rachen fällt zu. Brust und Bauch versuchen weiter zu atmen, aber es kommt keine Luft durch.',
+    'fehlender Atemantrieb ohne Atemanstrengung': 'Das Gehirn schickt kurz kein Signal zum Atmen. Der Atemweg ist offen, aber Brust und Bauch bewegen sich nicht.',
+    'Obesitas-Hypoventilationssyndrom': 'Starkes Übergewicht behindert die Atmung so, dass auch tagsüber zu viel CO₂ im Blut bleibt.',
+    'Retrognathie': 'Zurückliegender Unterkiefer. Die Zunge liegt dadurch weiter hinten und verengt den Rachen.',
+    'fremdanamnestischen Atempausen': 'Der Partner berichtet, dass der Patient im Schlaf aufhört zu atmen. Der Patient selbst merkt es nicht.',
+    'Nykturie': 'Nächtliches Wasserlassen. Durch die Atempausen wird das Herz gedehnt und schüttet ein harntreibendes Hormon aus.',
+    'Epworth Sleepiness Scale': 'Fragebogen: Wie leicht schläft man in acht Alltagssituationen ein (z. B. beim Fernsehen, als Beifahrer)?',
+    'Polygraphie': 'Vereinfachte Schlafmessung zu Hause: Atmung, Sättigung, Puls, Lage. Ohne Hirnströme.',
+    'Polysomnographie': 'Vollständige Schlafmessung im Schlaflabor, zusätzlich mit Hirnströmen (EEG), Augen- und Muskelbewegungen. Zeigt auch die Schlafstadien.',
+    'Non-Dipper': 'Normalerweise sinkt der Blutdruck nachts um 10–20 %. Bei Schlafapnoe bleibt er hoch, weil jede Atempause Stress auslöst.',
+    'CPAP': 'Maske mit dauerndem leichtem Überdruck. Die Luft hält den Rachen wie eine „Luftschiene“ offen.',
+    'APAP': 'Automatisches CPAP: Das Gerät passt den Druck selbst an den Bedarf in der Nacht an.',
+    'Unterkieferprotrusionsschiene': 'Zahnschiene, die den Unterkiefer im Schlaf nach vorn schiebt. Die Zunge geht mit, der Rachen bleibt offener.',
+    'Hypoglossusnerv-Stimulation': 'Ein implantierter „Schrittmacher“ reizt im Schlaf den Zungennerv. Die Zunge wird nach vorn gespannt und blockiert den Rachen nicht.',
+    'Bilevel': 'Beatmungsgerät mit zwei Druckstufen: höher beim Einatmen (unterstützt), niedriger beim Ausatmen. Hilft, CO₂ abzuatmen.',
+    'Adaptive Servoventilation (ASV)': 'Spezielles Gerät gegen zentrale Apnoen, das die Atmung gleichmäßig macht. Bei schwacher Pumpfunktion des Herzens erhöhte es in einer Studie die Sterblichkeit.'
+  },
   flashcards: [
     { q: 'Ab welcher Dauer spricht man von einer Apnoe?', a: 'Atemstillstand ≥ 10 Sekunden.' },
     { q: 'Was ist der AHI?', a: 'Zahl der Apnoen und Hypopnoen pro Stunde Schlaf.' },

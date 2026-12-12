@@ -77,6 +77,22 @@ STUDY_CONTENT.add({
     { text: 'Pneumokokken-Impfung ab 60 Jahren mit PCV20 (ersetzt PPSV23); RSV-Impfung ab 75 Jahren bzw. ab 60 mit Risiko.', ref: 'STIKO 2023/2024' },
     { text: 'Aspirationspneumonie: Aminopenicillin/BLI genügt; Clindamycin nur bei Abszess/Empyem (ältere Notizen: Ceftriaxon + Clindamycin).', ref: 'S3-Leitlinie CAP (AWMF 2021)' }
   ],
+  notes: {
+    'Interstitium': 'Das Gerüst zwischen den Alveolen (Bindegewebe um die Gefäße). Entzündet sich vor allem dieses, sieht man im Röntgen eher feine, netzartige Schatten statt eines dichten Lappens.',
+    'Lobärpneumonie': 'Die Entzündung füllt einen ganzen Lungenlappen gleichmäßig aus. Im Röntgen ist der Lappen dicht weiß.',
+    'PCT': 'Procalcitonin: steigt vor allem bei bakteriellen Infektionen, kaum bei viralen. Hilft bei der Frage, ob und wie lange Antibiotika nötig sind.',
+    '2 Blutkulturpärchen vor Antibiose': 'Je eine aerobe und eine anaerobe Flasche, zweimal aus getrennten Punktionen. Vor dem Antibiotikum, weil es die Bakterien sonst abtötet und die Kultur negativ bleibt.',
+    'Legionellen-Antigen im Urin': 'Schnelltest, der Teile von Legionellen im Urin findet. Wichtig, weil Legionellen mit den üblichen β-Laktam-Antibiotika nicht erfasst werden.',
+    'keine instabile Komorbidität': 'Keine Begleiterkrankung, die gerade entgleist (z. B. dekompensierte Herzinsuffizienz, entgleister Diabetes). Sonst trotz 0 Punkten stationär behandeln.',
+    '± Makrolid': 'Ein Makrolid (z. B. Clarithromycin) wird dazugegeben, um atypische Erreger wie Legionellen und Mykoplasmen zu erfassen, gegen die β-Laktame nicht wirken.',
+    'Reevaluation nach 48–72 h': 'Nach zwei bis drei Tagen prüfen: Fieber, Atmung, Kreislauf, CRP besser? Wenn nicht, an falsches Antibiotikum, Komplikation (Empyem) oder andere Diagnose denken.',
+    'MRE-Risiko': 'Risiko für multiresistente Erreger, z. B. nach Antibiotika in den letzten 90 Tagen, langem Krankenhausaufenthalt, Beatmung, bekannter Besiedlung. Dann breitere Antibiotika nötig.',
+    'Aminopenicillin/BLI': 'Aminopenicillin (Amoxicillin/Ampicillin) plus β-Laktamase-Inhibitor (Clavulansäure/Sulbactam). Der Inhibitor schützt das Penicillin vor Enzymen, mit denen manche Bakterien es zerstören.',
+    'rechter Unterlappen': 'Der rechte Hauptbronchus verläuft steiler und ist weiter als der linke. Aspiriertes Material fällt darum meist nach rechts unten.',
+    'PJP': 'Pneumocystis-jirovecii-Pneumonie: Pilzpneumonie bei schwerer Immunschwäche (v. a. HIV mit wenigen CD4-Zellen).',
+    '(+ Prednisolon bei paO₂ < 70)': 'Wenn die Pilze absterben, entsteht eine starke Entzündung, die die Atmung zunächst verschlechtert. Kortison dämpft das bei schwerer Hypoxie.',
+    'Röntgenkontrolle nach ~6 Wochen bei Rauchern': 'Hinter einer Pneumonie kann ein Tumor stecken, der den Bronchus verlegt. Ist das Infiltrat nach Wochen nicht verschwunden, muss man das abklären.'
+  },
   flashcards: [
     { q: 'Ab wann spricht man von einer nosokomialen Pneumonie?', a: 'Beginn frühestens 48 Stunden nach stationärer Aufnahme.' },
     { q: 'Häufigster Erreger der ambulant erworbenen Pneumonie?', a: 'Streptococcus pneumoniae (Pneumokokken).' },

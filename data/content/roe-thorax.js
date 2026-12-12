@@ -51,6 +51,28 @@ STUDY_CONTENT.add({
       'Mangelnde Inspiration täuscht Kardiomegalie und basale Infiltrate vor und kann Rundherde verdecken'
     ] }
   ],
+  notes: {
+    'Rechtfertigende Indikation': 'Ein fachkundiger Arzt muss festlegen, dass der Nutzen der Aufnahme das Strahlenrisiko überwiegt.',
+    'p.a. (posterior-anterior)': 'Die Strahlen gehen von hinten nach vorn, das Herz liegt nah am Film und wird kaum vergrößert abgebildet.',
+    'Bettaufnahme a.p. im Liegen → Herz wirkt vergrößert': 'Von vorn nach hinten: Das Herz ist weiter vom Film entfernt und wird wie ein Schatten an der Wand größer abgebildet.',
+    'keine Rotation': 'Der Patient steht gerade. Bei Drehung wirken Herz und Mediastinum verschoben und eine Lungenseite heller.',
+    'Rippenusuren': 'Kleine Einkerbungen an der Unterkante der Rippen, weil erweiterte Interkostalarterien (Umgehungskreislauf) dagegen drücken.',
+    'Aortenisthmusstenose': 'Angeborene Verengung der Aorta nach dem Abgang der Armarterien. Das Blut nimmt Umwege über die Rippenarterien.',
+    'Herz-Thorax-Quotient': 'Breite des Herzens geteilt durch die Breite des Brustkorbs. Über 0,5 spricht für ein vergrößertes Herz (nur im p.a.-Bild aussagekräftig).',
+    'Silhouettenzeichen': 'Liegen zwei gleich dichte Strukturen direkt nebeneinander, verschwindet die Grenze zwischen ihnen. So erkennt man, in welchem Lappen ein Schatten liegt.',
+    'Lingula': 'Zungenförmiger Teil des linken Oberlappens, der an den linken Herzrand grenzt (entspricht dem Mittellappen rechts).',
+    'Positives Aerobronchogramm': 'Die Bronchien sind normalerweise im Röntgen unsichtbar, weil um sie herum auch Luft ist. Sind die Alveolen mit Flüssigkeit gefüllt, heben sich die luftgefüllten Bronchien dunkel ab.',
+    'retikuläre Zeichnung': 'Netzartiges Muster aus feinen Linien, typisch für Veränderungen im Lungengerüst (Interstitium).',
+    'Kranialisation der Gefäße': 'Normalerweise sind die unteren Lungengefäße kräftiger. Bei Stauung werden auch die oberen Gefäße breit, das Blut wird „nach oben umverteilt“.',
+    'Kerley-B-Linien': 'Kurze, waagerechte Linien am seitlichen Lungenrand unten: verdickte, mit Flüssigkeit gefüllte Bindegewebswände bei Lungenstauung.',
+    'peribronchiales Cuffing': 'Die Bronchialwände erscheinen verdickt, weil sich Flüssigkeit um sie herum sammelt.',
+    '(„Schmetterling“)': 'Das Ödem breitet sich beidseits vom Hilus nach außen aus und sieht aus wie Schmetterlingsflügel.',
+    'Atelektase': 'Nicht belüfteter, zusammengefallener Lungenabschnitt. Weil er Volumen verliert, ziehen sich Nachbarstrukturen zu ihm hin.',
+    'spikuliert': 'Mit strahlenförmigen Ausläufern („Stacheln“) am Rand. Sehr verdächtig auf Krebs.',
+    'Carina': 'Die Gabelung der Luftröhre in die beiden Hauptbronchien.',
+    'kavoatrialen Übergang': 'Die Stelle, an der die obere Hohlvene in den rechten Vorhof mündet.',
+    'ösophagogastralen Übergangs': 'Übergang von der Speiseröhre in den Magen (Mageneingang).'
+  },
   flashcards: [
     { q: 'Standardprojektion des Röntgen-Thorax?', a: 'p.a. und seitlich im Stehen in tiefer Inspiration.' },
     { q: 'Normalwert des Herz-Thorax-Quotienten?', a: '< 0,5 (nur im p.a.-Bild verwertbar).' },

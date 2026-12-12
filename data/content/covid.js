@@ -54,6 +54,26 @@ STUDY_CONTENT.add({
     { text: 'Für ambulante Risikopatienten früh antiviral mit Nirmatrelvir/Ritonavir; Remdesivir vor allem früh im Verlauf, nicht mehr bei invasiver Beatmung.', ref: 'S3-Leitlinie COVID-19-Therapie (2024)' },
     { text: 'Keine generelle 14-tägige Quarantäne mehr; seit 2023 gibt es keine gesetzliche Isolationspflicht, empfohlen wird bei Symptomen zu Hause zu bleiben. Die AHA+L-Regeln, Grundimmunisierung mit 2 Dosen und halbjährlichen Booster der Lernkarte sind überholt.', ref: 'RKI-Empfehlungen; STIKO (2025)' }
   ],
+  notes: {
+    'behülltes RNA-Virus': 'Das Virus hat eine äußere Fetthülle. Seife und Desinfektionsmittel zerstören sie leicht.',
+    'ACE2-Rezeptor': 'Eiweiß auf Zellen in Lunge, Gefäßen, Darm. Das Virus dockt daran an, um in die Zelle zu gelangen.',
+    'Protease TMPRSS2': 'Ein Enzym der Wirtszelle, das das Spike-Eiweiß des Virus „schneidet“, damit es mit der Zelle verschmelzen kann.',
+    'Trisomie 21': 'Down-Syndrom. Diese Menschen haben ein deutlich erhöhtes Risiko für schwere Verläufe.',
+    'Long-/Post-COVID': 'Beschwerden, die Wochen bis Monate nach der Infektion bleiben oder neu auftreten (Erschöpfung, Atemnot, Konzentrationsstörung).',
+    'Ct-Wert': 'Zahl der PCR-Zyklen, bis das Virus nachweisbar ist. Niedriger Wert = viel Virus.',
+    'Lymphopenie': 'Zu wenige Lymphozyten im Blut. Bei COVID häufig und mit schwerem Verlauf verbunden.',
+    'Ferritin': 'Speichereiweiß für Eisen, das bei starker Entzündung stark steigt. Hohe Werte zeigen eine heftige Entzündungsreaktion.',
+    'Milchglastrübungen': 'Im CT ist die Lunge leicht grau „verschleiert“, Gefäße sind darin noch sichtbar. Die Alveolen sind teilweise mit Flüssigkeit oder Entzündung gefüllt.',
+    'Konsolidierungen': 'Dichte, weiße Bereiche: Die Alveolen sind vollständig gefüllt, keine Luft mehr darin.',
+    'Nirmatrelvir/Ritonavir': 'Tablette gegen das Virus. Nirmatrelvir hemmt die Virusvermehrung, Ritonavir bremst dessen Abbau in der Leber, damit es länger wirkt.',
+    'Wechselwirkungen (CYP3A4)': 'Ritonavir hemmt das Leberenzym CYP3A4 stark. Viele andere Medikamente (z. B. manche Statine, Antikoagulanzien) werden dann nicht abgebaut und können überdosiert wirken.',
+    'Bauchlage auch beim wachen Patienten': 'Auch ohne Beatmung kann sich der Patient auf den Bauch legen. Die Rückenpartien der Lunge werden besser belüftet, die Sättigung steigt.',
+    'Tocilizumab oder Baricitinib': 'Medikamente, die die überschießende Entzündung dämpfen (Tocilizumab blockiert Interleukin-6, Baricitinib einen Signalweg in den Zellen).',
+    'Basisimmunität': 'Grundschutz, den das Immunsystem nach mehreren Kontakten mit dem Virus oder Impfstoff aufgebaut hat.',
+    'PEM': 'Post-exertionelle Malaise: Schon nach kleiner Anstrengung verschlechtert sich der Zustand für Tage deutlich.',
+    'Pacing': 'Die eigenen Kräfte genau einteilen und unter der Belastungsgrenze bleiben, um Rückfälle zu vermeiden.',
+    'vorher eher schädlich': 'Ohne Sauerstoffbedarf kämpft das Immunsystem noch gegen das Virus. Kortison würde diese Abwehr schwächen, statt nur die schädliche Entzündung zu dämpfen.'
+  },
   flashcards: [
     { q: 'Über welchen Rezeptor dringt SARS-CoV-2 in die Zelle ein?', a: 'ACE2 (mit der Protease TMPRSS2).' },
     { q: 'Goldstandard der COVID-19-Diagnostik?', a: 'RT-PCR aus Nasen-/Rachenabstrich.' },

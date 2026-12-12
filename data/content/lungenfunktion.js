@@ -52,6 +52,26 @@ STUDY_CONTENT.add({
     { text: 'Interpretation nach ERS/ATS 2022 mit GLI-Sollwerten und unterer Normgrenze (LLN/z-Score) statt starrer Prozentgrenzen (≥ 80 % Soll, Tiffeneau ≥ 70 %); für die COPD-Diagnose wird in der Praxis weiter FEV₁/FVC < 0,7 nach Bronchodilatation verwendet.', ref: 'ERS/ATS 2022; NVL COPD 2021' },
     { text: 'Reversibilität: Kriterium ≥ 12 % und ≥ 200 ml FEV₁-Anstieg (NVL); ERS/ATS 2022 schlägt > 10 % des Sollwerts vor. Die Lernkarten-Angabe „≥ 15 %“ ist veraltet.', ref: 'NVL Asthma 2020; ERS/ATS 2022' }
   ],
+  notes: {
+    'Residualvolumen RV': 'Die Luft, die nach maximaler Ausatmung immer in der Lunge bleibt. Man kann sie nicht ausatmen, darum misst die Spirometrie (die nur bewegte Luft misst) sie nicht.',
+    'Funktionelle Residualkapazität FRC': 'Die Luftmenge in der Lunge nach einer ganz normalen, entspannten Ausatmung. Sie ist der Sauerstoff-„Vorrat“ zwischen zwei Atemzügen.',
+    'Bodyplethysmographie': 'Der Patient sitzt in einer luftdichten Kabine. Aus den Druckänderungen beim Atmen berechnet man auch die Luft, die man nicht ausatmen kann (RV, TLC), und den Atemwegswiderstand.',
+    'Tiffeneau-Index': 'Anteil der Vitalkapazität, der in der ersten Sekunde ausgeatmet wird. Gesund etwa 75–80 %. Ist er erniedrigt, sind die Atemwege eng: Obstruktion.',
+    'MEF 75/50/25': 'Ausatemfluss, wenn noch 75, 50 oder 25 % der Vitalkapazität in der Lunge sind. Die späten Werte (50/25) zeigen vor allem die kleinen Atemwege.',
+    'unteren Normgrenze (LLN, z-Score < −1,645)': 'LLN = lower limit of normal. Der Wert liegt unter dem, was 95 % der gesunden Gleichaltrigen gleicher Größe erreichen. Das ist fairer als eine feste Grenze wie 0,7, besonders bei Älteren.',
+    '„durchhängender“ exspiratorischer Schenkel': 'Bei Obstruktion fällt der Fluss nach der Spitze schnell ab, die Kurve ist nach innen gebogen (konkav), statt gerade abzufallen.',
+    'Knick („Kirchturmform“)': 'Beim Emphysem kollabieren die schlaffen Bronchien kurz nach Beginn der Ausatmung. Der Fluss bricht plötzlich ein, die Kurve sieht aus wie ein spitzer Kirchturm.',
+    'ITGV/FRC ↑ (Überblähung)': 'Bei Obstruktion kommt beim Ausatmen nicht alle Luft heraus. Sie bleibt gefangen, die Lunge ist dauerhaft „zu voll“.',
+    'Resistance': 'Atemwegswiderstand: wie schwer die Luft durch die Bronchien strömt. Erhöht bei enger Bronchien (Obstruktion).',
+    'Compliance ↓': 'Compliance = Dehnbarkeit der Lunge. Eine vernarbte (fibrotische) Lunge ist steif, man braucht viel Kraft für wenig Volumen.',
+    'Beweis nur bodyplethysmographisch': 'Eine kleine VC kann auch durch gefangene Luft bei Obstruktion entstehen. Nur eine verkleinerte totale Lungenkapazität (TLC) beweist, dass die Lunge wirklich kleiner ist.',
+    'Diffusionskapazität (DLCO, CO-Transferfaktor)': 'Misst, wie gut ein Gas (kleine Menge CO) von den Alveolen ins Blut übertritt. Sie fällt, wenn die Membran verdickt ist (Fibrose), Alveolen zerstört sind (Emphysem) oder wenig Blut vorbeifließt.',
+    'normal bei Asthma (DD COPD/Emphysem)': 'Beim Asthma sind nur die Bronchien eng, die Alveolen sind intakt. Beim Emphysem sind sie zerstört. Eine normale DLCO spricht darum gegen ein Emphysem.',
+    'Ergospirometrie': 'Lungenfunktion während Belastung auf dem Fahrrad: Man misst Sauerstoffaufnahme und CO₂-Abgabe und sieht, ob Herz oder Lunge die Leistung begrenzt.',
+    'Bronchospasmolysetest': 'Man misst die FEV₁, gibt ein bronchienerweiterndes Spray und misst erneut. Wird die Obstruktion deutlich besser (reversibel), spricht das für Asthma.',
+    'Bronchiale Provokation (Methacholin)': 'Der Patient inhaliert steigende Mengen eines Reizstoffs. Überempfindliche Bronchien (Asthma) verengen sich schon bei kleinen Mengen. So findet man Asthma auch bei sonst normaler Lungenfunktion.',
+    'mitarbeitsabhängig': 'Die Werte stimmen nur, wenn der Patient wirklich maximal ein- und schnell ausatmet. Darum mindestens drei gleich gute Versuche.'
+  },
   flashcards: [
     { q: 'Wie lautet der Tiffeneau-Index?', a: 'FEV₁ / VC (bzw. FVC) – relativer Anteil der in 1 s ausatembaren Vitalkapazität.' },
     { q: 'Leitbefund einer obstruktiven Ventilationsstörung?', a: 'FEV₁/FVC erniedrigt (< LLN bzw. < 0,7).' },

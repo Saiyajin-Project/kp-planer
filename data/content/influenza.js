@@ -56,6 +56,23 @@ STUDY_CONTENT.add({
     { text: 'Für Personen ab 60 Jahren empfiehlt die STIKO einen Hochdosis- oder MF59-adjuvantierten Impfstoff (Quelle: tetravalenter Spaltimpfstoff). Seit 2024/25 sind die Impfstoffe trivalent, da die B/Yamagata-Linie nicht mehr zirkuliert.', ref: 'STIKO-Empfehlungen (2025)' },
     { text: 'Neuraminidasehemmer bei hospitalisierten oder schwer kranken Patienten auch nach mehr als 48 Stunden Symptomdauer geben.', ref: 'S3-Leitlinie CAP (AWMF 2021); RKI-Ratgeber Influenza (2023)' }
   ],
+  notes: {
+    'segmentiertes RNA-Genom': 'Das Erbgut liegt in acht getrennten Stücken vor. Darum können zwei Viren in einer Zelle ihre Stücke tauschen und ein neues Virus bilden.',
+    'Hämagglutinin (H) und Neuraminidase (N)': 'Zwei Oberflächeneiweiße: Hämagglutinin hilft beim Eintritt in die Zelle, Neuraminidase beim Verlassen. Gegen sie richten sich Antikörper und Impfung.',
+    'Antigendrift': 'Kleine, laufende Veränderungen der Oberflächeneiweiße. Die alte Immunität schützt nur noch teilweise, darum jedes Jahr neue Grippewellen und neue Impfstoffe.',
+    'Antigenshift (Reassortment → Pandemie)': 'Zwei verschiedene Viren (z. B. Vogel und Mensch) tauschen ganze Gensegmente. Es entsteht ein völlig neuer Subtyp, gegen den niemand immun ist.',
+    '„zweiter Fiebergipfel“': 'Der Patient wird zunächst besser, dann steigt das Fieber erneut. Typisches Zeichen einer bakteriellen Pneumonie, die sich auf die Grippe setzt.',
+    'Rhabdomyolyse': 'Muskelzellen zerfallen, ihr Inhalt (Myoglobin, CK) geht ins Blut. Er kann die Nieren schädigen.',
+    'Multiplex': 'Ein PCR-Test, der gleichzeitig nach mehreren Viren sucht (Grippe, Corona, RSV).',
+    '(Reye-Syndrom)': 'Seltene, gefährliche Leber- und Hirnschädigung bei Kindern, die bei Virusinfekten ASS bekommen.',
+    'Baloxavir (Einmalgabe)': 'Grippemittel mit anderem Angriffspunkt: Es hemmt die Vermehrung des Virus. Eine einzige Tablette reicht.',
+    'MF59-adjuvantiertem Impfstoff': 'Impfstoff mit Wirkverstärker (Adjuvans MF59), der die schwächere Immunantwort älterer Menschen anregt.',
+    'Indikationsimpfung': 'Impfung nicht für alle, sondern für Menschen mit besonderem Risiko (Grunderkrankung, Schwangerschaft).',
+    'Kohorte': 'Mehrere Patienten mit derselben Infektion werden zusammen in einem Zimmer isoliert.',
+    'Postexpositionsprophylaxe': 'Vorbeugende Medikamenteneinnahme nach engem Kontakt zu einem Erkrankten, damit man selbst nicht erkrankt.',
+    'zoonotischer Influenza': 'Grippe, die von Tieren auf Menschen übergeht (z. B. Vogelgrippe).',
+    '„grippalem Infekt“': 'Gewöhnliche Erkältung durch andere Viren. Beginnt langsam und verläuft milder, ist keine echte Grippe.'
+  },
   flashcards: [
     { q: 'Was ist der Unterschied zwischen Antigendrift und Antigenshift?', a: 'Drift = Punktmutationen → saisonale Epidemien (A und B); Shift = Austausch ganzer Gensegmente (nur A) → Pandemien.' },
     { q: 'Inkubationszeit der Influenza?', a: 'Etwa 1–2 Tage.' },

@@ -57,6 +57,26 @@ STUDY_CONTENT.add({
     { text: 'Die Quelle nennt NIV als Standard bei mildem bis moderatem ARDS. Laut Leitlinien höchstens Versuch bei leichter Hypoxämie unter engmaschiger Überwachung; bei Versagen frühe Intubation, da verzögerte Intubation die Letalität erhöht.', ref: 'S3-Leitlinie Invasive Beatmung (AWMF 2017); ESICM (2023)' },
     { text: 'Bauchlagerung (≥ 16 h/Tag bei paO₂/FiO₂ < 150 mmHg) ist eine der wenigen Maßnahmen mit Letalitätssenkung und fehlt in der Quelle.', ref: 'S3-Leitlinie Invasive Beatmung (AWMF 2017)' }
   ],
+  notes: {
+    'alveolokapillären Membran': 'Die hauchdünne Wand zwischen Alveole und Kapillare, durch die Sauerstoff ins Blut geht.',
+    'Permeabilitätsödem': 'Die Wände sind undicht geworden, eiweißreiche Flüssigkeit läuft in die Alveolen. Anders als beim Herzödem liegt es nicht an hohem Druck.',
+    'Surfactantverlust': 'Surfactant ist ein Film in den Alveolen, der verhindert, dass sie zusammenfallen. Fehlt er, kollabieren Alveolen beim Ausatmen.',
+    'intrapulmonaler Rechts-links-Shunt': 'Blut fließt an Alveolen vorbei, die mit Flüssigkeit gefüllt oder kollabiert sind, und nimmt dort keinen Sauerstoff auf. Darum hilft mehr Sauerstoff kaum.',
+    'Horovitz-Quotient': 'paO₂ geteilt durch den Sauerstoffanteil der Einatemluft (FiO₂). Zeigt, wie gut die Lunge Sauerstoff aufnimmt, egal wie viel man gibt. Gesund etwa 450.',
+    'TRALI': 'Transfusionsassoziierte akute Lungeninsuffizienz: Antikörper im Spenderblut lösen in der Lunge des Empfängers ein Permeabilitätsödem aus.',
+    '„weiße Lunge“': 'Beide Lungen sind im Röntgen fast komplett weiß, weil fast alle Alveolen mit Flüssigkeit gefüllt sind.',
+    'Standardkörpergewicht': '„Ideales“ Gewicht, berechnet aus Größe und Geschlecht. Die Lungengröße hängt von der Körpergröße ab, nicht vom Bauchfett.',
+    'Plateaudruck': 'Druck in den Alveolen am Ende der Einatmung, wenn kein Luftstrom mehr fließt. Über 30 cmH₂O werden die Alveolen überdehnt und geschädigt.',
+    'Driving Pressure': 'Plateaudruck minus PEEP: der Druck, der für jeden Atemzug aufgewendet wird. Je niedriger, desto schonender.',
+    'PEEP': 'Positiver Druck am Ende der Ausatmung. Er hält die Alveolen offen, damit sie nicht bei jedem Atemzug zusammenfallen und wieder aufreißen.',
+    'permissive Hyperkapnie': 'Man nimmt ein erhöhtes CO₂ bewusst hin, weil kleine Atemzüge die Lunge schonen. Das ist weniger schädlich als eine Überdehnung der Lunge.',
+    'Bauchlagerung': 'In Bauchlage werden die gut durchbluteten Rückenpartien der Lunge besser belüftet. Senkt beim schweren ARDS die Sterblichkeit.',
+    'vv-ECMO': 'Veno-venöse ECMO: Blut wird aus einer Vene entnommen, in einer Maschine mit Sauerstoff beladen und zurückgegeben. Die Lunge kann sich ausruhen.',
+    'VAP-Prävention': 'Maßnahmen gegen beatmungsassoziierte Pneumonie (Ventilator-Associated Pneumonia): Oberkörper hoch, Mundpflege, Beatmung so kurz wie möglich.',
+    'HFNC': 'High-Flow-Nasenkanüle: angewärmter, befeuchteter Sauerstoff mit sehr hohem Fluss über die Nase. Sie entlastet die Atmung etwas.',
+    'TACO': 'Transfusionsassoziierte Kreislaufüberladung: zu viel Flüssigkeit durch Transfusion, ein Lungenödem durch Druck (wie bei Herzinsuffizienz).',
+    'Fluid Lung': 'Lungenödem durch Überwässerung, weil die Nieren kein Wasser ausscheiden.'
+  },
   flashcards: [
     { q: 'Wie berechnet man den Horovitz-Quotienten?', a: 'paO₂ (mmHg) geteilt durch FiO₂ (als Dezimalzahl).' },
     { q: 'Schweregrade des ARDS nach Berlin-Definition?', a: 'Mild 201–300, moderat 101–200, schwer ≤ 100 mmHg, jeweils bei PEEP ≥ 5 cmH₂O.' },

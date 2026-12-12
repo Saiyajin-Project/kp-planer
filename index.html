@@ -236,6 +236,15 @@ ul.hy{margin:.5rem 0;padding-left:1.25rem} ul.hy li{margin:.25rem 0}
 .rsec .mix td:first-child{font-weight:600}
 .rsec dl.abbr{display:grid;grid-template-columns:max-content 1fr;gap:.25rem 1rem;margin:.5rem 0} .rsec dl.abbr dt{font-weight:600} .rsec dl.abbr dd{margin:0}
 .rsec .readbtn{margin-top:1rem;display:flex;justify-content:flex-end}
+/* Erklär-Notizen */
+.exw{all:unset;cursor:pointer;color:inherit;font:inherit;text-decoration:underline dotted var(--accent);text-decoration-thickness:2px;text-underline-offset:.2em;border-radius:.2rem}
+.exw:hover,.exw.on{background:var(--accent-soft)}
+.exw:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.exbox{margin:.5rem 0 .25rem;padding:.625rem .875rem;background:var(--panel2);border-left:3px solid var(--accent);border-radius:.25rem .625rem .625rem .25rem;font-family:var(--ui);font-size:.9375rem;line-height:1.55;color:var(--text);animation:biteIn .18s var(--ease)}
+.exbox .exk{font-size:.75rem;font-weight:600;color:var(--accent);margin-bottom:.125rem}
+.exbox b{background:none!important}
+.exhint{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.exbox{animation:none}}
 /* Häppchen-Modus */
 .bite{max-width:var(--readw);margin:0 auto;scroll-margin-top:4.5rem}
 .bite-top{position:sticky;top:3.5rem;z-index:5;background:var(--bg);padding:.5rem 0 .75rem;margin-bottom:.25rem}
