@@ -86,7 +86,9 @@ STUDY_CONTENT.add({
     'Nachschleppen': 'Eine Brustkorbseite bewegt sich beim Atmen weniger und später als die andere.',
     'Spannungspneu': 'Luft strömt bei jedem Atemzug in den Pleuraraum, kann aber nicht entweichen (Ventilmechanismus). Der Druck schiebt das Mediastinum zur Gegenseite und drückt die großen Venen ab: Schock.',
     'dreischichtig/maulvoll': 'Bei Bronchiektasen sammelt sich viel Sekret in den erweiterten Bronchien und wird morgens „mundvoll“ abgehustet. Im Glas trennt es sich in drei Schichten (Schaum, Schleim, Eiter).',
-    'Asthma cardiale': 'Atemnot mit Giemen durch Linksherzschwäche: Gestaute Flüssigkeit lässt die Bronchialwand anschwellen, das klingt wie Asthma, die Ursache ist aber das Herz.'
+    'Asthma cardiale': 'Atemnot mit Giemen durch Linksherzschwäche: Gestaute Flüssigkeit lässt die Bronchialwand anschwellen, das klingt wie Asthma, die Ursache ist aber das Herz.',
+    'COPD': 'Chronic Obstructive Pulmonary Disease, chronisch obstruktive Lungenerkrankung: dauerhafte, nicht vollständig reversible Atemwegsverengung, meist durch Rauchen.',
+    'LAE': 'Lungenarterienembolie: Ein Blutgerinnsel (meist aus den Beinvenen) verstopft eine Lungenarterie.'
   },
   flashcards: [
     { q: 'Normale Atemfrequenz beim Erwachsenen?', a: 'Ca. 12–20/min; > 20/min = Tachypnoe.' },

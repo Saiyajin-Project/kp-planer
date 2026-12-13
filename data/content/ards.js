@@ -75,7 +75,20 @@ STUDY_CONTENT.add({
     'VAP-Prävention': 'Maßnahmen gegen beatmungsassoziierte Pneumonie (Ventilator-Associated Pneumonia): Oberkörper hoch, Mundpflege, Beatmung so kurz wie möglich.',
     'HFNC': 'High-Flow-Nasenkanüle: angewärmter, befeuchteter Sauerstoff mit sehr hohem Fluss über die Nase. Sie entlastet die Atmung etwas.',
     'TACO': 'Transfusionsassoziierte Kreislaufüberladung: zu viel Flüssigkeit durch Transfusion, ein Lungenödem durch Druck (wie bei Herzinsuffizienz).',
-    'Fluid Lung': 'Lungenödem durch Überwässerung, weil die Nieren kein Wasser ausscheiden.'
+    'Fluid Lung': 'Lungenödem durch Überwässerung, weil die Nieren kein Wasser ausscheiden.',
+    'ARDS': 'Acute Respiratory Distress Syndrome, akutes Lungenversagen: Die Lungenkapillaren werden durchlässig, die Alveolen laufen voll Flüssigkeit, es entsteht eine schwere Hypoxie trotz Sauerstoffgabe.',
+    'BAL': 'Bronchoalveoläre Lavage: In der Bronchoskopie wird Kochsalzlösung in ein Lungensegment gespült und wieder abgesaugt; die Flüssigkeit wird auf Zellen und Erreger untersucht.',
+    'BGA': 'Blutgasanalyse: misst pO₂, pCO₂, pH, Bikarbonat und Base Excess im (meist arteriellen) Blut.',
+    'CAP': 'Community-Acquired Pneumonia, ambulant erworbene Pneumonie: außerhalb des Krankenhauses entstanden (bzw. in den ersten 48 h nach Aufnahme).',
+    'COVID-19': 'Coronavirus Disease 2019: die Erkrankung durch das Virus SARS-CoV-2.',
+    'CO₂': 'Kohlendioxid: Endprodukt des Stoffwechsels, wird über die Lunge abgeatmet. Steigt es im Blut, ist die Ventilation zu gering.',
+    'CT': 'Computertomographie: Röntgen-Schnittbilder; deutlich genauer als das Röntgenbild, aber mit höherer Strahlendosis.',
+    'FiO₂': 'Inspiratorische Sauerstofffraktion: Anteil von Sauerstoff im eingeatmeten Gas (Raumluft 0,21 = 21 %, reiner Sauerstoff 1,0).',
+    'LV': 'Linker Ventrikel (linke Herzkammer).',
+    'NIV': 'Nicht-invasive Beatmung: Beatmung über eine dicht sitzende Maske statt über einen Tubus; der Patient bleibt wach und kann sprechen.',
+    'NT-proBNP': 'Herzhormon-Vorstufe, die bei Dehnung der Herzkammern freigesetzt wird. Hoch bei Herzinsuffizienz und Rechtsherzbelastung; ein normaler Wert macht eine kardiale Ursache unwahrscheinlich.',
+    'SpO₂': 'Sauerstoffsättigung, gemessen mit dem Pulsoxymeter (S = Sättigung, p = pulsoxymetrisch). Normal ≥ 94–95 %.',
+    'cmH₂O': 'Zentimeter Wassersäule: Druckeinheit in der Beatmung (1 cmH₂O ≈ 0,74 mmHg).'
   },
   flashcards: [
     { q: 'Wie berechnet man den Horovitz-Quotienten?', a: 'paO₂ (mmHg) geteilt durch FiO₂ (als Dezimalzahl).' },

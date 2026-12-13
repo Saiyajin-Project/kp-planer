@@ -71,7 +71,22 @@ STUDY_CONTENT.add({
     'Unterkieferprotrusionsschiene': 'Zahnschiene, die den Unterkiefer im Schlaf nach vorn schiebt. Die Zunge geht mit, der Rachen bleibt offener.',
     'Hypoglossusnerv-Stimulation': 'Ein implantierter „Schrittmacher“ reizt im Schlaf den Zungennerv. Die Zunge wird nach vorn gespannt und blockiert den Rachen nicht.',
     'Bilevel': 'Beatmungsgerät mit zwei Druckstufen: höher beim Einatmen (unterstützt), niedriger beim Ausatmen. Hilft, CO₂ abzuatmen.',
-    'Adaptive Servoventilation (ASV)': 'Spezielles Gerät gegen zentrale Apnoen, das die Atmung gleichmäßig macht. Bei schwacher Pumpfunktion des Herzens erhöhte es in einer Studie die Sterblichkeit.'
+    'Adaptive Servoventilation (ASV)': 'Spezielles Gerät gegen zentrale Apnoen, das die Atmung gleichmäßig macht. Bei schwacher Pumpfunktion des Herzens erhöhte es in einer Studie die Sterblichkeit.',
+    'AHI': 'Apnoe-Hypopnoe-Index: Atemaussetzer und Abflachungen pro Stunde Schlaf. Ab 5 krankhaft, ab 30 schwer.',
+    'BGA': 'Blutgasanalyse: misst pO₂, pCO₂, pH, Bikarbonat und Base Excess im (meist arteriellen) Blut.',
+    'BMI': 'Body-Mass-Index: Gewicht in kg geteilt durch Größe in m zum Quadrat. Ab 30 Adipositas.',
+    'EEG': 'Elektroenzephalogramm: Ableitung der Hirnströme; im Schlaflabor zur Bestimmung der Schlafstadien.',
+    'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft (normal ≥ 50 %).',
+    'EKG': 'Elektrokardiogramm: Ableitung der elektrischen Herzaktivität.',
+    'EMG': 'Elektromyogramm: Ableitung der Muskelaktivität; im Schlaflabor z. B. Kinn- und Beinmuskeln.',
+    'EOG': 'Elektrookulogramm: Ableitung der Augenbewegungen; erkennt den REM-Schlaf.',
+    'HFrEF': 'Heart Failure with reduced Ejection Fraction: Herzinsuffizienz mit eingeschränkter Pumpleistung (EF ≤ 40 %).',
+    'HNO': 'Hals-Nasen-Ohren-Heilkunde.',
+    'KHK': 'Koronare Herzkrankheit: Verengung der Herzkranzgefäße durch Arteriosklerose.',
+    'NIV': 'Nicht-invasive Beatmung: Beatmung über eine dicht sitzende Maske statt über einen Tubus; der Patient bleibt wach und kann sprechen.',
+    'OSA': 'Obstruktive Schlafapnoe: Im Schlaf fallen die oberen Atemwege zusammen, die Atmung setzt trotz Atemanstrengung aus.',
+    'SpO₂': 'Sauerstoffsättigung, gemessen mit dem Pulsoxymeter (S = Sättigung, p = pulsoxymetrisch). Normal ≥ 94–95 %.',
+    'paCO₂': 'Arterieller Kohlendioxid-Partialdruck: normal 35–45 mmHg. Zeigt direkt, wie gut die Lunge ventiliert.'
   },
   flashcards: [
     { q: 'Ab welcher Dauer spricht man von einer Apnoe?', a: 'Atemstillstand ≥ 10 Sekunden.' },

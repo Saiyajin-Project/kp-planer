@@ -75,7 +75,19 @@ STUDY_CONTENT.add({
     'Aspergillom': 'Ein Knäuel aus Pilzfäden („Pilzball“), das in einer alten Lungenhöhle wächst, ohne das Gewebe zu durchdringen.',
     '„Luftsichel“': 'Ein sichelförmiger Luftsaum zwischen Pilzball und Höhlenwand im CT.',
     '„Halo-Zeichen“': 'Knoten mit einem milchigen Hof (Einblutung) im CT. Früher Hinweis auf eine invasive Pilzinfektion beim Immungeschwächten.',
-    'Galaktomannan': 'Bestandteil der Aspergillus-Zellwand. Sein Nachweis in Blut oder Lungenspülung spricht für eine invasive Aspergillose.'
+    'Galaktomannan': 'Bestandteil der Aspergillus-Zellwand. Sein Nachweis in Blut oder Lungenspülung spricht für eine invasive Aspergillose.',
+    'AV': 'Atrioventrikulär: zwischen Vorhof und Kammer; ein AV-Block ist eine Leitungsstörung an dieser Stelle.',
+    'BAL': 'Bronchoalveoläre Lavage: In der Bronchoskopie wird Kochsalzlösung in ein Lungensegment gespült und wieder abgesaugt; die Flüssigkeit wird auf Zellen und Erreger untersucht.',
+    'CT': 'Computertomographie: Röntgen-Schnittbilder; deutlich genauer als das Röntgenbild, aber mit höherer Strahlendosis.',
+    'DD': 'Differenzialdiagnose: andere Erkrankungen, die ähnliche Beschwerden machen und ausgeschlossen werden müssen.',
+    'DLCO': 'Diffusionskapazität für Kohlenmonoxid: misst, wie gut Gas aus den Alveolen ins Blut übertritt. Erniedrigt bei Emphysem, Lungenfibrose und Lungengefäßerkrankungen.',
+    'EKG': 'Elektrokardiogramm: Ableitung der elektrischen Herzaktivität.',
+    'HLA': 'Humane Leukozyten-Antigene: Gewebemerkmale des Immunsystems; bestimmte HLA-Typen erhöhen das Risiko für Autoimmunerkrankungen.',
+    'HR-CT': 'Hochauflösende CT mit dünnen Schichten: zeigt feine Lungenstrukturen, z. B. Fibrose oder Milchglas.',
+    'IgE': 'Immunglobulin E: Antikörper der allergischen Sofortreaktion; erhöht bei allergischem Asthma.',
+    'NSAR': 'Nichtsteroidale Antirheumatika: Schmerz- und Entzündungshemmer wie Ibuprofen, Diclofenac, ASS.',
+    'PET': 'Positronen-Emissions-Tomographie: zeigt mit radioaktivem Zucker, wo Gewebe besonders stoffwechselaktiv ist (Tumor, Entzündung).',
+    'TNF': 'Tumornekrosefaktor: Entzündungsbotenstoff; TNF-Hemmer (z. B. Infliximab) sind eine Reservetherapie bei Sarkoidose.'
   },
   flashcards: [
     { q: 'Trias des Löfgren-Syndroms?', a: 'Bihiläre Lymphadenopathie, Erythema nodosum, Sprunggelenksarthritis (+ Fieber).' },

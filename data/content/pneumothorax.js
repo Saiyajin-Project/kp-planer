@@ -82,7 +82,17 @@ STUDY_CONTENT.add({
     'Reexpansionsödem': 'Wird eine lange kollabierte Lunge sehr schnell wieder entfaltet, werden ihre Gefäße undicht. Flüssigkeit tritt aus, ein Lungenödem auf dieser Seite entsteht.',
     'an drei Seiten': 'Ein Verband, der an drei Seiten abgeklebt ist, wirkt als Ventil: Beim Einatmen saugt er sich an, beim Ausatmen kann Luft an der offenen Seite entweichen.',
     'atemabhängig blubbert (Fistel)': 'Blasen bei jedem Atemzug bedeuten: Aus der Lunge strömt noch Luft nach. Wird die Drainage abgeklemmt, staut sich diese Luft und es kann ein Spannungspneumothorax entstehen.',
-    'Gefäß-Nerven-Bündel am Unterrand': 'Interkostalarterie, -vene und -nerv laufen in einer Rinne am unteren Rand jeder Rippe. Wer am Oberrand der unteren Rippe sticht, verfehlt sie.'
+    'Gefäß-Nerven-Bündel am Unterrand': 'Interkostalarterie, -vene und -nerv laufen in einer Rinne am unteren Rand jeder Rippe. Wer am Oberrand der unteren Rippe sticht, verfehlt sie.',
+    'COPD': 'Chronic Obstructive Pulmonary Disease, chronisch obstruktive Lungenerkrankung: dauerhafte, nicht vollständig reversible Atemwegsverengung, meist durch Rauchen.',
+    'CT': 'Computertomographie: Röntgen-Schnittbilder; deutlich genauer als das Röntgenbild, aber mit höherer Strahlendosis.',
+    'ICR': 'Interkostalraum: Zwischenrippenraum; gezählt von oben (2. ICR liegt unter der 2. Rippe).',
+    'MCL': 'Medioklavikularlinie: senkrechte Linie durch die Mitte des Schlüsselbeins.',
+    'OP': 'Operation.',
+    'PSP': 'Primärer Spontanpneumothorax: ohne bekannte Lungenerkrankung, typisch bei jungen, schlanken Männern (geplatzte Bläschen an der Spitze).',
+    'SSP': 'Sekundärer Spontanpneumothorax: bei vorbestehender Lungenerkrankung (z. B. COPD); gefährlicher, weil die Reserve fehlt.',
+    'VATS': 'Video-assistierte Thorakoskopie: Operation am Brustkorb über kleine Schnitte mit Kamera.',
+    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene (z. B. V. jugularis interna), Spitze vor dem rechten Vorhof.',
+    'cmH₂O': 'Zentimeter Wassersäule: Druckeinheit in der Beatmung (1 cmH₂O ≈ 0,74 mmHg).'
   },
   flashcards: [
     { q: 'Typischer Patient mit primärem Spontanpneumothorax?', a: 'Junger, großer, schlanker Mann, Raucher.' },

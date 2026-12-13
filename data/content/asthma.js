@@ -81,7 +81,21 @@ STUDY_CONTENT.add({
     'Magnesiumsulfat': 'Magnesium entspannt die glatte Muskulatur der Bronchien. Reserve-Medikament im schweren Anfall.',
     'keine Sedativa': 'Beruhigungsmittel dämpfen den Atemantrieb. Ein erschöpfter Asthmapatient kann dann aufhören zu atmen.',
     'Hypokaliämie': 'β₂-Mimetika treiben Kalium in die Zellen, der Blutspiegel sinkt. Bei hohen Dosen Kalium kontrollieren (Herzrhythmus).',
-    'Mundsoor': 'Pilzbefall im Mund, weil das Kortison dort die lokale Abwehr schwächt. Darum nach dem Inhalieren Mund spülen oder etwas essen.'
+    'Mundsoor': 'Pilzbefall im Mund, weil das Kortison dort die lokale Abwehr schwächt. Darum nach dem Inhalieren Mund spülen oder etwas essen.',
+    'AERD': 'Aspirin-Exacerbated Respiratory Disease, Analgetika-Asthma: ASS und andere NSAR lösen Asthmaanfälle aus, meist mit Nasenpolypen.',
+    'AF': 'Atemfrequenz: Atemzüge pro Minute (normal 12–20/min).',
+    'ASS': 'Acetylsalicylsäure (Aspirin): Schmerzmittel und Thrombozytenhemmer.',
+    'Anti-IL-5': 'Antikörper gegen Interleukin 5, den Botenstoff, der eosinophile Granulozyten bildet und aktiviert. Wirkt deshalb beim eosinophilen schweren Asthma.',
+    'IL': 'Interleukin: Botenstoff des Immunsystems; die Zahl (IL-4, IL-5 …) bezeichnet den jeweiligen Stoff, ein R dahinter seinen Rezeptor.',
+    'Anti-TSLP': 'Antikörper gegen TSLP (thymisches stromales Lymphopoietin), einen Alarmstoff der Bronchialschleimhaut, der die Entzündung ganz am Anfang anstößt.',
+    'COPD': 'Chronic Obstructive Pulmonary Disease, chronisch obstruktive Lungenerkrankung: dauerhafte, nicht vollständig reversible Atemwegsverengung, meist durch Rauchen.',
+    'FEV₁': 'Forced Expiratory Volume in 1 Sekunde, Einsekundenkapazität: Luftmenge, die nach tiefer Einatmung in der ersten Sekunde maximal ausgeatmet wird.',
+    'FVC': 'Forcierte Vitalkapazität: Luftmenge, die nach tiefer Einatmung mit voller Kraft insgesamt ausgeatmet wird.',
+    'HF': 'Herzfrequenz: Schläge pro Minute.',
+    'IgE': 'Immunglobulin E: Antikörper der allergischen Sofortreaktion; erhöht bei allergischem Asthma.',
+    'LLN': 'Lower Limit of Normal, untere Normgrenze: Wert, unter dem nur 5 % der gesunden Menschen gleichen Alters, Geschlechts und gleicher Größe liegen.',
+    'NSAR': 'Nichtsteroidale Antirheumatika: Schmerz- und Entzündungshemmer wie Ibuprofen, Diclofenac, ASS.',
+    'SpO₂': 'Sauerstoffsättigung, gemessen mit dem Pulsoxymeter (S = Sättigung, p = pulsoxymetrisch). Normal ≥ 94–95 %.'
   },
   flashcards: [
     { q: 'Definition Asthma bronchiale?', a: 'Chronische Atemwegsentzündung mit Hyperreagibilität und variabler, reversibler Obstruktion.' },

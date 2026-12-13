@@ -330,24 +330,47 @@ function save(auto) {
 }
 
 // ---------- Inhaltspakete, die nach der Installation dazukommen (Tablet: vom PC geladen) ----------
-const PACK_STORE = 'kp_packs_v1';
+const PACK_STORE = 'kp_packs_v1';   // alter Speicherort (localStorage), wird beim ersten Speichern übernommen
 function storedPacks() { try { return JSON.parse(localStorage.getItem(PACK_STORE)) || {}; } catch (e) { return {}; } }
+// IndexedDB statt localStorage: Pakete mit Bildern sind zusammen viel größer als die ~5–10 MB von localStorage
+function packDb() {
+  return new Promise((ok, no) => {
+    if (!window.indexedDB) return no(new Error('kein IndexedDB'));
+    const r = indexedDB.open('kp_packs', 1);
+    r.onupgradeneeded = () => r.result.createObjectStore('packs');
+    r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error);
+  });
+}
+async function packsGet() {
+  try {
+    const db = await packDb();
+    const v = await new Promise(ok => { const q = db.transaction('packs').objectStore('packs').get('all'); q.onsuccess = () => ok(q.result); q.onerror = () => ok(null); });
+    return v && Object.keys(v).length ? v : storedPacks();
+  } catch (e) { return storedPacks(); }
+}
+async function packsPut(v) {
+  try {
+    const db = await packDb();
+    await new Promise((ok, no) => { const t = db.transaction('packs', 'readwrite'); t.objectStore('packs').put(v, 'all'); t.oncomplete = ok; t.onerror = t.onabort = () => no(t.error); });
+    localStorage.removeItem(PACK_STORE); return true;
+  } catch (e) { try { localStorage.setItem(PACK_STORE, JSON.stringify(v)); return true; } catch (e2) { return false; } }
+}
 async function fetchPacks() {
   if (!window.STUDY_SYNC || !SYNC_BASE) return 0;
   const base = syncFrom || SYNC_BASE;
   const r = await fetch(base + '/content/manifest', { cache: 'no-store' }); if (!r.ok) return 0;
-  const man = await r.json(), have = storedPacks(), bundled = window.CONTENT_SHA || {};
+  const man = await r.json(), have = await packsGet(), bundled = window.CONTENT_SHA || {};
   let changed = 0;
   for (const [file, sha] of Object.entries(man)) {
     if (bundled[file] === sha || (have[file] && have[file].sha === sha)) continue;
     const t = await fetch(base + '/content/' + encodeURIComponent(file), { cache: 'no-store' }); if (!t.ok) continue;
     have[file] = { sha, js: await t.text() }; changed++;
   }
-  if (changed) { try { localStorage.setItem(PACK_STORE, JSON.stringify(have)); } catch (e) {} }
-  return changed;
+  // nur melden (und neu laden), wenn wirklich gespeichert – sonst liefe das Neuladen im Kreis
+  return changed && await packsPut(have) ? changed : 0;
 }
-function loadStoredPacks() {
-  const have = storedPacks(), bundled = window.CONTENT_SHA || {};
+async function loadStoredPacks() {
+  const have = await packsGet(), bundled = window.CONTENT_SHA || {};
   for (const [file, p] of Object.entries(have)) {
     if (bundled[file] === p.sha) continue;
     try { (0, eval)(p.js); } catch (e) { console.warn('Paket', file, e); }
@@ -850,18 +873,32 @@ function itemLine(it) {
 
 // Erklär-Notizen: Pakete können `notes: { 'Begriff im Text': 'Erklärung' }` mitbringen.
 // Das erste Vorkommen wird unterstrichen; antippen öffnet die Erklärung wie einen Kommentar unter der Zeile.
+// Abkürzung (z. B. COPD, NT-proBNP): in jedem Abschnitt antippbar, nicht nur beim ersten Vorkommen
+function isAbbr(k) { const up = (k.match(/[A-ZÄÖÜ]/g) || []).length; return /^[A-Za-zÄÖÜäöüß0-9₀-₉-]{2,12}$/.test(k) && up >= 2 && up * 2 >= (k.match(/[A-Za-zÄÖÜäöüß]/g) || []).length; }
+// Fundstelle nur an Wortgrenzen: „SCLC“ nie mitten in „NSCLC“
+function findKey(txt, k) {
+  const al = c => /[A-Za-zÄÖÜäöüß0-9]/.test(c || '');
+  for (let i = txt.indexOf(k); i >= 0; i = txt.indexOf(k, i + 1))
+    if (!(al(k[0]) && al(txt[i - 1])) && !(al(k[k.length - 1]) && al(txt[i + k.length]))) return i;
+  return -1;
+}
 function applyNotes(root, notes) {
   const keys = Object.keys(notes || {}).filter(Boolean).sort((a, b) => b.length - a.length);
   if (!root || !keys.length) return 0;
-  const done = new Set(), skip = '.exw, .exbox, button, .quiz, .readbtn, textarea, script, style';
+  const done = new Set(), skip = '.exw, .exbox, button, .readbtn, textarea, script, style, svg, figure', ids = new Map();
+  const scope = n => { const el = n.parentElement.closest('.rsec, .kp, .bite-card') || root; if (!ids.has(el)) ids.set(el, ids.size); return ids.get(el); };
+  // Kurzfrage zählt eigens: ein Begriff aus dem Abschnitt ist dort noch einmal antippbar
+  const tag = (k, n) => k + '\u0001' + (n.parentElement.closest('.quiz') ? 'q' : '') + (isAbbr(k) ? scope(n) : '');
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const queue = []; while (walker.nextNode()) if (!walker.currentNode.parentElement.closest(skip)) queue.push(walker.currentNode);
+  let n = 0;
   while (queue.length) {
     const node = queue.shift(), txt = node.nodeValue;
-    const k = keys.find(x => !done.has(x) && txt.includes(x)); if (!k) continue;
-    const mid = node.splitText(txt.indexOf(k)), rest = mid.splitText(k.length);
+    const k = keys.find(x => !done.has(tag(x, node)) && findKey(txt, x) >= 0); if (!k) continue;
+    done.add(tag(k, node));
+    const mid = node.splitText(findKey(txt, k)), rest = mid.splitText(k.length);
     const b = document.createElement('button'); b.type = 'button'; b.className = 'exw'; b.dataset.ex = k; b.textContent = k;
-    b.setAttribute('aria-expanded', 'false'); mid.replaceWith(b); done.add(k);
+    b.setAttribute('aria-expanded', 'false'); mid.replaceWith(b); n++;
     queue.unshift(node, rest);
   }
   root.querySelectorAll('.exw').forEach(b => b.onclick = e => {
@@ -874,7 +911,26 @@ function applyNotes(root, notes) {
     box.innerHTML = `<div class="exk">${esc(b.dataset.ex)}</div><div>${notes[b.dataset.ex]}</div>`;
     host.appendChild(box); b.classList.add('on'); b.setAttribute('aria-expanded', 'true');
   });
-  return done.size;
+  return n;
+}
+// Illustratives Bild (eigenes Inline-SVG aus dem Paket, Farben über CSS-Klassen)
+function figHtml(b) {
+  const q = b.quelle ? `<span class="ill-q">Quelle: ${esc(b.quelle)}${b.lizenz ? ' · ' + esc(b.lizenz) : ''}${/^https:\/\/commons\.wikimedia\.org\//.test(b.link || '') ? ` · <a href="${esc(b.link)}" target="_blank" rel="noopener">Datei</a>` : ''}</span>` : '';
+  const pic = b.src ? `<button type="button" class="ill-img" data-zoom title="Antippen zum Vergrößern"><img src="${esc(b.src)}" alt="${esc(b.titel)}" loading="lazy"></button>`
+    : `<div class="ill-svg" role="img" aria-label="${esc(b.titel)}">${b.svg}</div>`;
+  return `<figure class="ill">${pic}<figcaption><b>${esc(b.titel)}</b> ${b.text}${q}</figcaption></figure>`;
+}
+// Bild groß ansehen (Tablet): antippen öffnet, antippen oder Esc schließt
+document.addEventListener('click', e => {
+  const z = e.target.closest && e.target.closest('[data-zoom]'); if (!z) return;
+  const o = document.createElement('div'); o.className = 'ill-zoom'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Bild vergrößert');
+  o.innerHTML = `<img src="${z.querySelector('img').src}" alt="">`; document.body.appendChild(o);
+  const zu = () => { o.remove(); document.removeEventListener('keydown', k); }, k = ev => { if (ev.key === 'Escape') zu(); };
+  o.onclick = zu; document.addEventListener('keydown', k);
+});
+function withFigs(c, list) {
+  (c.bilder || []).forEach(b => { const i = Math.max(0, list.findIndex(s => s.h === b.abschnitt)); if (list[i]) list[i].html += figHtml(b); });
+  return list;
 }
 // --- Häppchen-Modus: ein Abschnitt nach dem anderen, Merksätze zuerst, danach eine kurze Frage
 let bite = { for: null, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false };
@@ -888,10 +944,15 @@ function wordsOf(s) { return new Set(strip(s).toLowerCase().match(/[a-zäöüß0
 function quizFor(secs, packs) {
   const pool = packs.flatMap(c => (c.mcqs || []).filter(x => typeof x.answer === 'number' && Array.isArray(x.options)).map(x => ({ t: 'mcq', x, w: wordsOf(x.q + ' ' + x.options.join(' ') + ' ' + (x.explain || '')) }))
     .concat((c.flashcards || []).map(x => ({ t: 'fc', x, w: wordsOf(x.q + ' ' + x.a) }))));
-  const used = new Set();
-  return secs.map(s => {
-    const w = wordsOf(s.html); let best = -1, bs = 0;
-    pool.forEach((p, j) => { if (used.has(j)) return; let sc = p.t === 'mcq' ? .5 : 0; p.w.forEach(x => { if (w.has(x)) sc++; }); if (sc > bs) { bs = sc; best = j; } });
+  const used = new Set(), ws = secs.map(s => wordsOf(s.html.replace(/<svg[\s\S]*?<\/svg>/g, ''))), first = new Map();
+  ws.forEach((w, i) => w.forEach(x => { if (!first.has(x)) first.set(x, i); }));
+  return secs.map((s, i) => {
+    const w = ws[i]; let best = -1, bs = 0;
+    pool.forEach((p, j) => {
+      if (used.has(j)) return;
+      // nichts abfragen, was erst in einem späteren Abschnitt erklärt wird
+      for (const x of p.w) if (first.get(x) > i) return;
+      let sc = p.t === 'mcq' ? .5 : 0; p.w.forEach(x => { if (w.has(x)) sc++; }); if (sc > bs) { bs = sc; best = j; } });
     if (best < 0 || bs < 2) return null; used.add(best); return pool[best];
   });
 }
@@ -961,10 +1022,10 @@ function vUnit(m) {
   const pf = packs.flatMap(c => (c.pruefung || []).map((x, i) => ({ x, cid: canon(c.units[0]) + ':p' + i })));
   const fall = (packs.find(c => c.fall) || {}).fall;
   // Abschnitte: ausführliche Zusammenfassung, sonst die Kurzfassung als Abschnitte
-  const secs = packs.flatMap(c => c.lecture ? c.lecture.map(s => ({ h: s.h, html: s.html }))
-    : (c.summary || []).map(s => ({ h: s.h, html: `<ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>` })));
+  const secs = packs.flatMap(c => withFigs(c, c.lecture ? c.lecture.map(s => ({ h: s.h, html: s.html }))
+    : (c.summary || []).map(s => ({ h: s.h, html: `<ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>` }))));
   const guide = [...new Set(packs.flatMap(c => c.guidelines || []))];
-  const words = secs.map(s => strip(s.html)).join(' ').split(/\s+/).length;
+  const words = secs.map(s => strip(s.html.replace(/<svg[\s\S]*?<\/svg>/g, ''))).join(' ').split(/\s+/).length;
   const readMin = Math.max(3, Math.round(words / 160));
   const rd = S.read[it.id] || {}, nRead = secs.filter((_, i) => rd[i]).length;
   const cleanH = h => esc(h.replace(/^\d+\.\s*/, ''));
@@ -1463,7 +1524,7 @@ const done = () => { if (--pending <= 0) start(); };
 const addScript = (src, cb) => { const s = document.createElement('script'); s.src = src; s.onload = cb; s.onerror = cb; document.head.appendChild(s); };
 async function start() {
   if (BG) { await window.studySyncAll(); return; }
-  loadStoredPacks();
+  await loadStoredPacks();
   // erst die Arbeit des anderen Geräts holen, dann den heutigen Plan erstellen
   if (SYNC_BASE && Object.keys(S.days).length) { try { const m = await exchange(JSON.stringify(S), 2500); if (m && m.days) { S = m; normalise(); localStorage.setItem(KEY, JSON.stringify(S)); } } catch (e) {} }
   window.STUDY_DEBUG = { ITEM, CONTENT, CHAPTERS, chapterOrder, mergeProgress, dueOf, buildPlan, get S() { return S; } };

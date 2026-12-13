@@ -71,7 +71,20 @@ STUDY_CONTENT.add({
     'Kohorte': 'Mehrere Patienten mit derselben Infektion werden zusammen in einem Zimmer isoliert.',
     'Postexpositionsprophylaxe': 'Vorbeugende Medikamenteneinnahme nach engem Kontakt zu einem Erkrankten, damit man selbst nicht erkrankt.',
     'zoonotischer Influenza': 'Grippe, die von Tieren auf Menschen übergeht (z. B. Vogelgrippe).',
-    '„grippalem Infekt“': 'Gewöhnliche Erkältung durch andere Viren. Beginnt langsam und verläuft milder, ist keine echte Grippe.'
+    '„grippalem Infekt“': 'Gewöhnliche Erkältung durch andere Viren. Beginnt langsam und verläuft milder, ist keine echte Grippe.',
+    'ARDS': 'Acute Respiratory Distress Syndrome, akutes Lungenversagen: Die Lungenkapillaren werden durchlässig, die Alveolen laufen voll Flüssigkeit, es entsteht eine schwere Hypoxie trotz Sauerstoffgabe.',
+    'ASS': 'Acetylsalicylsäure (Aspirin): Schmerzmittel und Thrombozytenhemmer.',
+    'CAP': 'Community-Acquired Pneumonia, ambulant erworbene Pneumonie: außerhalb des Krankenhauses entstanden (bzw. in den ersten 48 h nach Aufnahme).',
+    'COPD': 'Chronic Obstructive Pulmonary Disease, chronisch obstruktive Lungenerkrankung: dauerhafte, nicht vollständig reversible Atemwegsverengung, meist durch Rauchen.',
+    'CRP': 'C-reaktives Protein: Entzündungswert aus der Leber; steigt bei bakteriellen Infektionen stark, bei Viren meist nur leicht.',
+    'FFP2': 'Atemschutzmaske der Klasse 2 (filtering face piece): filtert mindestens 94 % der Partikel und schützt so auch den Träger.',
+    'IfSG': 'Infektionsschutzgesetz: regelt in Deutschland u. a. Meldepflicht und Schutzmaßnahmen bei Infektionskrankheiten.',
+    'MNS': 'Mund-Nasen-Schutz, OP-Maske: schützt vor allem andere vor den eigenen Tröpfchen.',
+    'PCT': 'Procalcitonin: Laborwert, der bei bakteriellen Infektionen deutlich steigt, bei Viren kaum; hilft bei der Entscheidung über Antibiotika und deren Dauer.',
+    'RSV': 'Respiratorisches Synzytial-Virus: häufiger Erreger von Atemwegsinfekten; gefährlich für Säuglinge und alte Menschen, Impfung ab 75 bzw. ab 60 mit Risiko.',
+    'RT-PCR': 'Reverse-Transkriptase-PCR: schreibt RNA-Viren (z. B. Influenza, SARS-CoV-2) zuerst in DNA um und weist sie dann per PCR nach.',
+    'SARS-CoV-2': 'Severe Acute Respiratory Syndrome Coronavirus 2: das Coronavirus, das COVID-19 auslöst.',
+    'STIKO': 'Ständige Impfkommission am Robert Koch-Institut: gibt die Impfempfehlungen in Deutschland heraus.'
   },
   flashcards: [
     { q: 'Was ist der Unterschied zwischen Antigendrift und Antigenshift?', a: 'Drift = Punktmutationen → saisonale Epidemien (A und B); Shift = Austausch ganzer Gensegmente (nur A) → Pandemien.' },

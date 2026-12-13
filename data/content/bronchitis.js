@@ -58,7 +58,12 @@ STUDY_CONTENT.add({
     'Expektoranzien': 'Schleimlöser: Sie sollen den Auswurf flüssiger machen, damit er besser abgehustet wird.',
     'widersinnig (Sekretstau)': 'Der Schleimlöser macht mehr flüssigen Schleim, der Hustenstiller verhindert, dass er abgehustet wird. Der Schleim bleibt in den Bronchien liegen.',
     'Postnasal-Drip': 'Sekret aus Nase und Nebenhöhlen läuft hinten den Rachen herunter und reizt zum Husten.',
-    'ACE-Hemmer': 'Blutdruckmittel (z. B. Ramipril). Bei manchen Patienten verursacht es trockenen Reizhusten, weil Bradykinin nicht mehr abgebaut wird.'
+    'ACE-Hemmer': 'Blutdruckmittel (z. B. Ramipril). Bei manchen Patienten verursacht es trockenen Reizhusten, weil Bradykinin nicht mehr abgebaut wird.',
+    'COPD': 'Chronic Obstructive Pulmonary Disease, chronisch obstruktive Lungenerkrankung: dauerhafte, nicht vollständig reversible Atemwegsverengung, meist durch Rauchen.',
+    'CRP': 'C-reaktives Protein: Entzündungswert aus der Leber; steigt bei bakteriellen Infektionen stark, bei Viren meist nur leicht.',
+    'DD': 'Differenzialdiagnose: andere Erkrankungen, die ähnliche Beschwerden machen und ausgeschlossen werden müssen.',
+    'PCR': 'Polymerase-Kettenreaktion: vervielfältigt Erbgut von Erregern und weist sie so sehr empfindlich und schnell nach.',
+    'RS': 'RS-Virus = Respiratorisches Synzytial-Virus: häufiger Erreger von Atemwegsinfekten, gefährlich für Säuglinge und alte Menschen.'
   },
   flashcards: [
     { q: 'Häufigste Ursache der akuten Bronchitis?', a: 'Viren (ca. 90 %).' },

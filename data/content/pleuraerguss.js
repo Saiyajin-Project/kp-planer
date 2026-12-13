@@ -79,7 +79,12 @@ STUDY_CONTENT.add({
     'Hämorrhagischer Erguss': 'Blutig gefärbter Erguss (aber Hkt deutlich unter dem des Blutes, sonst wäre es ein Hämatothorax). Häufigste Ursache ist ein Tumor.',
     'getunnelter Pleurakatheter (IPC)': 'Dünner Schlauch, der unter der Haut getunnelt dauerhaft liegt. Patient oder Pflegedienst lassen den Erguss zu Hause regelmäßig ab.',
     'gefangener Lunge': 'Die Lunge kann sich nach dem Ablassen nicht wieder entfalten (Tumorschale, Schwarte). Dann kann eine Pleurodese nicht kleben, weil die Blätter sich nicht berühren.',
-    'Albumin-Gradient Serum − Punktat > 12 g/l': 'Diuretika entziehen dem Erguss Wasser, Eiweiß wird konzentriert, ein Transsudat sieht dann aus wie ein Exsudat. Ist der Albumin-Unterschied zum Blut groß, war es trotzdem ein Transsudat.'
+    'Albumin-Gradient Serum − Punktat > 12 g/l': 'Diuretika entziehen dem Erguss Wasser, Eiweiß wird konzentriert, ein Transsudat sieht dann aus wie ein Exsudat. Ist der Albumin-Unterschied zum Blut groß, war es trotzdem ein Transsudat.',
+    'CT': 'Computertomographie: Röntgen-Schnittbilder; deutlich genauer als das Röntgenbild, aber mit höherer Strahlendosis.',
+    'LDH': 'Laktatdehydrogenase: Enzym in fast allen Zellen; steigt, wenn Gewebe zerfällt (Hämolyse, Tumor, Lungenschaden).',
+    'NSAR': 'Nichtsteroidale Antirheumatika: Schmerz- und Entzündungshemmer wie Ibuprofen, Diclofenac, ASS.',
+    'RA': 'Rheumatoide Arthritis: chronisch entzündliche Gelenkerkrankung; kann auch Pleuraergüsse machen.',
+    'Serum-LDH': 'LDH im Blut; beim Pleuraerguss wird sie mit der LDH im Erguss verglichen (Light-Kriterien).'
   },
   flashcards: [
     { q: 'Häufigste Ursache eines Transsudats?', a: 'Herzinsuffizienz.' },

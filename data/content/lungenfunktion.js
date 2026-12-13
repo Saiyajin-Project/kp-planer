@@ -70,7 +70,21 @@ STUDY_CONTENT.add({
     'Ergospirometrie': 'Lungenfunktion während Belastung auf dem Fahrrad: Man misst Sauerstoffaufnahme und CO₂-Abgabe und sieht, ob Herz oder Lunge die Leistung begrenzt.',
     'Bronchospasmolysetest': 'Man misst die FEV₁, gibt ein bronchienerweiterndes Spray und misst erneut. Wird die Obstruktion deutlich besser (reversibel), spricht das für Asthma.',
     'Bronchiale Provokation (Methacholin)': 'Der Patient inhaliert steigende Mengen eines Reizstoffs. Überempfindliche Bronchien (Asthma) verengen sich schon bei kleinen Mengen. So findet man Asthma auch bei sonst normaler Lungenfunktion.',
-    'mitarbeitsabhängig': 'Die Werte stimmen nur, wenn der Patient wirklich maximal ein- und schnell ausatmet. Darum mindestens drei gleich gute Versuche.'
+    'mitarbeitsabhängig': 'Die Werte stimmen nur, wenn der Patient wirklich maximal ein- und schnell ausatmet. Darum mindestens drei gleich gute Versuche.',
+    'Tiffeneau': 'Kurz für Tiffeneau-Index: der Anteil der Vitalkapazität, der in der ersten Sekunde ausgeatmet wird (FEV₁/VC). Gesund etwa 75–80 %. Erniedrigt heißt Obstruktion (enge Atemwege); bei Restriktion ist er normal oder sogar erhöht, weil die Lunge zwar klein ist, aber schnell entleert wird.',
+    'ERV': 'Exspiratorisches Reservevolumen: Luft, die nach normaler Ausatmung zusätzlich noch ausgeatmet werden kann (ca. 1–1,5 l).',
+    'FEV₁': 'Forced Expiratory Volume in 1 Sekunde, Einsekundenkapazität: Luftmenge, die nach tiefer Einatmung in der ersten Sekunde maximal ausgeatmet wird.',
+    'FVC': 'Forcierte Vitalkapazität: Luftmenge, die nach tiefer Einatmung mit voller Kraft insgesamt ausgeatmet wird.',
+    'GLI': 'Global Lung Function Initiative: weltweite Sollwerte für die Lungenfunktion, abhängig von Alter, Größe, Geschlecht und Herkunft.',
+    'IRV': 'Inspiratorisches Reservevolumen: Luft, die nach normaler Einatmung zusätzlich noch eingeatmet werden kann (ca. 2,5–3 l).',
+    'LAE': 'Lungenarterienembolie: Ein Blutgerinnsel (meist aus den Beinvenen) verstopft eine Lungenarterie.',
+    'NVL': 'Nationale VersorgungsLeitlinie: deutsche Leitlinie für häufige Krankheiten, gemeinsam von vielen Fachgesellschaften.',
+    'PAH': 'Pulmonal arterielle Hypertonie: Lungenhochdruck, weil die kleinen Lungenarterien selbst krankhaft verengt sind (Gruppe 1).',
+    'PEF': 'Peak Expiratory Flow, Spitzenfluss: höchste Ausatemgeschwindigkeit; mit dem Peak-Flow-Meter auch zu Hause messbar.',
+    'SABA': 'Short-Acting Beta-2-Agonist: kurz wirksamer Bronchienerweiterer (z. B. Salbutamol), wirkt nach Minuten für etwa 4–6 h; Bedarfsspray.',
+    'TLC': 'Totale Lungenkapazität: gesamte Luft in der Lunge nach maximaler Einatmung (ca. 6 l). Erniedrigt = Restriktion.',
+    'VC': 'Vitalkapazität: Luft, die nach maximaler Einatmung maximal ausgeatmet werden kann (ca. 4,5–5 l).',
+    'VT': 'Tidalvolumen, Atemzugvolumen: Luft pro normalem Atemzug (ca. 0,5 l).'
   },
   flashcards: [
     { q: 'Wie lautet der Tiffeneau-Index?', a: 'FEV₁ / VC (bzw. FVC) – relativer Anteil der in 1 s ausatembaren Vitalkapazität.' },

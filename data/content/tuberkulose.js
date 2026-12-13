@@ -84,7 +84,21 @@ STUDY_CONTENT.add({
     'Sputum-Konversion': 'Das Sputum wird unter Therapie negativ (keine Bakterien mehr in Mikroskopie/Kultur). Zeichen, dass die Therapie wirkt.',
     'direkt beobachtete Einnahme (DOT)': 'Jemand vom Personal sieht zu, wie der Patient die Tabletten schluckt. So verhindert man Therapieabbruch und Resistenzen.',
     'Umgebungsuntersuchung': 'Das Gesundheitsamt testet Kontaktpersonen (Familie, Arbeit), um weitere Infizierte zu finden.',
-    '(IGRA ca. 8 Wochen nach letztem Kontakt)': 'Das Immunsystem braucht einige Wochen, bis es auf die Tbc reagiert. Ein früher Test kann darum falsch negativ sein.'
+    '(IGRA ca. 8 Wochen nach letztem Kontakt)': 'Das Immunsystem braucht einige Wochen, bis es auf die Tbc reagiert. Ein früher Test kann darum falsch negativ sein.',
+    'BAL': 'Bronchoalveoläre Lavage: In der Bronchoskopie wird Kochsalzlösung in ein Lungensegment gespült und wieder abgesaugt; die Flüssigkeit wird auf Zellen und Erreger untersucht.',
+    'CT': 'Computertomographie: Röntgen-Schnittbilder; deutlich genauer als das Röntgenbild, aber mit höherer Strahlendosis.',
+    'DOAK': 'Direkte orale Antikoagulanzien: Blutverdünner als Tablette (Apixaban, Rivaroxaban, Edoxaban, Dabigatran), ohne INR-Kontrolle.',
+    'EMB': 'Ethambutol: Tuberkulose-Medikament; Nebenwirkung Sehnervschädigung (Farbsehen prüfen).',
+    'FFP2': 'Atemschutzmaske der Klasse 2 (filtering face piece): filtert mindestens 94 % der Partikel und schützt so auch den Träger.',
+    'HIV': 'Humanes Immundefizienz-Virus: zerstört die CD4-Helferzellen; unbehandelt Endstadium AIDS.',
+    'INH': 'Isoniazid: wichtigstes Tuberkulose-Medikament; Nebenwirkungen Leberschaden und Polyneuropathie (Vitamin B6 dazu).',
+    'IfSG': 'Infektionsschutzgesetz: regelt in Deutschland u. a. Meldepflicht und Schutzmaßnahmen bei Infektionskrankheiten.',
+    'NAT': 'Nukleinsäure-Amplifikationstest: Oberbegriff für Erbgut-Nachweise wie die PCR.',
+    'PCR': 'Polymerase-Kettenreaktion: vervielfältigt Erbgut von Erregern und weist sie so sehr empfindlich und schnell nach.',
+    'PZA': 'Pyrazinamid: Tuberkulose-Medikament der ersten 2 Monate; Nebenwirkungen Leberschaden und Harnsäureanstieg (Gicht).',
+    'RMP': 'Rifampicin: Tuberkulose-Medikament; färbt Urin und Tränen orange und beschleunigt den Abbau vieler anderer Medikamente.',
+    'STIKO': 'Ständige Impfkommission am Robert Koch-Institut: gibt die Impfempfehlungen in Deutschland heraus.',
+    'THT': 'Tuberkulin-Hauttest: Tuberkulin wird in die Haut gespritzt; eine Verhärtung nach 2–3 Tagen zeigt Kontakt mit Tuberkulose (auch nach BCG-Impfung möglich).'
   },
   flashcards: [
     { q: 'Standardtherapie der sensiblen Lungentuberkulose?', a: '2 Monate INH + RMP + PZA + EMB, dann 4 Monate INH + RMP (insgesamt 6 Monate).' },

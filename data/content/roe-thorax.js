@@ -71,7 +71,10 @@ STUDY_CONTENT.add({
     'spikuliert': 'Mit strahlenförmigen Ausläufern („Stacheln“) am Rand. Sehr verdächtig auf Krebs.',
     'Carina': 'Die Gabelung der Luftröhre in die beiden Hauptbronchien.',
     'kavoatrialen Übergang': 'Die Stelle, an der die obere Hohlvene in den rechten Vorhof mündet.',
-    'ösophagogastralen Übergangs': 'Übergang von der Speiseröhre in den Magen (Mageneingang).'
+    'ösophagogastralen Übergangs': 'Übergang von der Speiseröhre in den Magen (Mageneingang).',
+    'ICD': 'Implantierbarer Kardioverter-Defibrillator: Gerät unter der Haut, das gefährliche Kammerrhythmusstörungen mit einem Schock beendet.',
+    'MCL': 'Medioklavikularlinie: senkrechte Linie durch die Mitte des Schlüsselbeins.',
+    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene (z. B. V. jugularis interna), Spitze vor dem rechten Vorhof.'
   },
   flashcards: [
     { q: 'Standardprojektion des Röntgen-Thorax?', a: 'p.a. und seitlich im Stehen in tiefer Inspiration.' },
