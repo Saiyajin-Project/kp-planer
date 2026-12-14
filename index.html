@@ -148,6 +148,28 @@ details[open]>summary::before{transform:rotate(45deg)}
 .dayline i{flex:1;height:.375rem;border-radius:.25rem;background:var(--panel2);box-shadow:inset 0 0 0 1px var(--line)}
 .dayline i.on{background:var(--accent);box-shadow:none}
 .ch-card .ttl{font-size:1.0625rem;font-weight:600}
+/* ---------- Lebendigkeit: Kapitel-Kacheln, Einblenden, Fortschritt, Konfetti ---------- */
+.chic{--h:170;display:inline-grid;place-items:center;flex-shrink:0;width:2.25em;height:2.25em;border-radius:.625em;background:hsl(var(--h) 60% 92%);color:hsl(var(--h) 55% 32%);transition:transform .25s var(--ease)}
+.btn .chic{width:1.75em;height:1.75em;margin:-.125rem .125rem -.125rem -.375rem;border-radius:.375rem;background:none}
+:root[data-theme="dark"] .chic{background:hsl(var(--h) 30% 20%);color:hsl(var(--h) 60% 74%)}
+@media (prefers-color-scheme: dark){:root:not([data-theme]) .chic{background:hsl(var(--h) 30% 20%);color:hsl(var(--h) 60% 74%)}}
+:root[data-theme="sepia"] .chic{background:hsl(var(--h) 40% 86%);color:hsl(var(--h) 50% 28%)}
+details:hover .chic,.ch-card:hover .chic,.btn:hover .chic{transform:rotate(-8deg) scale(1.08)}
+.stat .l{display:flex;align-items:center;gap:.375rem} .stat .l svg{color:var(--accent)}
+.card{transition:box-shadow .2s var(--ease),transform .2s var(--ease),border-color .2s var(--ease)}
+.card.stat:hover,.ch-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+main.enter>*{animation:biteIn .35s var(--ease) both}
+main.enter>*:nth-child(2){animation-delay:.04s} main.enter>*:nth-child(3){animation-delay:.08s} main.enter>*:nth-child(4){animation-delay:.12s}
+main.enter>*:nth-child(5){animation-delay:.16s} main.enter>*:nth-child(n+6){animation-delay:.2s}
+.bar i{transform-origin:left} main.enter .bar i{animation:barIn .9s var(--ease) both}
+@keyframes barIn{from{transform:scaleX(0)}}
+.dayline i.on{animation:popIn .4s var(--ease) both}
+@keyframes popIn{0%{transform:scaleY(.3)}60%{transform:scaleY(1.6)}100%{transform:none}}
+.task input[type=checkbox]:checked{animation:popIn .3s var(--ease)}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:300;overflow:hidden}
+.confetti i{position:absolute;top:-1rem;width:.5rem;height:.875rem;border-radius:2px;background:hsl(var(--h) 75% 55%);animation:fall 2.2s cubic-bezier(.3,.6,.5,1) var(--d) both}
+@keyframes fall{to{transform:translate(var(--x),105vh) rotate(720deg);opacity:.2}}
+@media (prefers-reduced-motion:reduce){main.enter>*,main.enter .bar i,.dayline i.on,.task input[type=checkbox]:checked{animation:none}.card,.chic{transition:none}.card.stat:hover,.ch-card:hover{transform:none}}
 
 /* ---------- Karteikarten und MCQs ---------- */
 .flash{min-height:15rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-size:1.25rem;padding:2rem;cursor:pointer;font-family:var(--read);line-height:1.6;background:var(--panel);border-radius:.875rem}

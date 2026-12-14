@@ -15,6 +15,14 @@ const today = () => iso(new Date());
 const fmtDate = s => s ? parse(s).toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'short' }) : '';
 const DOW = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
 const n_ = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+// kleiner Konfetti-Gruß, wenn alle Aufgaben des Tages erledigt sind (nicht bei „weniger Bewegung“)
+function celebrate() {
+  toast('Alles für heute erledigt!');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const box = document.createElement('div'); box.className = 'confetti'; box.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < 40; i++) { const c = document.createElement('i'); c.style.cssText = `left:${Math.random() * 100}%;--h:${Math.floor(Math.random() * 360)};--d:${(Math.random() * .8).toFixed(2)}s;--x:${Math.round(Math.random() * 160 - 80)}px`; box.appendChild(c); }
+  document.body.appendChild(box); setTimeout(() => box.remove(), 2600);
+}
 function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function strip(s) { return String(s || '').replace(/<[^>]+>/g, ''); }
@@ -600,12 +608,47 @@ const SVG = {
   maximize: '<path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/>',
   minimize: '<path d="M8 3v3a2 2 0 0 1-2 2H3"/><path d="M21 8h-3a2 2 0 0 1-2-2V3"/><path d="M3 16h3a2 2 0 0 1 2 2v3"/><path d="M16 21v-3a2 2 0 0 1 2-2h3"/>'
 };
+// Kapitel-Symbole: eigene Linien-Icons im lucide-Stil, je Kapitel ein Farbton (Hue) für die Kachel
+Object.assign(SVG, {
+  lungs: '<path d="M12 3v8"/><path d="m12 11-3 2"/><path d="m12 11 3 2"/><path d="M9 7.5C6 8 3 13 3 18c0 1.7 1.3 2.6 3 2 2-.7 3-2 3-4z"/><path d="M15 7.5c3 .5 6 5.5 6 10.5 0 1.7-1.3 2.6-3 2-2-.7-3-2-3-4z"/>',
+  heart: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>',
+  stomach: '<path d="M9 2v4a3 3 0 0 1-3 3 3 3 0 0 0-3 3v1a8 8 0 0 0 8 8h1a8 8 0 0 0 8-8 4 4 0 0 0-4-4h-1a3 3 0 0 0-3 3"/><path d="m19 19 2 2"/>',
+  flask: '<path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/>',
+  kidney: '<path d="M8 3C5 3 3 6.5 3 11s2 8 5 8c1.8 0 3-1.3 3-3 0-1.3-1-2-1-3.5v-3C10 8 11 7.3 11 6c0-1.7-1.2-3-3-3z"/><path d="M16 3c3 0 5 3.5 5 8s-2 8-5 8c-1.8 0-3-1.3-3-3 0-1.3 1-2 1-3.5v-3C14 8 13 7.3 13 6c0-1.7 1.2-3 3-3z"/>',
+  drop: '<path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/><path d="M12 12v6"/><path d="M9 15h6"/>',
+  virus: '<circle cx="12" cy="12" r="5"/><path d="M12 2v5"/><path d="M12 17v5"/><path d="M2 12h5"/><path d="M17 12h5"/><path d="m4.9 4.9 3.6 3.6"/><path d="m15.5 15.5 3.6 3.6"/><path d="m4.9 19.1 3.6-3.6"/><path d="m15.5 8.5 3.6-3.6"/><circle cx="11" cy="11" r=".5"/><circle cx="13.5" cy="13" r=".5"/>',
+  hand: '<path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',
+  brain: '<path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M12 5v13"/>',
+  scalpel: '<path d="m3 21 9-9"/><path d="M12 12 19.5 4.5a2.1 2.1 0 0 1 3 3L15 15z"/><path d="m10.5 13.5 3 3"/>',
+  bone: '<path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/>',
+  vessel: '<path d="M3 21c5-1 7-5 8-9s3-8 10-9"/><path d="M11 12c3 0 6 1 9 5"/><path d="M8 3c0 4 1 7 3 9"/>',
+  bandage: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 6v12"/><path d="M18 6v12"/><path d="M10 10h.01"/><path d="M14 10h.01"/><path d="M10 14h.01"/><path d="M14 14h.01"/>',
+  bladder: '<path d="M7 3c-2 0-3.5 2-3.5 4.5S5 12 7 12c1 0 1.7-.8 1.7-1.7S8 9 8 7.8 9 6 9 5c0-1.2-.8-2-2-2z"/><path d="M17 3c2 0 3.5 2 3.5 4.5S19 12 17 12c-1 0-1.7-.8-1.7-1.7S16 9 16 7.8 15 6 15 5c0-1.2.8-2 2-2z"/><path d="M8.7 10c1.3 2 2.3 3.5 2.3 5"/><path d="M15.3 10c-1.3 2-2.3 3.5-2.3 5"/><path d="M7 17a5 4 0 0 0 10 0c0-1.5-2-2-5-2s-5 .5-5 2z"/>',
+  siren: '<path d="M7 18v-6a5 5 0 1 1 10 0v6"/><path d="M5 21a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1z"/><path d="M21 12h1"/><path d="M18.5 4.5 18 5"/><path d="M2 12h1"/><path d="M12 2v1"/><path d="m4.929 4.929.707.707"/><path d="M12 12v6"/>',
+  clipcheck: '<rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
+  pill: '<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/>',
+  xray: '<path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M12 7v10"/><path d="M8 9.5h8"/><path d="M7.5 12.5h9"/><path d="M8.5 15.5h7"/>',
+  scale: '<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>',
+  flame: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+  flag: '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/>'
+});
+const CH_ICON = {
+  'in-pneumologie': ['lungs', 195], 'in-kardiologie-und-angiologie': ['heart', 355], 'in-gastroenterologie': ['stomach', 30],
+  'in-endokrinologie-und-stoffwechsel': ['flask', 275], 'in-nephrologie': ['kidney', 15], 'in-hamatologie-und-onkologie': ['drop', 345],
+  'in-infektiologie': ['virus', 95], 'in-rheumatologie': ['hand', 250], 'in-neurologie': ['brain', 300],
+  'ch-viszeralchirurgie': ['scalpel', 170], 'ch-unfallchirurgie-und-orthopadie': ['bone', 40], 'ch-gefachirurgie': ['vessel', 5],
+  'ch-allgemeinchirurgie': ['bandage', 150], 'ch-urologie': ['bladder', 50], 'qu-notfall-und-intensivmedizin': ['siren', 0],
+  'qu-prufung-und-dokumentation': ['clipcheck', 210], 'qu-pharmakologie': ['pill', 320], 'qu-diagnostik-und-radiologie': ['xray', 225],
+  'qu-recht-und-berufskunde': ['scale', 35]
+};
+// farbige Kachel mit dem Kapitel-Symbol; unbekannte Kapitel bekommen das Buch
+const chIcon = (chId, px) => { const [n, h] = CH_ICON[chId] || ['book', 170]; return `<span class="chic" style="--h:${h}">${icon(n, px || 18)}</span>`; };
 const icon = (n, px) => `<svg class="i" viewBox="0 0 24 24" width="${px || 18}" height="${px || 18}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SVG[n]}</svg>`;
 const ICONS = { today: 'sun', plan: 'calendar', library: 'book', cards: 'cards', pruefung: 'mic', mcq: 'check', sim: 'timer', vorlagen: 'clipboard', search: 'search', tips: 'bulb', settings: 'sliders' };
 const THEMES = [['auto', 'contrast', 'Wie das System'], ['light', 'sun', 'Hell'], ['sepia', 'paper', 'Sepia'], ['dark', 'moon', 'Dunkel']];
 const RATE = { 1: 'Nochmal', 2: 'Schwer', 3: 'Gut', 4: 'Leicht' };
 const RATE_REV = { again: 'Nochmal', hard: 'Schwer', good: 'Gut', easy: 'Leicht' };
-let view = 'today', arg = null, focusMode = false;
+let view = 'today', arg = null, focusMode = false, lastRenderKey = '';
 // Zurück: jeder Seitenwechsel ist ein Schritt im Verlauf (Zurück-Knopf, Alt+←, Maustaste, Zurück-Taste am Tablet)
 let hist = { i: 0, key: '' }, navDepth = 0;
 const histMem = {};
@@ -700,6 +743,8 @@ function render() {
   renderToolbar();
   const p = $('#progress'); if (p) p.style.width = 0;
   document.onkeydown = null;
+  const mEl = $('#main'), key = view + '|' + arg;  // Einblend-Animation nur beim Seitenwechsel, nicht bei jedem Klick
+  mEl.classList.toggle('enter', key !== lastRenderKey); lastRenderKey = key;
   ({ today: vToday, plan: vPlan, library: vLibrary, unit: vUnit, cards: m => vCards(m, 'cards'), pruefung: m => vCards(m, 'pruefung'), mcq: vMcq, sim: vSim, vorlagen: vVorlagen, search: vSearch, tips: vTips, settings: vSettings }[view] || vToday)($('#main'));
   if (!navDepth) histSync(false);
 }
@@ -727,7 +772,7 @@ function vToday(m) {
     ${p.tasks.length ? `<div class="dayline" title="${done} von ${p.tasks.length} Aufgaben erledigt">${p.tasks.map(x => `<i class="${d.done[x.k] ? 'on' : ''}"></i>`).join('')}</div>` : ''}</div>
   <div id="syncBanner">${syncBannerHtml()}</div>
   ${banners}
-  ${cc ? `<div class="card ch-card"><div class="row" style="justify-content:space-between"><div><span class="small muted">Aktuelles Kapitel · <bdi>${esc(cc.track)}</bdi></span><div class="ttl">${esc(cc.title)}</div></div>
+  ${cc ? `<div class="card ch-card"><div class="row" style="justify-content:space-between"><div class="row" style="flex-wrap:nowrap;gap:.75rem">${chIcon(cc.id, 22)}<div><span class="small muted">Aktuelles Kapitel · <bdi>${esc(cc.track)}</bdi></span><div class="ttl">${esc(cc.title)}</div></div></div>
     <a href="#" data-go="library" class="small">Alle Themen →</a></div>
     <div class="bar" style="margin-top:12px"><i style="width:${Math.round(ccp.done / ccp.total * 100)}%"></i></div><div class="small muted" style="margin-top:8px">${ccp.done} von ${ccp.total} Themen dieses Kapitels gelernt</div></div>` : ''}
   <div class="card">
@@ -741,10 +786,10 @@ function vToday(m) {
     </div>
   </div>
   <div class="grid g4">
-    <div class="card stat"><div class="l">Aufgaben heute</div><div class="n">${done}/${p.tasks.length}</div></div>
-    <div class="card stat"><div class="l">Themen gelernt</div><div class="n">${studiedIds().length}<span class="muted" style="font-size:.875rem"> von ${ITEMS.length}</span></div></div>
-    <div class="card stat"><div class="l">Karteikarten · Prüferfragen fällig</div><div class="n">${fcn.due.length + fcn.fresh.length} · ${pfn.due.length + pfn.fresh.length}</div></div>
-    <div class="card stat"><div class="l">Erster Durchgang fertig</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
+    <div class="card stat"><div class="l">${icon('check', 16)}Aufgaben heute</div><div class="n">${done}/${p.tasks.length}</div></div>
+    <div class="card stat"><div class="l">${icon('book', 16)}Themen gelernt</div><div class="n">${studiedIds().length}<span class="muted" style="font-size:.875rem"> von ${ITEMS.length}</span></div></div>
+    <div class="card stat"><div class="l">${icon('cards', 16)}Karteikarten · Prüferfragen fällig</div><div class="n">${fcn.due.length + fcn.fresh.length} · ${pfn.due.length + pfn.fresh.length}</div></div>
+    <div class="card stat"><div class="l">${icon('flag', 16)}Erster Durchgang fertig</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
   </div>
   <div class="card">
     <h2 style="margin-top:0">Aufgaben für heute</h2>
@@ -801,6 +846,7 @@ function bindTaskRows(m, tasks) {
     const task = tasks.find(t => t.k === cb.dataset.k);
     if (task.type === 'rev' && cb.checked) reviewUnit(task.id, 'good');
     completeTask(task, cb.checked); render();
+    if (cb.checked && tasks.every(t => todayPlan().done[t.k])) celebrate();
   });
   m.querySelectorAll('[data-rate]').forEach(b => b.onclick = () => {
     const task = tasks.find(t => t.k === 'rev:' + b.dataset.id);
@@ -853,7 +899,7 @@ function vLibrary(m) {
     const its = c.items.filter(match); if (!its.length) return '';
     const p = chapterProgress(c), isCur = cc && cc.id === c.id;
     return `<div class="card" ${isCur ? 'style="border-color:var(--accent)"' : ''}><details ${q || isCur ? 'open' : ''}><summary>
-      <span class="row" style="justify-content:space-between;display:inline-flex;width:calc(100% - 20px)"><span>${n ? `<span class="muted">${n}.</span> ` : ''}${esc(c.title)} ${isCur ? '<span class="tag new">aktuell</span>' : ''}</span>
+      <span class="row" style="justify-content:space-between;display:inline-flex;width:calc(100% - 20px)"><span class="row" style="flex-wrap:nowrap;gap:.625rem">${chIcon(c.id)}<span>${n ? `<span class="muted">${n}.</span> ` : ''}${esc(c.title)} ${isCur ? '<span class="tag new">aktuell</span>' : ''}</span></span>
       <span class="small muted"><bdi>${esc(c.track)}</bdi> · ${p.done}/${p.total}</span></span></summary>
       <div class="bar" style="margin:6px 0"><i style="width:${Math.round(p.done / p.total * 100)}%"></i></div>
       ${its.map(itemLine).join('')}</details></div>`;
@@ -1088,7 +1134,7 @@ function vUnit(m) {
         : `<div class="banner info">Für dieses Thema gibt es noch kein Inhaltspaket. Es steht trotzdem im Plan und in der Wiederholung; lerne bis dahin aus den PDF-Seiten oben.</div>`}`;
   }
   m.innerHTML = `<p style="margin:0 0 .75rem" class="small"><a href="#" id="back">← Themen</a></p>
-  <div class="hero"><div class="eyebrow"><bdi>${esc(it.track)}</bdi> · <bdi>${esc(it.chTitle)}</bdi></div>
+  <div class="hero"><div class="eyebrow row" style="gap:.5rem">${chIcon(it.ch, 16)}<span><bdi>${esc(it.track)}</bdi> · <bdi>${esc(it.chTitle)}</bdi></span></div>
     <h1>${esc(it.t)}</h1>
     <div class="chips">${status}${packs.length ? `<span class="chip">≈ ${readMin} Min. Lesezeit</span><span class="chip">${secs.length} Abschnitte</span>` : '<span class="chip">nur PDF-Fundstellen</span>'}${guide.length ? `<span class="chip">${guide.length} Leitlinie${guide.length > 1 ? 'n' : ''}</span>` : ''}</div>
     ${actions}</div>
@@ -1334,7 +1380,7 @@ function mcqHome(m) {
     <div class="card"><b>Tagesrunde</b><p class="small muted">Schwache und falsch beantwortete Fragen aus gelernten Themen zuerst.</p><button class="btn primary" id="d" ${studied.length ? '' : 'disabled'}>Starten (${Math.min(studied.length, S.settings.mcqPerDay)})</button></div>
     <div class="card"><b>Fehler wiederholen</b><p class="small muted">Fragen, deren letzte Antwort falsch war.</p><button class="btn" id="w" ${wrong.length ? '' : 'disabled'}>Starten (${wrong.length})</button></div>
     <div class="card"><b>Gemischter Test</b><p class="small muted">Zufällige Mischung aus allen Themen mit Fragen.</p><div class="row"><input type="number" id="en" value="50" min="5" style="width:80px"><button class="btn" id="e" ${all.length ? '' : 'disabled'}>Starten</button></div></div>
-    <div class="card"><b>Nach Kapitel</b><div class="row" style="margin-top:6px">${chs.map(c => `<button class="btn small" data-c="${c.id}">${esc(c.title)}</button>`).join('') || '<span class="muted small">Noch keine Fragenpakete.</span>'}</div></div>
+    <div class="card"><b>Nach Kapitel</b><div class="row" style="margin-top:6px">${chs.map(c => `<button class="btn small" data-c="${c.id}">${chIcon(c.id, 14)}${esc(c.title)}</button>`).join('') || '<span class="muted small">Noch keine Fragenpakete.</span>'}</div></div>
   </div>`;
   if ($('#cont')) $('#cont').onclick = () => { quiz = lastQuiz; go('mcq'); };
   $('#d').onclick = () => { startQuiz(pickDaily(S.settings.mcqPerDay), 'Tagesrunde', true); go('mcq'); };
