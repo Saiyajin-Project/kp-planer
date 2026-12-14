@@ -663,6 +663,12 @@ window.CURRICULUM = {
      ]
     },
     {
+     "t": "Alkoholkrankheit, Entzugssyndrom und Delir",
+     "u": [
+      "alkohol-delir"
+     ]
+    },
+    {
      "t": "Sinus- und Hirnvenenthrombose",
      "u": [
       "sinusvenenthrombose"
@@ -1173,6 +1179,12 @@ window.CURRICULUM = {
      ]
     },
     {
+     "t": "Vergiftungen und Antidote",
+     "u": [
+      "intoxikationen"
+     ]
+    },
+    {
      "t": "Allgemeinanästhesie",
      "u": [
       "anaesthesie"
@@ -1191,6 +1203,12 @@ window.CURRICULUM = {
    "track": "Querschnitt",
    "title": "Prüfung und Dokumentation",
    "items": [
+    {
+     "t": "Anamnesegespräch und ärztliche Gesprächsführung",
+     "u": [
+      "anamnese"
+     ]
+    },
     {
      "t": "Fallvorstellung, Arztbrief und Prüfungsablauf",
      "u": [
@@ -1341,6 +1359,12 @@ window.CURRICULUM = {
      "u": [
       "antihistaminika"
      ]
+    },
+    {
+     "t": "Notfallmedikamente und Dosierungen",
+     "u": [
+      "notfallmedikamente"
+     ]
     }
    ]
   },
@@ -1377,6 +1401,12 @@ window.CURRICULUM = {
      "t": "Szintigraphie, Radioiodtherapie und Strahlentherapie",
      "u": [
       "nuklearmedizin"
+     ]
+    },
+    {
+     "t": "Strahlenschutz",
+     "u": [
+      "strahlenschutz"
      ]
     }
    ]
@@ -1420,6 +1450,18 @@ window.CURRICULUM = {
      "t": "Arbeitsunfall, D-Arzt-Verfahren und Arbeitsunfähigkeit",
      "u": [
       "arbeitsunfall"
+     ]
+    },
+    {
+     "t": "Organspende, Sterbehilfe und Arzthaftung",
+     "u": [
+      "organspende-haftung"
+     ]
+    },
+    {
+     "t": "Sozialversicherung, Gesundheitswesen und ärztliches Berufsrecht",
+     "u": [
+      "sozialversicherung"
      ]
     }
    ]

@@ -12,12 +12,8 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 571–579 und 584–585', '444 S. 734–757 (Bildbeispiele: Ileus, freie Luft, Hiatushernie, Leberherde, Divertikulitis)', '444 S. 794–795 (Prüfungsfragen Bildgebung, Strahlenschutz)'],
   summary: [
-    { h: 'Strahlenschutz und rechtfertigende Indikation', points: [
-      'Jede Anwendung ionisierender Strahlung (Röntgen, CT, Nuklearmedizin) braucht eine rechtfertigende Indikation durch einen Arzt mit Fachkunde im Strahlenschutz: Der Nutzen muss das Strahlenrisiko überwiegen; strahlenfreie Alternativen (Sonographie, MRT) prüfen',
-      'Grundsätze: Rechtfertigung, Optimierung (ALARA – so niedrig wie vernünftigerweise erreichbar), Dosisbegrenzung; diagnostische Referenzwerte des Bundesamts für Strahlenschutz einhalten',
-      'Merkregel der A: Abstand (Dosis fällt mit dem Quadrat des Abstands), Aufenthaltsdauer kurz, Abschirmung (Bleischürze, Schilddrüsenschutz, Bleiglasbrille), Aktivität klein, Aufnahme in den Körper vermeiden',
-      'Frauen im gebärfähigen Alter vorher nach Schwangerschaft fragen, im Zweifel β-hCG; Aufzeichnungen über Röntgenuntersuchungen 10 Jahre aufbewahren (bei Minderjährigen bis zum 28. Lebensjahr)',
-      'Größenordnungen (effektive Dosis, ca.): natürliche Strahlung in Deutschland ≈ 2–3 mSv/Jahr; Röntgen-Thorax ≈ 0,01–0,03 mSv; CT-Schädel ≈ 2 mSv; CT-Thorax ≈ 4–7 mSv; CT-Abdomen ≈ 8–20 mSv; Langstreckenflug ≈ 0,05–0,1 mSv'
+    { h: 'Strahlenschutz', points: [
+      'Rechtfertigende Indikation, ALARA, die „A“-Regeln, Grenzwerte und Dosiswerte: eigenes Thema „Strahlenschutz“ (Diagnostik und Radiologie)'
     ] },
     { h: 'Röntgen – Technik und Röntgen-Thorax', points: [
       'Röntgenstrahlen entstehen in der Röhre durch Abbremsen beschleunigter Elektronen an der Anode (Bremsstrahlung, charakteristische Strahlung); dichtes Gewebe absorbiert mehr → hell (Verschattung/Transparenzminderung), Luft → dunkel (Transparenzerhöhung)',
@@ -67,7 +63,6 @@ STUDY_CONTENT.add({
     { text: 'Bei Hyperthyreose vor jodhaltigem Kontrastmittel wird Natriumperchlorat (ggf. plus Thiamazol) gegeben, nicht nur Thiamazol.', ref: 'Klinische Praxis Nuklearmedizin/Endokrinologie' }
   ],
   flashcards: [
-    { q: 'Was braucht jede Röntgen- oder CT-Untersuchung rechtlich?', a: 'Eine rechtfertigende Indikation durch einen Arzt mit Fachkunde im Strahlenschutz (StrlSchG).' },
     { q: 'Welche HE-Werte haben Luft, Wasser und Fett?', a: 'Luft −1000, Wasser 0, Fett ca. −100.' },
     { q: 'Normaler Herz-Thorax-Quotient?', a: '< 0,5 (p.a.-Aufnahme).' },
     { q: 'Form der epiduralen Blutung im CCT?', a: 'Bikonvex/linsenförmig, überschreitet keine Suturen.' },

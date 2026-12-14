@@ -25,7 +25,12 @@ const LIB = window.STUDY_LIBRARY || { units: [], pdfs: {} };
 const UNIT = Object.fromEntries(LIB.units.map(u => [u.id, u]));
 const CUR = window.CURRICULUM || { chapters: [] };
 const TRACKS = ['Innere Medizin', 'Chirurgie', 'Querschnitt'];
-const QUELLE = { amboss: 'Amboss', '444': '444', karten: 'Lernkarten' };
+const QUELLE = { amboss: 'Amboss', '444': '444', karten: 'Lernkarten', fua: 'Innere Medizin in Frage und Antwort', kpbuch: 'Lehrbuch KP Medizin',
+  anamnese: 'Anamnesebogen', arztbrief: 'Arztbrief-Muster', 'brief-ku': 'Brief und Untersuchung', knie: 'Knieuntersuchung', bogen: 'Aufnahmebogen',
+  neuro: 'Neurologische Untersuchung', ekg50: '50 EKG-Fälle', 'ekg-uebung': 'EKG-Übungsheft', 'ekg-buch': 'EKG-Kurs', 'ekg-kurz': 'EKG-Zusammenfassung',
+  pharma: 'Last Minute Pharmakologie', 'med-approb': 'Medikamentenprofile', 'med-kurz': 'Medikamente kurz', 'notfall-med': 'Notfallmedikamente',
+  'notfall-med2': 'Notfallmedikamente (Übersicht)', roentgen: 'Röntgen-Thorax', labor: 'Laborwerte-Tabelle', 'rechtsmed-qe': 'Rechtsmedizin (QE)',
+  radiologie: 'Radiologie und Strahlenschutz', rechtsmed: 'Rechtsmedizin', who: 'WHO-Stufenschema', frakturen: 'Frakturen', 'kp-ablauf': 'KP-Ablauf (BLÄK)' };
 const CHAPTERS = [], ITEMS = [], REFS = [], ITEM = {}, UNIT_ITEM = {};
 function makeItem(def, ch) {
   const units = def.u.filter(id => UNIT[id]);
@@ -855,7 +860,7 @@ function vLibrary(m) {
   };
   const nPacks = ITEMS.filter(it => itemPacks(it).length).length;
   const ordTxt = S.settings.order === 'alternate' ? 'Innere Medizin und Chirurgie im Wechsel, dazwischen Querschnittsthemen' : esc(S.settings.order) + ' zuerst';
-  m.innerHTML = `<h1>Themen</h1><p class="sub">${ITEMS.length} Themen in ${CHAPTERS.length} Kapiteln, gelernt in dieser Reihenfolge (${ordTxt}; änderbar in den Einstellungen). Jedes Thema fasst alle Fundstellen aus Amboss-Zusammenfassung, „444“ und Lernkarten zusammen. Für ${nPacks} Themen gibt es schon ein Inhaltspaket.</p>
+  m.innerHTML = `<h1>Themen</h1><p class="sub">${ITEMS.length} Themen in ${CHAPTERS.length} Kapiteln, gelernt in dieser Reihenfolge (${ordTxt}; änderbar in den Einstellungen). Jedes Thema fasst alle Fundstellen aus den Quellen-PDFs (Amboss-Zusammenfassung, „444“, Lernkarten, Lehrbücher, EKG-, Pharmakologie- und Rechtsskripte) zusammen. Für ${nPacks} Themen gibt es schon ein Inhaltspaket.</p>
     <input type="search" id="lf" placeholder="Themen filtern …" value="${esc(libFilter)}"><div style="height:12px"></div>
     ${order.map((c, i) => chCard(c, i + 1)).join('')}
     ${offChs.length ? `<h2>Abgewählte Fächer</h2>${offChs.map(c => chCard(c, 0)).join('')}` : ''}`;
