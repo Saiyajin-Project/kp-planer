@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Onkopedia-Leitlinien Lungenkarzinom, nicht-kleinzellig (NSCLC) und kleinzellig (SCLC) (DGHO, 2024)',
     'TNM-Klassifikation maligner Tumoren, 8. Auflage (UICC, 2017)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 57–59', 'Lernkarten S. 300–304', '444 S. 210–214 (handschriftliche TNM-/Stadienskizzen)'],
+  sources: ['Amboss-Zusammenfassung S. 57–59', 'Lernkarten S. 300–304', '444 S. 210–214 (handschriftliche TNM-/Stadienskizzen)', 'Lehrbuch KP Medizin S. 34, 172', 'Radiologie und Strahlenschutz S. 15–17'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Häufigste Krebstodesursache bei Männern, zweithäufigste bei Frauen (Tendenz steigend)',
@@ -25,6 +25,8 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Diagnostik & Staging', points: [
       'Röntgen-Thorax in 2 Ebenen → CT Thorax/Oberbauch mit KM; jeder neue Rundherd bei Rauchern/Älteren ist bis zum Beweis des Gegenteils malignomverdächtig',
+      'Rundherd im Röntgen beschreiben: Größe, Lage, Rand, Verkalkung. Malignomverdächtig: unscharf mit strahligen Ausläufern (Spiculae), Wachstum; eher gutartig: scharf, zentral/popcornartig verkalkt (Hamartom, alter Tuberkulose-Herd). Metastasen meist rund, scharf, mehrfach',
+      'DD Rundherd: Bronchialkarzinom, Metastase, Granulom (Tuberkulose, Sarkoidose), Hamartom, Karzinoid, Abszess/Rundpneumonie; zentrales Karzinom zeigt oft poststenotische Atelektase oder Retentionspneumonie',
       'Histologie: zentral Bronchoskopie mit Biopsie/EBUS-TBNA (auch mediastinale Lymphknoten), peripher CT-gesteuerte Punktion; ggf. Thorakoskopie/Mediastinoskopie',
       'Staging: FDG-PET-CT (bei kurativem Ansatz), MRT Schädel (ab Stadium II bzw. immer bei SCLC)',
       'Molekularpathologie bei fortgeschrittenem NSCLC (v. a. Nicht-Plattenepithel): EGFR, ALK, ROS1, BRAF, KRAS G12C, MET, RET, NTRK, HER2 + PD-L1-Expression',
@@ -106,7 +108,8 @@ STUDY_CONTENT.add({
     'NTRK': 'Gen-Fusionen der Neurotrophin-Rezeptoren; selten, aber mit TRK-Hemmern sehr gut behandelbar.',
     'PD-1': 'Programmed Death 1: Bremse auf T-Zellen. Tumoren nutzen sie, um sich vor dem Immunsystem zu verstecken; PD-1-Antikörper lösen die Bremse (Immuntherapie).',
     'RET': 'Gen, dessen Fusionen selten ein Adenokarzinom antreiben; mit RET-Hemmern (z. B. Selpercatinib) behandelbar.',
-    'ROS1': 'Gen, dessen Umlagerung selten ein Adenokarzinom antreibt; ähnlich wie ALK mit Kinasehemmern behandelbar.'
+    'ROS1': 'Gen, dessen Umlagerung selten ein Adenokarzinom antreibt; ähnlich wie ALK mit Kinasehemmern behandelbar.',
+    'DD': 'Differenzialdiagnose: andere Krankheiten, die ähnlich aussehen und ausgeschlossen werden müssen.'
   },
   flashcards: [
     { q: 'Häufigster histologischer Typ des Lungenkarzinoms?', a: 'Adenokarzinom (NSCLC), meist peripher.' },

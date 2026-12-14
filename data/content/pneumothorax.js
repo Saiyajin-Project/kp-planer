@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, 2022)',
     'ERC-Leitlinien Reanimation: Kreislaufstillstand unter besonderen Umständen (2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 15–22', 'Lernkarten S. 203–205', '444 S. 190–193'],
+  sources: ['Amboss-Zusammenfassung S. 15–22', 'Lernkarten S. 203–205', '444 S. 190–193', 'Lehrbuch KP Medizin S. 273', 'Radiologie und Strahlenschutz S. 6–9'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Luft im Pleuraspalt → Verlust des Unterdrucks → Teil- oder Totalkollaps der Lunge (restriktive Störung, Hypoxämie)',
@@ -26,7 +26,7 @@ STUDY_CONTENT.add({
     { h: 'Klinik & Diagnostik', points: [
       'Plötzlicher, stechender, atemabhängiger einseitiger Thoraxschmerz, Dyspnoe, Reizhusten; kleiner PSP oft symptomarm',
       'Befund: Nachschleppen der betroffenen Seite, hypersonorer Klopfschall, Stimmfremitus und Atemgeräusch abgeschwächt/aufgehoben, ggf. Hautemphysem',
-      'Röntgen-Thorax p. a. im Stehen in Inspiration (Exspiration bringt keinen Vorteil): Pleuralinie, fehlende Gefäßzeichnung lateral, vermehrte Transparenz; im Liegen „deep sulcus sign“',
+      'Röntgen-Thorax p. a. im Stehen in Inspiration (Exspiration bringt keinen Vorteil): Pleuralinie, fehlende Gefäßzeichnung lateral, vermehrte Transparenz; im Liegen „deep sulcus sign“. Im Befund nennen: Seite, maximale Spaltbreite in cm (Vergleich bei der Kontrolle), Mediastinalverlagerung, Rippenfrakturen, Weichteilemphysem; Spannungszeichen: Mediastinum zur Gegenseite, Zwerchfelltiefstand, weite Zwischenrippenräume',
       'Sonographie: fehlendes Pleuragleiten, fehlende B-Linien, „Lungenpunkt“ beweisend – v. a. im Schockraum',
       'CT bei unklarem Röntgenbefund, SSP, Trauma, OP-Planung'
     ] },

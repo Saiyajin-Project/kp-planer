@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ERS-Task-Force: Standardisierung der Nomenklatur von Lungengeräuschen (European Respiratory Journal, 2016)',
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, DGP, 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 6–7', 'Lernkarten S. 57–64', '444 S. 234–236'],
+  sources: ['Amboss-Zusammenfassung S. 6–7', 'Lernkarten S. 57–64', '444 S. 234–236', 'Lehrbuch KP Medizin S. 116, 335–337', 'Innere Medizin in Frage und Antwort S. 127'],
   summary: [
     { h: 'Ablauf & Inspektion', points: [
       'Sitzender Patient, Oberkörper frei; Reihenfolge: Händedesinfektion → Inspektion → Palpation → Perkussion → Auskultation, immer im Seitenvergleich',
@@ -33,7 +33,7 @@ STUDY_CONTENT.add({
       'Vesikulär: leise, niederfrequent, v. a. inspiratorisch über der Lungenperipherie = normal',
       'Bronchial: laut, hochfrequent, über Trachea/großen Bronchien normal; in der Peripherie pathologisch → Infiltrat (Pneumonie)',
       'Abgeschwächt/aufgehoben: Erguss, Pneumothorax, Emphysem, Atelektase; „silent chest“ im schweren Asthmaanfall = Alarmzeichen',
-      'Bronchophonie („66“ flüstern): verstärkt über Infiltrat, abgeschwächt über Erguss/Pneumothorax'
+      'Bronchophonie („66“ flüstern): verstärkt über Infiltrat, abgeschwächt über Erguss/Pneumothorax. Warum? Verdichtetes Lungengewebe leitet Schwingungen besser; ein Erguss liegt außerhalb der Lunge, die Schwingung wird an den Grenzflächen zwischen Lunge, Flüssigkeit und Brustwand gedämpft'
     ] },
     { h: 'Nebengeräusche (immer pathologisch)', points: [
       'Diskontinuierlich („feucht“): feinblasig klingend, lokalisiert → Pneumonie; feinblasig nichtklingend beidseits basal → Lungenstauung/-ödem; grobblasig → Bronchitis, Bronchiektasen, schweres Ödem',

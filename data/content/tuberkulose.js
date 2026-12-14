@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'RKI-Ratgeber Tuberkulose (2022)',
     'Infektionsschutzgesetz §§ 6, 7 IfSG (Meldepflicht, Stand 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 32–34', 'Lernkarten S. 166–167', '444 S. 220–222'],
+  sources: ['Amboss-Zusammenfassung S. 32–34', 'Lernkarten S. 166–167', '444 S. 220–222', 'Lehrbuch KP Medizin S. 29, 165–166'],
   summary: [
     { h: 'Erreger & Epidemiologie', points: [
       'Mycobacterium-tuberculosis-Komplex (v. a. M. tuberculosis; M. bovis über Rohmilch): aerobe, säurefeste Stäbchen, sehr langsames Wachstum, überleben in Makrophagen',
@@ -30,6 +30,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Diagnostik', points: [
       'Röntgen-Thorax: Oberlappeninfiltrat, Kavernen, Hiluslymphknoten, miliare Herde; Narben/Verkalkungen nach Ausheilung; CT bei Unklarheit',
+      'Ringschatten (Höhle mit hellem Zentrum) im Oberlappen: an Kaverne denken; DD eingeschmolzenes Karzinom oder Metastase, Lungenabszess (Spiegel), Aspergillom in alter Höhle, Echinokokkuszyste',
       'Erregernachweis (beweisend): 3 Sputumproben (Morgensputum, verschiedene Tage), ggf. induziertes Sputum, Bronchialsekret/BAL, Magensaft (Kinder), Urin, Liquor, Biopsie',
       'Mikroskopie (Ziehl-Neelsen/Auramin): schnell, zeigt Infektiosität, unterscheidet aber nicht von Umweltmykobakterien',
       'PCR (NAT): schnell, Speziesnachweis und molekulare Rifampicin-/INH-Resistenztestung; Kultur (flüssig/fest, bis 6–8 Wochen) = Goldstandard mit phänotypischer Resistenztestung',
@@ -103,7 +104,8 @@ STUDY_CONTENT.add({
     'PZA': 'Pyrazinamid: Tuberkulose-Medikament der ersten 2 Monate; Nebenwirkungen Leberschaden und Harnsäureanstieg (Gicht).',
     'RMP': 'Rifampicin: Tuberkulose-Medikament; färbt Urin und Tränen orange und beschleunigt den Abbau vieler anderer Medikamente.',
     'STIKO': 'Ständige Impfkommission am Robert Koch-Institut: gibt die Impfempfehlungen in Deutschland heraus.',
-    'THT': 'Tuberkulin-Hauttest: Tuberkulin wird in die Haut gespritzt; eine Verhärtung nach 2–3 Tagen zeigt Kontakt mit Tuberkulose (auch nach BCG-Impfung möglich).'
+    'THT': 'Tuberkulin-Hauttest: Tuberkulin wird in die Haut gespritzt; eine Verhärtung nach 2–3 Tagen zeigt Kontakt mit Tuberkulose (auch nach BCG-Impfung möglich).',
+    'DD': 'Differenzialdiagnose: andere Krankheiten, die ähnlich aussehen und ausgeschlossen werden müssen.'
   },
   flashcards: [
     { q: 'Standardtherapie der sensiblen Lungentuberkulose?', a: '2 Monate INH + RMP + PZA + EMB, dann 4 Monate INH + RMP (insgesamt 6 Monate).' },

@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, 2021)',
     'STIKO-Empfehlungen Pneumokokken-, Influenza-, RSV-Impfung (2023/2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 39–42', 'Lernkarten S. 161–163', '444 S. 199–209'],
+  sources: ['Amboss-Zusammenfassung S. 39–42', 'Lernkarten S. 161–163', '444 S. 199–209', 'Lehrbuch KP Medizin S. 30, 166–167', 'Last Minute Pharmakologie S. 84, 89–90', 'Medikamentenprofile S. 30', '50 EKG-Fälle S. 25', 'EKG-Kurs S. 31'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Chronische, meist progrediente Atemwegserkrankung mit nicht vollständig reversibler Obstruktion (FEV₁/FVC < 0,7 nach Bronchodilatation) durch Entzündung der kleinen Atemwege und/oder Emphysem',
@@ -55,7 +55,9 @@ STUDY_CONTENT.add({
       'COPD-Patient mit Atemnot nie O₂ vorenthalten – aber auf 88–92 % titrieren',
       'Spirometrische Diagnose immer nach Bronchodilatation und im stabilen Zustand',
       'Junger Patient (< 45 J.) oder Nichtraucher mit Emphysem → α₁-Antitrypsin-Mangel',
-      'Theophyllin nur noch Reserve (geringe therapeutische Breite)'
+      'Theophyllin nur noch Reserve (geringe therapeutische Breite); Roflumilast nie mit Theophyllin kombinieren (beide hemmen Phosphodiesterasen); keine oralen Steroide als Dauertherapie',
+      'Begleiterkrankungen beachten: Anticholinergika vorsichtig bei Engwinkelglaukom und Prostatahyperplasie (Harnverhalt), β₂-Mimetika vorsichtig bei Tachyarrhythmie und KHK; Mukolytika (Ambroxol, Acetylcystein) nicht routinemäßig',
+      'EKG bei Rechtsherzbelastung: Drehung der Herzachse nach rechts (Steil-/Rechtstyp, bei Emphysem auch Sagittaltyp), P pulmonale – Details siehe Pulmonale Hypertonie'
     ] }
   ],
   updates: [
@@ -116,7 +118,8 @@ STUDY_CONTENT.add({
     'STIKO': 'Ständige Impfkommission am Robert Koch-Institut: gibt die Impfempfehlungen in Deutschland heraus.',
     'SpO₂': 'Sauerstoffsättigung, gemessen mit dem Pulsoxymeter (S = Sättigung, p = pulsoxymetrisch). Normal ≥ 94–95 %.',
     'Typ-2-COPD': 'COPD mit Typ-2-Entzündung: viele eosinophile Granulozyten im Blut, ähnlich wie beim allergischen Asthma; spricht auf Kortison und Antikörper wie Dupilumab an.',
-    'paCO₂': 'Arterieller Kohlendioxid-Partialdruck: normal 35–45 mmHg. Zeigt direkt, wie gut die Lunge ventiliert.'
+    'paCO₂': 'Arterieller Kohlendioxid-Partialdruck: normal 35–45 mmHg. Zeigt direkt, wie gut die Lunge ventiliert.',
+    'KHK': 'Koronare Herzkrankheit: Verengung der Herzkranzgefäße durch Arteriosklerose.'
   },
   flashcards: [
     { q: 'Spirometrisches Diagnosekriterium der COPD?', a: 'FEV₁/FVC < 0,7 nach Bronchodilatation.' },

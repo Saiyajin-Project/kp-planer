@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ERS/ESTS-Statement Management der Pleurainfektion bei Erwachsenen (2023)',
     'S3-Leitlinie Behandlung von erwachsenen Patienten mit ambulant erworbener Pneumonie (AWMF 020-020, 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 23–26', '444 S. 215–219', '444 S. 221 (handschriftliche Notizen zum Aspekt des Punktats)'],
+  sources: ['Amboss-Zusammenfassung S. 23–26', '444 S. 215–219', '444 S. 221 (handschriftliche Notizen zum Aspekt des Punktats)', 'Lehrbuch KP Medizin S. 28–29, 164–165, 337', 'Radiologie und Strahlenschutz S. 10–12'],
   summary: [
     { h: 'Definition & Ursachen', points: [
       'Flüssigkeitsansammlung im Pleuraraum, wenn Bildung die Resorption über die Lymphe übersteigt',

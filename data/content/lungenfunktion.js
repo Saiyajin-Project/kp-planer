@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'Nationale VersorgungsLeitlinie COPD (2. Auflage, 2021)',
     'Nationale VersorgungsLeitlinie Asthma (4. Auflage, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 10–14'],
+  sources: ['Amboss-Zusammenfassung S. 10–14', 'Lehrbuch KP Medizin S. 167'],
   summary: [
     { h: 'Lungenvolumina', points: [
       'Atemzugvolumen (VT) ca. 0,5 l bzw. 6–8 ml/kg; inspiratorisches und exspiratorisches Reservevolumen (IRV, ERV)',

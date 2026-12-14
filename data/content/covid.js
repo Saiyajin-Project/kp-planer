@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S1-Leitlinie Long/Post-COVID (AWMF 020-027, 2024)',
     'STIKO-Empfehlungen zur COVID-19-Impfung (RKI, Epidemiologisches Bulletin, 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 62–63', 'Lernkarten S. 194–195'],
+  sources: ['Amboss-Zusammenfassung S. 62–63', 'Lernkarten S. 194–195', 'Last Minute Pharmakologie S. 199'],
   summary: [
     { h: 'Erreger & Übertragung', points: [
       'SARS-CoV-2: behülltes RNA-Virus (Coronaviridae), Zelleintritt über ACE2-Rezeptor und Protease TMPRSS2',
@@ -34,7 +34,7 @@ STUDY_CONTENT.add({
       'Mit O₂-Bedarf: Dexamethason 6 mg/Tag für bis zu 10 Tage; Ziel-SpO₂ 92–96 %; Bauchlage auch beim wachen Patienten erwägen',
       'Fortschreitender O₂-Bedarf mit Entzündungsaktivität: zusätzlich Tocilizumab oder Baricitinib',
       'Thromboseprophylaxe mit NMH bei allen stationären Patienten; HFNC/NIV, bei Versagen Intubation und lungenprotektive Beatmung',
-      'Kein Dexamethason ohne Sauerstoffbedarf, keine Antibiotika ohne Hinweis auf bakterielle Infektion'
+      'Kein Dexamethason ohne Sauerstoffbedarf, keine Antibiotika ohne Hinweis auf bakterielle Infektion; (Hydroxy-)Chloroquin und Ivermectin werden nicht empfohlen'
     ] },
     { h: 'Prävention & Impfung', points: [
       'Basisimmunität = 3 Antigenkontakte (Impfung oder Infektion), davon mindestens 1 Impfung',
@@ -50,6 +50,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Remdesivir: Die Pharmakologie-Quelle (Stand 2021) nennt weder Empfehlung noch Ablehnung. Heute früh im Verlauf für Risikopatienten (3 Tage) bzw. stationär bei geringem O₂-Bedarf erwägbar, nicht mehr bei invasiver Beatmung.', ref: 'S3-Leitlinie COVID-19 (AWMF 113-001LG, 2024)' },
     { text: 'Glukokortikoide: Dexamethason 6 mg/Tag bis 10 Tage ist Standard bei COVID-19 mit Sauerstoffbedarf (Quelle Amboss: „keine routinemäßige Gabe“ – veraltet).', ref: 'S3-Leitlinie COVID-19-Therapie (AWMF 113-001LG, 2024)' },
     { text: 'Für ambulante Risikopatienten früh antiviral mit Nirmatrelvir/Ritonavir; Remdesivir vor allem früh im Verlauf, nicht mehr bei invasiver Beatmung.', ref: 'S3-Leitlinie COVID-19-Therapie (2024)' },
     { text: 'Keine generelle 14-tägige Quarantäne mehr; seit 2023 gibt es keine gesetzliche Isolationspflicht, empfohlen wird bei Symptomen zu Hause zu bleiben. Die AHA+L-Regeln, Grundimmunisierung mit 2 Dosen und halbjährlichen Booster der Lernkarte sind überholt.', ref: 'RKI-Empfehlungen; STIKO (2025)' }

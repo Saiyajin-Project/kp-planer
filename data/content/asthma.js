@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie zur fachärztlichen Diagnostik und Therapie von Asthma (DGP, AWMF 020-009, 2023)',
     'GINA-Report (2024) – ergänzend, soweit von der S2k-Leitlinie übernommen'
   ],
-  sources: ['Amboss-Zusammenfassung S. 35–38', 'Lernkarten S. 158–161', '444 S. 237–240'],
+  sources: ['Amboss-Zusammenfassung S. 35–38', 'Lernkarten S. 158–161', '444 S. 237–240', 'Lehrbuch KP Medizin S. 31, 169', 'Last Minute Pharmakologie S. 84–88', 'Medikamentenprofile S. 30'],
   summary: [
     { h: 'Definition & Formen', points: [
       'Chronisch-entzündliche Atemwegserkrankung mit bronchialer Hyperreagibilität und variabler, (weitgehend) reversibler Obstruktion',
@@ -27,13 +27,14 @@ STUDY_CONTENT.add({
     { h: 'Asthmakontrolle (NVL)', points: [
       'Kontrolliert: Symptome tagsüber ≤ 2×/Woche, keine nächtlichen Symptome, keine Einschränkung, Bedarfsmedikation ≤ 2×/Woche',
       'Teilweise kontrolliert: 1–2 Kriterien nicht erfüllt; unkontrolliert: ≥ 3 Kriterien nicht erfüllt',
-      'Therapie richtet sich nach Kontrolle, nicht nach dem Schweregrad bei Erstdiagnose; Deeskalation nach ≥ 3 Monaten guter Kontrolle',
+      'Therapie richtet sich nach Kontrolle, nicht nach dem Schweregrad bei Erstdiagnose; Deeskalation nach ≥ 3 Monaten guter Kontrolle: ICS-Dosis schrittweise um 25–50 % senken, bei Erwachsenen ICS nicht ganz absetzen (Exazerbationsrisiko)',
       'Vor jeder Eskalation: Inhalationstechnik, Adhärenz, Trigger, Komorbidität (Rhinosinusitis, Reflux, Adipositas) prüfen'
     ] },
     { h: 'Langzeittherapie (Stufenschema Erwachsene)', points: [
       'Grundprinzip: ICS ist die Basis; SABA-Monotherapie ohne ICS wird nicht mehr empfohlen (S2k 2023)',
       'Stufe 1–2: niedrig dosiertes ICS bei Bedarf als ICS/Formoterol oder als tägliches ICS (z. B. Budesonid, Beclometason)',
       'Stufe 3: niedrig dosiertes ICS + LABA (Formoterol, Salmeterol)',
+      'Montelukast (Tablette, Leukotrienrezeptor-Antagonist): schwächer als ICS, Zusatz ab Stufe 3 oder Belastungsasthma, nie im Anfall; Cromoglicinsäure nicht mehr im Stufenschema; Theophyllin kaum noch (enge therapeutische Breite, Spiegelkontrolle; Rauchen/Rifampicin senken, Makrolide/Chinolone erhöhen den Spiegel)',
       'Stufe 4: mittel/hoch dosiertes ICS + LABA, ggf. + LAMA (Tiotropium)',
       'Stufe 5 (schweres Asthma, Spezialambulanz): Biologika nach Phänotyp – Anti-IgE (Omalizumab), Anti-IL-5/-IL-5R (Mepolizumab, Reslizumab, Benralizumab), Anti-IL-4R (Dupilumab), Anti-TSLP (Tezepelumab); orale Steroide nur als letzte Option',
       'Bedarf: SABA (Salbutamol) oder – bevorzugt bei ICS/Formoterol-Erhaltung – dasselbe ICS/Formoterol (MART); Allergenkarenz, ggf. spezifische Immuntherapie, Schulung, Notfallplan'
@@ -47,7 +48,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Nebenwirkungen & Prüfungsfalle', points: [
       'β₂-Mimetika: Tremor, Tachykardie, Hypokaliämie, Hyperglykämie; LABA nie ohne ICS',
-      'ICS: Mundsoor, Heiserkeit (nach Inhalation Mund spülen/essen); bei Kindern geringe Wachstumsverzögerung',
+      'ICS: Mundsoor, Heiserkeit (nach Inhalation Mund spülen/essen); bei Kindern geringe Wachstumsverzögerung; hochdosiert über Jahre auch Osteoporose, Katarakt/Glaukom, Nebennierensuppression',
       'Normaler oder steigender paCO₂ im schweren Anfall = Erschöpfung = Alarmzeichen',
       'Asthma vs. COPD: Asthma jung, variabel, reversibel, Eosinophilie, gutes ICS-Ansprechen; COPD Raucher > 40 J., progredient, persistierende Obstruktion',
       'Nichtselektive Betablocker und NSAR (bei AERD) können Anfälle auslösen'

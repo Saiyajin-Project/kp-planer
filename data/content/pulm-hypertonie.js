@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC/ERS-Leitlinie Diagnostik und Therapie der pulmonalen Hypertonie (2022)',
     'S2k-Leitlinie Langzeit-Sauerstofftherapie (AWMF 020-002, DGP, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 51–52'],
+  sources: ['Amboss-Zusammenfassung S. 51–52', 'Lehrbuch KP Medizin S. 30, 168', '50 EKG-Fälle S. 44, 72, 75', 'EKG-Kurs S. 51, 71', 'Last Minute Pharmakologie S. 58–60'],
   summary: [
     { h: 'Definition', points: [
       'Pulmonale Hypertonie (PH): pulmonal-arterieller Mitteldruck (mPAP) > 20 mmHg in Ruhe, gemessen im Rechtsherzkatheter',
@@ -23,14 +23,14 @@ STUDY_CONTENT.add({
       '5 – Unklare/multifaktorielle Mechanismen: hämatologisch, Sarkoidose, metabolisch, Niereninsuffizienz'
     ] },
     { h: 'Klinik & Befund', points: [
-      'Unspezifisch, daher späte Diagnose: Belastungsdyspnoe, Müdigkeit, Leistungsknick, belastungsinduzierte Synkopen, Angina pectoris, Schwindel',
+      'Unspezifisch, daher späte Diagnose: Belastungsdyspnoe, Müdigkeit, Leistungsknick, belastungsinduzierte Synkopen, Angina pectoris, Schwindel; typisch auch Bendopnoe (Atemnot beim Vorbeugen, z. B. Schuhe binden)',
       'Rechtsherzinsuffizienz: gestaute Halsvenen, Ödeme, Hepatomegalie, Aszites',
       'Auskultation: betonter Pulmonalanteil des 2. Herztons (2. ICR links), Trikuspidalinsuffizienzgeräusch, ggf. Pulmonalinsuffizienz (Graham-Steell)',
       'WHO-Funktionsklassen I–IV (analog NYHA): I keine Einschränkung, II leichte, III deutliche Einschränkung bei leichter Belastung, IV Beschwerden in Ruhe/Rechtsherzinsuffizienz/Synkopen'
     ] },
     { h: 'Diagnostik', points: [
       'Echokardiographie = zentrales Screening: maximale Trikuspidal-Regurgitationsgeschwindigkeit (> 2,8 m/s verdächtig), RV-Dilatation, TAPSE, Perikarderguss',
-      'EKG: Rechtstyp, P pulmonale, Rechtsschenkelblock, RV-Hypertrophie; Röntgen: prominente zentrale Pulmonalarterien, periphere Gefäßrarefizierung („Kalibersprung“)',
+      'EKG: Rechtstyp oder Sagittaltyp (SI/SII/SIII), P pulmonale (P in II > 0,25 mV bei normaler Dauer), Rechtsschenkelblock, RV-Hypertrophie, T-Negativierung V1–V3; Röntgen: prominente zentrale Pulmonalarterien, periphere Gefäßrarefizierung („Kalibersprung“)',
       'NT-proBNP (Verlauf/Risiko), Lungenfunktion mit DLCO, BGA, HR-CT, Schlafdiagnostik, Labor (ANA/Kollagenosen, HIV, Leber, Schilddrüse)',
       'V/Q-Szintigraphie zum Ausschluss einer CTEPH (sensitiver als CT-Angiographie)',
       'Rechtsherzkatheter = Goldstandard zur Diagnose; bei IPAH/HPAH/medikamentöser PAH Vasoreagibilitätstest (inhalatives NO)'
@@ -40,7 +40,7 @@ STUDY_CONTENT.add({
       'Gruppe 2 und 3: Behandlung der Grunderkrankung (Herzinsuffizienz, Klappen, COPD, Schlafapnoe); PAH-Medikamente hier in der Regel nicht empfohlen',
       'PAH mit positivem Vasoreagibilitätstest (selten, ca. 10 % der IPAH): hoch dosierte Kalziumantagonisten (z. B. Amlodipin, Nifedipin, Diltiazem)',
       'PAH ohne Vasoreagibilität, niedriges/intermediäres Risiko: initiale Kombination Endothelin-Rezeptor-Antagonist (Ambrisentan, Macitentan, Bosentan) + PDE-5-Hemmer (Sildenafil, Tadalafil)',
-      'Hohes Risiko: zusätzlich i.v./s.c. Prostazyklin-Analogon (Epoprostenol, Treprostinil); weitere Optionen Selexipag, Riociguat (nicht mit PDE-5-Hemmern kombinieren), Sotatercept als Add-on; Lungentransplantation',
+      'Hohes Risiko: zusätzlich i.v./s.c. Prostazyklin-Analogon (Epoprostenol, Treprostinil); weitere Optionen Selexipag, Riociguat (nicht mit PDE-5-Hemmern kombinieren), Sotatercept als Add-on; Lungentransplantation. Nebenwirkungen: Endothelin-Rezeptor-Antagonisten Leberwerte ↑ (regelmäßig kontrollieren), PDE-5-Hemmer Kopfschmerz, Flush, Hypotonie, Sehstörungen',
       'CTEPH: lebenslange Antikoagulation; pulmonale Endarteriektomie (Methode der Wahl), bei Inoperabilität Ballonangioplastie und/oder Riociguat'
     ] },
     { h: 'Prüfungsfalle', points: [
@@ -108,7 +108,10 @@ STUDY_CONTENT.add({
     'TR': 'Trikuspidalinsuffizienz: Undichte Klappe zwischen rechtem Vorhof und rechter Kammer; aus der Geschwindigkeit des Rückstroms schätzt das Echo den Lungendruck.',
     'WHO': 'Weltgesundheitsorganisation.',
     'WU': 'Wood-Einheiten: Maß für den Gefäßwiderstand (mmHg pro l/min).',
-    'sGC': 'Lösliche Guanylatzyklase: Enzym, das die Gefäße erweitert; sGC-Stimulatoren (Riociguat) verstärken es.'
+    'sGC': 'Lösliche Guanylatzyklase: Enzym, das die Gefäße erweitert; sGC-Stimulatoren (Riociguat) verstärken es.',
+    'SI': 'Tiefe S-Zacke in Ableitung I.',
+    'SII': 'Tiefe S-Zacke in Ableitung II.',
+    'SIII': 'Tiefe S-Zacke in Ableitung III; zusammen mit SI und SII = Sagittaltyp, typisch bei Rechtsherzbelastung.'
   },
   flashcards: [
     { q: 'Hämodynamische Definition der PH?', a: 'mPAP > 20 mmHg in Ruhe (Rechtsherzkatheter).' },

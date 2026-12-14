@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002, 2023)',
     'ERC-Leitlinien Reanimation: Kreislaufstillstand unter besonderen Umständen (2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 47–50', 'Lernkarten S. 291–294', '444 S. 60–67'],
+  sources: ['Amboss-Zusammenfassung S. 47–50', 'Lernkarten S. 291–294', '444 S. 60–67', 'Lehrbuch KP Medizin S. 32–33, 170–171'],
   summary: [
     { h: 'Definition & Pathophysiologie', points: [
       'Verlegung von Lungenarterien meist durch Thromben aus tiefen Bein-/Beckenvenen (selten Arm/ZVK, Fett, Luft, Fruchtwasser, Zement)',
@@ -18,7 +18,7 @@ STUDY_CONTENT.add({
       'Lungeninfarkt (peripher, Pleuraschmerz, Hämoptysen) in etwa 10–30 %'
     ] },
     { h: 'Klinik', points: [
-      'Plötzliche Dyspnoe und Tachypnoe (häufigstes Symptom), Tachykardie, atemabhängiger Thoraxschmerz, Husten, Hämoptysen, Synkope',
+      'Plötzliche Dyspnoe und Tachypnoe (häufigstes Symptom), Tachykardie, atemabhängiger Thoraxschmerz, Husten, Hämoptysen, Synkope; typischer Auslöser: Beginn beim Pressen, Aufstehen oder nach dem Toilettengang (Thrombus löst sich)',
       'Schwere LAE: Hypotonie, Schock, gestaute Halsvenen, Kreislaufstillstand (oft PEA)',
       'Zeichen der TVT: einseitige Beinschwellung, Schmerz',
       'In Narkose: Abfall von SpO₂, Blutdruck und endtidalem CO₂, Tachykardie'
@@ -58,6 +58,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Das Lehrbuch nennt unfraktioniertes Heparin als Regel-Antikoagulans. Laut Leitlinie beim stabilen Patienten NMH oder Fondaparinux (bzw. direkt DOAK); unfraktioniertes Heparin nur bei Instabilität, geplanter Lyse oder schwerer Niereninsuffizienz. Wells: heute zweistufig (unwahrscheinlich/wahrscheinlich) statt dreistufig.', ref: 'ESC-Leitlinie Lungenembolie 2019; S2k-Leitlinie VTE (AWMF 065-002, 2023)' },
     { text: 'Notiz aus 444 (Alteplase 15 mg Bolus, 0,75 mg/kg über 30 min, 0,5 mg/kg über 60 min) – das ist das Herzinfarkt-Schema; bei LAE laut Leitlinie 100 mg über 2 h bzw. beschleunigt 0,6 mg/kg über 15 min (max. 50 mg).', ref: 'ESC/ERS 2019' },
     { text: 'Bei Blutung unter Lyse Tranexamsäure statt Aprotinin (Aprotinin in Deutschland praktisch nicht mehr verwendet); Heparin mit Protamin antagonisieren.', ref: 'ESC/ERS 2019; S2k-Leitlinie VTE (AWMF 2023)' },
     { text: 'Altersadaptierte D-Dimer-Grenze (Alter × 10 µg/l ab 50 J.) und Risikostratifizierung mit sPESI/RV-Dysfunktion/Troponin; Patienten mit niedrigem Risiko können ambulant behandelt werden.', ref: 'ESC/ERS 2019' }

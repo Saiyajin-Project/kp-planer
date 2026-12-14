@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, DGP, 2021)',
     'S2k-Leitlinie Langzeit-Sauerstofftherapie (AWMF 020-002, DGP, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 8–9', 'Lernkarten S. 185–189', '444 S. 225–226'],
+  sources: ['Amboss-Zusammenfassung S. 8–9', 'Lernkarten S. 185–189', '444 S. 225–226', 'Innere Medizin in Frage und Antwort S. 58–59, 78'],
   summary: [
     { h: 'Pulsoxymetrie', points: [
       'Nichtinvasive Messung der partiellen O₂-Sättigung (SpO₂) über Lichtabsorption am Finger/Ohrläppchen',
@@ -45,7 +45,8 @@ STUDY_CONTENT.add({
     { h: 'Klinik & Therapie', points: [
       'Azidose → Hyperkaliämie (K⁺ aus der Zelle), Kußmaul-Atmung, Katecholamin-Wirkverlust; Alkalose → Hypokaliämie, ionisiertes Ca²⁺ ↓ (Tetanie)',
       'Therapie immer kausal: Ventilation (NIV/Intubation) bei respiratorischer Azidose, Volumen/Insulin/Dialyse bei metabolischer Azidose',
-      'Natriumbikarbonat nur ausnahmsweise (z. B. schwere metabolische Azidose mit pH < 7,1–7,2 bei Nierenversagen, Bikarbonatverlust, bestimmte Intoxikationen) – nicht bei respiratorischer Azidose',
+      'Natriumbikarbonat nur ausnahmsweise (z. B. schwere metabolische Azidose mit pH < 7,1–7,2 bei Nierenversagen, Bikarbonatverlust, bestimmte Intoxikationen) – nicht bei respiratorischer Azidose. Faustformel Bedarf: negativer Basenüberschuss × 0,3 × kg Körpergewicht = mmol; 8,4-%-Lösung enthält 1 mmol/ml; zunächst nur die Hälfte geben, dann neue BGA; Kalium kontrollieren (fällt bei Korrektur)',
+      'Hyperventilationstetanie: Kribbeln um den Mund, Pfötchenstellung durch ionisiertes Calcium ↓ bei Alkalose; Calcium i.v. ist nicht indiziert. Gefahr beim Tauchen: Hyperventilation vorher senkt den CO₂-Atemreiz → Bewusstlosigkeit unter Wasser durch Hypoxie',
       'Psychogene Hyperventilation: Beruhigung, angeleitete langsame Atmung; Rückatmung in einen Beutel nur nach sicherem Ausschluss organischer Ursachen (Gefahr Hypoxie)'
     ] },
     { h: 'Prüfungsfalle', points: [

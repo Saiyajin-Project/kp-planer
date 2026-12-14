@@ -5,9 +5,10 @@ STUDY_CONTENT.add({
   tiefe: 'kompakt',
   guidelines: [
     'ERS-Leitlinie Behandlung der Sarkoidose (2021)',
-    'ESCMID/ECMM/ERS-Leitlinie Diagnostik und Management von Aspergillus-Erkrankungen (2018)'
+    'ESCMID/ECMM/ERS-Leitlinie Diagnostik und Management von Aspergillus-Erkrankungen (2018)',
+    'S2k-Leitlinie Diagnostik der idiopathischen Lungenfibrose (DGP, AWMF 020-018, 2020); ERS/ATS/JRS/ALAT-Leitlinie IPF und progrediente Lungenfibrose (2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 44–46', '444 S. 237 (Sarkoidose) und S. 241 (Aspergillose)'],
+  sources: ['Amboss-Zusammenfassung S. 44–46', '444 S. 237 (Sarkoidose) und S. 241 (Aspergillose)', 'Lehrbuch KP Medizin S. 34, 174', 'Last Minute Pharmakologie S. 190'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Systemische Erkrankung unklarer Ursache mit nicht-verkäsenden epitheloidzelligen Granulomen; Lunge und mediastinale/hiläre Lymphknoten in > 90 % betroffen',
@@ -34,6 +35,12 @@ STUDY_CONTENT.add({
       'Erstlinie: Prednisolon ca. 20–40 mg/Tag, Ausschleichen auf niedrigste wirksame Dosis über Monate (meist 6–12 Monate Gesamtdauer)',
       'Zweitlinie (steroidsparend): Methotrexat (alternativ Azathioprin, Leflunomid); Drittlinie: TNF-α-Antikörper (Infliximab); bei Endstadium Lungentransplantation',
       'Begleitend Osteoporoseprophylaxe unter Steroiden (Vitamin D/Kalzium vorsichtig wegen Hyperkalzämie)'
+    ] },
+    { h: 'Abgrenzung: Lungenfibrose', points: [
+      'Ursachen: idiopathisch (häufigste Form, ältere Männer, Raucher), Kollagenosen und rheumatoide Arthritis, Sarkoidose Stadium IV, Staublunge (Silikose, Asbestose), exogen-allergische Alveolitis, Medikamente (Amiodaron, Methotrexat, Nitrofurantoin, Bleomycin), Bestrahlung',
+      'Klinik: Belastungsdyspnoe, trockener Reizhusten, basales inspiratorisches Knisterrasseln, Trommelschlegelfinger; Lungenfunktion restriktiv mit verminderter Diffusionskapazität',
+      'Diagnostik: Dünnschicht-CT (bei idiopathischer Form basal und subpleural betonte Honigwaben), Labor auf Systemerkrankung (ANA, ANCA, Rheumafaktor), Berufs- und Medikamentenanamnese, ggf. Bronchoskopie/Biopsie; Diagnose im interdisziplinären Board',
+      'Therapie der idiopathischen Form: antifibrotisch Nintedanib oder Pirfenidon (bremsen den Verlust der Lungenfunktion), keine Steroide; Rauchstopp, Sauerstoff, Reha, früh an Transplantation denken'
     ] },
     { h: 'Aspergillose', points: [
       'Schimmelpilz Aspergillus fumigatus/flavus; Krankheitsbild abhängig vom Immunstatus',
@@ -87,7 +94,9 @@ STUDY_CONTENT.add({
     'IgE': 'Immunglobulin E: Antikörper der allergischen Sofortreaktion; erhöht bei allergischem Asthma.',
     'NSAR': 'Nichtsteroidale Antirheumatika: Schmerz- und Entzündungshemmer wie Ibuprofen, Diclofenac, ASS.',
     'PET': 'Positronen-Emissions-Tomographie: zeigt mit radioaktivem Zucker, wo Gewebe besonders stoffwechselaktiv ist (Tumor, Entzündung).',
-    'TNF': 'Tumornekrosefaktor: Entzündungsbotenstoff; TNF-Hemmer (z. B. Infliximab) sind eine Reservetherapie bei Sarkoidose.'
+    'TNF': 'Tumornekrosefaktor: Entzündungsbotenstoff; TNF-Hemmer (z. B. Infliximab) sind eine Reservetherapie bei Sarkoidose.',
+    'ANA': 'Antinukleäre Antikörper: Autoantikörper gegen Zellkernbestandteile, Suchtest auf Kollagenosen.',
+    'ANCA': 'Anti-Neutrophile zytoplasmatische Antikörper: Hinweis auf Kleingefäß-Vaskulitis (z. B. Granulomatose mit Polyangiitis).'
   },
   flashcards: [
     { q: 'Trias des Löfgren-Syndroms?', a: 'Bihiläre Lymphadenopathie, Erythema nodosum, Sprunggelenksarthritis (+ Fieber).' },

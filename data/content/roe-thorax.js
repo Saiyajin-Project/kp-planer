@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'Leitlinie der Bundesärztekammer zur Qualitätssicherung in der Röntgendiagnostik – Qualitätskriterien röntgendiagnostischer Untersuchungen (BÄK, 2023)',
     'Strahlenschutzgesetz § 83 – rechtfertigende Indikation (StrlSchG, 2017) und Strahlenschutzverordnung (StrlSchV, 2018)'
   ],
-  sources: ['444 S. 229–233 (S. 227–228 nur Bild/Handschrift)'],
+  sources: ['444 S. 229–233 (S. 227–228 nur Bild/Handschrift)', 'Röntgen-Thorax S. 1–13', 'Radiologie und Strahlenschutz S. 6–18', 'Innere Medizin in Frage und Antwort S. 20'],
   summary: [
     { h: 'Vorbereitung & Technik', points: [
       'Rechtfertigende Indikation durch fachkundigen Arzt (§ 83 StrlSchG); Schwangerschaft bei Frauen im gebärfähigen Alter erfragen',
@@ -35,14 +35,22 @@ STUDY_CONTENT.add({
       'Lungenstauung: Kranialisation der Gefäße → interstitielles Ödem (Kerley-B-Linien, peribronchiales Cuffing) → alveoläres Ödem („Schmetterling“), Ergüsse, Kardiomegalie',
       'Pneumothorax: feine viszerale Pleuralinie, lateral davon keine Gefäßzeichnung; Spannungspneu → Mediastinalverlagerung zur Gegenseite, Zwerchfelltiefstand',
       'Atelektase: Verschattung mit Volumenminderung, Verlagerung von Mediastinum/Zwerchfell/Fissur zur Seite des Befundes',
-      'Rundherd: solitär, scharf/spikuliert, Größe angeben; Emphysem: tiefstehende, abgeflachte Zwerchfelle, Überblähung, rarefizierte Gefäße'
+      'Rundherd: solitär, scharf/spikuliert, Größe angeben; Emphysem: tiefstehende, abgeflachte Zwerchfelle, Überblähung, rarefizierte Gefäße, schmales „Tropfenherz“'
+    ] },
+    { h: 'Differenzialdiagnosen nach Befundmuster', points: [
+      'p.a. oder a.p.? Im p.a.-Bild liegen die Schulterblätter außerhalb der Lungenfelder, im a.p.-Bild über ihnen (Herz dort scheinbar größer). Weniger als 6 vordere Rippen sichtbar = kleines Lungenvolumen (schlechte Inspiration, Fibrose, Atelektase, Z. n. Resektion), mehr = Überblähung',
+      'Homogene Verschattung: Erguss, Atelektase, Lappenpneumonie, Lungeninfarkt, Z. n. Pneumonektomie – Unterscheidung über Volumen (Mediastinum zur Seite hin = Atelektase/Resektion, weg = großer Erguss) und Aerobronchogramm (Pneumonie)',
+      'Retikulär/retikulonodulär: interstitielle Lungenerkrankung, Lungenödem, Miliartuberkulose (feine Knötchen), Bronchopneumonie, ARDS; Fibrose basal betont bei idiopathischer Lungenfibrose und Asbestose, apikal bei Silikose, Sarkoidose, exogen-allergischer Alveolitis',
+      'Mehrere Rundherde: Metastasen (große „Kanonenkugeln“ v. a. bei Nierenzell-, Hoden-, Chorionkarzinom), septische Emboli, Granulomatose mit Polyangiitis, Rheumaknoten; Höhlen und Einzelrundherd siehe Tuberkulose und Lungenkarzinom',
+      'Hili beidseits vergrößert: Sarkoidose, Lymphom, Tuberkulose, Karzinom; verbreitertes oberes Mediastinum: Lymphknoten, Aortenaneurysma/-dissektion, retrosternale Struma, Thymom, Achalasie; Luft mit Spiegel hinter dem Herzen: Hiatushernie',
+      'Einseitiger Zwerchfellhochstand: Phrenikusparese, Atelektase, Z. n. Lob-/Pneumonektomie, Hepato-/Splenomegalie, subphrenischer Abszess; Luftsichel unter dem Zwerchfell = freie Luft (Perforation) – im Stehen im Thoraxbild besser sichtbar als in der Abdomenübersicht'
     ] },
     { h: 'Fremdmaterial (Lagekontrolle)', points: [
       'Endotrachealtubus: Spitze ca. 3–5 cm oberhalb der Carina',
       'ZVK (V. jugularis/subclavia): Spitze im unteren Drittel der V. cava superior, etwa auf Höhe der Carina bzw. am kavoatrialen Übergang; nach Anlage Pneumothorax ausschließen',
       'Magensonde: Spitze sicher im Magen, ca. 10 cm unterhalb des ösophagogastralen Übergangs',
       'Thoraxdrainage: alle Seitlöcher intrathorakal; Pneumothorax → ventral-apikal, Erguss → dorsal-basal',
-      'Schrittmacher/ICD: Aggregat und Elektrodenlage (rechter Vorhof/Ventrikel), Elektrodenbruch'
+      'Schrittmacher/ICD: Aggregat meist infraklavikulär; Elektrodenspitzen im rechten Herzohr (Vorhof) und/oder in der rechten Ventrikelspitze, beim biventrikulären System dritte Elektrode im Sinus coronarius; ICD-Elektrode mit Schockwendel im rechten Ventrikel; achten auf Dislokation, Elektrodenbruch, Perforation, Pneumothorax'
     ] },
     { h: 'Prüfungsfalle & Artefakte', points: [
       'a.p.-Liegendaufnahme: Herzgröße nicht beurteilbar, Erguss und Pneumothorax leicht übersehen',
@@ -74,7 +82,8 @@ STUDY_CONTENT.add({
     'ösophagogastralen Übergangs': 'Übergang von der Speiseröhre in den Magen (Mageneingang).',
     'ICD': 'Implantierbarer Kardioverter-Defibrillator: Gerät unter der Haut, das gefährliche Kammerrhythmusstörungen mit einem Schock beendet.',
     'MCL': 'Medioklavikularlinie: senkrechte Linie durch die Mitte des Schlüsselbeins.',
-    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene (z. B. V. jugularis interna), Spitze vor dem rechten Vorhof.'
+    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene (z. B. V. jugularis interna), Spitze vor dem rechten Vorhof.',
+    'ARDS': 'Akutes Lungenversagen (acute respiratory distress syndrome): beidseitige Verschattungen mit schwerer Hypoxie, nicht durch Herzversagen erklärt.'
   },
   flashcards: [
     { q: 'Standardprojektion des Röntgen-Thorax?', a: 'p.a. und seitlich im Stehen in tiefer Inspiration.' },
@@ -86,6 +95,9 @@ STUDY_CONTENT.add({
     { q: 'Radiologische Zeichen der Lungenstauung?', a: 'Kranialisation, Kerley-B-Linien, unscharfe Hili, peribronchiales Cuffing, Ergüsse, alveoläres Ödem.' },
     { q: 'Richtige Lage der ZVK-Spitze?', a: 'Unteres Drittel der V. cava superior, etwa auf Höhe der Carina.' },
     { q: 'Richtige Lage der Tubusspitze?', a: 'Ca. 3–5 cm oberhalb der Carina.' },
+    { q: 'Woran unterscheiden Sie p.a.- von a.p.-Aufnahme?', a: 'p.a.: Schulterblätter seitlich außerhalb der Lungenfelder; a.p.: Schulterblätter über den Lungen, Herz scheinbar vergrößert.' },
+    { q: 'Differenzialdiagnosen mehrerer Lungenrundherde?', a: 'Metastasen, septische Emboli, Granulomatose mit Polyangiitis, Rheumaknoten.' },
+    { q: 'Wo liegt die dritte Elektrode eines biventrikulären Schrittmachers?', a: 'Im Sinus coronarius (stimuliert den linken Ventrikel).' },
     { q: 'Wohin verlagert sich das Mediastinum bei Atelektase bzw. Spannungspneumothorax?', a: 'Atelektase: zur kranken Seite; Spannungspneumothorax: zur Gegenseite.' }
   ],
   pruefung: [

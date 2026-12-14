@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ERS/ESICM/ESCMID/ALAT-Leitlinie Schwere ambulant erworbene Pneumonie (2023)',
     'STIKO-Empfehlungen Pneumokokken- und Influenza-Impfung (2023/2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 27–31', 'Lernkarten S. 164–165', '444 S. 182–189 (inkl. handschriftlicher Notizen zu Dosierungen)'],
+  sources: ['Amboss-Zusammenfassung S. 27–31', 'Lernkarten S. 164–165', '444 S. 182–189 (inkl. handschriftlicher Notizen zu Dosierungen)', 'Lehrbuch KP Medizin S. 27, 163–164, 336', 'Last Minute Pharmakologie S. 187'],
   lecture: [
     { h: '1. Definition & Einteilung', html: `<p>Eine Pneumonie ist eine akute Entzündung des Alveolarraums und/oder des Interstitiums, in aller Regel infektiös. In Industrieländern ist sie die häufigste zum Tod führende Infektionskrankheit. Die wichtigste Einteilung richtet sich nach dem <b>Ort der Entstehung</b>, weil davon das Erregerspektrum und damit die kalkulierte Antibiose abhängen: Die <b>ambulant erworbene Pneumonie (CAP, community-acquired pneumonia)</b> entsteht außerhalb des Krankenhauses; die <b>nosokomiale Pneumonie (HAP, hospital-acquired pneumonia)</b> beginnt frühestens 48 Stunden nach Aufnahme (oder innerhalb weniger Wochen nach Entlassung). Eine dritte Gruppe sind <b>immunsupprimierte</b> Patienten (z. B. Neutropenie, HIV, Transplantation), bei denen opportunistische Erreger hinzukommen.</p>
 <p class="kt"><b>Merke:</b> Entstehungsort (ambulant – nosokomial – Immunsuppression) bestimmt die Erreger und damit die Antibiotikawahl.</p>
