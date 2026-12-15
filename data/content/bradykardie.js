@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Herzschrittmacher- und kardiale Resynchronisationstherapie (ESC, 2021)',
     'ERC-Leitlinien Erweiterte lebensrettende Maßnahmen – Bradykardie-Algorithmus (ERC, 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 85–88', '444 S. 78–80 (S. 81–82 betreffen Vorhofflimmern)'],
+  sources: ['Amboss-Zusammenfassung S. 85–88', '444 S. 78–80 (S. 81–82 betreffen Vorhofflimmern)', 'Last Minute Pharmakologie S. 64', 'Medikamentenprofile S. 10, 12, 15–16', 'EKG-Kurs S. 40–48'],
   summary: [
     { h: 'Definition & Ursachen', points: [
       'Bradykardie: Herzfrequenz < 60/min (bei Sportlern und im Schlaf oft physiologisch)',

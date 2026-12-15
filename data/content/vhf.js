@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
     'ERC-Leitlinien Reanimation – Periarrest-Arrhythmien (ERC 2025)'
   ],
-  sources: ['Lernkarten S. 111–116', '444 S. 83–93', 'Amboss-Zusammenfassung S. 91–96 (Kapitel Tachykardien)'],
+  sources: ['Lernkarten S. 111–116', '444 S. 83–93', 'Amboss-Zusammenfassung S. 91–96 (Kapitel Tachykardien)', 'Lehrbuch KP Medizin S. 151–152', 'Last Minute Pharmakologie S. 65', 'EKG-Kurs S. 105–109'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Häufigste anhaltende Herzrhythmusstörung; ungeordnete Vorhoferregung (350–600/min) → keine effektive Vorhofkontraktion, unregelmäßige Kammerüberleitung, Thrombusbildung v. a. im linken Vorhofohr',

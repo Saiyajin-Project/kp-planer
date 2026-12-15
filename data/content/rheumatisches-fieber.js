@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Revidierte Jones-Kriterien (AHA-Statement, von der World Heart Federation übernommen, 2015)',
     'ESC/EACTS-Leitlinie Herzklappenerkrankungen (ESC 2021) – rheumatische Mitralstenose'
   ],
-  sources: ['Amboss-Zusammenfassung S. 123'],
+  sources: ['Amboss-Zusammenfassung S. 123', 'Innere Medizin in Frage und Antwort S. 122'],
   summary: [
     { h: 'Definition & Pathogenese', points: [
       'Nicht-eitrige, autoimmune Zweiterkrankung 2–3 Wochen nach Pharyngitis/Tonsillitis durch β-hämolysierende Streptokokken der Gruppe A (S. pyogenes)',

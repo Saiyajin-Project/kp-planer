@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESC/EACTS-Leitlinie Herzklappenerkrankungen (ESC, 2025)',
     'ESC-Leitlinie Periphere arterielle und Aortenerkrankungen (ESC, 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 65–66', 'Lernkarten S. 54–56'],
+  sources: ['Amboss-Zusammenfassung S. 65–66', 'Lernkarten S. 54–56', 'Lehrbuch KP Medizin S. 117, 337–338'],
   summary: [
     { h: 'Ablauf & Inspektion', points: [
       'Händedesinfektion, Vorstellung, Einverständnis; Oberkörper frei, Patient sitzend bzw. 45° gelagert',
@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
     { h: 'Palpation & Auskultationsorte', points: [
       'Herzspitzenstoß: normal 5. ICR links in der Medioklavikularlinie, ca. 2 cm; nach links-unten verlagert und verbreitert bei Dilatation/Hypertrophie',
       'Parasternale Hebung: Rechtsherzbelastung; Schwirren tastbar ab Geräuschlautstärke 4/6',
-      'Aortenklappe: 2. ICR rechts parasternal · Pulmonalklappe: 2. ICR links parasternal · Erb-Punkt: 3. ICR links parasternal · Trikuspidalklappe: 4. ICR rechts parasternal (bzw. links unten parasternal) · Mitralklappe: 5. ICR links medioklavikulär (Herzspitze)',
+      'Aortenklappe: 2. ICR rechts parasternal · Pulmonalklappe: 2. ICR links parasternal · Erb-Punkt: 3. ICR links parasternal · Trikuspidalklappe: 4. ICR rechts parasternal (bzw. links unten parasternal) · Mitralklappe: 5. ICR links medioklavikulär (Herzspitze); Merkhilfe für die Reihenfolge A–P–T–M: „Anton Pulmann trinkt Milch um 22:45“ (ICR 2–2–4–5), Erb-Punkt im 3. ICR – dort beginnt man oft, weil fast alle Geräusche hörbar sind',
       'Beim Auskultieren gleichzeitig Puls tasten → 1. Herzton fällt mit Pulsbeginn zusammen'
     ] },
     { h: 'Herztöne', points: [

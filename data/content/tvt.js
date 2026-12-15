@@ -7,11 +7,11 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und der Lungenembolie (AWMF 065-002, 2023)',
     'ESC-Leitlinie Akute Lungenembolie (ESC 2019)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 117–118', 'Lernkarten S. 295–299', '444 S. 49–52'],
+  sources: ['Amboss-Zusammenfassung S. 117–118', 'Lernkarten S. 295–299', '444 S. 49–52', 'Lehrbuch KP Medizin S. 27, 120, 160–162, 345'],
   summary: [
     { h: 'Definition & Risikofaktoren', points: [
       'Thrombotischer Verschluss tiefer Venen (meist Bein-/Beckenvenen); Gefahr der Lungenembolie und des postthrombotischen Syndroms',
-      'Virchow-Trias: Endothelschaden (OP, Trauma, Entzündung), Stase (Immobilisation, Reisen, Varikose, Herzinsuffizienz), Hyperkoagulabilität (Malignom, Östrogene, Schwangerschaft/Wochenbett, Thrombophilie)',
+      'Virchow-Trias: Endothelschaden (OP, Trauma, Entzündung), Stase (Immobilisation, Reisen, Varikose, Herzinsuffizienz), Hyperkoagulabilität (Malignom, Östrogene, Schwangerschaft/Wochenbett, Thrombophilie). Venöse Thromben sind „rote“ Gerinnungsthromben (Fibrin + Erythrozyten, Stase) → Antikoagulation; arterielle „weiße“ Abscheidungsthromben (Plättchen am Plaque) → Plättchenhemmer',
       'Wichtige Risikofaktoren: frühere VTE, Immobilisation/OP, aktives Malignom, Alter, Adipositas, Antiphospholipid-Syndrom, Faktor-V-Leiden (häufigste hereditäre Thrombophilie), Prothrombinmutation, Protein-C/S- und Antithrombinmangel',
       'Links häufiger (Beckenvenensporn: A. iliaca communis dextra kreuzt V. iliaca communis sinistra)'
     ] },

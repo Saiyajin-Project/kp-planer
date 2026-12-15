@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Diagnostik und Management der Synkope (ESC 2018; deutsche Pocket-Leitlinie DGK 2019)',
     'ESC-Leitlinie Herzschrittmacher- und kardiale Resynchronisationstherapie (ESC 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 236–237', 'Lernkarten S. 369–374', '444 S. 145–152 (inkl. Notizen zu Schwindel)'],
+  sources: ['Amboss-Zusammenfassung S. 236–237', 'Lernkarten S. 369–374', '444 S. 145–152 (inkl. Notizen zu Schwindel)', '50 EKG-Fälle S. 175', 'EKG-Kurs S. 68, 270'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Synkope = vorübergehender Bewusstseins- und Tonusverlust durch globale zerebrale Minderperfusion; plötzlicher Beginn, kurze Dauer (meist < 20 s, Quellen: < 15 s), spontane und vollständige Erholung. Präsynkope = Prodromi (Schwarzwerden vor Augen, Schwindel, Kaltschweißigkeit) ohne Bewusstseinsverlust.',

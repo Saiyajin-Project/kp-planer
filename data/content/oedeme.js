@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002, 2023)',
     'EASL-Leitlinie Dekompensierte Leberzirrhose (EASL 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 177', '444 S. 158'],
+  sources: ['Amboss-Zusammenfassung S. 177', '444 S. 158', 'Lehrbuch KP Medizin S. 345'],
   summary: [
     { h: 'Definition & Pathophysiologie', points: [
       'Ödem = Flüssigkeitsansammlung im Interstitium; periphere Ödeme werden klinisch erst ab ca. 2–3 l Mehrflüssigkeit sichtbar. Innere Ödeme/Höhlenergüsse: Lungenödem, Hirnödem, Aszites, Pleuraerguss.',

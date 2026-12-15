@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Diagnostik, Therapie und Nachsorge der PAVK (AWMF 065-003, DGA 2015)',
     'ESVS-Leitlinie Akute Extremitätenischämie (ESVS 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 112–116', 'Lernkarten S. 355–361', '444 S. 7–17'],
+  sources: ['Amboss-Zusammenfassung S. 112–116', 'Lernkarten S. 355–361', '444 S. 7–17', 'Lehrbuch KP Medizin S. 25–26, 156–160, 345'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Stenose oder Verschluss der extremitätenversorgenden Arterien, > 90 % atherosklerotisch; Marker für generalisierte Atherosklerose (Herzinfarkt- und Schlaganfallrisiko deutlich erhöht)',

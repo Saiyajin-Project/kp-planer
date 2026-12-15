@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Update 2023)',
     'ERC-Leitlinien Reanimation – Bradykardie-Algorithmus (ERC 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 101–102', '444 S. 166'],
+  sources: ['Amboss-Zusammenfassung S. 101–102', '444 S. 166', 'EKG-Kurs S. 121–127', 'Radiologie und Strahlenschutz S. 18'],
   summary: [
     { h: 'Indikationen antibradykarde Stimulation', points: [
       'Grundsatz: Bradykardie mit Symptomen (Synkope, Adams-Stokes-Anfall, Schwindel, Herzinsuffizienz), die nicht reversibel ist (Medikamente, Hyperkaliämie, Hypothyreose, akuter Infarkt, Lyme-Borreliose ausschließen)',

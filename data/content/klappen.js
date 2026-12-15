@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESC/EACTS-Leitlinie Herzklappenerkrankungen (ESC/EACTS 2021) – Vorgängerversion',
     'ESC-Leitlinie Infektiöse Endokarditis (ESC 2023) – Prophylaxe'
   ],
-  sources: ['Amboss-Zusammenfassung S. 124–125', 'Lernkarten S. 349–354', '444 S. 118–119'],
+  sources: ['Amboss-Zusammenfassung S. 124–125', 'Lernkarten S. 349–354', '444 S. 118–119', 'Lehrbuch KP Medizin S. 22, 148–149', '50 EKG-Fälle S. 29–30'],
   summary: [
     { h: 'Überblick', points: [
       'Häufigstes behandlungsbedürftiges Vitium in Europa: Aortenklappenstenose (AS); häufigstes Vitium insgesamt: Mitralklappeninsuffizienz (MI)',

@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Vierte universelle Definition des Myokardinfarkts (ESC/ACC/AHA/WHF, 2018)',
     'ERC-Leitlinien Reanimation – Akutes Koronarsyndrom (ERC, 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 77–84', 'Lernkarten S. 106–110', '444 S. 29–43 (EKG-Beispiele, handschriftliche Notizen)'],
+  sources: ['Amboss-Zusammenfassung S. 77–84', 'Lernkarten S. 106–110', '444 S. 29–43 (EKG-Beispiele, handschriftliche Notizen)', 'Lehrbuch KP Medizin S. 21–22, 143–148', 'Last Minute Pharmakologie S. 82', '50 EKG-Fälle S. 66–67, 83–84, 91–92, 194–195', 'EKG-Kurs S. 77–91'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'ACS = instabile Angina pectoris, NSTEMI, STEMI; klinisch nicht sicher unterscheidbar → Einteilung nach EKG und Troponin',
@@ -25,7 +25,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'EKG & Labor', points: [
       '12-Kanal-EKG innerhalb von 10 min nach Erstkontakt, ggf. V7–V9 (posterior) und V3R/V4R (rechtsventrikulär)',
-      'STEMI-Kriterien: neue ST-Hebung am J-Punkt in ≥ 2 benachbarten Ableitungen ≥ 1 mm; in V2–V3 ≥ 2 mm (Männer ≥ 40 J.), ≥ 2,5 mm (Männer < 40 J.), ≥ 1,5 mm (Frauen)',
+      'STEMI-Kriterien: neue ST-Hebung am J-Punkt in ≥ 2 benachbarten Ableitungen ≥ 1 mm; in V2–V3 ≥ 2 mm (Männer ≥ 40 J.), ≥ 2,5 mm (Männer < 40 J.), ≥ 1,5 mm (Frauen). Bei vorbekanntem Linksschenkelblock oder Schrittmacher-EKG helfen die Sgarbossa-Kriterien (je eines spricht stark für Infarkt): gleichsinnige ST-Hebung ≥ 1 mm in Ableitungen mit positivem QRS, ST-Senkung ≥ 1 mm in V1–V3, gegensinnige ST-Hebung ≥ 5 mm (modifiziert: ≥ 25 % der S-Zacke)',
       'STEMI-Äquivalente: posteriorer Infarkt (ST-Senkung V1–V3), Linksschenkelblock/Schrittmacher-EKG mit ischämieverdächtiger Klinik, ST-Hebung aVR mit diffusen Senkungen (Hauptstamm)',
       'Stadien: Erstickungs-T → monophasische ST-Hebung → R-Verlust, T-Negativierung, pathologisches Q → persistierendes Q',
       'Lokalisation: Vorderwand V1–V4 (RIVA) · lateral I, aVL, V5–V6 (RCX/Diagonalast) · inferior II, III, aVF (RCA/RCX)',
@@ -59,9 +59,11 @@ STUDY_CONTENT.add({
     { text: 'ASS-Initialdosis 150–300 mg p.o. bzw. 75–250 mg i.v. (Lernkarte: 300–500 mg i.v.); Heparin gewichtsadaptiert statt pauschal 5000 IE; O₂ nur bei SpO₂ < 90 %.', ref: 'ESC ACS (2023)' },
     { text: 'Bei NSTE-ACS mit geplanter früher Koronarangiographie keine routinemäßige P2Y12-Vorbehandlung; bei PCI wird Prasugrel gegenüber Ticagrelor bevorzugt.', ref: 'ESC ACS (2023)' },
     { text: 'Diagnose mit hochsensitivem Troponin im 0/1-h-Algorithmus statt Messung nach 3–6 h; CK, Myoglobin und LDH sind für die Infarktdiagnose entbehrlich.', ref: 'ESC ACS (2023)' },
+    { text: 'Lehrbuch und Pharmakologie-Skript nennen „MONA“ (Morphin routinemäßig), Herzkatheter beim NSTEMI „innerhalb 2–72 h“ und zusätzlich Rivaroxaban für 1 Jahr. Aktuell: Morphin nur bei starken Schmerzen; Zeitpunkt nach Risiko (sehr hoch < 2 h, hoch < 24 h, sonst selektiv invasiv); niedrig dosiertes Rivaroxaban zusätzlich zur Plättchenhemmung ist kein Standard.', ref: 'ESC ACS (2023)' },
     { text: 'Ein neuer LSB gilt nicht mehr automatisch als STEMI, sondern Schenkelblock oder Schrittmacherrhythmus mit anhaltender ischämietypischer Klinik → Vorgehen wie STEMI.', ref: 'ESC ACS (2023)' }
   ],
   notes: {
+    'QRS': 'Kammerkomplex im EKG: zeigt die Erregung der Herzkammern (Q-, R- und S-Zacke).',
     'hs-Troponin': 'Hochsensitiver Troponin-Test: misst schon kleinste Mengen dieses Herzmuskeleiweißes; ein Anstieg zeigt Herzmuskelschaden an.',
     'transmurale Ischämie': 'Durchblutungsstörung durch die gesamte Wanddicke des Herzmuskels; entsteht bei komplettem Gefäßverschluss und zeigt sich als ST-Hebung.',
     'Troponinanstieg/-dynamik': 'Nicht ein einzelner erhöhter Wert zählt, sondern der Anstieg oder Abfall zwischen zwei Messungen; das spricht für einen frischen Schaden.',

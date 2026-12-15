@@ -6,7 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     'ESC-Leitlinie Infektiöse Endokarditis (ESC 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 121–122', 'Lernkarten S. 120–123', '444 S. 120–121'],
+  sources: ['Amboss-Zusammenfassung S. 121–122', 'Lernkarten S. 120–123', '444 S. 120–121', 'Lehrbuch KP Medizin S. 24, 154–155', 'Last Minute Pharmakologie S. 195'],
   summary: [
     { h: 'Definition & Erreger', points: [
       'Infektion des Endokards, meist der Herzklappen (Mitral- > Aortenklappe; Trikuspidalklappe bei i.v.-Drogenkonsum) oder von Fremdmaterial (Prothesen, Schrittmachersonden)',

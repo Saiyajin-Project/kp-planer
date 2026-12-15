@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Myokarditis und Perikarditis (ESC 2025)',
     'ESC-Leitlinie Perikarderkrankungen (ESC 2015) – Vorgängerversion'
   ],
-  sources: ['444 S. 162–164'],
+  sources: ['444 S. 162–164', '50 EKG-Fälle S. 119, 150–151', 'EKG-Kurs S. 64, 93–96, 209'],
   summary: [
     { h: 'Perikarditis – Ursachen & Formen', points: [
       'Entzündung des Herzbeutels; bei Mitbeteiligung des Myokards (Troponin ↑) Perimyokarditis',
@@ -17,7 +17,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Perikarditis – Diagnose', points: [
       'Diagnose bei ≥ 2 von 4: typischer Thoraxschmerz (scharf, atem- und lageabhängig, besser im Vorbeugen), Perikardreiben, neue ausgedehnte ST-Hebungen oder PR-Senkungen, (neuer) Perikarderguss',
-      'EKG: konkavbogige ST-Hebungen in vielen Ableitungen ohne spiegelbildliche Senkungen (außer aVR, V1), PR-Senkung; bei großem Erguss Niedervoltage und elektrischer Alternans',
+      'EKG: konkavbogige ST-Hebungen in vielen Ableitungen ohne spiegelbildliche Senkungen (außer aVR, V1), PR-Senkung; bei großem Erguss Niedervoltage und elektrischer Alternans. Verlauf: ST-Hebung (aus dem aufsteigenden S, oft kleine J-Welle) → Normalisierung der ST-Strecke → flache T-Negativierungen ohne Q-Zacken/R-Verlust → Rückbildung über Wochen bis Monate. Hintergrund: Entzündung erfasst das Myokard von außen (subepikardial), Ischämie beginnt innen (subendokardial)',
       'Labor: CRP (auch Verlaufskontrolle), Troponin, Blutbild, Nierenwerte; Echo zur Ergussbeurteilung; Röntgen ggf. „Bocksbeutelform“',
       'Risikomerkmale mit stationärer Aufnahme: Fieber > 38 °C, subakuter Beginn, großer Erguss/Tamponade, fehlendes Ansprechen auf NSAR nach 1 Woche, Myokardbeteiligung, Immunsuppression, Antikoagulation, Trauma'
     ] },

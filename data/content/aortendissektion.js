@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Periphere arterielle und Aortenerkrankungen (ESC 2024)',
     'ESH-Leitlinie Arterielle Hypertonie – hypertensiver Notfall (ESH 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 109–111', '444 S. 46–47'],
+  sources: ['Amboss-Zusammenfassung S. 109–111', '444 S. 46–47', '50 EKG-Fälle S. 203'],
   summary: [
     { h: 'Definition & Ursachen', points: [
       'Intimaeinriss (Entry) → Blut wühlt sich in die Media → wahres und falsches Lumen, getrennt durch eine Dissektionsmembran; Teil des akuten Aortensyndroms (mit intramuralem Hämatom und penetrierendem Ulkus)',

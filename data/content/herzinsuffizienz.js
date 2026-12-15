@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Akute und chronische Herzinsuffizienz (ESC, 2021) mit Focused Update (ESC, 2023)',
     'ESC-Leitlinie Ventrikuläre Arrhythmien und Prävention des plötzlichen Herztods (ESC, 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 67–72', 'Lernkarten S. 102–106', '444 S. 70–77 (inkl. handschriftlicher Dosierungen)'],
+  sources: ['Amboss-Zusammenfassung S. 67–72', 'Lernkarten S. 102–106', '444 S. 70–77 (inkl. handschriftlicher Dosierungen)', 'Lehrbuch KP Medizin S. 23, 149–150', '50 EKG-Fälle S. 29, 49–52, 204–207'],
   summary: [
     { h: 'Definition, Ätiologie & Einteilung', points: [
       'Klinisches Syndrom: Symptome/Zeichen durch strukturelle oder funktionelle Herzerkrankung mit erhöhten Füllungsdrücken und/oder vermindertem Herzzeitvolumen',
@@ -18,7 +18,7 @@ STUDY_CONTENT.add({
       'NYHA I: keine Beschwerden · II: bei stärkerer Belastung (2 Stockwerke) · III: bei leichter Belastung (1 Stockwerk/Gehen in der Ebene) · IV: in Ruhe'
     ] },
     { h: 'Pathophysiologie & Klinik', points: [
-      'Kompensation über Sympathikus (Tachykardie → kürzere Diastole, weniger Koronarperfusion), RAAS (Vasokonstriktion, Na⁺/Wasserretention), ADH, Remodeling – genau hier setzen die prognoseverbessernden Medikamente an',
+      'Kompensation über Sympathikus (Tachykardie → kürzere Diastole, weniger Koronarperfusion), RAAS (Vasokonstriktion, Na⁺/Wasserretention), ADH, Remodeling – genau hier setzen die prognoseverbessernden Medikamente an; Frank-Starling-Mechanismus: mehr enddiastolische Füllung (Vorlast) dehnt die Fasern und steigert so das Schlagvolumen – am überdehnten, insuffizienten Ventrikel bringt mehr Volumen kaum noch Leistung, nur mehr Stauung',
       'Links-Rückwärtsversagen: Belastungsdyspnoe bis Orthopnoe, paroxysmale nächtliche Dyspnoe, Asthma cardiale, Lungenödem, Pleuraerguss',
       'Vorwärtsversagen: Leistungsminderung, Müdigkeit, Verwirrtheit, Nierenfunktionsverschlechterung, kühle Extremitäten',
       'Rechtsherzinsuffizienz: Beinödeme, Gewichtszunahme, Halsvenenstauung, hepatojugulärer Reflux, Stauungsleber, Aszites, Stauungsgastritis; Nykturie'

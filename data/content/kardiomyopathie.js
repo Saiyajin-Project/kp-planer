@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Update 2023)',
     'ESC-Leitlinie Ventrikuläre Arrhythmien und Prävention des plötzlichen Herztodes (ESC 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 126–127'],
+  sources: ['Amboss-Zusammenfassung S. 126–127', 'EKG-Kurs S. 118–120', 'Medikamentenprofile S. 11'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Strukturelle und funktionelle Herzmuskelerkrankung, die nicht durch KHK, Hypertonie, Klappenvitien oder angeborene Herzfehler erklärt ist',

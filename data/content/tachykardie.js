@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ERC-Leitlinien Reanimation – Erweiterte lebensrettende Maßnahmen inkl. Periarrest-Arrhythmien (ERC 2025)',
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 89–100'],
+  sources: ['Amboss-Zusammenfassung S. 89–100', 'Last Minute Pharmakologie S. 62–65', 'EKG-Kurs S. 99–104, 110–120'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Tachykardie = Herzfrequenz > 100/min; supraventrikulär (Ursprung oberhalb der His-Bündel-Bifurkation, meist schmaler QRS < 120 ms) vs. ventrikulär (breiter QRS ≥ 120 ms)',
@@ -18,8 +18,8 @@ STUDY_CONTENT.add({
       'Folge: verkürzte Diastole → weniger Füllung und Koronarperfusion → Angina pectoris, Dyspnoe, Schwindel, Synkope, Hypotonie bis Schock'
     ] },
     { h: 'Extrasystolen', points: [
-      'SVES: vorzeitige, deformierte P-Welle, schmaler QRS; junktional: retrograde (negative) P-Welle vor, im oder nach QRS; bei Herzgesunden keine Therapie',
-      'VES: vorzeitiger breiter QRS ohne vorausgehende P-Welle, meist kompensatorische Pause; monomorph (monotop) oder polymorph (polytop → eher strukturelle Herzerkrankung)',
+      'SVES: vorzeitige, deformierte P-Welle, schmaler QRS; junktional: retrograde (negative) P-Welle vor, im oder nach QRS; meist keine kompensatorische Pause (Sinusknoten wird zurückgesetzt); bei Herzgesunden keine Therapie',
+      'VES: vorzeitiger breiter QRS ohne vorausgehende P-Welle, meist kompensatorische Pause; Ursprung rechtsventrikulär → linksschenkelblockartig, linksventrikulär → rechtsschenkelblockartig; monomorph (monotop) oder polymorph (polytop → eher strukturelle Herzerkrankung)',
       'Bigeminus = jede Normalaktion gefolgt von einer VES; Couplet = 2, Triplet = 3 VES in Folge; ≥ 3 VES mit > 100/min = nicht anhaltende VT',
       'Ursachen: Hypokaliämie/-magnesiämie, Digitalis, KHK, Myokarditis, Kardiomyopathie; Therapie: Ursache beseitigen, bei Beschwerden Betablocker, bei hoher VES-Last ggf. Ablation'
     ] },

@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
     'Nationale VersorgungsLeitlinie Hypertonie (NVL 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 103–108', 'Lernkarten S. 116–120', '444 S. 110–114'],
+  sources: ['Amboss-Zusammenfassung S. 103–108', 'Lernkarten S. 116–120', '444 S. 110–114', 'Lehrbuch KP Medizin S. 24, 155–156', 'Innere Medizin in Frage und Antwort S. 75, 95–96'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Praxismessung (ESH): optimal < 120/80, normal 120–129/80–84, hochnormal 130–139/85–89, Grad 1 140–159/90–99, Grad 2 160–179/100–109, Grad 3 ≥ 180/110 mmHg; isoliert systolisch ≥ 140/< 90',
@@ -56,6 +56,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Das Lehrbuch nennt als allgemeines Ziel < 140/90 mmHg (130/80 nur bei < 65 J. oder Diabetes) und „höchstens 30 % Senkung in der ersten Stunde“. Aktuell: zuerst < 140/90, dann bei Verträglichkeit < 130/80 bzw. systolisch 120–129 mmHg; beim Notfall MAP in den ersten Stunden um höchstens etwa 25 % senken.', ref: 'ESH 2023; ESC 2024' },
     { text: 'Therapiebeginn bei den meisten Patienten mit einer Zweifach-Fixkombination statt Monotherapie; Betablocker sind wieder als Hauptklasse bei Zusatzindikation anerkannt.', ref: 'ESH 2023' },
     { text: 'Hypertensiver Notfall ist über den akuten Organschaden definiert, nicht über einen festen Wert wie „> 230/120 mmHg“.', ref: 'ESH 2023; ESC 2024' },
     { text: 'Nifedipin-Zerbeißkapseln/sublingual nicht mehr empfohlen (unkontrollierte Blutdrucksenkung, Ischämie) – ältere Notiz „kurzfristig Nifedipin“.', ref: 'ESH 2023' },
