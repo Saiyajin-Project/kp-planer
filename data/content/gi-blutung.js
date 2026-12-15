@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'Baveno-VII-Konsensus Portale Hypertension (2022)',
     'Querschnitts-Leitlinien Therapie mit Blutkomponenten und Plasmaderivaten (Bundesärztekammer, Gesamtnovelle 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 131–132', 'Lernkarten S. 305–308', '444 S. 285–288'],
+  sources: ['Amboss-Zusammenfassung S. 131–132', 'Lernkarten S. 305–308', '444 S. 285–288', 'Innere Medizin in Frage und Antwort S. 31', 'Lehrbuch KP Medizin S. 179, 185', 'Medikamentenprofile S. 17–18, 20, 32'],
   summary: [
     { h: 'Definition & Ursachen', points: [
       'Obere GI-Blutung (ca. 80–90 %): Quelle proximal des Treitz-Bandes (Flexura duodenojejunalis). Ursachen: Ulcus duodeni/ventriculi (häufigste, ca. 50 %; Risiko: NSAR, ASS, Antikoagulanzien, Helicobacter pylori), Ösophagus-/Fundusvarizen (Zirrhose), erosive Gastritis/Duodenitis, Refluxösophagitis, Mallory-Weiss-Läsion (nach heftigem Erbrechen, Alkohol), Tumoren, Angiodysplasien, Ulcus Dieulafoy (submuköse Arterie, schwere Blutung bei kleinem Defekt).',
@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
     { h: 'Erstmaßnahmen & Diagnostik', points: [
       'Zuerst Kreislaufstabilisierung, dann Endoskopie: ABCDE, Monitoring, zwei großlumige Zugänge, Blutgruppe/Kreuzblut, Erythrozytenkonzentrate bereitstellen, kristalloide Volumengabe (balanciert, nicht überinfundieren).',
       'Labor: Blutbild (Hb fällt bei akuter Blutung erst verzögert ab!), Gerinnung, Kreatinin, Harnstoff (↑ bei oberer Blutung), Elektrolyte, Leberwerte, Laktat.',
-      'Anamnese: NSAR, ASS, Antikoagulanzien, SSRI, Steroide, Ulkusanamnese, Lebererkrankung/Alkohol, Erbrechen vor Blutung, Voroperationen (Aortenprothese → aortoenterale Fistel). Untersuchung: Vitalzeichen, Leberhautzeichen, digital-rektale Untersuchung.',
+      'Anamnese: NSAR, ASS, Antikoagulanzien, SSRI, Steroide (Risiko v. a. in Kombination mit NSAR → dann PPI-Schutz), Ulkusanamnese, Lebererkrankung/Alkohol, Erbrechen vor Blutung, Voroperationen (Aortenprothese → aortoenterale Fistel). Untersuchung: Vitalzeichen, Leberhautzeichen, digital-rektale Untersuchung.',
       'Risikostratifizierung mit dem Glasgow-Blatchford-Score: Score 0–1 → ambulante Abklärung möglich. Rockall-Score (nach Endoskopie) schätzt Rezidiv- und Sterberisiko.',
       'Ösophagogastroduodenoskopie (ÖGD) innerhalb von 24 h nach Kreislaufstabilisierung; bei hämodynamischer Instabilität bzw. V. a. Varizenblutung innerhalb von 12 h. Erythromycin 250 mg i. v. 30–120 min vor der ÖGD verbessert die Sicht.',
       'Hämatochezie + Kreislaufinstabilität → zuerst ÖGD (obere Quelle ausschließen) bzw. CT-Angiographie; stabil → Koloskopie nach Darmvorbereitung. Unklare Quelle nach ÖGD und Koloskopie: Kapselendoskopie (KI: Stenose), Doppelballonenteroskopie, CT-Angiographie, Angiographie.'
@@ -41,7 +41,7 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Transfusion restriktiv: Erythrozytenkonzentrat bei Hb < 7 g/dl (Ziel 7–9 g/dl); bei kardiovaskulärer Vorerkrankung Schwelle ca. 8 g/dl. Ein EK hebt den Hb um ca. 1 g/dl. Bei Massivblutung Gerinnung gezielt substituieren.',
       'Schutzintubation bei Bewusstseinsstörung oder massiver Hämatemesis (Aspirationsschutz).',
-      'Nicht-variköse Blutung: PPI hochdosiert i. v. (z. B. Bolus 80 mg, dann kontinuierlich oder intermittierend hochdosiert für 72 h nach Blutstillung). Endoskopisch: Adrenalin-Unterspritzung nur in Kombination mit einem zweiten Verfahren (Clip, thermische Koagulation, ggf. Over-the-scope-Clip); Rezidiv → erneute Endoskopie, dann transarterielle Embolisation oder Operation. Helicobacter-pylori-Test und Eradikation.',
+      'Nicht-variköse Blutung: PPI hochdosiert i. v. (z. B. Bolus 80 mg, dann kontinuierlich oder intermittierend hochdosiert für 72 h nach Blutstillung). Endoskopisch: Adrenalin-Unterspritzung (verdünnt, z. B. 1 : 10.000) nur in Kombination mit einem zweiten Verfahren (Clip – auch beim Gefäßstumpf IIa –, thermische Koagulation, Fibrinkleber, ggf. Over-the-scope-Clip); Rezidiv → erneute Endoskopie, dann transarterielle Embolisation oder Operation. Helicobacter-pylori-Test und Eradikation.',
       'Varizenblutung: vasoaktive Therapie sofort (Terlipressin, alternativ Somatostatin/Octreotid) für 2–5 Tage, Antibiotikaprophylaxe (z. B. Ceftriaxon 1 g/Tag bis 7 Tage), Gummibandligatur innerhalb von 12 h; Fundusvarizen: Cyanoacrylat (Histoacryl). Refraktär: selbstexpandierender Metallstent oder Ballontamponade (Sengstaken-Blakemore, Linton-Nachlas) als Überbrückung, TIPS; präemptiver TIPS innerhalb von 72 h bei Hochrisikopatienten (Child C 10–13 Punkte oder Child B > 7 Punkte mit aktiver Blutung).',
       'Antithrombotika: ASS in Sekundärprävention möglichst nicht absetzen bzw. nach Blutstillung früh fortführen; orale Antikoagulanzien pausieren, bei lebensbedrohlicher Blutung antagonisieren (Vitamin-K-Antagonist: PPSB + Vitamin K; Dabigatran: Idarucizumab).'
     ]},

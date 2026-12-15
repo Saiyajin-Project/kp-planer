@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'STIKO-Empfehlungen Hepatitis-A- und -B-Impfung inkl. Postexpositionsprophylaxe (RKI, Epidemiologisches Bulletin 2025)',
     'Infektionsschutzgesetz §§ 6, 7 (IfSG, Fassung 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 145–149', 'Lernkarten S. 168–171', '444 S. 391–397 (chronische Virushepatitis, HBV-Serologie-Notizen)'],
+  sources: ['Amboss-Zusammenfassung S. 145–149', 'Lernkarten S. 168–171', '444 S. 391–397 (chronische Virushepatitis, HBV-Serologie-Notizen)', 'Innere Medizin in Frage und Antwort S. 32–34', 'Lehrbuch KP Medizin S. 42, 191', 'Last Minute Pharmakologie S. 191'],
   summary: [
     { h: 'Überblick & gemeinsame Klinik', points: [
       'HAV (RNA, Picornavirus) und HEV (RNA): fäkal-oral, akut, heilen meist aus. HBV (DNA, Hepadnavirus; einziges DNA-Virus), HCV (RNA, Flavivirus), HDV (defektes RNA-Virus, braucht HBsAg): parenteral/sexuell/vertikal, können chronisch werden. Chronisch = Persistenz > 6 Monate.',
@@ -29,11 +29,11 @@ STUDY_CONTENT.add({
       'Übertragung sexuell, parenteral (Nadelstich: Risiko bis ca. 30 % bei hoher Viruslast), perinatal; Inkubation 1–6 Monate. Akut: ca. ⅔ asymptomatisch, ⅓ ikterisch; Erwachsene heilen zu > 90–95 % aus, Neugeborene werden zu ca. 90 % chronisch.',
       'HBsAg = Infektion (akut oder chronisch; > 6 Monate = chronisch). Anti-HBs = Immunität (Ausheilung oder Impfung). Anti-HBc gesamt = Kontakt mit dem Virus (nie nach Impfung). Anti-HBc-IgM = akute Infektion. HBeAg/HBV-DNA = Replikation/Infektiosität; Anti-HBe = Serokonversion, geringere Replikation.',
       'Muster: akut = HBsAg +, Anti-HBc-IgM +; chronisch = HBsAg + > 6 Monate, Anti-HBc-IgG +; ausgeheilt = HBsAg −, Anti-HBc +, Anti-HBs +; Impfung = nur Anti-HBs +. Suchtest: HBsAg und Anti-HBc.',
-      'Chronische HBV: Phasen HBeAg-positive/-negative Infektion (niedrige Aktivität, früher „gesunder Träger“) bzw. Hepatitis (ALT ↑, Entzündung). Komplikationen: Zirrhose, HCC (auch ohne Zirrhose!), Koinfektion/Superinfektion mit HDV (schwerster Verlauf), extrahepatisch Panarteriitis nodosa, membranöse Glomerulonephritis.',
+      'Chronische HBV: Phasen HBeAg-positive/-negative Infektion (niedrige Aktivität, früher „gesunder Träger“) bzw. Hepatitis (ALT ↑, Entzündung). Komplikationen: Zirrhose, HCC (auch ohne Zirrhose!), Koinfektion/Superinfektion mit HDV (schwerster Verlauf; Superinfektion eines HBV-Trägers wird meist chronisch, Therapie der chronischen HDV: Bulevirtid, ein Entry-Inhibitor), extrahepatisch Panarteriitis nodosa, membranöse Glomerulonephritis.',
       'Diagnostik bei chronischer HBV: HBV-DNA quantitativ, ALT, HBeAg/Anti-HBe, Elastographie/Sonographie, Anti-HDV, Anti-HCV, HIV-Test; HCC-Früherkennung per Sonographie alle 6 Monate bei Risikopatienten.'
     ]},
     { h: 'Hepatitis B – Therapie & Prävention', points: [
-      'Akute HBV: keine antivirale Therapie (Spontanheilung); bei schwerem/fulminantem Verlauf (INR-Anstieg) Nukleos(t)idanaloga (Entecavir oder Tenofovir).',
+      'HBV ist selbst nicht zytopathisch – den Leberschaden macht die zelluläre Immunantwort (deshalb Schübe bzw. Reaktivierung beim Wechsel der Immunlage). Akute HBV: keine antivirale Therapie (Spontanheilung); bei schwerem/fulminantem Verlauf (INR-Anstieg) Nukleos(t)idanaloga (Entecavir oder Tenofovir).',
       'Chronische HBV – Indikation u. a.: HBV-DNA > 2.000 IU/ml plus erhöhte ALT und/oder relevante Fibrose/Entzündung; jede Zirrhose mit nachweisbarer HBV-DNA; HBV-DNA > 20.000 IU/ml mit ALT > 2-fach der Norm; Prophylaxe vor Immunsuppression/Chemotherapie (z. B. Rituximab) wegen Reaktivierungsgefahr.',
       'Mittel der Wahl: Entecavir oder Tenofovir (TDF/TAF), oral, meist langfristig, hohe Resistenzbarriere; Ziel: HBV-DNA unter Nachweisgrenze, idealerweise HBsAg-Verlust. PEG-Interferon α nur ausgewählt (begrenzte Dauer; KI: dekompensierte Zirrhose, Schwangerschaft, Depression, Autoimmunerkrankung). Lamivudin wegen Resistenzen nicht mehr Standard.',
       'Impfung (STIKO): Grundimmunisierung aller Säuglinge mit Sechsfachimpfstoff; Indikationsimpfung für Risikogruppen (Medizinpersonal, Dialyse, Immunsuppression, Sexualrisiko); Titerkontrolle 4–8 Wochen nach Grundimmunisierung bei Risikopersonen: Anti-HBs ≥ 100 IU/l = Responder.',
@@ -55,7 +55,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Lernkarten/Amboss: bei chronischer Hepatitis B „1. Wahl PEG-Interferon α, Nukleosidanaloga (Lamivudin) bei Versagen“ und „akut fulminant: Lamivudin“. Heute sind Entecavir oder Tenofovir Mittel der Wahl; Lamivudin/Telbivudin werden wegen Resistenzen nicht mehr empfohlen, PEG-Interferon nur in ausgewählten Fällen.', ref: 'S3-Leitlinie Hepatitis B (DGVS 2021)' },
-    { text: 'Lernkarten: akute Hepatitis C „PEG-Interferon α 6 Monate“, chronisch genotypabhängig Sofosbuvir + Ledipasvir bzw. + Velpatasvir. Heute: interferonfreie, pangenotypische DAA-Therapie (Sofosbuvir/Velpatasvir 12 Wochen oder Glecaprevir/Pibrentasvir 8 Wochen), auch bei akuter HCV.', ref: 'S3-Leitlinie Hepatitis C (DGVS 2018); EASL 2020' },
+    { text: 'Lernkarten (ähnlich Innere Medizin in Frage und Antwort: PEG-Interferon plus Ribavirin): akute Hepatitis C „PEG-Interferon α 6 Monate“, chronisch genotypabhängig Sofosbuvir + Ledipasvir bzw. + Velpatasvir. Heute: interferonfreie, pangenotypische DAA-Therapie (Sofosbuvir/Velpatasvir 12 Wochen oder Glecaprevir/Pibrentasvir 8 Wochen), auch bei akuter HCV.', ref: 'S3-Leitlinie Hepatitis C (DGVS 2018); EASL 2020' },
     { text: 'Amboss: „Meldepflicht nur bei akuten Hepatitis-C-Infektionen“. Nach § 7 IfSG ist jeder labordiagnostische HCV- und HBV-Nachweis meldepflichtig; § 6 betrifft die akute Virushepatitis.', ref: 'IfSG §§ 6, 7' },
     { text: 'Lernkarten (Postexposition): „Titer > 100 IE/l oder letzte Impfung vor max. 5 Jahren: keine Maßnahme“. Nach aktueller STIKO-Empfehlung entscheidet, ob jemals Anti-HBs ≥ 100 IU/l dokumentiert wurde; sonst sofortige Titerbestimmung und Vorgehen nach Titer.', ref: 'STIKO-Empfehlungen (RKI)' }
   ],

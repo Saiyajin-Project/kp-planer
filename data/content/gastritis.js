@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Maastricht-VI/Florenz-Konsensus Management der Helicobacter-pylori-Infektion (2022)',
     'ESGE/EHMSG/ESP-Leitlinie MAPS II – Präkanzeröse Veränderungen des Magens (2019)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 150–151', '444 S. 276–278 (inkl. akute Gastritis, Ulkuskrankheit, MALT-Lymphom)'],
+  sources: ['Amboss-Zusammenfassung S. 150–151', '444 S. 276–278 (inkl. akute Gastritis, Ulkuskrankheit, MALT-Lymphom)', 'Innere Medizin in Frage und Antwort S. 17', 'Lehrbuch KP Medizin S. 36, 178'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Gastritis = histologisch gesicherte Entzündung der Magenschleimhaut; Beschwerden korrelieren schlecht mit dem Befund (endoskopisch/histologisch definiert, nicht klinisch).',

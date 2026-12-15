@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Colitis ulcerosa (DGVS, AWMF 021-009, 2024)',
     'ECCO-Leitlinie Colitis ulcerosa – medikamentöse Therapie (ECCO, 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 359–363', 'Lernkarten S. 329–332', '444 S. 380–382 (Differenzialdiagnose akuter Bauchschmerz)'],
+  sources: ['Amboss-Zusammenfassung S. 359–363', 'Lernkarten S. 329–332', '444 S. 380–382 (Differenzialdiagnose akuter Bauchschmerz)', 'Innere Medizin in Frage und Antwort S. 26–27', 'Lehrbuch KP Medizin S. 40, 186–187', 'Last Minute Pharmakologie S. 97'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Chronisch-entzündliche Darmerkrankung (CED), die immer im Rektum beginnt und sich kontinuierlich nach proximal ausbreitet; auf das Kolon beschränkt (allenfalls „Backwash-Ileitis“) und auf Mukosa/Submukosa begrenzt',
@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
       'Vor Biologika/JAK-Inhibitoren: Tuberkulose- und Hepatitis-B-Screening, Impfstatus; JAK-Inhibitoren bei kardiovaskulärem Risiko und höherem Alter zurückhaltend (Thrombose-/MACE-Risiko)'
     ] },
     { h: 'Remissionserhaltung & Operation', points: [
-      'Mesalazin oral und/oder rektal ist Standard der Erhaltung (verringert vermutlich auch das Karzinomrisiko); Steroide nie zur Erhaltung',
+      'Mesalazin oral und/oder rektal ist Standard der Erhaltung (verringert vermutlich auch das Karzinomrisiko); bei Mesalazin-Unverträglichkeit ist das Probiotikum E. coli Nissle eine gleichwertige Alternative; Steroide nie zur Erhaltung',
       'Bei Steroidabhängigkeit oder häufigen Schüben: Thiopurine (Azathioprin) oder Fortführung des Biologikums bzw. kleinen Moleküls, mit dem die Remission erreicht wurde',
       'Colitis ulcerosa ist durch Proktokolektomie heilbar: Standard elektiv restaurative Proktokolektomie mit ileoanaler Pouch-Anastomose (IPAA); im Notfall subtotale Kolektomie mit endständigem Ileostoma, Pouch später',
       'OP-Indikationen: absolut – Perforation, toxisches Megakolon ohne rasches Ansprechen, nicht stillbare Blutung, Karzinom/nicht endoskopisch resezierbare Dysplasie; relativ – therapierefraktärer Verlauf, Steroidabhängigkeit, Wachstumsstörung',

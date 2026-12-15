@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'RKI-Ratgeber für Ärztinnen und Ärzte: Norovirus-Gastroenteritis (RKI, aktualisierte Fassung 2023)',
     'Infektionsschutzgesetz §§ 6, 7, 34, 42 (IfSG, Fassung 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 133', '444 S. 403–407 (Diarrhö allgemein, Gastroenteritis, Norovirus)'],
+  sources: ['Amboss-Zusammenfassung S. 133', '444 S. 403–407 (Diarrhö allgemein, Gastroenteritis, Norovirus)', 'Last Minute Pharmakologie S. 100'],
   summary: [
     { h: 'Diarrhö – Definition & Einteilung', points: [
       'Diarrhö: ≥ 3 ungeformte Stühle pro Tag und/oder Stuhlgewicht > 200–250 g/Tag mit erhöhtem Wasseranteil. Akut ≤ 14 Tage, persistierend 2–4 Wochen, chronisch > 4 Wochen.',
@@ -36,7 +36,7 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Rehydratation steht im Mittelpunkt: orale Rehydratationslösung (WHO-Lösung mit reduzierter Osmolarität) bei allen, die trinken können; i. v.-Flüssigkeit bei schwerer Exsikkose, unstillbarem Erbrechen oder Bewusstseinsstörung.',
       'Antiemetika bei starkem Erbrechen (z. B. Dimenhydrinat; bei Kindern ggf. Ondansetron als Einzeldosis).',
-      'Loperamid nur kurzfristig bei Erwachsenen mit unkomplizierter wässriger Diarrhö; kontraindiziert bei Fieber, blutiger Diarrhö und V. a. C.-difficile-Infektion. Alternative: Racecadotril.',
+      'Loperamid nur kurzfristig bei Erwachsenen mit unkomplizierter wässriger Diarrhö; kontraindiziert bei Fieber, blutiger Diarrhö, V. a. C.-difficile-Infektion und bei Kindern < 2 Jahren. Alternative: Racecadotril (Enkephalinase-Hemmer, wirkt antisekretorisch).',
       'Keine Antibiotika bei viraler Gastroenteritis. Antibiotika nur bei schwerer bakterieller Infektion, Dysenterie mit hohem Fieber, Immunsuppression oder speziellen Erregern (z. B. Azithromycin empirisch bei schwerer Reisediarrhö/Campylobacter); bei EHEC keine Antibiotika und keine Motilitätshemmer.',
       'Kostaufbau früh mit leichter Kost; keine Nahrungskarenz nötig.'
     ]},

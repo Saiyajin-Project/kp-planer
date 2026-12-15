@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Pankreatitis (DGVS, AWMF 021-003, 2021)',
     'HaPanEU-Leitlinie Chronische Pankreatitis (United European Gastroenterology, 2017)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 416', '444 S. 398–400 (alkoholtoxischer Leberschaden, Aszites)'],
+  sources: ['Amboss-Zusammenfassung S. 416', '444 S. 398–400 (alkoholtoxischer Leberschaden, Aszites)', 'Innere Medizin in Frage und Antwort S. 40', 'Lehrbuch KP Medizin S. 39, 183'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Rezidivierende bzw. anhaltende Entzündung des Pankreas mit fortschreitendem fibrotischem Umbau → irreversibler Verlust der exokrinen und endokrinen Funktion',
@@ -51,6 +51,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Innere Medizin in Frage und Antwort nennt die ERCP als Untersuchung, die Ursache und Komplikationen der chronischen Pankreatitis klärt. Heute dienen dazu Endosonographie und MRT/MRCP; die ERCP (Risiko Post-ERCP-Pankreatitis) ist der Therapie vorbehalten.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
     { text: 'Amboss empfiehlt eine fettarme, kohlenhydratreiche Kost. Laut S3-Leitlinie soll keine Fettrestriktion erfolgen; stattdessen ausgewogene Kost und ausreichend dosierte Pankreasenzyme zu jeder Mahlzeit.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
     { text: 'Amboss nennt „Elastase-1 ↑ im Blut“ als Befund. Diagnostisch relevant ist nur die erniedrigte Elastase-1 im Stuhl (< 200 µg/g); Serumenzyme sind bei chronischer Pankreatitis oft normal.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' }
   ],

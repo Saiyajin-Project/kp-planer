@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESsCD-Leitlinie Zöliakie und andere glutenbedingte Erkrankungen (European Society for the Study of Coeliac Disease, 2019)',
     'ESPGHAN-Leitlinie Diagnose der Zöliakie im Kindesalter (ESPGHAN 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 134–135'],
+  sources: ['Amboss-Zusammenfassung S. 134–135', 'Lehrbuch KP Medizin S. 39, 185'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Chronische immunvermittelte Enteropathie des Dünndarms bei genetisch prädisponierten Personen, ausgelöst durch Gluten (Gliadin-Fraktion aus Weizen, Roggen, Gerste, Dinkel).',
@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Komplikationen', points: [
       'Häufigste Ursache für fehlendes Ansprechen: unbeabsichtigte Glutenaufnahme (Diätfehler).',
-      'Refraktäre Zöliakie: Persistenz der Zottenatrophie und Symptome trotz ≥ 12 Monaten strikter Diät; Typ II mit aberranten intraepithelialen T-Zellen ist eine Lymphomvorstufe.',
+      'Refraktäre Zöliakie: Persistenz der Zottenatrophie und Symptome trotz ≥ 12 Monaten strikter Diät; Typ II mit aberranten intraepithelialen T-Zellen ist eine Lymphomvorstufe. Erst dann medikamentös (z. B. Budesonid, ggf. Immunsuppressiva wie Ciclosporin).',
       'Enteropathie-assoziiertes T-Zell-Lymphom (EATL), ulzerative Jejunitis, Dünndarmadenokarzinom.',
       'Osteoporose, Infertilität, Hyposplenismus.'
     ]},

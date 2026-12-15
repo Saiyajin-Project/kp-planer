@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'EASL-Leitlinie Primär biliäre Cholangitis (EASL 2017)',
     'EASL-Leitlinie Sklerosierende Cholangitis (EASL 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 137–139 (identisch S. 403–405)', '444 S. 289–302 (inkl. G6PD-Mangel, Hämolysezeichen, Hyperbilirubinämie-Syndrome)'],
+  sources: ['Amboss-Zusammenfassung S. 137–139 (identisch S. 403–405)', '444 S. 289–302 (inkl. G6PD-Mangel, Hämolysezeichen, Hyperbilirubinämie-Syndrome)', 'Innere Medizin in Frage und Antwort S. 38', 'Lehrbuch KP Medizin S. 43'],
   summary: [
     { h: 'Definition & Bilirubinstoffwechsel', points: [
       'Ikterus = Gelbfärbung von Skleren, Haut und Schleimhäuten durch Bilirubinablagerung; Sklerenikterus ab ca. 2 mg/dl, Hautikterus ab ca. 3 mg/dl Serumbilirubin. Pseudoikterus (Karotin) spart die Skleren aus.',

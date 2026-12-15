@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Morbus Crohn (DGVS, AWMF 021-004, 2021)',
     'ECCO-Leitlinie Medikamentöse Therapie des Morbus Crohn (ECCO, 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 355–358', 'Lernkarten S. 324–328', '444 S. 339–341'],
+  sources: ['Amboss-Zusammenfassung S. 355–358', 'Lernkarten S. 324–328', '444 S. 339–341', 'Innere Medizin in Frage und Antwort S. 25–26', 'Lehrbuch KP Medizin S. 40, 186–187', 'Last Minute Pharmakologie S. 35, 97'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Chronisch-entzündliche Darmerkrankung (CED) mit diskontinuierlichem, segmentalem, transmuralem Befall des gesamten Gastrointestinaltrakts vom Mund bis zum Anus',
@@ -28,14 +28,14 @@ STUDY_CONTENT.add({
       'Stuhl: Erregerdiagnostik inkl. Clostridioides difficile zum Ausschluss einer infektiösen Kolitis; fäkales Calprotectin als Entzündungsmarker (Abgrenzung zum Reizdarm, Verlaufskontrolle)',
       'Ileokoloskopie mit Stufenbiopsien (inkl. terminales Ileum) + Ösophagogastroduodenoskopie bei Erstdiagnose',
       'Endoskopisch: Aphthen, landkartenartige bzw. längliche Ulzera („Schneckenspuren“), Pflastersteinrelief, Skip lesions, Stenosen; histologisch transmurale Entzündung, epitheloidzellige Granulome (nicht immer nachweisbar)',
-      'Dünndarm: Darmsonographie (Wandverdickung, Kokarde, Abszess, Fistel) und MR-Enterographie/MR-Sellink (keine Strahlenbelastung, Methode der Wahl bei jungen Patienten); perianal MRT Becken und ggf. Endosonographie',
+      'Dünndarm: Darmsonographie (Wandverdickung, Kokarde, Abszess, Fistel) und MR-Enterographie/MR-Sellink (keine Strahlenbelastung, Methode der Wahl bei jungen Patienten; Ablauf: orale Mannitol-Lösung zur Dünndarmdistension, Butylscopolamin i. v. gegen Peristaltik, Gadolinium i. v.); perianal MRT Becken und ggf. Endosonographie',
       'Aktivitätsindex: CDAI nach Best (> 150 aktiv, > 450 schwer) bzw. einfacher Harvey-Bradshaw-Index'
     ] },
     { h: 'Therapie im Schub', points: [
       'Allgemein: Rauchstopp, Ernährungstherapie, Substitution (Eisen bevorzugt i. v. bei aktiver Entzündung, Vitamin B₁₂, Vitamin D/Calcium), Colestyramin bei chologener Diarrhö, Thromboseprophylaxe stationär',
       'Leichte bis mäßige Aktivität mit Ileozökalbefall: Budesonid 9 mg/d oral (hoher First-pass-Effekt → wenig systemische Steroidwirkung)',
       'Mäßige bis schwere Aktivität oder ausgedehnter/kolischer Befall: systemische Steroide (Prednisolon etwa 40–60 mg/d bzw. bis 1 mg/kg KG), danach über Wochen ausschleichen',
-      'Steroidrefraktär, -abhängig oder hohe Krankheitslast: Biologika – TNF-α-Antikörper (Infliximab, Adalimumab), Vedolizumab (Integrin-Antikörper), IL-12/23- bzw. IL-23-Antikörper (Ustekinumab, Risankizumab) oder JAK-Inhibitor (Upadacitinib); früher Einsatz bei Risikofaktoren (junges Alter, Perianalbefall, ausgedehnter Befall, Steroidbedarf bei Erstmanifestation)',
+      'Steroidrefraktär (weiter aktiv trotz Prednisolon bis 0,75–1 mg/kg KG über ca. 4 Wochen), steroidabhängig (Dosis nicht binnen 3 Monaten unter 10 mg/d senkbar oder Rückfall innerhalb von 3 Monaten nach Absetzen) oder hohe Krankheitslast: Biologika – TNF-α-Antikörper (Infliximab, Adalimumab), Vedolizumab (Integrin-Antikörper), IL-12/23- bzw. IL-23-Antikörper (Ustekinumab, Risankizumab) oder JAK-Inhibitor (Upadacitinib); früher Einsatz bei Risikofaktoren (junges Alter, Perianalbefall, ausgedehnter Befall, Steroidbedarf bei Erstmanifestation)',
       'Vor Immunsuppression/Biologika: Tuberkulose-Screening (IGRA ± Röntgen-Thorax), Hepatitis-B/-C- und HIV-Serologie, Impfstatus (Lebendimpfstoffe vorher), bei Azathioprin TPMT-Aktivität',
       'Infektiöse Komplikationen (Abszess, Fistel): Metronidazol ± Ciprofloxacin; Abszess zuerst drainieren, dann immunsupprimieren'
     ] },
@@ -60,7 +60,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Amboss nennt Mesalazin 4,5 g/d als Alternative im leichten Schub. Laut ECCO-Leitlinie ist Mesalazin beim Morbus Crohn zur Induktion und Erhaltung nicht wirksam genug und wird nicht empfohlen; Mittel der Wahl im leichten bis mäßigen Ileozökalschub ist Budesonid.', ref: 'ECCO-Leitlinie Morbus Crohn (2024); S3-Leitlinie Morbus Crohn (DGVS 2021)' },
+    { text: 'Innere Medizin in Frage und Antwort: beim Morbus Crohn „keine Karzinomentwicklung“. Falsch: Bei ausgedehntem Kolonbefall ist das Risiko für ein kolorektales Karzinom ähnlich erhöht wie bei Colitis ulcerosa (Überwachungskoloskopie), dazu selten Dünndarmkarzinome.', ref: 'S3-Leitlinie Morbus Crohn (DGVS 2021); ECCO-Leitlinie Morbus Crohn (2024)' },
+    { text: 'Amboss (ebenso Lehrbuch KP und Innere Medizin in Frage und Antwort) nennt Mesalazin 4,5 g/d als Alternative im leichten Schub bzw. zur Erhaltung. Laut ECCO-Leitlinie ist Mesalazin beim Morbus Crohn zur Induktion und Erhaltung nicht wirksam genug und wird nicht empfohlen; Mittel der Wahl im leichten bis mäßigen Ileozökalschub ist Budesonid.', ref: 'ECCO-Leitlinie Morbus Crohn (2024); S3-Leitlinie Morbus Crohn (DGVS 2021)' },
     { text: 'Die Quellen nennen als Biologika nur TNF-α-Hemmer. Aktuell zugelassen und leitliniengerecht sind zusätzlich Vedolizumab, Ustekinumab, Risankizumab und der JAK-Inhibitor Upadacitinib.', ref: 'ECCO-Leitlinie Morbus Crohn (2024)' }
   ],
   notes: {

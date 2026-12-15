@@ -7,13 +7,13 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Komplikationen der Leberzirrhose – Aszites, spontan bakterielle Peritonitis (DGVS, AWMF 021-017, 2019)',
     'Internationale Leitlinie zur Behandlung der Leistenhernie (HerniaSurge Group, 2018)'
   ],
-  sources: ['Lernkarten S. 65–73'],
+  sources: ['Lernkarten S. 65–73', 'Lehrbuch KP Medizin S. 339–341'],
   summary: [
     { h: 'Setting & Reihenfolge', points: [
       'Händedesinfektion, Vorstellung, Einverständnis; Rückenlage, Oberkörper frei, Arme neben dem Körper, Knierolle bzw. Beine angewinkelt (entspannt die Bauchdecke)',
       'Reihenfolge: Inspektion → Auskultation → Perkussion → Palpation – Auskultation vor Perkussion und Palpation, damit die Darmgeräusche nicht verändert werden',
       'Schmerzfern beginnen, zuerst oberflächlich, dann tief palpieren, dabei immer ins Gesicht des Patienten schauen',
-      'Zum vollständigen Abdomenbefund gehören Bruchpforten und der Hinweis auf die digitale rektale Untersuchung (DRU)'
+      'Zum vollständigen Abdomenbefund gehören Bruchpforten und der Hinweis auf die digitale rektale Untersuchung (DRU); Befunde nach 4 Quadranten oder 9 Regionen angeben (Epigastrium, rechtes/linkes Hypochondrium, Flanken, Nabelregion, Leisten, Regio pubica); Narben und Drainagen dokumentieren'
     ] },
     { h: 'Inspektion', points: [
       'Allgemeinzustand (AZ) und Ernährungszustand (EZ: normal, adipös, kachektisch)',
@@ -25,7 +25,7 @@ STUDY_CONTENT.add({
     { h: 'Auskultation & Perkussion', points: [
       'Darmgeräusche in allen vier Quadranten: normal regelmäßige, glucksende Geräusche',
       'Mechanischer Ileus: hochgestellte, „metallisch“ klingende, spritzende Geräusche, Koliken, schwallartiges Erbrechen bis Miserere',
-      'Paralytischer Ileus: „Totenstille“ (keine Geräusche über mehrere Minuten), z. B. bei Peritonitis, postoperativ, Opioide, Hypokaliämie',
+      'Paralytischer Ileus: „Totenstille“ (erst nach mindestens 1 Minute Hören je Quadrant feststellen), z. B. bei Peritonitis, postoperativ, Opioide, Hypokaliämie',
       'Strömungsgeräusche über Aorta und Nierenarterien (Aneurysma, Nierenarterienstenose); Kratzauskultation zur Lebergrößenbestimmung (über Leber lauter)',
       'Perkussion: tympanitisch über Darm, gedämpft über Leber, Tumoren und Flüssigkeit; Lebergröße in der Medioklavikularlinie (MCL) normal etwa 7–12 cm',
       'Aszites: Flankendämpfung in Rückenlage, die sich in Seitenlage verschiebt („wandernde Dämpfung“); Undulationsphänomen (Fluktuationswelle) erst bei großen Mengen; klinisch erst ab etwa 1–2 l erkennbar, Sonographie weist schon kleine Mengen nach'
@@ -34,14 +34,14 @@ STUDY_CONTENT.add({
       'Abwehrspannung (reflektorisch, „bretthart“ bei generalisierter Peritonitis), Druckschmerz, Loslassschmerz, Resistenzen',
       'Leber: Hand unterhalb des rechten Rippenbogens, Patient atmet tief ein; Rand weich und glatt, ggf. knapp unter dem Rippenbogen tastbar; hart und knotig bei Zirrhose/Metastasen; Palpation im rechten Unterbauch beginnen, damit eine große Leber nicht übersehen wird; Emphysem kann eine Hepatomegalie vortäuschen',
       'Gallenblase normal nicht tastbar; Murphy-Zeichen: schmerzbedingter Inspirationsstopp bei Palpation unter dem rechten Rippenbogen (Cholezystitis); Courvoisier-Zeichen: prall tastbare, schmerzlose Gallenblase mit Ikterus (Verschluss distal, z. B. Pankreaskopfkarzinom)',
-      'Milz: linke Hand unter die linke Flanke, Palpation vom linken Unterbauch zum Rippenbogen in tiefer Inspiration; normal nicht tastbar – tastbar = Splenomegalie (z. B. portale Hypertension, CML, Lymphome, Mononukleose)',
+      'Milz: linke Hand unter die linke Flanke, Palpation vom linken Unterbauch zum Rippenbogen in tiefer Inspiration (alternativ bimanuell in rechter Seitenlage mit angewinkelten Beinen); normal nicht tastbar – tastbar = Splenomegalie (z. B. portale Hypertension, CML, Lymphome, Mononukleose)',
       'Nierenlager: Klopfschmerz bei Pyelonephritis, Urolithiasis'
     ] },
     { h: 'Appendizitis- & Peritonitiszeichen', points: [
       'McBurney-Punkt: Grenze äußeres/mittleres Drittel zwischen Spina iliaca anterior superior rechts und Nabel',
       'Lanz-Punkt: Grenze rechtes/mittleres Drittel der Verbindungslinie beider Spinae iliacae anteriores superiores',
       'Blumberg: kontralateraler Loslassschmerz (links eindrücken, rechts Schmerz beim Loslassen) · Rovsing: Schmerz rechts beim retrograden Ausstreichen des Kolons zum Zökum',
-      'Psoaszeichen: Schmerz beim Anheben des rechten Beins gegen Widerstand (retrozökale Appendix) · Erschütterungsschmerz (Hüpfen auf dem rechten Bein) · Douglas-Schmerz bei der DRU',
+      'Psoaszeichen: Schmerz beim Anheben des rechten Beins gegen Widerstand (retrozökale Appendix); Baldwin-Zeichen: Flankenschmerz, wenn das gestreckt angehobene rechte Bein fallen gelassen wird (ebenfalls retrozökal) · Erschütterungsschmerz (Hüpfen auf dem rechten Bein) · Douglas-Schmerz bei der DRU',
       'Kein Zeichen ist für sich beweisend – Diagnose aus Klinik, Labor, Sonographie (ggf. Score)'
     ] },
     { h: 'DRU & Bruchpforten', points: [

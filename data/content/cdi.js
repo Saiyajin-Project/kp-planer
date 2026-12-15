@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESCMID-Leitlinie Behandlung der Clostridioides-difficile-Infektion bei Erwachsenen (ESCMID 2021)',
     'Infektionsschutzgesetz § 6 Abs. 1 Nr. 1a (IfSG, Fassung 2024)'
   ],
-  sources: ['Lernkarten S. 173–174', '444 S. 347–348 (inkl. Notizen zu Dosierungen und toxischem Megakolon)'],
+  sources: ['Lernkarten S. 173–174', '444 S. 347–348 (inkl. Notizen zu Dosierungen und toxischem Megakolon)', 'Innere Medizin in Frage und Antwort S. 24', 'Last Minute Pharmakologie S. 188'],
   summary: [
     { h: 'Erreger & Pathogenese', points: [
       'Clostridioides (früher Clostridium) difficile: grampositives, obligat anaerobes, sporenbildendes Stäbchen; häufigster Erreger nosokomialer Diarrhöen.',
@@ -53,7 +53,7 @@ STUDY_CONTENT.add({
     ]}
   ],
   updates: [
-    { text: 'Notiz aus 444: „Milder Verlauf: Metronidazol oral; schwerer Verlauf oder Rezidiv: Vancomycin oral.“ – Laut aktueller Leitlinie ist Metronidazol nicht mehr Mittel der ersten Wahl; Erstlinientherapie ist Fidaxomicin oder orales Vancomycin, Metronidazol nur noch als Ausweichoption bei nicht schwerer CDI.', ref: 'ESCMID 2021; S2k-Leitlinie Gastrointestinale Infektionen (DGVS 2023)' },
+    { text: 'Notiz aus 444 (ebenso Innere Medizin in Frage und Antwort: „Metronidazol p. o., Vancomycin bei Nichtansprechen“): „Milder Verlauf: Metronidazol oral; schwerer Verlauf oder Rezidiv: Vancomycin oral.“ – Laut aktueller Leitlinie ist Metronidazol nicht mehr Mittel der ersten Wahl; Erstlinientherapie ist Fidaxomicin oder orales Vancomycin, Metronidazol nur noch als Ausweichoption bei nicht schwerer CDI.', ref: 'ESCMID 2021; S2k-Leitlinie Gastrointestinale Infektionen (DGVS 2023)' },
     { text: 'Lernkarten: Toxinnachweis per ELISA allein. Empfohlen ist ein zweistufiger Algorithmus (GDH oder PCR als Suchtest, dann Toxin-EIA), weil der Toxin-EIA allein zu wenig sensitiv und die PCR allein zu wenig spezifisch ist.', ref: 'S2k-Leitlinie Gastrointestinale Infektionen (DGVS 2023)' }
   ],
   notes: {

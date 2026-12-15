@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Hämorrhoidalleiden (AWMF 081-007, 2019)',
     'Rom-IV-Kriterien funktioneller Darmerkrankungen (Rome Foundation 2016)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 136', '444 S. 408–410 (Obstipation, Hämorrhoiden)'],
+  sources: ['Amboss-Zusammenfassung S. 136', '444 S. 408–410 (Obstipation, Hämorrhoiden)', 'Innere Medizin in Frage und Antwort S. 28', 'Lehrbuch KP Medizin S. 42', 'Last Minute Pharmakologie S. 92–93'],
   summary: [
     { h: 'Reizdarmsyndrom – Definition & Pathophysiologie', points: [
       'Funktionelle Darmerkrankung ohne strukturelle Ursache; Frauen häufiger, sehr häufige Diagnose in Hausarzt- und Gastroenterologenpraxis.',
@@ -38,7 +38,7 @@ STUDY_CONTENT.add({
     { h: 'Obstipation – Diagnostik & Therapie', points: [
       'Basis: Anamnese (Medikamente, Ernährung, Alarmsymptome), Abdomenuntersuchung, Inspektion der Analregion, digital-rektale Untersuchung. Ohne Alarmsymptome zunächst Therapieversuch.',
       'Erweitert (bei Alarmsymptomen oder Therapieversagen): Blutbild, Elektrolyte inkl. Kalzium und Kalium, TSH, Glukose/HbA1c, Kreatinin; Koloskopie; Spezialdiagnostik: Kolontransitzeit (Hinton-Test), anorektale Manometrie, Ballonexpulsionstest, Defäkographie.',
-      'Stufentherapie: (1) Ballaststoffe (Flohsamen), ausreichend Flüssigkeit, Bewegung; (2) Laxanzien: Macrogol (osmotisch, Mittel der ersten Wahl), alternativ stimulierende Laxanzien wie Bisacodyl oder Natriumpicosulfat; Lactulose möglich, aber mehr Blähungen; (3) Prucaloprid (5-HT₄-Agonist) oder Linaclotid; Entleerungsstörung: Biofeedback.',
+      'Stufentherapie: (1) Ballaststoffe (Flohsamen), ausreichend Flüssigkeit, Bewegung; (2) Laxanzien: Macrogol (osmotisch, Mittel der ersten Wahl), alternativ stimulierende Laxanzien wie Bisacodyl oder Natriumpicosulfat (oral Wirkung nach 6–8 h → abends geben, rektal nach ca. 30 min); Lactulose möglich, aber mehr Blähungen; (3) Prucaloprid (5-HT₄-Agonist) oder Linaclotid (Guanylatzyklase-C-Agonist: mehr Chlorid-/Wassersekretion, lindert auch viszeralen Schmerz – v. a. RDS-O); Entleerungsstörung: Biofeedback. Laxanzienabusus: Hypokaliämie (verstärkt die Darmträgheit), sekundärer Hyperaldosteronismus, Pseudomelanosis coli (harmlose Braunfärbung der Schleimhaut, v. a. Anthrachinone).',
       'Opioidinduzierte Obstipation: Laxanzien prophylaktisch mit Opioidbeginn; bei Versagen peripher wirksame µ-Opioidrezeptor-Antagonisten (Naloxegol, Methylnaltrexon).',
       'Kinder: Teufelskreis aus Stuhlverhalten → harter Stuhl → schmerzhafte Defäkation → weiteres Zurückhalten; Therapie mit Macrogol, Toilettentraining.'
     ]},

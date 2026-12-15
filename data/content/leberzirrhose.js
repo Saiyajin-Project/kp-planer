@@ -9,11 +9,11 @@ STUDY_CONTENT.add({
     'EASL-Leitlinie Dekompensierte Leberzirrhose (EASL 2018)',
     'EASL-Leitlinie Hepatische Enzephalopathie (EASL 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 140–144', 'Lernkarten S. 171–173', '444 S. 359–367, 401 (Aszitespunktion)'],
+  sources: ['Amboss-Zusammenfassung S. 140–144', 'Lernkarten S. 171–173', '444 S. 359–367, 401 (Aszitespunktion)', 'Innere Medizin in Frage und Antwort S. 35–38', 'Lehrbuch KP Medizin S. 43–44, 191–196, 341'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Endstadium chronischer Lebererkrankungen: Zerstörung der Läppchen- und Gefäßarchitektur durch Fibrose mit Regeneratknoten → Funktionsverlust und portale Hypertension. Männer häufiger.',
-      'Ursachen in Deutschland: Alkohol (häufigste), metabolische Dysfunktion-assoziierte Steatotische Lebererkrankung (MASLD, früher NAFLD; Adipositas, Diabetes), chronische Hepatitis B/C/D.',
+      'Ursachen in Deutschland: Alkohol (häufigste; Risiko bei längerem Konsum ab ca. 40 g/Tag bei Männern bzw. 20 g/Tag bei Frauen, individuell sehr verschieden), metabolische Dysfunktion-assoziierte Steatotische Lebererkrankung (MASLD, früher NAFLD; Adipositas, Diabetes), chronische Hepatitis B/C/D.',
       'Weitere: Autoimmunhepatitis, PBC, PSC, Hämochromatose, Morbus Wilson, α1-Antitrypsin-Mangel, Medikamente (Methotrexat, Amiodaron), vaskulär (Budd-Chiari-Syndrom, „Cirrhose cardiaque“ bei Rechtsherzinsuffizienz), kryptogen.',
       'Kompensiertes Stadium (oft lange symptomarm) vs. dekompensiertes Stadium (Aszites, Varizenblutung, hepatische Enzephalopathie, Ikterus) mit deutlich schlechterer Prognose.'
     ]},
@@ -40,7 +40,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Aszites & spontan bakterielle Peritonitis', points: [
       'Entstehung: portale Hypertension, splanchnische Vasodilatation → RAAS-Aktivierung mit Natrium-/Wasserretention, Hypalbuminämie. Klinik: Flankendämpfung mit Lagewechsel, Undulation; sonographisch ab ca. 50–100 ml.',
-      'Diagnostische Punktion bei jedem neuen Aszites und bei jeder Dekompensation/Krankenhausaufnahme: Zellzahl mit neutrophilen Granulozyten, Gesamteiweiß, Albumin (SAAG ≥ 1,1 g/dl = portal), Kultur in Blutkulturflaschen, ggf. Zytologie.',
+      'Diagnostische Punktion bei jedem neuen Aszites und bei jeder Dekompensation/Krankenhausaufnahme: Zellzahl mit neutrophilen Granulozyten, Gesamteiweiß, Albumin (SAAG ≥ 1,1 g/dl = portal), Kultur in Blutkulturflaschen, ggf. Zytologie. Technik: steril, sonographisch gesteuert, meist linker Unterbauch lateral (epigastrische Gefäße und Bauchwandkollateralen meiden), Stichkanal schräg/versetzt gegen Nachlaufen; INR und Thrombozyten vorher in der Regel nicht korrigieren (Ausnahme z. B. DIC).',
       'Therapie: Kochsalzrestriktion (ca. 5 g Salz/Tag), Flüssigkeitsrestriktion nur bei Hyponatriämie < 125 mmol/l; Spironolacton 100 mg/Tag (bis 400 mg), ggf. plus Furosemid 40 mg (bis 160 mg); Gewichtsabnahme ohne Ödeme max. ca. 0,5 kg/Tag.',
       'Großvolumige Parazentese bei großem/refraktärem Aszites: Komplettpunktion möglich, ab > 5 l Albumin 6–8 g pro entferntem Liter (Schutz vor Kreislaufdysfunktion und HRS). Refraktär: wiederholte Punktionen oder TIPS, Transplantation prüfen.',
       'Spontan bakterielle Peritonitis: neutrophile Granulozyten im Aszites ≥ 250/µl (Symptome oft gering: Fieber, Bauchschmerz, Enzephalopathie). Therapie: Cephalosporin der 3. Generation (z. B. Cefotaxim/Ceftriaxon; nosokomial breiter) plus Albumin 1,5 g/kg KG an Tag 1 und 1 g/kg an Tag 3. Nach SBP Sekundärprophylaxe (z. B. Ciprofloxacin).'
@@ -61,6 +61,7 @@ STUDY_CONTENT.add({
     ]}
   ],
   updates: [
+    { text: 'Innere Medizin in Frage und Antwort: HE-Therapie mit Eiweißreduktion < 60 g/Tag und Neomycin zur Darmsterilisation; portale Hypertension erst ab > 13 mmHg. Aktuell: keine Eiweißrestriktion, Rifaximin statt Neomycin (oto-/nephrotoxisch); klinisch signifikant ist die portale Hypertension ab einem Lebervenendruckgradienten von 10 mmHg (Baveno VII).', ref: 'Baveno VII (2022); EASL-Leitlinie Hepatische Enzephalopathie (2022)' },
     { text: 'Lernkarten: „Aszitespunktion nicht > 500 ml/d“. Aktuell ist eine Komplettpunktion auch großer Volumina in einer Sitzung möglich; ab > 5 l werden 6–8 g Albumin pro Liter substituiert.', ref: 'S2k-Leitlinie Komplikationen der Leberzirrhose (DGVS 2018); EASL 2018' },
     { text: 'Amboss/444: bei HE „Restriktion der Proteinzufuhr über einige Tage“. Leitlinien empfehlen keine Eiweißrestriktion, sondern 1,2–1,5 g/kg KG/Tag, um Sarkopenie zu vermeiden.', ref: 'EASL-Leitlinie Hepatische Enzephalopathie 2022; S2k DGVS 2018' },
     { text: 'Amboss: SBP-Therapie „Cephalosporin 3. Generation + Metronidazol“. Standard ist ein Cephalosporin der 3. Generation (bei nosokomialer SBP breiter) plus Albumin; Metronidazol ist nicht vorgesehen.', ref: 'S2k-Leitlinie Komplikationen der Leberzirrhose (DGVS 2018)' },
@@ -68,6 +69,7 @@ STUDY_CONTENT.add({
     { text: 'Amboss nennt für Child-Pugh INR-Grenzen von 1,3/1,9/2,2; gebräuchlich sind INR < 1,7 / 1,7–2,3 / > 2,3 bzw. Quick > 70 / 40–70 / < 40 %. Als Betablocker zur Prophylaxe wird heute Carvedilol bevorzugt.', ref: 'Baveno VII 2022' }
   ],
   notes: {
+    'DIC': 'Disseminierte intravasale Gerinnung (Verbrauchskoagulopathie): Gerinnung wird im ganzen Körper aktiviert, Gerinnungsfaktoren und Thrombozyten werden verbraucht – Blutungen und Mikrothromben zugleich.',
     'Regeneratknoten': 'Knoten aus nachwachsenden Leberzellen, umgeben von Narbengewebe. Sie haben keinen normalen Gefäßanschluss und arbeiten schlecht.',
     'portale Hypertension': 'Hoher Druck in der Pfortader, weil das Blut durch die vernarbte Leber nicht mehr gut fließt. Folgen: Varizen, Aszites, große Milz.',
     'Budd-Chiari-Syndrom': 'Verschluss der Lebervenen, meist durch Thrombose. Das Blut staut sich in der Leber zurück.',
