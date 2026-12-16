@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Maastricht-VI/Florence-Konsensus Management der Helicobacter-pylori-Infektion (European Helicobacter and Microbiota Study Group, 2022)',
     'ESGE-Leitlinie Nicht-variköse obere gastrointestinale Blutung (2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 392–394', '444 S. 279–282 (Eradikationsschemata, Billroth I/II, Komplikationen, PPI)'],
+  sources: ['Amboss-Zusammenfassung S. 392–394', '444 S. 279–282 (Eradikationsschemata, Billroth I/II, Komplikationen, PPI)', 'Innere Medizin in Frage und Antwort S. 17–22', 'Lehrbuch KP Medizin S. 36, 178–179', 'Last Minute Pharmakologie S. 96'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Ulkus = Schleimhautdefekt, der die Muscularis mucosae überschreitet (Erosion bleibt oberhalb); Ulcus duodeni (meist Bulbus) 2–3× häufiger als Ulcus ventriculi (meist kleine Kurvatur/Antrum)',
@@ -23,15 +23,15 @@ STUDY_CONTENT.add({
       'Perforation: schlagartiger „Messerstich“-Schmerz, dann Peritonitis mit brettharter Bauchdecke'
     ] },
     { h: 'Diagnostik', points: [
-      'ÖGD mit Biopsien = Methode der Wahl; jedes Ulcus ventriculi biopsieren (Rand und Grund, mehrere Biopsien) und bis zur Abheilung endoskopisch-histologisch kontrollieren (Karzinomausschluss)',
+      'ÖGD mit Biopsien = Methode der Wahl; jedes Ulcus ventriculi biopsieren (Rand und Grund, mindestens 8 Biopsien; Duodenum mit inspizieren) und bis zur Abheilung endoskopisch-histologisch kontrollieren (Karzinomausschluss)',
       'H.-pylori-Nachweis invasiv (Urease-Schnelltest, Histologie, Kultur mit Resistenztestung) oder nicht invasiv (13C-Harnstoff-Atemtest, Stuhlantigen); PPI 2 Wochen, Antibiotika 4 Wochen vorher pausieren (falsch negativ)',
       'Blutungsaktivität nach Forrest: Ia spritzend, Ib sickernd, IIa sichtbarer Gefäßstumpf, IIb Koagel, IIc Hämatin am Ulkusgrund, III Läsion ohne Blutungszeichen; Ia–IIa (und IIb nach Koagelentfernung) endoskopisch behandeln',
-      'Perforationsverdacht: CT Abdomen (sensitiver) bzw. Röntgen Abdomen im Stehen/Linksseitenlage (subphrenische Luftsichel)'
+      'Perforationsverdacht: CT Abdomen (sensitiver) bzw. Röntgen im Stehen/Linksseitenlage (subphrenische Luftsichel – im Röntgen-Thorax im Stehen oft besser sichtbar als in der Abdomenleeraufnahme)'
     ] },
     { h: 'Therapie', points: [
       'HP-positiv: Eradikation; Erstlinie nach S2k-Leitlinie Bismut-Quadrupeltherapie über 10 Tage: PPI 2×/Tag + Kapsel aus Bismutkaliumsalz/Tetracyclin/Metronidazol (3 Kapseln 4×/Tag)',
-      'Clarithromycin-Tripeltherapie (PPI + Clarithromycin + Amoxicillin oder Metronidazol, 14 Tage) nur bei nachgewiesener Sensibilität bzw. niedriger Resistenzrate; alternativ Konkomitanztherapie (PPI + Clarithromycin + Amoxicillin + Metronidazol, 14 Tage)',
-      'Zweitlinie z. B. Fluorchinolon-Tripeltherapie (PPI + Levofloxacin + Amoxicillin) oder nach Resistenztestung; Erfolgskontrolle frühestens 4 Wochen nach Therapieende (Atemtest/Stuhlantigen, beim Ulcus ventriculi per Kontroll-ÖGD)',
+      'Clarithromycin-Tripeltherapie (PPI + Clarithromycin + Amoxicillin oder Metronidazol, 14 Tage) nur bei nachgewiesener Sensibilität bzw. ohne Resistenzrisiko (Risiko: Herkunft aus Süd-/Osteuropa, frühere Makrolidtherapie); alternativ Konkomitanztherapie (PPI + Clarithromycin + Amoxicillin + Metronidazol, 14 Tage)',
+      'Zweitlinie z. B. Fluorchinolon-Tripeltherapie (PPI + Levofloxacin + Amoxicillin) oder nach Resistenztestung; Drittlinie nur nach Kultur mit Antibiogramm (z. B. Rifabutin-haltig); Erfolgskontrolle frühestens 4 Wochen nach Therapieende (Atemtest/Stuhlantigen, beim Ulcus ventriculi per Kontroll-ÖGD)',
       'HP-negativ: NSAR absetzen (wenn nicht möglich: COX-2-Hemmer + PPI), Rauchstopp, PPI z. B. Pantoprazol 40 mg/Tag für 4–8 Wochen',
       'Blutung: Kreislaufstabilisierung, restriktive Transfusion (Ziel-Hb etwa 7–9 g/dl), PPI i.v., ÖGD innerhalb von 24 h (früher bei Instabilität), endoskopische Blutstillung (Injektion mit Adrenalin nur kombiniert mit Clip oder Thermokoagulation); Rezidiv → erneute Endoskopie, dann Angioembolisation oder Operation (Umstechung)',
       'Operation nur bei Komplikationen: Perforation → Notfall-Übernähung (offen oder laparoskopisch, ggf. Exzision des Ulkusrandes zur Histologie), plus Antibiose und PPI; Magenresektion (Billroth I/II) und Vagotomie heute bei der Ulkuskrankheit fast nie nötig'
@@ -39,7 +39,8 @@ STUDY_CONTENT.add({
     { h: 'Komplikationen & Prävention', points: [
       'Blutung (häufigste Komplikation): gefährlich bei Arrosion der A. gastroduodenalis (Bulbushinterwand) bzw. A. gastrica sinistra (kleine Kurvatur)',
       'Perforation (eher Vorderwand), Penetration ins Pankreas (Rückenschmerz, Lipase ↑), narbige Magenausgangsstenose (Schwallerbrechen)',
-      'Rezidivprophylaxe: erfolgreiche Eradikation, NSAR meiden; PPI-Prophylaxe bei NSAR/ASS-Dauertherapie mit Risikofaktoren',
+      'Rezidivprophylaxe: erfolgreiche Eradikation (bei persistierender H.-pylori-Infektion Rezidiv in 60–80 % innerhalb eines Jahres), NSAR meiden; PPI-Prophylaxe bei NSAR/ASS-Dauertherapie mit Risikofaktoren',
+      'Alternativen zum PPI: Misoprostol (Prostaglandin-E1-Analogon, 2. Wahl bei NSAR-Dauertherapie; Durchfall, Uteruskontraktionen → in der Schwangerschaft kontraindiziert); Sucralfat (Schutzfilm, Aluminium → Obstipation) und Pirenzepin haben kaum noch Bedeutung',
       'Stressulkusprophylaxe mit PPI nur bei Risikopatienten auf der Intensivstation; Langzeit-PPI-Nebenwirkungen: Infektionen (Pneumonie, C. difficile), Osteoporose, Hypomagnesiämie, B12-Mangel'
     ] },
     { h: 'Prüfungsfalle', points: [
@@ -50,7 +51,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Notiz aus 444: französische (PPI + Amoxicillin + Clarithromycin) bzw. italienische Tripeltherapie über 7 Tage als Erstlinie. Laut S2k-Leitlinie 2022 ist die Bismut-Quadrupeltherapie über 10 Tage Standard der Erstlinie; Clarithromycin-haltige Tripeltherapien nur bei nachgewiesener Sensibilität und dann über 14 Tage.', ref: 'S2k-Leitlinie Helicobacter pylori und gastroduodenale Ulkuskrankheit (DGVS 2022)' },
+    { text: 'Notiz aus 444: französische (PPI + Amoxicillin + Clarithromycin) bzw. italienische Tripeltherapie über 7 Tage als Erstlinie. Laut S2k-Leitlinie 2022 ist die Bismut-Quadrupeltherapie über 10 Tage Standard der Erstlinie; Clarithromycin-haltige Tripeltherapien nur bei nachgewiesener Sensibilität und dann über 14 Tage. Ebenso veraltet: französische Tripeltherapie über 7–14 Tage als 1. Wahl (Innere in Frage und Antwort).', ref: 'S2k-Leitlinie Helicobacter pylori und gastroduodenale Ulkuskrankheit (DGVS 2022)' },
     { text: 'Amboss nennt bei Komplikationen Magenteilresektion und Vagotomie. Heute genügt bei Perforation meist die Übernähung; Blutungen werden endoskopisch oder per Angioembolisation behandelt. Resektion und Vagotomie sind Ausnahmen.', ref: 'ESGE-Leitlinie NVUGIB (2021)' }
   ],
   flashcards: [
@@ -63,6 +64,8 @@ STUDY_CONTENT.add({
     { q: 'Welche Arterie blutet beim Ulkus der Bulbushinterwand?', a: 'A. gastroduodenalis.' },
     { q: 'HP-negatives, NSAR-negatives rezidivierendes Ulkus – was bestimmen Sie?', a: 'Gastrin (Zollinger-Ellison) und Kalzium/Parathormon.' },
     { q: 'Therapie der Ulkusperforation?', a: 'Notfalloperation mit Übernähung, Antibiose, PPI.' },
+    { q: 'Welches Prostaglandin-Analogon schützt bei NSAR-Dauertherapie die Magenschleimhaut, und wann ist es verboten?', a: 'Misoprostol (2. Wahl nach PPI); kontraindiziert in der Schwangerschaft (Uteruskontraktionen).' },
+    { q: 'Wie viele Biopsien entnehmen Sie aus einem Ulcus ventriculi?', a: 'Mindestens 8 aus Ulkusgrund und -rand (Karzinomausschluss).' },
     { q: 'Was ist eine Braun-Fußpunktanastomose?', a: 'Seit-zu-Seit-Jejunojejunostomie bei Billroth II zwischen zu- und abführender Schlinge.' }
   ],
   pruefung: [

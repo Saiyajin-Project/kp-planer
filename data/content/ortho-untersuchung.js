@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['ortho-untersuchung'],
   title: 'Orthopädische Untersuchung',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz (BÄK/KBV/AWMF, 2. Auflage 2017)',
     'S2k-Leitlinie Gonarthrose (DGOU, AWMF 033-004, 2018)',
     'S2k-Leitlinie Koxarthrose (DGOU, AWMF 033-001, 2019)'
   ],
-  sources: ['444 S. 662', 'Lernkarten S. 222 und 232 (Knie- und Hüfttests)'],
+  sources: ['444 S. 662', 'Lernkarten S. 222 und 232 (Knie- und Hüfttests)', 'Knieuntersuchung S. 1–9', 'Lehrbuch KP Medizin S. 343'],
   summary: [
     { h: 'Ablauf & Neutral-Null-Methode', points: [
       'Ablauf: Anamnese → Inspektion (Gangbild, Haltung, Achsen, Schwellung, Atrophie, Narben) → Palpation (Druckschmerz, Erguss, Temperatur) → Bewegungsprüfung aktiv/passiv → Funktions-/Spezialtests → pDMS/Neurologie → immer Seitenvergleich',
@@ -18,9 +18,10 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Knie', points: [
       'Achsen von vorn (Genu varum/valgum, Mikulicz-Linie), von der Seite (Genu recurvatum/flexum); Erguss: tanzende Patella; Zohlen-Zeichen (Schmerz beim Anspannen des Quadrizeps bei fixierter Patella → Retropatellararthrose/-reizung)',
-      'Kreuzbänder: vordere/hintere Schublade in 90° Beugung; Lachman in ca. 20–30° Beugung (VKB: weicher/fehlender Anschlag); Pivot-Shift; Gravity Sign (HKB)',
+      'Knie-Inspektion/Palpation: Patellahochstand → Patellasehnenriss, Patellatiefstand → Quadrizepssehnenriss; Druckschmerz Patellaspitze → Patellaspitzensyndrom („Jumper’s knee“), Tuberositas tibiae beim Jugendlichen → Morbus Osgood-Schlatter; Kniekehle: Baker-Zyste (Sonographie); Apprehension-Test der Patella in 20–30° Beugung (Abwehrspannung = Luxationsneigung)',
+      'Kreuzbänder: vordere/hintere Schublade in 90° Beugung; Lachman in ca. 20–30° Beugung (VKB: weicher/fehlender Anschlag; verspäteter harter Anschlag = elongiertes VKB); Pivot-Shift (Innenrotation + Valgus, beim Beugen springt die nach ventral subluxierte Tibia bei ca. 20–40° zurück); Gravity Sign (HKB)',
       'Seitenbänder: Valgusstress (Innenband) und Varusstress (Außenband) in 0° und 20–30° Beugung – Aufklappbarkeit in Streckung = zusätzliche Kapsel-/Kreuzbandverletzung',
-      'Menisken: Steinmann I (Rotation des gebeugten Knies – Schmerz medial bei Außenrotation → Innenmeniskus, lateral bei Innenrotation → Außenmeniskus); Steinmann II (Druckschmerz am Gelenkspalt wandert bei Beugung nach dorsal, bei Streckung nach ventral); McMurray, Apley-Grinding, Payr'
+      'Menisken: Steinmann I (Rotation des gebeugten Knies – Schmerz medial bei Außenrotation → Innenmeniskus, lateral bei Innenrotation → Außenmeniskus); Steinmann II (Druckschmerz am Gelenkspalt wandert bei Beugung nach dorsal, bei Streckung nach ventral); McMurray; Apley-Grinding in Bauchlage (Schmerz unter Druck → Meniskus, unter Zug → Kapsel-Band-Apparat); Payr im Schneidersitz (Innenmeniskus-Hinterhorn); Böhler (Varusstress schmerzt medial → Innenmeniskus, Valgusstress lateral → Außenmeniskus)'
     ] },
     { h: 'Hüfte', points: [
       'Trendelenburg-Zeichen: Einbeinstand auf der betroffenen Seite → Becken sinkt zur Gegenseite ab (Insuffizienz M. gluteus medius/minimus, N. gluteus superior, Koxarthrose, Dysplasie); Duchenne-Hinken: Oberkörper wird zur betroffenen Seite geneigt',
@@ -31,7 +32,7 @@ STUDY_CONTENT.add({
     { h: 'Schulter', points: [
       'Painful Arc: Schmerz bei aktiver Abduktion zwischen ca. 60° und 120° (subakromiales Impingement/Supraspinatussehne); Schmerz > 150° → AC-Gelenk',
       'Impingement: Neer (passive Elevation in Innenrotation), Hawkins-Kennedy (90° Vorhebung + forcierte Innenrotation)',
-      'Rotatorenmanschette: Jobe/„Empty can“ (Supraspinatus), Außenrotation gegen Widerstand (Infraspinatus, Teres minor), Lift-off- und Belly-press-Test (Subscapularis), Drop-arm-Zeichen (große Ruptur)',
+      'Rotatorenmanschette: Jobe/„Empty can“ (Supraspinatus), Außenrotation gegen Widerstand (Infraspinatus, Teres minor), Lift-off- und Belly-press-Test (Subscapularis), Drop-arm-Zeichen (große Ruptur); Palm-up-Test (Druck der supinierten Hände nach oben → lange Bizepssehne)',
       'Instabilität: Apprehension-Test (Abduktion + Außenrotation → Luxationsangst, vordere Instabilität), Sulcus-Zeichen (inferiore Instabilität)'
     ] },
     { h: 'Wirbelsäule', points: [
@@ -57,6 +58,8 @@ STUDY_CONTENT.add({
     { q: 'Was prüft der Jobe-Test?', a: 'Den M. supraspinatus.' },
     { q: 'Welcher Test prüft den M. subscapularis?', a: 'Lift-off- bzw. Belly-press-Test.' },
     { q: 'Was zeigt ein positiver Thompson-Test?', a: 'Achillessehnenruptur (keine Plantarflexion bei Wadenkompression).' },
+    { q: 'Patellahochstand bzw. -tiefstand nach Knietrauma spricht für?', a: 'Hochstand: Patellasehnenriss; Tiefstand: Quadrizepssehnenriss.' },
+    { q: 'Was unterscheidet beim Apley-Test Druck von Zug?', a: 'Schmerz unter Druck → Meniskusläsion, unter Zug → Kapsel-Band-Schaden.' },
     { q: 'Was bedeutet das Drehmann-Zeichen?', a: 'Zwangsaußenrotation bei Hüftbeugung – z. B. Epiphysiolysis capitis femoris, Koxarthrose.' }
   ],
   pruefung: [

@@ -10,30 +10,34 @@ STUDY_CONTENT.add({
     'KDIGO-Leitlinie Akute Nierenschädigung (KDIGO 2012)',
     'Rote-Hand-Brief Hydrochlorothiazid: Risiko für nicht melanozytären Hautkrebs (BfArM 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 534–536', '444 S. 135–136, 138–139 (Diuretika, Mannitol, Aldosteronantagonisten, Hyperkaliämie)'],
+  sources: ['Amboss-Zusammenfassung S. 534–536', '444 S. 135–136, 138–139 (Diuretika, Mannitol, Aldosteronantagonisten, Hyperkaliämie)', 'Last Minute Pharmakologie S. 53, 68–71, 75', 'Medikamentenprofile S. 3–8', 'Medikamente kurz S. 1–2, 7', 'Lehrbuch KP Medizin S. 156', 'Innere Medizin in Frage und Antwort S. 86', '50 EKG-Fälle S. 49, 151'],
   summary: [
     { h: 'Wirkorte (vom proximalen Tubulus zum Sammelrohr)', points: [
       'Carboanhydrasehemmer (Acetazolamid) – proximaler Tubulus, schwach; Glaukom, Höhenkrankheit; NW metabolische Azidose, Hypokaliämie',
       'Schleifendiuretika (Furosemid, Torasemid) – Na⁺-K⁺-2Cl⁻-Kotransporter, dicker aufsteigender Henle-Schenkel; stärkste Wirkung, auch bei Niereninsuffizienz',
       'Thiazide (Hydrochlorothiazid) und thiazidartige (Chlortalidon, Indapamid, Xipamid) – Na⁺-Cl⁻-Kotransporter, früher distaler Tubulus; mäßig',
       'Kaliumsparend – spätdistal/Sammelrohr, schwach: Amilorid, Triamteren (ENaC-Blocker) und Mineralokortikoid-Rezeptor-Antagonisten (Spironolacton, Eplerenon, Finerenon)',
-      'Osmotisch: Mannitol i.v. – Hirnödem/erhöhter Hirndruck, Glaukomanfall; KI Herzinsuffizienz, Lungenödem, Anurie'
+      'Osmotisch: Mannitol i.v. – Hirnödem/erhöhter Hirndruck, Glaukomanfall; KI Herzinsuffizienz, Lungenödem, Anurie; nicht natriuretisch, ungeeignet für periphere Ödeme',
+      'Anteil des Glomerulumfiltrats, der ausgeschieden werden kann: Schleife bis ca. 30–40 %, Thiazid 10–15 %, Carboanhydrasehemmer 5–8 %, kaliumsparende 2–4 %',
+      'Amilorid/Triamteren nur in Kombination mit Thiazid/Schleifendiuretikum gegen Hypokaliämie, nie mit MRA; KI Niereninsuffizienz. Bei Lymphödem keine Diuretika'
     ] },
     { h: 'Thiazide', points: [
       'Indikation: Hypertonie (Erstlinie; thiazidartige bevorzugt), chronische Ödeme, sequenzielle Nephronblockade mit Schleifendiuretikum bei Diuretikaresistenz',
       'NW: Hypokaliämie, Hyponatriämie (v. a. ältere Frauen), Hypomagnesiämie, Hyperkalzämie, Hyperurikämie/Gicht, Hyperglykämie, LDL ↑, Photosensibilität; HCT: nicht melanozytärer Hautkrebs → Sonnenschutz, Hautkontrollen',
-      'Lithiumspiegel ↑; wirken bei fortgeschrittener Niereninsuffizienz schwächer (Chlortalidon und Xipamid bleiben wirksam)',
+      'Lithiumspiegel ↑; wirken bei fortgeschrittener Niereninsuffizienz schwächer (Chlortalidon und Xipamid bleiben wirksam); Sulfonamid-Allergie möglich',
+      'Calciumretention nutzen: Hypertonie + Osteoporose oder Calcium-Nierensteine → Thiazid; „paradox“ beim renalen Diabetes insipidus (Harnvolumen ↓)',
       'KI: Hypokaliämie, Hyponatriämie, Hyperkalzämie, Exsikkose, Gicht (relativ)'
     ] },
     { h: 'Schleifendiuretika', points: [
-      'Indikation: kardiale, renale, hepatische Ödeme, akutes Lungenödem (Furosemid i.v.), Hyperkalzämie (nach Volumengabe), Hyperkaliämie, Niereninsuffizienz',
+      'Indikation: kardiale, renale, hepatische Ödeme, akutes Lungenödem (Furosemid i.v. – senkt über venöse Dilatation die Vorlast schon vor Beginn der Diurese), Hyperkalzämie (nach Volumengabe), Hyperkaliämie, Niereninsuffizienz',
+      'Ausschwemmen mit täglichem Wiegen: höchstens ca. 1 kg Gewichtsverlust pro Tag',
       'NW: Hypokaliämie, Hypomagnesiämie, Hypokalzämie, Hyponatriämie, metabolische Alkalose, Hypovolämie/prärenales Nierenversagen, Hyperurikämie, Hyperglykämie, Ototoxizität (rasche hohe i.v.-Dosis, mit Aminoglykosiden)',
       'Kein Prognosenutzen bei Herzinsuffizienz – nur Stauung behandeln, niedrigste wirksame Dosis',
       'Nicht zur Prophylaxe oder Therapie eines oligurischen akuten Nierenversagens (außer bei Hypervolämie)',
       'KI: Anurie, Hypovolämie, schwere Hypokaliämie/Hyponatriämie, Coma hepaticum'
     ] },
     { h: 'Mineralokortikoid-Rezeptor-Antagonisten (MRA)', points: [
-      'Kompetitive Blockade des Aldosteronrezeptors → Na⁺-Ausscheidung ↑, K⁺-Ausscheidung ↓; Wirkung erst nach Tagen',
+      'Kompetitive Blockade des Aldosteronrezeptors → Na⁺-Ausscheidung ↑, K⁺-Ausscheidung ↓; Wirkung erst ab Tag 2–3 und nur bei vorhandenem Aldosteron (maximal bei Hyperaldosteronismus); Prognosenutzen durch weniger Fibrose/Remodeling',
       'Indikation: HFrEF (Prognose), primärer Hyperaldosteronismus (Conn), Aszites bei Leberzirrhose (Spironolacton, ggf. + Furosemid), resistente Hypertonie; Finerenon bei diabetischer Nierenerkrankung',
       'NW: Hyperkaliämie (v. a. mit ACE-Hemmer/Sartan, Niereninsuffizienz), Hyponatriämie; Spironolacton antiandrogen: Gynäkomastie, Libidoverlust, Zyklusstörungen → Eplerenon',
       'KI: Kalium > 5,0 mmol/l, eGFR < 30 ml/min, Kombination mit anderen kaliumsparenden Diuretika oder Kaliumpräparaten'
@@ -56,6 +60,9 @@ STUDY_CONTENT.add({
     { q: 'Wie verhalten sich Calcium unter Thiaziden bzw. Schleifendiuretika?', a: 'Thiazide: Calcium ↑; Schleifendiuretika: Calcium ↓.' },
     { q: 'Spezielle NW von Hydrochlorothiazid laut Rote-Hand-Brief?', a: 'Erhöhtes Risiko für nicht melanozytären Hautkrebs (Basalzell-, Plattenepithelkarzinom).' },
     { q: 'Warum Eplerenon statt Spironolacton?', a: 'Weniger antiandrogene NW (Gynäkomastie).' },
+    { q: 'Welches Diuretikum bei Hypertonie und Osteoporose?', a: 'Ein Thiazid – es vermindert die renale Calciumausscheidung.' },
+    { q: 'Welches Diuretikum bei Ödemen und Hyperkalzämie?', a: 'Ein Schleifendiuretikum (nach Volumengabe) – es steigert die Calciumausscheidung.' },
+    { q: 'Paradoxe Indikation der Thiazide?', a: 'Renaler Diabetes insipidus: sie senken das Harnvolumen.' },
     { q: 'Was ist sequenzielle Nephronblockade?', a: 'Schleifendiuretikum + Thiazid bei Diuretikaresistenz.' },
     { q: 'Warum Mannitol nicht bei Herzinsuffizienz?', a: 'Zieht Wasser nach intravasal → Volumenbelastung, Lungenödem.' },
     { q: 'Erste Maßnahme bei Hyperkaliämie mit EKG-Veränderungen?', a: 'Calciumgluconat i.v. (Membranstabilisierung).' },

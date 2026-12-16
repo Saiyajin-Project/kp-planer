@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['phaeochromozytom'],
   title: 'Phäochromozytom',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
 
   guidelines: [
@@ -9,17 +9,17 @@ STUDY_CONTENT.add({
     'ESE/ENSAT-Leitlinie Management von Nebenniereninzidentalomen (European Society of Endocrinology 2023)',
     'Clinical Practice Guideline Pheochromocytoma and Paraganglioma (Endocrine Society 2014, ergänzend)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 215', '444 S. 451–452'],
+  sources: ['Amboss-Zusammenfassung S. 215', '444 S. 451–452', 'Innere Medizin in Frage und Antwort S. 95–96', 'Lehrbuch KP Medizin S. 49, 210'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Katecholaminproduzierender neuroendokriner Tumor der chromaffinen Zellen; ca. 80–85 % im Nebennierenmark (Phäochromozytom), Rest extraadrenal in sympathischen Paraganglien (Paragangliom)',
-      'Meist benigne; Malignität (Metastasen) bei ca. 10–15 %, bei extraadrenalen und SDHB-Tumoren häufiger',
+      'Meist benigne; Malignität bei ca. 10–15 %, bei extraadrenalen und SDHB-Tumoren häufiger – maligne ist nur, was metastasiert (Histologie kann es nicht vorhersagen)',
       'Bis zu 30–40 % hereditär: MEN 2 (RET), Von-Hippel-Lindau, Neurofibromatose Typ 1, SDH-Mutationen → genetische Beratung/Testung für alle Patienten',
       'Seltene, aber gefährliche Ursache einer sekundären Hypertonie'
     ] },
     { h: 'Klinik', points: [
-      'Hypertonie, dauerhaft oder paroxysmal mit hypertensiven Krisen',
+      'Verlaufsformen: Dauerhypertonie (ca. 60 %, → Linksherzhypertrophie, Endorganschäden), paroxysmale Krisen (ca. 40 %, Minuten bis ca. 2 h, danach oft Polyurie, Flush, Hypotonie, Erschöpfung), selten hypotone Form (Volumenmangel, Tachykardie)',
       'Klassische Trias im Anfall: Kopfschmerzen, Schwitzen, Palpitationen/Tachykardie',
       'Blässe, Tremor, Angst/Unruhe, Übelkeit, Gewichtsverlust, Hyperglykämie; Orthostase möglich',
       'Auslöser von Krisen: Druck auf das Abdomen, Narkose/OP, Kontrastmittel, Glucocorticoide, Metoclopramid, trizyklische Antidepressiva, Betablocker ohne Alphablockade',
@@ -35,9 +35,10 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie', points: [
       'Laparoskopische Adrenalektomie (bei hereditären bilateralen Tumoren ggf. rindenerhaltend)',
-      'Präoperativ ca. 7–14 Tage Alphablockade: Phenoxybenzamin (nicht selektiv) oder Doxazosin (selektiv α1); dazu reichlich Flüssigkeit und Kochsalz',
+      'Präoperativ ca. 7–14 Tage Alphablockade: Phenoxybenzamin (nicht selektiv, Beginn ca. 10 mg/d, schrittweise steigern bis Normotonie) oder Doxazosin (selektiv α1); dazu reichlich Flüssigkeit und Kochsalz (Plasmavolumen meist vermindert)',
       'Betablocker nur bei Tachykardie und erst nach ausreichender Alphablockade – sonst ungehemmte α-Vasokonstriktion → hypertensive Krise',
-      'Intraoperativ: schonende Präparation („no touch“), Anästhesie auf Blutdruckspitzen vorbereitet',
+      'Intraoperativ „No-Touch-Technik“: zuerst Gefäße (v. a. Nebennierenvene) unterbinden, Tumor nicht palpieren oder eröffnen; Anästhesie auf Blutdruckspitzen vorbereitet (Phentolamin/Urapidil, Nitroprussid)',
+      'Blutdruck normalisiert sich nach OP bei paroxysmaler Form häufiger als bei langjähriger Dauerhypertonie (fixierter Hochdruck)',
       'Postoperativ: Hypotonie (Volumen), Hypoglykämie (Rebound-Insulin) überwachen; Metanephrine nach ca. 2–6 Wochen und lebenslange Nachsorge',
       'Inoperabel/metastasiert: dauerhafte Alphablockade, 131I-MIBG- oder Peptidrezeptor-Radionuklidtherapie (bei Somatostatinrezeptor-Positivität), Chemotherapie, lokale Verfahren'
     ] },
@@ -52,7 +53,9 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Die „10er-Regel“ (10 % familiär) ist überholt: bis zu 30–40 % haben eine Keimbahnmutation; alle Patienten erhalten eine genetische Beratung.', ref: 'ESH 2023; Endocrine Society 2014' },
     { text: 'Funktionelle Bildgebung heute bevorzugt mit PET/CT (68Ga-DOTATATE, 18F-DOPA) statt primärer MIBG-Szintigraphie.', ref: 'EANM/SNMMI-Leitlinie 2019' },
-    { text: 'Präoperativ ist neben Phenoxybenzamin auch Doxazosin gleichwertig einsetzbar.', ref: 'Endocrine Society 2014' }
+    { text: 'Präoperativ ist neben Phenoxybenzamin auch Doxazosin gleichwertig einsetzbar.', ref: 'Endocrine Society 2014' },
+    { text: 'Innere Medizin in Frage und Antwort nennt Katecholamine im Serum, Vanillinmandelsäure im 24-h-Urin und eine einwöchige Diät- und Medikamentenpause. Veraltet: Mittel der Wahl sind freie Metanephrine im Plasma (oder fraktioniert im Urin); Vanillinmandelsäure und Serum-Katecholamine sind zu unempfindlich, eine strenge Diät ist dafür nicht nötig – nur störende Medikamente (z. B. trizyklische Antidepressiva) beachten.', ref: 'Endocrine Society 2014; ESH 2023' },
+    { text: 'Lehrbuch KP Medizin bezeichnet Clonidin als α2-Rezeptorantagonisten. Falsch: Clonidin ist ein zentraler α2-Agonist und senkt so den Sympathikotonus – beim Tumor fallen die Normetanephrine trotzdem nicht ab.', ref: 'Endocrine Society 2014' }
   ],
 
   flashcards: [
@@ -63,6 +66,8 @@ STUDY_CONTENT.add({
     { q: 'Warum nie zuerst Betablocker?', a: 'Ungehemmte α-Wirkung → Vasokonstriktion → hypertensive Krise.' },
     { q: 'Hereditäre Syndrome mit Phäochromozytom?', a: 'MEN 2, Von-Hippel-Lindau, Neurofibromatose Typ 1, SDH-Mutationen.' },
     { q: 'Postoperative Komplikationen?', a: 'Hypotonie und Hypoglykämie.' },
+    { q: 'Woran erkennt man ein malignes Phäochromozytom?', a: 'Nur an Metastasen (Lymphknoten, Knochen, Leber, Lunge) – nicht an der Histologie.' },
+    { q: 'Wie geht die „No-Touch-Technik“?', a: 'Zuerst die Gefäße unterbinden, dann den Tumor zirkulär präparieren, ohne ihn zu palpieren oder zu eröffnen.' },
     { q: 'Was ist ein Paragangliom?', a: 'Extraadrenaler Tumor der Paraganglien (sympathisch oder parasympathisch).' }
   ],
 

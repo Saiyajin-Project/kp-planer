@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESGE/EHMSG/ESP/SPED-Leitlinie MAPS II – präkanzeröse Magenveränderungen (ESGE 2019)',
     'S2k-Leitlinie Helicobacter pylori und gastroduodenale Ulkuskrankheit (DGVS, AWMF 021-001, 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 207', 'Lernkarten S. 128–130', '444 S. 516–518'],
+  sources: ['Amboss-Zusammenfassung S. 207', 'Lernkarten S. 128–130', '444 S. 516–518', 'Innere Medizin in Frage und Antwort S. 45', 'Lehrbuch KP Medizin S. 54, 221'],
   summary: [
     { h: 'Physiologie & Ursachen', points: [
       'Vitamin B12 (Cobalamin) kommt nur in tierischen Lebensmitteln vor; Aufnahme: Bindung an Intrinsic Factor (aus den Belegzellen des Magens) → Resorption im terminalen Ileum. Körperspeicher (Leber) reichen für ca. 2–5 Jahre – ein Mangel entwickelt sich langsam (Folsäurespeicher nur Monate).',

@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['notfallmedikamente'],
   title: 'Notfallmedikamente und Dosierungen',
-  verified: '2026-12-14',
+  verified: '2026-12-16',
   tiefe: 'kompakt',
   guidelines: [
     'ERC-Leitlinien Reanimation (ERC/GRC 2025)',
@@ -23,7 +23,7 @@ STUDY_CONTENT.add({
       'Atropin: symptomatische Bradykardie 0,5 mg i.v., alle 3–5 min, max. 3 mg; unwirksam nach Herztransplantation und bei AV-Block III mit breitem Ersatzrhythmus',
       'Adenosin: AV-Knoten-Reentry 6 mg als schneller Bolus mit NaCl-Spülung, dann 12 mg (Patient vorwarnen: kurzes Druck-/Angstgefühl); KI Asthma',
       'Noradrenalin: Vasopressor der Wahl im septischen Schock, Perfusor ab 0,05–0,1 µg/kg/min, Ziel MAP ≥ 65 mmHg; Dobutamin 2–10 µg/kg/min beim kardiogenen Schock',
-      'Urapidil 10–25 mg i.v. (hypertensiver Notfall, gut steuerbar); Glyceroltrinitrat 0,4–0,8 mg s.l. (ACS, Lungenödem) – nur bei RR syst. > 90–100 mmHg, nicht nach PDE-5-Hemmern, nicht beim Rechtsherzinfarkt'
+      'Urapidil 10–25 mg i.v. (hypertensiver Notfall, gut steuerbar), Alternative Clonidin 75–150 µg langsam i.v. (Sedierung, Bradykardie); Nitrendipin 5 mg p.o. nur bei Entgleisung ohne Organschaden; Metoprolol 2,5–5 mg langsam i.v. bei tachykarden Rhythmusstörungen mit schmalem Komplex; Glyceroltrinitrat 0,4–0,8 mg s.l. (ACS, Lungenödem) – nur bei RR syst. > 90–100 mmHg, nicht nach PDE-5-Hemmern, nicht beim Rechtsherzinfarkt'
     ] },
     { h: 'ACS & Gerinnung', points: [
       'ASS 150–300 mg p.o. (gekaut) oder 75–250 mg i.v. bei V. a. ACS; Heparin 5000 IE (bzw. 70–100 IE/kg) i.v. bei STEMI/LAE',
@@ -51,7 +51,7 @@ STUDY_CONTENT.add({
       'Magnesiumsulfat 2 g i.v. über 10 min bei Torsade de pointes; Eklampsie 4–6 g, dann 1–2 g/h',
       'Kaliumchlorid i.v. nur verdünnt über Perfusor/Infusion, peripher max. ca. 10–20 mmol/h unter Monitoring – nie als Bolus',
       'Narkoseeinleitung (RSI): Propofol 1–2 mg/kg (Hypotonie!), Ketamin 1–2 mg/kg (kreislaufstabil, kaum Atemdepression), Etomidat 0,2–0,3 mg/kg; Relaxans Rocuronium 1–1,2 mg/kg oder Succinylcholin 1–1,5 mg/kg (KI Hyperkaliämie, Verbrennung, Immobilisation)',
-      'Naloxon 0,04–0,4 mg i.v. titriert bzw. 0,4 mg i.m./intranasal 2 mg, wiederholbar – Halbwertszeit kürzer als viele Opioide (Rebound)',
+      'Paracetamol-Vergiftung: Acetylcystein i.v. (Startdosis 150 mg/kg), möglichst innerhalb von 8 h', 'Naloxon 0,04–0,4 mg i.v. titriert bzw. 0,4 mg i.m./intranasal 2 mg, wiederholbar – Halbwertszeit kürzer als viele Opioide (Rebound)',
       'Flumazenil nur bei reiner, gesicherter Benzodiazepin-Vergiftung: 0,2 mg i.v., dann 0,1 mg pro Minute, max. 1 mg – Gefahr Krampfanfall bei Epilepsie, Langzeiteinnahme oder Mischintoxikation (Trizyklika)'
     ] }
   ],

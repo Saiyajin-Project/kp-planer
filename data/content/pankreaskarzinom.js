@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Exokrines Pankreaskarzinom (Leitlinienprogramm Onkologie, AWMF 032-010OL, 2021)',
     'ESMO-Leitlinie Pancreatic Cancer (2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 417–419', 'Lernkarten S. 247–249', '444 S. 310–312 (Trousseau-Syndrom, OP-Verfahren, Palliation)'],
+  sources: ['Amboss-Zusammenfassung S. 417–419', 'Lernkarten S. 247–249', '444 S. 310–312 (Trousseau-Syndrom, OP-Verfahren, Palliation)', 'Innere Medizin in Frage und Antwort S. 40', 'Lehrbuch KP Medizin S. 39, 184'],
   summary: [
     { h: 'Definition & Risikofaktoren', points: [
       'Zu über 90 % duktales Adenokarzinom des exokrinen Pankreas, etwa 70 % im Pankreaskopf; Altersgipfel 60–80 Jahre, Männer und Frauen etwa gleich',
@@ -24,8 +24,8 @@ STUDY_CONTENT.add({
     { h: 'Diagnostik & Staging', points: [
       'Sonographie (Raumforderung, erweiterter DHC), dann Mehrphasen-KM-CT (Pankreasprotokoll) von Abdomen und Thorax = zentrale Staging-Untersuchung; hypodense, schlecht anreichernde Raumforderung',
       '„Double-Duct-Sign“: gleichzeitige Erweiterung von Ductus choledochus und Ductus pancreaticus durch einen Kopftumor',
-      'Endosonographie bei kleinen/unklaren Befunden und zur Feinnadelpunktion; MRT/MRCP v. a. für Lebermetastasen; ERCP nur zur Galleableitung bzw. Bürstenzytologie',
-      'Histologie vor neoadjuvanter oder palliativer Therapie obligat; bei eindeutig resektablem, typischem Befund ist eine präoperative Biopsie nicht zwingend',
+      'Endosonographie bei kleinen/unklaren Befunden und zur Feinnadelpunktion; MRT mit MRCP und MR-Angiographie („One-Stop-Shop“) v. a. für Lebermetastasen und Gefäßbezug; diagnostische Laparoskopie bei Verdacht auf Peritonealkarzinose (z. B. Aszites); ERCP nur zur Galleableitung bzw. Bürstenzytologie',
+      'Histologie vor neoadjuvanter oder palliativer Therapie obligat; bei eindeutig resektablem, typischem Befund ist eine präoperative Biopsie nicht zwingend (Stichkanalmetastasen möglich)',
       'CA 19-9 nicht zur Diagnose/zum Screening (falsch positiv bei Cholestase), aber prognostisch und zur Verlaufskontrolle; Labor: Cholestaseparameter, Lipase, Blutzucker/HbA1c, Gerinnung; Keimbahntestung anbieten'
     ] },
     { h: 'Resektabilität & Operation', points: [
@@ -41,7 +41,7 @@ STUDY_CONTENT.add({
       'Symptomkontrolle: Gallengangsstent (bevorzugt Metallstent per ERCP, sonst perkutan), duodenaler Stent oder Gastroenterostomie bei Magenausgangsstenose, Schmerztherapie nach WHO-Stufenschema und Coeliacus-Neurolyse, Enzymsubstitution, Insulin, Thromboseprophylaxe/-therapie, Ernährungs- und Palliativmedizin'
     ] },
     { h: 'Prognose & Prüfungsfalle', points: [
-      'Insgesamt 5-Jahres-Überleben nur etwa 10 %; nach R0-Resektion und adjuvanter Therapie deutlich besser; nur etwa 15–20 % sind bei Diagnose resektabel',
+      'Insgesamt 5-Jahres-Überleben nur etwa 10 %; nach R0-Resektion und adjuvanter Therapie deutlich besser; nur etwa 15–20 % sind bei Diagnose resektabel, die Mehrzahl ist bereits metastasiert',
       'Schmerzloser Ikterus beim älteren Patienten = Malignom, bis das Gegenteil bewiesen ist (DD distales Gallengangskarzinom, Papillenkarzinom)',
       'DD: chronische Pankreatitis mit Pseudotumor, Autoimmunpankreatitis (IgG4), neuroendokriner Tumor, IPMN, Metastasen (z. B. Nierenzellkarzinom)',
       'Präoperative Galleableitung nur bei Cholangitis, sehr hohem Bilirubin oder verzögerter Operation (z. B. vor neoadjuvanter Therapie) – nicht routinemäßig'
@@ -61,6 +61,7 @@ STUDY_CONTENT.add({
     { q: 'Standardoperation beim Pankreaskopfkarzinom?', a: 'Pyloruserhaltende partielle Duodenopankreatektomie (PPPD).' },
     { q: 'Wann klassische Whipple-Operation?', a: 'Bei Infiltration von Pylorus/Bulbus duodeni (mit distaler Magenresektion).' },
     { q: 'Adjuvante Chemotherapie bei fittem Patienten?', a: 'Modifiziertes FOLFIRINOX für 6 Monate.' },
+    { q: 'Wozu dient die diagnostische Laparoskopie beim Pankreaskarzinom?', a: 'Nachweis einer Peritonealkarzinose (z. B. bei Aszites), die im CT oft nicht sichtbar ist – dann keine Resektion.' },
     { q: 'Rolle von CA 19-9?', a: 'Kein Screening-/Diagnosemarker; Prognose und Verlaufskontrolle.' }
   ],
   pruefung: [

@@ -1,22 +1,22 @@
 STUDY_CONTENT.add({
   units: ['cushing'],
   title: 'Cushing-Syndrom',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
 
   guidelines: [
     'Consensus on Diagnosis and Management of Cushing’s Disease – Guideline Update (Pituitary Society, internationaler Konsens 2021)',
     'ESE/ENSAT-Leitlinie Management von Nebenniereninzidentalomen (European Society of Endocrinology 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 174', 'Lernkarten S. 81–84', '444 S. 447–449'],
+  sources: ['Amboss-Zusammenfassung S. 174', 'Lernkarten S. 81–84', '444 S. 447–449', 'Innere Medizin in Frage und Antwort S. 94', 'Lehrbuch KP Medizin S. 211–212'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Cushing-Syndrom = klinisches Bild eines Hypercortisolismus; Morbus Cushing = zentrale Form durch ACTH-produzierendes Hypophysenadenom (meist Mikroadenom)',
-      'Am häufigsten exogen/iatrogen: Langzeit-Glucocorticoide oberhalb der „Cushing-Schwelle“ (ca. 7,5 mg Prednisolon-Äquivalent/d)',
+      'Am häufigsten exogen/iatrogen: Langzeit-Glucocorticoide oberhalb der „Cushing-Schwelle“ (ca. 7,5 mg Prednisolon-Äquivalent/d; Äquivalenzdosen → Paket Glucocorticoide)',
       'Endogen ACTH-abhängig (ca. 80 %): Morbus Cushing (häufigste endogene Ursache), ektopes ACTH (kleinzelliges Bronchialkarzinom, neuroendokrine Tumoren/Karzinoide)',
       'Endogen ACTH-unabhängig (ca. 20 %): NNR-Adenom, NNR-Karzinom, bilaterale Hyperplasie',
-      'Pseudo-Cushing (funktioneller Hypercortisolismus): Alkoholismus, Depression, schwere Adipositas, schlecht eingestellter Diabetes'
+      'Pseudo-Cushing (funktioneller Hypercortisolismus): Alkoholismus, Depression, Angststörung, schwere Adipositas, schlecht eingestellter Diabetes – meist ohne proximale Muskelschwäche, Mitternachts-Cortisol niedrig (Tagesrhythmus erhalten); wichtigste klinische Differenzialdiagnose ist die Adipositas mit Diabetes und Hypertonie'
     ] },
     { h: 'Klinik', points: [
       'Stammfettsucht, Vollmondgesicht, Stiernacken; proximale Muskelatrophie und -schwäche (Aufstehen aus der Hocke)',
@@ -69,6 +69,7 @@ STUDY_CONTENT.add({
     { q: 'Goldstandard zur Unterscheidung zentral vs. ektop?', a: 'Sinus-petrosus-inferior-Katheter mit CRH-Stimulation.' },
     { q: 'Therapie der Wahl beim Morbus Cushing?', a: 'Transsphenoidale Adenomentfernung.' },
     { q: 'Was ist das Nelson-Syndrom?', a: 'Progrediente Hypophysentumoren mit ACTH ↑ und Hyperpigmentierung nach bilateraler Adrenalektomie.' },
+    { q: 'Was spricht bei Hypercortisolismus-Verdacht für ein Pseudo-Cushing?', a: 'Fehlende proximale Muskelschwäche und niedriges Mitternachts-Cortisol (z. B. bei Depression, Alkohol).' },
     { q: 'Was müssen Patienten nach Cushing-OP erhalten?', a: 'Hydrocortison-Substitution bis zur Erholung der Achse, sonst Addison-Krise.' }
   ],
 

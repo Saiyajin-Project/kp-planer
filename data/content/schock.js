@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (DGU, AWMF 187-023, 2022)',
     'ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 310–314', 'Lernkarten S. 375–380', '444 S. 99–103'],
+  sources: ['Amboss-Zusammenfassung S. 310–314', 'Lernkarten S. 375–380', '444 S. 99–103', 'Innere Medizin in Frage und Antwort S. 57', 'Lehrbuch KP Medizin S. 291', 'Last Minute Pharmakologie S. 75', '50 EKG-Fälle S. 60'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Schock = akutes Kreislaufversagen mit Missverhältnis zwischen O₂-Angebot und O₂-Bedarf der Gewebe → Gewebehypoxie, anaerober Stoffwechsel, Laktat ↑',
@@ -34,6 +34,7 @@ STUDY_CONTENT.add({
     { h: 'Kardiogener & obstruktiver Schock', points: [
       'Oberkörper hoch, O₂ nach Sättigung, ggf. NIV/Intubation; vorsichtige Volumengabe nur bei Hypovolämie bzw. Rechtsherzinfarkt',
       'Medikamente: Noradrenalin als Vasopressor (MAP ≥ 65 mmHg), Dobutamin als Inotropikum bei niedrigem HZV; Merke: Noradrenalin = Vasopressor, Dobutamin/Adrenalin = Inotropika',
+      'Katecholamin-Nebenwirkungen: Tachykardie/Tachyarrhythmien (v. a. Adrenalin), steigender myokardialer O₂-Verbrauch, Nachlasterhöhung durch Vasokonstriktion (v. a. Noradrenalin), Wirkverlust durch Herunterregulation der β-Rezeptoren; bei unzureichendem Ansprechen ggf. Inodilatator (Levosimendan, PDE-3-Hemmer) – senkt zusätzlich den Gefäßwiderstand, daher oft mit Noradrenalin kombiniert',
       'Infarkt: sofortige Koronarangiographie mit PCI der verursachenden Läsion (Culprit lesion); keine routinemäßige intraaortale Ballonpumpe; mechanische Kreislaufunterstützung (z. B. ECLS, Mikroaxialpumpe) nur bei ausgewählten Patienten',
       'Obstruktiv: Spannungspneumothorax → Entlastungspunktion/Thoraxdrainage; Tamponade → Perikardpunktion; Lungenembolie mit Schock → systemische Thrombolyse (Alternative: interventionell/chirurgisch)'
     ] },
@@ -56,11 +57,16 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Pharmakologie-Kurzlehrbuch: Katecholamine steigern die Inotropie „über β2-Rezeptoren des Herzens“ – gemeint sind die kardialen β1-Rezeptoren; β2 vermittelt v. a. Bronchodilatation und Vasodilatation.', ref: 'S3-Leitlinie Infarktbedingter kardiogener Schock (AWMF 019-013, 2019)' },
     { text: 'Quelle empfiehlt beim neurogenen Schock Glukokortikoide zur Hirndrucksenkung – beim Schädel-Hirn-Trauma sind Glukokortikoide nicht indiziert (erhöhte Sterblichkeit).', ref: 'S3-Leitlinie Polytrauma (AWMF 187-023, 2022)' },
     { text: 'Kardiogener Schock bei Infarkt: PCI nur der verursachenden Läsion; IABP nicht routinemäßig; ECLS ohne generellen Überlebensvorteil.', ref: 'S3-Leitlinie Infarktbedingter kardiogener Schock (AWMF 019-013, 2019); ESC ACS 2023' },
     { text: 'Dopamin wird als Katecholamin im Schock nicht mehr empfohlen; Vasopressor der Wahl ist Noradrenalin.', ref: 'S3-Leitlinie Infarktbedingter kardiogener Schock (AWMF 019-013, 2019)' }
   ],
   notes: {
+    'Inodilatator': 'Medikament, das die Herzkraft steigert und gleichzeitig Gefäße erweitert. Hilft dem schwachen Herzen doppelt (mehr Kraft, weniger Widerstand), kann aber den Blutdruck senken.',
+    'Levosimendan': 'Calcium-Sensitizer: macht die Herzmuskelfasern empfindlicher für Calcium, ohne den O₂-Verbrauch stark zu erhöhen; wirkt auch unter Betablockern.',
+    'PDE-3-Hemmer': 'Phosphodiesterase-3-Hemmer (z. B. Milrinon): erhöhen cAMP in Herz und Gefäßmuskel → mehr Kontraktionskraft und Vasodilatation.',
+    'Herunterregulation der β-Rezeptoren': 'Bei Dauerstimulation baut die Zelle Rezeptoren ab; dieselbe Katecholamindosis wirkt dann schwächer (Toleranz).',
     'Gewebehypoxie': 'Sauerstoffmangel in den Geweben. Die Zellen können dann nur noch ineffektiv Energie gewinnen.',
     'anaerober Stoffwechsel': 'Energiegewinnung ohne Sauerstoff. Dabei entsteht Laktat; ein steigendes Laktat zeigt daher Gewebeminderversorgung an.',
     'hämorrhagisch': 'Durch Blutung verursacht.',
@@ -145,6 +151,7 @@ STUDY_CONTENT.add({
     { q: 'Inotropikum der Wahl bei niedrigem HZV?', a: 'Dobutamin.' },
     { q: 'Ab welchem Blutverlust (in %) tritt typischerweise Hypotonie auf?', a: 'Ab ca. 30 % (Klasse III).' },
     { q: 'ZVD im kardiogenen vs. hypovolämischen Schock?', a: 'Kardiogen erhöht, hypovolämisch erniedrigt.' },
+    { q: 'Nenne Nebenwirkungen der Katecholamintherapie.', a: 'Tachyarrhythmien, erhöhter myokardialer O₂-Verbrauch bis Ischämie, Nachlasterhöhung, Wirkverlust durch β-Rezeptor-Herunterregulation.' },
     { q: 'Wann keine Schocklagerung?', a: 'Kardiogener Schock, SHT, Wirbelsäulen- oder Beckenverletzung.' }
   ],
   pruefung: [

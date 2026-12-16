@@ -10,14 +10,16 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Focused Update 2023)',
     'KDIGO-Leitlinie Chronische Nierenerkrankung (KDIGO 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 530–531', '444 S. 135, 137, 140 (RAAS-Inhibitoren)'],
+  sources: ['Amboss-Zusammenfassung S. 530–531', '444 S. 135, 137, 140 (RAAS-Inhibitoren)', 'Last Minute Pharmakologie S. 50–51, 56, 74', 'Lehrbuch KP Medizin S. 150, 156, 320', 'Innere Medizin in Frage und Antwort S. 75', 'Medikamentenprofile S. 3–4', '50 EKG-Fälle S. 70'],
   summary: [
     { h: 'RAAS & Wirkmechanismus', points: [
       'Minderperfusion der Niere/Sympathikus → Renin (juxtaglomerulärer Apparat) → Angiotensinogen (Leber) → Angiotensin I → ACE (v. a. Lunge) → Angiotensin II → Vasokonstriktion + Aldosteron (Na⁺-/Wasserretention, K⁺-Ausscheidung)',
-      'ACE-Hemmer (Ramipril, Enalapril, Lisinopril, Captopril): weniger Angiotensin II, zugleich verminderter Abbau von Bradykinin (→ Husten, Angioödem)',
+      'ACE-Hemmer (Ramipril, Enalapril, Lisinopril, Captopril): weniger Angiotensin II, zugleich verminderter Abbau von Bradykinin (→ Husten, Angioödem); meist Prodrugs (Ausnahme Captopril, Lisinopril), Captopril als einziger kurz wirksam',
       'Sartane/AT₁-Blocker (Candesartan, Valsartan, Losartan, Telmisartan): blockieren den AT₁-Rezeptor, Bradykinin unbeeinflusst',
       'Effekt: Nachlast ↓, Aldosteron ↓, Remodeling ↓; Dilatation des Vas efferens → glomerulärer Druck ↓ → Proteinurie ↓ (Nephroprotektion)',
-      'ARNI Sacubitril/Valsartan (Neprilysin-Hemmer + Sartan): HFrEF; Aliskiren (direkter Renin-Hemmer): nur Reserve, nicht mit ACE-Hemmer/Sartan kombinieren'
+      'ARNI Sacubitril/Valsartan (Neprilysin-Hemmer + Sartan): HFrEF; Aliskiren (direkter Renin-Hemmer): nur Reserve, nicht mit ACE-Hemmer/Sartan kombinieren',
+      'Sacubitril hemmt den Abbau natriuretischer Peptide (Natriurese, Vasodilatation), aber auch von Angiotensin II → deshalb immer mit Sartan, nie mit ACE-Hemmer (Bradykinin-Kumulation → Angioödem); auch ARNI kann Reizhusten machen',
+      'Unter ACE-Hemmer/Sartan steigt die Reninaktivität kompensatorisch, unter Aliskiren sinkt sie'
     ] },
     { h: 'Indikationen', points: [
       'Arterielle Hypertonie (Erstlinie, meist in Kombination mit Calciumantagonist und/oder Diuretikum)',
@@ -43,7 +45,8 @@ STUDY_CONTENT.add({
       'Niedrig beginnen, Kreatinin und Kalium nach 1–2 Wochen und nach jeder Dosissteigerung kontrollieren',
       'Bei Kreatininanstieg > 30 % oder Kalium > 5,5 mmol/l: Dosis reduzieren/pausieren, Ursache suchen (Nierenarterienstenose, Volumenmangel)',
       '„Sick Day Rules“: bei Erbrechen, Durchfall, Fieber vorübergehend pausieren',
-      'Lithiumspiegel steigt unter ACE-Hemmern/Sartanen; Sartane vermindern Husten, aber nicht sicher das Angioödemrisiko'
+      'Lithiumspiegel steigt unter ACE-Hemmern/Sartanen; Sartane vermindern Husten, aber nicht sicher das Angioödemrisiko',
+      'NSAR (außer ASS niedrig dosiert) schwächen die Blutdrucksenkung ab und verschlechtern die Nierenfunktion – nicht dauerhaft kombinieren'
     ] }
   ],
   updates: [
@@ -59,6 +62,8 @@ STUDY_CONTENT.add({
     { q: 'Welcher Kreatininanstieg nach Beginn eines ACE-Hemmers ist tolerabel?', a: 'Bis etwa 30 % vom Ausgangswert.' },
     { q: 'Warum wirken RAAS-Hemmer nephroprotektiv?', a: 'Dilatation des Vas efferens senkt den glomerulären Druck und die Proteinurie.' },
     { q: 'Warum ACE-Hemmer + Spironolacton engmaschig kontrollieren?', a: 'Hyperkaliämiegefahr.' },
+    { q: 'Welche ACE-Hemmer sind keine Prodrugs?', a: 'Captopril und Lisinopril.' },
+    { q: 'Warum wird Sacubitril immer mit Valsartan kombiniert?', a: 'Neprilysin baut auch Angiotensin II ab – dessen Anstieg muss am AT₁-Rezeptor blockiert werden; mit ACE-Hemmer drohte ein Angioödem.' },
     { q: 'Warum helfen Antihistaminika beim ACE-Hemmer-Angioödem kaum?', a: 'Es ist bradykinin- und nicht histaminvermittelt.' },
     { q: 'Was ist der „Triple Whammy“?', a: 'RAAS-Hemmer + Diuretikum + NSAR → akutes Nierenversagen.' }
   ],

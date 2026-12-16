@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Epidemiologie, Diagnostik, Therapie, Prävention und Management unkomplizierter, bakterieller, ambulant erworbener Harnwegsinfektionen bei Erwachsenen (DGU/AWMF 043-044, Aktualisierung 2024)',
     'EAU Guidelines on Urological Infections (European Association of Urology 2025)'
   ],
-  sources: ['Lernkarten S. 175–177', '444 S. 678–684'],
+  sources: ['Lernkarten S. 175–177', '444 S. 678–684', 'Innere Medizin in Frage und Antwort S. 70–71', 'Lehrbuch KP Medizin S. 46, 200', 'Last Minute Pharmakologie S. 187'],
 
   summary: [
     { h: 'Definition & Einteilung', points: [
@@ -28,7 +28,8 @@ STUDY_CONTENT.add({
       'Junge Frau mit typischer Klinik und ohne Risikofaktoren: Diagnose klinisch, Urinuntersuchung nicht zwingend',
       'Urinstix: Leukozyten, Nitrit (negativ bei Enterokokken/Staphylokokken), Erythrozyten; Mikroskopie/Sediment: Leukozytenzylinder → Pyelonephritis',
       'Urinkultur mit Antibiogramm bei Pyelonephritis, kompliziertem HWI, Männern, Schwangeren, Rezidiv, Therapieversagen; signifikant bei Symptomen ab ca. 10³–10⁴ KBE/ml, im Punktionsurin jeder Keim',
-      'Pyelonephritis: Blutbild, CRP, Kreatinin, Sonographie der Nieren (Harnstau? Abszess?); bei Sepsisverdacht 2 Blutkulturpaare',
+      'Pyelonephritis: Blutbild, CRP, Kreatinin, Sonographie der Nieren (vergrößerte Niere mit echoarmem Parenchym; Harnstau? Abszess?); bei Sepsisverdacht 2 Blutkulturpaare; CT/MRT bei Verdacht auf Abszess oder fehlender Besserung',
+      'Uringewinnung bei Frauen: sauberer Mittelstrahlurin; bei unklarem oder kontaminiertem Befund Einmalkatheterurin',
       'Rezidive/komplizierter HWI: urologische Abklärung (Restharn, Steine, Reflux, Tumor; ggf. CT, Zystoskopie, Miktionszystourethrographie bei Kindern)',
       'Zystitis beim Mann: an Prostatitis denken (rektale Untersuchung schonend, keine Prostatamassage)'
     ] },
@@ -44,12 +45,14 @@ STUDY_CONTENT.add({
       'Schwer (systemische Symptome, Erbrechen): stationär i. v. – Ceftriaxon 1–2 g/d, Cefotaxim, Ciprofloxacin, Piperacillin/Tazobactam; bei ESBL-Risiko Carbapenem; nach Besserung oral nach Antibiogramm, insgesamt meist 7–10 Tage',
       'Supportiv: Flüssigkeit, Analgesie/Antipyrese (Paracetamol, Metamizol)',
       'Urosepsis: Blutkulturen, Antibiose innerhalb 1 h, Volumen, Fokus sanieren – Harnstau sofort entlasten (Ureterschiene/Nephrostomie), Katheter wechseln',
-      'Schwangere Pyelonephritis: stationär, Cephalosporin (z. B. Ceftriaxon) i. v.'
+      'Schwangere Pyelonephritis: stationär, Cephalosporin (z. B. Ceftriaxon) i. v.; in der Schwangerschaft erlaubt: Penicilline, Cephalosporine, Fosfomycin; meiden: Fluorchinolone, Tetrazykline, Aminoglykoside, Trimethoprim/Cotrimoxazol (v. a. 1. Trimenon bzw. vor der Geburt)',
+      'Cotrimoxazol (Sulfamethoxazol + Trimethoprim): doppelte Hemmung der Folsäuresynthese; Nebenwirkungen Exanthem bis Stevens-Johnson-Syndrom, Hyperkaliämie, Myelosuppression, Kreuzallergie mit anderen Sulfonamid-Abkömmlingen; Kernikterus beim Neugeborenen',
+      'Fluorchinolone: renal eliminiert (außer Moxifloxacin), Ciprofloxacin schwach gegen Pneumokokken; Nebenwirkungen Sehnenruptur, QT-Verlängerung, Senkung der Krampfschwelle, Psychosyndrom, Dysglykämie, Aortenaneurysma'
     ] },
     { h: 'Prävention & Komplikationen', points: [
       'Viel trinken, Miktion nach Geschlechtsverkehr, keine Spermizide; postmenopausal vaginales Östriol',
       'Bei Rezidiven zuerst nicht-antibiotisch: orale Immunprophylaxe (E.-coli-Lysat), D-Mannose, Methenamin, ggf. Cranberry; dann antibiotische Langzeit- oder postkoitale Prophylaxe',
-      'Komplikationen: Urosepsis, Nierenabszess, paranephritischer Abszess, emphysematöse Pyelonephritis (Diabetiker), chronische Pyelonephritis mit Schrumpfniere, Infektsteine (Proteus: Struvit), Prostatitis, Epididymitis',
+      'Komplikationen: Urosepsis, Nierenabszess, paranephritischer Abszess, emphysematöse Pyelonephritis (Diabetiker), chronische Pyelonephritis (Narben und Mikroabszesse, meist bei Reflux oder rezidivierenden Steinen; Reflux nach Ausheilung per Miktionszystourethrographie nachweisen) mit Schrumpfniere und CKD, Infektsteine (Proteus: Struvit), Prostatitis, Epididymitis',
       'Prüfungsfalle: Katheter-Bakteriurie ohne Symptome nicht behandeln; Fieber + Harnstau = urologischer Notfall'
     ] }
   ],
@@ -58,7 +61,9 @@ STUDY_CONTENT.add({
     { text: 'Lernkarten: „Bei Männern immer kompliziert“ – laut S3-Leitlinie können HWI bei sonst gesunden jüngeren Männern als unkompliziert behandelt werden; trotzdem Urinkultur und an Prostatitis denken.', ref: 'S3-Leitlinie HWI (AWMF 043-044)' },
     { text: 'Lernkarten: „Komplizierte Zystitis → Ciprofloxacin 10 Tage“ – Fluorchinolone sind wegen Nebenwirkungen (Sehnen, Aorta, ZNS; Rote-Hand-Brief) und Resistenzen keine Mittel der Wahl für die Zystitis.', ref: 'S3-Leitlinie HWI; BfArM 2019' },
     { text: 'Pyelonephritis-Therapiedauer verkürzt: Ciprofloxacin 7 Tage, Levofloxacin 5 Tage statt pauschal 10 Tage.', ref: 'S3-Leitlinie HWI; EAU 2025' },
-    { text: 'Notiz aus 444: „Signifikante Bakteriurie ab 10⁵ KBE/ml“ – bei symptomatischen Patientinnen gelten niedrigere Keimzahlen als signifikant.', ref: 'S3-Leitlinie HWI' }
+    { text: 'Notiz aus 444: „Signifikante Bakteriurie ab 10⁵ KBE/ml“ – bei symptomatischen Patientinnen gelten niedrigere Keimzahlen als signifikant.', ref: 'S3-Leitlinie HWI' },
+    { text: 'Innere in Frage und Antwort nennt für die Pyelonephritis Amoxicillin i. v., Ciprofloxacin 250 mg, 14 Tage Therapie und Bettruhe. Heute: Amoxicillin allein wegen hoher E.-coli-Resistenz nicht kalkuliert; Ciprofloxacin 500–750 mg 2×/d für 7 Tage oder Cephalosporin der 3. Generation; keine Bettruhe nötig.', ref: 'S3-Leitlinie HWI (AWMF 043-044, 2024)' },
+    { text: 'Lehrbuch KP schreibt als häufigste Erreger „Enterokokken (E. coli, Klebsiella, Proteus)“ – gemeint sind Enterobakterien (gramnegative Darmbakterien). Enterokokken sind grampositiv und seltenere Erreger.', ref: 'S3-Leitlinie HWI (AWMF 043-044, 2024)' }
   ],
 
   flashcards: [
@@ -72,7 +77,9 @@ STUDY_CONTENT.add({
     { q: 'Kontraindizierte Antibiotika in der Schwangerschaft?', a: 'Fluorchinolone, Cotrimoxazol (Tetrazykline).' },
     { q: 'Definition rezidivierender HWI?', a: '≥ 2 Infekte in 6 Monaten oder ≥ 3 in 12 Monaten.' },
     { q: 'Wichtigste Maßnahme bei Urosepsis mit Harnstau?', a: 'Sofortige Entlastung (Ureterschiene/Nephrostomie) plus Antibiose innerhalb 1 h.' },
-    { q: 'Welcher Erreger verursacht Struvitsteine?', a: 'Proteus mirabilis (Urease).' }
+    { q: 'Welcher Erreger verursacht Struvitsteine?', a: 'Proteus mirabilis (Urease).' },
+    { q: 'Wirkmechanismus von Cotrimoxazol?', a: 'Sulfamethoxazol + Trimethoprim hemmen die Folsäuresynthese an zwei Stellen (synergistisch).' },
+    { q: 'Wie wird ein vesikoureteraler Reflux nachgewiesen?', a: 'Miktionszystourethrographie nach Ausheilung des Infekts.' }
   ],
 
   pruefung: [

@@ -1,13 +1,14 @@
 STUDY_CONTENT.add({
   units: ['borreliose'],
   title: 'Lyme-Borreliose',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Neuroborreliose (DGN, AWMF 030-071, 2018)',
-    'Leitlinie Kutane Lyme-Borreliose (DDG, AWMF 013-044, S2k 2016, S3-Aktualisierung 2023)'
+    'Leitlinie Kutane Lyme-Borreliose (DDG, AWMF 013-044, S2k 2016, S3-Aktualisierung 2023)',
+    'STIKO-Empfehlungen FSME-Impfung, RKI-Ratgeber FSME (Epid. Bull. 4/2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 279–280'],
+  sources: ['Amboss-Zusammenfassung S. 279–280', 'Lehrbuch KP Medizin S. 57, 229–230'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Multisystemische Infektion durch Borrelia burgdorferi sensu lato (in Europa v. a. B. afzelii, B. garinii, B. burgdorferi sensu stricto) – gramnegative Spirochäten',
@@ -23,7 +24,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Diagnostik', points: [
       'Erythema migrans = klinische Diagnose → sofort behandeln, keine Serologie (in der Frühphase oft noch negativ)',
-      'Serologie zweistufig: ELISA (Suchtest), bei positivem/grenzwertigem Ergebnis Immunoblot (Bestätigung); nur bei passender Klinik anfordern – positive IgG-Befunde sind in der Bevölkerung häufig (Seronarbe) und beweisen keine aktive Infektion',
+      'Serologie zweistufig: ELISA (Suchtest), bei positivem/grenzwertigem Ergebnis Immunoblot (Bestätigung); nur bei passender Klinik anfordern – positive IgG-Befunde sind in der Bevölkerung häufig (Seronarbe) und beweisen keine aktive Infektion; falsch-positive Befunde (v. a. IgM) bei EBV-, VZV-Infektion und Syphilis',
       'Neuroborreliose: Liquor mit lymphozytärer Pleozytose, Schrankenstörung (Eiweiß ↑), intrathekale borrelienspezifische Antikörperbildung (Antikörper-Index ↑); CXCL13 im Liquor als früher Marker',
       'Lyme-Arthritis: Serologie (IgG praktisch immer positiv), Gelenkpunktat mit Entzündungszeichen (granulozytär), Borrelien-PCR aus Synovia',
       'Karditis: EKG (AV-Block), ggf. Monitoring; ACA: Serologie (hohe IgG-Titer) und Histologie',
@@ -43,6 +44,13 @@ STUDY_CONTENT.add({
       'Keine Impfung gegen Borreliose verfügbar (Impfung gegen FSME betrifft eine andere, virale Erkrankung)',
       'Meldepflicht: nicht bundesweit im IfSG, aber in Bayern und mehreren anderen Ländern per Landesverordnung (Erythema migrans, akute Neuroborreliose, Lyme-Arthritis)'
     ] },
+    { h: 'Andere zeckenübertragene Erkrankungen – FSME', points: [
+      'Zecken übertragen außerdem das FSME-Virus (Frühsommer-Meningoenzephalitis), selten Anaplasmen, Rickettsien und Babesien',
+      'FSME-Risikogebiete v. a. Bayern und Baden-Württemberg, dazu Teile von Hessen, Thüringen, Sachsen, Brandenburg (aktuelle Karte beim RKI); Übertragung sofort beim Stich, auch über Rohmilch',
+      'Verlauf meist stumm; sonst biphasisch: grippeähnliche Phase → fieberfreies Intervall → bei ca. 10 % Meningitis, Meningoenzephalitis oder Myelitis (schwerer im Alter)',
+      'Diagnose: FSME-IgM und -IgG im Serum (in der neurologischen Phase meist schon positiv), ggf. intrathekale Antikörper im Liquor; PCR nur in der ersten, virämischen Phase sinnvoll. Therapie nur symptomatisch',
+      'Prävention: Totimpfstoff für Personen mit Zeckenexposition in Risikogebieten – Grundimmunisierung 3 Dosen, 1. Auffrischung nach 3 Jahren, dann alle 5 Jahre (ab 50 bzw. 60 Jahren je nach Impfstoff alle 3 Jahre); Meldepflicht namentlich bei Labornachweis (§ 7 IfSG)'
+    ] },
     { h: 'Prognose & Prüfungsfalle', points: [
       'Frühzeitig behandelt meist vollständige Ausheilung; nach Neuroborreliose Residuen (z. B. Fazialisparese) möglich, bei später Neuroborreliose häufiger; ACA bildet sich langsam zurück',
       'Unspezifische Beschwerden (Müdigkeit, Gelenk-/Muskelschmerzen) nach adäquater Therapie: kein Grund für wiederholte Antibiotikazyklen („Post-Treatment-Lyme-Syndrom“)',
@@ -52,7 +60,8 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Quelle: Neuroborreliose mit Doxycyclin p. o., alternativ Ceftriaxon i. v. – bestätigt durch S3-Leitlinie: beide gleichwertig, Dauer 14 Tage (früh) bzw. 14–21 Tage (spät).', ref: 'S3-Leitlinie Neuroborreliose (DGN 2018)' },
-    { text: 'Quelle nennt für Erythema migrans 2 Wochen Doxycyclin: Leitlinie 10–14 Tage (kürzere Dauer ausreichend).', ref: 'Leitlinie Kutane Lyme-Borreliose (DDG)' }
+    { text: 'Quelle nennt für Erythema migrans 2 Wochen Doxycyclin: Leitlinie 10–14 Tage (kürzere Dauer ausreichend).', ref: 'Leitlinie Kutane Lyme-Borreliose (DDG)' },
+    { text: 'Lehrbuch KP: Spätstadien erfordern Ceftriaxon i. v.; FSME-Diagnose per PCR im Blut. Leitlinien: Lyme-Arthritis und Acrodermatitis werden primär oral (Doxycyclin/Amoxicillin) behandelt, auch die späte Neuroborreliose kann mit Doxycyclin p. o. behandelt werden; FSME wird in der neurologischen Phase serologisch (IgM + IgG) gesichert, die PCR ist dann meist negativ.', ref: 'S3-Leitlinie Neuroborreliose (DGN 2018); Leitlinie Kutane Lyme-Borreliose (DDG 2023); RKI-Ratgeber FSME'}
   ],
   flashcards: [
     { q: 'Vektor der Lyme-Borreliose in Europa?', a: 'Schildzecke Ixodes ricinus (Gemeiner Holzbock).' },
@@ -64,6 +73,8 @@ STUDY_CONTENT.add({
     { q: 'Therapie des Erythema migrans?', a: 'Doxycyclin 200 mg/d p. o. für 10–14 Tage (Alternative Amoxicillin).' },
     { q: 'Beweis einer Neuroborreliose im Liquor?', a: 'Lymphozytäre Pleozytose + erhöhter borrelienspezifischer Antikörper-Index (intrathekale Synthese).' },
     { q: 'Antibiotikaprophylaxe nach Zeckenstich?', a: 'Nein; Stichstelle 4–6 Wochen beobachten.' },
+    { q: 'Typischer Verlauf der FSME?', a: 'Biphasisch: grippeähnlich → fieberfreies Intervall → Meningo(enzephalitis); Therapie nur symptomatisch.' },
+    { q: 'FSME-Impfschema?', a: '3 Dosen Grundimmunisierung, Auffrischung nach 3 Jahren, dann alle 5 Jahre (im Alter alle 3).' },
     { q: 'Was bedeutet ein positiver Borrelien-IgG-Befund ohne Symptome?', a: 'Meist „Seronarbe“ nach früherem Kontakt – keine Therapieindikation.' }
   ],
   pruefung: [

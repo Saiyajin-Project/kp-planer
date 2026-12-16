@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'EULAR-Empfehlungen zum Management der rheumatoiden Arthritis mit DMARDs (EULAR, Update 2022)',
     'ACR/EULAR-Klassifikationskriterien der rheumatoiden Arthritis (2010)'
   ],
-  sources: ['Lernkarten S. 182–184', '444 S. 661'],
+  sources: ['Lernkarten S. 182–184', '444 S. 661', 'Lehrbuch KP Medizin S. 58, 232–234', 'Last Minute Pharmakologie S. 136–140', 'Innere Medizin in Frage und Antwort S. 126'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Häufigste chronisch-entzündliche Gelenkerkrankung: Autoimmunerkrankung mit Synovialitis (Pannus), die unbehandelt zu Knorpel- und Knochenerosionen und Gelenkdestruktion führt',
@@ -30,7 +30,7 @@ STUDY_CONTENT.add({
       'Anti-CCP-Antikörper (ACPA): hochspezifisch (> 95 %), früh positiv, prognostisch ungünstig; Rheumafaktor (IgM-Antikörper gegen Fc-Teil von IgG): ca. 70–80 % positiv, aber unspezifisch (auch bei Gesunden im Alter, Kollagenosen, Hepatitis C, Endokarditis)',
       'Ausschluss: ANA (Kollagenosen), Harnsäure, HLA-B27 (Spondyloarthritiden), Serologie bei reaktiver/viraler Arthritis (z. B. Parvovirus B19, Hepatitis B/C)',
       'Arthrosonographie (Erguss, Synovialitis, Power-Doppler-Signal) und MRT sind sensitiver als Röntgen; Röntgen Hände und Füße beidseits als Ausgangsbefund: gelenknahe Osteoporose (Frühzeichen), Gelenkspaltverschmälerung, Erosionen, später Subluxation/Ankylose – unauffälliges Röntgen schließt eine frühe RA nicht aus',
-      'Gelenkpunktion bei Erguss: entzündliches Punktat, steril, Ausschluss septische Arthritis/Kristallarthropathie',
+      'Gelenkpunktion bei Erguss: entzündliches Punktat, steril, Ausschluss septische Arthritis/Kristallarthropathie (bei Verdacht auf septische Arthritis Punktion und Blutkulturen vor Antibiose)',
       'Krankheitsaktivität: DAS28 (28 Gelenke, BSG/CRP, Patientenurteil): Remission < 2,6, niedrige Aktivität ≤ 3,2, hohe Aktivität > 5,1'
     ] },
     { h: 'ACR/EULAR-Klassifikation 2010', points: [
@@ -41,10 +41,12 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Frühzeitig beginnen („window of opportunity“), Ziel Remission bzw. niedrige Krankheitsaktivität (Treat-to-Target); Kontrolle alle 1–3 Monate; Besserung nach 3 Monaten, Ziel nach 6 Monaten erreicht – sonst Therapieanpassung',
       'Erste Wahl: Methotrexat (csDMARD) 15 mg 1 × wöchentlich p. o. oder s. c., Steigerung bis 20–25 mg/Woche; Folsäure 5–10 mg 24–48 h nach MTX; Wirkungseintritt nach 4–8 Wochen',
+      'DMARD-Gruppen: konventionell synthetisch (csDMARD: MTX, Leflunomid, Sulfasalazin, Hydroxychloroquin), zielgerichtet synthetisch (tsDMARD: JAK-Inhibitoren), biologisch (bDMARD: Antikörper/Rezeptorfusionsproteine)',
+      'MTX wirkt als Folsäureantagonist (hemmt die Dihydrofolatreduktase); Kontraindikationen u. a. GFR < 30 ml/min, schwere Leberschäden, Schwangerschaft; Ergüsse/Aszites vorher punktieren (MTX reichert sich dort an → Toxizität ↑); Überdosis: Calciumfolinat (Leucovorin) als Antidot',
       'MTX-NW: Mukositis, Transaminasenanstieg, Knochenmarkdepression, Pneumonitis; teratogen (sichere Verhütung, Absetzen vor geplanter Schwangerschaft); Kontrollen von Blutbild, Leber- und Nierenwerten; Dosis bei Niereninsuffizienz reduzieren',
-      'Bei MTX-Kontraindikation: Leflunomid (teratogen), Sulfasalazin (in Schwangerschaft möglich); Hydroxychloroquin v. a. in Kombination',
+      'Bei MTX-Kontraindikation: Leflunomid (teratogen; Blutdruck ↑, Leberschaden), Sulfasalazin (in Schwangerschaft möglich; Sulfonamid-Allergie beachten); Hydroxychloroquin v. a. in Kombination (Retinopathie → augenärztliche Kontrollen)',
       'Glukokortikoide als Überbrückung bis zum DMARD-Wirkungseintritt (z. B. Prednisolon niedrig bis mittelhoch, rasch ausschleichen innerhalb weniger Monate) bzw. intraartikulär (Triamcinolon); dazu Osteoporoseprophylaxe (Kalzium, Vitamin D), Magenschutz mit PPI bei Kombination mit NSAR oder weiteren Risikofaktoren',
-      'Ziel nach 3–6 Monaten verfehlt + ungünstige Prognosefaktoren (hohe Aktivität, ACPA/RF hoch, frühe Erosionen): zusätzlich bDMARD (TNF-α-Hemmer wie Adalimumab, Etanercept, Infliximab; IL-6-Rezeptor-Hemmer Tocilizumab, Sarilumab; Abatacept; Rituximab) oder JAK-Inhibitor (Baricitinib, Tofacitinib, Upadacitinib – Zurückhaltung bei ≥ 65 J., Rauchern, kardiovaskulärem oder Malignomrisiko); ohne Risikofaktoren: zunächst anderes csDMARD',
+      'Ziel nach 3–6 Monaten verfehlt + ungünstige Prognosefaktoren (hohe Aktivität, ACPA/RF hoch, frühe Erosionen): zusätzlich bDMARD (TNF-α-Hemmer wie Adalimumab, Etanercept, Infliximab; IL-6-Rezeptor-Hemmer Tocilizumab, Sarilumab; Abatacept; Rituximab) oder JAK-Inhibitor (Baricitinib, Tofacitinib, Upadacitinib – Herpes zoster, Thromboembolien; Zurückhaltung bei ≥ 65 J., Rauchern, kardiovaskulärem oder Malignomrisiko); ohne Risikofaktoren: zunächst anderes csDMARD',
       'Vor Biologika/JAK-Inhibitoren: latente Tuberkulose ausschließen (IGRA, Röntgen-Thorax), Hepatitis-B/C-Serologie, Impfstatus (Pneumokokken, Influenza, Zoster-Totimpfstoff; keine Lebendimpfstoffe unter Therapie)',
       'NSAR nur symptomatisch (keine Prognoseverbesserung); Physio-/Ergotherapie, Kälte im Schub; ggf. Radiosynoviorthese, Synovektomie, Gelenkersatz'
     ] },
@@ -72,7 +74,10 @@ STUDY_CONTENT.add({
     { q: 'Was muss vor Beginn eines TNF-α-Hemmers ausgeschlossen werden?', a: 'Latente Tuberkulose (IGRA, Röntgen-Thorax) sowie Hepatitis B/C.' },
     { q: 'Was ist das Felty-Syndrom?', a: 'Seropositive RA + Splenomegalie + Neutropenie.' },
     { q: 'Welches Basistherapeutikum ist in der Schwangerschaft möglich?', a: 'Sulfasalazin (auch Hydroxychloroquin); MTX und Leflunomid sind teratogen.' },
-    { q: 'Häufigste Todesursache bei RA?', a: 'Kardiovaskuläre Erkrankungen.' }
+    { q: 'Häufigste Todesursache bei RA?', a: 'Kardiovaskuläre Erkrankungen.' },
+    { q: 'Wirkmechanismus von Methotrexat?', a: 'Folsäureantagonist: Hemmung der Dihydrofolatreduktase.' },
+    { q: 'Welche Kontrolle braucht Hydroxychloroquin?', a: 'Regelmäßige augenärztliche Kontrollen (Retinopathie).' },
+    { q: 'Typische Infektion unter JAK-Inhibitoren?', a: 'Herpes zoster (deshalb vorher Zoster-Totimpfstoff).' }
   ],
   pruefung: [
     { q: 'Eine 42-jährige Frau berichtet über seit acht Wochen bestehende Schmerzen und Schwellungen beider Hände mit Morgensteifigkeit von über einer Stunde. Was ist Ihre Verdachtsdiagnose und wie gehen Sie vor?', a: 'Ich denke an eine frühe rheumatoide Arthritis, da eine symmetrische Polyarthritis der kleinen Gelenke mit langer Morgensteifigkeit über mehr als sechs Wochen besteht. Ich untersuche alle Gelenke im Seitenvergleich, achte auf Schwellung der MCP- und PIP-Gelenke, Gaenslen-Zeichen, Rheumaknoten und Aussparung der Fingerendgelenke. Im Labor bestimme ich CRP, BSG, Blutbild, Rheumafaktor und Anti-CCP-Antikörper, zum Ausschluss auch ANA und Harnsäure. Bildgebend veranlasse ich eine Arthrosonographie und Röntgenaufnahmen beider Hände und Füße als Ausgangsbefund. Bei Verdacht überweise ich frühzeitig zum Rheumatologen, weil ein früher Therapiebeginn die Prognose entscheidend verbessert.' },

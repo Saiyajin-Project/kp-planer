@@ -10,17 +10,18 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
     'ESC-Leitlinie Supraventrikuläre Tachykardien (ESC 2019)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 528', '444 S. 140 (Calciumantagonisten)'],
+  sources: ['Amboss-Zusammenfassung S. 528', '444 S. 140 (Calciumantagonisten)', 'Last Minute Pharmakologie S. 78, 82', 'Medikamentenprofile S. 11, 15', 'Medikamente kurz S. 7'],
   summary: [
     { h: 'Wirkmechanismus & Typen', points: [
       'Blockade spannungsabhängiger L-Typ-Calciumkanäle → weniger Ca²⁺-Einstrom in glatte Gefäßmuskulatur bzw. Herzmuskel/Erregungsleitung',
       'Dihydropyridine (Nifedipin-Typ: Amlodipin, Lercanidipin, Nitrendipin, Nifedipin, Nimodipin): fast nur Gefäße → arterielle Vasodilatation, Nachlast ↓',
       'Verapamil-Typ (Phenylalkylamin): v. a. Herz → negativ chrono-, dromo-, inotrop (Klasse-IV-Antiarrhythmikum)',
-      'Diltiazem-Typ (Benzothiazepin): Mittelstellung – Herz und Gefäße'
+      'Diltiazem-Typ (Benzothiazepin): Mittelstellung – Herz und Gefäße',
+      'Amlodipin: sehr lange HWZ (ca. 35–50 h), langsamer Wirkeintritt → kaum Reflextachykardie, einmal täglich; kurzwirksames Nifedipin dagegen starke Gegenregulation'
     ] },
     { h: 'Indikationen', points: [
       'Arterielle Hypertonie (Dihydropyridine, v. a. Amlodipin, auch bei älteren und schwarzen Patienten sehr wirksam)',
-      'Stabile Angina pectoris; vasospastische (Prinzmetal-)Angina – hier Mittel der Wahl',
+      'Stabile Angina pectoris (mit Betablocker nur Dihydropyridine kombinieren); vasospastische (Prinzmetal-)Angina – hier Mittel der Wahl, Prophylaxe mit lang wirksamen Präparaten',
       'Verapamil/Diltiazem: Frequenzkontrolle bei Vorhofflimmern mit erhaltener EF, Akuttherapie AV-Knoten-Reentry nach Adenosin, Clusterkopfschmerz-Prophylaxe (Verapamil), HOCM (Verapamil)',
       'Nimodipin: Prophylaxe von Vasospasmen nach aneurysmatischer Subarachnoidalblutung (60 mg alle 4 h p.o. für 21 Tage)',
       'Nifedipin: Raynaud-Syndrom; Nifedipin retard in der Schwangerschaft (Hypertonie, Tokolyse off-label)'
@@ -55,6 +56,7 @@ STUDY_CONTENT.add({
     { q: 'Mittel der Wahl bei vasospastischer Angina?', a: 'Calciumantagonisten (plus Nitrate); keine Betablocker.' },
     { q: 'Welcher Calciumantagonist bei HOCM?', a: 'Verapamil (Dihydropyridine sind kontraindiziert).' },
     { q: 'Therapie einer Calciumantagonisten-Intoxikation?', a: 'Calcium i.v., Katecholamine, hoch dosiert Insulin + Glukose, ggf. Schrittmacher/ECMO.' },
+    { q: 'Warum macht Amlodipin kaum Reflextachykardie?', a: 'Lange Halbwertszeit (ca. 35–50 h) und langsamer Wirkeintritt – keine abrupte Blutdrucksenkung.' },
     { q: 'Welche Interaktion hat Verapamil mit Digoxin?', a: 'P-Glykoprotein-Hemmung → Digoxinspiegel ↑.' }
   ],
   pruefung: [

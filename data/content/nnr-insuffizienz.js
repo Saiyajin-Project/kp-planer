@@ -1,19 +1,19 @@
 STUDY_CONTENT.add({
   units: ['nnr-insuffizienz'],
   title: 'Nebennierenrindeninsuffizienz (Morbus Addison)',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
 
   guidelines: [
     'Clinical Practice Guideline Diagnosis and Treatment of Primary Adrenal Insufficiency (Endocrine Society, mitgetragen von der European Society of Endocrinology 2016)',
     'Clinical Practice Guideline Glucocorticoid-induced Adrenal Insufficiency (ESE/Endocrine Society 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 172–173', 'Lernkarten S. 85–88', '444 S. 449–451'],
+  sources: ['Amboss-Zusammenfassung S. 172–173', 'Lernkarten S. 85–88', '444 S. 449–451', 'Innere Medizin in Frage und Antwort S. 93', 'Lehrbuch KP Medizin S. 50, 213', 'Last Minute Pharmakologie S. 35'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Primäre NNR-Insuffizienz (Morbus Addison): Zerstörung der Nebennierenrinde → Mangel an Cortisol, Aldosteron und Androgenen; ACTH ↑',
-      'Ursachen primär: Autoimmunadrenalitis (ca. 80–90 %, oft im Rahmen eines autoimmunen polyglandulären Syndroms Typ 2 mit Hashimoto-Thyreoiditis, Diabetes Typ 1), Tuberkulose, Metastasen (Bronchialkarzinom), Blutung (Antikoagulation, Waterhouse-Friderichsen-Syndrom bei Meningokokkensepsis), Adrenalektomie',
+      'Ursachen primär: Autoimmunadrenalitis (ca. 80–90 %, oft im Rahmen eines autoimmunen polyglandulären Syndroms Typ 2 mit Hashimoto-Thyreoiditis, Diabetes Typ 1), Tuberkulose, Metastasen (Bronchialkarzinom), Blutung (Antikoagulation, Waterhouse-Friderichsen-Syndrom bei Meningokokkensepsis), Adrenalektomie; seltener Pilzinfektionen, Amyloidose, Medikamente (Azol-Antimykotika, Etomidat, Mitotan)',
       'Sekundär/tertiär: ACTH- bzw. CRH-Mangel (Hypophysen-/Hypothalamustumor, OP, Bestrahlung) → nur Cortisol fehlt, Aldosteron bleibt über das RAAS erhalten',
       'Häufigste Form insgesamt: iatrogen nach Langzeit-Glucocorticoidtherapie (Suppression der Achse, NNR-Atrophie) bei abruptem Absetzen',
       'Zonen: Zona glomerulosa → Aldosteron, Zona fasciculata → Cortisol, Zona reticularis → Androgene („Salz – Zucker – Sex“)'
@@ -33,16 +33,17 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Dauertherapie', points: [
       'Hydrocortison 15–25 mg/d in 2–3 Einzeldosen, Hauptdosis morgens (z. B. 10–5–2,5 mg)',
-      'Nur bei primärer Form: Fludrocortison 0,05–0,2 mg/d, Steuerung über Blutdruck, Kalium und Renin',
+      'Nur bei primärer Form: Fludrocortison 0,05–0,2 mg/d, Steuerung über Blutdruck, Kalium und Renin; Kochsalz nicht einschränken (Salzhunger ernst nehmen)',
       'DHEA bei Frauen mit Libidoverlust/Antriebsmangel als Therapieversuch',
       'Stressdosis („sick day rules“): Fieber ≥ 38 °C → Dosis verdoppeln, ≥ 39 °C → verdreifachen; Erbrechen/OP → parenteral',
       'Pflicht: Schulung, Notfallausweis, Notfallset (Hydrocortison 100 mg zur Selbstinjektion i. m./s. c.; alternativ Prednisolon-Zäpfchen 100 mg)'
     ] },
     { h: 'Addison-Krise', points: [
-      'Auslöser: Infekt, OP, Trauma, Erbrechen/Durchfall, abruptes Absetzen von Glucocorticoiden, Erstmanifestation unter Stress',
-      'Klinik: Hypotonie bis Schock, Exsikkose, Erbrechen, Pseudoperitonitis, Fieber, Hypoglykämie, Bewusstseinsstörung',
+      'Auslöser: Infekt, OP, Trauma, Erbrechen/Durchfall, abruptes Absetzen von Glucocorticoiden; oft Erstmanifestation einer bis dahin unerkannten latenten Insuffizienz Stunden nach der Belastung, nach Steroidentzug mit Übelkeit und Adynamie über einige Tage vorher',
+      'Klinik: Hypotonie bis Schock, Exsikkose, Erbrechen, Pseudoperitonitis (imitiert ein akutes Abdomen), Fieber, Hypoglykämie, metabolische Azidose, Bewusstseinsstörung bis Koma',
       'Sofort ohne Abwarten der Laborwerte (Blut vorher abnehmen): Hydrocortison 100 mg i. v. als Bolus, dann 200 mg/24 h (kontinuierlich oder 50 mg alle 6 h)',
-      'NaCl 0,9 % 1000 ml in der ersten Stunde, dann nach Bedarf; Glucose bei Hypoglykämie; Intensivüberwachung; Auslöser behandeln',
+      'NaCl 0,9 % 1000 ml in der ersten Stunde, dann nach Bedarf; Glucose bei Hypoglykämie (z. B. NaCl mit Glucose 5 %); Intensivüberwachung; Auslöser behandeln',
+      'Hydrocortison wirkt erst nach einigen Stunden voll – bis dahin tragen Volumen und ggf. Vasopressoren den Kreislauf',
       'Natrium nicht zu schnell anheben (max. 8–10 mmol/l pro 24 h, Gefahr der osmotischen Myelinolyse)'
     ] },
     { h: 'Prüfungsfalle', points: [

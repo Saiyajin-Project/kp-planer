@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ETA-Leitlinie Management der Basedow-Hyperthyreose (European Thyroid Association 2018)',
     'S3-Leitlinie Mammakarzinom (AWMF 032-045OL, Version 4.4, 2021) – Hypofraktionierung'
   ],
-  sources: ['Amboss-Zusammenfassung S. 586–588', '444 S. 794–795 (Prüfungsfragen Szintigraphie, Strahlenschutz)'],
+  sources: ['Amboss-Zusammenfassung S. 586–588', '444 S. 794–795 (Prüfungsfragen Szintigraphie, Strahlenschutz)', 'Innere Medizin in Frage und Antwort S. 52–53 und 88', 'Lehrbuch KP Medizin S. 177 und 227 (PET/CT im Staging)'],
   summary: [
     { h: 'Szintigraphie – Prinzip', points: [
       'Radioaktiv markierte Substanz (Radiopharmakon/Tracer) wird meist i.v. gegeben, reichert sich funktionsabhängig an; die Gammakamera misst die Gammastrahlung → Funktionsbild (nicht in erster Linie Anatomie)',
@@ -18,11 +18,12 @@ STUDY_CONTENT.add({
       'PET: Positronenstrahler (meist Fluor-18, Halbwertszeit ca. 110 min; Gallium-68) – Positron zerstrahlt mit einem Elektron zu zwei gegenläufigen 511-keV-Photonen; SPECT ist keine Variante der PET'
     ] },
     { h: 'Wichtige Untersuchungen', points: [
-      'Schilddrüse (⁹⁹ᵐTc-Pertechnetat): heißer Knoten = autonom, fast nie maligne; kalter Knoten = funktionslos → Sonographie, ggf. Feinnadelpunktion (Karzinomrisiko gering, aber relevant); Uptake (TcTU) zur Planung der Radioiodtherapie',
+      'Schilddrüse (⁹⁹ᵐTc-Pertechnetat): heißer Knoten = autonom, fast nie maligne; kalter Knoten = funktionslos → Sonographie, ggf. Feinnadelpunktion (Karzinomrisiko gering, aber relevant); Uptake (TcTU) zur Planung der Radioiodtherapie; Sonographie zeigt die Form, Szintigraphie die Funktion – beide ergänzen sich',
+      'Nach jodhaltigem Kontrastmittel ist die Schilddrüse für ca. 4–6 Wochen mit Iod gesättigt und nimmt kaum Tracer auf → Szintigraphie (und Radioiodtherapie) erst danach sinnvoll; deshalb Szintigraphie vor einem geplanten Kontrastmittel-CT',
       'Skelett (⁹⁹ᵐTc-Phosphonate): Knochenmetastasen (Prostata, Mamma, Lunge, Niere), Osteomyelitis, okkulte Frakturen, Lockerung von Prothesen',
       'Lungenventilations-/Perfusionsszintigraphie: Lungenembolie bei Kontraindikation gegen CT-Kontrastmittel und in der Schwangerschaft; Mismatch (Perfusionsdefekt bei erhaltener Ventilation) spricht für Embolie; auch bei chronisch-thromboembolischer pulmonaler Hypertonie',
       'Myokardperfusions-SPECT (Belastung/Ruhe): Ischämienachweis bei KHK-Verdacht; Nierenfunktionsszintigraphie (MAG3): seitengetrennte Funktion, Abflussstörung',
-      'FDG-PET/CT: erhöhter Glukosestoffwechsel – Staging (Lymphome, Bronchialkarzinom), Rezidivsuche, Fieber unklarer Ursache, Vitalitätsdiagnostik des Herzmuskels, Demenzdiagnostik; falsch positiv bei Entzündung; PSMA-PET beim Prostatakarzinom'
+      'FDG-PET/CT: erhöhter Glukosestoffwechsel – Staging (Lymphome, Bronchialkarzinom), Rezidivsuche, Fieber unklarer Ursache, Vitalitätsdiagnostik des Herzmuskels, Demenzdiagnostik; falsch positiv bei Entzündung; PSMA-PET beim Prostatakarzinom; beim Hodgkin-Lymphom ersetzt ein unauffälliges PET/CT die Knochenmarkbiopsie und steuert die Therapie, beim Ösophaguskarzinom gehört es zum Staging'
     ] },
     { h: 'Radioiodtherapie (RIT)', points: [
       'Iod-131 (oral als Natriumiodid) wird von Thyreozyten aufgenommen; Betastrahlung (Reichweite im Gewebe nur ca. 1–2 mm) zerstört gezielt Schilddrüsengewebe; Gammaanteil erlaubt Bildgebung; physikalische Halbwertszeit ca. 8 Tage',
@@ -62,6 +63,7 @@ STUDY_CONTENT.add({
     { q: 'Was ist bei einem kalten Knoten der nächste Schritt?', a: 'Sonographie (Risikostratifizierung) und ggf. Feinnadelpunktion.' },
     { q: 'Welcher Tracer wird bei der PET meist verwendet?', a: '¹⁸F-Fluordesoxyglukose (FDG).' },
     { q: 'Halbwertszeit von Iod-131?', a: 'Ca. 8 Tage.' },
+    { q: 'Wie lange nach jodhaltigem Kontrastmittel ist eine Schilddrüsenszintigraphie nicht aussagekräftig?', a: 'Ca. 4–6 Wochen (Schilddrüse mit Iod gesättigt, kaum Traceraufnahme).' },
     { q: 'Wichtigste Kontraindikation der Radioiodtherapie?', a: 'Schwangerschaft und Stillzeit.' },
     { q: 'Welche Schilddrüsenkarzinome sprechen nicht auf Radioiod an?', a: 'Medulläres und anaplastisches Karzinom.' },
     { q: 'Häufigste Folge der RIT beim Morbus Basedow?', a: 'Hypothyreose (lebenslang L-Thyroxin).' },

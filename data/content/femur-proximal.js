@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'DVO-Leitlinie Osteoporose (AWMF 183-001, 2023)',
     'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 464–470', 'Lernkarten S. 222–223', '444 S. 643–648'],
+  sources: ['Amboss-Zusammenfassung S. 464–470', 'Lernkarten S. 222–223', '444 S. 643–648', 'Lehrbuch KP Medizin S. 80–81, 277–278', 'Frakturen S. 5', 'Radiologie und Strahlenschutz S. 33–34'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Femurkopf-, Schenkelhals- (ca. 50 %), pertrochantäre (ca. 45 %) und subtrochantäre Frakturen',
@@ -19,10 +19,11 @@ STUDY_CONTENT.add({
       'Blutversorgung des Femurkopfes v. a. über A. circumflexa femoris medialis (retinakuläre Gefäße) → bei dislozierter (intrakapsulärer) Schenkelhalsfraktur Gefahr der Femurkopfnekrose'
     ] },
     { h: 'Klassifikation', points: [
+      'Schenkelhals nach Lage: medial/subkapital (intrakapsulär, > 80 %), intermediär (ca. 10 %), lateral (meist extrakapsulär, wenige Prozent, bessere Heilung); nach Mechanismus Adduktionsfraktur (häufig, Varus, instabil) vs. Abduktionsfraktur (Valgus, eingestaucht, meist stabil)',
       'AO 31-A trochantär (A1 einfach pertrochantär, A2 mehrfragmentär, A3 intertrochantär/reverse), 31-B Schenkelhals, 31-C Kopf',
       'Garden (Schenkelhals): I inkomplett/valgisch eingestaucht, II komplett nicht disloziert, III komplett teilweise disloziert, IV komplett vollständig disloziert; I–II stabil/kopferhaltend, III–IV hohes Nekroserisiko',
       'Pauwels (Winkel der Frakturlinie zur Horizontalen): I < 30° (Abduktionsfraktur, günstig), II 30–50°, III > 50° (Abscherfraktur, ungünstig)',
-      'Pipkin I–IV: Femurkopffrakturen bei Hüftluxation (III mit Schenkelhals-, IV mit Azetabulumfraktur)'
+      'Pipkin I–IV: Femurkopffrakturen bei Hüftluxation (I kaudal des Lig. capitis femoris, II kranial davon mit Fragment am Band, III mit Schenkelhals-, IV mit Azetabulumfraktur); meist Reposition und Schraubenosteosynthese'
     ] },
     { h: 'Klinik & Diagnostik', points: [
       'Verkürztes, außenrotiertes Bein (dislozierte Schenkelhals- und pertrochantäre Fraktur); bei eingestauchter Abduktionsfraktur oft keine Fehlstellung, Patient evtl. noch gehfähig!',
@@ -32,9 +33,9 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie', points: [
       'Operation so früh wie möglich, spätestens innerhalb von 24 h (G-BA); Antikoagulation darf die OP nicht unnötig verzögern',
-      'Schenkelhalsfraktur jung/biologisch fit, nicht oder disloziert: kopferhaltende Osteosynthese (Schrauben, DHS mit Antirotationsschraube, ggf. spezielle Schenkelhalssysteme) – bei Dislokation dringlich (Nekrosegefahr)',
+      'Schenkelhalsfraktur jung/biologisch fit, nicht oder disloziert: kopferhaltende Osteosynthese (Schrauben, DHS mit Antirotationsschraube, ggf. spezielle Schenkelhalssysteme) – bei Dislokation dringlich, möglichst innerhalb von 6 h (Nekrosegefahr)',
       'Schenkelhalsfraktur älter, disloziert (Garden III–IV): Endoprothese – Duokopf-/Hemiprothese bei geringem Anspruch/eingeschränkter Lebenserwartung, Hüft-TEP bei hohem Anspruch oder Koxarthrose; beim Älteren meist zementiert',
-      'Pertrochantäre Fraktur: intramedullärer Nagel (PFN, Gammanagel), stabile A1-Frakturen auch DHS; subtrochantäre Fraktur: langer Marknagel',
+      'Pertrochantäre Fraktur: intramedullärer Nagel (PFN, Gammanagel), stabile A1-Frakturen auch DHS; subtrochantäre Fraktur: langer Marknagel (selten dynamische Kondylenschraube, DCS)',
       'Konservativ nur in Ausnahmen (nicht operationsfähige Patienten, ggf. stabile eingestauchte Garden-I-Fraktur mit Kontrollen – hohes Risiko sekundärer Dislokation)',
       'Postoperativ sofortige Vollbelastung anstreben (Prothese, Nagel, DHS), Frühmobilisation innerhalb 24 h, Thromboseprophylaxe ca. 28–35 Tage, Delir- und Dekubitusprophylaxe'
     ] },
@@ -64,7 +65,9 @@ STUDY_CONTENT.add({
     { q: 'Zeitrahmen für die OP einer hüftgelenknahen Femurfraktur?', a: 'So früh wie möglich, innerhalb von 24 h.' },
     { q: 'Dauer der Thromboseprophylaxe nach Hüftfraktur-OP?', a: 'Ca. 28–35 Tage.' },
     { q: 'Welche Röntgenaufnahmen bei Verdacht auf Schenkelhalsfraktur?', a: 'Beckenübersicht und Hüfte axial bzw. Lauenstein.' },
-    { q: 'Pipkin IV?', a: 'Femurkopffraktur bei Luxation mit Azetabulumfraktur.' }
+    { q: 'Pipkin IV?', a: 'Femurkopffraktur bei Luxation mit Azetabulumfraktur.' },
+    { q: 'Häufigste Form der Schenkelhalsfraktur?', a: 'Mediale (intrakapsuläre) Adduktionsfraktur.' },
+    { q: 'Hemi- vs. Totalendoprothese: Vor- und Nachteile?', a: 'Hemi: kürzer, weniger Blutverlust, seltener Luxation; TEP: nach einigen Jahren bessere Funktion, keine Pfannenerosion, aber höheres Luxationsrisiko.' }
   ],
   pruefung: [
     { q: 'Eine 84-jährige Patientin ist zu Hause gestürzt, das rechte Bein ist verkürzt und außenrotiert. Wie gehen Sie vor?', a: 'Ich vermute eine proximale Femurfraktur, am ehesten eine Schenkelhals- oder pertrochantäre Fraktur. Nach Analgesie, zum Beispiel mit einer Fascia-iliaca-Blockade, prüfe ich pDMS und röntge Becken und Hüfte axial. Ich nehme Labor mit Blutbild, Gerinnung, Nierenwerten und Kreuzblut ab, schreibe ein EKG, erhebe die Medikamente, besonders Antikoagulanzien, und kläre die Sturzursache. Die Operation sollte innerhalb von 24 Stunden erfolgen: bei dislozierter Schenkelhalsfraktur eine Endoprothese, bei pertrochantärer Fraktur ein Marknagel. Danach mobilisiere ich sofort unter Vollbelastung, führe Thromboseprophylaxe durch und leite Osteoporosediagnostik und -therapie ein.' },

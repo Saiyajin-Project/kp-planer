@@ -8,12 +8,12 @@ STUDY_CONTENT.add({
     'Tokyo Guidelines zur akuten Cholezystitis und Cholangitis (TG18, 2018)',
     'ESGE-Leitlinie Endoskopisches Management von Gallengangssteinen (2019)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 406–411', 'Lernkarten S. 320–323', '444 S. 257–267 (Befundkonstellationen, Wahrscheinlichkeit der Choledocholithiasis, Cholezystektomie, Laparoskopie)'],
+  sources: ['Amboss-Zusammenfassung S. 406–411', 'Lernkarten S. 320–323', '444 S. 257–267 (Befundkonstellationen, Wahrscheinlichkeit der Choledocholithiasis, Cholezystektomie, Laparoskopie)', 'Innere Medizin in Frage und Antwort S. 38', 'Lehrbuch KP Medizin S. 37, 181'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Cholezystolithiasis = Steine in der Gallenblase, Choledocholithiasis = Steine im Ductus choledochus, Cholezystitis = Gallenblasenentzündung, Cholangitis = Gallenwegsentzündung',
       'Etwa ein Fünftel der Erwachsenen hat Gallensteine (Frauen : Männer ≈ 2 : 1), davon wird nur etwa ein Fünftel symptomatisch',
-      'Steinarten: Cholesterin-/gemischte Steine (ca. 80 %), Pigment-/Bilirubinsteine (Hämolyse, Zirrhose), Kalziumkarbonatsteine; Risiko: 6-F-Regel (female, fat, fertile, forty, fair, family), rasche Gewichtsabnahme, Gallensäureverlust (Morbus Crohn, Ileumresektion), Östrogene, parenterale Ernährung',
+      'Steinarten: Cholesterin-/gemischte Steine (ca. 80 %), Pigmentsteine – schwarze (Bilirubin; Hämolyse, Zirrhose) und braune (bakteriell, oft in den Gallengängen) –, Kalziumkarbonatsteine; Risiko: 6-F-Regel (female, fat, fertile, forty, fair, family), rasche Gewichtsabnahme, Gallensäureverlust (Morbus Crohn, Ileumresektion), Östrogene, parenterale Ernährung',
       'Cholezystitis meist durch Steinverschluss des Ductus cysticus mit Sekundärinfektion (E. coli, Klebsiellen, Enterokokken, Anaerobier); akalkulöse Cholezystitis bei Intensivpatienten; Cholangitis = aufsteigende Infektion bei Abflussstörung (Stein, Stenose, Tumor, Stent, nach ERCP)'
     ] },
     { h: 'Klinik', points: [
@@ -24,7 +24,7 @@ STUDY_CONTENT.add({
       'Courvoisier-Zeichen: prall tastbare, schmerzlose Gallenblase mit Ikterus → maligner Verschluss (Pankreaskopf-, distales Gallengangskarzinom)'
     ] },
     { h: 'Diagnostik', points: [
-      'Abdomensonographie = Methode der Wahl: Steine mit dorsalem Schallschatten (Sensitivität für Gallenblasensteine nahezu 100 %, für Gangsteine nur etwa 50 %); Cholezystitis: Wandverdickung > 3 mm, Dreischichtung, perivesikale Flüssigkeit, sonographisches Murphy-Zeichen; Choledocholithiasis: erweiterter DHC (> 6–7 mm), erweiterte intrahepatische Gallenwege',
+      'Abdomensonographie = Methode der Wahl: Steine mit dorsalem Schallschatten (Sensitivität für Gallenblasensteine nahezu 100 %, für Gangsteine nur etwa 50 %); Cholezystitis: Wandverdickung > 3 mm, Dreischichtung, perivesikale Flüssigkeit, sonographisches Murphy-Zeichen; Choledocholithiasis: erweiterter DHC (> 6–7 mm), erweiterte intrahepatische Gallenwege; Untersuchung in Rücken- und Seitenlage – Steine folgen der Schwerkraft, wandständige Polypen nicht',
       'Labor: Blutbild, CRP, Bilirubin, AP, γ-GT, Transaminasen, Lipase, Gerinnung, Kreatinin; Cholestaseparameter ↑ sprechen für Gangbeteiligung',
       'Wahrscheinlichkeit einer Choledocholithiasis einschätzen: hoch (Gangstein sichtbar, Cholangitis, Ikterus/erweiterter DHC mit Cholestase) → direkt ERCP; mittel → Endosonographie oder MRCP; niedrig → keine weitere Gangdiagnostik',
       'ERCP ist heute therapeutisch, nicht primär diagnostisch; CT bei Komplikationen (Perforation, Abszess, Gallensteinileus), Blutkulturen bei Cholangitis',
@@ -34,8 +34,8 @@ STUDY_CONTENT.add({
       'Asymptomatische Cholezystolithiasis: in der Regel keine Operation; Ausnahmen: Porzellangallenblase, Gallenblasenpolyp ≥ 1 cm, Steine > 3 cm (Karzinomrisiko)',
       'Symptomatische Cholezystolithiasis: frühelektive laparoskopische Cholezystektomie (Rezidiv- und Komplikationsrisiko); Kolik: Analgesie mit Metamizol, ggf. Butylscopolamin, Opioid; medikamentöse Litholyse (Ursodeoxycholsäure) nur in Ausnahmen',
       'Akute Cholezystitis: frühe laparoskopische Cholezystektomie innerhalb von 24 h nach Aufnahme (spätestens 72 h); bei hohem OP-Risiko Antibiose und perkutane Gallenblasendrainage, Operation im Intervall (nach etwa 6 Wochen)',
-      'Antibiose bei Cholezystitis/Cholangitis z. B. Ceftriaxon 2 g/Tag i.v. + Metronidazol 500 mg 2–3×/Tag i.v.; bei Sepsis Piperacillin/Tazobactam oder Carbapenem; nach Fokussanierung kurz halten',
-      'Cholangitis: Antibiose plus biliäre Drainage per ERCP (Papillotomie, Steinextraktion, ggf. Stent) – bei schwerer Cholangitis/Sepsis notfallmäßig nach Stabilisierung, sonst innerhalb von etwa 24–72 h',
+      'Antibiose bei Cholezystitis/Cholangitis z. B. Ceftriaxon 2 g/Tag i.v. + Metronidazol 500 mg 2–3×/Tag i.v.; bei Sepsis oder nosokomialer Infektion Piperacillin/Tazobactam oder Carbapenem; bei unkomplizierter Cholezystitis nach der Cholezystektomie nicht fortsetzen, sonst nach Fokussanierung kurz halten',
+      'Cholangitis: Antibiose plus biliäre Drainage per ERCP (Papillotomie oder Ballondilatation der Papille, Steinextraktion mit Dormia-Körbchen oder Ballon, ggf. Stent) – bei schwerer Cholangitis/Sepsis notfallmäßig nach Stabilisierung, sonst innerhalb von etwa 24–72 h',
       'Choledocho- plus Cholezystolithiasis: therapeutisches Splitting – erst ERCP mit Steinextraktion, dann Cholezystektomie möglichst innerhalb von 72 h; Gangsteine werden auch ohne Symptome in der Regel entfernt'
     ] },
     { h: 'Operation & Komplikationen', points: [
@@ -51,7 +51,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Notiz aus 444: Bei asymptomatischer Choledocholithiasis „individuelle Entscheidung“. Die S3-Leitlinie empfiehlt, Gallengangssteine auch ohne Symptome in der Regel zu entfernen, weil Komplikationen (Cholangitis, Pankreatitis) häufig sind.', ref: 'S3-Leitlinie Gallensteine (AWMF 021-008, 2017)' }
+    { text: 'Notiz aus 444: Bei asymptomatischer Choledocholithiasis „individuelle Entscheidung“. Die S3-Leitlinie empfiehlt, Gallengangssteine auch ohne Symptome in der Regel zu entfernen, weil Komplikationen (Cholangitis, Pankreatitis) häufig sind.', ref: 'S3-Leitlinie Gallensteine (AWMF 021-008, 2017)' },
+    { text: 'Innere Medizin in Frage und Antwort: Frühoperation „1–4 Tage nach Aufnahme“ und Antibiose mit Ciprofloxacin. Heute: Cholezystektomie möglichst innerhalb von 24 h; Fluorchinolone wegen Resistenzen und Nebenwirkungen (Rote-Hand-Brief) nicht erste Wahl – stattdessen Ceftriaxon plus Metronidazol bzw. Piperacillin/Tazobactam.', ref: 'S3-Leitlinie Gallensteine (AWMF 021-008, 2017); TG18' }
   ],
   flashcards: [
     { q: 'Charcot-Trias?', a: 'Rechtsseitiger Oberbauchschmerz, Fieber, Ikterus – Cholangitis.' },
@@ -62,6 +63,7 @@ STUDY_CONTENT.add({
     { q: 'Zeitpunkt der Cholezystektomie bei akuter Cholezystitis?', a: 'Früh, möglichst innerhalb von 24 h nach Aufnahme.' },
     { q: 'Indikationen zur Cholezystektomie bei asymptomatischen Steinen?', a: 'Porzellangallenblase, Polyp ≥ 1 cm, Steine > 3 cm.' },
     { q: 'Grenzen des Calot-Dreiecks?', a: 'Ductus cysticus, Ductus hepaticus communis, Leberunterrand (enthält A. cystica).' },
+    { q: 'Wie unterscheiden Sie sonographisch einen Gallenstein von einem Gallenblasenpolypen?', a: 'Lagewechsel: Der Stein wandert mit der Schwerkraft und wirft einen Schallschatten, der wandständige Polyp bleibt an Ort und Stelle.' },
     { q: 'Trias des Gallensteinileus?', a: 'Dünndarmileus, Aerobilie, ektoper Gallenstein.' },
     { q: 'Was ist das Mirizzi-Syndrom?', a: 'Kompression des Ductus hepaticus communis durch einen Stein im Gallenblasenhals/Ductus cysticus.' },
     { q: 'Vorgehen bei Gallenblasen- und Gangsteinen?', a: 'ERCP mit Steinextraktion, danach Cholezystektomie möglichst innerhalb von 72 h.' }

@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['wunde'],
   title: 'Wunden und Wundversorgung',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Lokaltherapie schwerheilender und/oder chronischer Wunden aufgrund von pAVK, Diabetes mellitus oder CVI (AWMF 091-001, DGfW 2023)',
@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'Expertenstandard Dekubitusprophylaxe in der Pflege (DNQP, 2. Aktualisierung 2017)',
     'EPUAP/NPIAP/PPPIA International Guideline Prevention and Treatment of Pressure Ulcers/Injuries (2019)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 504–509'],
+  sources: ['Amboss-Zusammenfassung S. 504–509', 'Lehrbuch KP Medizin S. 70, 257, 270'],
   summary: [
     { h: 'Wundarten & Wundheilung', points: [
       'Mechanisch: Schürf-, Schnitt-, Stich- (kleine Öffnung, tiefe Verletzung möglich; Fremdkörper präklinisch belassen und erst im OP entfernen), Riss-, Platz- und Quetschwunden (häufigste, unregelmäßige Ränder, Infektionsneigung), Schuss-, Biss- und Ablederungswunden (Décollement), Amputationsverletzungen; außerdem thermisch, chemisch, strahlenbedingt',
@@ -19,7 +19,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Akute Wundversorgung', points: [
       'Anamnese: Hergang, Zeitpunkt, Verschmutzung, Tetanusstatus, Vorerkrankungen/Antikoagulation; Untersuchung: Länge, Tiefe, Ränder, Fremdkörper, pDMS (periphere Durchblutung, Motorik, Sensibilität) distal der Wunde, Sehnen-/Gelenkbeteiligung; ggf. Röntgen (Fremdkörper, Fraktur)',
-      'Ablauf: Desinfektion/Reinigung → Lokalanästhesie (z. B. Leitungsanästhesie nach Oberst an Fingern) → Exploration, Spülung, Fremdkörperentfernung → ggf. sparsame Wundrandexzision (Friedrich) → spannungsfreier Verschluss → steriler Verband → Tetanusprophylaxe → Fadenzug',
+      'Ablauf: Desinfektion/Reinigung → Lokalanästhesie (z. B. Leitungsanästhesie nach Oberst an Fingern) → Exploration, Spülung (verschmutzte Wunden mit Antiseptikum wie Polyhexanid, dann mit isotoner Kochsalzlösung), Fremdkörperentfernung → ggf. sparsame Wundrandexzision (Friedrich) → spannungsfreier Verschluss → steriler Verband → Tetanusprophylaxe → Fadenzug',
       'Primärer Verschluss bei sauberen, glattrandigen Wunden; die starre „6–8-Stunden-Grenze“ gilt nicht mehr absolut – entscheidend sind Kontamination, Lokalisation (Gesicht/Kopf gut durchblutet → auch später primär) und Wundart',
       'Offene Wundbehandlung (ggf. verzögerter Primär- oder Sekundärverschluss): stark verschmutzte, infizierte, fremdkörperhaltige Wunden, die meisten Biss- und kontaminierten Stichwunden',
       'Fadenzug (Richtwerte): Gesicht 4–6 Tage, Kopfhaut/Hals 7–10, Rumpf/Arm 10–12, Bein/Fuß und Gelenke 12–14 Tage'

@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'ILAE-Klassifikation der Anfallsformen (ILAE 2017) und operationale Epilepsiedefinition (ILAE 2014)',
     'Begutachtungsleitlinien zur Kraftfahreignung, Kapitel Epilepsie (BASt 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 265–268', '444 S. 620–622'],
+  sources: ['Amboss-Zusammenfassung S. 265–268', '444 S. 620–622', 'Innere Medizin in Frage und Antwort S. 115–116', 'Lehrbuch KP Medizin S. 66–67, 251–253', 'Last Minute Pharmakologie S. 161'],
 
   summary: [
     { h: 'Definitionen & Ursachen', points: [
@@ -40,16 +40,17 @@ STUDY_CONTENT.add({
     { h: 'Dauertherapie', points: [
       'Indikation: Epilepsie nach ILAE-Definition; nach erstem unprovoziertem Anfall bei erhöhtem Rezidivrisiko individuell; bei provozierten Anfällen Auslöser behandeln statt Antiepileptika',
       'Fokale Epilepsie: Lamotrigin oder Levetiracetam (1. Wahl); Alternativen u. a. Lacosamid, Oxcarbazepin, Carbamazepin, Zonisamid',
-      'Generalisierte Epilepsie: Valproat am wirksamsten, aber bei Frauen im gebärfähigen Alter nur ausnahmsweise (teratogen, Entwicklungsstörungen); Alternativen Lamotrigin, Levetiracetam; Absencen im Kindesalter: Ethosuximid',
+      'Generalisierte Epilepsie: Valproat am wirksamsten, aber bei Frauen im gebärfähigen Alter nur ausnahmsweise (teratogen, Entwicklungsstörungen); Alternativen Lamotrigin, Levetiracetam; Absencen im Kindesalter: Ethosuximid; bei juveniler myoklonischer Epilepsie und Absencen keine Natriumkanalblocker (Carbamazepin, Oxcarbazepin, Phenytoin) – sie verschlechtern Myoklonien/Absencen',
       'Monotherapie langsam aufdosieren; Pharmakoresistenz nach Versagen von 2 adäquaten Medikamenten → Epilepsiezentrum (Resektion, z. B. bei Hippocampussklerose; Vagusnervstimulation)',
       'Schwangerschaft: Lamotrigin/Levetiracetam bevorzugt, Folsäure, Spiegelkontrollen; Enzyminduktoren (Carbamazepin) schwächen hormonelle Kontrazeptiva',
       'Absetzen nach ≥ 2 Jahren Anfallsfreiheit individuell erwägen (schrittweise)'
     ] },
     { h: 'Status epilepticus', points: [
+      'Einzelner kurzer Anfall (Erste Hilfe): vor Verletzung schützen, nichts in den Mund schieben (kein Beißkeil), nicht festhalten, Dauer messen, danach stabile Seitenlage; kein Benzodiazepin, solange der Anfall < 5 min dauert',
       'Definition: tonisch-klonisch ≥ 5 min, fokal/Absence ≥ 10 min, oder Anfallsserie ohne Wiedererlangen des Bewusstseins dazwischen',
       'Stufe 1 (sofort): Lorazepam 0,1 mg/kg i.v. (max. 4 mg pro Gabe, einmal wiederholbar); ohne Zugang Midazolam 10 mg i.m. oder intranasal/bukkal; alternativ Diazepam i.v. oder rektal',
       'Stufe 2 (nach Versagen der Benzodiazepine): Levetiracetam 60 mg/kg i.v. (max. 4500 mg), Valproat 40 mg/kg (max. 3000 mg), Fosphenytoin/Phenytoin 20 mg/kg oder Phenobarbital',
-      'Stufe 3 (refraktär): Intubationsnarkose auf Intensivstation mit Midazolam, Propofol oder Thiopental unter EEG-Kontrolle',
+      'Stufe 3 (refraktär): Intubationsnarkose auf Intensivstation mit Midazolam, Propofol oder Thiopental unter EEG-Kontrolle; superrefraktär (> 24 h trotz Narkose): z. B. Ketamin, Thiopental hochdosiert, Inhalationsanästhetika',
       'Begleitend: Atemwege, O₂, BZ (Glukose + Thiamin bei Alkoholikern), Ursachen suchen; Komplikationen: Hirnödem, Rhabdomyolyse, Azidose, Aspiration; Letalität ca. 10–20 %'
     ] },
     { h: 'Fahrerlaubnis (Gruppe 1, Pkw)', points: [
@@ -63,7 +64,8 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Lorazepam-Dosis im Status: 0,1 mg/kg i.v. (max. 4 mg, einmal wiederholbar) statt der in Amboss genannten 0,05 mg/kg; zu niedrige Benzodiazepindosis ist ein häufiger Fehler.', ref: 'DGN 2020' },
     { text: 'Valproat bei Mädchen und Frauen im gebärfähigen Alter nur noch, wenn andere Mittel versagen, und mit Schwangerschaftsverhütungsprogramm (Rote-Hand-Brief).', ref: 'DGN 2023; EMA 2018' },
-    { text: 'Notiz aus 444: „2 Anfälle in 6 Monaten“ als Therapiekriterium – heute gilt die ILAE-Definition (auch nach 1 Anfall mit Rezidivrisiko ≥ 60 % Behandlung möglich).', ref: 'ILAE 2014; DGN 2023' }
+    { text: 'Notiz aus 444: „2 Anfälle in 6 Monaten“ als Therapiekriterium – heute gilt die ILAE-Definition (auch nach 1 Anfall mit Rezidivrisiko ≥ 60 % Behandlung möglich).', ref: 'ILAE 2014; DGN 2023' },
+    { text: 'Innere Medizin in Frage und Antwort: Epilepsie-Prävalenz „5–10/100.000“, Lorazepam bis 10 mg, Phenytoin als nächster Schritt. Richtig: Prävalenz ca. 0,5–1 % der Bevölkerung; Lorazepam 0,1 mg/kg, max. 4 mg pro Gabe; in Stufe 2 bevorzugt Levetiracetam oder Valproat (Phenytoin wegen Rhythmusstörungen/Paravasat nur Alternative).', ref: 'S2k-Leitlinie Status epilepticus (DGN 2020)' }
   ],
 
   flashcards: [

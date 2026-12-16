@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'iwCLL-Leitlinie Diagnose, Therapieindikation und Response-Kriterien (International Workshop on CLL 2018)',
     'ESMO Clinical Practice Guideline Chronische lymphatische Leukämie (ESMO 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 193–194', 'Lernkarten S. 152–155'],
+  sources: ['Amboss-Zusammenfassung S. 193–194', 'Lernkarten S. 152–155', 'Innere Medizin in Frage und Antwort S. 50–51', 'Lehrbuch KP Medizin S. 226', 'Last Minute Pharmakologie S. 147'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Indolentes (niedrig malignes) B-Zell-Non-Hodgkin-Lymphom mit leukämischem Verlauf: Vermehrung kleiner, reif wirkender, funktionsuntüchtiger B-Lymphozyten in Blut, Knochenmark, Lymphknoten und Milz.',
@@ -51,8 +51,9 @@ STUDY_CONTENT.add({
     ]}
   ],
   updates: [
-    { text: 'Amboss nennt nach alter DGHO-Tabelle FCR, Bendamustin-Rituximab, Chlorambucil-Rituximab und Idelalisib als Standard. Heute ist die Erstlinie chemotherapiefrei (BTK-Inhibitoren oder Venetoclax-Kombinationen); Idelalisib ist keine Erstlinientherapie mehr.', ref: 'S3-Leitlinie CLL Version 2.0 (AWMF 018-032OL, 2024)' },
-    { text: 'Amboss nennt die Lymphknotenbiopsie zur Diagnosesicherung. Die CLL wird durch Durchflusszytometrie des peripheren Bluts diagnostiziert; eine Biopsie ist nur bei Verdacht auf Richter-Transformation nötig.', ref: 'iwCLL 2018; S3-Leitlinie CLL 2024' }
+    { text: 'Amboss und Frage-Antwort-Buch nennen nach alter DGHO-Tabelle FCR, Bendamustin-Rituximab, Chlorambucil-Rituximab und Idelalisib als Standard. Heute ist die Erstlinie chemotherapiefrei (BTK-Inhibitoren oder Venetoclax-Kombinationen); Idelalisib ist keine Erstlinientherapie mehr.', ref: 'S3-Leitlinie CLL Version 2.0 (AWMF 018-032OL, 2024)' },
+    { text: 'Amboss nennt die Lymphknotenbiopsie zur Diagnosesicherung. Die CLL wird durch Durchflusszytometrie des peripheren Bluts diagnostiziert; eine Biopsie ist nur bei Verdacht auf Richter-Transformation nötig.', ref: 'iwCLL 2018; S3-Leitlinie CLL 2024' },
+    { text: 'Lehrbuch KP zählt Ibrutinib zu den monoklonalen Antikörpern und nennt Cyclophosphamid/Fludarabin als Behandlung. Richtig: Ibrutinib ist ein oraler Bruton-Tyrosinkinase-Hemmer (kleines Molekül, Endung „-tinib“); Antikörper sind Rituximab und Obinutuzumab (Anti-CD20, „-mab“). Fludarabin-haltige Chemoimmuntherapie ist kein Standard mehr. Alemtuzumab (Anti-CD52) ist für die CLL nicht mehr im Handel.', ref: 'S3-Leitlinie CLL Version 2.0 (AWMF 018-032OL, 2024)' }
   ],
   flashcards: [
     { q: 'Diagnosekriterium der CLL nach iwCLL?', a: '≥ 5.000/µl monoklonale B-Lymphozyten im Blut über ≥ 3 Monate mit typischem Immunphänotyp.' },
@@ -64,6 +65,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Untersuchungen sind vor jeder CLL-Therapie Pflicht?', a: 'TP53-Status (del(17p)/Mutation) und IGHV-Mutationsstatus.' },
     { q: 'Wann wird eine CLL behandelt?', a: 'Nur bei aktiver Erkrankung nach iwCLL-Kriterien (z. B. Binet C, B-Symptome, rasche Progredienz).' },
     { q: 'Typische Nebenwirkung von Venetoclax?', a: 'Tumorlysesyndrom – daher langsame Dosissteigerung.' },
+    { q: 'Wirkstoffklasse von Ibrutinib – und von Obinutuzumab?', a: 'Ibrutinib: oraler BTK-Inhibitor (Kinasehemmer); Obinutuzumab: monoklonaler Anti-CD20-Antikörper.' },
     { q: 'Häufigste Autoimmunkomplikation der CLL?', a: 'Autoimmunhämolytische Anämie vom Wärmetyp.' }
   ],
   pruefung: [

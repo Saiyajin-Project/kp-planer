@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESO-Leitlinie Unrupturierte intrakranielle Aneurysmen (ESO 2022)',
     'S1-Leitlinie Subarachnoidalblutung (DGN, AWMF 030-073, 2012)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 255–258', '444 S. 608–609, 614 (Meningismuszeichen)'],
+  sources: ['Amboss-Zusammenfassung S. 255–258', '444 S. 608–609, 614 (Meningismuszeichen)', 'Lehrbuch KP Medizin S. 66, 250–251'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [

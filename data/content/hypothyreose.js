@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ETA-Leitlinie Management der subklinischen Hypothyreose (European Thyroid Association, 2013)',
     'ETA-Leitlinie Schilddrüsenerkrankungen in Schwangerschaft und Kinderwunsch – subklinische Hypothyreose (European Thyroid Association, 2014)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 166–168', 'Lernkarten S. 77–80', '444 S. 443–444'],
+  sources: ['Amboss-Zusammenfassung S. 166–168', 'Lernkarten S. 77–80', '444 S. 443–444', 'Innere Medizin in Frage und Antwort S. 90', 'Lehrbuch KP Medizin S. 48, 207'],
   summary: [
     { h: 'Ursachen', points: [
       'Primär (> 95 %): Hashimoto-Thyreoiditis (häufigste Ursache, Frauen ≫ Männer), Zustand nach Thyreoidektomie oder Radiojodtherapie, Medikamente (Thyreostatika, Amiodaron, Lithium, Tyrosinkinasehemmer, Immuncheckpoint-Inhibitoren, Interferon), Bestrahlung des Halses, schwerer Jodmangel',

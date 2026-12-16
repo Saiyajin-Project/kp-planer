@@ -8,14 +8,14 @@ STUDY_CONTENT.add({
     'WSES-Leitlinie Management intraabdomineller Infektionen (2017)',
     'WSES-Leitlinie Akute Appendizitis (Jerusalem, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 341–345', 'Lernkarten S. 364–365', '444 S. 373–379'],
+  sources: ['Amboss-Zusammenfassung S. 341–345', 'Lernkarten S. 364–365', '444 S. 373–379', 'Lehrbuch KP Medizin S. 258', 'Radiologie und Strahlenschutz S. 26–29'],
   summary: [
     { h: 'Definition & Ursachen', points: [
       'Akut einsetzende, starke Bauchschmerzen mit Abwehrspannung und (drohender) Kreislaufbeeinträchtigung/schlechtem Allgemeinzustand, zunächst unklarer Ursache – potenziell lebensbedrohlich, rasche Abklärung, oft OP',
       'Fünf Mechanismen: Entzündung/Infektion, Perforation, Obstruktion (Ileus), Blutung, Ischämie',
       'Häufig: Appendizitis, Cholezystitis/Cholangitis, Ileus, Ulkusperforation, akute Pankreatitis, Sigmadivertikulitis, Urolithiasis',
       'Ältere: Ileus (Briden, Tumor), biliäre Erkrankungen, Mesenterialischämie, rupturiertes Bauchaortenaneurysma; Jüngere: Appendizitis, gynäkologische Ursachen',
-      'Extraabdominell nicht vergessen: Hinterwandinfarkt, Unterlappenpneumonie, Lungenembolie, diabetische Ketoazidose, Porphyrie, Hodentorsion'
+      'Extraabdominell nicht vergessen (wird in der Prüfung fast immer gefragt): Hinterwandinfarkt, Unterlappenpneumonie, Lungenembolie, diabetische Ketoazidose, Addison-Krise, Hyperkalzämie (pHPT), Porphyrie, Hodentorsion'
     ] },
     { h: 'Anamnese (OPQRST/SAMPLE)', points: [
       'Beginn: schlagartig → Perforation, Mesenterialinfarkt, Aortenruptur, Torsion; langsam zunehmend → Entzündung (Appendizitis)',
@@ -36,7 +36,7 @@ STUDY_CONTENT.add({
       'β-HCG bei jeder Frau im gebärfähigen Alter (Extrauteringravidität!); Troponin/EKG bei Oberbauchschmerz',
       'Sonographie zuerst (bettseitig): freie Flüssigkeit, freie Luft, Gallenblase, Harnstau, Aorta, Appendix, Darmschlingen',
       'CT Abdomen mit i.v.-Kontrastmittel: bei unklarem Befund Methode mit höchster Aussagekraft; CT-Angiographie bei Verdacht auf Mesenterialischämie/Aortenruptur',
-      'Röntgen-Abdomen (Stehen/Linksseitenlage) nur noch, wenn CT nicht verfügbar: freie Luft, Spiegel'
+      'Röntgen-Abdomen (Stehen/Linksseitenlage) nur noch, wenn CT nicht verfügbar: freie Luft (Luftsichel unter dem rechten Zwerchfell bzw. zwischen Leber und Bauchwand), Spiegel; DD freier Luft: Zustand nach Bauch-OP (Tage), Chilaiditi-Syndrom (Kolon vor der Leber, Haustren sichtbar)'
     ] },
     { h: 'Erstmaßnahmen', points: [
       'Monitoring, großlumige Zugänge, kristalloide Volumentherapie; bei Schock nach ABCDE stabilisieren',
@@ -67,14 +67,15 @@ STUDY_CONTENT.add({
     { q: 'Schmerzbeginn schlagartig – welche Ursachen?', a: 'Perforation, Mesenterialinfarkt, Aortenruptur/-dissektion, Torsion (Hoden, Ovar).' },
     { q: 'Schmerzausstrahlung in die rechte Schulter spricht für …?', a: 'Gallenblasenerkrankung (Cholezystitis, Gallenkolik) bzw. subphrenischen Prozess.' },
     { q: 'Was bedeutet „Totenstille“ bei der Auskultation?', a: 'Fehlende Darmgeräusche → paralytischer Ileus/Peritonitis.' },
-    { q: 'Welche extraabdominellen Ursachen imitieren ein akutes Abdomen?', a: 'Hinterwandinfarkt, Unterlappenpneumonie, Lungenembolie, Ketoazidose, Porphyrie, Hodentorsion.' },
+    { q: 'Welche extraabdominellen Ursachen imitieren ein akutes Abdomen?', a: 'Hinterwandinfarkt, Unterlappenpneumonie, Lungenembolie, Ketoazidose, Addison-Krise, Hyperkalzämie, Porphyrie, Hodentorsion.' },
     { q: 'Darf man beim akuten Abdomen vor der Diagnose Analgetika geben?', a: 'Ja, frühe Analgesie wird empfohlen; sie verschleiert die Diagnose nicht.' },
     { q: 'Labor-Hinweis auf Mesenterialischämie?', a: 'Laktat ↑ mit metabolischer Azidose (spät und unspezifisch; normales Laktat schließt sie nicht aus).' }
   ],
   pruefung: [
     { q: 'Ein Patient kommt mit akuten Bauchschmerzen in die Notaufnahme. Wie gehen Sie vor?', a: 'Zuerst beurteile ich nach ABCDE die Vitalfunktionen und stabilisiere bei Schockzeichen mit Zugängen und Volumen. Dann erhebe ich eine gezielte Schmerzanamnese mit Beginn, Charakter, Lokalisation, Ausstrahlung, Begleitsymptomen, Vor-OPs, Medikamenten und bei Frauen der Regelanamnese. Es folgt die körperliche Untersuchung mit Bruchpforten und rektaler Untersuchung. Ich nehme Blut ab inklusive Lipase, Laktat, Leberwerten, Gerinnung, β-HCG und Urinstatus, schreibe ein EKG und mache eine Sonographie; bei unklarem Befund folgt ein CT mit Kontrastmittel. Parallel gebe ich Analgesie, halte den Patienten nüchtern und ziehe früh den Chirurgen hinzu.' },
     { q: 'Welche Differenzialdiagnosen hat ein Schmerz im rechten Unterbauch?', a: 'An erster Stelle steht die Appendizitis. Weitere gastrointestinale Ursachen sind Gastroenteritis, Morbus Crohn, Meckel-Divertikulitis, Zäkumdivertikulitis, Lymphadenitis mesenterialis und ein Zäkumkarzinom. Bei Frauen muss ich an Extrauteringravidität, Adnexitis, Ovarialtorsion und rupturierte Ovarialzyste denken. Urologisch kommen Harnleiterstein, Pyelonephritis und bei Männern die Hodentorsion infrage.' },
-    { q: 'Wann besteht beim akuten Abdomen eine sofortige OP-Indikation?', a: 'Eine sofortige Operation ist nötig bei freier Perforation mit Peritonitis, bei Mesenterialischämie und bei Strangulationsileus oder inkarzerierter Hernie. Ebenso bei intraabdominaler Blutung mit Kreislaufinstabilität, etwa bei rupturiertem Aortenaneurysma, Milzruptur oder rupturierter Extrauteringravidität. Ein instabiler Patient mit eindeutiger Peritonitis wird nicht durch weitere Diagnostik aufgehalten. Parallel laufen Volumentherapie, Blutkulturen und kalkulierte Antibiose.' }
+    { q: 'Wann besteht beim akuten Abdomen eine sofortige OP-Indikation?', a: 'Eine sofortige Operation ist nötig bei freier Perforation mit Peritonitis, bei Mesenterialischämie und bei Strangulationsileus oder inkarzerierter Hernie. Ebenso bei intraabdominaler Blutung mit Kreislaufinstabilität, etwa bei rupturiertem Aortenaneurysma, Milzruptur oder rupturierter Extrauteringravidität. Ein instabiler Patient mit eindeutiger Peritonitis wird nicht durch weitere Diagnostik aufgehalten. Parallel laufen Volumentherapie, Blutkulturen und kalkulierte Antibiose.' },
+    { q: 'Sie sehen eine Abdomenaufnahme im Stehen mit einer Luftsichel unter dem rechten Zwerchfell. Beschreiben Sie den Befund und Ihr Vorgehen.', a: 'Ich beschreibe strukturiert: Abdomenübersicht im Stehen, Patientendaten und Datum geprüft, unter dem rechten Zwerchfell eine sichelförmige Aufhellung. Das entspricht freier Luft, also einem Pneumoperitoneum, am ehesten durch Perforation eines Hohlorgans wie Ulkus, Divertikel oder Kolon. Ausschließen muss ich eine kürzlich erfolgte Bauchoperation und ein Chilaiditi-Syndrom, bei dem Haustren sichtbar sind. Bei Peritonitis oder instabilem Patienten verliere ich keine Zeit mit weiterer Bildgebung, sondern stelle nach Volumen, Analgesie, Antibiose und Magensonde die Indikation zur Notfalloperation; nur beim stabilen Patienten mit unklarer Quelle mache ich vorher ein CT.' }
   ],
   mcqs: [
     { q: 'Eine 26-jährige Frau hat akute Unterbauchschmerzen und einen Schockindex > 1. Welche Untersuchung ist vorrangig?', options: ['Koloskopie', 'β-HCG und Sonographie', 'Röntgen-Thorax', 'Lipase allein', 'Stuhlkultur'], answer: 1, explain: 'B richtig: rupturierte Extrauteringravidität ausschließen (β-HCG, freie Flüssigkeit im Sono). A kontraindiziert/irrelevant, C und E helfen nicht akut, D allein unzureichend.' },

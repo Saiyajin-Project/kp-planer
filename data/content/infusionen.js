@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Klinische Ernährung in der Intensivmedizin (DGEM, AWMF 073-004, 2018)',
     'ESPEN-Leitlinie Klinische Ernährung in der Intensivmedizin (ESPEN 2019, Update 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 293–296'],
+  sources: ['Amboss-Zusammenfassung S. 293–296', 'Lehrbuch KP Medizin S. 245'],
   summary: [
     { h: 'Volumenmangel erkennen', points: [
       'Klinik: Durst, Schwäche, Schwindel, Verwirrtheit; trockene Schleimhäute, stehende Hautfalten, Tachykardie, Hypotonie, Oligurie (< 0,5 ml/kgKG/h), Rekapillarisierungszeit > 2 s',
@@ -27,7 +27,9 @@ STUDY_CONTENT.add({
       'Erhaltungsbedarf Erwachsene: Wasser ca. 25–30 ml/kgKG/d, Natrium und Kalium je ca. 1 mmol/kgKG/d, Glukose ca. 50–100 g/d',
       'Flussrate hängt von Durchmesser und Länge ab: großlumige kurze periphere Kanülen (14–16 G) fließen schneller als ein langer ZVK-Schenkel',
       'Notfall ohne Venenzugang: intraossär',
-      'ZVK-Indikationen: schlechte Venen, hochkonzentrierte/venenreizende Lösungen (Katecholamine, Kalium hochdosiert, parenterale Ernährung), Langzeittherapie; Lagekontrolle (Röntgen bzw. Sonographie/EKG), Risiken Pneumothorax, Fehlpunktion, Infektion, Thrombose',
+      'ZVK-Indikationen: schlechte Venen, hochkonzentrierte/venenreizende Lösungen (Katecholamine, Kalium hochdosiert, parenterale Ernährung), Langzeittherapie, auch Massivtransfusion, Akutdialyse, ZVD-Messung',
+      'ZVK-Anlage: meist V. jugularis interna (alternativ V. subclavia), Spitze in der V. cava superior vor dem rechten Vorhof; steril, ultraschallgesteuert, Seldinger-Technik (Punktion unter Aspiration → Führungsdraht durch die Kanüle → Kanüle raus, Draht festhalten → Katheter über den Draht → Draht entfernen, spülen); Lagekontrolle per intrakardialem EKG (P-Welle wird höher, wenn die Spitze im Vorhof liegt → zurückziehen) und Röntgen bzw. Sonographie',
+      'ZVK-Komplikationen: Fehlpunktion der Arterie, Hämatom, Pneumothorax (nach Fehlpunktion nie die Gegenseite punktieren, bevor ein Pneumothorax ausgeschlossen ist), Luftembolie, Plexusläsion, Rhythmusstörungen bei Spitze im Vorhof, Thrombose, Katheterinfektion',
       'Shaldon-Katheter: großlumiger zentraler Zugang für Dialyse oder Massivvolumen; Port: subkutane Kammer für Langzeittherapie (Chemotherapie, parenterale Ernährung)'
     ] },
     { h: 'Monitoring', points: [
@@ -57,6 +59,10 @@ STUDY_CONTENT.add({
     { text: 'Balancierte Kristalloide sind gegenüber NaCl 0,9 % zu bevorzugen.', ref: 'S3-Leitlinie Volumentherapie (AWMF 001-020, 2020)' }
   ],
   notes: {
+    'Seldinger-Technik': 'Standardverfahren für zentrale und arterielle Katheter: Erst wird nur mit einer dünnen Kanüle punktiert, dann dient ein Draht als Schiene für den dickeren Katheter. Der Draht darf nie losgelassen werden – sonst kann er ins Gefäß rutschen.',
+    'intrakardialem EKG': 'Der mit Kochsalz gefüllte Katheter dient als Elektrode. Nähert sich die Spitze dem Vorhof, wird die P-Welle immer höher; ist sie überhöht, liegt die Spitze zu tief.',
+    'Luftembolie': 'Luft gelangt über offenen Katheter in die Vene (v. a. bei Unterdruck im Thorax beim Einatmen). Darum Anlage und Entfernen in Kopftieflage und Katheterenden immer verschließen.',
+    'ZVD-Messung': 'Messung des zentralen Venendrucks über den ZVK; nur im Verlauf brauchbar, als Einzelwert kein guter Volumenparameter.',
     'stehende Hautfalten': 'Eine angehobene Hautfalte bleibt stehen statt sofort zu verstreichen, weil dem Gewebe Wasser fehlt. Bei älteren Menschen wenig verlässlich, da die Haut ohnehin weniger elastisch ist.',
     'Oligurie': 'Verminderte Urinmenge (unter 0,5 ml/kgKG/h bzw. < 500 ml/Tag). Die Niere spart Wasser oder wird zu schlecht durchblutet.',
     'eingesunkene Fontanelle': 'Die Knochenlücke am Schädel des Säuglings liegt bei Wassermangel tiefer als die Umgebung – ein einfaches Zeichen der Austrocknung.',
@@ -113,12 +119,15 @@ STUDY_CONTENT.add({
     { q: 'Täglicher Wasser-Erhaltungsbedarf Erwachsener?', a: 'Etwa 25–30 ml/kgKG/d.' },
     { q: 'Brennwert von 1 g Fett?', a: 'Etwa 9 kcal (37 kJ).' },
     { q: 'Leitelektrolytstörung beim Refeeding-Syndrom?', a: 'Hypophosphatämie.' },
+    { q: 'Wo liegt die Spitze eines korrekt platzierten ZVK?', a: 'In der V. cava superior kurz vor dem rechten Vorhof.' },
+    { q: 'Was tun nach Fehlpunktion bei ZVK-Anlage, bevor man die Gegenseite versucht?', a: 'Pneumothorax ausschließen (sonst droht ein beidseitiger Pneumothorax).' },
     { q: 'Positives Passive Leg Raising?', a: 'Anstieg von Schlagvolumen oder HZV um ≥ 10 % → Patient ist volumenreagibel.' }
   ],
   pruefung: [
     { q: 'Wie behandeln Sie einen exsikkierten älteren Patienten?', a: 'Ich schätze zuerst den Schweregrad klinisch und mit Labor ein, insbesondere Natrium, Kalium, Kreatinin und Harnstoff. Ich gebe eine balancierte Vollelektrolytlösung, bei Kreislaufinstabilität zunächst als Bolus von etwa 500 ml mit anschließender Reevaluation. Bei Herz- oder Niereninsuffizienz infundiere ich vorsichtiger und kontrolliere Lunge, Bilanz und Gewicht engmaschig. Eine Hypernatriämie korrigiere ich langsam, um ein Hirnödem zu vermeiden. Parallel suche und behandle ich die Ursache, zum Beispiel Infekt, Diuretika oder geringe Trinkmenge.' },
     { q: 'Welche Infusionslösungen kennen Sie und wann setzen Sie sie ein?', a: 'Ich unterscheide Kristalloide und Kolloide. Kristalloide, vor allem balancierte Vollelektrolytlösungen, sind Mittel der Wahl für Volumenersatz und Erhaltungstherapie; NaCl 0,9 % nehme ich eher als Trägerlösung oder bei Hypochlorämie. Glukoselösungen dienen als Trägerlösung oder bei Hypoglykämie, nicht als Volumenersatz. Kolloide verwende ich kaum: HES ist bei kritisch Kranken kontraindiziert, Albumin nutze ich nur in Sonderfällen.' },
-    { q: 'Wie ernähren Sie einen Intensivpatienten?', a: 'Wenn der Darm funktioniert, beginne ich innerhalb von 24–48 Stunden mit enteraler Ernährung über eine Magensonde und steigere langsam. In der Akutphase ernähre ich eher hypokalorisch und erreiche das Ziel von etwa 20–25 kcal pro kg und Tag mit ausreichend Eiweiß im Verlauf. Parenteral ergänze ich nur, wenn enteral nicht genug möglich ist. Bei mangelernährten Patienten achte ich auf ein Refeeding-Syndrom und kontrolliere Phosphat, Kalium und Magnesium und gebe Thiamin.' }
+    { q: 'Wie ernähren Sie einen Intensivpatienten?', a: 'Wenn der Darm funktioniert, beginne ich innerhalb von 24–48 Stunden mit enteraler Ernährung über eine Magensonde und steigere langsam. In der Akutphase ernähre ich eher hypokalorisch und erreiche das Ziel von etwa 20–25 kcal pro kg und Tag mit ausreichend Eiweiß im Verlauf. Parenteral ergänze ich nur, wenn enteral nicht genug möglich ist. Bei mangelernährten Patienten achte ich auf ein Refeeding-Syndrom und kontrolliere Phosphat, Kalium und Magnesium und gebe Thiamin.' },
+    { q: 'Wie legen Sie einen ZVK an, und worauf achten Sie?', a: 'Nach Aufklärung und Gerinnungskontrolle punktiere ich unter sterilen Bedingungen und Ultraschallsicht meist die V. jugularis interna in Kopftieflage. Ich lege den Katheter in Seldinger-Technik: Punktion unter Aspiration, Führungsdraht vorschieben, Kanüle entfernen, Katheter über den Draht einführen und den Draht entfernen, dabei den Draht nie loslassen. Die Lage kontrolliere ich über das intrakardiale EKG und anschließend mit Röntgen oder Sonographie, wobei ich gleichzeitig einen Pneumothorax ausschließe. Typische Komplikationen sind arterielle Fehlpunktion, Pneumothorax, Luftembolie, Rhythmusstörungen und später Infektion oder Thrombose.' }
   ],
   mcqs: [
     { q: 'Welche Lösung ist bei septischem Schock zum Volumenersatz am besten geeignet?', options: ['HES 6 %', 'Glukose 5 %', 'Balancierte Vollelektrolytlösung', 'Gelatine 4 %'], answer: 2, explain: 'C richtig: Kristalloide, bevorzugt balanciert. A falsch: HES erhöht Nierenversagen und Sterblichkeit. B falsch: freies Wasser, kein Volumeneffekt. D falsch: kein Vorteil, Anaphylaxierisiko.' }

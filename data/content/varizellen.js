@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['varizellen'],
   title: 'Varizellen und Herpes zoster',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S2k-Leitlinie Diagnostik und Therapie des Zoster und der Postzosterneuralgie (DDG, AWMF 013-023, 2019)',
     'STIKO-Empfehlungen Varizellen- und Herpes-zoster-Impfung, Postexpositionsprophylaxe (RKI, Epid. Bull. 4/2025)',
     'Infektionsschutzgesetz – Meldepflicht Varizellen (IfSG §§ 6, 7, Stand 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 220–221'],
+  sources: ['Amboss-Zusammenfassung S. 220–221', 'Lehrbuch KP Medizin S. 56, 228–229, 231'],
   summary: [
     { h: 'Erreger & Übertragung', points: [
       'Varizella-Zoster-Virus (VZV = HHV-3); Erstinfektion = Varizellen (Windpocken), danach lebenslange Latenz in sensiblen Spinal- und Hirnnervenganglien; Reaktivierung = Herpes zoster (Gürtelrose)',
@@ -24,7 +24,7 @@ STUDY_CONTENT.add({
       'Bei Erwachsenen, Schwangeren und Immunsupprimierten oft schwerer Verlauf (Pneumonie)'
     ] },
     { h: 'Klinik Herpes zoster', points: [
-      'Risikofaktoren: Alter (v. a. > 50 J.), Immunsuppression (HIV, Malignome, Transplantation, Biologika, JAK-Inhibitoren), Stress',
+      'Risikofaktoren: Alter (v. a. > 50 J.), Immunsuppression (HIV, Malignome, Transplantation, Biologika, JAK-Inhibitoren), Stress; Zoster bei jüngeren Patienten ist eine HIV-Indikatorerkrankung → HIV-Test anbieten',
       'Prodromi: brennende, oft heftige Schmerzen im Dermatom, z. T. Tage vor dem Exanthem (DD: Herzinfarkt, Gallenkolik, Bandscheibe)',
       'Gruppierte Bläschen auf gerötetem Grund, streng einseitig, dermatombezogen; am häufigsten thorakal',
       'Zoster ophthalmicus (V1): Bläschen an der Nasenspitze (Hutchinson-Zeichen) → Augenbeteiligung wahrscheinlich, augenärztliche Vorstellung; Zoster oticus (Ramsay-Hunt-Syndrom): Bläschen am Ohr, periphere Fazialisparese, Hörminderung, Schwindel',
@@ -42,6 +42,7 @@ STUDY_CONTENT.add({
       'Zoster: antivirale Therapie möglichst innerhalb von 72 h nach Exanthembeginn, sicher indiziert bei Alter ≥ 50 J., Kopf-Hals-Zoster, schwerem Verlauf, Immunsuppression, schwerer Dermatitis atopica; bei Immunsuppression oder Komplikationen auch später',
       'Zoster-Virostatika (je 7 Tage): Valaciclovir 3 × 1000 mg p. o., Famciclovir 3 × 500 mg p. o., Brivudin 1 × 125 mg p. o., Aciclovir 5 × 800 mg p. o. bzw. 3 × 5–10 mg/kg KG i. v. (schwere Fälle, Immunsuppression)',
       'Cave Brivudin: nie mit 5-Fluorouracil/Capecitabin (Hemmung der Dihydropyrimidin-Dehydrogenase → lebensbedrohliche 5-FU-Toxizität), Abstand ≥ 4 Wochen; nicht bei Immunsuppression/Chemotherapie',
+      'Lokal antiseptisch (z. B. Octenidin) bzw. austrocknend gegen bakterielle Superinfektion; Zoster-Patienten bis zur Verkrustung von Schwangeren, Neugeborenen und Immunsupprimierten fernhalten',
       'Konsequente Schmerztherapie von Anfang an (senkt Risiko der Postzosterneuralgie); bei Neuralgie Gabapentin/Pregabalin, Amitriptylin, topisch Lidocain oder Capsaicin'
     ] },
     { h: 'Komplikationen', points: [
@@ -71,6 +72,7 @@ STUDY_CONTENT.add({
     { q: 'Wann ist das Risiko neonataler Varizellen am größten?', a: 'Mütterliche Erkrankung 5 Tage vor bis 2 Tage nach der Geburt.' },
     { q: 'Zeitpunkte der Varizellen-Impfung?', a: '11 und 15 Monate (Lebendimpfstoff).' },
     { q: 'Ab wann empfiehlt die STIKO die Zoster-Impfung?', a: 'Ab 60 J. (Standard), ab 50 J. bei erhöhtem Risiko – Totimpfstoff, 2 Dosen.' },
+    { q: 'Woran denken Sie bei Zoster eines 25-Jährigen?', a: 'An eine Immunschwäche, v. a. HIV → Test anbieten.' },
     { q: 'Häufigste Komplikation des Zoster?', a: 'Postzosterneuralgie.' }
   ],
   pruefung: [

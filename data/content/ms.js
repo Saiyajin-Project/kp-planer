@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Diagnose und Therapie der Multiplen Sklerose, Neuromyelitis-optica-Spektrum-Erkrankungen und MOG-IgG-assoziierten Erkrankungen (DGN, AWMF 030-050, 2021, Aktualisierung 2023)',
     'McDonald-Diagnosekriterien (Revision 2017)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 276–278', '444 S. 619'],
+  sources: ['Amboss-Zusammenfassung S. 276–278', '444 S. 619', 'Lehrbuch KP Medizin S. 68, 255', 'Last Minute Pharmakologie S. 164–165'],
 
   summary: [
     { h: 'Definition & Verlauf', points: [
@@ -42,11 +42,13 @@ STUDY_CONTENT.add({
       'Kategorie 1: Interferon-β, Glatirameracetat, Dimethylfumarat, Teriflunomid',
       'Kategorie 2: S1P-Modulatoren (Fingolimod, Ozanimod, Ponesimod), Cladribin',
       'Kategorie 3 (hochaktiv): Anti-CD20-Antikörper (Ocrelizumab, Ofatumumab, Ublituximab), Natalizumab (PML-Risiko, JC-Virus-Antikörper), Alemtuzumab',
+      'Typische Nebenwirkungen: Interferon-β grippeähnliche Symptome; Dimethylfumarat Flush, Magen-Darm-Beschwerden, Lymphopenie; Fingolimod Bradykardie/AV-Block (Monitoring bei Erstgabe), Makulaödem, Lymphopenie; Natalizumab PML (Risiko bei JCV-Antikörpern); Alemtuzumab sekundäre Autoimmunerkrankungen (Schilddrüse, ITP) über Jahre',
       'PPMS: Ocrelizumab; aktive SPMS: Siponimod (bzw. Mittel der RRMS bei Schüben); Mitoxantron praktisch verlassen',
       'Schwangerschaft: Schubrate sinkt, steigt postpartal; Therapie vorher planen (Teriflunomid teratogen, Auswaschen)'
     ] },
     { h: 'Symptomatische Therapie & DD', points: [
       'Spastik: Physiotherapie, Baclofen, Tizanidin, Cannabisspray, Botulinumtoxin; Gehfähigkeit: Fampridin',
+      'Schmerz: neuropathisch Gabapentin/Pregabalin oder Amitriptylin; Trigeminusneuralgie bei jungen Patienten an MS denken (Carbamazepin)',
       'Blase: Anticholinergika bei Drang, Selbstkatheterismus bei Restharn; Fatigue: Bewegung, Energiemanagement; Depression behandeln; Vitamin D bei Mangel',
       'DD: Neuromyelitis-optica-Spektrum (AQP4-AK, lange Myelitis ≥ 3 Segmente, schwere Optikusneuritis – Interferon verschlechtert!), MOGAD, ADEM, Neuroborreliose, Neurolues, B12-Mangel (funikuläre Myelose), Vaskulitis/SLE, Sarkoidose, CADASIL',
       'Prognose individuell; nach 15 Jahren ca. die Hälfte mit Gehhilfe (unter moderner Therapie günstiger), Lebenserwartung nur wenig reduziert'

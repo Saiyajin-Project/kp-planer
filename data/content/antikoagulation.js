@@ -11,7 +11,7 @@ STUDY_CONTENT.add({
     'EHRA Practical Guide zum Einsatz von NOAK bei Vorhofflimmern (EHRA 2021)',
     'ESC/EACTS-Leitlinie Herzklappenerkrankungen (ESC/EACTS 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 538–539', '444 S. 129–131 (Cumarine, DOAK, Heparine, HIT, perioperativer Umgang)'],
+  sources: ['Amboss-Zusammenfassung S. 538–539', '444 S. 129–131 (Cumarine, DOAK, Heparine, HIT, perioperativer Umgang)', 'Last Minute Pharmakologie S. 42–46, 48–49', 'Lehrbuch KP Medizin S. 327–328', 'Medikamentenprofile S. 19–20', 'Medikamente kurz S. 3–4'],
   summary: [
     { h: 'Heparine & Fondaparinux', points: [
       'Unfraktioniertes Heparin (UFH): verstärkt Antithrombin → Hemmung von Thrombin (IIa) und Xa; kurze HWZ, Monitoring über aPTT (Ziel ca. 1,5–2,5-fach); Antidot Protamin (vollständig)',
@@ -19,7 +19,9 @@ STUDY_CONTENT.add({
       'Niedermolekulares Heparin (NMH, z. B. Enoxaparin): v. a. Anti-Xa; s.c., kein Routine-Monitoring (ggf. Anti-Xa-Aktivität); Protamin nur partiell wirksam; Dosisreduktion/Vorsicht bei CrCl < 30 ml/min',
       'Enoxaparin: therapeutisch 1 mg (100 IE)/kg s.c. 2×/d; Prophylaxe 40 mg (4.000 IE) 1×/d bei hohem, 20 mg bei mittlerem Risiko',
       'Fondaparinux (synthetisches Pentasaccharid, Anti-Xa): keine HIT-Kreuzreaktion, KI bei schwerer Niereninsuffizienz',
-      'NW: Blutung, HIT, Osteoporose (Langzeit-UFH), Transaminasen ↑; in der Schwangerschaft Antikoagulans der Wahl (NMH)'
+      'NW: Blutung, HIT, Osteoporose (Langzeit-UFH), Transaminasen ↑; in der Schwangerschaft und Stillzeit Antikoagulans der Wahl (NMH – nicht plazentagängig)',
+      'UFH bleibt Mittel der Wahl bei instabiler Lungenembolie/Lyse, extrakorporalem Kreislauf (Dialyse, Herz-Lungen-Maschine) und schwerer Niereninsuffizienz; Kontrolle: UFH → aPTT, NMH/Fondaparinux → Anti-Xa, VKA → INR (Quick ↓)',
+      'Parenterale direkte Thrombinhemmer: Argatroban (HIT II), Bivalirudin (periinterventionell bei PCI) – Kontrolle über aPTT; Danaparoid (Heparinoid) speziell bei HIT'
     ] },
     { h: 'Heparininduzierte Thrombozytopenie (HIT)', points: [
       'Typ I: nicht immunologisch, in den ersten Tagen, leichter Abfall, harmlos – Heparin weiter',
@@ -28,11 +30,11 @@ STUDY_CONTENT.add({
       'Therapie: jedes Heparin sofort stoppen (auch Spülungen), alternative Antikoagulation mit Argatroban, Danaparoid oder Fondaparinux (off-label); keine Thrombozytenkonzentrate; Phenprocoumon erst nach Normalisierung der Thrombozyten; Allergiepass'
     ] },
     { h: 'Vitamin-K-Antagonisten (Phenprocoumon)', points: [
-      'Hemmung der Vitamin-K-Epoxid-Reduktase → Synthese von II, VII, IX, X und Protein C/S ↓; Wirkbeginn nach Tagen, HWZ ca. 1 Woche',
+      'Hemmung der Vitamin-K-Epoxid-Reduktase → Synthese von II, VII, IX, X und Protein C/S ↓; Wirkbeginn erst nach 2–3 Tagen (vorhandene Faktoren wirken weiter) → nicht zur Akuttherapie; HWZ ca. 150 h, Wirkung hält nach Absetzen ca. 7 Tage an',
       'Ziel-INR meist 2,0–3,0; bei mechanischen Klappen je nach Klappe und Risiko 2,5–3,5',
       'Weiter unverzichtbar bei: mechanischem Herzklappenersatz, mittel-/hochgradiger Mitralstenose mit Vorhofflimmern, Antiphospholipid-Syndrom (v. a. triple-positiv)',
       'Zu Beginn kurz prothrombotisch (Protein C fällt zuerst) → Cumarinnekrose möglich → überlappend Heparin bis INR 2 Tage im Zielbereich',
-      'Viele Interaktionen: INR ↑ durch Amiodaron, Cotrimoxazol, Metronidazol, Azole, Makrolide; INR ↓ durch Rifampicin, Carbamazepin, Johanniskraut, Vitamin-K-reiche Kost',
+      'Viele Interaktionen: INR ↑ durch Amiodaron, Cotrimoxazol, Metronidazol, Azole, Makrolide, Allopurinol, Verdrängung aus der Eiweißbindung (NSAR, Sulfonylharnstoffe), Antibiotika (Darmflora → Vitamin K ↓), Fieber/Hyperthyreose; INR ↓ durch Rifampicin, Carbamazepin, Johanniskraut, Colestyramin, Vitamin-K-reiche Kost (Spinat, Kohl)',
       'KI: Schwangerschaft (Cumarin-Embryopathie), Blutung, schwere Leberinsuffizienz, mangelnde Adhärenz/Sturzneigung (relativ)'
     ] },
     { h: 'DOAK', points: [
@@ -46,13 +48,13 @@ STUDY_CONTENT.add({
     { h: 'Blutung & Antidota', points: [
       'Allgemein: Antikoagulans pausieren, lokale Blutstillung, Kreislauf stabilisieren, Transfusion, ggf. Endoskopie/Intervention',
       'UFH: Protamin (1 mg pro 100 IE Heparin der letzten Stunden); NMH: Protamin nur teilweise',
-      'Phenprocoumon: Vitamin K (oral bei hoher INR ohne Blutung; i.v. bei Blutung) + PPSB (Prothrombinkomplex) bei relevanter Blutung',
+      'Phenprocoumon: Vitamin K (oral bei hoher INR ohne Blutung; i.v. bei Blutung; wirkt erst nach ca. 12 h, weil Faktoren neu gebildet werden) + PPSB (Prothrombinkomplex, wirkt sofort) bei relevanter Blutung',
       'Dabigatran: Idarucizumab; Apixaban/Rivaroxaban: Andexanet alfa (zugelassen), alternativ PPSB; Dabigatran ist dialysierbar'
     ] },
     { h: 'Perioperatives Management', points: [
       'DOAK: kein Bridging; Pause bei normaler Nierenfunktion vor Eingriff mit niedrigem Blutungsrisiko ca. 24 h, mit hohem Risiko ca. 48 h (Dabigatran bei eingeschränkter Nierenfunktion länger)',
       'Eingriffe mit sehr niedrigem Blutungsrisiko (z. B. Zahnextraktion, Katarakt, oberflächliche Haut-OP): Antikoagulation oft weiterführen',
-      'Phenprocoumon: ca. 5–7 Tage vorher absetzen (INR-Kontrolle); Bridging mit NMH nur bei hohem Thromboembolierisiko (mechanische Mitralklappe, Thromboembolie < 3 Monate, sehr hoher CHA₂DS₂-VA)',
+      'Phenprocoumon: ca. 5–7 Tage vorher absetzen (INR-Kontrolle); Bridging mit NMH nur bei hohem Thromboembolierisiko (mechanische Mitralklappe, Thromboembolie < 3 Monate, sehr hoher CHA₂DS₂-VA): NMH ab INR < 2, letzte Dosis 24 h präoperativ, postoperativ nach Blutstillung wieder, dann überlappend Phenprocoumon bis INR im Zielbereich',
       'Wiederbeginn nach Blutstillung: 6–24 h (niedriges) bzw. 48–72 h (hohes Blutungsrisiko)'
     ] }
   ],
@@ -73,7 +75,10 @@ STUDY_CONTENT.add({
     { q: 'Ziel-INR bei VHF oder VTE unter Phenprocoumon?', a: '2,0–3,0.' },
     { q: 'Antikoagulans der Wahl in der Schwangerschaft?', a: 'Niedermolekulares Heparin.' },
     { q: 'Warum Heparin überlappend zu Beginn der Phenprocoumontherapie?', a: 'Protein C fällt zuerst → initial prothrombotisch (Cumarinnekrose).' },
-    { q: 'Brauchen DOAK ein Bridging?', a: 'Nein.' }
+    { q: 'Brauchen DOAK ein Bridging?', a: 'Nein.' },
+    { q: 'Handelsnamen der häufigsten oralen Antikoagulanzien?', a: 'Phenprocoumon = Marcumar®, Apixaban = Eliquis®, Rivaroxaban = Xarelto®, Edoxaban = Lixiana®, Dabigatran = Pradaxa®; Enoxaparin = Clexane®.' },
+    { q: 'Wie schnell wirken Vitamin K und PPSB bei Phenprocoumon-Blutung?', a: 'PPSB sofort, Vitamin K erst nach ca. 12 h (Neusynthese der Faktoren).' },
+    { q: 'Mit welchem Laborwert überwachen Sie UFH, NMH und Phenprocoumon?', a: 'UFH: aPTT; NMH/Fondaparinux: Anti-Xa-Aktivität (nur bei Bedarf); Phenprocoumon: INR.' }
   ],
   pruefung: [
     { q: 'Ein Patient unter Phenprocoumon kommt mit INR 6 und Teerstuhl. Wie gehen Sie vor?', a: 'Es handelt sich um eine relevante gastrointestinale Blutung unter Überantikoagulation. Ich beurteile den Kreislauf nach ABCDE, lege zwei großlumige Zugänge, nehme Blutbild, Gerinnung und Kreuzblut ab und stabilisiere mit Volumen und bei Bedarf Erythrozytenkonzentraten. Phenprocoumon wird pausiert, und ich antagonisiere mit Vitamin K i.v. sowie PPSB, um die Gerinnung rasch zu normalisieren. Parallel gebe ich einen Protonenpumpenhemmer i.v. und veranlasse eine Notfall-Gastroskopie; später wird die Indikation zur Antikoagulation und ein Wechsel auf ein DOAK geprüft.' },

@@ -8,13 +8,13 @@ STUDY_CONTENT.add({
     'ESGE-Leitlinie Barrett-Ösophagus (Update 2023)',
     'Lyon-Konsensus 2.0 zur Refluxdiagnostik (2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 385–387', 'Lernkarten S. 274–277', '444 S. 358, 386'],
+  sources: ['Amboss-Zusammenfassung S. 385–387', 'Lernkarten S. 274–277', '444 S. 358, 386', 'Innere Medizin in Frage und Antwort S. 18', 'Lehrbuch KP Medizin S. 35, 73, 175, 263', 'Radiologie und Strahlenschutz S. 15'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'GERD: Rückfluss von Mageninhalt verursacht störende Symptome und/oder Komplikationen; Prävalenz ca. 20 %',
       'Formen: NERD (Symptome ohne Erosionen, häufigste Form), erosive Refluxösophagitis (ERD), Komplikationen (Striktur, Barrett, Adenokarzinom); extraösophageale Manifestationen (Husten, Laryngitis, Asthma, Zahnerosionen)',
       'Ursachen: transiente Relaxationen und Insuffizienz des unteren Ösophagussphinkters, axiale Hiatushernie, gestörte Clearance',
-      'Risikofaktoren: Adipositas, Schwangerschaft, Rauchen, Alkohol, späte fettreiche Mahlzeiten, Medikamente (Kalziumantagonisten, Nitrate, Anticholinergika, Benzodiazepine, Theophyllin; NSAR schädigen die Schleimhaut), Sklerodermie'
+      'Risikofaktoren: Adipositas, Schwangerschaft, Rauchen, Alkohol, späte fettreiche Mahlzeiten, Medikamente (Kalziumantagonisten, Nitrate, Anticholinergika, trizyklische Antidepressiva, Benzodiazepine, Theophyllin; NSAR schädigen die Schleimhaut), Sklerodermie'
     ] },
     { h: 'Klinik & Diagnostik', points: [
       'Leitsymptome: Sodbrennen und saure Regurgitation, v. a. postprandial, im Liegen, beim Bücken; außerdem retrosternaler Schmerz, nächtlicher Husten, Heiserkeit',
@@ -28,7 +28,7 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Allgemein: Gewichtsreduktion, Kopfteil hochstellen (nächtliche Beschwerden), keine späten Mahlzeiten, Nikotin- und Alkoholverzicht, auslösende Speisen/Medikamente meiden',
       'PPI in Standarddosis (z. B. Pantoprazol 40 mg, Omeprazol 20 mg, Esomeprazol 40 mg) 30–60 min vor dem Frühstück; NERD/LA A–B 4 Wochen, LA C–D 8 Wochen',
-      'Danach Reduktion auf niedrigste wirksame Dosis oder Bedarfstherapie; LA C–D meist Dauertherapie und Kontroll-ÖGD (Abheilung, Barrett-Ausschluss)',
+      'Danach ausschleichen (sonst Säure-Rebound durch Hypergastrinämie) auf niedrigste wirksame Dosis oder Bedarfstherapie; LA C–D meist Dauertherapie und Kontroll-ÖGD (Abheilung, Barrett-Ausschluss)',
       'Alginate/Antazida ergänzend bei Durchbruchsbeschwerden; Prokinetika spielen kaum eine Rolle',
       'PPI-Langzeit-NW: Clostridioides-difficile-Infektion, Pneumonie, Magnesium-, B12-, Eisenmangel, Frakturrisiko – Indikation regelmäßig prüfen',
       'Laparoskopische Fundoplikatio (Nissen 360° oder partiell Toupet 270°) + Hiatoplastik: bei gesicherter GERD und PPI-Unverträglichkeit, Volumenreflux trotz PPI, Patientenwunsch gegen Dauertherapie, großer Hernie; NW: Dysphagie, Gas-Bloat-Syndrom, Teleskopphänomen, Vagusverletzung'
@@ -45,7 +45,7 @@ STUDY_CONTENT.add({
       'Paraösophageale Hernie: Kardia an normaler Stelle, Fundus gleitet neben den Ösophagus; Extrem: Upside-down-Magen; Komplikationen: Inkarzeration, Volvulus, Cameron-Ulzera mit Anämie',
       'Mischhernie: axial + paraösophageal',
       'Symptomatische paraösophageale und Mischhernien: laparoskopische Reposition, Bruchsackresektion, Hiatoplastik (ggf. Netz) und Fundoplikatio/Gastropexie; akute Inkarzeration → Notfall',
-      'Diagnose: ÖGD (Z-Linie > 2 cm oberhalb des Zwerchfellschnürrings), Breischluck, CT'
+      'Diagnose: ÖGD (Z-Linie > 2 cm oberhalb des Zwerchfellschnürrings), Breischluck, CT; Zufallsbefund im Röntgen-Thorax: Luftblase mit Spiegel hinter dem Herzen'
     ] },
     { h: 'Differenzialdiagnosen', points: [
       'Kardial: ACS, Angina pectoris, Perikarditis',

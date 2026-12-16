@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['hyperthyreose'],
   title: 'Hyperthyreose',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'ETA-Leitlinie Management der Basedow-Hyperthyreose (European Thyroid Association, 2018)',
@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ETA-Leitlinie Amiodaron-assoziierte Schilddrüsenfunktionsstörungen (European Thyroid Association, 2018)',
     'S2k-Leitlinie Operative Therapie benigner Schilddrüsenerkrankungen (CAEK/DGAV, AWMF 088-007, 2015)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 164–165', 'Lernkarten S. 74–77', '444 S. 420–428'],
+  sources: ['Amboss-Zusammenfassung S. 164–165', 'Lernkarten S. 74–77', '444 S. 420–428', 'Innere Medizin in Frage und Antwort S. 87–89', 'Lehrbuch KP Medizin S. 47, 205–207', 'Last Minute Pharmakologie S. 113–115'],
   summary: [
     { h: 'Ursachen & Pathophysiologie', points: [
       'Morbus Basedow (häufigste Ursache bei Jüngeren, Frauen ≫ Männer): stimulierende TSH-Rezeptor-Autoantikörper (TRAK) → diffuse Struma, Hyperthyreose; extrathyreoidal endokrine Orbitopathie und selten prätibiales Myxödem',
@@ -22,7 +22,7 @@ STUDY_CONTENT.add({
       'Kardial: Sinustachykardie, Vorhofflimmern (bei Älteren oft einziges Zeichen), Hypertonie mit großer Amplitude, Angina pectoris, Herzinsuffizienz',
       'Neuromuskulär/psychisch: feinschlägiger Tremor, Hyperreflexie, Unruhe, Reizbarkeit, Schlafstörungen, proximale Myopathie; Osteoporose; Zyklusstörungen',
       'Merseburger Trias (Basedow): Struma, Tachykardie, Exophthalmus; Basedow-Struma mit Schwirren',
-      'Endokrine Orbitopathie: Lidretraktion (Dalrymple-Zeichen), Lidschlag selten, Exophthalmus, Doppelbilder, Fremdkörpergefühl, Bindehautreizung; Rauchen verschlechtert sie stark; Optikuskompression → Visusverlust (Notfall)',
+      'Endokrine Orbitopathie (klinisch bei ca. 40 % der Basedow-Patienten, eigene Autoimmunerkrankung, kann der Hyperthyreose auch vorausgehen oder folgen; meist beidseits): Augenzeichen Dalrymple (Sklerensaum oberhalb der Iris beim Geradeausblick), Graefe (Oberlid bleibt beim Blick nach unten zurück), Stellwag (seltener Lidschlag), Möbius (Konvergenzschwäche); Exophthalmus, Doppelbilder, Fremdkörpergefühl, Bindehautreizung; Rauchen verschlechtert sie stark; Optikuskompression → Visusverlust (Notfall)',
       'Apathische Hyperthyreose bei alten Menschen: Gewichtsverlust, Schwäche, Vorhofflimmern ohne typische Zeichen'
     ] },
     { h: 'Diagnostik', points: [
@@ -30,6 +30,7 @@ STUDY_CONTENT.add({
       'Antikörper: TRAK (Basedow, > 90 %, beweisend und Verlaufsparameter), TPO-AK (Basedow häufig, Hashimoto sehr häufig)',
       'Sonographie (Volumen: Frauen ≤ 18 ml, Männer ≤ 25 ml): Basedow diffus echoarm mit starker Hypervaskularisation („Inferno“); Autonomie: Knoten; de Quervain: unscharf begrenzte echoarme, schmerzhafte Areale',
       'Szintigraphie (⁹⁹ᵐTc-Pertechnetat): Uptake diffus ↑ bei Basedow, fokal „heiß“ beim autonomen Adenom; Uptake ↓ bei Thyreoiditis, Jodexzess und Hyperthyreosis factitia (dann Thyreoglobulin ↓)',
+      'Nach jodhaltigem Kontrastmittel ist eine Szintigraphie für ca. 4–6 Wochen nicht verwertbar (Jod blockiert den Tracer-Uptake)',
       'Vor jodhaltigem Kontrastmittel bei älteren Patienten TSH bestimmen; Begleitdiagnostik: EKG (Vorhofflimmern), Blutbild und Leberwerte vor Thyreostatika'
     ] },
     { h: 'Therapie', points: [
@@ -38,20 +39,21 @@ STUDY_CONTENT.add({
       'Nebenwirkungen: Exanthem, Pruritus, Arthralgien, Cholestase/Hepatitis, Agranulozytose (selten, meist in den ersten Monaten: Fieber, Halsschmerzen, Aphthen → sofort absetzen und Blutbild); Propylthiouracil: schwere Hepatotoxizität',
       'Basedow: Thyreostatika 12–18 Monate, dann Auslassversuch; Remission bei etwa der Hälfte; hoher TRAK, große Struma, Rauchen, Rezidiv → definitive Therapie (totale Thyreoidektomie oder Radiojodtherapie), danach lebenslang Levothyroxin; langfristige niedrig dosierte Thiamazol-Therapie ist eine Alternative',
       'Funktionelle Autonomie: nach Euthyreose definitive Therapie (Radiojod oder Operation), da keine Spontanremission; OP bei großer Struma mit Kompression oder Malignomverdacht (kalter Knoten)',
-      'Radiojodtherapie (¹³¹I): Wirkung nach Wochen bis Monaten; kontraindiziert in Schwangerschaft/Stillzeit, Schwangerschaft erst nach mehreren Monaten; kann eine aktive Orbitopathie verschlechtern (Steroidprophylaxe); Operation nur in Euthyreose',
+      'Radiojodtherapie (¹³¹I, β-Strahler, HWZ 8 Tage): Wirkung nach Wochen bis Monaten, daher Thyreostatika vorübergehend weiter; NW Strahlenthyreoiditis, Sialadenitis, später Hypothyreose (kein erhöhtes Karzinomrisiko); kontraindiziert in Schwangerschaft/Stillzeit, Schwangerschaft erst nach mehreren Monaten; kann eine aktive Orbitopathie verschlechtern (Steroidprophylaxe); Operation nur in Euthyreose – präoperativ ggf. zusätzlich hochdosiertes Jodid für ca. 5–10 Tage („Plummerung“, Wolff-Chaikoff-Effekt: hemmt die Hormonfreisetzung rasch, aber nur vorübergehend)',
       'Thyreoiditis de Quervain: keine Thyreostatika – NSAR, bei starken Beschwerden Prednisolon, β-Blocker'
     ] },
     { h: 'Thyreotoxische Krise & Jodkontamination', points: [
       'Lebensbedrohliche Dekompensation (Letalität hoch), Auslöser v. a. Jod (Kontrastmittel, Amiodaron), Infektionen, Operation in Hyperthyreose, Absetzen der Thyreostatika',
       'Stadien nach Herrmann: I Tachykardie/Vorhofflimmern, Fieber, Schwitzen, Erbrechen, Diarrhö, Exsikkose, Tremor, Agitation · II zusätzlich Bewusstseinsstörung, Desorientierung, Psychose · III Koma, Kreislaufversagen',
-      'Therapie Intensivstation: Thiamazol hochdosiert i. v. + Natriumperchlorat (hemmt Jodaufnahme), Propranolol (bzw. kurz wirksamer β-Blocker i. v.), Hydrocortison i. v. (relative NNR-Insuffizienz, hemmt Konversion), Volumen, Kühlung und Antipyrese (Paracetamol; kein ASS, da es T4 aus der Eiweißbindung verdrängt), Thromboseprophylaxe',
+      'Therapie Intensivstation: Thiamazol hochdosiert i. v. + Natriumperchlorat (hemmt Jodaufnahme), Propranolol (bzw. kurz wirksamer β-Blocker i. v.), Hydrocortison i. v. (relative NNR-Insuffizienz, hemmt Konversion), Volumen (ca. 3–4 l/d) und hohe Kalorienzufuhr, Kühlung und Antipyrese (Paracetamol; kein ASS, da es T4 aus der Eiweißbindung verdrängt), Thromboseprophylaxe; bei Jodkontamination ggf. Lithium (hemmt die Hormonfreisetzung)',
       'Bei Versagen: frühe totale Thyreoidektomie, ggf. Plasmapherese',
-      'Jodhaltiges Kontrastmittel bei latenter Hyperthyreose/Autonomie: Prophylaxe mit Natriumperchlorat (vor bis einige Tage nach KM), bei manifester Hyperthyreose zusätzlich Thiamazol; Alternative MRT mit Gadolinium (jodfrei)'
+      'Jodhaltiges Kontrastmittel: bei unauffälliger Schilddrüse (auch > 60 J. mit normalem TSH) keine Prophylaxe; bei latenter Hyperthyreose/Knotenstruma/Autonomie Natriumperchlorat (z. B. 3 × 20 Tropfen ab 2–4 h vorher für ca. 14 Tage), bei manifester Hyperthyreose zusätzlich Thiamazol; Alternative MRT mit Gadolinium (jodfrei)'
     ] },
     { h: 'Schwangerschaft, Orbitopathie & Prüfungsfalle', points: [
       'Schwangerschaft: niedrigste wirksame Dosis; im 1. Trimenon Propylthiouracil (Thiamazol/Carbimazol embryopathisch), danach ggf. Wechsel auf Thiamazol; Ziel fT4 im oberen Normbereich; TRAK plazentagängig → fetale/neonatale Hyperthyreose; keine Radiojodtherapie',
       'Endokrine Orbitopathie: Rauchstopp, Euthyreose, Tränenersatz, Selen bei leichter Form; aktive mittelschwere bis schwere Form → i. v. Methylprednisolon-Pulstherapie, ggf. plus Mycophenolat; Orbitabestrahlung, Dekompression bei Optikuskompression',
       'Falle: Szintigraphie unterscheidet Basedow/Autonomie (Uptake ↑) von Thyreoiditis/Factitia (Uptake ↓) – Thyreostatika helfen bei Thyreoiditis nicht',
+      'Differenzialdiagnosen der Symptome: Panikstörung/Angst, Phäochromozytom, klimakterische Beschwerden, Drogen (Kokain, Amphetamine), primäre Herzrhythmusstörung; im Alter Tumorleiden, Depression, Demenz',
       'Falle: Bei jedem neuen Vorhofflimmern und unklarem Gewichtsverlust im Alter TSH bestimmen',
       'Falle: Keine OP und kein jodhaltiges Kontrastmittel bei unbehandelter Hyperthyreose'
     ] }
@@ -72,6 +74,9 @@ STUDY_CONTENT.add({
     { q: 'Prophylaxe vor Jodkontrastmittel bei Autonomie?', a: 'Natriumperchlorat (ggf. plus Thiamazol).' },
     { q: 'Welcher β-Blocker bei Hyperthyreose und warum?', a: 'Propranolol – nicht selektiv, hemmt zusätzlich die Konversion von T4 zu T3.' },
     { q: 'Warum kein ASS in der thyreotoxischen Krise?', a: 'Es verdrängt Schilddrüsenhormon aus der Proteinbindung – mehr freies Hormon.' },
+    { q: 'Was zeigt das Graefe-Zeichen?', a: 'Das Oberlid bleibt beim Blick nach unten zurück (endokrine Orbitopathie).' },
+    { q: 'Was ist die „Plummerung“?', a: 'Hochdosiertes Jodid ca. 5–10 Tage vor Schilddrüsen-OP: hemmt rasch, aber nur vorübergehend die Hormonfreisetzung.' },
+    { q: 'Wie lange ist eine Szintigraphie nach jodhaltigem Kontrastmittel nicht aussagekräftig?', a: 'Etwa 4–6 Wochen.' },
     { q: 'Definitive Therapie bei funktioneller Autonomie?', a: 'Radiojodtherapie oder Operation nach Erreichen der Euthyreose.' }
   ],
   pruefung: [

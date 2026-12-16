@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'WSES-Leitlinie Diagnose und Behandlung der akuten Appendizitis (Jerusalem, 2020)',
     'EAES-Konsensus Diagnostik und Therapie der akuten Appendizitis (2016)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 346–350', 'Lernkarten S. 250–251', '444 S. 313–320'],
+  sources: ['Amboss-Zusammenfassung S. 346–350', 'Lernkarten S. 250–251', '444 S. 313–320', 'Lehrbuch KP Medizin S. 119, 258–259'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Entzündung der Appendix vermiformis; häufigste Ursache des akuten Abdomens, Lebenszeitrisiko ca. 7–8 %, Gipfel 10.–30. Lebensjahr',
@@ -19,7 +19,7 @@ STUDY_CONTENT.add({
       'Viszeraler Schmerz epigastrisch/periumbilikal → nach ca. 4–24 h Wanderung in den rechten Unterbauch (somatischer Schmerz)',
       'Übelkeit, Erbrechen, Appetitlosigkeit, Wind-/Stuhlverhalt, subfebrile Temperatur',
       'Perforation: kurzzeitige Schmerzlinderung, dann diffuser Schmerz mit Peritonitis',
-      'Atypisch: retrozäkale Lage (Flanke, Psoas-Zeichen), Schwangerschaft (Schmerz höher), Kinder und Ältere (wenig Symptome, frühe Perforation)'
+      'Atypisch: retrozäkale Lage (häufigste Lage überhaupt; Flanke, Psoas-Zeichen), Lage im kleinen Becken (Douglas-Schmerz, Dysurie, Diarrhö), Schwangerschaft (Schmerz höher), Kinder und Ältere (wenig Symptome, frühe Perforation)'
     ] },
     { h: 'Untersuchung', points: [
       'McBurney-Punkt: laterales Drittel zwischen Nabel und rechter Spina iliaca anterior superior; Lanz-Punkt: rechtes Drittel der Linie zwischen beiden Spinae',
@@ -35,11 +35,11 @@ STUDY_CONTENT.add({
       'Diagnose bleibt primär klinisch; gynäkologisches Konsil bei Frauen'
     ] },
     { h: 'Therapie', points: [
-      'Standard: laparoskopische Appendektomie (3 Trokare, diagnostische Laparoskopie inkl. Genitale, Ligatur der Basis z. B. Röder-Schlinge, Bergebeutel); offen über Wechselschnitt, Stumpf mit Tabaksbeutelnaht versenkt',
+      'Standard: laparoskopische Appendektomie (3 Trokare, selten Single-Port über den Nabel; diagnostische Laparoskopie inkl. Genitale, Ligatur der Basis z. B. Röder-Schlinge, Bergebeutel); offen über Wechselschnitt, Stumpf mit Tabaksbeutelnaht versenkt',
       'Gefäß: A. appendicularis aus A. ileocolica (A. mesenterica superior); Leitstruktur offen: Taenia libera zum Zäkum',
       'Unkomplizierte Appendizitis: OP innerhalb von ca. 24 h; präoperativ Single-Shot-Antibiose, postoperativ keine Antibiose',
       'Komplizierte Appendizitis: Appendektomie, Spülung, Antibiose (z. B. Piperacillin/Tazobactam oder Cefuroxim/Ceftriaxon + Metronidazol) für 3–5 Tage postoperativ',
-      'Alternative bei unkomplizierter Appendizitis ohne Appendikolith: primär antibiotische Therapie nach Aufklärung (Rezidivrisiko ca. 25–40 % in 5 Jahren)',
+      'Alternative bei unkomplizierter Appendizitis ohne Appendikolith: primär antibiotische Therapie nach Aufklärung (Rezidivrisiko ca. 25–40 % in 5 Jahren); engmaschige klinische Kontrollen – tritt Abwehrspannung auf, sofort appendektomieren',
       'Perityphlitischer Abszess: CT-/sonographisch gesteuerte Drainage + Antibiose; Intervallappendektomie nicht routinemäßig, bei Patienten ≥ 40 Jahre Koloskopie/CT zum Tumorausschluss'
     ] },
     { h: 'Komplikationen & DD', points: [

@@ -10,17 +10,20 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
     'Baveno-VII-Konsensus Portale Hypertension (2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 526–527', '444 S. 140 (Betablocker, Merke Einschleichen/Ausschleichen)'],
+  sources: ['Amboss-Zusammenfassung S. 526–527', '444 S. 140 (Betablocker, Merke Einschleichen/Ausschleichen)', 'Lehrbuch KP Medizin S. 108, 319', 'Last Minute Pharmakologie S. 25–27, 53, 82', '50 EKG-Fälle S. 155'],
   summary: [
     { h: 'Wirkmechanismus', points: [
       'Kompetitive Hemmung von β-Adrenozeptoren',
       'β₁ (Herz): negativ chrono-, ino-, dromo- und bathmotrop → O₂-Verbrauch ↓ (antiischämisch), Frequenz ↓, antiarrhythmisch (Klasse II); Niere: Renin ↓ → RR ↓',
       'β₂-Blockade (unerwünscht bei den meisten Indikationen): Bronchokonstriktion, periphere Vasokonstriktion, Glykogenolyse ↓',
-      'Kardioselektivität (β₁) ist dosisabhängig und geht bei hohen Dosen teilweise verloren'
+      'Kardioselektivität (β₁) ist dosisabhängig und geht bei hohen Dosen teilweise verloren',
+      'Blutdrucksenkung über HZV ↓ und Renin ↓; anfangs steigt der periphere Widerstand (ungehemmte α-Wirkung) – deshalb bei pAVK vasodilatierende Betablocker (Carvedilol, Nebivolol) bevorzugen',
+      'Begriffe: chronotrop = Frequenz, dromotrop = Überleitung, inotrop = Kontraktionskraft, bathmotrop = Erregbarkeit, lusitrop = Relaxation'
     ] },
     { h: 'Wichtige Substanzen', points: [
       'β₁-selektiv: Metoprolol (hepatisch, CYP2D6), Bisoprolol (hoch selektiv, hepatisch + renal), Nebivolol (zusätzlich NO-vermittelte Vasodilatation), Atenolol (hydrophil, renal – Dosis bei Niereninsuffizienz anpassen)',
-      'Esmolol, Landiolol: i.v., sehr kurz wirksam – Frequenzkontrolle auf der Intensivstation/perioperativ',
+      'Esmolol (HWZ ca. 9 min), Landiolol (HWZ ca. 3–4 min): i.v., sehr kurz wirksam – Frequenzkontrolle auf der Intensivstation/perioperativ',
+      'Partielle intrinsische Aktivität (Pindolol, Celiprolol, Acebutolol): ohne belegten Vorteil – Prognosenutzen bei KHK/HFrEF nur für reine Antagonisten',
       'Unselektiv: Propranolol (Hyperthyreose, portale Hypertension, Migräneprophylaxe, essenzieller Tremor, infantile Hämangiome)',
       'Carvedilol: β₁ + β₂ + α₁ (vasodilatierend) – Herzinsuffizienz, portale Hypertension',
       'Sotalol: Betablocker + Klasse-III-Wirkung (K⁺-Kanal) → QT-Verlängerung, Torsade-de-pointes-Gefahr'
@@ -28,15 +31,15 @@ STUDY_CONTENT.add({
     { h: 'Indikationen', points: [
       'HFrEF (Prognose!): nur Bisoprolol (Zieldosis 10 mg/d), Metoprololsuccinat (190 mg/d), Carvedilol (25 mg 2×/d) oder Nebivolol (10 mg/d) – niedrig beginnen, alle 2 Wochen steigern',
       'KHK/stabile Angina, Z. n. Myokardinfarkt (v. a. bei reduzierter EF), ACS ohne Zeichen der Herzinsuffizienz',
-      'Tachykarde Rhythmusstörungen: Frequenzkontrolle bei Vorhofflimmern, supraventrikuläre Tachykardien',
+      'Tachykarde Rhythmusstörungen: Frequenzkontrolle bei Vorhofflimmern (Ziel in Ruhe < 110/min, bei Beschwerden < 80/min; Kombination mit Digitalis gut verträglich, nie mit Verapamil/Diltiazem), supraventrikuläre Tachykardien',
       'Hypertonie bei Begleitindikation (KHK, Herzinsuffizienz, Tachykardie, Schwangerschaft: Metoprolol)',
-      'Weitere: Hyperthyreose/thyreotoxische Krise (Propranolol), Primär- und Sekundärprophylaxe von Ösophagusvarizenblutungen (Propranolol, Carvedilol), Migräneprophylaxe, Glaukom (Timolol-Augentropfen)'
+      'Weitere: hypertrophe obstruktive Kardiomyopathie (LVOT-Gradient ↓), Hyperthyreose/thyreotoxische Krise (Propranolol – hemmt zusätzlich die periphere Umwandlung T4 → T3), Primär- und Sekundärprophylaxe von Ösophagusvarizenblutungen (Propranolol, Carvedilol), Migräneprophylaxe, Glaukom (Timolol-Augentropfen)'
     ] },
     { h: 'Nebenwirkungen', points: [
       'Bradykardie, AV-Block, Hypotonie, akute Verschlechterung einer dekompensierten Herzinsuffizienz',
       'Bronchospasmus (v. a. unselektive), kalte Extremitäten, Verschlechterung von Raynaud/pAVK, erektile Dysfunktion, Müdigkeit, Albträume',
       'Maskierung einer Hypoglykämie (Tachykardie, Tremor fehlen – Schwitzen bleibt), verzögerte Erholung',
-      'Provokation/Verschlechterung einer Psoriasis; Lipide ↑ (Triglyzeride)',
+      'Provokation/Verschlechterung einer Psoriasis oder Myasthenia gravis; Lipide ungünstig (Triglyzeride ↑, HDL ↓); depressive Verstimmung',
       'Abruptes Absetzen → Rebound mit Tachykardie, Angina, Infarkt → immer ein- und ausschleichen'
     ] },
     { h: 'Kontraindikationen', points: [
@@ -66,6 +69,8 @@ STUDY_CONTENT.add({
     { q: 'Antidot bzw. spezifische Therapie bei Betablocker-Intoxikation?', a: 'Glukagon i.v., dazu Atropin, Katecholamine, hoch dosiert Insulin + Glukose, Schrittmacher.' },
     { q: 'Indikationen für Propranolol?', a: 'Hyperthyreose, portale Hypertension, Migräneprophylaxe, essenzieller Tremor, infantile Hämangiome.' },
     { q: 'Warum kein Betablocker vor α-Blockade beim Phäochromozytom?', a: 'Ungehemmte α-Stimulation → hypertensive Krise.' },
+    { q: 'Was bedeutet lusitrop bzw. bathmotrop?', a: 'Lusitrop = Relaxation des Myokards; bathmotrop = Erregbarkeit (Reizschwelle).' },
+    { q: 'Welche Betablocker bevorzugen Sie bei pAVK?', a: 'Vasodilatierende: Carvedilol oder Nebivolol (bei kritischer Ischämie meiden).' },
     { q: 'Gefährliche Kombination mit Betablockern?', a: 'Verapamil oder Diltiazem (AV-Block, Bradykardie).' }
   ],
   pruefung: [

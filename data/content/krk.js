@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'G-BA-Richtlinie Organisierte Krebsfrüherkennung – Darmkrebs (oKFE-RL, Stand 2025)',
     'ESMO-Leitlinien Lokalisiertes Kolonkarzinom (2020) und Metastasiertes kolorektales Karzinom (2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 378–382', 'Lernkarten S. 333–337', '444 S. 327–335'],
+  sources: ['Amboss-Zusammenfassung S. 378–382', 'Lernkarten S. 333–337', '444 S. 327–335', 'Innere Medizin in Frage und Antwort S. 29', 'Lehrbuch KP Medizin S. 41, 187–189'],
   summary: [
     { h: 'Definition, Epidemiologie, Risiko', points: [
       'Kolonkarzinom > 16 cm, Rektumkarzinom ≤ 16 cm ab Anokutanlinie (starre Rektoskopie); Rektum in Drittel: oberes 12–16 cm, mittleres 6–12 cm, unteres < 6 cm; Analkanal = Analkarzinom (Plattenepithel)',
@@ -21,13 +21,14 @@ STUDY_CONTENT.add({
       'Keine Frühsymptome; Blut im/auf dem Stuhl, Änderung der Stuhlgewohnheiten (paradoxe Diarrhö, Bleistiftstühle), „falsche Freunde“, Eisenmangelanämie (v. a. rechtsseitig), B-Symptome, tastbarer Tumor, Ileus als Spätsymptom',
       'Kolon und oberes/mittleres Rektum: V. portae → Leber (häufigste Fernmetastase); unteres Rektum zusätzlich V. cava → Lunge',
       'Lymphogen: entlang der versorgenden Gefäße (mesenterial, paraaortal), tiefes Rektum auch Beckenwand und inguinal',
-      'Hämorrhoiden bei rektalem Blut: immer koloskopischer Karzinomausschluss'
+      'Hämorrhoiden bei rektalem Blut: immer koloskopischer Karzinomausschluss',
+      'Linksseitige Tumoren machen früher Beschwerden (engeres Lumen, eingedickter Stuhl → Stenosezeichen bis Ileus) und haben eine bessere Prognose; rechtsseitige bleiben lange stumm (flüssiger Stuhl) und fallen oft erst durch Anämie oder tastbaren Tumor auf'
     ] },
     { h: 'Diagnostik & Staging', points: [
       'Komplette Koloskopie mit Biopsie (Goldstandard, synchrone Zweittumoren in ca. 5 %); falls nicht passierbar: CT-Kolonographie und Koloskopie 3–6 Monate postoperativ',
       'CEA präoperativ (Ausgangswert für Nachsorge), DRU, CT Thorax/Abdomen (Leber, Lunge)',
-      'Rektum: starre Rektoskopie (Höhe), MRT Becken (T-Stadium, Abstand zur mesorektalen Faszie/MRF, Lymphknoten, EMVI); Endosonographie bei frühen Tumoren',
-      'TNM: T1 Submukosa, T2 Muscularis propria, T3 Subserosa/perikolisches Fett, T4a viszerales Peritoneum, T4b Nachbarorgane; N1 1–3, N2 ≥ 4 Lymphknoten',
+      'Rektum: starre Rektoskopie (Höhe), MRT Becken (T-Stadium, Abstand zur mesorektalen Faszie/MRF, Lymphknoten, EMVI); Endosonographie bei frühen Tumoren; bei Verdacht auf Infiltration Zystoskopie bzw. gynäkologische Untersuchung',
+      'TNM: T1 Submukosa, T2 Muscularis propria, T3 Subserosa/perikolisches Fett, T4a viszerales Peritoneum, T4b Nachbarorgane; N1 1–3, N2a 4–6, N2b ≥ 7 Lymphknoten; M1a ein Organ, M1b mehrere Organe, M1c Peritoneum',
       'UICC: I = T1–2 N0; II = T3–4 N0; III = N+; IV = M1',
       'Metastasiert: RAS-, BRAF-, MSI/MMR- (und HER2-)Status bestimmen; Tumorkonferenz'
     ] },
@@ -42,7 +43,7 @@ STUDY_CONTENT.add({
       'cT1 Low-Risk: lokale Vollwandexzision (transanal) möglich; cT1–2 N0: primäre OP mit TME',
       'Mittleres/unteres Drittel cT3–4 oder cN+: neoadjuvante Therapie – Kurzzeitbestrahlung 5 × 5 Gy oder Radiochemotherapie (ca. 50 Gy + 5-FU/Capecitabin); bei Hochrisiko (MRF+, T4, N2, EMVI) totale neoadjuvante Therapie (TNT) mit zusätzlicher Chemotherapie',
       'Oberes Drittel: in der Regel wie Kolonkarzinom primär operieren (PME), neoadjuvant nur bei Risiko',
-      'OP: (tiefe) anteriore Rektumresektion mit totaler (mittleres/unteres Drittel) bzw. partieller mesorektaler Exzision (oberes Drittel), meist protektives Ileostoma; Sphinkterinfiltration → abdominoperineale Rektumexstirpation mit endständigem Kolostoma',
+      'OP: (tiefe) anteriore Rektumresektion mit totaler (mittleres/unteres Drittel) bzw. partieller mesorektaler Exzision (oberes Drittel), meist protektives Ileostoma; aboraler Sicherheitsabstand oberes Drittel 5 cm, mittleres/unteres Drittel 1–2 cm (mit TME); Sphinkterinfiltration → abdominoperineale Rektumexstirpation mit endständigem Kolostoma',
       'Klinische Komplettremission nach neoadjuvanter Therapie: „Watch & Wait“ mit engmaschiger Kontrolle als Option nach Aufklärung',
       'Folgestörungen: LARS (Low-anterior-Resection-Syndrom), Blasen-/Sexualfunktionsstörung (Nervenschonung)'
     ] },
@@ -65,6 +66,7 @@ STUDY_CONTENT.add({
     { text: 'Koloskopie-Anspruch für Frauen jetzt ebenfalls ab 50 Jahren (früher Männer 50, Frauen 55).', ref: 'G-BA oKFE-RL 2025' },
     { text: 'Rektumkarzinom-Staging primär mit MRT Becken (MRF-Abstand); totale neoadjuvante Therapie bei Hochrisiko und „Watch & Wait“ bei klinischer Komplettremission sind neue Optionen.', ref: 'S3-Leitlinie KRK 2025' },
     { text: 'Adjuvanz Stadium III: CAPOX 3 Monate bei Low-Risk (T1–3 N1) ausreichend (IDEA); Stadium II mit MSI-high keine Adjuvanz.', ref: 'S3-Leitlinie KRK; ESMO 2020' },
+    { text: 'Lehrbuch KP: adjuvante Chemotherapie „bei Mikrosatelliteninstabilität“ und nach Rektumresektion grundsätzlich „analog zum Kolon“. Richtig: MSI-high im Stadium II spricht gegen eine Fluoropyrimidin-Adjuvanz; nach neoadjuvanter Radiochemotherapie ist eine Adjuvanz nur eine Einzelfallentscheidung, nach totaler neoadjuvanter Therapie entfällt sie.', ref: 'S3-Leitlinie KRK 2025' },
     { text: 'MSI-high metastasiert: Erstlinie Immuntherapie (Pembrolizumab) statt Chemotherapie.', ref: 'S3-Leitlinie KRK 2025; ESMO 2023' }
   ],
   flashcards: [
@@ -78,7 +80,8 @@ STUDY_CONTENT.add({
     { q: 'Wozu dient CEA?', a: 'Ausgangswert vor OP und Verlaufs-/Rezidivmarker in der Nachsorge, nicht zum Screening.' },
     { q: 'Wann Anti-EGFR-Antikörper?', a: 'Nur bei RAS-Wildtyp, bevorzugt linksseitige Tumoren.' },
     { q: 'Koloskopie bei Verwandtem 1. Grades (Index mit 48 erkrankt)?', a: 'Mit 38 Jahren (10 Jahre vorher), spätestens 40–45.' },
-    { q: 'Konsequenz eines positiven iFOBT?', a: 'Komplette Koloskopie.' }
+    { q: 'Konsequenz eines positiven iFOBT?', a: 'Komplette Koloskopie.' },
+    { q: 'Warum fallen linksseitige Kolonkarzinome früher auf?', a: 'Engeres Lumen und eingedickter Stuhl → frühe Stenosezeichen (Stuhlunregelmäßigkeiten, Ileus); rechts bleibt der Stuhl flüssig.' }
   ],
   pruefung: [
     { q: 'Ein 64-jähriger Mann hat seit Wochen Blut im Stuhl, Müdigkeit und 4 kg Gewichtsverlust. Wie gehen Sie vor?', a: 'Ich vermute ein kolorektales Karzinom, auch wenn bekannte Hämorrhoiden vorliegen. Ich erhebe Anamnese mit Stuhlgewohnheiten, B-Symptomen und Familienanamnese und untersuche den Bauch und rektal-digital. Labor umfasst Blutbild mit Eisenstatus, Leberwerte und CEA. Entscheidend ist die komplette Koloskopie mit Biopsie. Bei Karzinomnachweis folgt das Staging mit CT Thorax und Abdomen, beim Rektumkarzinom zusätzlich starre Rektoskopie und MRT Becken, und anschließend die Vorstellung in der Tumorkonferenz.' },

@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESO-Leitlinie Management der spontanen intrazerebralen Blutung (ESO 2014)',
     'Querschnitts-Leitlinien Therapie mit Blutkomponenten und Plasmaderivaten (Bundesärztekammer 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 252–254', '444 S. 610–612'],
+  sources: ['Amboss-Zusammenfassung S. 252–254', '444 S. 610–612', 'Lehrbuch KP Medizin S. 66, 251'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [

@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S1-Leitlinie Therapie der Migräneattacke und Prophylaxe der Migräne (DGN/DMKG, AWMF 030-057, 2022)',
     'Internationale Kopfschmerzklassifikation ICHD-3 (International Headache Society, 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 231–234'],
+  sources: ['Amboss-Zusammenfassung S. 231–234', 'Last Minute Pharmakologie S. 32, 37, 133–134'],
   summary: [
     { h: 'Einteilung & Red Flags', points: [
       'Primäre Kopfschmerzen (Kopfschmerz ist die Erkrankung): Spannungskopfschmerz (häufigster), Migräne, Clusterkopfschmerz und andere trigeminoautonome Kopfschmerzen',
@@ -24,15 +24,17 @@ STUDY_CONTENT.add({
       'Attacken 4–72 h, meist einseitig, pulsierend, mittel bis stark, Verstärkung durch körperliche Aktivität; Übelkeit/Erbrechen, Photo- und Phonophobie; Frauen : Männer ≈ 3 : 1',
       'Aura (ca. 15–20 %): voll reversible visuelle (Flimmerskotom, Fortifikationen), sensible oder sprachliche Symptome, sich über ≥ 5 min ausbreitend, Dauer 5–60 min, danach Kopfschmerz',
       'Akuttherapie leicht–mittel: ASS 900–1000 mg, Ibuprofen 400–600 mg, Diclofenac, Naproxen, Paracetamol 1000 mg oder Kombination ASS/Paracetamol/Koffein; bei Übelkeit Metoclopramid 10 mg oder Domperidon',
-      'Mittel–schwer: Triptane (z. B. Sumatriptan 50–100 mg p. o., 6 mg s. c., nasal), früh in der Kopfschmerzphase (nicht in der Aura); kontraindiziert bei KHK, Z. n. Schlaganfall/TIA, pAVK, unkontrollierter Hypertonie; ggf. Kombination Triptan + NSAR; Alternativen Lasmiditan, Gepante',
+      'Mittel–schwer: Triptane (z. B. Sumatriptan 50–100 mg p. o., 6 mg s. c., nasal), früh in der Kopfschmerzphase (nicht in der Aura); kontraindiziert bei KHK, Z. n. Schlaganfall/TIA, pAVK, unkontrollierter Hypertonie; ggf. Kombination Triptan + NSAR; Alternativen Lasmiditan, Gepante; Wirkung über 5-HT1B/1D-Agonismus (Vasokonstriktion, weniger neurogene Entzündung); bei Wiederkehrkopfschmerz zweite Dosis frühestens nach 2 h; nie mit Ergotamin kombinieren (Ergotamine sind den Triptanen unterlegen)',
+      'Notaufnahme: ASS 1000 mg i. v. oder Sumatriptan 6 mg s. c., jeweils mit Metoclopramid i. v.; Status migraenosus (Attacke > 72 h): Dexamethason 10 mg oder Prednisolon 50–100 mg; keine Opioide',
+      'Kinder: Ibuprofen oder Paracetamol, kein ASS (Reye-Syndrom); Schwangerschaft: Paracetamol, ASS/Ibuprofen nur bis Ende des 2. Trimenons, Sumatriptan möglich; Migräne mit Aura = Kontraindikation für östrogenhaltige Kontrazeptiva (Schlaganfallrisiko)',
       'Prophylaxe bei ≥ 3 belastenden Attacken/Monat, langen/schweren Attacken oder Übergebrauchsgefahr: Betablocker (Metoprolol, Propranolol), Flunarizin, Amitriptylin, Topiramat (teratogen – Schwangerschaftsverhütung), OnabotulinumtoxinA (chronische Migräne), CGRP-(Rezeptor-)Antikörper (Erenumab, Fremanezumab, Galcanezumab, Eptinezumab) und Gepante; Valproat nicht bei Frauen im gebärfähigen Alter',
       'Nicht-medikamentös: Ausdauersport, regelmäßiger Schlaf-Wach-Rhythmus und Mahlzeiten, Entspannungsverfahren (progressive Muskelrelaxation), Stressmanagement, Kopfschmerztagebuch'
     ] },
     { h: 'Spannungs- & Clusterkopfschmerz', points: [
       'Spannungskopfschmerz: beidseitig, drückend-ziehend („Schraubstock“, „Band“), leicht bis mittel, keine Verstärkung durch Bewegung, keine Übelkeit (allenfalls Licht- oder Lärmempfindlichkeit); episodisch oder chronisch (≥ 15 Tage/Monat)',
       'Therapie Spannungskopfschmerz: ASS, Ibuprofen, Paracetamol, Pfefferminzöl topisch; Prophylaxe bei chronischer Form: Amitriptylin, Ausdauersport, Entspannung',
-      'Clusterkopfschmerz: Männer bevorzugt, streng einseitig orbital/temporal, vernichtend, 15–180 min, bis 8 ×/Tag, oft nachts zur gleichen Zeit, in Episoden (Wochen–Monate); ipsilaterale autonome Zeichen (Tränenfluss, konjunktivale Injektion, Rhinorrhö, Horner-Syndrom, Lidödem); motorische Unruhe (Patient läuft umher – Migränepatient liegt ruhig im Dunkeln)',
-      'Akut: 100 % Sauerstoff 12–15 l/min über Maske mit Reservoir für 15 min, Sumatriptan 6 mg s. c. oder Zolmitriptan nasal; Prophylaxe: Verapamil (EKG-Kontrollen wegen AV-Block), überbrückend Prednisolon, Lithium; Auslöser Alkohol meiden'
+      'Clusterkopfschmerz: Männer bevorzugt, streng einseitig orbital/temporal, vernichtend, 15–180 min, bis 8 ×/Tag, oft nachts zur gleichen Zeit, in Episoden (Wochen–Monate); ipsilaterale autonome Zeichen (Tränenfluss, konjunktivale Injektion, Rhinorrhö, Horner-Syndrom, Lidödem); motorische Unruhe (Patient läuft umher – Migränepatient liegt ruhig im Dunkeln); NSAR und Opioide wirken beim Cluster nicht',
+      'Akut: 100 % Sauerstoff 12–15 l/min über Maske mit Reservoir für 15 min, Sumatriptan 6 mg s. c. oder Zolmitriptan nasal, alternativ Lidocain intranasal; Prophylaxe: Verapamil (EKG-Kontrollen wegen AV-Block), überbrückend Prednisolon, Lithium; Auslöser Alkohol meiden'
     ] },
     { h: 'Wichtige sekundäre Kopfschmerzen', points: [
       'Subarachnoidalblutung: Donnerschlagkopfschmerz, Meningismus, Übelkeit, Vigilanzminderung → cCT (in den ersten 6 h sehr sensitiv), bei negativem CT LP (Xanthochromie), CT-Angiographie',
@@ -46,7 +48,8 @@ STUDY_CONTENT.add({
       'Kopfschmerz bei Medikamentenübergebrauch: Kopfschmerz an ≥ 15 Tagen/Monat bei Einnahme von Triptanen, Opioiden oder Kombinationsanalgetika an ≥ 10 Tagen/Monat bzw. einfachen Analgetika an ≥ 15 Tagen/Monat über > 3 Monate',
       'Therapie: Aufklärung, Medikamentenpause (Entzug), Beginn einer Prophylaxe; Faustregel: Schmerz-/Migränemittel an höchstens 10 Tagen pro Monat',
       'Falle: Erster Migräneanfall mit Aura bei > 50-Jährigem oder Aura mit Lähmung → TIA/Schlaganfall ausschließen',
-      'Falle: Opioide sind bei primären Kopfschmerzen ungeeignet (Übergebrauch, Abhängigkeit)'
+      'Falle: Opioide sind bei primären Kopfschmerzen ungeeignet (Übergebrauch, Abhängigkeit)',
+      'Falle: Triptane nur für die Attacke, nie zur Prophylaxe – Betablocker nur zur Prophylaxe, nicht in der Attacke'
     ] }
   ],
   updates: [
@@ -64,6 +67,8 @@ STUDY_CONTENT.add({
     { q: 'Was ist ein Donnerschlagkopfschmerz und woran denken Sie?', a: 'Maximale Intensität innerhalb 1 min – Subarachnoidalblutung bis zum Beweis des Gegenteils.' },
     { q: 'Definition Kopfschmerz bei Medikamentenübergebrauch?', a: '≥ 15 Kopfschmerztage/Monat, Triptane/Kombinationspräparate ≥ 10 Tage bzw. einfache Analgetika ≥ 15 Tage/Monat über > 3 Monate.' },
     { q: 'Migräneprophylaxe der ersten Wahl (Beispiele)?', a: 'Metoprolol/Propranolol, Flunarizin, Topiramat, Amitriptylin; CGRP-Antikörper bei Versagen.' },
+    { q: 'Therapie des Status migraenosus?', a: 'Attacke > 72 h: Dexamethason 10 mg oder Prednisolon 50–100 mg (dazu Antiemetikum).' },
+    { q: 'Migräneakuttherapie in der Notaufnahme?', a: 'ASS 1000 mg i. v. oder Sumatriptan 6 mg s. c., jeweils mit Metoclopramid i. v.' },
     { q: 'Kopfschmerz + Claudicatio masticatoria bei 75-Jähriger?', a: 'Riesenzellarteriitis – BSG/CRP, sofort Glukokortikoide.' }
   ],
   pruefung: [

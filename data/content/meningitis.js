@@ -10,14 +10,14 @@ STUDY_CONTENT.add({
     'RKI-Ratgeber Meningokokken-Erkrankungen und STIKO-Empfehlungen zur Chemoprophylaxe und Impfung (RKI/STIKO 2024)',
     'Infektionsschutzgesetz §§ 6, 7 (Meldepflicht, Stand 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 273–275', '444 S. 613–618'],
+  sources: ['Amboss-Zusammenfassung S. 273–275', '444 S. 613–618', 'Innere Medizin in Frage und Antwort S. 115', 'Lehrbuch KP Medizin S. 67–68, 253–254'],
 
   summary: [
     { h: 'Definition & Erreger', points: [
       'Meningitis = Entzündung der Hirn- und Rückenmarkshäute; Meningoenzephalitis bei Mitbeteiligung des Gehirns (Bewusstseinsstörung, Herdzeichen, Anfälle)',
       'Bakteriell beim Erwachsenen: Pneumokokken (häufigste, oft nach Otitis/Sinusitis/Pneumonie, Liquorfistel), Meningokokken (junge Erwachsene, Gemeinschaftseinrichtungen), Listerien (> 50 Jahre, Schwangere, Immunsuppression, Alkohol), seltener H. influenzae',
       'Neugeborene: B-Streptokokken, E. coli, Listerien; nosokomial/postoperativ (Shunt, Neurochirurgie): Staphylokokken, gramnegative Erreger',
-      'Viral (häufigste Meningitis, meist gutartig): Enteroviren, HSV-2, VZV, FSME, HIV, Mumps; subakut: Tuberkulose, Borrelien, Kryptokokken'
+      'Viral (häufigste Meningitis, meist gutartig): Enteroviren, HSV-2, VZV, FSME, HIV, Mumps; subakut: Tuberkulose, Borrelien, Kryptokokken; bei Immunsuppression zusätzlich an Kryptokokken, Candida, CMV/HSV und Listerien denken; chronisch-lymphozytär auch Meningeosis carcinomatosa/lymphomatosa'
     ] },
     { h: 'Klinik', points: [
       'Klassische Trias Fieber – Kopfschmerz – Meningismus (oft nicht komplett), dazu Bewusstseinsstörung, Lichtscheu, Erbrechen, Anfälle, Hirnnervenausfälle',

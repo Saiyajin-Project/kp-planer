@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Onkopedia-Leitlinie Chronische Myeloische Leukämie (DGHO 2018)',
     'WHO-Klassifikation hämatolymphatischer Neoplasien, 5. Auflage (WHO 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 195–196', 'Lernkarten S. 149–152'],
+  sources: ['Amboss-Zusammenfassung S. 195–196', 'Lernkarten S. 149–152', 'Innere Medizin in Frage und Antwort S. 50', 'Lehrbuch KP Medizin S. 225', 'Last Minute Pharmakologie S. 146–147'],
   summary: [
     { h: 'Definition & Pathogenese', points: [
       'Myeloproliferative Neoplasie einer pluripotenten Stammzelle mit erhaltener Ausreifung: massive Vermehrung v. a. der Granulopoese.',
@@ -17,7 +17,7 @@ STUDY_CONTENT.add({
       'Philadelphia-Chromosom kommt auch bei ca. 20–25 % der ALL des Erwachsenen vor.'
     ]},
     { h: 'Phasen & Klinik', points: [
-      'Chronische Phase (ca. 90 % bei Diagnose): oft Zufallsbefund; Müdigkeit, Gewichtsverlust, Nachtschweiß, Druckgefühl im linken Oberbauch durch (teils massive) Splenomegalie, Milzinfarkte.',
+      'Chronische Phase (ca. 90 % bei Diagnose): oft Zufallsbefund; Müdigkeit, Gewichtsverlust, Nachtschweiß, Druckgefühl im linken Oberbauch durch (teils massive) Splenomegalie (bis ins kleine Becken); Milzinfarkt mit akutem linksseitigem Oberbauchschmerz, auskultatorisch evtl. perisplenitisches Reibegeräusch.',
       'Akzelerationsphase (ELN: 15–29 % Blasten, Basophile ≥ 20 %, therapieunabhängige Thrombozytopenie, neue klonale Aberrationen): zunehmende Anämie, Thrombozytopenie. Nach WHO 2022 wird diese Phase nicht mehr abgegrenzt („Hochrisiko-Merkmale“).',
       'Blastenkrise/Blastenphase (WHO ≥ 20 %, ELN ≥ 30 % Blasten oder extramedulläre Blasten): Bild einer akuten Leukämie, ca. ⅔ myeloisch, ⅓ lymphatisch – Prognose schlecht.',
       'Leukostase bei extremer Leukozytose: Sehstörungen, Dyspnoe, Priapismus, Thrombosen.',

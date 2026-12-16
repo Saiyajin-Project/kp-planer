@@ -12,13 +12,14 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
     'ESC/EAS-Leitlinie Dyslipidämien (ESC/EAS 2019, Focused Update 2025)'
   ],
-  sources: ['444 S. 129–144 (Medikamente in der Kardiologie: Antikoagulanzien, Heparine, TAH, Diuretika, RAAS, Calciumantagonisten, Betablocker, Amiodaron, Glykoside, Sympathomimetika, Atropin, Statine)'],
+  sources: ['444 S. 129–144 (Medikamente in der Kardiologie: Antikoagulanzien, Heparine, TAH, Diuretika, RAAS, Calciumantagonisten, Betablocker, Amiodaron, Glykoside, Sympathomimetika, Atropin, Statine)', 'Lehrbuch KP Medizin S. 25, 156 (Antihypertensiva nach Begleiterkrankung)'],
   summary: [
     { h: 'Arterielle Hypertonie', points: [
       'Erste Wahl: ACE-Hemmer oder Sartan + Calciumantagonist (Dihydropyridin) und/oder thiazidartiges Diuretikum – meist gleich als Zweierkombination in einer Tablette (Single-Pill)',
       'Stufe 3: Dreierkombination A + C + D; resistente Hypertonie: zusätzlich Spironolacton',
       'Betablocker bei besonderer Indikation: KHK, Herzinsuffizienz, Frequenzkontrolle bei Vorhofflimmern, junge Frauen mit Kinderwunsch (kein ACE-Hemmer)',
-      'Nie ACE-Hemmer + Sartan kombinieren (Doppelblockade: Hyperkaliämie, Nierenversagen)'
+      'Nie ACE-Hemmer + Sartan kombinieren (Doppelblockade: Hyperkaliämie, Nierenversagen)',
+      'Nach Begleiterkrankung: Diabetes/CKD mit Albuminurie → ACE-Hemmer/Sartan; Asthma → keine unselektiven Betablocker; Gicht → Thiazide/Schleifendiuretika meiden; fortgeschrittene CKD → keine kaliumsparenden Diuretika (Amilorid, Triamteren)'
     ] },
     { h: 'Herzinsuffizienz mit reduzierter EF (HFrEF)', points: [
       '„Vier Säulen“ mit Prognosenutzen, früh und parallel beginnen: ACE-Hemmer bzw. Sacubitril/Valsartan (ARNI), Betablocker (Bisoprolol, Metoprololsuccinat, Carvedilol, Nebivolol), Mineralokortikoid-Rezeptor-Antagonist, SGLT2-Hemmer (Dapagliflozin, Empagliflozin)',
@@ -58,7 +59,8 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Hypertonie: Kombinationstherapie (meist Single-Pill) bereits zu Beginn statt schrittweiser Monotherapie; Zielblutdruck bei Verträglichkeit systolisch 120–129 mmHg.', ref: 'ESC 2024 / ESH 2023' },
     { text: 'HFrEF: SGLT2-Hemmer sind vierte Säule, alle vier Klassen werden früh und parallel eingeleitet (nicht mehr streng nacheinander).', ref: 'ESC Herzinsuffizienz 2021/2023' },
-    { text: 'Vorhofflimmern: Schlaganfallrisiko nach CHA₂DS₂-VA (ohne Punkt für weibliches Geschlecht).', ref: 'ESC Vorhofflimmern 2024' }
+    { text: 'Vorhofflimmern: Schlaganfallrisiko nach CHA₂DS₂-VA (ohne Punkt für weibliches Geschlecht).', ref: 'ESC Vorhofflimmern 2024' },
+    { text: 'Das Lehrbuch rät, Betablocker bei Diabetes eher zu meiden. Kardioselektive Betablocker sind bei Diabetes erlaubt, wenn eine Indikation besteht (KHK, HFrEF, Vorhofflimmern); ungünstig ist nur die Kombination Betablocker + Thiazid bei metabolischem Syndrom bzw. hohem Diabetesrisiko.', ref: 'ESH 2023; ESC Hypertonie 2024' }
   ],
   flashcards: [
     { q: 'Welche Substanzklassen sind Erstlinie bei Hypertonie?', a: 'ACE-Hemmer/Sartane, Calciumantagonisten, Thiazid(-artige) Diuretika; Betablocker bei spezieller Indikation.' },
@@ -76,7 +78,8 @@ STUDY_CONTENT.add({
     { q: 'Welche Medikamente bekommt ein Patient nach einem Myokardinfarkt dauerhaft?', a: 'Nach einem Myokardinfarkt bekommt der Patient eine duale Plättchenhemmung aus ASS und Prasugrel oder Ticagrelor für in der Regel zwölf Monate, danach ASS lebenslang. Dazu kommt ein hoch dosiertes Statin mit dem Ziel eines LDL-Cholesterins unter 55 mg/dl. Bei eingeschränkter Pumpfunktion, Hypertonie oder Diabetes gebe ich einen ACE-Hemmer, bei reduzierter EF außerdem einen Betablocker, einen MRA und einen SGLT2-Hemmer. Zusätzlich gehören Nikotinverzicht, Bewegung und eine kardiologische Rehabilitation dazu.' },
     { q: 'Wie behandeln Sie einen Patienten mit neu diagnostizierter Hypertonie Grad 2?', a: 'Zunächst schließe ich sekundäre Ursachen und Endorganschäden aus und erfasse das kardiovaskuläre Gesamtrisiko. Neben Lebensstilmaßnahmen wie Salzreduktion, Gewichtsabnahme und Bewegung beginne ich nach ESH und ESC direkt mit einer Zweierkombination, zum Beispiel Ramipril mit Amlodipin, am besten in einer Tablette. Reicht das nicht, ergänze ich ein thiazidartiges Diuretikum wie Chlortalidon oder Indapamid. Bei resistenter Hypertonie kommt Spironolacton hinzu; nach ein bis zwei Wochen kontrolliere ich Kreatinin und Kalium.' },
     { q: 'Ein Patient unter Phenprocoumon soll Amiodaron bekommen. Was beachten Sie?', a: 'Amiodaron hemmt den Abbau von Phenprocoumon, sodass die INR deutlich steigt und Blutungen drohen. Ich kontrolliere deshalb die INR in den ersten Wochen engmaschig und reduziere die Phenprocoumondosis. Wegen der sehr langen Halbwertszeit hält die Interaktion auch nach dem Absetzen noch Wochen an. Außerdem prüfe ich vor Beginn Schilddrüse, Leberwerte, Lunge und QT-Zeit und denke an weitere Interaktionen mit Digoxin und Simvastatin.' },
-    { q: 'Welche Katecholamine kennen Sie und wann setzen Sie sie ein?', a: 'Adrenalin wirkt auf α- und β-Rezeptoren und ist das Mittel bei Reanimation mit 1 mg i.v. und bei Anaphylaxie mit 0,5 mg i.m. Noradrenalin wirkt vor allem auf α₁ und ist der Vasopressor der Wahl im septischen Schock. Dobutamin wirkt überwiegend auf β₁ und steigert die Kontraktilität, deshalb setze ich es beim kardiogenen Schock mit niedrigem Herzzeitvolumen ein. Alle Katecholamine verursachen Tachykardien und Arrhythmien und verlieren bei Dauergabe durch Rezeptor-Herunterregulation an Wirkung.' }
+    { q: 'Welche Katecholamine kennen Sie und wann setzen Sie sie ein?', a: 'Adrenalin wirkt auf α- und β-Rezeptoren und ist das Mittel bei Reanimation mit 1 mg i.v. und bei Anaphylaxie mit 0,5 mg i.m. Noradrenalin wirkt vor allem auf α₁ und ist der Vasopressor der Wahl im septischen Schock. Dobutamin wirkt überwiegend auf β₁ und steigert die Kontraktilität, deshalb setze ich es beim kardiogenen Schock mit niedrigem Herzzeitvolumen ein. Alle Katecholamine verursachen Tachykardien und Arrhythmien und verlieren bei Dauergabe durch Rezeptor-Herunterregulation an Wirkung.' },
+    { q: 'Welche Antihypertensiva bevorzugen oder meiden Sie bei bestimmten Begleiterkrankungen?', a: 'Bei KHK und Herzinsuffizienz setze ich bevorzugt Betablocker ein, bei Herzinsuffizienz zusätzlich ACE-Hemmer bzw. Sartan, MRA und bei Stauung Diuretika. Bei Diabetes und chronischer Nierenerkrankung mit Albuminurie sind ACE-Hemmer oder Sartane erste Wahl, weil sie die Proteinurie senken. Meiden würde ich unselektive Betablocker bei Asthma, Thiazide und Schleifendiuretika bei Gicht wegen der Harnsäureerhöhung und kaliumsparende Diuretika bei fortgeschrittener Niereninsuffizienz wegen Hyperkaliämie. Kardioselektive Betablocker sind bei Diabetes erlaubt; ungünstig ist dort vor allem die Kombination mit einem Thiazid.' }
   ],
   mcqs: [
     { q: 'Welches Medikament hat bei HFrEF keinen belegten Prognosenutzen?', options: ['Dapagliflozin', 'Furosemid', 'Bisoprolol', 'Spironolacton'], answer: 1, explain: 'A, C und D gehören zu den vier prognoseverbessernden Säulen. B richtig: Schleifendiuretika lindern Stauungssymptome, senken aber nicht die Sterblichkeit.' },

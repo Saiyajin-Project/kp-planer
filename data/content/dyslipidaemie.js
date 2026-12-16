@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['dyslipidaemie'],
   title: 'Dyslipidämien',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'ESC/EAS-Leitlinie Management der Dyslipidämien (ESC/EAS, 2019)',
     'ESC/EAS Focused Update Dyslipidämien (ESC/EAS, 2025)',
     'ESC-Leitlinie Kardiovaskuläre Prävention in der klinischen Praxis (ESC, 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 216', '444 S. 159–160'],
+  sources: ['Amboss-Zusammenfassung S. 216', '444 S. 159–160', 'Innere Medizin in Frage und Antwort S. 108', 'Lehrbuch KP Medizin S. 323', 'Last Minute Pharmakologie S. 117'],
   summary: [
     { h: 'Definition & Grundlagen', points: [
       'Dyslipidämie = Abweichung der Blutfette: Hypercholesterinämie (v. a. LDL-C ↑), Hypertriglyzeridämie, gemischte Formen, erniedrigtes HDL-C, erhöhtes Lipoprotein(a)',
@@ -20,11 +20,13 @@ STUDY_CONTENT.add({
       'Primär: familiäre Hypercholesterinämie (meist LDL-Rezeptor-Defekt, autosomal-dominant, LDL-C oft > 190 mg/dl, frühe KHK; Kaskadenscreening der Familie), familiäre kombinierte Hyperlipidämie, familiäre Hypertriglyzeridämie, Lp(a)-Erhöhung',
       'Sekundär: Typ-2-Diabetes/metabolisches Syndrom, Adipositas, Alkohol (TG), Hypothyreose (LDL), nephrotisches Syndrom, Cholestase, chronische Niereninsuffizienz, Schwangerschaft',
       'Medikamente: Glukokortikoide, Thiazide, nicht-selektive β-Blocker, Östrogene, Retinoide, Antipsychotika, Immunsuppressiva (Ciclosporin), antiretrovirale Therapie',
+      'Klassische Einteilung nach Fredrickson (Prüferfrage, heute für die Therapie kaum relevant): I Chylomikronen (Lipoproteinlipase-/Apo-C-II-Mangel) · IIa LDL (familiäre Hypercholesterinämie) · IIb LDL + VLDL (kombiniert) · III IDL/Remnants (Apo-E-Varianten, Dysbetalipoproteinämie) · IV VLDL (endogene Hypertriglyzeridämie) · V VLDL + Chylomikronen',
       'Vor Therapie immer sekundäre Ursachen ausschließen (mindestens TSH, Glukose/HbA1c, Kreatinin, Leberwerte, Urin-Eiweiß)'
     ] },
     { h: 'Klinik & Diagnostik', points: [
       'Meist symptomlos bis zum kardiovaskulären Ereignis (KHK, Herzinfarkt, Schlaganfall, pAVK)',
-      'Hinweise auf schwere Formen: Sehnenxanthome (Achillessehne, Fingerstrecksehnen), Xanthelasmen, Arcus lipoides vor dem 45. Lebensjahr, eruptive Xanthome und Lipaemia retinalis bei sehr hohen Triglyzeriden',
+      'Hinweise auf schwere Formen: Sehnenxanthome (Achillessehne, Fingerstrecksehnen), Xanthelasmen, Arcus lipoides vor dem 45. Lebensjahr, eruptive Xanthome und Lipaemia retinalis bei sehr hohen Triglyzeriden (Typ I, IV, V); tuberöse Xanthome und gelbe Handlinien bei Typ III',
+      'Trübes bis milchiges Serum ab etwa 400–500 mg/dl Triglyzeriden; Chylomikronen rahmen im Kühlschrank (über Nacht) als Schicht oben auf',
       'Hypertriglyzeridämie > 880–1000 mg/dl (10–11 mmol/l): hohes Risiko einer akuten Pankreatitis',
       'Lipidstatus: Gesamtcholesterin, LDL-C (berechnet oder direkt gemessen), HDL-C, Triglyzeride, Non-HDL-C; für Screening ist eine Nüchternabnahme nicht nötig (bei TG > 400 mg/dl nüchtern wiederholen bzw. LDL direkt messen)',
       'Gesamtrisiko schätzen: Personen mit ASCVD, Diabetes mit Endorganschaden, CKD oder familiärer Hypercholesterinämie sind automatisch hohes/sehr hohes Risiko; sonst SCORE2 (40–69 J.) bzw. SCORE2-OP (≥ 70 J.)'
@@ -66,6 +68,8 @@ STUDY_CONTENT.add({
     { q: 'Klinische Zeichen einer familiären Hypercholesterinämie?', a: 'Sehnenxanthome (Achillessehne), Xanthelasmen, früher Arcus lipoides, frühe KHK, LDL-C oft > 190 mg/dl.' },
     { q: 'Welche Laborwerte bei Myalgie unter Statin?', a: 'CK; Rhabdomyolyse bei CK > 10-fach der Norm plus Beschwerden.' },
     { q: 'Welche endokrine Ursache einer Hypercholesterinämie muss man ausschließen?', a: 'Hypothyreose (TSH).' },
+    { q: 'Fredrickson-Typ der familiären Hypercholesterinämie?', a: 'Typ IIa (LDL erhöht, LDL-Rezeptor-Defekt).' },
+    { q: 'Wodurch ist ein milchig-trübes Serum bedingt?', a: 'Triglyzeridreiche Lipoproteine (Chylomikronen, VLDL), ab ca. 400–500 mg/dl TG.' },
     { q: 'Welches Statin ist für CYP3A4-Interaktionen besonders anfällig?', a: 'Simvastatin (auch Lovastatin, Atorvastatin) – z. B. mit Clarithromycin, Azolen.' }
   ],
   pruefung: [

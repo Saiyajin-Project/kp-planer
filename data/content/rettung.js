@@ -8,18 +8,18 @@ STUDY_CONTENT.add({
     'ERC-Leitlinien Reanimation – Basismaßnahmen und Erste Hilfe (ERC/GRC 2021)',
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI, AWMF 001-020, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 282–286', 'Lernkarten S. 199–201', '444 S. 630–636'],
+  sources: ['Amboss-Zusammenfassung S. 282–286', 'Lernkarten S. 199–201', '444 S. 630–636', 'Lehrbuch KP Medizin S. 89–92, 288–292'],
   summary: [
     { h: 'Rettungskette & Notruf', points: [
       'Rettungskette: Sofortmaßnahmen/Absichern → Notruf 112 → Erste Hilfe → Rettungsdienst/Notarzt → Klinik',
       'Notruf nach 5 W: Wo ist es passiert? Was ist passiert? Wie viele Verletzte? Welche Verletzungen/Symptome? Warten auf Rückfragen',
-      'Eigenschutz zuerst: Unfallstelle absichern (Warndreieck, Warnweste), bei Gas nicht betreten, bei Elektrounfall erst Strom trennen',
+      'Eigenschutz zuerst: Unfallstelle absichern (Warndreieck, Warnweste), bei Gas nicht betreten, bei Elektrounfall erst Strom trennen; Verletzte aus dem Gefahrenbereich mit dem Rautek-Rettungsgriff bergen',
       'Bewusstlos mit normaler Atmung → stabile Seitenlage (Atemweg offen, Aspirationsschutz), regelmäßig Atmung kontrollieren; ohne normale Atmung → Reanimation',
       'Rettungsmittel: KTW (nur Patienten ohne gestörte Vitalfunktionen), RTW (Notfallpatienten), NEF (Notarzt ohne Patiententransport, Rendezvous-System), NAW, Rettungshubschrauber (RTH)'
     ] },
     { h: 'Primary Survey nach (c)ABCDE', points: [
       'Prinzip „Treat first what kills first“; nach jeder Intervention und bei Verschlechterung erneut bei A beginnen',
-      'c (critical bleeding): lebensbedrohliche äußere Blutung sofort stoppen – Druckverband, Wundpacking, Tourniquet',
+      'c (critical bleeding): lebensbedrohliche äußere Blutung sofort stoppen – Druckverband, Wundpacking (ggf. mit Hämostyptikum, z. B. Chitosan-Gaze), Tourniquet; ob das Tourniquet noch nötig ist, sobald möglich erneut prüfen',
       'A: Atemweg frei? Esmarch-Handgriff, Absaugen, Guedel-/Wendl-Tubus, supraglottische Atemwegshilfe oder Intubation; bei Trauma HWS-Immobilisation (manuelle Inline-Stabilisierung, ggf. Zervikalstütze)',
       'B: Atemfrequenz, SpO₂, Thoraxexkursion, Auskultation; O₂-Gabe; Spannungspneumothorax → Entlastung; offener Pneumothorax → an drei Seiten fixierter Verband; Fremdkörper (Messer) in situ belassen',
       'C: Puls, Rekapillarisierungszeit (normal < 2 s), Blutdruck, EKG; Blutungsquellen „Boden plus vier“ (außen, Thorax, Abdomen, Becken, lange Röhrenknochen); 2 großlumige Zugänge, sonst intraossär; Beckenschlinge bei instabilem Becken',
@@ -28,11 +28,13 @@ STUDY_CONTENT.add({
     { h: 'Präklinische Versorgung & Transport', points: [
       'Narkose/Intubation (als Rapid Sequence Induction) bei: Apnoe/Schnappatmung, Atemfrequenz < 6/min, SpO₂ < 90 % trotz O₂ und nach Ausschluss eines Spannungspneumothorax, schwerem SHT mit GCS ≤ 8, traumaassoziierter persistierender Hypotonie (RR sys < 90 mmHg), schwerem Thoraxtrauma mit respiratorischer Insuffizienz (AF > 29/min)',
       'Ultima Ratio bei „cannot intubate, cannot oxygenate“: Koniotomie (Durchtrennung des Lig. cricothyroideum zwischen Schild- und Ringknorpel)',
-      'Analgesie z. B. Fentanyl oder Esketamin titriert; Volumen: balancierte Kristalloide, restriktiv bei unkontrollierter Blutung',
+      'Analgesie z. B. Fentanyl, Esketamin oder Morphin titriert; Volumen: balancierte Kristalloide (Bolus beim Erwachsenen 500–1000 ml über 15–30 min, Kind 20 ml/kg, dann nach Wirkung), restriktiv bei unkontrollierter Blutung',
       'Frakturen grob reponieren (v. a. bei Durchblutungsstörung) und schienen; Vakuummatratze; sterile Wundabdeckung; Schutz vor Auskühlung',
-      'Zielklinik nach Verletzungsmuster (Traumazentrum im TraumaNetzwerk), strukturierte Übergabe an den Schockraum-Teamleiter'
+      'Einsatzstrategie: „Load and Go“ (vor Ort nicht stabilisierbar, z. B. penetrierende Verletzung, schweres SHT, instabiles Abdomen → sofort fahren), „Stay and Play“ (erst vor Ort stabilisieren, z. B. Reanimation, schwere Anaphylaxie, exazerbierte COPD), „Treat and Run“ (Maßnahmen während eines schnellen Transports, z. B. Polytrauma)',
+      'Zielklinik nach Verletzungsmuster (Traumazentrum im TraumaNetzwerk), bei STEMI Klinik mit Herzkatheterlabor, bei Schlaganfall Stroke Unit; strukturierte Übergabe an den Schockraum-Teamleiter'
     ] },
     { h: 'Polytrauma – Schockraum', points: [
+      'Ersteinschätzung in der Notaufnahme z. B. nach Manchester Triage System (MTS): 5 Stufen – rot sofort, orange ≤ 10 min, gelb ≤ 30 min, grün ≤ 90 min, blau ≤ 120 min; rot und orange beim Schwerverletzten über den Schockraum',
       'Polytrauma = gleichzeitig entstandene Verletzungen mehrerer Körperregionen, von denen eine oder die Kombination lebensbedrohlich ist',
       'Schockraumalarm z. B. bei Hochrasanztrauma, Sturz aus > 3 m Höhe, Ejektion aus dem Fahrzeug, Tod eines Mitfahrers, Einklemmung, Fußgänger/Radfahrer angefahren, Explosion sowie bei gestörten Vitalfunktionen',
       'Interdisziplinäres Team (Unfallchirurgie, Anästhesie, Radiologie) mit festgelegtem Teamleiter; Ablauf strukturiert nach ATLS-Prinzip (Primary Survey – Secondary Survey – definitive Versorgung)',
@@ -43,12 +45,12 @@ STUDY_CONTENT.add({
     { h: 'Blutung, Gerinnung & Damage Control', points: [
       'Letale Trias: Hypothermie, Azidose, Koagulopathie – Normothermie (gewärmte Infusionen, Wärmedecke), Azidosekorrektur, Normokalzämie (ionisiertes Ca²⁺ > 0,9 mmol/l)',
       'Tranexamsäure möglichst früh (innerhalb von 3 h nach Trauma): 1 g i. v. über 10 min, dann 1 g über 8 h',
-      'Permissive Hypotension bis zur chirurgischen Blutstillung: RR sys ca. 80–90 mmHg (MAP 50–60 mmHg); kontraindiziert bei SHT – dort MAP ≥ 80 mmHg bzw. Normotonie',
+      'Permissive Hypotension bis zur chirurgischen Blutstillung: RR sys ca. 80–90 mmHg (MAP 50–60 mmHg); kontraindiziert bei SHT – dort MAP ≥ 80 mmHg (etwa RR sys ≥ 110 mmHg) bzw. Normotonie',
       'Massivblutung: frühe Gabe von EK und Plasma (Verhältnis etwa 1:1 bis 2:1), Fibrinogen bei < 1,5 g/l, Thrombozyten bei Bedarf',
       'Damage-Control-Surgery: OP-Phase I nur lebensrettend (Blutstillung, Packing, Beckenzwinge, Notfalllaparotomie/-thorakotomie/-kraniotomie) → Stabilisierung auf der Intensivstation → OP-Phase II definitive Versorgung (Frakturen, Rekonstruktion)'
     ] },
     { h: 'Secondary Survey & Prüfungsfallen', points: [
-      'Secondary Survey: vollständige Untersuchung von Kopf bis Fuß, (Fremd-)Anamnese nach AMPLE (Allergien, Medikamente, Patientengeschichte, letzte Mahlzeit, Ereignis), gezielte Zusatzdiagnostik',
+      'Secondary Survey: vollständige Untersuchung von Kopf bis Fuß, (Fremd-)Anamnese nach AMPLE (Allergien, Medikamente, Patientengeschichte, letzte Mahlzeit, Ereignis; erweitert als SAMPLERss mit Symptomen, Risikofaktoren, Schwangerschaft/Stillen), Schmerzanamnese nach OPQRST (s. Thoraxschmerz), gezielte Zusatzdiagnostik',
       'Neuroprotektion beim SHT: Normoxie, Normokapnie, Normotonie, Oberkörper 30° hoch, Normoglykämie, Normothermie',
       'Falle: Hb ist in der Frühphase einer Blutung oft noch normal – Schockindex (HF/RR sys > 1), Laktat und Klinik zählen',
       'Falle: Ein unauffälliges eFAST schließt eine relevante Verletzung nicht aus – beim Schwerverletzten trotzdem CT',
@@ -61,6 +63,17 @@ STUDY_CONTENT.add({
     { text: 'Volumentherapie mit balancierten kristalloiden Lösungen; kolloidale Lösungen (v. a. HES) werden nicht mehr empfohlen.', ref: 'S3-Leitlinie Intravasale Volumentherapie (AWMF 001-020, 2020)' }
   ],
   notes: {
+    'Rautek-Rettungsgriff': 'Helfer greift von hinten unter den Achseln durch, fasst einen Unterarm des Verletzten und zieht ihn auf den eigenen Oberschenkeln aus der Gefahrenzone (z. B. aus dem Auto). Nur bei akuter Gefahr – sonst erst stabilisieren.',
+    'Hämostyptikum': 'Blutstillendes Mittel. Chitosan (aus Krabbenschalen) ist positiv geladen, zieht rote Blutkörperchen und Thrombozyten an und bildet rasch einen Pfropf – auch in tiefen Stich- oder Schusswunden als Tamponade.',
+    'Load and Go': 'Einsatzstrategie: kaum Zeit vor Ort, weil die lebensrettende Behandlung nur in der Klinik möglich ist (OP, Herzkatheter, Lyse).',
+    'Stay and Play': 'Einsatzstrategie: Erst am Einsatzort stabilisieren, weil der Transport ohne Behandlung gefährlicher wäre (z. B. laufende Reanimation).',
+    'Treat and Run': 'Mischform: Nur das Nötigste vor Ort, weitere Maßnahmen laufen während der Fahrt.',
+    'MTS': 'Manchester Triage System: in deutschen Notaufnahmen verbreitete Ersteinschätzung. Anhand von Leitsymptom und Indikatoren (Blutung, Schmerz, Bewusstsein, Temperatur) wird eine von 5 Farben mit maximaler Wartezeit vergeben.',
+    'SAMPLERss': 'Erweiterte Notfallanamnese: Symptome, Allergien, Medikamente, Patientengeschichte, letzte Mahlzeit, Ereignis, Risikofaktoren, Schwangerschaft/Stillen.',
+    'OPQRST': 'Schmerzanamnese: Onset (Beginn), Provokation/Linderung, Qualität, Radiation (Ausstrahlung), Severity (Stärke, z. B. NRS 0–10), Time (Verlauf).',
+    'STEMI': 'ST-Hebungsinfarkt: Herzinfarkt mit ST-Hebung im EKG. Braucht sofortige Herzkatheter-Wiedereröffnung, deshalb direkt in eine Klinik mit Katheterlabor.',
+    'COPD': 'Chronisch obstruktive Lungenerkrankung. Bei akuter Verschlechterung (Exazerbation) wird meist erst vor Ort mit Bronchodilatatoren und O₂ stabilisiert.',
+    'Stroke Unit': 'Spezialstation für Schlaganfälle mit Lyse- und Monitoringmöglichkeit. Der Transport dorthin verbessert nachweislich das Ergebnis.',
     'Rettungskette': 'Die Glieder greifen ineinander: Fällt eines aus (z. B. niemand setzt den Notruf ab), nützt auch die beste Klinik nichts. Deshalb zählt jede Minute vor Eintreffen des Rettungsdienstes.',
     'Eigenschutz zuerst': 'Ein verletzter Helfer ist ein zusätzlicher Patient und kann niemandem mehr helfen. Darum erst Gefahren (Verkehr, Strom, Gas, Feuer) ausschalten, dann helfen.',
     'stabile Seitenlage': 'Seitlich gelagert fallen Zunge und Erbrochenes nach vorn statt in den Rachen. So bleibt der Atemweg frei, obwohl die Schutzreflexe des Bewusstlosen fehlen.',
@@ -146,6 +159,9 @@ STUDY_CONTENT.add({
     { q: 'Dosis Tranexamsäure beim blutenden Trauma?', a: '1 g i. v. über 10 min innerhalb von 3 h nach Trauma, danach 1 g über 8 h.' },
     { q: 'Zielblutdruck bei permissiver Hypotension – und wann nicht?', a: 'RR sys ca. 80–90 mmHg bis zur Blutstillung; nicht beim Schädel-Hirn-Trauma.' },
     { q: 'Welcher Notfallzugang, wenn kein venöser Zugang gelingt?', a: 'Intraossärer Zugang (z. B. proximale Tibia oder Humeruskopf).' },
+    { q: 'Was bedeuten „Load and Go“ und „Stay and Play“?', a: 'Load and Go: sofort transportieren, weil nur die Klinik helfen kann (z. B. penetrierendes Trauma). Stay and Play: erst vor Ort stabilisieren (z. B. Reanimation).' },
+    { q: 'Welche Stufen hat das Manchester Triage System?', a: '5 Farben: rot sofort, orange 10 min, gelb 30 min, grün 90 min, blau 120 min.' },
+    { q: 'Welchen Bolus Kristalloide geben Sie initial bei Volumenmangel?', a: 'Erwachsene 500–1000 ml über 15–30 min, Kinder 20 ml/kg; dann Wirkung prüfen.' },
     { q: 'Unterschied NEF und RTW?', a: 'Das NEF bringt den Notarzt, transportiert aber keine Patienten; der RTW versorgt und transportiert Notfallpatienten.' }
   ],
   pruefung: [
@@ -155,6 +171,7 @@ STUDY_CONTENT.add({
     { q: 'Was verstehen Sie unter Damage Control Surgery?', a: 'Gemeint ist ein gestuftes Vorgehen beim instabilen Schwerverletzten. In einer kurzen ersten Operation werden nur lebensbedrohliche Probleme behoben, zum Beispiel Blutstillung durch Packing, Beckenstabilisierung oder Entlastung einer Hirnblutung. Danach wird der Patient auf der Intensivstation von Hypothermie, Azidose und Koagulopathie befreit. Die definitive Versorgung, etwa Osteosynthesen, erfolgt erst nach Stabilisierung in einer zweiten Phase.' }
   ],
   mcqs: [
+    { q: 'Welche Einsatzstrategie passt am ehesten zu einem Patienten mit Messerstichverletzung des Oberbauchs und fallendem Blutdruck?', options: ['Stay and Play', 'Load and Go', 'Erst vollständiger Secondary Survey vor Ort', 'Abwarten auf Rettungshubschrauber trotz kurzer Fahrzeit'], answer: 1, explain: 'B richtig: die Blutung ist nur chirurgisch stillbar, also schnell in die Klinik. A falsch: Stabilisieren vor Ort gelingt bei innerer Blutung nicht. C falsch: verzögert die Blutstillung. D falsch: bei kurzer Bodenfahrzeit kostet das Warten Zeit.' },
     { q: 'Welche Maßnahme hat beim Polytrauma mit spritzender Oberschenkelblutung die höchste Priorität?', options: ['Intubation', 'Anlage eines Tourniquets bzw. Kompression', 'Ganzkörper-CT', 'HWS-Immobilisation'], answer: 1, explain: 'B richtig: kritische äußere Blutungen werden nach cABCDE zuerst gestoppt. A falsch: Atemweg folgt nach der Blutstillung. C falsch: Diagnostik erst nach Stabilisierung. D falsch: wichtig, aber nachrangig gegenüber exsanguinierender Blutung.' },
     { q: 'Bei welchem Patienten ist permissive Hypotension kontraindiziert?', options: ['Milzruptur', 'Beckenfraktur', 'Schweres Schädel-Hirn-Trauma', 'Penetrierendes Bauchtrauma'], answer: 2, explain: 'C richtig: beim SHT braucht das Gehirn einen ausreichenden Perfusionsdruck. A, B und D falsch: bei unkontrollierter Blutung ohne SHT ist ein RR sys von 80–90 mmHg bis zur Blutstillung akzeptiert.' }
   ]

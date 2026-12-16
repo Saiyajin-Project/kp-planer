@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Heimenterale und heimparenterale Ernährung (DGEM, AWMF 073-021, 2024)',
     'ESPEN-Leitlinie Chronisches Darmversagen bei Erwachsenen (Update 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 364–365'],
+  sources: ['Amboss-Zusammenfassung S. 364–365', 'Last Minute Pharmakologie S. 102'],
   summary: [
     { h: 'Definition & Ursachen', points: [
       'Darmversagen: Resorptionskapazität reicht nicht, um Flüssigkeits-, Elektrolyt- oder Nährstoffbedarf ohne intravenöse Zufuhr zu decken',
@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
       'Ernährung: enterale Zufuhr so früh und viel wie möglich (Adaptationsreiz), häufige kleine Mahlzeiten, ergänzend oder komplett parenteral über getunnelten Katheter/Port',
       'Jejunostoma: hypotone Getränke begrenzen, stattdessen orale Rehydratationslösung mit hohem Natriumgehalt (≥ 90 mmol/l); mit erhaltenem Kolon: oxalatarme Kost, komplexe Kohlenhydrate',
       'Medikamente: PPI (v. a. Hypersekretionsphase), Loperamid vor den Mahlzeiten (oft höher dosiert), ggf. Opiumtinktur, Octreotid bei sehr hohem Output',
-      'GLP-2-Analogon Teduglutid: fördert Adaptation, senkt Bedarf an parenteraler Ernährung bei stabilem KDS mit PE-Abhängigkeit',
+      'GLP-2-Analogon Teduglutid: Zottenhöhe und Kryptentiefe ↑, Darmdurchblutung ↑ → fördert Adaptation, senkt Bedarf an parenteraler Ernährung bei stabilem KDS mit PE-Abhängigkeit',
       'Chirurgie: Wiederanschluss stillgelegter Darmabschnitte (Kontinuität), darmverlängernde Verfahren (z. B. STEP), Dünndarmtransplantation bei lebensbedrohlichen Komplikationen der parenteralen Ernährung'
     ] },
     { h: 'Komplikationen', points: [

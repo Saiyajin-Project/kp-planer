@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ERC-Leitlinien Kreislaufstillstand unter besonderen Umständen – Hyper-/Hypokaliämie (European Resuscitation Council 2021)',
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI/AWMF 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 184–188', '444 S. 471–481'],
+  sources: ['Amboss-Zusammenfassung S. 184–188', '444 S. 471–481', 'Innere Medizin in Frage und Antwort S. 58–59', 'Lehrbuch KP Medizin S. 197–198, 210–211, 239', 'Last Minute Pharmakologie S. 123', 'Medikamentenprofile S. 3–8, 16'],
 
   summary: [
     { h: 'Hyponatriämie (< 135 mmol/l)', points: [
@@ -36,22 +36,27 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Hyperkaliämie (> 5,0 mmol/l)', points: [
       'Zuerst Pseudohyperkaliämie ausschließen: Hämolyse, langes Stauen/Pumpen, Thrombozytose/Leukozytose',
+      'Azidose verschiebt Kalium nach extrazellulär (Austausch gegen H⁺); umgekehrt fällt Kalium bei Korrektur mit Insulin/Bicarbonat (z. B. Ketoazidose) gefährlich ab → Kalium unter Azidosetherapie mehrfach kontrollieren',
       'Ursachen: ANV/CKD, Medikamente (ACE-Hemmer, ARB, MRA/Spironolacton, Amilorid, NSAR, Trimethoprim/Cotrimoxazol, Heparin, Ciclosporin, Digitalisintoxikation), NNR-Insuffizienz, Azidose, Insulinmangel, Zellzerfall (Rhabdomyolyse, Hämolyse, Tumorlyse)',
       'Klinik: Muskelschwäche, Parästhesien, Paresen; Bradykardie, AV-Block, Kammerflimmern, Asystolie',
       'EKG: hohe spitze T-Wellen → PQ-Verlängerung, P-Abflachung → QRS-Verbreiterung → Sinuswellenmuster',
       'Notfall (K⁺ ≥ 6,5 oder EKG-Veränderungen): 1. Membranstabilisierung mit Calciumgluconat 10 % 30 ml (oder CaCl 10 % 10 ml) i. v.; 2. Shift: 10 IE Altinsulin + 25 g Glucose i. v., Salbutamol 10–20 mg vernebelt, NaHCO₃ nur bei metabolischer Azidose; 3. Elimination: Schleifendiuretikum (wenn Diurese), Kaliumbinder (Natrium-Zirkonium-Cyclosilikat, Patiromer, Polystyrolsulfonat), Hämodialyse',
-      'Unter Insulin-Glucose BZ engmaschig kontrollieren (Hypoglykämie)'
+      'Unter Insulin-Glucose BZ engmaschig kontrollieren (Hypoglykämie)',
+      'Hyperkaliämie-Risiko durch Kombination: ACE-Hemmer/ARB + Spironolacton/Eplerenon oder kaliumsparende Diuretika (Amilorid, Triamteren), besonders bei eingeschränkter Nierenfunktion; Diuretika im Vergleich: Schleife → K⁺ ↓, Na⁺ ↓, Ca²⁺ ↓; Thiazid → K⁺ ↓, Na⁺ ↓, Ca²⁺ ↑'
     ] },
     { h: 'Calciumstörungen', points: [
       'Normal Gesamt-Ca 2,2–2,65 mmol/l, ionisiert 1,15–1,35; Gesamt-Ca hängt vom Albumin ab: korrigiertes Ca = Ca + 0,02 × (40 − Albumin g/l)',
-      'Hypokalzämie: Hypoparathyreoidismus (nach Schilddrüsen-OP), Vitamin-D-Mangel, CKD, Pankreatitis, Hypomagnesiämie, Rhabdomyolyse, Massivtransfusion (Citrat); Klinik: Parästhesien perioral, Karpopedalspasmen, Chvostek-/Trousseau-Zeichen, Laryngospasmus, Krampfanfälle, QT-Verlängerung',
+      'Hypokalzämie: Hypoparathyreoidismus (nach Schilddrüsen-OP), Vitamin-D-Mangel, CKD, Pankreatitis, Hypomagnesiämie, Rhabdomyolyse, Massivtransfusion (Citrat); Klinik: Parästhesien perioral, Karpopedalspasmen, Chvostek-/Trousseau-Zeichen (Pfötchenstellung nach Aufpumpen der Blutdruckmanschette), Laryngospasmus, Krampfanfälle, QT-Verlängerung',
       'Therapie Hypokalzämie: akut Calciumgluconat 10 % 10–20 ml langsam i. v. (Vorsicht unter Digitalis), dann Infusion; chronisch oral Calcium + Vitamin D bzw. Calcitriol; Magnesium ausgleichen',
+      'Hyperventilationstetanie: Alkalose senkt das ionisierte Calcium bei normalem Gesamt-Calcium → beruhigen, Atmung verlangsamen lassen; Calcium i. v. nicht indiziert (Details: Blutgasanalyse)',
       'Hyperkalzämie: > 90 % primärer Hyperparathyreoidismus (PTH ↑) oder Malignom (PTH ↓: PTHrP, Osteolysen, Myelom); außerdem Vitamin-D-Intoxikation, Sarkoidose, Thiazide, Immobilisation',
       'Klinik: „Stein-, Bein-, Magenpein“ – Nephrolithiasis, Polyurie/Exsikkose, Knochenschmerzen, Übelkeit, Obstipation, Ulkus, Pankreatitis, Depression, Verwirrtheit; EKG: QT-Verkürzung; hyperkalzämische Krise (meist > 3,5 mmol/l) mit Exsikkose, Somnolenz bis Koma',
       'Therapie: NaCl 0,9 % reichlich (z. B. 3–4 l/d nach Herz-/Nierenfunktion), Furosemid nur nach Volumenausgleich bei Überwässerung, Bisphosphonat i. v. (Zoledronat, Dosis an Nierenfunktion anpassen) oder Denosumab, Calcitonin für raschen kurzfristigen Effekt, Glucocorticoide bei Vitamin-D-vermittelter Form (Sarkoidose, Lymphom), Dialyse bei Niereninsuffizienz'
     ] },
     { h: 'Exsikkose (Dehydratation)', points: [
       'Isoton (Na normal: Erbrechen, Diarrhö, Blutung), hypoton (Na ↓: Salzverlust, Ersatz nur mit Wasser), hyperton (Na ↑: Wassermangel, Fieber, Diabetes insipidus)',
+      'Verlustwege: Magen-Darm (Erbrechen, Diarrhö, Fisteln), Niere (Diuretika, Morbus Addison, osmotische Diurese), dritter Raum (Ileus, Pankreatitis), Haut (Schwitzen, Verbrennung), zu geringe Zufuhr (Säuglinge, Ältere)',
+      'Tägliche Wasserbilanz Erwachsener ca. 2,3 l: Einfuhr Trinken ca. 1,2 l + Nahrung ca. 0,8 l + Oxidationswasser ca. 0,3 l; Ausfuhr Urin ca. 1,4 l + Perspiratio insensibilis ca. 0,8 l (steigt bei Fieber) + Stuhl ca. 0,1 l',
       'Klinik: Durst, trockene Schleimhäute, stehende Hautfalten, Tachykardie, Hypotonie, Oligurie, Verwirrtheit; Kinder: eingesunkene Fontanelle, Weinen ohne Tränen',
       'Labor: Hämatokrit ↑, Harnstoff ↑ > Kreatinin, Natrium je nach Typ; Komplikationen: prärenales ANV, Thrombosen, Delir, Stürze',
       'Therapie: oral, sonst balancierte kristalloide Lösung i. v.; bei Herzinsuffizienz vorsichtig dosieren; Natrium bei hypo-/hypertoner Form langsam normalisieren'
@@ -78,7 +83,10 @@ STUDY_CONTENT.add({
     { q: 'Häufigste Ursache der Hyperkalzämie ambulant?', a: 'Primärer Hyperparathyreoidismus (stationär: Malignom).' },
     { q: 'EKG bei Hypo- bzw. Hyperkalzämie?', a: 'Hypokalzämie QT-Verlängerung, Hyperkalzämie QT-Verkürzung.' },
     { q: 'Albuminkorrektur des Calciums?', a: 'Ca korr. = Ca + 0,02 × (40 − Albumin g/l) mmol/l.' },
-    { q: 'Chvostek-Zeichen?', a: 'Beklopfen des N. facialis vor dem Ohr → Mundwinkelzucken (Hypokalzämie).' }
+    { q: 'Chvostek-Zeichen?', a: 'Beklopfen des N. facialis vor dem Ohr → Mundwinkelzucken (Hypokalzämie).' },
+    { q: 'Was passiert mit dem Kalium bei Korrektur einer Azidose mit Insulin/Bicarbonat?', a: 'Es fällt (Shift nach intrazellulär) – Hypokaliämiegefahr.' },
+    { q: 'Wie behandeln Sie eine Hyperventilationstetanie?', a: 'Beruhigen, Atmung verlangsamen; kein Calcium i. v.' },
+    { q: 'Wie hoch ist die Perspiratio insensibilis?', a: 'Ca. 800 ml/d beim Erwachsenen (mehr bei Fieber).' }
   ],
 
   pruefung: [

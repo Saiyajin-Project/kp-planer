@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['malaria'],
   title: 'Malaria',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S1-Leitlinie Diagnostik und Therapie der Malaria (DTG, AWMF 042-001, 2025)',
     'Empfehlungen zur Malariavorbeugung (DTG, jährlich aktualisiert, 2025)',
     'Infektionsschutzgesetz § 7 Abs. 3 – nichtnamentliche Meldepflicht für Plasmodium spp. (IfSG, Stand 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 212–213'],
+  sources: ['Amboss-Zusammenfassung S. 212–213', 'Last Minute Pharmakologie S. 196–197'],
   summary: [
     { h: 'Erreger & Übertragung', points: [
       'Protozoen der Gattung Plasmodium, übertragen durch den Stich der weiblichen Anopheles-Mücke (dämmerungs-/nachtaktiv); selten Transfusion, Nadelstich, konnatal.',
@@ -37,24 +37,27 @@ STUDY_CONTENT.add({
       'Komplizierte Malaria: Artesunat i. v. 2,4 mg/kg KG zu den Stunden 0, 12, 24, dann alle 24 h, mindestens 3 Gaben; danach bei oraler Einnahmefähigkeit vollständige orale ACT-Gabe. Supportiv: vorsichtige Flüssigkeitstherapie (Lungenödemgefahr), Glukosekontrolle, Fiebersenkung mit Paracetamol, ggf. Beatmung/Dialyse. Nach Artesunat Hb-Kontrollen über ca. 4 Wochen (verzögerte Hämolyse, PADH).',
       'Chinin i. v. (mit Doxycyclin oder Clindamycin) nur noch, wenn Artesunat nicht verfügbar ist – Nebenwirkungen Hypoglykämie, QT-Verlängerung, Cinchonismus. Austauschtransfusion wird nicht mehr empfohlen.',
       'Malaria tertiana: ACT (z. B. Artemether/Lumefantrin) oder – bei sicher chloroquinsensiblem Erreger – Chloroquin; anschließend Rezidivprophylaxe gegen Hypnozoiten mit Primaquin (z. B. 0,5 mg/kg/Tag über 14 Tage) – nur nach Ausschluss eines G6PD-Mangels, nicht in Schwangerschaft/Stillzeit.',
-      'Malaria quartana und P. knowlesi: ACT oder Chloroquin (keine Hypnozoiten, keine Primaquin-Nachbehandlung).'
+      'Malaria quartana und P. knowlesi: ACT oder Chloroquin (keine Hypnozoiten, keine Primaquin-Nachbehandlung); P. knowlesi wird wegen möglich schwerer Verläufe wie Malaria tropica behandelt.',
+      'Schwangerschaft: Malaria tropica auch im 1. Trimenon mit Artemether/Lumefantrin, komplizierte Malaria mit Artesunat i. v.; Primaquin und Doxycyclin kontraindiziert (Rezidivprophylaxe der Tertiana erst nach Schwangerschaft/Stillzeit).'
     ]},
     { h: 'Prävention (Reiseberatung)', points: [
       'Expositionsprophylaxe (wichtigste Maßnahme): Repellentien (DEET, Icaridin), lange helle Kleidung, imprägnierte Moskitonetze, klimatisierte Räume.',
       'Chemoprophylaxe in Gebieten mit hohem Risiko (v. a. Afrika südlich der Sahara): Atovaquon/Proguanil (1–2 Tage vor bis 7 Tage nach dem Aufenthalt), Doxycyclin (1–2 Tage vor bis 4 Wochen danach; in Deutschland off-label, Fotosensibilisierung, nicht in Schwangerschaft/bei Kindern < 8 Jahren) oder Mefloquin (1–3 Wochen vor bis 4 Wochen danach; neuropsychiatrische Nebenwirkungen, Kontraindikation Depression/Epilepsie).',
       'In Gebieten mit geringem Risiko ggf. notfallmäßige Selbstbehandlung (Stand-by) mit Artemether/Lumefantrin oder Atovaquon/Proguanil, wenn kein Arzt innerhalb von 48 h erreichbar ist.',
+      'Schwangere: von Reisen in Hochrisikogebiete abraten; wenn doch, Prophylaxe schon bei geringerem Risiko, am ehesten Mefloquin; keine Stand-by-Selbstbehandlung.',
       'Keine Prophylaxe schützt sicher – Fieber auch unter Prophylaxe abklären. Malaria-Impfstoffe (RTS,S, R21) sind für Kinder in Endemiegebieten, nicht für Reisende vorgesehen.'
     ]},
     { h: 'Differenzialdiagnosen & Prüfungsfalle', points: [
       'DD Fieber nach Tropenreise: Dengue (Thrombozytopenie, Exanthem), Typhus (relative Bradykardie), Rickettsiosen, Leptospirose, Amöbenleberabszess, Influenza/COVID-19, Hepatitis, HIV-Serokonversion, virale hämorrhagische Fieber.',
       'Prüfungsfalle: „Grippe“ oder „Gastroenteritis“ nach Afrikareise ohne Malariadiagnostik nach Hause schicken.',
       'Prüfungsfalle: ein negativer dicker Tropfen schließt Malaria nicht aus – wiederholen.',
-      'Prüfungsfalle: Primaquin nie ohne G6PD-Test (schwere Hämolyse).'
+      'Prüfungsfalle: Primaquin nie ohne G6PD-Test (schwere Hämolyse) – ebenso können Chinin, Chloroquin, Sulfonamide u. a. oxidierende Arzneimittel bei G6PD-Mangel eine Hämolyse auslösen.'
     ]}
   ],
   updates: [
     { text: 'Amboss: bei komplizierter Malaria Artesunat i. v. über 72 h, danach 7 Tage Doxycyclin. Nach Leitlinie Artesunat mindestens 3 Gaben (24 h), dann bei Besserung Wechsel auf eine vollständige orale ACT-Gabe (z. B. Artemether/Lumefantrin über 3 Tage); Doxycyclin ist Kombinationspartner nur bei Chinin-Therapie.', ref: 'S1-Leitlinie Malaria (DTG, AWMF 042-001, 2025)' },
-    { text: 'Amboss nennt Chloroquin als 1. Wahl bei Malaria quartana. Chloroquin ist bei P. malariae wirksam, in Deutschland wird aber für alle Nicht-falciparum-Formen zunehmend ebenfalls eine ACT eingesetzt (einheitliche Therapie, Chloroquin oft nicht vorrätig).', ref: 'S1-Leitlinie Malaria (DTG 2025)' }
+    { text: 'Amboss nennt Chloroquin als 1. Wahl bei Malaria quartana. Chloroquin ist bei P. malariae wirksam, in Deutschland wird aber für alle Nicht-falciparum-Formen zunehmend ebenfalls eine ACT eingesetzt (einheitliche Therapie, Chloroquin oft nicht vorrätig).', ref: 'S1-Leitlinie Malaria (DTG 2025)' },
+    { text: 'Last Minute Pharmakologie: Malaria tropica im 1. Trimenon mit Chinin + Clindamycin, Tertiana in der Schwangerschaft mit Chloroquin bzw. Chinin („kein ACT“); Artesunat in Deutschland nicht zugelassen. Heute: Artemether/Lumefantrin auch im 1. Trimenon (WHO 2022, DTG), Artesunat i. v. ist seit 2021 EU-weit zugelassen.', ref: 'S1-Leitlinie Malaria (DTG, AWMF 042-001, 2025); WHO Guidelines for Malaria 2022' }
   ],
   flashcards: [
     { q: 'Gefährlichste Malariaform und Erreger?', a: 'Malaria tropica durch Plasmodium falciparum.' },
@@ -67,6 +70,7 @@ STUDY_CONTENT.add({
     { q: 'Häufige Laborbefunde bei Malaria?', a: 'Thrombozytopenie, Hämolysezeichen (LDH ↑, Haptoglobin ↓), Anämie.' },
     { q: 'Ab welcher Parasitämie gilt Malaria als kompliziert?', a: '≥ 5 % befallene Erythrozyten (Hyperparasitämie).' },
     { q: 'Chemoprophylaxe der Wahl mit kurzer Nachlaufzeit?', a: 'Atovaquon/Proguanil (bis 7 Tage nach Rückkehr).' },
+    { q: 'Malaria tropica im 1. Trimenon – Therapie?', a: 'Artemether/Lumefantrin (komplizierte Malaria: Artesunat i. v.); kein Primaquin, kein Doxycyclin.' },
     { q: 'Meldepflicht bei Malaria?', a: 'Nichtnamentlich direkt an das RKI (§ 7 Abs. 3 IfSG).' }
   ],
   pruefung: [

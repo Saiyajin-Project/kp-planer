@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['gicht'],
   title: 'Gicht',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Gichtarthritis – fachärztliche Versorgung (DGRh, AWMF 060-005, 2016)',
     'EULAR-Empfehlungen zum Management der Gicht (EULAR, 2016)',
     'EULAR-Empfehlungen zur Diagnostik der Gicht (EULAR, 2018)'
   ],
-  sources: ['Lernkarten S. 98–101'],
+  sources: ['Lernkarten S. 98–101', 'Innere Medizin in Frage und Antwort S. 79, 103', 'Lehrbuch KP Medizin S. 59, 235–236', 'Last Minute Pharmakologie S. 119–120'],
   summary: [
     { h: 'Definition & Pathophysiologie', points: [
       'Hyperurikämie: Serumharnsäure oberhalb der Löslichkeitsgrenze (etwa > 6,8 mg/dl, in Lehrbüchern oft > 6,5 mg/dl); Gicht = Ablagerung von Natriumuratkristallen mit Entzündung (Arthritis, Tophi, Niere)',
@@ -22,7 +22,7 @@ STUDY_CONTENT.add({
       'Lokalisation: Großzehengrundgelenk (Podagra, häufigste Erstmanifestation), Sprunggelenk/Mittelfuß, Knie (Gonagra), Hand/Daumengrundgelenk (Chiragra)',
       'Auslöser: üppiges Essen, Alkohol, Fasten, Dehydratation, Operation/Trauma, Beginn von Diuretika oder Harnsäuresenkern',
       'Chronische Gicht (bei unzureichender Therapie): häufige Anfälle, Polyarthritis, Tophi (harte, weißlich-gelbe, schmerzlose Knoten an Ohrmuschel, Ellenbogen, Fingern, Achillessehne), Gelenkdestruktion',
-      'Niere: Uratnephrolithiasis, chronische Uratnephropathie; akute Harnsäurenephropathie beim Tumorlysesyndrom',
+      'Niere: Uratnephrolithiasis (Steine im Röntgen nicht schattengebend, im Nativ-CT sichtbar → Paket Urolithiasis), chronische Uratnephropathie („Gichtniere“, interstitielle Nephritis bis CKD); akute Harnsäurenephropathie beim Tumorlysesyndrom; Therapie: viel trinken, Harn mit Alkalizitrat auf pH ca. 6,5–7 alkalisieren, Harnsäure senken',
       'Komorbiditäten: Hypertonie, KHK, Herzinsuffizienz, Diabetes, metabolisches Syndrom, CKD – Gicht ist ein kardiovaskulärer Risikomarker'
     ] },
     { h: 'Diagnostik', points: [
@@ -34,7 +34,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie des Anfalls', points: [
       'Früh beginnen (am besten innerhalb von 12–24 h); Ruhigstellung, Hochlagern, Kühlen',
-      'Gleichwertige Erstlinienoptionen: niedrig dosiertes Colchicin (1 mg, nach 1 h 0,5 mg am ersten Tag, dann 0,5 mg bis 2–3×/d; Dosisreduktion bei Niereninsuffizienz und CYP3A4/P-gp-Hemmern) · NSAR (z. B. Naproxen, Ibuprofen, Diclofenac) ggf. mit PPI · Prednisolon etwa 30–35 mg/d für 3–5 Tage oder intraartikuläres Steroid',
+      'Gleichwertige Erstlinienoptionen: niedrig dosiertes Colchicin (hemmt über Mikrotubuli Migration und Phagozytose der Granulozyten – nicht analgetisch, senkt die Harnsäure nicht) (1 mg, nach 1 h 0,5 mg am ersten Tag, dann 0,5 mg bis 2–3×/d; Dosisreduktion bei Niereninsuffizienz und CYP3A4/P-gp-Hemmern) · NSAR (z. B. Naproxen, Ibuprofen, Diclofenac, Indometacin; von den Coxiben Etoricoxib zugelassen) ggf. mit PPI · Prednisolon etwa 30–35 mg/d für 3–5 Tage oder intraartikuläres Steroid',
       'Kontraindikationen beachten: NSAR nicht bei Niereninsuffizienz, Herzinsuffizienz, Ulkus, Antikoagulation; Colchicin-NW Diarrhö, Übelkeit, in Überdosis Knochenmarksuppression',
       'Bei Kontraindikation gegen alle: IL-1-Blockade (Canakinumab, Anakinra off-label)',
       'Kein ASS zur Schmerztherapie (beeinflusst Harnsäureausscheidung); eine laufende harnsäuresenkende Therapie im Anfall nicht absetzen'
@@ -43,7 +43,7 @@ STUDY_CONTENT.add({
       'Indikation: wiederholte Anfälle (≥ 2/Jahr), Tophi, Gichtarthropathie, Uratsteine; schon nach dem ersten Anfall bei jungen Patienten (< 40 J.), Harnsäure > 8 mg/dl oder Komorbidität (CKD, Hypertonie, KHK, Herzinsuffizienz); asymptomatische Hyperurikämie wird nicht medikamentös behandelt',
       'Zielwert („treat to target“): Harnsäure < 6 mg/dl, bei Tophi oder schwerer Gicht < 5 mg/dl, lebenslang',
       '1. Wahl Allopurinol (Xanthinoxidasehemmer): Beginn mit 100 mg/d (bei CKD niedriger), alle 2–4 Wochen um 100 mg steigern bis zum Zielwert; seltene schwere Hautreaktionen (DRESS, SJS/TEN – Risiko bei HLA-B*58:01, v. a. bei Patienten asiatischer Herkunft)',
-      'Alternativen: Febuxostat (Xanthinoxidasehemmer; bei manifester kardiovaskulärer Erkrankung zurückhaltend), Urikosurika (Benzbromaron, Probenecid; nicht bei Uratsteinen), Pegloticase bei schwerster refraktärer tophöser Gicht',
+      'Alternativen: Febuxostat (Xanthinoxidasehemmer; bei manifester kardiovaskulärer Erkrankung zurückhaltend), Urikosurika (Benzbromaron, Probenecid; hemmen die tubuläre Rückresorption – nicht bei Uratsteinen, Uratnephropathie, Niereninsuffizienz; Probenecid verzögert die Ausscheidung von Penicillin), Pegloticase bei schwerster refraktärer tophöser Gicht',
       'Anfallsprophylaxe beim Start: niedrig dosiertes Colchicin (0,5–1 mg/d) bzw. alternativ niedrig dosiertes NSAR/Steroid für etwa 3–6 Monate',
       'Interaktion: Allopurinol/Febuxostat + Azathioprin bzw. 6-Mercaptopurin → schwere Knochenmarksuppression (Azathioprin auf etwa 25 % reduzieren oder Kombination meiden)'
     ] },
@@ -53,12 +53,13 @@ STUDY_CONTENT.add({
       'DD: septische Arthritis (immer ausschließen – Punktion!), Pseudogicht/Calciumpyrophosphat-Arthritis (CPPD: rhomboide, schwach positiv doppelbrechende Kristalle, Knie/Handgelenk, Chondrokalzinose), aktivierte Arthrose, reaktive Arthritis, Psoriasisarthritis, Erysipel/Bursitis',
       'Falle: Normale Harnsäure im Anfall schließt Gicht nicht aus',
       'Falle: Allopurinol nicht im Anfall neu beginnen (klassische Lehrmeinung; neuere Daten erlauben den Start unter wirksamer Entzündungshemmung) – eine bestehende Therapie aber nie absetzen',
-      'Tumorlyse-Prophylaxe: Hydratation + Allopurinol bzw. Rasburicase bei hohem Risiko'
+      'Tumorlyse-Prophylaxe: Hydratation + Allopurinol bzw. Rasburicase bei hohem Risiko (Urikolytikum: Harnsäure → gut lösliches Allantoin; nicht bei G6PD-Mangel)'
     ] }
   ],
   updates: [
     { text: 'Lernkarten nennen Colchicin erst bei Nichtansprechen auf NSAR/Prednisolon. Laut EULAR sind niedrig dosiertes Colchicin, NSAR und Glukokortikoide gleichwertige Erstlinienoptionen; die Wahl richtet sich nach Komorbidität.', ref: 'EULAR-Empfehlungen Gicht (2016)' },
     { text: 'Lernkarten empfehlen Colchicin-Prophylaxe nur für die ersten zwei Wochen einer harnsäuresenkenden Therapie. Empfohlen wird eine Prophylaxe über die ersten etwa 6 Monate.', ref: 'EULAR-Empfehlungen Gicht (2016)' },
+    { text: 'Innere Medizin in Frage und Antwort nennt Colchicin hochdosiert (4 mg in 4 h, dann 2-stündlich weiter bis zur Besserung). Veraltet und toxisch (Diarrhö, Knochenmarksuppression): heute nur niedrig dosiert, z. B. 1 mg, nach 1 h 0,5 mg, dann max. 0,5 mg 2–3×/d. Auch die Einordnung als Mittel 2. Wahl (Last Minute Pharmakologie) entspricht nicht EULAR.', ref: 'EULAR-Empfehlungen Gicht (2016); S3-Leitlinie Gichtarthritis (DGRh 2016)' },
     { text: 'Als Zielwert gilt < 6 mg/dl, bei tophöser bzw. schwerer Gicht < 5 mg/dl; Allopurinol wird niedrig begonnen und schrittweise bis zum Zielwert gesteigert („treat to target“).', ref: 'EULAR-Empfehlungen Gicht (2016); S3-Leitlinie Gichtarthritis (DGRh 2016)' }
   ],
   flashcards: [
@@ -71,6 +72,8 @@ STUDY_CONTENT.add({
     { q: 'Wie wird Allopurinol eingeschlichen?', a: 'Start mit 100 mg/d, Steigerung um 100 mg alle 2–4 Wochen bis zum Zielwert.' },
     { q: 'Welche gefährliche Interaktion hat Allopurinol?', a: 'Mit Azathioprin/6-Mercaptopurin → Knochenmarksuppression (Azathioprin auf 25 % reduzieren).' },
     { q: 'Welche Medikamente erhöhen die Harnsäure?', a: 'Thiazide, Schleifendiuretika, niedrig dosiertes ASS, Ciclosporin.' },
+    { q: 'Wie wirkt Colchicin?', a: 'Bindet Tubulin, hemmt Migration und Phagozytose der Granulozyten – keine Harnsäuresenkung, keine Analgesie.' },
+    { q: 'Wann sind Urikosurika kontraindiziert?', a: 'Bei Uratsteinen, Uratnephropathie und Niereninsuffizienz.' },
     { q: 'Typischer Röntgenbefund der chronischen Gicht?', a: 'Gelenknahe Usuren („Stanzdefekte“) mit überhängenden Rändern, Weichteiltophi.' },
     { q: 'Welche Diagnose muss bei akuter Monarthritis immer ausgeschlossen werden?', a: 'Septische Arthritis – durch Gelenkpunktion.' }
   ],

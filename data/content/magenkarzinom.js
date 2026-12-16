@@ -8,23 +8,26 @@ STUDY_CONTENT.add({
     'ESMO-Leitlinie Gastric Cancer (2022)',
     'S2k-Leitlinie Helicobacter pylori und gastroduodenale Ulkuskrankheit (DGVS, AWMF 021-001, 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 395–397', 'Lernkarten S. 245–246', '444 S. 247–256 (TNM, Staging, Lymphknotenkompartimente, Leitlinienauszug zur D2-Lymphadenektomie, Postgastrektomie-Syndrome)'],
+  sources: ['Amboss-Zusammenfassung S. 395–397', 'Lernkarten S. 245–246', '444 S. 247–256 (TNM, Staging, Lymphknotenkompartimente, Leitlinienauszug zur D2-Lymphadenektomie, Postgastrektomie-Syndrome)', 'Innere Medizin in Frage und Antwort S. 22–24', 'Lehrbuch KP Medizin S. 37, 178–180'],
   summary: [
     { h: 'Definition & Risikofaktoren', points: [
       'Zu etwa 90 % Adenokarzinom; Inzidenz in Westeuropa sinkend (H.-pylori-Rückgang), hoch in Ostasien und Südamerika; Altersgipfel jenseits des 60. Lebensjahres, Männer häufiger',
       'Exogen: H. pylori (wichtigster Faktor, Typ-B-Gastritis), nitrat-/salzreiche, geräucherte Kost, Rauchen, Alkohol, niedriger sozioökonomischer Status',
       'Endogen/Präkanzerosen: Typ-A-Gastritis (Autoimmungastritis), intestinale Metaplasie, adenomatöse Polypen, Z. n. Magenteilresektion (Stumpfkarzinom nach > 15 Jahren), Morbus Ménétrier, Blutgruppe A, familiär (CDH1-Mutation → hereditäres diffuses Magenkarzinom, Lynch-Syndrom)',
-      'Karzinome des ösophagogastralen Übergangs (AEG) nach Siewert I–III; Risikofaktoren hier Reflux und Adipositas'
+      'Karzinome des ösophagogastralen Übergangs (AEG) nach Siewert, Bezugspunkt Z-Linie: I = 1–5 cm oberhalb (distaler Ösophagus → transthorakale Ösophagektomie mit proximaler Magenresektion), II = 1 cm oberhalb bis 2 cm unterhalb (Kardia), III = 2–5 cm unterhalb (subkardial; II/III → transhiatal erweiterte Gastrektomie); Risikofaktoren hier Reflux und Adipositas',
+      'Häufigste Lokalisation: Antrum/präpylorisch (Kardiakarzinome nehmen zu); in etwa 10 % multizentrisch'
     ] },
     { h: 'Pathologie & Klassifikation', points: [
       'Laurén: intestinaler Typ (drüsig, gut begrenzt, polypös) vs. diffuser Typ (infiltrativ, schlecht begrenzt, Siegelringzellen, jüngere Patienten, schlechtere Prognose) vs. Mischtyp',
+      'Makroskopisch (fortgeschrittenes Karzinom) nach Borrmann: I polypös, II ulzeriert mit Randwall, III ulzeriert-infiltrierend (häufigster Typ), IV diffus infiltrierend („Linitis plastica“, schlechteste Prognose)',
       'Sicherheitsabstand in situ: intestinaler Typ etwa 5 cm, diffuser Typ etwa 8 cm – deshalb beim diffusen Typ meist Gastrektomie',
       'TNM: T1a Mukosa, T1b Submukosa (Frühkarzinom = T1 unabhängig von N), T2 Muscularis propria, T3 Subserosa, T4a Serosadurchbruch, T4b Nachbarorgane; N1 1–2, N2 3–6, N3 ≥ 7 regionäre LK; M1 inkl. Peritonealkarzinose',
+      'Regionäre Lymphknoten: Kompartiment I perigastrisch (kleine und große Kurvatur), Kompartiment II entlang Truncus coeliacus, A. gastrica sinistra, A. hepatica communis und A. lienalis; Befall von Kompartiment III (retropankreatisch, mesenterial, paraaortal) oder supraklavikulär = M1',
       'Bei Diagnose haben etwa 70 % bereits Lymphknotenmetastasen'
     ] },
     { h: 'Klinik', points: [
       'Lange „stumm“ – keine Frühsymptome; dann Oberbauchbeschwerden, Völlegefühl, Appetitlosigkeit, Fleischaversion, Gewichtsverlust, Eisenmangelanämie, Blutung (Teerstuhl, Hämatemesis), Dysphagie (Kardia) bzw. Erbrechen (Antrum/Pylorus)',
-      'Spätzeichen: tastbarer Oberbauchtumor, Hepatomegalie, Aszites, Virchow-Lymphknoten links supraklavikulär, Krukenberg-Tumor (Abtropfmetastase im Ovar), Douglas-Metastasen',
+      'Spätzeichen: tastbarer Oberbauchtumor, Hepatomegalie, Aszites, Virchow-Lymphknoten links supraklavikulär (Weg über den Ductus thoracicus zum linken Venenwinkel), Krukenberg-Tumor (Abtropfmetastase im Ovar), Douglas-Metastasen',
       'Metastasierung früh lymphogen; hämatogen in Leber, Lunge, Knochen, Gehirn; per continuitatem ins Peritoneum'
     ] },
     { h: 'Diagnostik & Staging', points: [
@@ -48,7 +51,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Prüfungsfalle', points: [
       'Neue Dyspepsie mit Alarmsymptomen (Gewichtsverlust, Anämie, Dysphagie, Erbrechen, Blutung) → Gastroskopie, keine probatorische PPI-Therapie',
-      'Frühkarzinom = auf Mukosa/Submukosa begrenzt, unabhängig vom Lymphknotenstatus',
+      'Frühkarzinom = auf Mukosa/Submukosa begrenzt, unabhängig vom Lymphknotenstatus – nicht mit dem Carcinoma in situ (Basalmembran intakt) verwechseln; Lymphknotenbefall trotzdem möglich (T1a selten, T1b häufiger), Prognose aber gut',
       'DD: Ulcus ventriculi, MALT-Lymphom (H.-pylori-Eradikation kann heilen), GIST (mesenchymal, CD117/DOG1), neuroendokriner Tumor, Morbus Ménétrier'
     ] }
   ],
@@ -60,6 +63,8 @@ STUDY_CONTENT.add({
     { q: 'Wichtigster Risikofaktor des Magenkarzinoms?', a: 'Helicobacter-pylori-Infektion (chronische Typ-B-Gastritis).' },
     { q: 'Laurén-Klassifikation?', a: 'Intestinaler, diffuser und Mischtyp.' },
     { q: 'Was ist ein Magenfrühkarzinom?', a: 'Auf Mukosa und Submukosa begrenztes Karzinom (T1), unabhängig vom Lymphknotenstatus.' },
+    { q: 'Welcher Borrmann-Typ ist am häufigsten, welcher hat die schlechteste Prognose?', a: 'Häufigster Typ III (ulzeriert-infiltrierend), schlechteste Prognose Typ IV (diffus infiltrierend, Linitis plastica).' },
+    { q: 'Wie wird der Befall retropankreatischer oder paraaortaler Lymphknoten beim Magenkarzinom eingestuft?', a: 'Als Fernmetastasierung (M1, Kompartiment III).' },
     { q: 'Was ist ein Krukenberg-Tumor?', a: 'Abtropfmetastase eines (meist Magen-)Karzinoms im Ovar.' },
     { q: 'Wann ist eine endoskopische Resektion möglich?', a: 'T1a N0, G1/G2, nicht ulzeriert, ≤ 2 cm.' },
     { q: 'Operativer Standard ab T1b?', a: 'Gastrektomie bzw. subtotale Resektion mit D2-Lymphadenektomie (≥ 25 LK), Roux-Y-Rekonstruktion.' },

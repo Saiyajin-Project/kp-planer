@@ -7,26 +7,26 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Pankreatitis (DGVS, AWMF 021-003, 2021)',
     'Revidierte Atlanta-Klassifikation der akuten Pankreatitis (2012)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 414–415', 'Lernkarten S. 316–319', '444 S. 303–309 (Atlanta, Ranson-Score, kalkulierte Antibiose)'],
+  sources: ['Amboss-Zusammenfassung S. 414–415', 'Lernkarten S. 316–319', '444 S. 303–309 (Atlanta, Ranson-Score, kalkulierte Antibiose)', 'Innere Medizin in Frage und Antwort S. 39–40', 'Lehrbuch KP Medizin S. 38, 182–183', 'Medikamentenprofile S. 24'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Akute, primär nicht infektiöse Entzündung des Pankreas durch vorzeitige intrapankreatische Aktivierung von Verdauungsenzymen (Autodigestion) → Ödem, Fettgewebsnekrosen, Kapillarleck mit Volumenverlust in den „dritten Raum“',
       'Häufigste Ursachen: biliär (Gallensteine, etwa 40–50 %) und Alkohol (etwa 30–40 %); idiopathisch ca. 10–15 %',
-      'Seltener: Post-ERCP, Hypertriglyzeridämie (meist > 1000 mg/dl), Hyperkalzämie (Hyperparathyreoidismus), Medikamente (Azathioprin, Valproat, Asparaginase, Thiazide, Östrogene), Trauma, Pankreas divisum, Tumor (Pankreaskarzinom, IPMN!), Infektionen (Mumps), Autoimmunpankreatitis, hereditär',
+      'Seltener: Post-ERCP, Hypertriglyzeridämie (meist > 1000 mg/dl), Hyperkalzämie (Hyperparathyreoidismus), Medikamente (Azathioprin, Valproat, Asparaginase, Thiazide, Östrogene, Gliptine/GLP-1-Agonisten, Sulfasalazin/Mesalazin), Trauma, Pankreas divisum, Tumor (Pankreaskarzinom, IPMN!), Infektionen (Mumps), Autoimmunpankreatitis, hereditär',
       'Merkhilfe: „I GET SMASHED“ (idiopathisch, Gallensteine, Ethanol, Trauma, Steroide, Mumps, Autoimmun, Skorpiongift, Hyperkalzämie/-lipidämie, ERCP, Drugs)'
     ] },
     { h: 'Klinik', points: [
       'Plötzlicher, heftiger, oft gürtelförmiger Oberbauchschmerz mit Ausstrahlung in den Rücken; Übelkeit, Erbrechen, Fieber',
-      'Prall-elastischer „Gummibauch“, Meteorismus, paralytischer Ileus (spärliche Darmgeräusche); Ikterus bei biliärer Genese',
+      'Prall-elastischer „Gummibauch“ (retroperitoneale Entzündung → keine echte Abwehrspannung wie bei Peritonitis), Meteorismus, paralytischer Ileus (spärliche Darmgeräusche); Ikterus bei biliärer Genese',
       'Zeichen des schweren Verlaufs: Tachykardie, Hypotonie, Oligurie, Dyspnoe (Pleuraerguss, ARDS), Bewusstseinsstörung',
       'Spät und selten: Hautverfärbungen periumbilikal (Cullen-Zeichen), an den Flanken (Grey-Turner-Zeichen) oder in der Leiste (Fox-Zeichen) – Hinweis auf hämorrhagisch-nekrotisierenden Verlauf'
     ] },
     { h: 'Diagnostik', points: [
       'Diagnose bei 2 von 3 Kriterien: typischer Schmerz, Lipase > 3-Fache der Norm, typischer Befund in der Bildgebung; die Höhe der Lipase sagt nichts über den Schweregrad',
-      'Ursachensuche: Sonographie bei Aufnahme (Gallensteine, erweiterter DHC), ALT ↑ spricht für biliäre Genese; Triglyzeride, Kalzium, Alkoholanamnese, Medikamente; bei unklarer Ursache Endosonographie/MRCP',
+      'Ursachensuche: Sonographie bei Aufnahme (Pankreas vergrößert, echoarm, unscharf begrenzt; Gallensteine, erweiterter DHC), ALT ↑ spricht für biliäre Genese; Triglyzeride, Kalzium, Alkoholanamnese, Medikamente; bei unklarer Ursache Endosonographie/MRCP',
       'Risikoeinschätzung: klinische Organfunktion (Kreislauf, Niere, Lunge), Hämatokrit, Harnstoff/Kreatinin (steigend = ungünstig), CRP > 150 mg/l nach 48 h; Scores z. B. BISAP, Ranson, APACHE II; persistierendes SIRS',
       'Kontrastmittel-CT nicht routinemäßig bei Aufnahme, sondern bei diagnostischer Unsicherheit oder bei schwerem/verschlechtertem Verlauf, sinnvoll frühestens nach 72–96 h (Nekrosen erst dann abgrenzbar)',
-      'Labor sonst: Blutbild, Elektrolyte, Kalzium (↓ = ungünstig, Kalkseifen), Glukose, LDH, Gerinnung, BGA mit Laktat'
+      'Labor sonst: Blutbild, Elektrolyte, Kalzium (< 2 mmol/l ungünstig: Kalkseifen in Fettgewebsnekrosen, ggf. Tetanie), Glukose, LDH, Gerinnung, BGA mit Laktat'
     ] },
     { h: 'Klassifikation (Atlanta 2012)', points: [
       'Mild: keine Organinsuffizienz, keine lokalen Komplikationen – häufigste Form, Letalität sehr gering',
@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Stationäre Überwachung, bei Organversagen Intensivstation; frühe, zielgerichtete Volumentherapie mit balancierter Vollelektrolytlösung (bevorzugt Ringer-Laktat) – an Herzfrequenz, MAP ≥ 65 mmHg, Diurese ≥ 0,5 ml/kg/h, Hämatokrit und Harnstoff steuern; Überwässerung vermeiden',
       'Analgesie konsequent: Metamizol, Paracetamol, bei Bedarf Opioide (z. B. Piritramid); Thromboseprophylaxe',
-      'Ernährung: oral beginnen, sobald toleriert (ohne strenge Nahrungskarenz); wenn nicht möglich, enteral per Sonde (nasogastral oder nasojejunal); parenteral nur ergänzend',
+      'Ernährung: oral beginnen, sobald toleriert (ohne strenge Nahrungskarenz); wenn nicht möglich, enteral per Sonde (nasogastral oder nasojejunal); parenteral nur ergänzend; Magensonde nur bei Erbrechen/Subileus',
       'Keine prophylaktische Antibiose (auch nicht bei sterilen Nekrosen); Antibiotika nur bei Cholangitis, infizierten Nekrosen oder anderen Infektionen – nekrosegängig z. B. Carbapenem (Meropenem), Piperacillin/Tazobactam oder Chinolon + Metronidazol',
       'Biliäre Pankreatitis: ERCP mit Papillotomie dringlich (innerhalb von 24 h) bei begleitender Cholangitis, zeitnah bei persistierender Gallengangsobstruktion; ohne beides keine frühe ERCP',
       'Cholezystektomie bei milder biliärer Pankreatitis noch im selben stationären Aufenthalt; bei nekrotisierendem Verlauf nach Abklingen der Entzündung (nach etwa 6 Wochen)'
@@ -56,7 +56,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Amboss und Lernkarten empfehlen pauschal mindestens 3–4 l Flüssigkeit pro Tag. Laut S3-Leitlinie erfolgt die Volumentherapie früh, aber zielgerichtet an Kreislauf, Diurese, Hämatokrit und Harnstoff; eine aggressive Volumengabe erhöht das Risiko von Überwässerung und Kompartmentsyndrom.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
+    { text: 'Amboss und Lernkarten empfehlen pauschal mindestens 3–4 l Flüssigkeit pro Tag. Laut S3-Leitlinie erfolgt die Volumentherapie früh, aber zielgerichtet an Kreislauf, Diurese, Hämatokrit und Harnstoff; eine aggressive Volumengabe erhöht das Risiko von Überwässerung und Kompartmentsyndrom. Auch das Lehrbuch KP nennt noch 200–250 ml/h bzw. etwa 6 l in 24 h – nach der WATERFALL-Studie (2022) ist eine moderate Gabe (z. B. Bolus 10 ml/kg nur bei Hypovolämie, dann ca. 1,5 ml/kg/h, Reevaluation) sicherer.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021); WATERFALL-Studie 2022' },
+    { text: 'Innere Medizin in Frage und Antwort: Nahrungskarenz, routinemäßig PPI und Magensonde, Antibiose (Imipenem oder Ciprofloxacin + Metronidazol) schon bei nekrotisierendem Verlauf, „ERCP während akuter Pankreatitis kontraindiziert“ und „kein Morphin“. Heute: frühe orale/enterale Ernährung, keine prophylaktische Antibiose, ERCP bei biliärer Pankreatitis mit Cholangitis dringlich; alle Opioide einschließlich Morphin sind zur Analgesie möglich (der befürchtete Oddi-Spasmus ist klinisch nicht relevant belegt).', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
     { text: 'Lernkarten nennen eine Antibiose bei Nekrosenachweis und Nahrungskarenz bis zur Schmerzfreiheit. Laut S3-Leitlinie keine prophylaktische Antibiose bei sterilen Nekrosen und frühzeitiger oraler bzw. enteraler Kostaufbau ohne Abwarten der Schmerzfreiheit.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
     { text: 'Amboss nennt die alte Atlanta-Einteilung (ödematös – partiell nekrotisierend – nekrotisierend). Gültig ist die revidierte Atlanta-Klassifikation 2012 (mild – mittelschwer – schwer nach Dauer des Organversagens).', ref: 'Revidierte Atlanta-Klassifikation (2012)' }
   ],
@@ -69,6 +70,8 @@ STUDY_CONTENT.add({
     { q: 'Wann ERCP bei biliärer Pankreatitis?', a: 'Dringlich (< 24 h) bei Cholangitis; zeitnah bei persistierender Gallengangsobstruktion.' },
     { q: 'Prophylaktische Antibiose bei Nekrosen?', a: 'Nein – nur bei nachgewiesener/vermuteter Infektion.' },
     { q: 'Wann ist ein KM-CT sinnvoll?', a: 'Bei unklarer Diagnose oder schwerem Verlauf, frühestens nach 72–96 h.' },
+    { q: 'Ab welchem Serum-Kalzium gilt die Hypokalzämie bei akuter Pankreatitis als prognostisch ungünstig?', a: 'Unter 2 mmol/l (Kalkseifen in Fettgewebsnekrosen).' },
+    { q: 'Warum findet sich bei akuter Pankreatitis ein „Gummibauch“ statt einer brettharten Bauchdecke?', a: 'Das Pankreas liegt retroperitoneal; die Entzündung reizt das Peritoneum parietale anfangs nicht.' },
     { q: 'Cullen- und Grey-Turner-Zeichen?', a: 'Periumbilikale bzw. Flanken-Einblutung bei hämorrhagisch-nekrotisierender Pankreatitis.' },
     { q: 'Zeitpunkt der Cholezystektomie bei milder biliärer Pankreatitis?', a: 'Im selben stationären Aufenthalt.' },
     { q: 'Was ist das Step-up-Prinzip?', a: 'Infizierte Nekrose: erst Antibiose, dann Drainage (endoskopisch/perkutan), dann Nekrosektomie – möglichst nach Demarkierung ≥ 4 Wochen.' }

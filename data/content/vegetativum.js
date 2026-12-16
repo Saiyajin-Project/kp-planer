@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'Surviving Sepsis Campaign – internationale Leitlinie (ESICM/SCCM 2021)',
     'ESH-Leitlinie Arterielle Hypertonie (ESH 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 522–525, 529', '444 S. 143–144 (Sympathomimetika, Atropin)'],
+  sources: ['Amboss-Zusammenfassung S. 522–525, 529', '444 S. 143–144 (Sympathomimetika, Atropin)', 'Last Minute Pharmakologie S. 18–27, 31, 75', 'Lehrbuch KP Medizin S. 210', 'Medikamentenprofile S. 10', 'Medikamente kurz S. 9'],
   summary: [
     { h: 'Adrenerge Rezeptoren', points: [
       'α₁: Vasokonstriktion (Haut, Niere, Splanchnikus), Mydriasis, Kontraktion von Blasen- und Darmsphinkter',
@@ -19,9 +19,11 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Katecholamine (direkte Sympathomimetika)', points: [
       'Adrenalin (α + β₁ + β₂): Reanimation 1 mg i.v./i.o. alle 3–5 min; Anaphylaxie 0,5 mg i.m. (0,01 mg/kg KG) in den lateralen Oberschenkel, nach 5 min wiederholbar',
-      'Noradrenalin (α₁ ≫ β₁): septischer Schock, Vasoplegie – Ziel-MAP ≥ 65 mmHg; über ZVK',
+      'Noradrenalin (α₁ ≫ β₁): septischer Schock, Vasoplegie – Ziel-MAP ≥ 65 mmHg; über ZVK; systolischer und diastolischer RR ↑, Herzfrequenz reflektorisch eher ↓',
+      'Adrenalin: β₂-Vasodilatation → diastolischer RR kann sinken; Adrenalinumkehr: unter α-Blocker senkt Adrenalin den Blutdruck (nur noch β₂-Wirkung)',
       'Dobutamin (β₁ ≫ β₂, α₁): Inotropie bei kardiogenem Schock/Low-Output',
       'Dopamin: dosisabhängig D₁ → β₁ → α₁; „Nierendosis“ ohne Nutzen, heute weitgehend verlassen',
+      'Inodilatatoren (PDE-3-Hemmer Milrinon/Enoximon, Levosimendan): Inotropie ↑ + Nachlast ↓, Reserve bei kardiogenem Schock; NW Hypotonie, Arrhythmien – als Dauertherapie verkürzen PDE-3-Hemmer das Überleben',
       'NW: Tachykardie, Arrhythmien, hypertensive Episoden, myokardialer O₂-Verbrauch ↑, Wirkverlust durch β-Rezeptor-Downregulation; Paravasat → Nekrose'
     ] },
     { h: 'β₂-Sympathomimetika', points: [
@@ -30,8 +32,13 @@ STUDY_CONTENT.add({
       'NW: Tachykardie, Tremor, Unruhe, Hypokaliämie, Hyperglykämie',
       'Vorsicht/KI: tachykarde Rhythmusstörungen, HOCM, Hyperthyreose, Phäochromozytom'
     ] },
+    { h: 'Indirekte Sympathomimetika', points: [
+      'Methylphenidat, Dexamfetamin (BtM): ADHS, Narkolepsie; NW Appetit-/Gewichtsverlust, Einschlafstörung, Hypertonie, Tachykardie → Gewicht und Wachstum kontrollieren; Atomoxetin (kein BtM) als Alternative',
+      'Ephedrin i.v.: Hypotonie bei Spinal-/Periduralanästhesie (z. B. Sectio)',
+      'Kokain, Amphetamine, Theophyllin-Überdosis → sympathomimetisches Syndrom: Hypertonie, Tachykardie, Hyperthermie, Mydriasis, Tremor, Krampfanfälle – anders als anticholinerg mit Schwitzen und ohne Harnverhalt/Darmatonie'
+    ] },
     { h: 'Antisympathotonika & α-Blocker', points: [
-      'Clonidin (zentral α₂-Agonist): hypertensive Krise, Alkoholentzug (adjuvant), Sedierung auf Intensiv; NW Sedierung, Mundtrockenheit, Bradykardie; Rebound-Hypertonie bei abruptem Absetzen',
+      'Clonidin (zentral α₂-Agonist): hypertensive Krise, Alkoholentzug (adjuvant), Sedierung auf Intensiv; NW Sedierung, Mundtrockenheit, Bradykardie; Rebound-Hypertonie bei abruptem Absetzen; i.v. anfangs kurzer RR-Anstieg (postsynaptisch α₁); KI AV-Block II–III°, Sick-Sinus, Depression',
       'α-Methyldopa: Hypertonie in der Schwangerschaft (neben Nifedipin retard und Metoprolol)',
       'Moxonidin (Imidazolin-Rezeptor): Reservemittel Hypertonie',
       'Urapidil (α₁-Blocker + zentral 5-HT₁A): hypertensiver Notfall i.v., keine Reflextachykardie',
@@ -41,19 +48,22 @@ STUDY_CONTENT.add({
     { h: 'Parasympathomimetika', points: [
       'Wirkung: Miosis, Bradykardie, Bronchokonstriktion und -sekretion ↑, Speichel-/Schweißsekretion ↑, Peristaltik ↑, Detrusorkontraktion',
       'Direkt (Muskarinrezeptor): Pilocarpin, Carbachol (Glaukom, Mundtrockenheit), Bethanechol (Blasenatonie)',
-      'Indirekt (Acetylcholinesterase-Hemmer): Neostigmin, Pyridostigmin (Myasthenia gravis, Antagonisierung nicht depolarisierender Muskelrelaxanzien), Physostigmin (ZNS-gängig, Antidot anticholinerges Syndrom), Donepezil/Rivastigmin/Galantamin (Alzheimer-Demenz)',
-      'Überdosierung/Organophosphate → cholinerges Syndrom (Miosis, Bradykardie, Bronchorrhö, Speichelfluss, Durchfall, Muskelfaszikulationen) → Atropin hoch dosiert nach Wirkung, ggf. Obidoxim'
+      'Indirekt (Acetylcholinesterase-Hemmer): Neostigmin, Pyridostigmin (quartär, nicht ZNS-gängig; Myasthenia gravis, Antagonisierung nicht depolarisierender Muskelrelaxanzien), Physostigmin (tertiär, ZNS-gängig, Antidot anticholinerges Syndrom), Donepezil/Rivastigmin/Galantamin (Alzheimer-Demenz); Edrophonium nur als Diagnostikum (Tensilon-Test bei Myasthenie)',
+      'Überdosierung/Organophosphate → cholinerges Syndrom (Miosis, Bradykardie, Bronchorrhö, Speichelfluss, Durchfall, Muskelfaszikulationen) → Atropin hoch dosiert nach Wirkung (wirkt nur muskarinerg), Obidoxim nur früh wirksam (vor der „Alterung“ des phosphorylierten Enzyms); Diagnose: Cholinesterase-Aktivität im Serum ↓'
     ] },
     { h: 'Parasympatholytika', points: [
       'Atropin: Bradykardie (0,5–1 mg i.v., max. 3 mg), Organophosphatvergiftung, Prämedikation (Speichelfluss)',
       'Butylscopolamin (quartär, nicht ZNS-gängig): Spasmolyse bei Koliken; Scopolamin-Pflaster: Reisekrankheit',
-      'Ipratropium (SAMA), Tiotropium/Glycopyrronium (LAMA): COPD, Asthma; Oxybutynin, Solifenacin: Dranginkontinenz',
+      'Ipratropium (SAMA), Tiotropium/Glycopyrronium (LAMA): COPD, Asthma; Oxybutynin, Solifenacin: Dranginkontinenz (Alternative ohne anticholinerge NW: β₃-Agonist Mirabegron); Biperiden: medikamentös induzierter Parkinsonismus',
+      'Mydriatika zur Funduskopie: Tropicamid (Stunden) – Atropin am Auge wirkt bis 2 Wochen',
       'Anticholinerges Syndrom: „heiß wie ein Hase, trocken wie ein Knochen, rot wie eine Rübe, blind wie eine Fledermaus, verrückt wie ein Hutmacher“ – Tachykardie, Mydriasis, Harnverhalt, Delir → Physostigmin',
       'KI: Engwinkelglaukom, Prostatahyperplasie mit Restharn, tachykarde Rhythmusstörungen, mechanischer Ileus, Myasthenie; bei Älteren Delirrisiko (PRISCUS)'
     ] }
   ],
   updates: [
     { text: 'Dopamin in „Nierendosis“ schützt die Niere nicht und wird nicht mehr empfohlen; im septischen Schock ist Noradrenalin erste Wahl.', ref: 'Surviving Sepsis Campaign 2021' },
+    { text: 'Das Lehrbuch nennt Clonidin beim Clonidin-Hemmtest einen „α2-Rezeptorantagonisten“ – Clonidin ist ein zentraler α₂-Agonist. Ein Pharmakologie-Skript schreibt die Inotropiesteigerung der Katecholamine den β₂-Rezeptoren zu – richtig ist β₁.', ref: 'Fachinformation Clonidin; Pharmakologie-Standardwissen' },
+    { text: 'Ein Pharmakologie-Skript nennt bei Anaphylaxie zuerst H1/H2-Blocker und Adrenalin i.v. Leitliniengerecht: Adrenalin zuerst i.m. (0,5 mg), i.v. nur titriert unter Monitoring bei refraktärem Schock; Antihistaminika und Glukokortikoide sind nachrangig.', ref: 'S2k-Leitlinie Anaphylaxie (AWMF 2021)' },
     { text: 'β₂-Mimetika bei Asthma: SABA-Monotherapie gilt als überholt; Bedarfstherapie bevorzugt mit ICS-Formoterol.', ref: 'NVL Asthma (2024) / GINA' }
   ],
   flashcards: [
@@ -67,12 +77,16 @@ STUDY_CONTENT.add({
     { q: 'Antidot bei anticholinergem Syndrom?', a: 'Physostigmin (ZNS-gängiger Cholinesterasehemmer).' },
     { q: 'Therapie der Organophosphatvergiftung?', a: 'Atropin hoch dosiert bis zur Trocknung der Bronchialsekretion, ggf. Obidoxim, Dekontamination, Intensivtherapie.' },
     { q: 'Warum wirkt Butylscopolamin nicht zentral?', a: 'Quartäres Amin – passiert die Blut-Hirn-Schranke nicht.' },
+    { q: 'Was ist die Adrenalinumkehr?', a: 'Unter α-Blockade senkt Adrenalin den Blutdruck, weil nur die β₂-Vasodilatation übrig bleibt.' },
+    { q: 'Wann wirkt Obidoxim bei Organophosphatvergiftung?', a: 'Nur früh, bevor das phosphorylierte Enzym „altert“; Atropin wirkt nur an Muskarinrezeptoren.' },
+    { q: 'Wodurch unterscheidet sich das sympathomimetische vom anticholinergen Syndrom?', a: 'Sympathomimetisch: Schwitzen, kein Harnverhalt, keine Darmatonie; anticholinerg: trockene, rote Haut, Harnverhalt, fehlende Darmgeräusche.' },
     { q: 'Typische NW von Tamsulosin?', a: 'Orthostase, retrograde Ejakulation, Intraoperatives Floppy-Iris-Syndrom bei Katarakt-OP.' }
   ],
   pruefung: [
     { q: 'Wie behandeln Sie eine Anaphylaxie mit Kreislaufbeteiligung?', a: 'Ich stoppe sofort die Allergenzufuhr, rufe Hilfe und beurteile den Patienten nach ABCDE. Das wichtigste Medikament ist Adrenalin 0,5 mg intramuskulär in den lateralen Oberschenkel, das ich nach fünf Minuten wiederholen kann. Der Patient wird flach gelagert, bekommt Sauerstoff und über einen großlumigen Zugang zügig kristalloide Flüssigkeit. Erst danach gebe ich H₁-Antihistaminikum und Glukokortikoid, bei Bronchospasmus zusätzlich Salbutamol inhalativ; bei refraktärem Schock Adrenalin i.v. unter Monitoring auf der Intensivstation.' },
     { q: 'Ein Patient kommt mit Tachykardie, weiten Pupillen, trockener roter Haut und Verwirrtheit. Woran denken Sie?', a: 'Das Bild spricht für ein anticholinerges Syndrom, zum Beispiel durch Atropin, Antihistaminika, trizyklische Antidepressiva oder Tollkirsche. Typisch sind außerdem Fieber, Harnverhalt und fehlende Darmgeräusche. Ich überwache den Patienten am Monitor, schreibe ein EKG wegen QRS- und QT-Verlängerung, kühle und sichere die Vitalfunktionen. Bei ausgeprägtem Delir kann ich Physostigmin langsam i.v. geben, sofern keine Hinweise auf eine Trizyklika-Intoxikation mit Leitungsstörungen bestehen.' },
-    { q: 'Welche Katecholamine geben Sie im septischen Schock?', a: 'Zunächst gebe ich kristalloide Flüssigkeit nach Volumenreagibilität. Bleibt der mittlere arterielle Druck unter 65 mmHg, ist Noradrenalin der Vasopressor der Wahl, idealerweise über einen zentralen Zugang. Bei steigendem Bedarf kann Vasopressin ergänzt werden, bei septischer Kardiomyopathie mit niedrigem Herzzeitvolumen Dobutamin. Dopamin wird wegen mehr Arrhythmien nicht mehr empfohlen.' }
+    { q: 'Welche Katecholamine geben Sie im septischen Schock?', a: 'Zunächst gebe ich kristalloide Flüssigkeit nach Volumenreagibilität. Bleibt der mittlere arterielle Druck unter 65 mmHg, ist Noradrenalin der Vasopressor der Wahl, idealerweise über einen zentralen Zugang. Bei steigendem Bedarf kann Vasopressin ergänzt werden, bei septischer Kardiomyopathie mit niedrigem Herzzeitvolumen Dobutamin. Dopamin wird wegen mehr Arrhythmien nicht mehr empfohlen.' },
+    { q: 'Ein junger Mann kommt nach einer Party mit Tachykardie, Hypertonie, Fieber und weiten Pupillen. Wie unterscheiden Sie ein sympathomimetisches von einem anticholinergen Syndrom?', a: 'Beide Bilder zeigen Tachykardie, Hyperthermie, Mydriasis und Unruhe bis zum Delir. Entscheidend ist die Haut: Beim sympathomimetischen Syndrom durch Kokain, Amphetamine oder Ecstasy ist der Patient schweißnass, beim anticholinergen Syndrom ist die Haut trocken und gerötet. Außerdem sprechen Harnverhalt und fehlende Darmgeräusche für ein anticholinerges Syndrom. Therapeutisch gebe ich beim sympathomimetischen Syndrom Benzodiazepine, kühle und behandle eine Hypertonie, ohne einen reinen Betablocker zu geben; beim schweren anticholinergen Delir kommt Physostigmin infrage.' }
   ],
   mcqs: [
     { q: 'Welches Medikament ist zur Antagonisierung eines anticholinergen Delirs geeignet?', options: ['Neostigmin', 'Physostigmin', 'Atropin', 'Butylscopolamin'], answer: 1, explain: 'A falsch, Neostigmin ist quartär und wirkt nicht zentral. B richtig, Physostigmin passiert die Blut-Hirn-Schranke. C und D sind selbst Anticholinergika und würden das Bild verschlimmern.' }

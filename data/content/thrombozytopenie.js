@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ISTH-Leitlinie Diagnose und Therapie der thrombotisch-thrombozytopenischen Purpura (ISTH 2020)',
     'Querschnitts-Leitlinien zur Therapie mit Blutkomponenten und Plasmaderivaten (Bundesärztekammer 2020)'
   ],
-  sources: ['Lernkarten S. 132–136'],
+  sources: ['Lernkarten S. 132–136', 'Innere Medizin in Frage und Antwort S. 48', 'Lehrbuch KP Medizin S. 199, 244', 'Medikamentenprofile S. 19', 'Medikamente kurz S. 3'],
   summary: [
     { h: 'Definition & Blutungsrisiko', points: [
       'Thrombozyten < 150.000/µl.',
@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
       'Autoantikörper gegen Thrombozyten (und Megakaryozyten) → Abbau in der Milz. Kinder: meist akut nach Virusinfekt, selbstlimitierend; Erwachsene: häufig chronisch (> 12 Monate).',
       'Ausschlussdiagnose: isolierte Thrombozytopenie (< 100.000/µl) bei sonst normalem Blutbild und Ausstrich; Ausschluss sekundärer Ursachen (HIV-, HCV-, HBV-Serologie, H. pylori, ANA/Antiphospholipid-Antikörper, Immunglobuline, TSH, Medikamente). Thrombozytenantikörper sind nicht notwendig und schließen bei Negativität nicht aus; Knochenmark nur bei atypischem Bild, Therapieversagen oder höherem Alter.',
       'Therapieindikation nach Blutung und Thrombozytenzahl (in der Regel bei Blutung oder < 20.000–30.000/µl), nicht nach Zahl allein; bei Kindern ohne relevante Blutung meist Beobachtung.',
-      'Erstlinie: Glukokortikoide – Dexamethason 40 mg/Tag über 4 Tage oder Prednison/Prednisolon ca. 1 mg/kg (kurz, rasch ausschleichen); bei Blutung oder vor Eingriffen zusätzlich i.-v.-Immunglobuline (rascher, kurz anhaltender Anstieg).',
+      'Erstlinie: Glukokortikoide – Dexamethason 40 mg/Tag über 4 Tage oder Prednison/Prednisolon ca. 1 mg/kg (kurz, rasch ausschleichen); bei Blutung oder vor Eingriffen zusätzlich i.-v.-Immunglobuline 1 g/kg an 1–2 Tagen (rascher, kurz anhaltender Anstieg). Keine Steroid-Dauertherapie (auch nicht „unter der Cushing-Schwelle“).',
       'Zweitlinie: Thrombopoetin-Rezeptor-Agonisten (Eltrombopag, Romiplostim, Avatrombopag), Rituximab, Fostamatinib; Splenektomie erst nach ≥ 12 Monaten (vorher Impfungen gegen Pneumokokken, Meningokokken, Haemophilus).',
       'Lebensbedrohliche Blutung: Thrombozytenkonzentrate + i.-v.-Immunglobuline + hochdosierte Steroide, ggf. Tranexamsäure.'
     ]},
@@ -41,7 +41,7 @@ STUDY_CONTENT.add({
     { h: 'Thrombotische Mikroangiopathien & Transfusion', points: [
       'TTP: schwerer ADAMTS13-Mangel (< 10 %; meist erworbene Autoantikörper, selten angeboren) → ultragroße Von-Willebrand-Multimere → Plättchenthromben; Klinik: Thrombozytopenie, Coombs-negative hämolytische Anämie mit Fragmentozyten, neurologische Symptome, Fieber, Nierenbeteiligung. Notfall: sofort Plasmaaustausch, Glukokortikoide, Caplacizumab, Rituximab; Thrombozytenkonzentrate möglichst vermeiden.',
       'HUS: Fragmentozyten, Thrombozytopenie, akutes Nierenversagen; typisch nach Shigatoxin-bildenden E. coli (STEC/EHEC) v. a. bei Kindern – supportiv (Flüssigkeit, Dialyse), keine Motilitätshemmer; atypisches HUS (Komplementdefekt): Eculizumab/Ravulizumab.',
-      'DIC: Thrombozyten ↓, Fibrinogen ↓, D-Dimere ↑, Quick ↓ – Grunderkrankung behandeln, Substitution bei Blutung.',
+      'DIC: Thrombozyten ↓, Fibrinogen ↓, D-Dimere ↑, Quick ↓ – Grunderkrankung behandeln (z. B. Sepsis), Substitution bei Blutung; Heparin nur prophylaktisch bzw. bei thrombotisch führender DIC ohne Blutung.',
       'Thrombozytentransfusion (BÄK): prophylaktisch bei Bildungsstörung unter Chemotherapie bei < 10.000/µl (höher bei Fieber, Infektion, Gerinnungsstörung); vor größeren Operationen ≥ 50.000/µl, vor Neurochirurgie/Augen-OP ≥ 100.000/µl; bei ITP, HIT und TTP nur bei bedrohlicher Blutung.'
     ]},
     { h: 'Prüfungsfalle', points: [
@@ -53,14 +53,17 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Lernkarte: ITP-Diagnose über IgG-Antikörper gegen Thrombozyten. Die ITP ist eine Ausschlussdiagnose; Antikörpertests sind nicht erforderlich. Therapie mit Dexamethason oder Prednison, als Zweitlinie vor allem TPO-Rezeptor-Agonisten; Splenektomie erst spät.', ref: 'International Consensus Report ITP 2019' },
-    { text: 'Lernkarte: HUS-Therapie mit Plasmaaustausch. Beim typischen STEC-HUS ist die Therapie supportiv (Volumen, Dialyse); Plasmaaustausch ist Standard bei TTP, beim atypischen HUS werden Komplementinhibitoren eingesetzt. TTP wird heute zusätzlich mit Caplacizumab und Rituximab behandelt.', ref: 'ISTH TTP 2020' },
-    { text: 'Lernkarte: HIT II bei Thrombozyten < 100.000/µl. Entscheidend ist der relative Abfall um > 50 % im typischen Zeitfenster; die absolute Zahl kann normal bleiben. Fondaparinux ist für HIT nicht zugelassen (off-label), DOAK sind bei stabilen Patienten eine Option.', ref: 'Fachgesellschaften (GTH); 4T-Score' }
+    { text: 'Lernkarte und Lehrbuch KP: HUS-Therapie mit Plasmaaustausch. Beim typischen STEC-HUS ist die Therapie supportiv (Volumen, Dialyse); Plasmaaustausch ist Standard bei TTP, beim atypischen HUS werden Komplementinhibitoren eingesetzt. TTP wird heute zusätzlich mit Caplacizumab und Rituximab behandelt.', ref: 'ISTH TTP 2020' },
+    { text: 'Lernkarte: HIT II bei Thrombozyten < 100.000/µl. Entscheidend ist der relative Abfall um > 50 % im typischen Zeitfenster; die absolute Zahl kann normal bleiben. Fondaparinux ist für HIT nicht zugelassen (off-label), DOAK sind bei stabilen Patienten eine Option.', ref: 'Fachgesellschaften (GTH); 4T-Score' },
+    { text: 'Frage-Antwort-Buch: ITP mit i.-v.-Immunglobulinen 0,4 g/kg über 5 Tage, Prednison bis zur Remission und Erhaltung unter der Cushing-Schwelle, Splenektomie früh als Zweitlinie. Heute: Immunglobuline 1 g/kg an 1–2 Tagen, Steroide nur kurz (keine Dauertherapie), Zweitlinie bevorzugt TPO-Rezeptor-Agonisten; Splenektomie frühestens nach 12 Monaten. Ein Hirudin (Medikamentenprofile) ist für die HIT nicht mehr im Handel – heute Argatroban oder Danaparoid.', ref: 'International Consensus Report ITP 2019; Fachinformationen' },
+    { text: 'Lehrbuch KP: DIC mit Heparin im 1. Stadium behandeln. Eine therapeutische Heparinisierung ist bei DIC kein Standard; im Vordergrund stehen Behandlung der Ursache, Thromboseprophylaxe und Substitution bei Blutung.', ref: 'ISTH-Empfehlungen DIC (2013); Querschnitts-Leitlinien BÄK 2020' }
   ],
   flashcards: [
     { q: 'Ab welcher Thrombozytenzahl drohen schwere Spontanblutungen?', a: 'Unter ca. 10.000/µl.' },
     { q: 'Wie schließen Sie eine Pseudothrombozytopenie aus?', a: 'Thrombozytenzählung im Citratblut, Ausstrich auf Aggregate.' },
     { q: 'Ist die ITP eine Ausschlussdiagnose?', a: 'Ja – isolierte Thrombozytopenie nach Ausschluss sekundärer Ursachen.' },
     { q: 'Erstlinientherapie der ITP?', a: 'Glukokortikoide (Dexamethason 40 mg/Tag × 4 Tage oder Prednison), bei Blutung zusätzlich i.-v.-Immunglobuline.' },
+    { q: 'Dosis der i.-v.-Immunglobuline bei blutender ITP?', a: '1 g/kg Körpergewicht an 1–2 Tagen.' },
     { q: 'Zweitlinientherapie der chronischen ITP?', a: 'TPO-Rezeptor-Agonisten (Eltrombopag, Romiplostim, Avatrombopag), Rituximab.' },
     { q: 'Zeitfenster der HIT II?', a: 'Tag 5–14 nach Heparinbeginn (früher bei Vorexposition).' },
     { q: 'Welcher Score schätzt die Wahrscheinlichkeit einer HIT?', a: '4T-Score.' },

@@ -7,13 +7,13 @@ STUDY_CONTENT.add({
     'S1-Leitlinie Verletzungen des Beckenrings (AWMF 187-039, DGOU, 2024)',
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, DGU, 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 461–463', 'Lernkarten S. 202'],
+  sources: ['Amboss-Zusammenfassung S. 461–463', 'Lernkarten S. 202', 'Lehrbuch KP Medizin S. 81, 279'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
-      'Beckenring aus Os sacrum und beiden Ossa coxae; Stabilität v. a. durch den hinteren Ring (Iliosakralgelenk, ISG, Sakrum, Bänder)',
+      'Beckenring aus Os sacrum und beiden Ossa coxae (je Os ilium, ischii, pubis); vorderer Ring = Schambeinäste und Symphyse, hinterer Ring = Sakrum und Iliosakralgelenke (ISG) mit Bändern – er trägt die Stabilität',
       'Junge Patienten: Hochrasanztrauma (Verkehrsunfall, Sturz aus Höhe, Verschüttung), oft Polytrauma',
       'Ältere Patienten: Niedrigrasanztrauma (Sturz aus dem Stand) mit osteoporotischer Fragilitätsfraktur (häufig vorderer Ring + Sakrum)',
-      'Azetabulumfrakturen gehören zum Hüftgelenk und werden gesondert eingeteilt'
+      'Azetabulumfrakturen gehören zum Hüftgelenk und werden gesondert eingeteilt: nicht disloziert/stabil konservativ (Teilbelastung ca. 6–8 Wochen, Thromboseprophylaxe), sonst Plattenosteosynthese (Gelenkstufe → Arthrose)'
     ] },
     { h: 'Klassifikation (AO/Tile)', points: [
       'Typ A: hinterer Ring intakt – rotations- und vertikal stabil (Beckenrand-, Schambeinastfrakturen, Abrissfrakturen, Sakrum-/Steißbeinquerfraktur)',
@@ -23,7 +23,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Klinik & Diagnostik', points: [
       'Schmerz in Leiste, Gesäß, tief lumbal; Bewegungs- und Stauchungsschmerz; Beinlängendifferenz/Rotationsfehlstellung; perineale, skrotale oder inguinale Hämatome',
-      'Hämorrhagischer Schock möglich (v. a. venöser Plexus sacralis, Frakturflächen, seltener Arterien) – lebensbedrohlich!',
+      'Hämorrhagischer Schock möglich (v. a. venöser Plexus sacralis, Frakturflächen, seltener Arterien; Blutverlust bis ca. 4 l ins Retroperitoneum) – lebensbedrohlich!',
       'Begleitverletzungen: Urethra (Blut am Meatus, hochstehende Prostata) → kein transurethraler Katheter vor retrograder Urethrographie; Blase, Rektum/Vagina (offene Beckenfraktur), Plexus lumbosacralis, Gefäße',
       'Stabilitätsprüfung (Kompression über die Beckenkämme) höchstens einmal und vorsichtig – kann Blutung verstärken',
       'Schockraum: eFAST, Beckenübersicht a.p.; Standard beim Polytrauma Ganzkörper-CT mit KM (Kontrastmittelaustritt?); beim älteren Patienten CT (Sakrum wird im Röntgen oft übersehen), ggf. MRT',

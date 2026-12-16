@@ -9,13 +9,14 @@ STUDY_CONTENT.add({
     'ERAS-Society-Leitlinie Perioperative Versorgung bei elektiver kolorektaler Chirurgie (2018)',
     'KRINKO-Empfehlung Prävention postoperativer Wundinfektionen (RKI 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 333–340'],
+  sources: ['Amboss-Zusammenfassung S. 333–340', 'Lehrbuch KP Medizin S. 258, 261'],
   summary: [
     { h: 'Grundprinzipien & Resektionsarten', points: [
       'Elektiv: optimale Voraussetzungen schaffen, entzündliche Erkrankungen im entzündungsarmen Intervall operieren, möglichst Resektion mit primärer Anastomose ohne Stoma',
       'Kontinuitätsresektion = Resektion + primäre Anastomose; Diskontinuitätsresektion = Resektion + Stoma + Blindverschluss (z. B. Hartmann)',
       'Hartmann-Operation: Resektion, endständiges Kolostoma, Blindverschluss des Rektums; Wiederanschluss nach ca. 3–6 Monaten – v. a. bei Peritonitis, Sepsis, instabilem Patienten',
       'Alternative im Notfall bei stabilem Patienten: Resektion + primäre Anastomose + protektives doppelläufiges Ileostoma (Rückverlagerung meist nach 6–12 Wochen)',
+      'Anastomosenformen: End-zu-End (gleiche Kaliber, z. B. kolokolisch), End-zu-Seit (Kaliberunterschied, z. B. ileokolisch), Seit-zu-Seit (beide Enden blind verschlossen, seitlich verbunden, oft mit Stapler)',
       'Tubulär (nur Darmsegment, benigne Indikation) vs. radikulär/onkologisch (mit Mesenterium, zentraler Gefäßligatur und Lymphabflussgebiet; ≥ 12 Lymphknoten, CME/TME)'
     ] },
     { h: 'Typische Eingriffe', points: [
@@ -35,6 +36,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Zugang', points: [
       'Laparoskopie: weniger Schmerz, frühere Mobilisation, weniger Wundinfekte und Narbenhernien; Nachteile: längere OP-Dauer, fehlender Tastsinn, Kosten',
+      'Erstzugang: offen (Minilaparotomie am Nabel) oder geschlossen mit Veres-Nadel (Aspirations- und Injektionstest; Gefahr der Darm-/Gefäßverletzung); Konversion = ungeplanter Wechsel zur offenen OP (unübersichtlicher Situs, Blutung, unerwartetes Karzinom) – in der Aufklärung nennen',
       'Kapnoperitoneum (CO₂): Zwerchfellhochstand, Hyperkapnie, verminderter venöser Rückstrom, erhöhtes Aspirationsrisiko',
       'Laparotomie (meist median): Notfall, Peritonitis, ausgedehnte Befunde, Voroperationen'
     ] },
@@ -73,6 +75,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Arterie wird bei der Hemikolektomie rechts abgesetzt?', a: 'A. ileocolica und A. colica dextra (bei erweiterter Resektion zusätzlich A. colica media).' },
     { q: 'Wann tritt eine Anastomoseninsuffizienz typischerweise auf?', a: 'Etwa am 3.–10. postoperativen Tag.' },
     { q: 'Häufigste Spätkomplikation eines Stomas?', a: 'Parastomale Hernie.' },
+    { q: 'Wann wählt man eine End-zu-Seit-Anastomose?', a: 'Bei unterschiedlichem Darmkaliber, z. B. ileokolisch nach Hemikolektomie rechts.' },
     { q: 'Wie lange Thromboseprophylaxe nach großer abdomineller Tumoroperation?', a: 'Verlängert über ca. 4 Wochen.' },
     { q: 'Warnzeichen eines Platzbauchs?', a: 'Seröse, fleischwasserfarbene Sekretion aus der Wunde, meist um den 5.–8. Tag.' },
     { q: 'Bei welchen Erkrankungen restaurative Proktokolektomie mit J-Pouch?', a: 'Colitis ulcerosa und FAP – nicht bei Morbus Crohn.' }

@@ -8,10 +8,11 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Herzinsuffizienz mit Focused Update (ESC 2021/2023)',
     'Querschnitts-Leitlinien zur Therapie mit Blutkomponenten und Plasmaderivaten (Bundesärztekammer 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 205–206', 'Lernkarten S. 124–126', '444 S. 507–515'],
+  sources: ['Amboss-Zusammenfassung S. 205–206', 'Lernkarten S. 124–126', '444 S. 507–515', 'Innere Medizin in Frage und Antwort S. 43–45', 'Lehrbuch KP Medizin S. 220–221'],
   summary: [
     { h: 'Definition & Stadien', points: [
       'Häufigste Mangelerkrankung und häufigste Anämieursache weltweit; v. a. Frauen im gebärfähigen Alter, Schwangere, Kinder.',
+      'Physiologie: täglicher Verlust/Bedarf ca. 1 mg (Männer) bzw. 2 mg (menstruierende Frauen). Resorbiert wird Fe²⁺ im Duodenum; Häm-Eisen (Fleisch, Fisch) wird deutlich besser aufgenommen als pflanzliches Fe³⁺, das erst reduziert werden muss. Ferritin = Speicher, Transferrin = Transport.',
       'Stadium 1 – Speichereisenmangel: Ferritin ↓, Hb normal.',
       'Stadium 2 – eisendefizitäre Erythropoese: zusätzlich Transferrinsättigung ↓, löslicher Transferrinrezeptor (sTfR) ↑, Retikulozyten-Hb ↓, Hb noch normal.',
       'Stadium 3 – manifeste Eisenmangelanämie: Hb ↓, mikrozytär-hypochrom (MCV ↓, MCH ↓).'
@@ -37,7 +38,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Therapie', points: [
       'Ursache behandeln (z. B. Blutungsquelle, NSAR absetzen, PPI bei Ulkus, Myombehandlung); ohne Ursachenabklärung nicht wiederholt Eisen geben.',
-      'Oral (1. Wahl): zweiwertiges Eisen (Fe²⁺, z. B. Eisen(II)-sulfat) ca. 50–100 mg Eisen einmal täglich oder jeden zweiten Tag (bessere Resorption, da Hepcidin nach Einnahme ansteigt), nüchtern bzw. mit Abstand zum Essen, ggf. mit Vitamin C; nicht mit Tee, Kaffee, Milch, Antazida, PPI, Tetrazyklinen.',
+      'Oral (1. Wahl): zweiwertiges Eisen (Fe²⁺, z. B. Eisen(II)-sulfat) ca. 50–100 mg Eisen einmal täglich oder jeden zweiten Tag (bessere Resorption, da Hepcidin nach Einnahme ansteigt), nüchtern bzw. mit Abstand zum Essen, ggf. mit Vitamin C; nicht mit Tee, Kaffee, Milch/Kalzium, Antazida, PPI, Tetrazyklinen (2–3 h Abstand).',
       'Nebenwirkungen oral: Übelkeit, Bauchschmerzen, Obstipation oder Diarrhö, Schwarzfärbung des Stuhls (Hämoccult kann falsch positiv sein). Dauer: nach Hb-Normalisierung noch ca. 3 Monate zum Auffüllen der Speicher.',
       'Intravenös (dreiwertiges Eisen, z. B. Eisencarboxymaltose, Eisenderisomaltose): bei Unverträglichkeit/Versagen oral, Malabsorption, CED, chronischer Herz-/Niereninsuffizienz, ausgeprägtem Mangel im 2./3. Trimenon, präoperativ; Gesamtbedarf meist 1000–2000 mg (überschlägig: Hb-Defizit × 200 + 250 mg Speichereisen). Nur mit Notfallausrüstung, Überwachung ≥ 30 min (Anaphylaxie); unter Eisencarboxymaltose Hypophosphatämie möglich.',
       'Kontrolle: Retikulozytenanstieg nach ca. 1 Woche, Hb-Anstieg ca. 1–2 g/dl in 2–4 Wochen; fehlendes Ansprechen → Adhärenz, fortbestehende Blutung, Malabsorption, Fehldiagnose prüfen.',
@@ -59,6 +60,7 @@ STUDY_CONTENT.add({
     { q: 'Wie verhält sich Transferrin bei Eisenmangel?', a: 'Erhöht (Transferrinsättigung erniedrigt).' },
     { q: 'Welcher Parameter hilft bei Eisenmangel plus Entzündung?', a: 'Löslicher Transferrinrezeptor (sTfR) ↑ bzw. Ferritin-Index.' },
     { q: 'Was ist das Plummer-Vinson-Syndrom?', a: 'Eisenmangel mit Schleimhautatrophie von Mund, Pharynx und Ösophagus und Dysphagie (Präkanzerose).' },
+    { q: 'Täglicher Eisenbedarf beim Erwachsenen?', a: 'Ca. 1 mg (Mann) bzw. 2 mg (menstruierende Frau) resorbiertes Eisen.' },
     { q: 'Welche Eisenform wird oral gegeben?', a: 'Zweiwertiges Eisen (Fe²⁺).' },
     { q: 'Wie lange nach Hb-Normalisierung oral weiter substituieren?', a: 'Ca. 3 Monate (Speicherauffüllung).' },
     { q: 'Erster Laborhinweis auf Therapieansprechen?', a: 'Retikulozytenanstieg nach ca. 1 Woche.' },

@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESAIC-Leitlinie Präoperative Nüchternheit bei Erwachsenen und Kindern (ESAIC 2011)',
     'S1-Leitlinie Therapie der malignen Hyperthermie (DGAI, AWMF 001-008, 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 327–330'],
+  sources: ['Amboss-Zusammenfassung S. 327–330', 'Lehrbuch KP Medizin S. 85–88, 281–287', 'Last Minute Pharmakologie S. 157'],
   summary: [
     { h: 'Definition & Komponenten', points: [
       'Allgemeinanästhesie = reversible, medikamentös herbeigeführte Ausschaltung von Bewusstsein und Schmerzempfinden mit Dämpfung vegetativer Reflexe',
@@ -20,6 +20,8 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Prämedikation & Risikoeinschätzung', points: [
       'Anamnese (Vorerkrankungen, Belastbarkeit > 4 MET = zwei Stockwerke, Narkosezwischenfälle in der Familie, Allergien, Medikamente inkl. Antikoagulanzien), Untersuchung, Atemwegsbeurteilung (Mallampati, Mundöffnung, Kopfreklination, thyreomentaler Abstand)',
+      'Mallampati (Patient sitzt, Mund weit offen, Zunge raus): I weicher Gaumen, Uvula und Gaumenbögen sichtbar; II Uvula noch sichtbar, Gaumenbögen nicht mehr ganz; III nur weicher Gaumen und Uvulabasis; IV nur harter Gaumen – III/IV = potenziell schwieriger Atemweg; weitere Warnzeichen: frühere schwierige Intubation, kurzer dicker Hals, kleine Mundöffnung, eingeschränkte HWS-Reklination, thyreomentaler Abstand < 6 cm, Gesichtsschädelverletzung',
+      'Nach einer Komplikation (z. B. schwieriger Atemweg, Anaphylaxie, maligne Hyperthermie) Anästhesie-Ausweis ausstellen – der Patient zeigt ihn bei jeder weiteren Narkose vor',
       'Zusatzbefunde nur gezielt nach Anamnese und Eingriff (kein Routine-Labor/-EKG/-Röntgen bei Gesunden)',
       'ASA-Klassifikation: 1 gesund; 2 leichte Systemerkrankung; 3 schwere Systemerkrankung mit Leistungseinschränkung; 4 schwere Erkrankung mit ständiger Lebensbedrohung; 5 moribund, Überleben ohne OP unwahrscheinlich; 6 hirntot, Organspende; Zusatz „E“ für Notfall',
       'Nüchternheit vor elektiven Eingriffen: feste Nahrung 6 h, klare Flüssigkeit bis 2 h vorher erlaubt',
@@ -27,14 +29,16 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Ablauf: Einleitung bis Extubation', points: [
       'Monitoring: EKG, nicht invasiver Blutdruck, SpO₂, Kapnographie, ggf. Relaxometrie, Temperatur; sicherer i. v.-Zugang; Team-Time-out',
-      'Präoxygenierung mit 100 % O₂ über dicht sitzende Maske (ca. 3–5 min) → Opioid → Hypnotikum → Maskenbeatmung → Muskelrelaxans → Laryngoskopie und Intubation',
+      'Präoxygenierung mit 100 % O₂ über dicht sitzende Maske (ca. 3–5 min, bis endtidale O₂-Konzentration > 90 %) → Opioid → Hypnotikum → Maskenbeatmung → Muskelrelaxans → Laryngoskopie und Intubation',
+      'Intubation: Kopf in Schnüffelposition, Laryngoskop in der linken Hand, Zunge nach links, Tubus mit rechts durch die Stimmritze, Cuff blocken, Lage prüfen, fixieren; Tubusgröße (Innendurchmesser) Frauen ca. 7,0–7,5 mm, Männer ca. 8,0–8,5 mm',
+      'Monitoring-Stufen: Basis (EKG, nicht invasiver Blutdruck, SpO₂, Kapnometrie, Narkosegasmessung, Temperatur); erweitert bei großen Eingriffen (invasive arterielle Druckmessung, ZVK, BGA); speziell z. B. Herzchirurgie/Polytrauma (PiCCO, Pulmonalarterienkatheter, Hirndruckmessung)',
       'Lagekontrolle: sicher = Kapnographie (CO₂-Kurve über mehrere Atemzüge) bzw. Sicht der Tubuspassage; unsicher = Thoraxbewegung, Auskultation, beschlagener Tubus',
       'Narkoseführung: Narkosetiefe, Kreislauf, Beatmung, Temperatur, Flüssigkeit und Analgesie überwachen',
       'Extubationskriterien: wach und kooperativ, suffiziente Spontanatmung, Schutzreflexe vorhanden, Relaxanswirkung beendet (Relaxometrie), stabiler Kreislauf, Normothermie; danach Aufwachraum'
     ] },
     { h: 'Rapid Sequence Induction (RSI)', points: [
       'Indikation: nicht nüchterne bzw. aspirationsgefährdete Patienten – Notfall-OP, Ileus, akutes Abdomen, obere GI-Blutung, Schwangerschaft ab 2. Trimenon, ausgeprägter Reflux, Polytrauma',
-      'Vorbereitung: großlumige Absaugung bereit, Oberkörper erhöht, vorhandene Magensonde absaugen; gründliche Präoxygenierung',
+      'Vorbereitung: großlumige Absaugung bereit, Oberkörper erhöht, vorhandene Magensonde absaugen; gründliche Präoxygenierung; Säureschutz z. B. Natriumcitrat p. o. kurz vorher (wirkt sofort) bzw. Protonenpumpenhemmer',
       'Zügige Gabe von Opioid, Hypnotikum und schnell wirkendem Muskelrelaxans: Succinylcholin 1–1,5 mg/kgKG oder Rocuronium 1–1,2 mg/kgKG (antagonisierbar mit Sugammadex)',
       'Intubation ohne Zwischenbeatmung (bei Hypoxiegefahr sanfte Maskenbeatmung mit niedrigem Druck zulässig); Krikoiddruck wird nicht mehr routinemäßig empfohlen'
     ] },
@@ -43,7 +47,14 @@ STUDY_CONTENT.add({
       'Aspiration (Mendelson-Syndrom), Laryngospasmus, Bronchospasmus, Zahnschäden, Halsschmerzen/Heiserkeit',
       'Kreislauf: Hypotonie bei Einleitung, Herzrhythmusstörungen; Hypothermie, Awareness, postoperative Übelkeit und Erbrechen (PONV), postoperatives Delir bei Älteren',
       'Allergie/Anaphylaxie (v. a. Muskelrelaxanzien, Antibiotika, Latex)',
-      'PONV-Risiko nach Apfel-Score (je 1 Punkt): weibliches Geschlecht, Nichtraucher, PONV/Reisekrankheit in der Anamnese, postoperative Opioide → Prophylaxe z. B. Dexamethason, Ondansetron, TIVA'
+      'PONV-Risiko nach Apfel-Score (je 1 Punkt): weibliches Geschlecht, Nichtraucher, PONV/Reisekrankheit in der Anamnese, postoperative Opioide; Risiko 0–4 Punkte ≈ 10/20/40/60/80 % → risikoadaptierte Prophylaxe (mittleres Risiko 2, hohes Risiko > 2 Maßnahmen) z. B. Dexamethason, Ondansetron, Droperidol, TIVA'
+    ] },
+    { h: 'Abgrenzung: Regional- und Lokalanästhesie', points: [
+      'Spinalanästhesie: Lokalanästhetikum unterhalb von L2 in den Subarachnoidalraum (Liquor tropft = richtige Lage) → schneller, dichter Block für untere Körperhälfte; Periduralanästhesie (PDA): in den Periduralraum außerhalb der Dura, langsamer Wirkbeginn, über Katheter verlängerbar (Geburt, postoperative Schmerztherapie); Plexusanästhesie für Arm oder Bein',
+      'Komplikationen rückenmarksnah: Hypotonie und Bradykardie durch Sympathikusblockade (Volumen, Vasopressor), postpunktioneller Kopfschmerz (lageabhängig, Liquorverlust), hohe/totale Spinalanästhesie, Harnverhalt, Infektion, spinales/epidurales Hämatom',
+      'Kontraindikationen rückenmarksnah: Ablehnung, Infektion an der Einstichstelle, Sepsis, erhöhter Hirndruck (Einklemmung), Gerinnungsstörung bzw. Antikoagulation ohne Pause, unkorrigierte Hypovolämie; relativ bei hochgradiger Aortenstenose (plötzlicher Abfall der Nachlast)',
+      'Epidurales Hämatom = Notfall: neue Beinschwäche/Taubheit nach Punktion oder Katheterentfernung → Antikoagulation stoppen, sofort MRT, bei Nachweis Dekompression innerhalb weniger Stunden',
+      'Lokalanästhetika-Intoxikation (intravasale Injektion, Überdosis): erst ZNS (periorales Kribbeln, Metallgeschmack, Unruhe, Krampfanfall, Koma), dann Herz (Arrhythmien, Kreislaufstillstand) → Zufuhr stoppen, Krampf mit Benzodiazepin, Lipidemulsion 20 % i. v., ggf. Reanimation; Vorbeugung: vor Injektion aspirieren, Höchstdosis beachten; Adrenalinzusatz nie an Endarterien (Finger, Zehen, Penis)'
     ] },
     { h: 'Maligne Hyperthermie (MH)', points: [
       'Genetische Disposition (meist Mutation des Ryanodinrezeptors RYR1, autosomal-dominant) → unkontrollierte Ca²⁺-Freisetzung im Skelettmuskel',
@@ -58,6 +69,24 @@ STUDY_CONTENT.add({
     { text: 'Präoperativ keine routinemäßigen Labor-, EKG- oder Röntgenuntersuchungen bei gesunden Patienten; Untersuchungen nur nach Anamnese und Eingriff.', ref: 'DGAI/DGCH/DGIM 2017' }
   ],
   notes: {
+    'BGA': 'Blutgasanalyse: pH, pO₂, pCO₂, Base Excess, Laktat, Elektrolyte aus arteriellem Blut in Minuten.',
+    'HWS': 'Halswirbelsäule; ihre Beweglichkeit (Kopf überstrecken) ist für die direkte Laryngoskopie wichtig.',
+    'ZNS': 'Zentralnervensystem (Gehirn und Rückenmark); reagiert bei Lokalanästhetika-Vergiftung zuerst.',
+    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene mit Spitze vor dem rechten Vorhof, für Katecholamine und venenreizende Lösungen.',
+    'Mallampati': 'Einteilung, wie viel vom Rachen man bei geöffnetem Mund sieht. Je weniger sichtbar, desto größer meist die Zunge im Verhältnis zum Rachen und desto schwieriger die Laryngoskopie.',
+    'thyreomentaler Abstand': 'Abstand von der Kinnspitze zum Schildknorpel bei überstrecktem Kopf; unter etwa 6 cm (3 Querfinger) spricht für eine schwierige Sicht auf den Kehlkopf.',
+    'Anästhesie-Ausweis': 'Ausweis, den der Patient behält: dokumentiert z. B. schwierigen Atemweg und wie er gelöst wurde, Unverträglichkeiten oder maligne Hyperthermie – damit die nächste Narkose vorbereitet ist.',
+    'Schnüffelposition': 'Kopf auf einem flachen Kissen leicht erhöht und im Atlantookzipitalgelenk überstreckt, wie beim Riechen an einer Blume. Bringt Mund-, Rachen- und Kehlkopfachse in eine Linie.',
+    'Cuff': 'Aufblasbare Manschette am Tubusende. Sie dichtet die Trachea ab, damit die Beatmung nicht entweicht und Mageninhalt nicht in die Lunge läuft.',
+    'Natriumcitrat': 'Trinkbares Antazidum, das die Magensäure sofort puffert; vermindert den Schaden, falls bei der Einleitung doch aspiriert wird.',
+    'PiCCO': 'Pulse Contour Cardiac Output: misst über arteriellen Katheter und Thermodilution kontinuierlich Herzzeitvolumen, Volumenstatus und Lungenwasser.',
+    'Spinalanästhesie': 'Betäubung durch Injektion ins Nervenwasser unterhalb des Rückenmarkendes; wirkt nach wenigen Minuten, hält aber nur so lange wie das Medikament (ein Katheter ist unüblich).',
+    'PDA': 'Periduralanästhesie: Lokalanästhetikum in den Fettraum vor der Dura, meist über einen Katheter; braucht mehr Medikament und wirkt langsamer, ist aber gut steuerbar.',
+    'Plexusanästhesie': 'Betäubung eines Nervengeflechts (z. B. Plexus brachialis für den Arm), heute ultraschallgesteuert.',
+    'postpunktioneller Kopfschmerz': 'Nach Durapunktion läuft Liquor nach, das Gehirn „sackt“ beim Aufrichten ab. Typisch: Kopfschmerz im Stehen, Besserung im Liegen; bei Persistenz Blutpatch.',
+    'Lipidemulsion': 'Fettinfusion, die fettlösliche Lokalanästhetika wie ein Schwamm aus dem Herzen bindet; Antidot bei schwerer Lokalanästhetika-Vergiftung.',
+    'Endarterien': 'Arterien ohne Umgehungskreisläufe; verengt Adrenalin sie, stirbt das versorgte Gewebe ab.',
+    'MRT': 'Magnetresonanztomographie: Schnittbilder ohne Röntgenstrahlung; zeigt Rückenmark und Hämatome im Spinalkanal am besten.',
     'vegetativer Reflexe': 'Unwillkürliche Reaktionen des Körpers auf Schmerzreize, z. B. Blutdruck- und Pulsanstieg, Schwitzen. Auch ohne Bewusstsein laufen sie ab und müssen gedämpft werden.',
     'Hypnose': 'Hier: medikamentös herbeigeführte Bewusstlosigkeit (Schlafkomponente der Narkose).',
     'Amnesie': 'Erinnerungslücke: Der Patient soll sich an die Operation nicht erinnern.',
@@ -134,6 +163,10 @@ STUDY_CONTENT.add({
     { q: 'Auslöser der malignen Hyperthermie?', a: 'Volatile Anästhetika und Succinylcholin.' },
     { q: 'Frühestes Zeichen der malignen Hyperthermie?', a: 'Unerklärter Anstieg des endtidalen CO₂.' },
     { q: 'Antidot der malignen Hyperthermie?', a: 'Dantrolen 2,5 mg/kgKG i. v., ggf. wiederholt.' },
+    { q: 'Ab welcher Mallampati-Klasse rechnen Sie mit schwieriger Intubation?', a: 'Ab Klasse III (nur weicher Gaumen sichtbar) bzw. IV (nur harter Gaumen).' },
+    { q: 'Unterschied Spinal- und Periduralanästhesie?', a: 'Spinal: in den Liquorraum, schneller, dichter Block, meist ohne Katheter. PDA: außerhalb der Dura, langsamer, über Katheter verlängerbar.' },
+    { q: 'Spezifisches Antidot bei schwerer Lokalanästhetika-Intoxikation?', a: 'Lipidemulsion 20 % i. v.' },
+    { q: 'Leitsymptom eines epiduralen Hämatoms nach rückenmarksnaher Anästhesie?', a: 'Neue oder zunehmende Beinschwäche/Taubheit, ggf. Rückenschmerz und Blasenstörung → sofort MRT.' },
     { q: 'Faktoren des Apfel-Scores?', a: 'Weiblich, Nichtraucher, PONV/Reisekrankheit in der Vorgeschichte, postoperative Opioide.' }
   ],
   pruefung: [
@@ -142,6 +175,7 @@ STUDY_CONTENT.add({
     { q: 'Während der Narkose steigen etCO₂ und Herzfrequenz stark an. Woran denken Sie?', a: 'Neben zu flacher Narkose, Sepsis oder Hypoventilation muss ich an eine maligne Hyperthermie denken, besonders nach Gabe eines volatilen Anästhetikums oder Succinylcholin. Ich stoppe sofort die Triggersubstanz, rufe Hilfe, beatme mit 100 % Sauerstoff und hohem Frischgasfluss und gebe Dantrolen 2,5 mg pro kg intravenös. Ich kühle den Patienten, kontrolliere BGA, Kalium und CK und behandle Hyperkaliämie und Azidose. Die Operation wird möglichst rasch beendet, die Narkose triggerfrei fortgeführt, und der Patient kommt auf die Intensivstation.' }
   ],
   mcqs: [
+    { q: 'Was ist eine Kontraindikation für eine Spinalanästhesie?', options: ['Alter über 80 Jahre', 'Infektion an der Einstichstelle', 'Leichtes Asthma bronchiale', 'Nichtnüchternheit bei Notfall-Sectio'], answer: 1, explain: 'B richtig: Keime könnten in den Liquorraum verschleppt werden. A falsch: Alter allein ist keine Kontraindikation. C falsch: eher Vorteil, da Atemweg nicht instrumentiert wird. D falsch: gerade bei Sectio wird die Spinalanästhesie wegen des Aspirationsrisikos einer Narkose oft bevorzugt.' },
     { q: 'Welches Medikament kann eine maligne Hyperthermie auslösen?', options: ['Propofol', 'Sevofluran', 'Remifentanil', 'Rocuronium'], answer: 1, explain: 'B richtig: volatile Anästhetika (und Succinylcholin) sind Trigger. A, C und D falsch: Propofol, Opioide und nicht depolarisierende Relaxanzien sind triggerfrei und werden für die TIVA bei MH-Disposition genutzt.' }
   ]
 });

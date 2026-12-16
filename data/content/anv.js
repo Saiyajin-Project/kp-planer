@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI/AWMF 2020)',
     'ESUR Guidelines on Contrast Agents, Version 10 (European Society of Urogenital Radiology 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 182–183', 'Lernkarten S. 177–179', '444 S. 465–468'],
+  sources: ['Amboss-Zusammenfassung S. 182–183', 'Lernkarten S. 177–179', '444 S. 465–468', 'Innere Medizin in Frage und Antwort S. 62–64', 'Lehrbuch KP Medizin S. 199'],
 
   summary: [
     { h: 'Definition & Stadien (KDIGO)', points: [
@@ -17,12 +17,14 @@ STUDY_CONTENT.add({
       'Stadium 1: Kreatinin 1,5–1,9-fach oder +0,3 mg/dl; Urin < 0,5 ml/kg/h für 6–12 h',
       'Stadium 2: 2,0–2,9-fach; Urin < 0,5 ml/kg/h ≥ 12 h',
       'Stadium 3: ≥ 3-fach oder Kreatinin ≥ 4 mg/dl oder Nierenersatztherapie; Urin < 0,3 ml/kg/h ≥ 24 h oder Anurie ≥ 12 h',
-      'Bei Diskrepanz zählt das höhere Stadium; potenziell reversibel, erhöht aber Mortalität und CKD-Risiko'
+      'Bei Diskrepanz zählt das höhere Stadium; potenziell reversibel, erhöht aber Mortalität und CKD-Risiko',
+      'Klassischer Verlauf: Schädigung → oligurische Phase (Tage bis Wochen; Gefahr Hyperkaliämie und Überwässerung) → polyurische Phase (Gefahr Exsikkose, Kalium-/Natriumverlust; Retentionswerte können noch steigen) → Erholung über 1–3 Monate; nach Wegfall der Noxe meist Restitutio ad integrum'
     ] },
     { h: 'Ätiologie', points: [
       'Prärenal (ca. 60 %): Hypovolämie (Blutung, Erbrechen, Diarrhö, Diuretika, Pankreatitis, Verbrennung), Hypotonie/Schock, Sepsis, Herzinsuffizienz (kardiorenal), Leberzirrhose (hepatorenal), Medikamente (ACE-Hemmer/ARB, NSAR)',
       'Intrarenal (ca. 35 %): akute Tubulusnekrose (häufigste; ischämisch nach langer prärenaler Phase oder toxisch: Aminoglykoside, Vancomycin, Cisplatin, Kontrastmittel, Myoglobin bei Rhabdomyolyse, Hämoglobin), akute interstitielle Nephritis (Medikamente: Antibiotika, PPI, NSAR), rapid-progressive Glomerulonephritis, Gefäße (Cholesterinembolie, HUS/TTP, Nierenarterienverschluss)',
-      'Postrenal (ca. 5 %): Abflusshindernis beider Seiten bzw. Einzelniere – Prostatahyperplasie, Harnverhalt, Steine, Tumoren, retroperitoneale Fibrose'
+      'Postrenal (ca. 5 %): Abflusshindernis beider Seiten bzw. Einzelniere – Prostatahyperplasie, Harnverhalt, Steine, Tumoren, retroperitoneale Fibrose; nach Entlastung eines Harnverhalts Entlastungspolyurie mit Volumen- und Elektrolytverlust → bilanzieren',
+      'Kinder: häufigste Ursache eines ANV ist das hämolytisch-urämische Syndrom nach EHEC-Enteritis (Details: Thrombozytopenie)'
     ] },
     { h: 'Klinik & Diagnostik', points: [
       'Oft asymptomatisch (Laborbefund); Oligo-/Anurie (nicht obligat), Überwässerung (Ödeme, Lungenödem), urämische Zeichen; polyurische Erholungsphase mit Kalium- und Volumenverlust',
@@ -30,12 +32,13 @@ STUDY_CONTENT.add({
       'Untersuchung: Volumenstatus (Hautturgor, Halsvenen, Ödeme, Lunge), Blase tasten/Bladder-Scan, Haut (Livedo, Purpura)',
       'Labor: Kreatinin, Harnstoff, Kalium, BGA, Blutbild (Thrombopenie, Fragmentozyten), CK, LDH, Urinstatus und -sediment, Natrium und Kreatinin im Urin',
       'Fraktionelle Natriumexkretion: < 1 % prärenal (Tubulus funktioniert), > 2 % renal; unter Diuretika fraktionelle Harnstoffexkretion (< 35 % prärenal)',
-      'Sonographie: Harnstau (postrenal), Nierengröße (klein → vorbestehende CKD), V. cava (Volumenstatus); Biopsie bei Verdacht auf RPGN'
+      'Kreatinin und Harnstoff steigen verzögert und zeigen nur die Funktion; Tubulusschadensmarker im Urin (z. B. NGAL, KIM-1) sind früher positiv, aber keine Routine',
+      'Sonographie: schnellster Test für Harnstau (postrenal), Nierengröße (klein → vorbestehende CKD), V. cava (Volumenstatus); Biopsie bei Verdacht auf RPGN'
     ] },
     { h: 'Therapie', points: [
       'Ursache behandeln: prärenal → balancierte kristalloide Lösung (Vollelektrolytlösung) nach Volumenstatus, Kreislauf stabilisieren (MAP ≥ 65 mmHg); postrenal → Dauerkatheter, Ureterschiene oder Nephrostomie; RPGN → Immunsuppression',
       'Nephrotoxische Medikamente absetzen (NSAR, Aminoglykoside), ACE-Hemmer/ARB, Diuretika und Metformin pausieren; alle Dosierungen anpassen',
-      'Bilanzierung (Ein-/Ausfuhr, tägliches Gewicht), Elektrolyte und BGA engmaschig',
+      'Bilanzierung (Ein-/Ausfuhr, tägliches Wiegen – einfachster Schutz vor Überwässerung; wegen Katabolie ist ein leichter Gewichtsverlust von ca. 200–400 g/d zu erwarten, gleichbleibendes Gewicht deutet auf Wassereinlagerung), Elektrolyte und BGA engmaschig',
       'Schleifendiuretika nur bei Überwässerung, nicht zur Prävention oder „Nierenspülung“; kein Dopamin',
       'Nach Polyurie-Phase Kalium und Volumen ersetzen'
     ] },
@@ -59,7 +62,8 @@ STUDY_CONTENT.add({
     { text: 'Schleifendiuretika werden nicht zur Behandlung oder Prävention des ANV gegeben, nur bei Volumenüberladung; „Nierenspülung“ mit Diuretika und Flüssigkeit ist obsolet.', ref: 'KDIGO AKI 2012' },
     { text: 'Volumentherapie mit balancierten kristalloiden Lösungen statt NaCl 0,9 % in großen Mengen; HES ist bei Nierenschädigung kontraindiziert.', ref: 'S3-Leitlinie Volumentherapie 2020' },
     { text: 'Notiz aus 444/Lernkarten: Dialyse bei „Harnstoff > 200 mg/dl“ – heute keine feste Laborgrenze; entscheidend sind Symptome und therapierefraktäre Komplikationen (Studien zu frühem vs. abwartendem Beginn ohne Vorteil des frühen Starts).', ref: 'KDIGO 2012; AKIKI-/STARRT-AKI-Studien' },
-    { text: 'Lernkarten: „Glomerulonephritis → Immunglobuline“ ist falsch; RPGN wird mit Glucocorticoiden plus Cyclophosphamid oder Rituximab, ggf. Plasmapherese behandelt.', ref: 'KDIGO Glomerular Diseases 2021' }
+    { text: 'Lernkarten: „Glomerulonephritis → Immunglobuline“ ist falsch; RPGN wird mit Glucocorticoiden plus Cyclophosphamid oder Rituximab, ggf. Plasmapherese behandelt.', ref: 'KDIGO Glomerular Diseases 2021' },
+    { text: 'Innere in Frage und Antwort nennt „strikte Bettruhe“ und eine Antibiotikaprophylaxe gegen Harnwegsinfekte als Grundmaßnahmen beim ANV sowie ca. 80 % prärenale Fälle. Beides ist nicht mehr empfohlen (keine Prophylaxe, Mobilisation nach Zustand); Blasenkatheter nur bei Bedarf. Der Anteil prärenaler Ursachen wird heute mit ca. 60 % angegeben.', ref: 'KDIGO AKI 2012' }
   ],
 
   flashcards: [
@@ -72,7 +76,9 @@ STUDY_CONTENT.add({
     { q: 'Akutdialyse-Indikationen?', a: 'AEIOU: Azidose, Elektrolyte (K⁺), Intoxikation, Overload, Urämie.' },
     { q: 'Rolle von Furosemid beim ANV?', a: 'Nur bei Überwässerung; keine Prävention, keine Verbesserung der Nierenfunktion.' },
     { q: 'Kontrastmittelprophylaxe bei Risikopatienten?', a: 'Hydratation mit NaCl 0,9 %, wenig KM, Nephrotoxine pausieren; kein ACC.' },
-    { q: 'Gefahr in der polyurischen Phase?', a: 'Hypokaliämie und Volumenmangel.' }
+    { q: 'Gefahr in der polyurischen Phase?', a: 'Hypokaliämie und Volumenmangel.' },
+    { q: 'Einfachste tägliche Bilanzkontrolle beim ANV?', a: 'Tägliches Wiegen.' },
+    { q: 'Häufigste Ursache eines ANV im Kindesalter?', a: 'Hämolytisch-urämisches Syndrom (meist nach EHEC-Enteritis).' }
   ],
 
   pruefung: [

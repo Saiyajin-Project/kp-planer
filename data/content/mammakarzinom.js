@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['mammakarzinom'],
   title: 'Mammakarzinom',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Früherkennung, Diagnose, Therapie und Nachsorge des Mammakarzinoms (Leitlinienprogramm Onkologie, AWMF 032-045OL, Version 4.4, 2021)',
     'AGO-Empfehlungen Diagnostik und Therapie früher und fortgeschrittener Mammakarzinome (AGO Kommission Mamma 2025)',
     'ESMO Clinical Practice Guideline Early Breast Cancer (ESMO 2024)'
   ],
-  sources: ['Lernkarten S. 239–242'],
+  sources: ['Lernkarten S. 239–242', 'Lehrbuch KP Medizin S. 61, 239–241', 'Innere Medizin in Frage und Antwort S. 105'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Häufigste Krebserkrankung der Frau (etwa jede 8. Frau erkrankt), mittleres Erkrankungsalter um 64 Jahre; ca. 1 % der Fälle bei Männern',
@@ -20,7 +20,7 @@ STUDY_CONTENT.add({
       'Lange Östrogenexposition: frühe Menarche, späte Menopause, Nulliparität/späte erste Schwangerschaft, kombinierte Hormonersatztherapie, Adipositas postmenopausal, Alkohol, Bewegungsmangel; Strahlenexposition des Thorax in der Jugend',
       'Etwa 5–10 % erblich, v. a. BRCA1/BRCA2 (autosomal-dominant); Lebenszeitrisiko Brustkrebs etwa 60–70 %, Ovarialkarzinom bei BRCA1 etwa 40 %, bei BRCA2 etwa 15–20 %; weitere: PALB2, CHEK2, TP53',
       'BRCA1-Tumoren sind häufig triple-negativ; Gentest nach Kriterien des Deutschen Konsortiums Familiärer Brust- und Eierstockkrebs (z. B. Erkrankung < 36 Jahre, mehrere Betroffene, TNBC < 60 Jahre, männlicher Brustkrebs)',
-      'Risikoreduktion bei Mutation: intensivierte Früherkennung (jährliches MRT), prophylaktische Mastektomie, Adnexektomie (BRCA1/2, meist ab etwa 35–45 Jahren)'
+      'Risikoreduktion bei Mutation: intensivierte Früherkennung in spezialisierten Zentren (jährliches MRT ab etwa 25, Mammographie zusätzlich ab etwa 40 Jahren), prophylaktische Mastektomie, Adnexektomie (BRCA1/2, meist ab etwa 35–45 Jahren)'
     ] },
     { h: 'Klinik & Früherkennung', points: [
       'Derber, schlecht verschieblicher, schmerzloser Knoten, am häufigsten oberer äußerer Quadrant; Einziehung von Haut oder Mamille (Jackson-Zeichen bei Armelevation), Plateaubildung, blutige Mamillensekretion, Peau d’orange, axilläre Lymphknoten',

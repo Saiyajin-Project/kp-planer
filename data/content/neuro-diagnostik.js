@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S1-Leitlinie Lumbalpunktion und Liquordiagnostik (DGN, AWMF 030-141, 2019)',
     'S2k-Leitlinie Ambulant erworbene bakterielle (eitrige) Meningoenzephalitis im Erwachsenenalter (DGN, AWMF 030-089, 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 226–230'],
+  sources: ['Amboss-Zusammenfassung S. 226–230', 'Lehrbuch KP Medizin S. 114, 332–333'],
   summary: [
     { h: 'Elektrophysiologie: ENG & EMG', points: [
       'Elektroneurographie (ENG): elektrische Reizung eines peripheren Nervs, Ableitung über Muskel bzw. Nerv; misst Nervenleitgeschwindigkeit (NLG), Amplitude, distal-motorische Latenz und F-Wellen (Leitung über proximale Abschnitte/Wurzeln)',
@@ -25,7 +25,7 @@ STUDY_CONTENT.add({
     { h: 'Lumbalpunktion: Indikation & Kontraindikation', points: [
       'Diagnostisch: Meningitis/Enzephalitis, Subarachnoidalblutung bei negativem CT, Guillain-Barré-Syndrom, Multiple Sklerose, Neuroborreliose, Meningeosis carcinomatosa, Demenzdiagnostik (Amyloid, Tau); Druckmessung (idiopathische intrakranielle Hypertension, Normaldruckhydrozephalus – Liquorablassversuch)',
       'Therapeutisch: intrathekale Gabe (Chemotherapie, Antibiotika, Nusinersen), Liquorentlastung',
-      'Kontraindikationen: Zeichen erhöhten Hirndrucks bzw. raumfordernde Läsion mit Massenverschiebung (Einklemmungsgefahr) – vorher cCT bei Bewusstseinsstörung, fokalen Defiziten, Krampfanfall, Stauungspapille, Immunsuppression; Infektion an der Punktionsstelle; Gerinnungsstörung',
+      'Kontraindikationen: Zeichen erhöhten Hirndrucks bzw. raumfordernde Läsion mit Massenverschiebung (Einklemmungsgefahr) – vorher cCT (Raumforderung mit Mittellinienverlagerung, Hydrozephalus, Hirnödem?) bei Bewusstseinsstörung, fokalen Defiziten, Krampfanfall, Stauungspapille, Immunsuppression; Infektion an der Punktionsstelle; Gerinnungsstörung',
       'Gerinnung: Thrombozyten < 20.000/µl absolute, 20.000–50.000/µl relative Kontraindikation; therapeutische Antikoagulation bzw. duale Plättchenhemmung je nach Dringlichkeit pausieren (ASS-Monotherapie ist kein Hindernis)',
       'Bei Verdacht auf bakterielle Meningitis die Antibiotikatherapie nie wegen CT oder LP verzögern: Blutkulturen → Dexamethason + Antibiotika → dann CT/LP'
     ] },

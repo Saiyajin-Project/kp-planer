@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'KDIGO Clinical Practice Guideline for Acute Kidney Injury (KDIGO 2012)',
     'KDIGO Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (KDIGO 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 301–303'],
+  sources: ['Amboss-Zusammenfassung S. 301–303', 'Innere Medizin in Frage und Antwort S. 78–79', 'Lehrbuch KP Medizin S. 198–199, 204'],
   summary: [
     { h: 'Indikationen (AEIOU)', points: [
       'A – Azidose: schwere, therapierefraktäre metabolische Azidose (z. B. pH < 7,15)',
@@ -18,10 +18,11 @@ STUDY_CONTENT.add({
       'Ohne Notfallindikation bringt ein sehr früher Beginn beim akuten Nierenversagen keinen Überlebensvorteil'
     ] },
     { h: 'Verfahren & Prinzip', points: [
-      'Hämodialyse (HD): Diffusion entlang eines Konzentrationsgefälles über eine semipermeable Membran gegen Dialysat → entfernt v. a. kleine Moleküle (Harnstoff, Kalium)',
-      'Hämofiltration (HF): Konvektion (Ultrafiltration mit „solvent drag“) wie im Glomerulus, Ersatz durch Substitutionslösung → entfernt auch mittelgroße Moleküle',
+      'Hämodialyse (HD): Diffusion entlang eines Konzentrationsgefälles über eine semipermeable Membran gegen Dialysat im Gegenstrom (hält das Gefälle über die ganze Membran aufrecht) → entfernt v. a. kleine Moleküle (Harnstoff, Kalium)',
+      'Hämofiltration (HF): Konvektion (Ultrafiltration mit „solvent drag“) wie im Glomerulus, Ersatz durch Substitutionslösung → entfernt auch mittelgroße Moleküle und eignet sich gut zum Entzug großer Flüssigkeitsmengen',
       'Hämodiafiltration (HDF): Kombination beider Prinzipien',
-      'Peritonealdialyse (PD): Peritoneum als körpereigene Membran, Spülung über Katheter; zu Hause selbstständig möglich (CAPD manuell, APD maschinell nachts), schont die Restdiurese',
+      'Peritonealdialyse (PD): Peritoneum als körpereigene Membran, Spülung über Katheter; zu Hause selbstständig möglich (CAPD manuell ca. 4–5 Beutelwechsel/Tag, APD maschinell nachts), schont die Restdiurese',
+      'PD-Vorteile: Unabhängigkeit (Wechsel auch bei Arbeit/Urlaub), kein Shunt (keine Herzbelastung, Armvenen bleiben geschont), gleichmäßiger Entzug; Nachteile: geringere Effektivität, Katheterdysfunktion/-leckage, Hernien, Peritonitis; gut geeignet bei schlechten Gefäßen',
       'Nierentransplantation = beste Therapie der terminalen Niereninsuffizienz (bessere Lebenserwartung und -qualität)'
     ] },
     { h: 'Intensivstation: intermittierend vs. kontinuierlich', points: [
@@ -37,7 +38,7 @@ STUDY_CONTENT.add({
       'Shuntarm schonen: keine Blutdruckmessung, keine Punktion, keine Infusionen; Shunt täglich auf Schwirren tasten und Strömungsgeräusch auskultieren'
     ] },
     { h: 'Komplikationen', points: [
-      'HD: Blutdruckabfall während der Dialyse, Muskelkrämpfe, Dysäquilibrium-Syndrom (zu schneller Harnstoffentzug → Hirnödem mit Kopfschmerz, Übelkeit, Krampfanfall), Blutungen (Heparin, urämische Thrombozytendysfunktion), HIT II',
+      'HD: Blutdruckabfall während der Dialyse, Muskelkrämpfe, Dysäquilibrium-Syndrom (zu schneller Harnstoffentzug → Hirnödem mit Kopfschmerz, Übelkeit, Krampfanfall; Vorbeugung: erste Dialysen kurz und schonend), Eisenverlust (Blutreste im System → Eisenmangelanämie), Blutungen (Heparin, urämische Thrombozytendysfunktion), HIT II',
       'Shunt: Thrombose, Stenose, Aneurysma, Infektion; Steal-Syndrom (Ischämie der Hand bis akrale Nekrose); hohes Shuntvolumen → Herzbelastung',
       'Katheter: Infektion bis zur katheterassoziierten Sepsis, Thrombose',
       'PD: Peritonitis (trübes Dialysat, Bauchschmerzen; Zellzahl > 100/µl mit > 50 % Neutrophilen), Exit-Site- und Tunnelinfektion, Verlust der Membranfunktion, Hernien'
@@ -54,6 +55,8 @@ STUDY_CONTENT.add({
     { text: 'Bei chronischer Niereninsuffizienz richtet sich der Dialysebeginn nach Symptomen und Komplikationen, nicht nach einem festen GFR-Wert (Quelle: GFR < 7 ml/min).', ref: 'KDIGO CKD 2024' }
   ],
   notes: {
+    'Gegenstrom': 'Blut und Dialysat fließen in entgegengesetzter Richtung. So trifft das Blut überall auf frischeres Dialysat, und das Konzentrationsgefälle bleibt über die ganze Membranlänge erhalten.',
+    'Eisenverlust': 'In Schlauchsystem und Filter bleibt bei jeder Dialyse etwas Blut zurück; dazu kommen Blutentnahmen. Dialysepatienten brauchen deshalb oft Eisen i. v. zusätzlich zu Erythropoetin.',
     'therapierefraktäre': 'Spricht auf die übliche (medikamentöse) Behandlung nicht an.',
     'Verteilungsvolumen': 'Rechengröße, wie stark sich ein Stoff im Körper ins Gewebe verteilt. Ist es klein, bleibt er im Blut und kann von der Dialyse erreicht werden.',
     'Ethylenglykol': 'Frostschutzmittel. Wird zu giftigen Säuren abgebaut (schwere Azidose, Nierenversagen); Dialyse entfernt Gift und Säuren.',
@@ -114,11 +117,13 @@ STUDY_CONTENT.add({
     { q: 'Welches Nierenersatzverfahren bei instabilem Kreislauf?', a: 'Kontinuierliches Verfahren (z. B. CVVHDF).' },
     { q: 'Bevorzugte Antikoagulation bei kontinuierlicher Nierenersatztherapie?', a: 'Regionale Citratantikoagulation.' },
     { q: 'Leitbefund der PD-Peritonitis?', a: 'Trübes Dialysat mit > 100 Zellen/µl, überwiegend Neutrophile.' },
-    { q: 'Beste Therapie der terminalen Niereninsuffizienz?', a: 'Nierentransplantation.' }
+    { q: 'Beste Therapie der terminalen Niereninsuffizienz?', a: 'Nierentransplantation.' },
+    { q: 'Nenne zwei Vorteile der Peritonealdialyse gegenüber der Hämodialyse.', a: 'Unabhängigkeit im Alltag, kein Shunt (keine Herzbelastung, Armvenen geschont), Erhalt der Restdiurese.' }
   ],
   pruefung: [
     { q: 'Wann ist beim akuten Nierenversagen eine Dialyse indiziert?', a: 'Eine Notfallindikation besteht, wenn lebensbedrohliche Komplikationen konservativ nicht beherrschbar sind. Ich merke mir das mit AEIOU: schwere Azidose, refraktäre Hyperkaliämie, Intoxikation mit dialysierbaren Stoffen, Überwässerung mit Lungenödem trotz Diuretika und Urämie mit Perikarditis oder Enzephalopathie. Ohne solche Komplikationen beginne ich nicht zu früh, weil das keinen Überlebensvorteil bringt. Bei instabilem Kreislauf wähle ich ein kontinuierliches Verfahren.' },
     { q: 'Welche Nierenersatzverfahren kennen Sie?', a: 'Extrakorporal gibt es die Hämodialyse, die über Diffusion vor allem kleine Moleküle entfernt, die Hämofiltration, die über Konvektion auch mittelgroße Moleküle entfernt, und die Kombination als Hämodiafiltration. Diese Verfahren können intermittierend oder auf der Intensivstation kontinuierlich laufen. Intrakorporal gibt es die Peritonealdialyse, die der Patient zu Hause selbst durchführen kann. Die beste Langzeitlösung ist die Nierentransplantation.' },
+    { q: 'Wie erklären Sie einem Patienten, was eine Dialyse ist?', a: 'Ich erkläre, dass die Nieren normalerweise das Blut von Giftstoffen und überschüssigem Wasser reinigen und dass eine Maschine diese Aufgabe teilweise übernehmen kann. Dabei wird das Blut über Schläuche durch einen Filter mit einer feinen Membran geleitet; auf der anderen Seite fließt eine saubere Spülflüssigkeit, in die die Giftstoffe übertreten, und das gereinigte Blut fließt zurück. Für die Behandlung braucht man einen gut zugänglichen Gefäßzugang, meist einen Shunt am Unterarm, und die Behandlung dauert in der Regel dreimal pro Woche etwa vier bis fünf Stunden. Als Alternative kann das Bauchfell als Filter dienen, dann wechselt der Patient die Spülflüssigkeit im Bauch selbst zu Hause.' },
     { q: 'Ein Dialysepatient kommt mit kühler, blasser Hand am Shuntarm. Was denken Sie?', a: 'Ich denke an ein Steal-Syndrom: Der Shunt zieht so viel Blut ab, dass die Hand distal ischämisch wird. Ich untersuche Durchblutung, Motorik und Sensibilität, taste den Shunt und mache eine Duplexsonographie. Bei manifester Ischämie ist eine gefäßchirurgische Korrektur nötig, um Nekrosen zu verhindern. Differenzialdiagnostisch kläre ich auch eine Embolie oder eine arterielle Stenose ab.' }
   ],
   mcqs: [

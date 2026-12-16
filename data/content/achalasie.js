@@ -7,11 +7,12 @@ STUDY_CONTENT.add({
     'European Guideline on Achalasia (United European Gastroenterology/European Society of Neurogastroenterology and Motility, 2020)',
     'Chicago-Klassifikation der Ösophagusmotilitätsstörungen, Version 4.0 (2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 391'],
+  sources: ['Amboss-Zusammenfassung S. 391', 'Innere Medizin in Frage und Antwort S. 16', 'Lehrbuch KP Medizin S. 35, 176'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Seltene Motilitätsstörung der Speiseröhre: fehlende bzw. unvollständige Erschlaffung des unteren Ösophagussphinkters (UÖS) beim Schlucken plus fehlende geordnete Peristaltik des tubulären Ösophagus',
       'Ursache: Untergang hemmender (NO-/VIP-haltiger) Neurone im Plexus myentericus (Auerbach) – Überwiegen der Kontraktion',
+      'Häufigste Motilitätsstörung des Ösophagus, aber selten (Inzidenz ca. 1/100.000 pro Jahr); Manometrie zeigt zusätzlich einen erhöhten Ruhedruck des UÖS',
       'Primäre (idiopathische) Achalasie = häufigste Form, Altersgipfel 30.–60. Lebensjahr, beide Geschlechter gleich',
       'Sekundäre Achalasie bzw. Pseudoachalasie: Kardiakarzinom oder andere infiltrierende Tumoren, Chagas-Krankheit (Trypanosoma cruzi, Südamerika), Z. n. Fundoplicatio/Magenband'
     ] },
@@ -36,19 +37,20 @@ STUDY_CONTENT.add({
       'Endstadium mit Megaösophagus: ggf. Ösophagektomie'
     ] },
     { h: 'Komplikationen', points: [
-      'Perforation bei Ballondilatation (selten, aber gefürchtet) → nach Dilatation auf Schmerzen, Fieber, Hautemphysem achten; Gastrografin-Schluck/CT',
+      'Perforation bei Ballondilatation (ca. 1–4 %, gefürchtet; nach Dilatation oft Wiederholung nötig) →nach Dilatation auf Schmerzen, Fieber, Hautemphysem achten; Gastrografin-Schluck/CT',
       'Gastroösophagealer Reflux nach POEM häufig (keine Fundoplicatio) → PPI und endoskopische Kontrolle',
       'Aspirationspneumonie, Mangelernährung, Megaösophagus',
       'Erhöhtes Risiko für Plattenepithelkarzinom des Ösophagus (chronische Stase/Retentionsösophagitis)'
     ] },
     { h: 'Prüfungsfalle', points: [
       'Dysphagie für Flüssigkeiten und feste Kost gleichzeitig → Motilitätsstörung; zunehmende Dysphagie erst für feste, dann flüssige Kost → mechanische Stenose (Karzinom)',
-      'Vor jeder Achalasietherapie Endoskopie mit Biopsie – sonst wird ein Kardiakarzinom übersehen',
-      'DD: Refluxkrankheit (Regurgitation!), eosinophile Ösophagitis, distaler Ösophagusspasmus, peptische Stenose, Zenker-Divertikel'
+      'Vor jeder Achalasietherapie Endoskopie mit Biopsie – sonst wird ein Kardiakarzinom übersehen; verdächtig ist eine rasch (über Wochen) zunehmende Schluckstörung → im Zweifel wiederholt biopsieren',
+      'DD: Refluxkrankheit (Regurgitation!), eosinophile Ösophagitis, peptische Stenose, Zenker-Divertikel; andere Motilitätsstörungen: distaler Ösophagusspasmus, hyperkontraktiler („Jackhammer“-)Ösophagus, hypokontraktile Störungen (z. B. Sklerodermie)'
     ] }
   ],
   updates: [
-    { text: 'Amboss nennt „Nifedipin + Ballondilatation“ als Stufentherapie und Botulinumtoxin vor der Myotomie. Laut europäischer Leitlinie sind Ballondilatation, Heller-Myotomie und POEM gleichwertige Erstlinienverfahren; Medikamente und Botulinumtoxin bleiben Patienten vorbehalten, die für diese Verfahren nicht geeignet sind.', ref: 'UEG/ESNM European Guideline on Achalasia (2020)' }
+    { text: 'Amboss nennt „Nifedipin + Ballondilatation“ als Stufentherapie und Botulinumtoxin vor der Myotomie. Laut europäischer Leitlinie sind Ballondilatation, Heller-Myotomie und POEM gleichwertige Erstlinienverfahren; Medikamente und Botulinumtoxin bleiben Patienten vorbehalten, die für diese Verfahren nicht geeignet sind.', ref: 'UEG/ESNM European Guideline on Achalasia (2020)' },
+    { text: 'Innere in Frage und Antwort: Ballondilatation als „Therapie der Wahl“, POEM wird nicht genannt, Botulinumtoxin nur „in Studien“; außerdem Dysphagie „zuerst für feste, später für flüssige Speisen“. Heute: Dilatation, Heller-Myotomie und POEM gleichwertig, Botulinumtoxin etablierte Option für nicht operable Patienten; typisch für die Achalasie ist die Dysphagie für feste und flüssige Kost gleichzeitig – die Abfolge erst fest, dann flüssig spricht eher für ein Karzinom.', ref: 'UEG/ESNM European Guideline on Achalasia (2020)' }
   ],
   flashcards: [
     { q: 'Pathophysiologie der Achalasie?', a: 'Untergang hemmender Neurone im Plexus myentericus → fehlende UÖS-Erschlaffung und fehlende Peristaltik.' },

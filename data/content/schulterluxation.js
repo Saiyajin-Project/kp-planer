@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S1-Leitlinie Schultergelenk-Erstluxation (AWMF 012-012, DGU, 2017)',
     'S1-Leitlinie Posttraumatische Schulterinstabilität (AWMF 012-013, DGU, 2019)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 441–442', 'Lernkarten S. 213–214', '444 S. 656–658'],
+  sources: ['Amboss-Zusammenfassung S. 441–442', 'Lernkarten S. 213–214', '444 S. 656–658', 'Lehrbuch KP Medizin S. 78, 273–274', 'Frakturen S. 7'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Häufigste Luxation des Menschen (ca. 50 % aller Luxationen): kleine Pfanne, großer Kopf, Stabilität v. a. durch Weichteile',
@@ -20,6 +20,7 @@ STUDY_CONTENT.add({
       'Hintere Luxation: Arm in Innenrotation fixiert, Außenrotation unmöglich – wird häufig übersehen!',
       'Hill-Sachs-Läsion: Impression dorsolateral am Humeruskopf (vordere Luxation); reverse Hill-Sachs ventral (hintere Luxation)',
       'Bankart-Läsion: Abriss des anterior-inferioren Labrums (knöchern = knöcherner Bankart) → hohes Rezidivrisiko',
+      'SLAP-Läsion: Abriss des oberen Labrums von vorn nach hinten am Ansatz der langen Bizepssehne (ggf. mit Sehnenbeteiligung)',
       'Weitere: N.-axillaris-Läsion (Sensibilitätsausfall „Regimentsabzeichen“ lateral am Oberarm, Deltoideusparese), Plexus-/A.-axillaris-Verletzung, Tuberculum-majus-Abriss, Rotatorenmanschettenruptur (v. a. > 40 J.)'
     ] },
     { h: 'Diagnostik', points: [
@@ -37,6 +38,7 @@ STUDY_CONTENT.add({
     { h: 'Prognose & Komplikationen', points: [
       'Rezidivrisiko stark altersabhängig: bei Erstluxation < 20–25 J. bei der Mehrheit, über 40 J. selten; nach Stabilisierungsoperation deutlich niedriger',
       'Spätfolgen: chronische Instabilität (positives Sulkus-Zeichen bei Hyperlaxität), Bewegungseinschränkung/Schultersteife, Instabilitätsarthrose (Omarthrose)',
+      'Risikofaktoren für Rezidive: junges Alter, Hill-Sachs- und Bankart-Läsion, Rotatorenmanschettenläsion, Hyperlaxität',
       'Prophylaxe: Kräftigung der Rotatorenmanschette, v. a. M. subscapularis (Innenrotatoren)'
     ] },
     { h: 'Prüfungsfalle', points: [
@@ -46,7 +48,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Ruhigstellung nach Erstluxation nur kurz (ca. 1–2 Wochen) mit früher funktioneller Behandlung; die Lagerung in Außenrotation hat sich in Studien nicht durchgesetzt. Bei jungen, sportlich aktiven Patienten wird die frühe arthroskopische Stabilisierung erwogen.', ref: 'S1-Leitlinie Schultergelenk-Erstluxation (AWMF 012-012, 2017)' }
+    { text: 'Ruhigstellung nach Erstluxation nur kurz (ca. 1–2 Wochen) mit früher funktioneller Behandlung; die Lagerung in Außenrotation hat sich in Studien nicht durchgesetzt. Das Lehrbuch KP nennt noch 2–4 Wochen Gilchrist/Desault – beim Älteren fördert das die Schultersteife. Bei jungen, sportlich aktiven Patienten wird die frühe arthroskopische Stabilisierung erwogen.', ref: 'S1-Leitlinie Schultergelenk-Erstluxation (AWMF 012-012, 2017)' }
   ],
   flashcards: [
     { q: 'Häufigste Luxationsrichtung der Schulter?', a: 'Vordere (anterior-inferiore) Luxation, ca. 95 %.' },
@@ -57,7 +59,9 @@ STUDY_CONTENT.add({
     { q: 'Welche Röntgenebenen bei Schulterluxation?', a: 'True-a.p. und transskapuläre Y-Aufnahme (oder axial).' },
     { q: 'Prinzip der Reposition nach Stimson?', a: 'Bauchlage, Arm hängt mit Gewicht, Muskelentspannung → Kopf gleitet zurück.' },
     { q: 'Warum ist die Methode nach Hippokrates obsolet?', a: 'Gefahr von Nerven-, Gefäßverletzung und Fraktur durch den Fuß in der Axilla.' },
-    { q: 'Wovon hängt das Rezidivrisiko nach Erstluxation vor allem ab?', a: 'Vom Alter – je jünger, desto höher.' }
+    { q: 'Wovon hängt das Rezidivrisiko nach Erstluxation vor allem ab?', a: 'Vom Alter – je jünger, desto höher.' },
+    { q: 'Was ist eine habituelle Schulterluxation?', a: 'Wiederholte Luxation ohne adäquates Trauma bei angeborener oder erworbener Bandlaxität.' },
+    { q: 'Was ist eine SLAP-Läsion?', a: 'Abriss des oberen Labrum glenoidale von anterior nach posterior am Bizepssehnenanker.' }
   ],
   pruefung: [
     { q: 'Ein 22-jähriger Handballspieler stellt sich nach Sturz mit schmerzhaft fixiertem, leicht abduziertem Arm vor. Wie gehen Sie vor?', a: 'Ich vermute eine vordere Schulterluxation. Zuerst prüfe und dokumentiere ich Durchblutung, Motorik und Sensibilität, insbesondere die Sensibilität über dem M. deltoideus für den N. axillaris. Dann veranlasse ich ein Röntgen in zwei Ebenen, um eine Fraktur auszuschließen. Anschließend reponiere ich möglichst rasch und schonend unter Analgesie und gegebenenfalls Sedierung, zum Beispiel nach Stimson oder Milch, und kontrolliere danach erneut pDMS und Röntgen. Wegen seines jungen Alters veranlasse ich ein MRT zur Beurteilung einer Bankart-Läsion und bespreche mit ihm die Option einer arthroskopischen Stabilisierung.' },

@@ -7,10 +7,10 @@ STUDY_CONTENT.add({
     'S2e-Leitlinie Distale Radiusfraktur (AWMF 012-015, DGU/DGOU/DGH, 2021; Nachfolge unter AWMF 187-019 in Arbeit)',
     'AO/OTA Fracture and Dislocation Classification Compendium (2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 458–460', 'Lernkarten S. 210–212', '444 S. 641–642'],
+  sources: ['Amboss-Zusammenfassung S. 458–460', 'Lernkarten S. 210–212', '444 S. 641–642', 'Lehrbuch KP Medizin S. 79–80, 275–276', 'Frakturen S. 4'],
   summary: [
     { h: 'Distale Radiusfraktur: Definition & Einteilung', points: [
-      'Häufigste Fraktur des Menschen (ca. 20–25 %); Gipfel Kinder und postmenopausale Frauen (Osteoporose-Indikatorfraktur)',
+      'Fraktur bis ca. 3 cm proximal des Radiokarpalgelenks; häufigste Fraktur des Menschen (ca. 20–25 %); Gipfel Kinder und postmenopausale Frauen (Osteoporose-Indikatorfraktur)',
       'Extensionsfraktur (Colles, häufig): Sturz auf die dorsalextendierte Hand, distales Fragment nach dorsoradial – Fourchette- (seitlich) und Bajonett-Stellung (von oben)',
       'Flexionsfraktur (Smith): Sturz auf die palmarflektierte Hand, Fragment nach palmar – instabil',
       'Partiell intraartikuläre Kantenfrakturen: Barton (dorsal), reversed Barton (palmar); Chauffeur-Fraktur (Processus styloideus radii); AO 23-A extra-, B partiell, C vollständig intraartikulär',
@@ -33,10 +33,11 @@ STUDY_CONTENT.add({
     { h: 'Komplikationen', points: [
       'Sekundäre Dislokation, Fehlheilung (Ulnavorschub, Handgelenksschmerz), Arthrose',
       'Ruptur der Extensor-pollicis-longus-Sehne (oft Wochen nach nicht dislozierter Fraktur; plötzlicher Streckausfall des Daumenendglieds)',
-      'Akutes oder posttraumatisches Karpaltunnelsyndrom, CRPS (komplexes regionales Schmerzsyndrom)',
+      'Akutes oder posttraumatisches Karpaltunnelsyndrom, CRPS (komplexes regionales Schmerzsyndrom, früher Morbus Sudeck: Schmerz, Schwellung, trophische Störungen, Einsteifung)',
       'Implantatbedingt: Beugesehnenirritation/-ruptur bei zu distal liegender palmarer Platte, Schraubenüberstand dorsal'
     ] },
     { h: 'Skaphoidfraktur', points: [
+      'Handwurzel von radial nach ulnar: proximal Scaphoideum, Lunatum, Triquetrum, Pisiforme; distal Trapezium, Trapezoideum, Capitatum, Hamatum (Merkhilfe „SCA-LU-TRI-PI, TRA-TRA-CA-HA“)',
       'Häufigste Handwurzelfraktur, junge Männer, Sturz auf die dorsalextendierte Hand; meist mittleres Drittel (Taille)',
       'Klinik: Druckschmerz in der Tabatière, axialer Stauchungsschmerz des Daumens, Schwellung',
       'Röntgen: Skaphoidserie (Kahnbeinquartett); bei klinischem Verdacht und negativem Röntgen CT (Frakturverlauf/Dislokation) bzw. MRT (okkulte Fraktur)',
@@ -64,7 +65,9 @@ STUDY_CONTENT.add({
     { q: 'Typische Sehnenkomplikation nach distaler Radiusfraktur?', a: 'Ruptur der Extensor-pollicis-longus-Sehne.' },
     { q: 'Klinisches Leitzeichen der Skaphoidfraktur?', a: 'Druckschmerz in der Tabatière, Stauchungsschmerz des Daumens.' },
     { q: 'Warum heilen proximale Skaphoidfrakturen schlecht?', a: 'Retrograde Blutversorgung von distal nach proximal → Pseudarthrose/Nekrose.' },
-    { q: 'Bildgebung bei Verdacht auf Skaphoidfraktur und negativem Röntgen?', a: 'CT oder MRT.' }
+    { q: 'Bildgebung bei Verdacht auf Skaphoidfraktur und negativem Röntgen?', a: 'CT oder MRT.' },
+    { q: 'Handwurzelknochen der proximalen Reihe von radial nach ulnar?', a: 'Scaphoideum, Lunatum, Triquetrum, Pisiforme.' },
+    { q: 'Handwurzelknochen der distalen Reihe von radial nach ulnar?', a: 'Trapezium, Trapezoideum, Capitatum, Hamatum.' }
   ],
   pruefung: [
     { q: 'Eine 68-jährige Frau ist auf die ausgestreckte Hand gestürzt; das Handgelenk zeigt eine Fourchette-Stellung. Wie gehen Sie vor?', a: 'Ich vermute eine distale Radiusextensionsfraktur vom Colles-Typ. Ich prüfe den Hautmantel und pDMS, besonders den N. medianus, und röntge das Handgelenk in zwei Ebenen. Bei Dislokation reponiere ich in Bruchspaltanästhesie unter Längszug und stelle in einer Unterarmschiene ruhig, mit Röntgenkontrolle nach Reposition und im Verlauf. Bei Instabilitätszeichen wie starker dorsaler Abkippung, Trümmerzone oder Gelenkstufe empfehle ich, abhängig von Anspruch und Allgemeinzustand, eine palmare winkelstabile Platte. Da es sich um eine typische Osteoporose-Indikatorfraktur handelt, veranlasse ich zusätzlich eine Osteoporosediagnostik.' },

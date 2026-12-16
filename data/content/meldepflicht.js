@@ -8,14 +8,16 @@ STUDY_CONTENT.add({
     'RKI-Falldefinitionen für die Übermittlung meldepflichtiger Krankheiten (Robert Koch-Institut, Ausgabe 2023)',
     'Bayerische Verordnung über die Ausdehnung der Meldepflicht (Lyme-Borreliose, 2013)'
   ],
-  sources: ['Gesetzestext §§ 6, 7, 8, 9, 10 IfSG', 'Gesetzestext §§ 34, 42 IfSG', 'RKI-Informationen zur Meldepflicht'],
+  sources: ['Gesetzestext §§ 6, 7, 8, 9, 10 IfSG', 'Gesetzestext §§ 34, 42 IfSG', 'RKI-Informationen zur Meldepflicht', 'Rechtsmedizin S. 23–24'],
   summary: [
     { h: 'System der Meldepflicht', points: [
       '§ 6 IfSG: meldepflichtige Krankheiten – Meldung durch den Arzt (klinischer Verdacht, Erkrankung, Tod)',
       '§ 7 IfSG: meldepflichtige Nachweise von Krankheitserregern – Meldung durch das Labor (Leiter der Untersuchungsstelle)',
       '§ 8 IfSG: Wer meldet? Der feststellende Arzt; im Krankenhaus der leitende bzw. behandelnde Arzt; Labore; auch Heilpraktiker, Leiter von Pflege- und Gemeinschaftseinrichtungen u. a.',
       '§ 9 IfSG: namentliche Meldung an das Gesundheitsamt, das für den Aufenthalt des Betroffenen zuständig ist – unverzüglich, spätestens innerhalb von 24 Stunden nach Kenntnis',
-      '§ 10 IfSG: nichtnamentliche Meldung (verschlüsselt) direkt an das Robert Koch-Institut, innerhalb von 2 Wochen (z. B. HIV, Syphilis, Echinokokkose, Malaria, konnatale Toxoplasmose – durch das Labor)'
+      '§ 10 IfSG: nichtnamentliche Meldung (verschlüsselt) direkt an das Robert Koch-Institut, innerhalb von 2 Wochen (z. B. HIV, Syphilis, Echinokokkose, Malaria, konnatale Toxoplasmose – durch das Labor)',
+      'Duales System: Arzt (klinisch, § 6) und Labor (Erregernachweis, § 7) melden unabhängig voneinander – die Labormeldung entbindet den Arzt nicht; das RKI wertet die Daten bundesweit aus und legt in Falldefinitionen fest, was übermittelt wird',
+      'Nur Erkrankung zählt, wo das Gesetz es so sagt: z. B. asymptomatische Meningokokken im Rachenabstrich (Trägertum) sind nicht meldepflichtig, Meningitis/Sepsis schon im Verdacht'
     ] },
     { h: 'Namentlich durch den Arzt (§ 6 Abs. 1): Verdacht, Erkrankung und Tod', points: [
       'Botulismus, Cholera, Diphtherie, Pest, Poliomyelitis, Milzbrand, Tollwut, virusbedingtes hämorrhagisches Fieber, Typhus/Paratyphus',
@@ -34,7 +36,8 @@ STUDY_CONTENT.add({
     { h: 'Inhalt, Weg, Bayern', points: [
       'Namentliche Meldung enthält u. a. Name, Geschlecht, Geburtsdatum, Anschrift/Aufenthaltsort, Kontaktdaten, Diagnose bzw. Verdachtsdiagnose, Erkrankungs-/Todesdatum, wahrscheinliche Infektionsquelle und Infektionsland, Tätigkeit in Gemeinschaftseinrichtung oder Lebensmittelbetrieb, Impfstatus, Name und Kontakt des Meldenden',
       'Meldung per Meldebogen (Fax) oder zunehmend elektronisch über das Deutsche Elektronische Melde- und Informationssystem (DEMIS)',
-      'Die Meldepflicht durchbricht die Schweigepflicht – keine Einwilligung des Patienten nötig, ihn aber informieren',
+      'Die Meldepflicht durchbricht die Schweigepflicht – keine Einwilligung des Patienten nötig, ihn aber informieren; gilt für Kinder wie für Erwachsene',
+      'Unterlassene oder verspätete Meldung ist eine Ordnungswidrigkeit (Bußgeld, § 73 IfSG); strafbar wird es erst, wenn dadurch vorsätzlich eine Krankheit verbreitet wird (§ 74 IfSG)',
       'Bayern hat die Meldepflicht per Landesverordnung erweitert, u. a. für die Lyme-Borreliose (Erythema migrans, Neuroborreliose, Lyme-Arthritis)'
     ] },
     { h: 'Gemeinschaftseinrichtungen und Lebensmittel', points: [
@@ -44,6 +47,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Ein Skript nennt die unterlassene Meldung pauschal strafbar. Nach IfSG ist sie zunächst eine Ordnungswidrigkeit mit Bußgeld (§ 73); eine Straftat liegt nur vor, wenn dadurch vorsätzlich eine meldepflichtige Krankheit verbreitet wird (§ 74).', ref: 'IfSG §§ 73, 74 (Fassung 2024)' },
     { text: 'Der Meldeumfang wurde in den letzten Jahren mehrfach geändert (z. B. COVID-19, Mpox, schwere C.-difficile-Verläufe). Vor einer Meldung den aktuellen Stand beim RKI/Gesundheitsamt prüfen.', ref: 'IfSG, aktuelle Fassung' }
   ],
   flashcards: [
@@ -56,7 +60,9 @@ STUDY_CONTENT.add({
     { q: 'Was ist bei Tuberkulose meldepflichtig?', a: 'Erkrankung und Tod an behandlungsbedürftiger TB sowie Therapieverweigerung oder -abbruch.' },
     { q: 'Wann ist eine akute Gastroenteritis meldepflichtig?', a: 'Bei Tätigkeit im Lebensmittelbereich oder ≥ 2 Fällen mit wahrscheinlichem epidemischem Zusammenhang.' },
     { q: 'Wohin wird ein Impfschadenverdacht gemeldet?', a: 'An das Gesundheitsamt (Weiterleitung an das Paul-Ehrlich-Institut).' },
-    { q: 'Welche Besonderheit hat Bayern?', a: 'Meldepflicht für Lyme-Borreliose per Landesverordnung.' }
+    { q: 'Welche Besonderheit hat Bayern?', a: 'Meldepflicht für Lyme-Borreliose per Landesverordnung.' },
+    { q: 'Was bedeutet duales Meldesystem?', a: 'Arzt (§ 6) und Labor (§ 7) melden unabhängig voneinander.' },
+    { q: 'Ist ein asymptomatischer Meningokokken-Nachweis im Rachen meldepflichtig?', a: 'Nein, nur Meningitis/Sepsis (bereits der Verdacht).' }
   ],
   pruefung: [
     { q: 'Sie haben einen Patienten mit Verdacht auf Meningokokken-Meningitis. Was müssen Sie melden und was tun Sie noch?', a: 'Bereits der Verdacht auf eine Meningokokken-Meningitis oder -Sepsis ist nach § 6 IfSG namentlich meldepflichtig. Ich melde unverzüglich, spätestens innerhalb von 24 Stunden, an das für den Patienten zuständige Gesundheitsamt, idealerweise telefonisch vorab. Gleichzeitig isoliere ich den Patienten bis 24 Stunden nach Beginn einer wirksamen Antibiose und beginne nach Abnahme der Blutkulturen sofort mit Ceftriaxon. Das Gesundheitsamt ermittelt die engen Kontaktpersonen, die eine Chemoprophylaxe erhalten. Eine Einwilligung des Patienten brauche ich für die Meldung nicht.' },

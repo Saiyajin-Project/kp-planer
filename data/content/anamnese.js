@@ -15,6 +15,7 @@ STUDY_CONTENT.add({
       'Begrüßung, Vorstellung mit Name und Funktion, Einverständnis, Daten (Name, Alter, Größe, Gewicht), Art der Vorstellung (selbst, Hausarzt, Rettungsdienst)',
       'Aktuelle Beschwerden → Vorerkrankungen und Operationen → Medikamente (Dosis, seit wann, auch frei verkäufliche, pflanzliche, Nahrungsergänzung) → Allergien mit Reaktion',
       'Vegetative Anamnese → Noxen (Rauchen in Packungsjahren, Alkohol, Drogen) → Familienanamnese → Sozial- und Berufsanamnese → ggf. gynäkologische, Sexual-, Reiseanamnese, Impfstatus',
+      'Sozialanamnese konkret: Beruf (Belastungen, Expositionen), Familienstand, Wohnsituation (Treppen, allein lebend), häusliche Versorgung mit Pflegegrad und Hilfsmitteln, Kontaktperson mit Telefonnummer, Hausarzt, Patientenverfügung/Vorsorgevollmacht',
       'Am Ende zusammenfassen, offene Fragen und Sorgen des Patienten erfragen, nächste Schritte erklären; zeitnah dokumentieren (Berufspflicht)',
       'Den Fokus nach Leitsymptom setzen – im Notfall verkürzt (SAMPLER), sonst vollständig'
     ] },

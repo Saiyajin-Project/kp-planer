@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, DGU, 2022)',
     'Guidelines for the Surgical Management of Traumatic Brain Injury (Brain Trauma Foundation 2006; ergänzend, OP-Kriterien international übernommen)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 259–262'],
+  sources: ['Amboss-Zusammenfassung S. 259–262', 'Lehrbuch KP Medizin S. 272–273', 'Radiologie und Strahlenschutz S. 55–56'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Epidurales Hämatom (EDH): arterielle Blutung zwischen Schädelknochen und Dura, meist A. meningea media nach temporaler Kalottenfraktur; eher junge Patienten',
@@ -27,13 +27,14 @@ STUDY_CONTENT.add({
     { h: 'Diagnostik', points: [
       'Natives cCT = Methode der Wahl (inkl. Knochenfenster für Kalottenfraktur)',
       'EDH: bikonvex (linsenförmig), hyperdens, scharf begrenzt, überschreitet Schädelnähte nicht',
-      'SDH: sichelförmig (konkav zum Gehirn), überschreitet Nähte, nicht die Falx; akut hyperdens, nach ca. 1–3 Wochen isodens (leicht zu übersehen!), chronisch hypodens',
+      'SDH: sichelförmig (konkav zum Gehirn), überschreitet Nähte, nicht die Falx; akut hyperdens, subakut abnehmende Dichte und nach ca. 10–14 Tagen isodens zur Rinde (leicht zu übersehen!), chronisch hypodens bis liquorisodens',
       'MRT bei unklarem CT bzw. isodensem subakutem SDH',
       'GCS, Pupillen, Gerinnung (Quick/INR, aPTT, Thrombozyten), Antikoagulanzien-Anamnese'
     ] },
     { h: 'Therapie', points: [
       'EDH: Notfall-Kraniotomie mit Hämatomausräumung und Blutstillung; OP unabhängig vom GCS bei Volumen > 30 cm³; kleines EDH bei wachem Patienten engmaschig mit CT-Kontrolle',
       'Akutes SDH: Kraniotomie bei Dicke > 10 mm oder Mittellinienverlagerung > 5 mm (unabhängig vom GCS) oder bei neurologischer Verschlechterung; ggf. Dekompressionskraniektomie',
+      'Kleines SDH ohne Raumforderung bei stabilem, wachem Patienten: konservativ mit engmaschiger Neurologie und CT-Kontrolle; bei schwerem SHT ggf. Hirndrucksonde',
       'Chronisches SDH (symptomatisch): Bohrlochtrepanation mit Spülung und subduraler Drainage (senkt Rezidivrate)',
       'Begleitend: Antagonisierung der Gerinnung (Vitamin-K-Antagonisten: PPSB + Vitamin K; Dabigatran: Idarucizumab; Faktor-Xa-Hemmer: PPSB oder Andexanet alfa), Hirndrucktherapie (Oberkörper 30°, Normokapnie, Normotonie, Osmotherapie)',
       'Beim bewusstlosen Patienten (GCS ≤ 8): Intubation, Normoventilation, Neurochirurgie'

@@ -1,12 +1,12 @@
 STUDY_CONTENT.add({
   units: ['karpaltunnel'],
   title: 'Karpaltunnelsyndrom',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Diagnostik und Therapie des Karpaltunnelsyndroms (DGH, 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 488–489', 'Lernkarten S. 281–284', '444 S. 665'],
+  sources: ['Amboss-Zusammenfassung S. 488–489', 'Lernkarten S. 281–284', '444 S. 665', 'Lehrbuch KP Medizin S. 256'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Chronische Kompression des N. medianus unter dem Retinaculum flexorum (Lig. carpi transversum) im Karpaltunnel; häufigstes Nervenengpasssyndrom',
@@ -16,7 +16,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Klinik', points: [
       'Frühsymptom: nächtliche Schmerzen und Parästhesien der Finger I–III (Brachialgia paraesthetica nocturna), Besserung durch Schütteln/Massieren, Ausstrahlung bis in Unterarm/Schulter möglich',
-      'Später Hypästhesie palmar Daumen bis radiale Hälfte Ringfinger, Ungeschicklichkeit, Gegenstände fallen aus der Hand',
+      'Später Hypästhesie palmar Daumen bis radiale Hälfte Ringfinger (dorsal nur die Endglieder dieser Finger), Ungeschicklichkeit, Gegenstände fallen aus der Hand',
       'Die Haut über dem Thenar bleibt meist sensibel intakt, weil der R. palmaris proximal des Karpaltunnels abgeht',
       'Spätsymptom: Thenaratrophie (M. abductor pollicis brevis, M. opponens pollicis) mit Abduktions-/Oppositionsschwäche – keine Schwurhand (die gibt es nur bei proximaler Läsion)'
     ] },
@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie', points: [
       'Konservativ bei leichter bis mäßiger Ausprägung ohne Atrophie: nächtliche Handgelenksschiene in Neutralstellung über mehrere Wochen, Meiden auslösender Tätigkeiten',
-      'Lokale Glukokortikoid-Injektion in den Karpaltunnel (kurz- bis mittelfristig wirksam) oder kurzzeitig orales Glukokortikoid; NSAR, Diuretika und Vitamin B6 ohne belegten Nutzen',
+      'Lokale Glukokortikoid-Injektion in den Karpaltunnel (kurz- bis mittelfristig wirksam; nicht beliebig wiederholen – Gefahr der Sehnenschädigung) oder kurzzeitig orales Glukokortikoid; NSAR, Diuretika und Vitamin B6 ohne belegten Nutzen',
       'Schwangerschaft: konservativ, bildet sich nach der Entbindung meist zurück',
       'Operativ: bei anhaltendem sensiblem Defizit, Thenaratrophie bzw. axonaler Schädigung oder Versagen der konservativen Therapie – Spaltung des Retinaculum flexorum, offen oder endoskopisch (gleichwertig), ambulant in Lokalanästhesie (meist Blutleere)',
       'Erfolg > 80–90 %; nach OP frühe Fingerbewegung, keine lange Ruhigstellung'
@@ -41,6 +41,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Lehrbuch KP nennt NSAR (z. B. Diclofenac) als konservative Therapie. Laut S3-Leitlinie haben orale NSAR beim Karpaltunnelsyndrom keinen belegten Nutzen; wirksam sind nächtliche Schiene und lokale Glukokortikoid-Injektion.', ref: 'S3-Leitlinie Karpaltunnelsyndrom (DGH 2022)' },
     { text: 'Die Lernkarten beschreiben die Sensibilitätsstörung auch an der „radialen Hohlhand“. Typisch ist dagegen die Aussparung der Thenarhaut, weil der R. palmaris n. mediani vor dem Karpaltunnel abzweigt – ein Unterscheidungsmerkmal zu proximalen Medianusläsionen.', ref: 'S3-Leitlinie Karpaltunnelsyndrom (DGH 2022)' }
   ],
   flashcards: [

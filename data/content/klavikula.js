@@ -6,13 +6,13 @@ STUDY_CONTENT.add({
   guidelines: [
     'AO/OTA Fracture and Dislocation Classification Compendium (AO Foundation/OTA 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 446–448', 'Lernkarten S. 215–216', '444 S. 654–655'],
+  sources: ['Amboss-Zusammenfassung S. 446–448', 'Lernkarten S. 215–216', '444 S. 654–655', 'Lehrbuch KP Medizin S. 79, 275', 'Frakturen S. 6'],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Häufige Fraktur (ca. 2–5 % aller Frakturen des Erwachsenen, 10–15 % im Kindesalter; auch Geburtsverletzung)',
       'Meist indirekt durch Sturz auf die Schulter (Biegebelastung), seltener auf den ausgestreckten Arm; direkt durch Schlag/Anprall; selten pathologisch',
       'Einteilung nach Allman: mittleres Drittel ca. 80 %, laterales Drittel ca. 15 %, mediales Drittel ca. 5 %',
-      'Laterale Frakturen nach Jäger/Breitner bzw. Neer nach Lage zu den coracoclaviculären Bändern: medial der Bänder bzw. mit Bandruptur = instabil'
+      'Laterale Frakturen nach Jäger/Breitner bzw. Neer nach Lage zu den coracoclaviculären Bändern: I lateral der Bänder (stabil), II auf Höhe mit Bandruptur (instabil), III medial der Bänder, IV beim Kind (Fragment luxiert aus dem erhaltenen Periostschlauch) – instabile Formen eher operativ'
     ] },
     { h: 'Klinik', points: [
       'Frakturzeichen: Schwellung, Hämatom, Stufe, Krepitation, schmerzhafte Bewegungseinschränkung, Schonhaltung (Arm adduziert, mit der Gegenhand gestützt)',
@@ -46,6 +46,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Lehrbuch KP nennt den Pneumothorax als OP-Indikation der Klavikulafraktur. Ein begleitender Pneumothorax wird mit Thoraxdrainage bzw. Beobachtung behandelt; er allein begründet keine Osteosynthese.', ref: 'S3-Leitlinie Polytrauma (AWMF 187-023, 2022)' },
     { text: 'Rucksackverband und einfache Armschlinge sind gleich wirksam; die Armschlinge ist komfortabler und wird häufig bevorzugt. Bei vollständig dislozierter, verkürzter Schaftfraktur des aktiven Erwachsenen senkt die Plattenosteosynthese die Pseudarthroserate und wird zunehmend empfohlen.', ref: 'Randomisierte Studien; AO/OTA 2018' }
   ],
   flashcards: [

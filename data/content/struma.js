@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ETA-Leitlinie Management von Schilddrüsenknoten (ETA 2023)',
     'ETA-Leitlinie EU-TIRADS (ETA 2017)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 428–429'],
+  sources: ['Amboss-Zusammenfassung S. 428–429', 'Innere Medizin in Frage und Antwort S. 91', 'Lehrbuch KP Medizin S. 48, 208', 'Last Minute Pharmakologie S. 112, 114'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
@@ -34,9 +34,10 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Euthyreote diffuse Struma bei Kindern/Jugendlichen/jungen Erwachsenen: Kaliumjodid 100–200 µg/d über 12–18 Monate',
       'Erwachsene: Kombination Levothyroxin + Jodid (Volumenreduktion stärker als Jodid allein); Levothyroxin-Monotherapie nicht mehr empfohlen',
-      'Jodid nicht bei Autonomie/latenter Hyperthyreose (Gefahr der Jod-induzierten Hyperthyreose)',
+      'Jodid nicht bei Autonomie/latenter Hyperthyreose (Gefahr der Jod-induzierten Hyperthyreose) – bei älteren Patienten mit lange bestehender Knotenstruma deshalb vorher TSH und ggf. Szintigraphie',
       'Radiojodtherapie: Autonomie, ältere/operationsunwillige Patienten, Rezidivstruma; Volumenreduktion ca. 40–50 %',
-      'Operation (Hemi- oder Thyreoidektomie): Malignitätsverdacht, Kompression/mechanische Beschwerden, retrosternale Struma, große Knotenstruma, Autonomie mit großem Volumen; vorher Euthyreose herstellen, Laryngoskopie',
+      'Operation (Hemi- oder Thyreoidektomie): Malignitätsverdacht, Kompression/mechanische Beschwerden, retrosternale Struma, große Knotenstruma, Autonomie mit großem Volumen; vorher Euthyreose herstellen (Thiamazol), Laryngoskopie',
+      'Plummerung: bei Hyperthyreose vor der OP zusätzlich hochdosiertes Jodid (> 5 mg/d) für 5–10 Tage – hemmt die Hormonfreisetzung (Wolff-Chaikoff-Effekt) binnen 24 h, wirkt aber nur 1–2 Wochen',
       'Nach Operation: Totalresektion → Levothyroxin-Substitution; Teilresektion → Rezidivprophylaxe mit Jodid ± Levothyroxin'
     ] },
     { h: 'Komplikationen & Prüfungsfalle', points: [
@@ -48,6 +49,7 @@ STUDY_CONTENT.add({
 
   updates: [
     { text: 'Levothyroxin allein zur Strumaverkleinerung wird nicht mehr empfohlen; bei Erwachsenen Kombination mit Jodid oder Radiojod/OP nach Befund.', ref: 'DGAV 2015; ETA 2023' },
+    { text: 'Innere in Frage und Antwort: Levothyroxin-Monotherapie als Mittel der ersten Wahl, Dosis über den TRH-Test, Standard-OP „subtotale Resektion“. Heute: Jodid (Jüngere) bzw. Jodid + Levothyroxin (Erwachsene), Steuerung über basales TSH; operiert wird morphologiegerecht (Hemithyreoidektomie oder Thyreoidektomie), weil Schilddrüsenreste häufig Rezidive bilden.', ref: 'DGAV 2015' },
     { text: 'Die Indikation zur Punktion richtet sich nach dem Sonographie-Risikoscore (EU-TIRADS), nicht allein nach „kaltem Knoten“.', ref: 'ETA 2017/2023' }
   ],
 
@@ -59,7 +61,8 @@ STUDY_CONTENT.add({
     { q: 'Therapie der euthyreoten diffusen Struma beim Jugendlichen?', a: 'Kaliumjodid 100–200 µg/d für 12–18 Monate.' },
     { q: 'Wann ist Jodid kontraindiziert?', a: 'Bei Schilddrüsenautonomie/Hyperthyreose (Jod-induzierte Hyperthyreose).' },
     { q: 'OP-Indikationen bei Struma?', a: 'Malignitätsverdacht, Kompression, retrosternale Struma, große Knotenstruma.' },
-    { q: 'Was zeigt ein heißer Knoten in der Szintigraphie?', a: 'Autonomes Adenom – fast nie maligne.' }
+    { q: 'Was zeigt ein heißer Knoten in der Szintigraphie?', a: 'Autonomes Adenom – fast nie maligne.' },
+    { q: 'Was ist die Plummerung?', a: 'Hochdosiertes Jodid für 5–10 Tage vor der Schilddrüsen-OP bei Hyperthyreose (Wolff-Chaikoff-Effekt).' }
   ],
 
   pruefung: [

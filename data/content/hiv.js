@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['hiv'],
   title: 'HIV/AIDS',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'Deutsch-Österreichische Leitlinien zur antiretroviralen Therapie der HIV-1-Infektion, Version 10 (DAIG/ÖAG, AWMF 055-001, S2k, 2025)',
@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'Deutsch-Österreichische Leitlinie HIV-Präexpositionsprophylaxe (DAIG, AWMF 055-008, S2k, 2024)',
     'Infektionsschutzgesetz § 7 Abs. 3 – nichtnamentliche Meldepflicht (IfSG, Stand 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 210–211', 'Lernkarten S. 136–138'],
+  sources: ['Amboss-Zusammenfassung S. 210–211', 'Lernkarten S. 136–138', 'Last Minute Pharmakologie S. 191, 198'],
   summary: [
     { h: 'Erreger & Übertragung', points: [
       'Humanes Immundefizienz-Virus (HIV-1, selten HIV-2): RNA-Retrovirus (Lentivirus) mit reverser Transkriptase; Zielzellen: CD4-positive T-Helferzellen, Makrophagen, Mikroglia (Korezeptoren CCR5/CXCR4).',
@@ -34,11 +34,12 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Antiretrovirale Therapie (ART)', points: [
       'Indikation: jede HIV-Infektion, unabhängig von CD4-Zahl, so früh wie möglich und lebenslang ohne Pause. Ziel: Viruslast < 50 Kopien/ml (nach ca. 3–6 Monaten), Immunrekonstitution, normale Lebenserwartung, keine Übertragung.',
-      'Substanzklassen: nukleosidische/nukleotidische Reverse-Transkriptase-Inhibitoren (NRTI: Tenofovir-Alafenamid/-Disoproxil, Emtricitabin, Lamivudin, Abacavir), nicht-nukleosidische RTI (NNRTI: Rilpivirin, Doravirin, Efavirenz), Protease-Inhibitoren (PI: Darunavir mit Booster), Integrase-Inhibitoren (INSTI: Dolutegravir, Bictegravir, Raltegravir, Cabotegravir), Kapsid-Inhibitor (Lenacapavir), Entry-Inhibitoren.',
+      'Substanzklassen: nukleosidische/nukleotidische Reverse-Transkriptase-Inhibitoren (NRTI: Tenofovir-Alafenamid/-Disoproxil, Emtricitabin, Lamivudin, Abacavir), nicht-nukleosidische RTI (NNRTI: Rilpivirin, Doravirin, Efavirenz), Protease-Inhibitoren (PI: Darunavir mit Booster), Integrase-Inhibitoren (INSTI: Dolutegravir, Bictegravir, Raltegravir, Cabotegravir), Kapsid-Inhibitor (Lenacapavir), Entry-Inhibitoren (Maraviroc blockiert CCR5 – nur nach Tropismustest bei CCR5-tropem Virus; Enfuvirtid blockiert gp41; Ibalizumab als Antikörper gegen CD4) – Entry-Inhibitoren nur in Folgetherapien.',
       'Bevorzugte Erstlinie: 2 NRTI + 1 INSTI, z. B. Bictegravir/Tenofovir-Alafenamid/Emtricitabin oder Dolutegravir + Tenofovir/Emtricitabin bzw. Abacavir/Lamivudin (nur bei HLA-B*57:01-negativ); Zweifachtherapie Dolutegravir/Lamivudin möglich (Viruslast < 500.000 Kopien/ml, keine Hepatitis B, keine Resistenz).',
       'Bei stabiler Suppression: Umstellung auf langwirksames Cabotegravir + Rilpivirin i. m. alle 2 Monate möglich.',
-      'Kontrollen: Viruslast und CD4 anfangs nach 4 Wochen, dann alle 3–6 Monate; auf Wechselwirkungen achten (Booster Ritonavir/Cobicistat, Rifampicin, Antazida mit INSTI, PPI mit Rilpivirin).',
-      'Nebenwirkungen: Abacavir – Hypersensitivitätsreaktion (HLA-B*57:01); Tenofovir-Disoproxil – Niere und Knochen; Efavirenz – ZNS-Störungen; INSTI – Gewichtszunahme; Zidovudin (heute kaum verwendet) – Knochenmarktoxizität.'
+      'Kontrollen: Viruslast und CD4 anfangs nach 4 Wochen, dann alle 3–6 Monate; auf Wechselwirkungen achten (Booster Ritonavir in niedriger Dosis bzw. Cobicistat hemmen CYP3A4 und heben so den Spiegel des PI – selbst antiretroviral kaum wirksam, aber viele Interaktionen; Rifampicin, Antazida mit INSTI, PPI mit Rilpivirin).',
+      'Nebenwirkungen: Abacavir – Hypersensitivitätsreaktion (HLA-B*57:01); Tenofovir-Disoproxil – Niere und Knochen; Efavirenz – ZNS-Störungen; INSTI – Gewichtszunahme; Zidovudin (heute kaum verwendet) – Knochenmarktoxizität.',
+      'Muss die ART pausiert werden, alle Substanzen gleichzeitig absetzen – Ausnahme NNRTI (lange Halbwertszeit, sonst Resistenz): NNRTI zuerst absetzen und die übrigen etwa 2 Wochen weitergeben oder vorher durch einen PI ersetzen.'
     ]},
     { h: 'Opportunistische Infektionen & Prophylaxe', points: [
       'PcP-Prophylaxe mit Cotrimoxazol bei CD4 < 200/µl (oder < 14 %), wirkt auch gegen Toxoplasmose (relevant bei CD4 < 100 und positivem Toxoplasma-IgG); absetzen, wenn CD4 > 200/µl über ≥ 3 Monate unter ART.',
@@ -49,7 +50,7 @@ STUDY_CONTENT.add({
     { h: 'Prävention (PEP, PrEP, Schwangerschaft)', points: [
       'Postexpositionsprophylaxe (PEP): möglichst innerhalb von 2 Stunden, spätestens bis 48 (max. 72) Stunden; 28 Tage, z. B. Tenofovir-DF/Emtricitabin + Raltegravir oder Dolutegravir (alternativ Bictegravir-Kombination). Nadelstich: Blutung fördern, desinfizieren, D-Arzt/Betriebsarzt, HIV-, HBV-, HCV-Status von Indexperson und Exponiertem.',
       'Präexpositionsprophylaxe (PrEP): Tenofovir-DF/Emtricitabin täglich oder (bei MSM) anlassbezogen; Kassenleistung für Menschen mit substanziellem Risiko; Kontrollen alle 3 Monate (HIV-Test, STI, Nierenfunktion).',
-      'Schwangerschaft: HIV-Test allen Schwangeren anbieten; ART für alle Schwangeren; bei Viruslast < 50 Kopien/ml ab ca. 36. SSW vaginale Geburt möglich, sonst Sectio und intrapartal Zidovudin; Neugeborenen-PEP; Stillen nur nach individueller Beratung. Übertragungsrisiko so < 1 %.',
+      'Schwangerschaft: HIV-Test allen Schwangeren anbieten; ART für alle Schwangeren, so früh wie möglich (bevorzugt mit Dolutegravir-Kombination; Übertragungsrisiko ohne Therapie bis ca. 40 %); bei Viruslast < 50 Kopien/ml ab ca. 36. SSW vaginale Geburt möglich, sonst Sectio und intrapartal Zidovudin; Neugeborenen-PEP; Stillen nur nach individueller Beratung. Übertragungsrisiko so < 1 %.',
       'Safer Sex (Kondome), Spritzentausch, Testangebote (auch für Partner).'
     ]},
     { h: 'Prüfungsfalle', points: [
@@ -62,6 +63,7 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Lernkarte: Therapie nur bei Symptomen, CD4 < 350/µl oder Zusatzkriterien. Heute wird jede HIV-Infektion sofort nach Diagnose behandelt, unabhängig von der CD4-Zahl.', ref: 'DAIG-Leitlinie 055-001 (2025); EACS 2023' },
     { text: 'Lernkarte: Standardkombination 2 NRTI (z. B. Zidovudin) + Efavirenz oder Lopinavir. Heute sind 2 NRTI + Integrase-Inhibitor (Bictegravir, Dolutegravir) bevorzugt; Zidovudin, Efavirenz und Lopinavir gelten in der Erstlinie als überholt.', ref: 'DAIG-Leitlinie 055-001 (2025)' },
+    { text: 'Last Minute Pharmakologie: ART-Beginn bei CD4 < 500/µl bzw. Symptomen, Erstlinie auch 2 NRTI + NNRTI oder geboosterter PI, in der Schwangerschaft ART spätestens ab dem 2. Trimenon mit „explizit zugelassenen“ Substanzen (Zidovudin, Atazanavir, Lopinavir, Darunavir). Heute: sofortige ART für alle, Erstlinie 2 NRTI + INSTI; Schwangere so früh wie möglich, Dolutegravir ist auch in der Schwangerschaft bevorzugt (kein relevant erhöhtes Neuralrohrrisiko).', ref: 'DAIG-Leitlinie 055-001 (2025); EACS 2023' },
     { text: 'Quellen: Bestätigungstest mit Western Blot. Heute wird mit Immunoblot und/oder HIV-RNA-Nachweis (NAT) bestätigt; Suchtest ist der Kombinationstest der 4. Generation.', ref: 'DVV/GfV-Empfehlungen HIV-Labordiagnostik; RKI' }
   ],
   flashcards: [
@@ -76,6 +78,8 @@ STUDY_CONTENT.add({
     { q: 'Ab wann ist ein Kombinationstest der 4. Generation sicher aussagekräftig?', a: 'Ca. 6 Wochen nach Exposition.' },
     { q: 'Zeitfenster und Dauer der HIV-PEP?', a: 'Möglichst < 2 h, spätestens 48–72 h; 28 Tage.' },
     { q: 'Wie ist die HIV-Meldepflicht geregelt?', a: 'Nichtnamentlich, Labor direkt an das RKI (§ 7 Abs. 3 IfSG).' },
+    { q: 'Warum wird ein NNRTI vor den übrigen ART-Substanzen abgesetzt?', a: 'Lange Halbwertszeit – sonst Monotherapie-Phase mit Resistenzgefahr.' },
+    { q: 'Wann ist Maraviroc wirksam?', a: 'Nur bei CCR5-tropem Virus (vorher Tropismustest).' },
     { q: 'Was bedeutet n = n?', a: 'Nicht nachweisbar = nicht übertragbar (Viruslast dauerhaft < 200 Kopien/ml).' }
   ],
   pruefung: [

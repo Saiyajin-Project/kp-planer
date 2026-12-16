@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Demenzen (DGN/DGPPN, AWMF 038-013, 2023)',
     'EMA-Zulassung Lecanemab für frühe Alzheimer-Krankheit (EMA 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 271–272', '444 S. 626'],
+  sources: ['Amboss-Zusammenfassung S. 271–272', '444 S. 626', 'Lehrbuch KP Medizin S. 64, 247–248', 'Last Minute Pharmakologie S. 180', 'Innere Medizin in Frage und Antwort S. 115 (Creutzfeldt-Jakob)'],
 
   summary: [
     { h: 'Definition & Formen', points: [
@@ -32,7 +32,7 @@ STUDY_CONTENT.add({
       'Liquor (Frühdiagnose/Differenzierung): Aβ42 bzw. Aβ42/Aβ40-Quotient ↓, Tau und Phospho-Tau ↑; ggf. Amyloid-PET, FDG-PET (temporoparietaler Hypometabolismus)'
     ] },
     { h: 'Therapie Alzheimer', points: [
-      'Leichte bis mittelschwere Demenz: Acetylcholinesterase-Hemmer Donepezil, Galantamin oder Rivastigmin (NW: Übelkeit, Diarrhö, Bradykardie, Synkopen – EKG)',
+      'Leichte bis mittelschwere Demenz: Acetylcholinesterase-Hemmer Donepezil, Galantamin oder Rivastigmin (NW: Übelkeit, Diarrhö, Bradykardie, Synkopen – EKG; Vorsicht bzw. Kontraindikation bei AV-Block/Sick-Sinus, Asthma/COPD, floridem Ulkus); Rivastigmin auch bei Parkinson-Demenz zugelassen',
       'Mittelschwere bis schwere Demenz: NMDA-Antagonist Memantin',
       'Ginkgo biloba (Extrakt EGb 761, 240 mg/d) kann bei leichter bis mittelschwerer Demenz erwogen werden',
       'Antikörper gegen Amyloid (Lecanemab) bei MCI/leichter Alzheimer-Demenz mit Amyloidnachweis: nur ApoE4-Nicht-Träger bzw. heterozygote Träger, MRT-Kontrollen wegen ARIA (Hirnödem, Mikroblutungen), keine Antikoagulation',
@@ -44,12 +44,13 @@ STUDY_CONTENT.add({
       'Agitation/Aggression: Risperidon niedrig dosiert und zeitlich begrenzt (bis ca. 6 Wochen zugelassen); Antipsychotika erhöhen Mortalität und Schlaganfallrisiko',
       'Depression: Sertralin/Citalopram oder Mirtazapin; Schlafstörung: Schlafhygiene, ggf. niederpotente Mittel wie Melperon/Pipamperon',
       'Lewy-Körper- und Parkinson-Demenz: keine klassischen Neuroleptika; Rivastigmin, bei Psychose ggf. Quetiapin/Clozapin',
-      'Anticholinerg wirkende Medikamente und Benzodiazepine meiden (PRISCUS-Liste)'
+      'Anticholinerg wirkende Medikamente (trizyklische Antidepressiva wie Amitriptylin, Diphenhydramin/ältere Antihistaminika, Oxybutynin, niederpotente Antipsychotika) und Benzodiazepine meiden (PRISCUS-Liste): Verwirrtheit/Delir, Stürze, Harnverhalt, Obstipation'
     ] },
     { h: 'Abgrenzung & Prüfungsfalle', points: [
       'Delir: akut, fluktuierend, Aufmerksamkeits- und Bewusstseinsstörung, meist reversibel – Notfall, Ursache suchen (Infekt, Exsikkose, Hyponatriämie, Medikamente, Harnverhalt)',
       'Depressive Pseudodemenz: rascher Beginn, Klagsamkeit über Defizite, „weiß nicht“-Antworten, Besserung unter Antidepressiva',
       'Leichte kognitive Störung (MCI): messbare Defizite ohne relevante Alltagsbeeinträchtigung',
+      'Rasch progrediente Demenz (Wochen bis Monate) mit Myoklonien, Ataxie, Sehstörungen: an Creutzfeldt-Jakob-Krankheit (Prionen) denken – MRT (DWI-Signal in Kortex/Basalganglien), Liquor (RT-QuIC, Protein 14-3-3), EEG (periodische Sharp-Wave-Komplexe); meldepflichtig, Instrumente nicht wiederverwenden; die BSE-assoziierte Variante (vCJK) ist sehr selten geblieben',
       'Prüfungsfalle: Vor der Diagnose Demenz immer reversible Ursachen (TSH, B12, NPH, Medikamente, Depression) ausschließen'
     ] }
   ],

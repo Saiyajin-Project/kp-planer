@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'EAN/PNS-Leitlinie Diagnose und Therapie des Guillain-Barré-Syndroms (EAN/PNS 2023)',
     'S2k-Leitlinie Therapie der idiopathischen Fazialisparese (DGN, AWMF 030-013, 2022)'
   ],
-  sources: ['444 S. 623–627'],
+  sources: ['444 S. 623–627', 'Lehrbuch KP Medizin S. 350'],
 
   summary: [
     { h: 'Polyneuropathie – Ursachen & Klinik', points: [

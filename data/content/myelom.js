@@ -8,17 +8,17 @@ STUDY_CONTENT.add({
     'IMWG-Diagnosekriterien des Multiplen Myeloms (International Myeloma Working Group 2014)',
     'EHA-ESMO Clinical Practice Guideline Multiples Myelom (EHA/ESMO 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 201–202', 'Lernkarten S. 138–143'],
+  sources: ['Amboss-Zusammenfassung S. 201–202', 'Lernkarten S. 138–143', 'Innere Medizin in Frage und Antwort S. 54–55', 'Last Minute Pharmakologie S. 147', 'Lehrbuch KP Medizin S. 227'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Maligne monoklonale Vermehrung von Plasmazellen im Knochenmark (B-Zell-Neoplasie) mit Bildung eines monoklonalen Immunglobulins (M-Protein, Paraprotein) bzw. freier Leichtketten.',
       'Häufigkeitsgipfel 60–75 Jahre, Männer etwas häufiger; immer Vorstufe MGUS.',
-      'Typen nach Paraprotein: IgG ca. 50–60 %, IgA ca. 20–25 %, Leichtketten-Myelom (Bence-Jones) ca. 15–20 %, selten asekretorisch.',
+      'Typen nach Paraprotein: IgG ca. 50–60 %, IgA ca. 20–25 %, Leichtketten-Myelom (Bence-Jones) ca. 15–20 %, selten asekretorisch. Extramedulläres Plasmozytom v. a. im Nasen-Rachen-Raum.',
       'Spektrum: MGUS → Smoldering (schwelendes) Myelom → behandlungsbedürftiges Myelom; Sonderformen: solitäres Plasmozytom, Plasmazellleukämie.',
       'MGUS: M-Protein < 3 g/dl, < 10 % klonale Plasmazellen, keine Endorganschäden; Progressionsrisiko ca. 1 %/Jahr.'
     ]},
     { h: 'Klinik (CRAB)', points: [
-      'Knochen: Osteolysen und Osteoporose → Knochenschmerzen (v. a. Rücken), pathologische Frakturen, Wirbelkörpereinbrüche, Rückenmarkkompression.',
+      'Knochen: Osteolysen (Wirbelsäule, Becken, Rippen, Schädel – „Schrotschussschädel“) und diffuse Osteoporose → Knochenschmerzen (v. a. Rücken), pathologische Frakturen, Wirbelkörpereinbrüche, Rückenmarkkompression.',
       'Hyperkalzämie: Polyurie, Durst, Übelkeit, Obstipation, Verwirrtheit, Muskelschwäche, Herzrhythmusstörungen.',
       'Niereninsuffizienz: Cast-Nephropathie (Myelomniere durch Leichtketten), Hyperkalzämie, AL-Amyloidose, Leichtkettenablagerung; schäumender Urin bei Proteinurie.',
       'Anämie (normozytär) durch Knochenmarkverdrängung; Infektanfälligkeit durch Antikörpermangel (verminderte polyklonale Immunglobuline).',
@@ -54,14 +54,15 @@ STUDY_CONTENT.add({
     { h: 'Differenzialdiagnosen & Prüfungsfalle', points: [
       'Morbus Waldenström: lymphoplasmozytisches Lymphom mit monoklonalem IgM (Pentamer → Hyperviskosität, Kälteagglutinine, Polyneuropathie), Lymphknoten und Splenomegalie, MYD88-L265P-Mutation; bei Hyperviskosität Plasmapherese.',
       'AL-Amyloidose (Leichtkettenablagerung: Herz, Niere mit nephrotischem Syndrom, Makroglossie, Karpaltunnelsyndrom), Knochenmetastasen solider Tumoren, Hyperparathyreoidismus, Osteoporose.',
-      'Prüfungsfalle: Eine normale Serumelektrophorese schließt ein Myelom nicht aus – freie Leichtketten im Serum und Immunfixation bestimmen.',
+      'Prüfungsfalle: Eine normale Serumelektrophorese schließt ein Myelom nicht aus – freie Leichtketten im Serum und Immunfixation bestimmen. Auch der Urin-Teststreifen ist negativ, weil er Bence-Jones-Proteine (freie Leichtketten) nicht erfasst.',
       'Prüfungsfalle: Rückenschmerzen + Anämie + Niereninsuffizienz + hohe BSG beim älteren Patienten → an Myelom denken.'
     ]}
   ],
   updates: [
     { text: 'Quellen: Diagnose nur, wenn Endorganschaden, ≥ 10 % Plasmazellen UND M-Protein vorliegen. Nach IMWG 2014 genügen ≥ 10 % klonale Plasmazellen plus ein myelomdefinierendes Ereignis (CRAB oder SLiM); ein nachweisbares M-Protein ist nicht zwingend (asekretorisches Myelom).', ref: 'IMWG 2014; S3-Leitlinie MGUS/Myelom (AWMF 018-035OL, 2022)' },
     { text: 'Lernkarte: „freie Leichtketten sind im Blut schwer nachweisbar“. Heute ist die Messung der freien Leichtketten im Serum (κ/λ-Quotient) Standard der Diagnostik und Verlaufskontrolle.', ref: 'S3-Leitlinie MGUS/Myelom (2022)' },
-    { text: 'Lernkarte: Hochdosis-Melphalan „mit Ganzkörperbestrahlung“ und Induktion mit Doxorubicin. Standard ist Hochdosis-Melphalan ohne Ganzkörperbestrahlung; Induktion heute als Vierfachkombination mit Daratumumab, Bortezomib, Lenalidomid und Dexamethason. Röntgen nach Pariser Schema ist durch die Ganzkörper-Low-Dose-CT ersetzt.', ref: 'EHA-ESMO 2021; S3-Leitlinie 2022' }
+    { text: 'Lernkarte: Hochdosis-Melphalan „mit Ganzkörperbestrahlung“ und Induktion mit Doxorubicin. Standard ist Hochdosis-Melphalan ohne Ganzkörperbestrahlung; Induktion heute als Vierfachkombination mit Daratumumab, Bortezomib, Lenalidomid und Dexamethason. Röntgen nach Pariser Schema ist durch die Ganzkörper-Low-Dose-CT ersetzt.', ref: 'EHA-ESMO 2021; S3-Leitlinie 2022' },
+    { text: 'Frage-Antwort-Buch: bei Myelomverdacht „kein Röntgenkontrastmittel“, Hyperkalzämie mit Pamidronat/Calcitonin und forcierter Diurese. Jodhaltiges Kontrastmittel ist nicht absolut verboten – bei klarer Indikation mit guter Hydrierung und ohne Nephrotoxine; Bildgebung der Wahl ist ohnehin die Low-Dose-CT ohne Kontrastmittel. Bei Hyperkalzämie heute Zoledronat (bzw. Denosumab bei Niereninsuffizienz), Furosemid nur bei Volumenüberladung.', ref: 'S3-Leitlinie MGUS/Myelom (AWMF 018-035OL, 2022)' }
   ],
   flashcards: [
     { q: 'Was bedeutet CRAB?', a: 'Calcium ↑, Renal insufficiency, Anämie, Bone lesions (Osteolysen).' },
@@ -73,6 +74,7 @@ STUDY_CONTENT.add({
     { q: 'Typischer Ausstrichbefund?', a: 'Geldrollenbildung der Erythrozyten.' },
     { q: 'Wichtigste Nebenwirkung von Bortezomib?', a: 'Periphere Polyneuropathie (zudem Zoster-Reaktivierung).' },
     { q: 'Was ist vor Bisphosphonat-/Denosumab-Therapie zu tun?', a: 'Zahnärztliche Kontrolle (Kieferosteonekrose).' },
+    { q: 'Warum ist der Urin-Teststreifen beim Leichtketten-Myelom negativ?', a: 'Er erfasst fast nur Albumin, keine Bence-Jones-Proteine – Nachweis über Urin-Immunfixation bzw. freie Leichtketten im Serum.' },
     { q: 'Welches Paraprotein hat der Morbus Waldenström?', a: 'Monoklonales IgM.' }
   ],
   pruefung: [

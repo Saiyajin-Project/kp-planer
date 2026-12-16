@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ESGE-Leitlinie Kolorektales Stenting bei maligner Obstruktion (2020)',
     'S3-Leitlinie Kolorektales Karzinom (Leitlinienprogramm Onkologie, AWMF 021-007OL, 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 366–370', 'Lernkarten S. 257–260', '444 S. 321–326'],
+  sources: ['Amboss-Zusammenfassung S. 366–370', 'Lernkarten S. 257–260', '444 S. 321–326', 'Lehrbuch KP Medizin S. 71, 259–260, 340'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Störung der Darmpassage: mechanisch (Hindernis) oder paralytisch (Motilitätsstörung); komplett oder inkomplett (Subileus)',
@@ -28,7 +28,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Diagnostik', points: [
       'Anamnese: Voroperationen, Hernien, Tumor, Stuhlgewohnheiten, Medikamente (Opioide); Inspektion von Narben und Bruchpforten',
-      'Auskultation: mechanisch hochgestellt-klingend, später still; paralytisch „Totenstille“; DRU (leere Ampulle, Rektumtumor)',
+      'Auskultation: mechanisch hochgestellt-klingend, später still; paralytisch „Totenstille“; Perkussion tympanitisch (Meteorismus); DRU (leere Ampulle, Rektumtumor)',
       'Labor: Blutbild, CRP, Elektrolyte (K⁺, Ca²⁺), Kreatinin, Laktat/BGA, Lipase, Gerinnung, Blutgruppe',
       'Sonographie: dilatierte flüssigkeitsgefüllte Schlingen, Pendelperistaltik (mechanisch), fehlende Peristaltik (paralytisch), Klaviertasten-/Strickleiterphänomen, freie Flüssigkeit',
       'Röntgen-Abdomen im Stehen/Linksseitenlage: Spiegel (zentral = Dünndarm, Kolonrahmen = Dickdarm), freie Luft; Kaffeebohnenzeichen beim Sigmavolvulus',

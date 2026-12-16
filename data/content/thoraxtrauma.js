@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, DGU, 2022)',
     'ATLS – Advanced Trauma Life Support, 10. Auflage (2018; ergänzend, ABCDE-Prinzip in Deutschland übernommen)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 128–129'],
+  sources: ['Amboss-Zusammenfassung S. 128–129', 'Lehrbuch KP Medizin S. 273', 'Radiologie und Strahlenschutz S. 12–14'],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Stumpfes Thoraxtrauma (> 90 %; Verkehrsunfall, Sturz, Dezeleration) vs. penetrierendes Thoraxtrauma (Stich, Schuss)',
@@ -25,6 +25,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Pleura & Lunge', points: [
       'Spannungspneumothorax: Klinische Diagnose (Dyspnoe, Hypotonie, gestaute Halsvenen, fehlendes Atemgeräusch, Hypersonorität) → sofortige Entlastung (Nadeldekompression oder Minithorakotomie), danach Thoraxdrainage – keine Bildgebung abwarten',
+      'Nadeldekompression: großlumige Kanüle (z. B. 14 G) senkrecht am Rippenoberrand, 4./5. ICR vordere bis mittlere Axillarlinie (beim Erwachsenen bevorzugt, dünnere Brustwand) oder 2. ICR Medioklavikularlinie (Monaldi)',
       'Thoraxdrainage: 4./5. ICR vordere bis mittlere Axillarlinie (Sicherheitsdreieck), stumpfe Präparation am Oberrand der Rippe',
       'Hämatothorax: Drainage; Thorakotomie bei massivem Blutverlust (initial ≥ 1500 ml oder anhaltend hohe Fördermenge) bzw. hämodynamischer Instabilität',
       'Lungenkontusion: Hypoxämie oft erst nach Stunden zunehmend, CT; Therapie Sauerstoff, restriktive Flüssigkeitsgabe, ggf. lungenprotektive Beatmung mit PEEP',
@@ -41,7 +42,7 @@ STUDY_CONTENT.add({
     { h: 'Diagnostik', points: [
       'Primary Survey nach ABCDE: Atemfrequenz, SpO₂, Thoraxinspektion (Prellmarken, paradoxe Atmung), Palpation (Krepitation, Hautemphysem), Auskultation, Perkussion',
       'eFAST im Schockraum (Pneumothorax, Hämatothorax, Perikarderguss, freie Flüssigkeit)',
-      'Röntgen-Thorax im Liegen als Schnellübersicht; bei Polytrauma bzw. relevantem Mechanismus Ganzkörper-CT mit Kontrastmittel (Goldstandard)',
+      'Röntgen-Thorax im Liegen als Schnellübersicht (Befund benennen: Seite, betroffene Rippen, Weichteilemphysem, Pneumothorax, Erguss); bei Polytrauma bzw. relevantem Mechanismus Ganzkörper-CT mit Kontrastmittel (Goldstandard)',
       'EKG, Troponin, Blutgasanalyse, Blutbild, Gerinnung, Blutgruppe/Kreuzblut'
     ] },
     { h: 'Prüfungsfalle', points: [

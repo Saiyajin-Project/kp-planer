@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESVS-Leitlinie Erkrankungen der Mesenterial- und Nierenarterien und -venen (European Society for Vascular Surgery, 2025)',
     'WSES-Leitlinie Akute mesenteriale Ischämie (Update 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 374–377', 'Lernkarten S. 254–256', '444 S. 345–346'],
+  sources: ['Amboss-Zusammenfassung S. 374–377', 'Lernkarten S. 254–256', '444 S. 345–346', 'Lehrbuch KP Medizin S. 75, 268–269'],
   summary: [
     { h: 'Definition & Formen', points: [
       'Akute Minderdurchblutung des Darms mit Gefahr der Infarzierung; Ischämietoleranz des Dünndarms nur ca. 6 h',
@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
       'Arterielle Thrombose (ca. 20–35 %): auf arteriosklerotischer Abgangsstenose, oft Vorgeschichte mit Angina abdominalis – abgangsnaher Verschluss, große Infarktzone',
       'Nicht-okklusive Mesenterialischämie (NOMI, ca. 20 %): Vasokonstriktion bei Low-Output (Schock, Herzinsuffizienz, Herz-OP, Dialyse, Vasopressoren, Digitalis)',
       'Mesenterialvenenthrombose (ca. 5–15 %): Thrombophilie, Pfortaderthrombose, Zirrhose, Pankreatitis, Malignom, Kontrazeptiva – eher subakuter Verlauf',
-      'AMS-Verschluss betrifft Jejunum, Ileum und Kolon bis zur linken Flexur (Cannon-Böhm-Punkt)'
+      'Versorgung: Truncus coeliacus (Magen, Leber, Milz, Pankreas, oberes Duodenum), AMS (Duodenum bis linke Kolonflexur = Cannon-Böhm-Punkt), AMI (Colon descendens bis oberes Rektum); Riolan-Anastomose = inkonstante Kollaterale zwischen AMS und AMI, kann einen Verschluss teilweise kompensieren'
     ] },
     { h: 'Klinik', points: [
       'Initial (0–6 h): stärkster, diffuser Bauchschmerz bei weichem Abdomen („pain out of proportion“), Übelkeit, Erbrechen, Diarrhö',
@@ -59,6 +59,7 @@ STUDY_CONTENT.add({
     { q: 'Diagnostik der Wahl?', a: 'Biphasische CT-Angiographie, sofort bei Verdacht.' },
     { q: 'Wertigkeit des Laktats?', a: 'Spät und unspezifisch; normales Laktat schließt Ischämie nicht aus.' },
     { q: 'Häufigste Emboliequelle?', a: 'Vorhofflimmern (Thrombus im linken Vorhof).' },
+    { q: 'Was ist die Riolan-Anastomose?', a: 'Inkonstante Gefäßverbindung zwischen A. mesenterica superior und inferior – Kollateralweg bei mesenterialer Ischämie.' },
     { q: 'Was ist NOMI?', a: 'Nicht-okklusive Mesenterialischämie durch Vasokonstriktion bei Low-Output, Vasopressoren, Digitalis.' },
     { q: 'Wozu dient die Second-Look-Operation?', a: 'Erneute Vitalitätsprüfung des Darms nach 24–48 h.' },
     { q: 'Leitsymptom der chronischen Mesenterialischämie?', a: 'Angina abdominalis – postprandiale Schmerzen mit Gewichtsverlust.' }

@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['diabetes-insipidus'],
   title: 'Diabetes insipidus',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
 
   guidelines: [
     'Positionspapier zur Umbenennung des Diabetes insipidus in Arginin-Vasopressin-Defizienz/-Resistenz (internationale Endokrinologie-Gesellschaften inkl. ESE und DGE 2022)',
     'European Clinical Practice Guideline Diagnosis and Treatment of Hyponatraemia (ESE/ESICM/ERBP 2014)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 214'],
+  sources: ['Amboss-Zusammenfassung S. 214', 'Innere Medizin in Frage und Antwort S. 85–86', 'Lehrbuch KP Medizin S. 214'],
 
   summary: [
     { h: 'Definition & Einteilung', points: [
@@ -24,11 +24,11 @@ STUDY_CONTENT.add({
       'Fehlende Nykturie spricht stark gegen einen Diabetes insipidus'
     ] },
     { h: 'Diagnostik', points: [
-      'Zuerst Polyurie sichern (24-h-Urin) und osmotische Diurese ausschließen: Glucose (Diabetes mellitus), Calcium, Kalium, Kreatinin',
+      'Zuerst Polyurie sichern (24-h-Urin) und von Pollakisurie/Inkontinenz abgrenzen; osmotische Diurese und Diuretikaeinnahme/-missbrauch ausschließen: Glucose (Diabetes mellitus), Calcium, Kalium, Kreatinin',
       'Serum-Natrium und -Osmolalität (↑/hochnormal bei DI, niedrig-normal bei primärer Polydipsie), Urin-Osmolalität niedrig (< 300 mosmol/kg)',
       'Copeptin (stabiles Bruchstück des AVP-Vorläufers): basal ≥ 21,4 pmol/l ohne Vorbereitung → renaler DI',
       'Stimulierte Copeptin-Tests (Kochsalz- oder Arginin-Stimulation) unterscheiden zentralen DI und primäre Polydipsie genauer als der klassische Durstversuch',
-      'Durstversuch mit Desmopressin-Test: Urin-Osmolalität steigt im Durstversuch nicht an; nach Desmopressin Anstieg → zentral, kein Anstieg → renal',
+      'Durstversuch mit Desmopressin-Test: Urin-Osmolalität steigt im Durstversuch nicht an; nach Desmopressin Anstieg → zentral, kein Anstieg → renal; nur stationär, Abbruch bei Gewichtsverlust ≥ 3–5 % oder Natrium über der Norm (Exsikkose)',
       'Bei zentralem DI: MRT Hypophyse/Hypothalamus (fehlendes „bright spot“ des Hinterlappens, Tumoren, Stielverdickung), Hypophysenvorderlappenfunktion prüfen'
     ] },
     { h: 'Therapie', points: [
@@ -41,6 +41,7 @@ STUDY_CONTENT.add({
       'SIADH ist das Gegenteil: zu viel ADH, Hyponatriämie, konzentrierter Urin',
       'Primäre Polydipsie nicht mit Desmopressin behandeln – Gefahr schwerer Hyponatriämie',
       'Nach Hypophysen-OP oder Schädel-Hirn-Trauma an einen (oft passageren) zentralen DI denken; triphasischer Verlauf möglich (DI – SIADH – DI)',
+      'Maskierter DI: ein gleichzeitiger Cortisolmangel (Hypophysenvorderlappeninsuffizienz) verhindert die Polyurie – erst unter Hydrocortison-Substitution wird der DI sichtbar',
       'Lithiumtherapie ist die häufigste erworbene Ursache des renalen DI'
     ] }
   ],
@@ -59,6 +60,7 @@ STUDY_CONTENT.add({
     { q: 'Therapie des zentralen DI?', a: 'Desmopressin.' },
     { q: 'Hauptrisiko unter Desmopressin?', a: 'Hyponatriämie (Wasserintoxikation).' },
     { q: 'Paradoxe Therapie des renalen DI?', a: 'Thiaziddiuretika (+ salzarme Kost, ggf. NSAR; bei Lithium Amilorid).' },
+    { q: 'Warum kann ein zentraler DI erst unter Hydrocortison auffallen?', a: 'Cortisolmangel (bei Hypophyseninsuffizienz) senkt die freie Wasserausscheidung und maskiert die Polyurie.' },
     { q: 'Wichtigste Differenzialdiagnose?', a: 'Primäre (psychogene) Polydipsie.' }
   ],
 

@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'ERC-Leitlinien Reanimation – Aktualisierung (ERC/GRC 2025)',
     'ERC/ESICM-Leitlinien Postreanimationsbehandlung (2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 287–292', 'Lernkarten S. 199–200', '444 S. 95–98'],
+  sources: ['Amboss-Zusammenfassung S. 287–292', 'Lernkarten S. 199–200', '444 S. 95–98', 'Lehrbuch KP Medizin S. 93, 143, 292–294', '50 EKG-Fälle S. 172, 188–191'],
   summary: [
     { h: 'Überlebenskette & Basismaßnahmen (BLS)', points: [
       'Überlebenskette: frühes Erkennen und Notruf → frühe Herzdruckmassage → frühe Defibrillation → Postreanimationsbehandlung',
@@ -21,6 +21,8 @@ STUDY_CONTENT.add({
       'CPR 30:2 weiter, Defi-Elektroden anlegen (sternal–apikal oder anterior–posterior, ≥ 8 cm Abstand zu Schrittmacheraggregat), Rhythmusanalyse alle 2 min mit möglichst kurzer Pause (< 5 s vor Schock)',
       'Defibrillierbar (Kammerflimmern, pulslose VT): 1 Schock (biphasisch ≥ 150 J, eskalierend möglich; monophasisch 360 J), sofort 2 min CPR ohne Pulskontrolle',
       'Nicht defibrillierbar (Asystolie, PEA): CPR und Adrenalin 1 mg i. v./i. o. so früh wie möglich',
+      'Hyperdynamer Stillstand (ca. 80 %, Kammerflimmern/pulslose VT) hat die bessere Prognose, weil ein Schock ihn beenden kann; hypodynamer (Asystolie) schlechter. PEA = elektromechanische Entkopplung: geordnete Kammerkomplexe im EKG ohne Auswurf – ein „schönes“ EKG ist kein Kreislauf, nur der getastete Puls zählt',
+      'Pausen minimieren: Anteil der Kompressionszeit an der Gesamtzeit (chest compression fraction) > 80 %; schon nach ca. 3 min Stillstand drohen bleibende Hirnschäden',
       'Zugang: i. v.; gelingt das nicht rasch → intraossär',
       'Atemweg: Beutel-Maske mit 100 % O₂, dann supraglottischer Atemweg oder Intubation nur durch Geübte (Unterbrechung < 5 s); Lagekontrolle mit Kapnographie; danach kontinuierliche Kompressionen und Beatmung ca. 10/min',
       'Kapnographie: Tubuslage, Qualität der CPR, plötzlicher etCO₂-Anstieg als früher ROSC-Hinweis'
@@ -35,6 +37,7 @@ STUDY_CONTENT.add({
       '4 H: Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie und andere metabolische Störungen, Hypo-/Hyperthermie',
       'HITS: Herzbeuteltamponade, Intoxikation, Thrombose (Koronarien oder Lungenarterien), Spannungspneumothorax',
       'Point-of-Care-Sonographie (nur von Erfahrenen, ohne längere Pausen) hilft bei Tamponade, Pneumothorax, Rechtsherzbelastung',
+      'Häufigste Ursache des plötzlichen Kreislaufstillstands: Kammerflimmern bei KHK/Infarkt; extrakardial v. a. Lungenembolie, Elektrolytstörung, Hypoxie (Ersticken, Ertrinken, Aspiration – erst extreme Bradykardie, dann Stillstand), Intoxikation, Elektrounfall, Hypothermie',
       'Mechanische Reanimationshilfen und eCPR (extrakorporale Reanimation) in ausgewählten Fällen (z. B. Transport ins Herzkatheterlabor, Hypothermie, refraktäres Kammerflimmern)'
     ] },
     { h: 'Postreanimationsbehandlung', points: [
@@ -48,6 +51,8 @@ STUDY_CONTENT.add({
       'Kinder: Ursache meist hypoxisch → 5 initiale Beatmungen, dann 15:2 (professionelle Helfer); Laien dürfen 30:2 durchführen; Defibrillation mit 4 J/kgKG, Adrenalin 10 µg/kgKG',
       'Neugeborene: Beatmung steht im Vordergrund, Kompression:Beatmung 3:1',
       'Falle: präkordialer Faustschlag wird nicht mehr empfohlen',
+      'Ethik: vorab festgelegten Willen (Patientenverfügung, Verzicht auf Reanimation) beachten, aussichtslose CPR nicht beginnen, Entscheidungen dokumentieren; Angehörige dürfen dabei sein, wenn ein Teammitglied sie betreut',
+      'Prävention in der Klinik: Frühwarnsystem (z. B. NEWS2) und niedrige Schwelle, Hilfe zu holen – auch bei bloßer Sorge ohne auffällige Vitalwerte',
       'Falle: nach Schockabgabe nicht den Puls tasten, sondern sofort 2 min weiter drücken',
       'Komplikationen: Rippen-/Sternumfrakturen, Pneumothorax, Leber-/Milzverletzung, Aspiration; frühe Myoklonien (Status myoclonicus) als Hinweis auf schwere hypoxische Hirnschädigung'
     ] }
@@ -59,6 +64,12 @@ STUDY_CONTENT.add({
     { text: 'Amiodaron: zusätzlich 150 mg nach dem 5. Schock; Lidocain als Alternative.', ref: 'ERC 2021' }
   ],
   notes: {
+    'Hyperdynamer Stillstand': 'Das Herz zuckt noch elektrisch ungeordnet (Kammerflimmern/-flattern), pumpt aber nicht. Weil ein Elektroschock die Erregung „zurücksetzen“ kann, ist die Prognose besser als bei Asystolie.',
+    'elektromechanische Entkopplung': 'Älterer Name für PEA: Das EKG zeigt Erregung, aber der Herzmuskel wirft kein Blut aus (z. B. bei Tamponade, Lungenembolie, Hypovolämie). Deshalb immer nach reversibler Ursache suchen.',
+    'chest compression fraction': 'Anteil der Reanimationszeit, in dem tatsächlich gedrückt wird. Jede Pause lässt den Perfusionsdruck in Herz und Gehirn sofort abfallen; Ziel über 80 %.',
+    'Frühwarnsystem': 'Punktesystem aus Vitalwerten (Atemfrequenz, SpO₂, Blutdruck, Puls, Bewusstsein, Temperatur). Steigt der Wert, wird früh ein Arzt oder Notfallteam gerufen – die meisten Stillstände auf Station kündigen sich Stunden vorher an.',
+    'NEWS2': 'National Early Warning Score 2: in Kliniken verbreiteter Frühwarnscore; ab 5 Punkten dringliche ärztliche Beurteilung, ab 7 Notfallteam.',
+    'KHK': 'Koronare Herzkrankheit: Verengung der Herzkranzgefäße. Häufigste Ursache des plötzlichen Herztods, meist über Kammerflimmern.',
     'Überlebenskette': 'Jedes Glied steigert die Überlebenschance: Ohne frühe Herzdruckmassage stirbt das Gehirn nach wenigen Minuten, ohne frühe Defibrillation bleibt Kammerflimmern bestehen.',
     'Prüfen – Rufen – Drücken': 'Einfache Laien-Merkregel: Bewusstsein und Atmung prüfen, Hilfe/112 rufen, sofort mit Herzdruckmassage beginnen.',
     'Schnappatmung = keine normale Atmung': 'Schnappende Atemzüge kommen in den ersten Minuten eines Kreislaufstillstands häufig vor. Wer sie für Atmung hält, beginnt die Reanimation zu spät.',
@@ -125,7 +136,9 @@ STUDY_CONTENT.add({
     { q: 'Nenne die HITS.', a: 'Herzbeuteltamponade, Intoxikation, Thrombose (koronar/pulmonal), Spannungspneumothorax.' },
     { q: 'SpO₂-Ziel nach ROSC?', a: '94–98 %.' },
     { q: 'Wann frühestens Prognoseeinschätzung nach Reanimation?', a: '72 h nach ROSC, multimodal.' },
-    { q: 'Verhältnis Kompression:Beatmung beim Neugeborenen?', a: '3:1.' }
+    { q: 'Verhältnis Kompression:Beatmung beim Neugeborenen?', a: '3:1.' },
+    { q: 'Was ist eine pulslose elektrische Aktivität (PEA)?', a: 'Elektrische Herzaktion im EKG ohne Auswurf und ohne tastbaren Puls (elektromechanische Entkopplung) – nicht defibrillierbar.' },
+    { q: 'Wie lange darf die Atem-/Pulskontrolle vor Beginn der CPR dauern?', a: 'Höchstens 10 Sekunden.' }
   ],
   pruefung: [
     { q: 'Ein Patient auf Station ist plötzlich bewusstlos. Wie gehen Sie vor?', a: 'Ich spreche ihn laut an und rüttle an den Schultern, öffne den Atemweg und prüfe höchstens 10 Sekunden die Atmung. Wenn er nicht normal atmet, lasse ich das Reanimationsteam alarmieren und den Defibrillator bringen und beginne sofort mit 30 Kompressionen zu 2 Beatmungen. Sobald der Defibrillator da ist, klebe ich die Elektroden und analysiere den Rhythmus. Bei Kammerflimmern gebe ich einen Schock und setze die CPR sofort für 2 Minuten fort; bei Asystolie oder PEA gebe ich so früh wie möglich 1 mg Adrenalin. Parallel lege ich einen Zugang, sichere den Atemweg und suche die reversiblen Ursachen nach 4 H und HITS.' },

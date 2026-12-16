@@ -1,16 +1,17 @@
 STUDY_CONTENT.add({
   units: ['sprunggelenk'],
   title: 'Sprunggelenksfraktur',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'S2e-Leitlinie Sprunggelenkfraktur (DGU, 2015; in Überarbeitung)',
     'AO/OTA Fracture and Dislocation Classification Compendium (AO Foundation/OTA 2018)',
     'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 474–475', 'Lernkarten S. 219–221', '444 S. 659–660'],
+  sources: ['Amboss-Zusammenfassung S. 474–475', 'Lernkarten S. 219–221', '444 S. 659–660', 'Lehrbuch KP Medizin S. 84, 280–281'],
   summary: [
     { h: 'Definition & Klassifikation', points: [
+      'Anatomie (Prüferfrage): OSG aus Tibia, Fibula und Talus; Innen- und Außenknöchel bilden die Malleolengabel, durch die Syndesmose zusammengehalten; Bänder lateral Lig. fibulotalare anterius/posterius und Lig. fibulocalcaneare, medial Lig. deltoideum',
       'Fraktur des oberen Sprunggelenks (OSG) mit Außenknöchel (Malleolus lateralis), Innenknöchel (medialis) und/oder hinterer Tibiakante (Volkmann-Dreieck); häufigste Fraktur der unteren Extremität',
       'Weber (= AO/OTA 44) nach Höhe der Fibulafraktur zur Syndesmose: A unterhalb (Syndesmose intakt), B auf Höhe (Syndesmose in ca. der Hälfte verletzt), C oberhalb (Syndesmose und Membrana interossea zerrissen)',
       'Bimalleolär: Außen- + Innenknöchel (oder Lig.-deltoideum-Ruptur als „ligamentäres Äquivalent“); trimalleolär: zusätzlich Volkmann-Dreieck; Luxationsfraktur: mit Sprengung der Malleolengabel und Talusluxation',
@@ -36,7 +37,7 @@ STUDY_CONTENT.add({
       'Operativ (offene Reposition und interne Fixation): dislozierte oder instabile Frakturen, Weber C, bi-/trimalleolär, Luxationsfraktur – Fibula mit Zugschraube und Platte (Drittelrohr-/winkelstabile Platte), Innenknöchel mit Zugschrauben/Zuggurtung',
       'Syndesmose: nach Fibulaosteosynthese intraoperativ prüfen (Haken-/Cotton-Test); bei Instabilität Stellschraube (Teilbelastung, Entfernung nach ca. 6–8 Wochen) oder dynamisches Fadenanker-System; größeres/gelenkrelevantes Volkmann-Fragment verschrauben',
       'OP-Zeitpunkt: früh (innerhalb von ca. 6–8 h) vor der Schwellung oder nach Abschwellung (Hautfältelung wieder sichtbar, oft 5–10 Tage); massiver Weichteilschaden/Trümmerbruch → zweizeitig mit Fixateur externe',
-      'Nachbehandlung: Hochlagerung, Physiotherapie, Thromboseprophylaxe (NMH) während Immobilisation, Röntgenkontrollen; Diabetes/Polyneuropathie → vorsichtige Belastung (Charcot-Gefahr)'
+      'Nachbehandlung: Hochlagerung, nach Osteosynthese meist Teilbelastung (ca. 15–20 kg, mit Stellschraube bis zur Entfernung), Physiotherapie, Thromboseprophylaxe (NMH) während Immobilisation, Röntgenkontrollen; Diabetes/Polyneuropathie → vorsichtige Belastung (Charcot-Gefahr)'
     ] },
     { h: 'Komplikationen', points: [
       'Weichteilnekrose, Wundheilungsstörung, Infektion (dünner Weichteilmantel, v. a. bei Diabetes, Rauchern)',
@@ -63,6 +64,7 @@ STUDY_CONTENT.add({
     { q: 'Wann ist die OP nach Abschwellung möglich?', a: 'Wenn die Haut wieder Fältelung zeigt (oft nach 5–10 Tagen).' },
     { q: 'Welche Untersuchung darf bei OSG-Trauma nie fehlen?', a: 'Palpation der gesamten Fibula bis zum Köpfchen und der Basis Metatarsale V.' },
     { q: 'Röntgen-Zeichen der Gabelinstabilität?', a: 'Erweiterter medialer Gelenkspalt (medial clear space) zwischen Innenknöchel und Talus.' },
+    { q: 'Welche Bänder stabilisieren das OSG?', a: 'Lateral Lig. fibulotalare anterius/posterius und Lig. fibulocalcaneare, medial Lig. deltoideum; Tibia und Fibula hält die Syndesmose zusammen.' },
     { q: 'Konservative Therapie der Weber-A-Fraktur?', a: 'Unterschenkelgips/Orthese in Neutralstellung ca. 6 Wochen.' }
   ],
   pruefung: [

@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'EAU Guidelines on Prostate Cancer (EAU-EANM-ESTRO-ESUR-ISUP-SIOG 2025)',
     'EAU Guidelines on Management of Non-neurogenic Male Lower Urinary Tract Symptoms (EAU 2025)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 517', '444 S. 686'],
+  sources: ['Amboss-Zusammenfassung S. 517', '444 S. 686', 'Lehrbuch KP Medizin S. 61, 199, 242', 'Last Minute Pharmakologie S. 40'],
   summary: [
     { h: 'Benigne Prostatahyperplasie (BPH): Grundlagen & Diagnostik', points: [
       'Gutartige Vergrößerung der Transitionalzone (periurethral) unter Androgeneinfluss (Dihydrotestosteron); sehr häufig ab 50 Jahren; klinisch „benignes Prostatasyndrom“ (BPS) = Vergrößerung + Symptome + Obstruktion',
@@ -26,9 +26,10 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Prostatakarzinom: Grundlagen & Früherkennung', points: [
       'Häufigster Krebs des Mannes; Adenokarzinom, ca. 70 % in der peripheren Zone (deshalb rektal tastbar); Risikofaktoren: Alter, familiäre Belastung, BRCA2, afrikanische Herkunft',
-      'Meist lange asymptomatisch; spät Miktionsbeschwerden, Hämaturie, Harnstau, Knochenschmerzen (osteoblastische Metastasen, v. a. Wirbelsäule/Becken), Querschnitt bei Wirbelmetastasen, Gewichtsverlust',
+      'Meist lange asymptomatisch; spät Miktionsbeschwerden, Hämaturie, Blut im Ejakulat (Hämatospermie), Erektionsstörung, Harnstau, Knochenschmerzen (osteoblastische Metastasen, v. a. Wirbelsäule/Becken), Querschnitt bei Wirbelmetastasen, Gewichtsverlust',
       'Lymphogen in Becken-Lymphknoten (Obturator, iliakal), hämatogen v. a. Skelett',
       'Früherkennung (aktuelle Leitlinie): ab 45 Jahren nach Aufklärung risikoadaptiertes PSA-Screening statt alleiniger DRU; Intervall nach PSA-Ausgangswert, bei erhöhtem PSA zunächst Kontrolle und multiparametrisches MRT vor Biopsie; die DRU allein ist als Früherkennungstest ungeeignet',
+      'Gesetzliche Krebsfrüherkennung (GKV) bisher: ab 45 Jahren jährlich Tastuntersuchung von Genitale, Leistenlymphknoten und Prostata; PSA-Test ist dort keine Kassenleistung (Selbstzahler), obwohl die Leitlinie ihn empfiehlt',
       'PSA ist organ-, nicht tumorspezifisch: erhöht auch bei BPH, Prostatitis, Harnverhalt, nach Katheter, Radfahren/DRU (gering), Ejakulation'
     ] },
     { h: 'Prostatakarzinom: Diagnostik & Einteilung', points: [
@@ -43,13 +44,13 @@ STUDY_CONTENT.add({
       'Lokal kurativ (intermediär/hoch bzw. Patientenwunsch): radikale Prostatektomie (± pelvine Lymphadenektomie, offen/roboterassistiert) oder perkutane Strahlentherapie (intermediär + Androgendeprivation etwa 4–6 Monate, hoch etwa 18–36 Monate) bzw. Brachytherapie bei niedrigem Risiko',
       'NW: Prostatektomie – Belastungsinkontinenz, erektile Dysfunktion, Anastomosenstriktur; Bestrahlung – Proktitis, Zystitis, erektile Dysfunktion, Zweittumoren',
       'Metastasiert, hormonsensitiv: Androgendeprivation (GnRH-Agonist z. B. Leuprorelin mit Antiandrogen in den ersten Wochen gegen „Flare-up“, oder GnRH-Antagonist Degarelix/Relugolix) + neues Androgenrezeptor-gerichtetes Medikament (Abirateron + Prednison, Enzalutamid, Apalutamid, Darolutamid) ± Docetaxel',
-      'Kastrationsresistent: Wechsel der hormonellen Therapie, Docetaxel/Cabazitaxel, PARP-Inhibitoren bei BRCA-Mutation, Lutetium-177-PSMA, Radium-223 bei Knochenmetastasen; Osteoprotektion (Denosumab/Zoledronat); ADT-NW: Hitzewallungen, Osteoporose, metabolisches Syndrom, Libidoverlust'
+      'Kastrationsresistent: Wechsel der hormonellen Therapie, Docetaxel/Cabazitaxel, PARP-Inhibitoren bei BRCA-Mutation, Lutetium-177-PSMA, Radium-223 bei Knochenmetastasen; Wirkprinzipien: GnRH-Agonist (Dauergabe → Rezeptor-Down-Regulation), GnRH-Antagonist (sofortige Senkung, kein Flare), Abirateron hemmt die Androgensynthese (CYP17, deshalb mit Prednison), Enzalutamid/Apalutamid/Darolutamid blockieren den Androgenrezeptor; Brachytherapie = Implantation radioaktiver Jod-125-Seeds; Osteoprotektion (Denosumab/Zoledronat); ADT-NW: Hitzewallungen, Osteoporose, metabolisches Syndrom, Libidoverlust'
     ] },
     { h: 'Prostatitis & Prüfungsfalle', points: [
       'Akute bakterielle Prostatitis: Fieber, Schüttelfrost, Dysurie, Damm-/Defäkationsschmerz, sehr druckschmerzhafte Prostata, PSA ↑; meist E. coli; keine Prostatamassage, keine Biopsie; Therapie z. B. Fluorchinolon oder Cephalosporin der 3. Generation i.v., dann oral für 2–4 Wochen; bei Harnverhalt suprapubischer Katheter; Abszess → Drainage',
       'Prüfungsfalle: PSA nicht unmittelbar nach Katheterisierung, Harnverhalt oder akuter Prostatitis interpretieren',
       'Unter 5α-Reduktasehemmer PSA-Wert verdoppeln',
-      'Akuter Harnverhalt: Katheter (transurethral oder suprapubisch) und Ursachensuche; bei Prostatitis suprapubisch'
+      'Akuter Harnverhalt (Ischurie): plötzlich kein Wasserlassen möglich, Unterbauchschmerz, tastbare pralle Blase mit Dämpfung, Sonographie volle Blase ± Harnstau; Ursachen BPH, Steine, Tumor, Medikamente (Anticholinergika, Opioide); Therapie Katheter (transurethral oder suprapubisch), bei Prostatitis suprapubisch; danach Entlastungspolyurie → Volumen und Elektrolyte bilanzieren'
     ] }
   ],
   updates: [
@@ -68,7 +69,9 @@ STUDY_CONTENT.add({
     { q: 'Bildgebung vor der Prostatabiopsie?', a: 'Multiparametrisches MRT (PI-RADS).' },
     { q: 'Therapie des Niedrigrisiko-Prostatakarzinoms?', a: 'Active Surveillance (aktive Überwachung).' },
     { q: 'Warum gibt man zu Beginn eines GnRH-Agonisten ein Antiandrogen?', a: 'Um den initialen Testosteronanstieg (Flare-up) abzufangen.' },
-    { q: 'Was ist bei akuter Prostatitis kontraindiziert?', a: 'Prostatamassage und Biopsie (Gefahr der Sepsis).' }
+    { q: 'Was ist bei akuter Prostatitis kontraindiziert?', a: 'Prostatamassage und Biopsie (Gefahr der Sepsis).' },
+    { q: 'Was droht nach Entlastung eines Harnverhalts?', a: 'Entlastungspolyurie mit Volumen- und Elektrolytverlust (Kreislaufinstabilität).' },
+    { q: 'Warum wird Abirateron mit Prednison kombiniert?', a: 'Die CYP17-Hemmung senkt auch Cortisol → Mineralokortikoid-Überschuss (Hypokaliämie, Hypertonie) wird so vermieden.' }
   ],
   pruefung: [
     { q: 'Ein 68-jähriger Mann klagt über nächtliches Wasserlassen und schwachen Harnstrahl. Wie gehen Sie vor?', a: 'Ich erhebe die Miktionsanamnese mit dem IPSS und frage nach Medikamenten, Trinkmenge und Hämaturie. Ich untersuche den Patienten digital-rektal, bestimme Urinstatus, Kreatinin und nach Aufklärung das PSA. Sonographisch beurteile ich Prostatavolumen, Restharn und die Nieren auf einen Harnstau, ergänzt durch eine Uroflowmetrie. Bei einer unkomplizierten BPH beginne ich mit Allgemeinmaßnahmen und einem α1-Blocker wie Tamsulosin, bei großer Prostata über 40 ml zusätzlich mit einem 5α-Reduktasehemmer. Bei Komplikationen wie rezidivierendem Harnverhalt oder Harnstauungsnieren besteht eine OP-Indikation, etwa zur TUR-P.' },

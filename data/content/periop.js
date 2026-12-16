@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['periop'],
   title: 'Peri- und postoperatives Management',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'ESC-Leitlinie Kardiovaskuläre Beurteilung und Management von Patienten vor nicht-kardialen Operationen (ESC 2022)',
@@ -9,11 +9,12 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)',
     'KRINKO-Empfehlung Prävention postoperativer Wundinfektionen (RKI 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 498–501'],
+  sources: ['Amboss-Zusammenfassung S. 498–501', 'Lehrbuch KP Medizin S. 86–87, 222, 257–258, 284–286'],
   summary: [
     { h: 'Präoperative Einschätzung', points: [
       'Dringlichkeit: Notfall (Minuten, z. B. rupturiertes Aortenaneurysma), dringlich (Stunden, z. B. offene Fraktur, Abszess), früh-elektiv (Tage, z. B. Cholezystitis), elektiv (Wochen–Monate, z. B. Knie-TEP)',
       'Anamnese (Vorerkrankungen, Belastbarkeit: < 4 MET bzw. < 2 Stockwerke = eingeschränkt, Narkosekomplikationen, Blutungs- und Thromboseanamnese, Medikamente, Allergien), körperliche Untersuchung',
+      'Standardisierte Blutungsanamnese (Fragebogen): Nasen-/Zahnfleischbluten, Nachbluten aus Wunden oder nach Eingriffen, Hämatome ohne Trauma, Gelenk-/Muskelblutungen, Einnahme von Gerinnungshemmern/Schmerzmitteln, bekannte Gerinnungsstörung, Familienanamnese, bei Frauen verlängerte Regelblutung (> 7 Tage). Unauffällig → keine Routine-Gerinnung nötig; eine positive Antwort → gezielt nachfragen und Gerinnungsdiagnostik (Quick, aPTT, Thrombozyten, ggf. von-Willebrand-Diagnostik)',
       'ASA-Klassifikation: 1 gesund, 2 leichte Allgemeinerkrankung ohne Leistungseinschränkung, 3 schwere Allgemeinerkrankung mit Leistungseinschränkung, 4 lebensbedrohliche Allgemeinerkrankung, 5 moribund, 6 hirntot (Organspende); Zusatz „E“ = Notfall',
       'Befunde nur gezielt: EKG bei kardialen Risikofaktoren/Symptomen oder mittlerem/hohem OP-Risiko; Röntgen-Thorax nur bei klinischer Fragestellung; Labor (Blutbild, Elektrolyte, Kreatinin, Gerinnung, BZ) nach Anamnese und Eingriff – keine Routine-Batterie bei Gesunden',
       'Kardiale Abklärung (ESC 2022): Echokardiographie bei neuem Geräusch, Dyspnoe, Herzinsuffizienzverdacht; NT-proBNP/hs-Troponin bei Risikopatienten vor Hochrisiko-Eingriffen; Belastungstest nur bei eingeschränkter Belastbarkeit und hohem OP-Risiko'
@@ -35,7 +36,7 @@ STUDY_CONTENT.add({
     { h: 'Postoperativ: Aufwachraum & Station', points: [
       'Aufwachraum: Monitoring von Vigilanz, Atmung, SpO₂, Kreislauf, Schmerz, PONV, Drainagen/Verbänden, Diurese; Verlegung bei wachem, kreislaufstabilem, schmerzarmem Patienten mit suffizienter Spontanatmung',
       'Schmerztherapie: Basis Nicht-Opioid (Metamizol, Paracetamol, NSAR) + bei Bedarf Opioid (z. B. Piritramid i.v., Oxycodon p.o.); Regionalverfahren, Periduralkatheter bei großen Bauch-/Thoraxeingriffen',
-      'PONV-Risiko nach Apfel-Score (weiblich, Nichtraucher, PONV/Kinetose in der Anamnese, postoperative Opioide); Prophylaxe z. B. Dexamethason, Ondansetron',
+      'PONV-Risiko nach Apfel-Score (weiblich, Nichtraucher, PONV/Kinetose in der Anamnese, postoperative Opioide; 0/1/2/3/4 Punkte ≈ 10/20/40/60/80 %); weitere Faktoren: volatile Anästhetika, Lachgas, Narkose > 60 min, junges Alter; Prophylaxe z. B. Dexamethason, Ondansetron',
       'ERAS/Fast-Track: kurze Nüchternheit, Kohlenhydratdrink, opioidsparende Analgesie, Verzicht auf routinemäßige Magensonden/Drainagen, frühe orale Kost und Mobilisation am OP-Tag',
       'Thromboseprophylaxe nach Risiko (Eingriff + Patientenfaktoren): Basismaßnahmen (Mobilisation) bei allen; mittleres/hohes Risiko: NMH (z. B. Enoxaparin 40 mg s.c. 1 × tgl.) bzw. Fondaparinux; Dauer z. B. Hüft-TEP 28–35 Tage, Knie-TEP 11–14 Tage, große onkologische Bauch-OP etwa 4 Wochen'
     ] },
@@ -65,6 +66,8 @@ STUDY_CONTENT.add({
     { q: 'Wie lange wird Clopidogrel vor einer großen Operation pausiert?', a: '5 Tage.' },
     { q: 'Wann ist ein Bridging bei Vitamin-K-Antagonisten indiziert?', a: 'Nur bei sehr hohem Thromboembolierisiko, z. B. mechanische Mitralklappe oder Thromboembolie < 3 Monate.' },
     { q: 'Was umfasst der Apfel-Score?', a: 'Weibliches Geschlecht, Nichtraucher, PONV/Kinetose in der Anamnese, postoperative Opioide.' },
+    { q: 'Was tun bei auffälliger präoperativer Blutungsanamnese?', a: 'Gezielt nachfragen, Gerinnungsdiagnostik (Quick, aPTT, Thrombozyten, ggf. von-Willebrand-Faktor).' },
+    { q: 'PONV-Risiko bei 2 Apfel-Punkten?', a: 'Etwa 40 %.' },
     { q: 'Typische Ursache für Fieber am 1. postoperativen Tag?', a: 'Postaggressionsreaktion, Atelektase oder Aspiration.' },
     { q: 'Dauer der Thromboseprophylaxe nach Hüft-TEP?', a: '28–35 Tage.' },
     { q: 'Wie erfolgt die präoperative Haarentfernung?', a: 'Nur falls nötig, mit Clipper unmittelbar vor der OP – keine Nassrasur.' }

@@ -8,12 +8,12 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Parkinson-Krankheit (DGN, AWMF 030-010, 2023)',
     'MDS-Diagnosekriterien der Parkinson-Krankheit (Movement Disorder Society 2015)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 269–270'],
+  sources: ['Amboss-Zusammenfassung S. 269–270', 'Lehrbuch KP Medizin S. 68, 254', 'Last Minute Pharmakologie S. 161–164'],
 
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Parkinson-Syndrom: Bradykinese plus Rigor und/oder Ruhetremor (posturale Instabilität kommt später hinzu)',
-      'Idiopathisches Parkinson-Syndrom (Parkinson-Krankheit, ca. 75 %): Degeneration dopaminerger Neurone der Substantia nigra mit Lewy-Körperchen (α-Synuclein); Beginn meist 50.–60. Lebensjahr',
+      'Idiopathisches Parkinson-Syndrom (Parkinson-Krankheit, ca. 75 %): Degeneration dopaminerger Neurone der Substantia nigra mit Lewy-Körperchen (α-Synuclein); Folge: Dopaminmangel und relatives Acetylcholin-Übergewicht im Striatum; Beginn meist 50.–60. Lebensjahr',
       'Genetische Formen (z. B. LRRK2, Parkin, GBA), atypische Parkinson-Syndrome (Multisystematrophie, progressive supranukleäre Blickparese, kortikobasale Degeneration, Lewy-Körper-Demenz)',
       'Sekundäre Parkinson-Syndrome: Medikamente (klassische Neuroleptika, Metoclopramid, Flunarizin, Lithium, Valproat), vaskulär, Normaldruckhydrozephalus, toxisch (CO, Mangan), Morbus Wilson'
     ] },
@@ -32,10 +32,10 @@ STUDY_CONTENT.add({
       'Hoehn-und-Yahr-Stadien 1 (einseitig) bis 5 (rollstuhl-/bettpflichtig); Warnzeichen für atypisches Parkinson-Syndrom: frühe Stürze, frühe Autonomiestörung, vertikale Blickparese, fehlendes L-Dopa-Ansprechen, symmetrischer Beginn'
     ] },
     { h: 'Medikamentöse Therapie', points: [
-      'L-Dopa + Decarboxylasehemmer (Benserazid oder Carbidopa): wirksamstes Medikament, langsam aufdosieren; Einnahme ca. 30 min vor oder 90 min nach eiweißreicher Mahlzeit',
-      'Non-Ergot-Dopaminagonisten (Pramipexol, Ropinirol, Rotigotin-Pflaster): v. a. bei jüngeren Patienten; Nebenwirkungen Impulskontrollstörungen (Spielsucht, Kaufsucht), Tagesmüdigkeit/Schlafattacken, Ödeme, Halluzinationen',
+      'L-Dopa + Decarboxylasehemmer (Benserazid oder Carbidopa): wirksamstes Medikament, langsam aufdosieren; Einnahme ca. 30 min vor oder 90 min nach eiweißreicher Mahlzeit; Decarboxylasehemmer ist nicht ZNS-gängig und mindert periphere Nebenwirkungen (Übelkeit, Arrhythmie), nicht aber Orthostase, Halluzinationen; Wirkung abgeschwächt durch Neuroleptika, Reserpin, α-Methyldopa',
+      'Non-Ergot-Dopaminagonisten (Pramipexol, Ropinirol, Rotigotin-Pflaster): v. a. bei jüngeren Patienten; Nebenwirkungen Impulskontrollstörungen (Spielsucht, Kaufsucht), Tagesmüdigkeit/Schlafattacken, Ödeme, Halluzinationen; Ergot-Agonisten (Bromocriptin, Cabergolin) wegen Herzklappen-, Lungen- und Retroperitonealfibrose nur noch Reserve; zu Beginn ggf. Domperidon gegen Übelkeit',
       'MAO-B-Hemmer (Rasagilin, Selegilin, Safinamid) bei leichter Symptomatik oder als Add-on',
-      'Wirkfluktuationen (Wearing-off, On-off, Dyskinesien) bei Fortschreiten: Dosisfraktionierung, COMT-Hemmer (Entacapon, Opicapon), MAO-B-Hemmer, Agonisten; Amantadin gegen Dyskinesien',
+      'Wirkfluktuationen (Wearing-off, On-off, Peak-dose-Dyskinesien, Off-Dystonien; oft nach 3–5 Jahren L-Dopa) bei Fortschreiten: Dosisfraktionierung, COMT-Hemmer (Entacapon, Opicapon), MAO-B-Hemmer, Agonisten; Amantadin gegen Dyskinesien',
       'Fortgeschritten: tiefe Hirnstimulation (Nucleus subthalamicus), Apomorphin-Pumpe, intestinale L-Dopa-Gel-Pumpe, subkutane Foslevodopa-Pumpe',
       'Anticholinergika nur selten (Tremor, junge Patienten) – bei Älteren Delir- und Demenzrisiko'
     ] },

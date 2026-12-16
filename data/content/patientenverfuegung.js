@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'Strafgesetzbuch § 216 Tötung auf Verlangen (StGB, aktuelle Fassung) und Urteil des Bundesverfassungsgerichts zu § 217 StGB (2020)',
     'Hinweise und Empfehlungen der Bundesärztekammer und der Zentralen Ethikkommission zum Umgang mit Vorsorgevollmacht und Patientenverfügung in der ärztlichen Praxis (2018)'
   ],
-  sources: ['Gesetzestext §§ 1358, 1814–1832 BGB', 'Gesetzestext §§ 630d, 630e BGB', 'Gesetzestext § 216 StGB'],
+  sources: ['Gesetzestext §§ 1358, 1814–1832 BGB', 'Gesetzestext §§ 630d, 630e BGB', 'Gesetzestext § 216 StGB', 'Lehrbuch KP Medizin S. 130 und Lösungen S. 362–363', 'Rechtsmedizin (QE) S. 7–9', 'Rechtsmedizin S. 14'],
   summary: [
     { h: 'Begriffe', points: [
       'Patientenverfügung (§ 1827 BGB): schriftliche Festlegung eines einwilligungsfähigen Volljährigen, ob er in bestimmte, zum Zeitpunkt der Festlegung noch nicht unmittelbar bevorstehende Untersuchungen, Heilbehandlungen oder ärztliche Eingriffe einwilligt oder sie untersagt',
@@ -21,7 +21,9 @@ STUDY_CONTENT.add({
       'Form: schriftlich, eigenhändig unterschrieben (oder notariell beglaubigtes Handzeichen); keine notarielle Beurkundung und keine ärztliche Beratung vorgeschrieben (aber empfohlen)',
       'Gilt unabhängig von Art und Stadium der Erkrankung (keine Reichweitenbegrenzung); jederzeit formlos widerrufbar; niemand darf zur Errichtung verpflichtet werden (z. B. nicht als Bedingung für Heimaufnahme)',
       'Muss konkret sein: bestimmte Situationen (z. B. Endstadium einer unheilbaren Erkrankung, dauerhafte Bewusstlosigkeit) und bestimmte Maßnahmen (Reanimation, Beatmung, künstliche Ernährung, Dialyse, Antibiotika); „keine Apparatemedizin“ allein ist zu unbestimmt',
-      'Trifft sie auf die aktuelle Situation zu, ist sie unmittelbar bindend – für Arzt, Betreuer und Bevollmächtigten; der Vertreter prüft dies und verschafft ihr Geltung',
+      'Trifft sie auf die aktuelle Situation zu, ist sie unmittelbar bindend – für Arzt, Betreuer und Bevollmächtigten; der Vertreter prüft dies und verschafft ihr Geltung; eine Behandlung gegen eine zutreffende Verfügung ist Körperverletzung',
+      'Der aktuell geäußerte Wille eines einwilligungsfähigen Patienten geht immer vor – wünscht er heute doch lebensverlängernde Maßnahmen, gilt das, auch wenn die Verfügung anderes sagt',
+      'Kann ein Arzt die Umsetzung (z. B. Therapieabbruch) nicht mit seinem Gewissen vereinbaren, darf er sich zurückziehen, muss aber die Weiterbehandlung durch einen Kollegen sicherstellen – die Verfügung bleibt verbindlich',
       'Trifft sie nicht zu oder gibt es keine: Behandlungswünsche oder mutmaßlicher Wille des Patienten entscheiden (frühere Äußerungen, ethische/religiöse Überzeugungen, Wertvorstellungen) – Vertreter entscheidet auf dieser Grundlage'
     ] },
     { h: 'Ablauf im Krankenhaus (§§ 1827–1829 BGB)', points: [
@@ -32,7 +34,8 @@ STUDY_CONTENT.add({
       'Notfall ohne Vertreter und ohne bekannte Verfügung: Behandlung nach mutmaßlichem Willen, im Zweifel lebenserhaltend; eine vorliegende, eindeutige Verfügung gilt auch im Notfall'
     ] },
     { h: 'Vorsorgevollmacht und Betreuung', points: [
-      'Für Entscheidungen über lebensgefährliche Eingriffe, deren Abbruch oder freiheitsentziehende Maßnahmen muss die Vollmacht schriftlich erteilt sein und diese Maßnahmen ausdrücklich umfassen',
+      'Für Entscheidungen über lebensgefährliche Eingriffe, deren Abbruch oder freiheitsentziehende Maßnahmen muss die Vollmacht schriftlich erteilt sein und diese Maßnahmen ausdrücklich umfassen; Unterbringung und freiheitsentziehende Maßnahmen braucht auch beim Bevollmächtigten zusätzlich die Genehmigung des Betreuungsgerichts',
+      'Akute Eigen- oder Fremdgefährdung bei psychischer Erkrankung ohne Betreuer: öffentlich-rechtliche Unterbringung nach Landesrecht (Bayern: BayPsychKHG) mit richterlicher Entscheidung',
       'Vollmachten und Verfügungen können im Zentralen Vorsorgeregister der Bundesnotarkammer registriert werden; seit 2023 dürfen Ärzte dort in dringenden Fällen Auskunft erhalten',
       'Betreuer ist an die Wünsche des Betreuten gebunden (Selbstbestimmung vor „Wohl“); Betreuung ist kein Entzug der Geschäftsfähigkeit',
       'Genehmigungspflichtig durch das Betreuungsgericht: freiheitsentziehende Unterbringung und freiheitsentziehende Maßnahmen wie Bettgitter, Fixierung oder sedierende Medikamente (§ 1831), ärztliche Zwangsmaßnahmen (nur stationär im Krankenhaus, § 1832), Sterilisation (§ 1830)',
@@ -43,7 +46,7 @@ STUDY_CONTENT.add({
       'Höchstens 6 Monate ab dem vom Arzt bestätigten Zeitpunkt; freiheitsentziehende Maßnahmen nur bis 6 Wochen und mit gerichtlicher Genehmigung',
       'Ausgeschlossen bei Getrenntleben, bekanntem Widerspruch des Patienten, bestehender Vollmacht für diesen Bereich oder bestelltem Betreuer',
       'Der Arzt bestätigt schriftlich das Vorliegen der Voraussetzungen und den Zeitpunkt ihres Eintritts; der Ehegatte versichert schriftlich, dass kein Ausschlussgrund besteht und das Recht noch nicht ausgeübt wurde; der Arzt ist gegenüber dem Ehegatten von der Schweigepflicht entbunden',
-      'Kinder, Eltern, Geschwister oder unverheiratete Partner haben kein gesetzliches Vertretungsrecht für Erwachsene'
+      'Kinder, Eltern, Geschwister oder unverheiratete Partner haben kein gesetzliches Vertretungsrecht für Erwachsene – ist niemand bevollmächtigt (z. B. nur der Sohn am Bett), regt der Arzt beim Betreuungsgericht eine (Eil-)Betreuung an; der Sohn wird angehört und kann als Betreuer vorgeschlagen werden'
     ] },
     { h: 'Sterbebegleitung – rechtliche Einordnung', points: [
       'Therapiebegrenzung/Behandlungsabbruch entsprechend dem Patientenwillen (früher „passive Sterbehilfe“) ist erlaubt und geboten – Basisbetreuung, Schmerz- und Symptomkontrolle bleiben',
@@ -53,6 +56,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Ein Skript schreibt, ein Vorsorgebevollmächtigter dürfe freiheitsentziehende Maßnahmen nie veranlassen, das könne nur ein Betreuer. Nach § 1820 Abs. 2 BGB kann auch ein Bevollmächtigter einwilligen, wenn die Vollmacht schriftlich ist und diese Maßnahmen ausdrücklich nennt – in beiden Fällen ist die Genehmigung des Betreuungsgerichts nötig.', ref: 'BGB §§ 1820, 1831 (Betreuungsrechtsreform 2023)' },
     { text: 'Seit der Betreuungsrechtsreform (1. 1. 2023) stehen die Regeln zur Patientenverfügung in §§ 1827–1829 BGB (früher §§ 1901a–1904 BGB); neu ist das Ehegatten-Notvertretungsrecht nach § 1358 BGB.', ref: 'Gesetz zur Reform des Vormundschafts- und Betreuungsrechts (2023)' }
   ],
   flashcards: [

@@ -1,19 +1,21 @@
 STUDY_CONTENT.add({
   units: ['instrumente'],
   title: 'Chirurgische Instrumente und Nahtmaterial',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'KRINKO/BfArM-Empfehlung Anforderungen an die Hygiene bei der Aufbereitung von Medizinprodukten (RKI 2012)',
     'KRINKO-Empfehlung Prävention postoperativer Wundinfektionen (RKI 2018)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 502–503'],
+  sources: ['Amboss-Zusammenfassung S. 502–503', 'Lehrbuch KP Medizin S. 258, 268'],
   summary: [
     { h: 'Schneiden & Präparieren', points: [
       'Skalpell: Klinge Nr. 10 (bauchig, große Hautschnitte), Nr. 11 (spitz, Stichinzision, Abszess), Nr. 15 (klein, feine Schnitte, Gesicht/Hand), Nr. 20–23 (groß)',
       'Scheren: Präparierschere nach Metzenbaum (fein, für Gewebe), Mayo-/Cooper-Schere (kräftig), Fadenschere – Präparierschere nie für Fäden benutzen',
       'Hochfrequenzchirurgie: monopolar (Strom fließt durch den Körper zur Neutralelektrode – sauber auf gut durchblutete Muskulatur, nicht über Metall/Implantat), bipolar (Strom nur zwischen den Pinzettenbranchen – bei Herzschrittmacher, Fingern, Penis, Nähe zu Nerven bevorzugt)',
-      'Weitere Energieverfahren: Ultraschalldissektor, Gefäßversiegelung (bipolar), Laser; Knochen: Säge, Meißel, Luer-Zange (Hohlmeißelzange), Raspel'
+      'Weitere Energieverfahren: Ultraschalldissektor, Gefäßversiegelung (bipolar), Laser; Knochen: Säge, Meißel, Luer-Zange (Hohlmeißelzange), Raspel',
+      'Laparoskopie: Veres-Nadel (geschlossener Erstzugang), Optiktrokar mit Kamera, Arbeitstrokare (meist 5–12 mm) für Fasszange, Schere, Clip-Applikator, Sauger; Pneumoperitoneum mit CO₂ – Erstzugang und Konversion siehe Thema Darmchirurgie',
+      'Gefäßprothesen (Dacron/Polyester): Rohrprothese bei Aortenersatz, Y-(Bifurkations-)Prothese bei Beteiligung der Iliakalarterien; endovaskulär Stent-Graft'
     ] },
     { h: 'Fassen, Halten, Klemmen', points: [
       'Pinzetten: anatomisch (quer geriffelt, ohne Zähne – zartes Gewebe, Darm), chirurgisch (mit Zähnen – Haut, Faszie, nicht für Darm/Gefäße), atraumatisch (DeBakey – Gefäße, Darm)',

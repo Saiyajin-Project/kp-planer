@@ -7,12 +7,12 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Divertikelkrankheit/Divertikulitis (DGVS/DGAV, AWMF 021-020, 2021)',
     'ESCP-Leitlinie Management der linksseitigen Kolondivertikulitis (2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 351–354', 'Lernkarten S. 309–315', '444 S. 268–274'],
+  sources: ['Amboss-Zusammenfassung S. 351–354', 'Lernkarten S. 309–315', '444 S. 268–274', 'Innere Medizin in Frage und Antwort S. 30', 'Lehrbuch KP Medizin S. 41–42, 189–190'],
   summary: [
     { h: 'Definition & Pathogenese', points: [
       'Divertikulose: multiple Pseudodivertikel (Ausstülpung von Mukosa und Submukosa durch Muskellücken an Gefäßdurchtrittsstellen der Vasa recta); echte Divertikel (alle Wandschichten) sind selten/angeboren (z. B. Meckel)',
       'Divertikelkrankheit = symptomatische Divertikulose; Divertikulitis = Entzündung von Divertikel und Umgebung',
-      'Ca. 50 % der über 70-Jährigen in Industrieländern; Lokalisation in Europa v. a. Sigma (höchster intraluminaler Druck, engstes Lumen); in Asien eher rechtsseitig',
+      'Ca. 50 % der über 70-Jährigen in Industrieländern; Lokalisation in Europa v. a. Sigma (höchster intraluminaler Druck, engstes Lumen); in Asien eher rechtsseitig (Zäkum, oft echte Divertikel) – deshalb auch bei Schmerz rechts an Divertikulitis denken',
       'Risikofaktoren: Alter, Genetik, ballaststoffarme Kost, viel rotes Fleisch, Adipositas, Bewegungsmangel, Rauchen, NSAR, Steroide, Opioide',
       'Nur ca. 10–25 % der Divertikelträger entwickeln je Symptome bzw. Divertikulitis'
     ] },
@@ -28,11 +28,12 @@ STUDY_CONTENT.add({
       'Ältere und Immunsupprimierte: oft blande Klinik trotz schwerer Entzündung',
       'Fisteln: kolovesikal (häufigste → Pneumaturie, Fäkalurie, rezidivierende HWI), kolovaginal, kolokutan',
       'Labor: Leukozytose, CRP ↑; Urinstatus; β-HCG bei Frauen',
+      'DD linker Unterbauch: kolorektales Karzinom, chronisch-entzündliche Darmerkrankung (v. a. bei Jüngeren), ischämische Kolitis, Urolithiasis, inkarzerierte Leisten-/Schenkelhernie; Frauen: Adnexitis, Ovarialzyste/-torsion, Extrauteringravidität; Männer: Hodentorsion',
       'Bildgebung: Sonographie durch Erfahrene (Wandverdickung > 5 mm, Kokarde, Fettgewebsreaktion, Abszess) oder CT mit i.v.-Kontrastmittel – eine Schnittbildgebung zur Stadieneinteilung ist vor Therapieentscheidung nötig',
-      'Keine Koloskopie in der Akutphase (Perforationsgefahr); nach Abklingen (ca. 6–8 Wochen) Koloskopie v. a. nach komplizierter Divertikulitis bzw. je nach Alter/Verlauf zum Karzinomausschluss'
+      'Keine Koloskopie, keine hohen Einläufe und keine starken Laxanzien in der Akutphase (Perforationsgefahr); nach Abklingen (ca. 6–8 Wochen) Koloskopie v. a. nach komplizierter Divertikulitis bzw. je nach Alter/Verlauf zum Karzinomausschluss'
     ] },
     { h: 'Konservative Therapie', points: [
-      'Typ 1a ohne Risikofaktoren: ambulant, ohne Antibiotika möglich, Analgesie (Metamizol/Paracetamol), flüssige/leichte Kost, klinische Kontrolle',
+      'Typ 1a ohne Risikofaktoren: ambulant, ohne Antibiotika möglich, Analgesie (Metamizol/Paracetamol) ± Spasmolytikum (Butylscopolamin), flüssige/leichte Kost, klinische Kontrolle',
       'Antibiose bei Risikofaktoren (Immunsuppression, relevante Komorbidität, Alter, Sepsiszeichen) und bei Typ 1b/2a/2b: z. B. Cefuroxim oder Ceftriaxon + Metronidazol, Ampicillin/Sulbactam oder Piperacillin/Tazobactam',
       'Typ 2 stationär: Nahrungskarenz bzw. Kostreduktion, i.v.-Flüssigkeit, Analgesie, Antibiose',
       'Makroabszess (Typ 2b): ab ca. 3–4 cm CT-/sonographisch gesteuerte Drainage + Antibiose',

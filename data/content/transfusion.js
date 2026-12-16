@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'Richtlinie Hämotherapie (BÄK/PEI, Gesamtnovelle 2017, Fortschreibung 2023)',
     'Transfusionsgesetz (TFG, §§ 14–16; Neufassung 2007)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 297–300', '444 S. 524–528'],
+  sources: ['Amboss-Zusammenfassung S. 297–300', '444 S. 524–528', 'Rechtsmedizin S. 18–22'],
   summary: [
     { h: 'Blutgruppen & Kompatibilität', points: [
       'AB0: Blutgruppe A ca. 43 %, 0 ca. 41 %, B ca. 11 %, AB ca. 5 % (Deutschland); natürliche Antikörper (Isoagglutinine, IgM) gegen das fehlende Antigen',
@@ -18,11 +18,12 @@ STUDY_CONTENT.add({
       'Thrombozyten: möglichst AB0-gleich, RhD beachten – bei RhD-negativen Mädchen/Frauen im gebärfähigen Alter nach RhD-positivem TK Anti-D-Prophylaxe'
     ] },
     { h: 'Vor der Transfusion', points: [
-      'Aufklärung (Risiken, Alternativen, bei planbaren Eingriffen mit Transfusionswahrscheinlichkeit ≥ 10 % auch Eigenblut) und dokumentierte Einwilligung; bei Bewusstlosen mutmaßlicher Wille/Patientenverfügung',
-      'Blutgruppenbestimmung, Antikörpersuchtest (indirekter Coombs-Test) und serologische Verträglichkeitsprobe („Kreuzprobe“: Empfängerserum gegen Spendererythrozyten) – gültig 3 Tage',
-      'Eindeutige Identitätssicherung aller Proben (Name, Vorname, Geburtsdatum)',
-      'AB0-Identitätstest (Bedside-Test) unmittelbar vor jeder EK-Transfusion beim Empfänger, durch den Arzt bzw. unter seiner direkten Aufsicht, schriftlich dokumentiert; Agglutination im Feld Anti-A → A, Anti-B → B, beide → AB, keine → 0',
-      'Konserve prüfen: Begleitschein, Blutgruppe, Verfallsdatum, Unversehrtheit'
+      'Aufklärung (Risiken, Alternativen, bei planbaren Eingriffen mit Transfusionswahrscheinlichkeit ≥ 10 % auch Eigenblut) und dokumentierte Einwilligung; bei Bewusstlosen mutmaßlicher Wille/Patientenverfügung; nach einer Notfalltransfusion ohne Aufklärung den Patienten nachträglich informieren',
+      'Blutgruppenbestimmung, Antikörpersuchtest (indirekter Coombs-Test) und serologische Verträglichkeitsprobe („Kreuzprobe“: Empfängerserum gegen Spendererythrozyten = Major-Test) – gültig 3 Tage; der Minor-Test (Spenderserum gegen Empfängererythrozyten) ist durch den Antikörpersuchtest beim Spender entbehrlich',
+      'Eindeutige Identitätssicherung aller Proben (Name, Vorname, Geburtsdatum; Röhrchen vor der Abnahme beschriften) – Verwechslung ist die häufigste Ursache schwerer Transfusionszwischenfälle',
+      'AB0-Identitätstest (Bedside-Test) unmittelbar vor jeder EK-Transfusion beim Empfänger, durch den Arzt bzw. unter seiner direkten Aufsicht, schriftlich dokumentiert; Agglutination im Feld Anti-A → A, Anti-B → B, beide → AB, keine → 0; auch vor Eigenblut-EK Pflicht',
+      'Nicht delegierbar: Indikationsstellung, Zuordnung der Konserve zum Patienten, Bedside-Test, Einleiten der Transfusion (bei mehreren EK jede Konserve neu zuordnen); nach den ersten Minuten darf geschultes Pflegepersonal überwachen',
+      'Konserve prüfen: Begleitschein und Konservennummer übereinstimmend, Blutgruppe, Verfallsdatum, Unversehrtheit (Beutel dicht, keine Verfärbung, keine Gerinnsel), Kreuzprobe noch gültig'
     ] },
     { h: 'Erythrozytenkonzentrate (EK)', points: [
       'Leukozytendepletiert in Additivlösung; Lagerung bei 2–6 °C, Haltbarkeit je nach Additivlösung ca. 5–7 Wochen; einmal angestochen innerhalb von 6 h transfundieren',
@@ -41,23 +42,33 @@ STUDY_CONTENT.add({
     { h: 'Transfusionsreaktionen', points: [
       'Akute hämolytische Reaktion (meist AB0-Verwechslung): Fieber, Schüttelfrost, Rücken-/Flankenschmerz, Hypotonie bis Schock, Hämoglobinurie (dunkler Urin), DIC, Nierenversagen',
       'Vorgehen bei jeder Reaktion: Transfusion sofort stoppen, Zugang belassen, Vitalparameter, ggf. Schocktherapie, Diurese aufrechterhalten; Konserve und Empfängerblut ans Labor (Hämolyseparameter, direkter Coombs-Test, erneute Blutgruppe), Transfusionsverantwortlichen informieren, dokumentieren und melden',
-      'Febrile nicht hämolytische Reaktion (häufig, harmlos), allergische Reaktion (Urtikaria bis Anaphylaxie)',
-      'TRALI: Antikörper im Spenderplasma gegen Leukozyten des Empfängers → nicht kardiales Lungenödem während bzw. bis 6 h nach Transfusion; TACO: Volumenüberladung bei Herz-/Niereninsuffizienz (Prophylaxe: langsam transfundieren, ggf. Diuretikum)',
+      'Febrile nicht hämolytische Reaktion (häufig, harmlos), allergische Reaktion gegen Plasmaproteine (Urtikaria bis Anaphylaxie; die Kreuzprobe verhindert sie nicht)',
+      'Septische Reaktion durch bakteriell kontaminierte Konserve (v. a. TK, da bei Raumtemperatur gelagert): hohes Fieber, Schüttelfrost, Schock → Blutkulturen von Patient und Konserve, Antibiose',
+      'TRALI: Antikörper im Spenderplasma gegen Leukozyten des Empfängers → nicht kardiales Lungenödem während bzw. bis 6 h nach Transfusion (beidseitige Infiltrate, Hypoxie, oft Fieber und Hypotonie; Risiko v. a. Plasma von Frauen nach Schwangerschaften; Therapie O₂ bis Beatmung, keine Diuretika); TACO: Volumenüberladung bei Herz-/Niereninsuffizienz (Prophylaxe: langsam transfundieren, ggf. Diuretikum)',
       'Massivtransfusion: Hypothermie (Wärmegerät), Hypokalzämie (Citrat), Hyperkaliämie, Azidose, Verdünnungskoagulopathie; Infektionsrisiko (HBV, HCV, HIV) heute extrem gering; verzögerte hämolytische Reaktion nach Tagen (Boosterung irregulärer Antikörper)'
     ] },
     { h: 'Dokumentation & Prüfungsfallen', points: [
       'Dokumentationspflicht nach § 14 TFG: Patientenidentität, Präparat mit Chargen-/Konservennummer, Datum und Uhrzeit, Ergebnis des Bedside-Tests, Verträglichkeit bzw. Nebenwirkungen; Rückverfolgbarkeit (Look-back)',
       'In den ersten Minuten (Ersttransfusion) beim Patienten bleiben, Vitalparameter kontrollieren; Dauer pro EK meist 1–2 h',
-      'Keine Medikamente in die Blutkonserve oder dieselbe Leitung geben; Transfusionsbesteck mit Filter verwenden',
+      'Keine Medikamente in die Blutkonserve oder dieselbe Leitung geben; Transfusionsbesteck mit Filter (Standardfilter 170–230 µm), höchstens 6 h verwenden',
+      'Nach Transfusion leeren Beutel noch 24 h bei 2–6 °C aufbewahren (Nachuntersuchung bei Spätreaktion); Zwischenfälle an Transfusionsbeauftragten, Hersteller und bei schweren Reaktionen an das Paul-Ehrlich-Institut melden (§ 16 TFG)',
       'Falle: Bedside-Test prüft nur AB0 des Empfängers – nicht Rhesus und nicht die Konserve',
       'Falle: Bei Plasma ist AB der Universalspender, bei EK 0 negativ'
     ] }
   ],
   updates: [
+    { text: 'Rechtsmedizin-Skript: Transfusionszwischenfälle „ans Gesundheitsamt nach Infektionsschutzgesetz“ melden. Richtig: Meldung nach § 16 TFG an Transfusionsverantwortlichen/-beauftragten, pharmazeutischen Unternehmer und bei schwerwiegenden Reaktionen an das Paul-Ehrlich-Institut; nur eine meldepflichtige Infektion (z. B. HIV, Hepatitis) geht zusätzlich nach IfSG an Gesundheitsamt bzw. RKI.', ref: 'Transfusionsgesetz § 16; Richtlinie Hämotherapie (BÄK 2023)' },
+    { text: 'Rechtsmedizin-Skript: allergische Reaktionen „durch Kreuzprobe vermeiden“. Die Kreuzprobe erfasst nur Antikörper gegen Erythrozyten; allergische Reaktionen richten sich gegen Plasmaproteine und sind dadurch nicht vermeidbar.', ref: 'Querschnitts-Leitlinien BÄK 2020' },
     { text: 'Quelle nennt Infektionsrisiken von 1:500.000 (HBV) bzw. 1:1 Mio. (HIV, HCV); durch NAT-Testung liegen die Restrisiken heute noch deutlich niedriger.', ref: 'Querschnitts-Leitlinien BÄK 2020' },
     { text: 'EK-Indikation nach der Querschnitts-Leitlinie: Hb ≤ 6 g/dl in der Regel transfundieren, 6–8 g/dl abhängig von Kompensation und Risikofaktoren, 8–10 g/dl nur bei anämischer Hypoxie.', ref: 'Querschnitts-Leitlinien BÄK 2020' }
   ],
   notes: {
+    'Major-Test': 'Hauptteil der Kreuzprobe: Serum des Empfängers wird mit den Erythrozyten der Konserve gemischt. Verklumpen sie, hat der Empfänger Antikörper gegen die Spenderzellen – die Konserve darf nicht gegeben werden.',
+    'Minor-Test': 'Umgekehrte Probe (Spenderserum gegen Empfängerzellen). Heute nicht mehr nötig, weil Konserven kaum Plasma enthalten und Spender ohnehin auf Antikörper getestet werden.',
+    'Nicht delegierbar': 'Diese Schritte muss der Arzt selbst erledigen; er haftet persönlich für Verwechslungen.',
+    'Septische Reaktion': 'Bakterien in der Konserve vermehren sich bei Raumtemperatur besonders gut – daher sind Thrombozytenkonzentrate am häufigsten betroffen. Verläuft wie eine Sepsis innerhalb von Minuten bis Stunden.',
+    'Paul-Ehrlich-Institut': 'Bundesinstitut für Impfstoffe und biomedizinische Arzneimittel; zuständige Behörde für Blutprodukte und deren Nebenwirkungsmeldungen.',
+    'TFG': 'Transfusionsgesetz: regelt Spende, Anwendung, Dokumentation (§ 14) und Meldung von Zwischenfällen (§ 16).',
     'Isoagglutinine': 'Natürlich vorhandene Antikörper gegen die AB0-Blutgruppen, die man selbst nicht hat (z. B. Gruppe A hat Anti-B). Sie entstehen ohne Transfusion und lösen bei Fehltransfusion sofort Hämolyse aus.',
     'Sensibilisierung': 'Erster Kontakt mit einem fremden Antigen, nach dem das Immunsystem Antikörper bildet. Bei RhD geschieht das erst durch Transfusion oder Schwangerschaft.',
     'Universalspender': 'Konserve, die (fast) jeder Empfänger verträgt. Bei EK ist das 0 negativ (keine A-, B- oder D-Antigene auf den Zellen); bei Plasma AB (keine Antikörper im Plasma).',
@@ -130,7 +141,10 @@ STUDY_CONTENT.add({
     { q: 'Wozu bestrahlte EK?', a: 'Prävention der transfusionsassoziierten Graft-versus-Host-Erkrankung bei Immunsuppression/Stammzelltransplantation.' },
     { q: 'Was ist TRALI?', a: 'Transfusionsassoziierte akute Lungeninsuffizienz durch Spender-Antikörper gegen Empfänger-Leukozyten, bis 6 h nach Transfusion.' },
     { q: 'Warum Hypokalzämie bei Massivtransfusion?', a: 'Das Citrat der Konserven bindet Calcium.' },
-    { q: 'Was gibt man zur Antagonisierung von Phenprocoumon bei Blutung?', a: 'PPSB plus Vitamin K i. v.' }
+    { q: 'Was gibt man zur Antagonisierung von Phenprocoumon bei Blutung?', a: 'PPSB plus Vitamin K i. v.' },
+    { q: 'Welche Schritte der Transfusion darf der Arzt nicht delegieren?', a: 'Indikation, Zuordnung der Konserve zum Patienten, Bedside-Test, Einleiten der Transfusion.' },
+    { q: 'Wie lange wird der leere Konservenbeutel aufbewahrt?', a: '24 h bei 2–6 °C.' },
+    { q: 'Wohin melden Sie eine schwere Transfusionsreaktion?', a: 'Transfusionsbeauftragter, Hersteller und Paul-Ehrlich-Institut (§ 16 TFG).' }
   ],
   pruefung: [
     { q: 'Wie führen Sie eine Bluttransfusion durch?', a: 'Zuerst kläre ich den Patienten über Nutzen, Risiken und Alternativen auf und dokumentiere die Einwilligung. Die Blutprobe für Blutgruppe, Antikörpersuchtest und Kreuzprobe wird eindeutig beschriftet. Unmittelbar vor der Transfusion kontrolliere ich Begleitschein, Konserve und Patientenidentität und führe selbst den AB0-Bedside-Test durch, den ich dokumentiere. Ich beginne langsam, bleibe in den ersten Minuten beim Patienten und kontrolliere Puls, Blutdruck und Temperatur. Zum Schluss dokumentiere ich Chargennummer, Uhrzeit und Verträglichkeit nach Transfusionsgesetz.' },
@@ -138,6 +152,7 @@ STUDY_CONTENT.add({
     { q: 'Wann transfundieren Sie bei einer Hb von 7 g/dl?', a: 'Das hängt von der Kompensation und den Risikofaktoren ab. Ein junger, kreislaufstabiler Patient ohne Begleiterkrankungen braucht bei 7 g/dl meist keine Transfusion. Bei Zeichen anämischer Hypoxie wie Tachykardie, Hypotonie, Laktatanstieg oder EKG-Ischämie oder bei KHK und Herzinsuffizienz transfundiere ich. Wichtig ist immer auch, die Ursache der Anämie zu klären und zu behandeln.' }
   ],
   mcqs: [
+    { q: 'Welche Aufgabe bei einer EK-Transfusion darf an die Pflege delegiert werden?', options: ['Bedside-Test', 'Indikationsstellung', 'Überwachung nach den ersten Minuten', 'Zuordnung der Konserve zum Patienten'], answer: 2, explain: 'C richtig: nach Einleitung und den ersten Minuten durch den Arzt darf geschultes Pflegepersonal überwachen. A, B und D falsch: ärztliche, nicht delegierbare Aufgaben.' },
     { q: 'Ein Patient hat Blutgruppe A. Welches Plasma darf er erhalten?', options: ['Nur 0', 'A oder AB', 'A oder 0', 'Jedes'], answer: 1, explain: 'B richtig: Plasma von A oder AB enthält keine Anti-A-Antikörper. A und C falsch: Plasma der Gruppe 0 enthält Anti-A. D falsch: AB0-Kompatibilität muss bei Plasma beachtet werden.' }
   ]
 });

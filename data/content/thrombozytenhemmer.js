@@ -10,12 +10,12 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Kardiovaskuläre Abklärung und Management bei nicht kardialen Operationen (ESC 2022)',
     'ESC-Leitlinie Kardiovaskuläre Prävention (ESC 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 537', '444 S. 133 (Thrombozytenaggregationshemmer, mit handschriftlichen Notizen)'],
+  sources: ['Amboss-Zusammenfassung S. 537', '444 S. 133 (Thrombozytenaggregationshemmer, mit handschriftlichen Notizen)', 'Last Minute Pharmakologie S. 79–81, 130–131', 'Medikamentenprofile S. 17–18', 'Lehrbuch KP Medizin S. 145, 148–149, 153, 158', 'Innere Medizin in Frage und Antwort S. 46, 114'],
   summary: [
     { h: 'Wirkmechanismen', points: [
-      'ASS: irreversible Acetylierung der Cyclooxygenase (v. a. COX-1) → Thromboxan A₂ ↓ in Thrombozyten; Wirkung hält die Thrombozytenlebensdauer an (7–10 Tage); niedrige Dosis 75–100 mg/d, analgetisch/antipyretisch erst in höherer Dosis',
-      'P2Y₁₂-(ADP-)Rezeptorhemmer: Clopidogrel und Prasugrel (Prodrugs, irreversibel), Ticagrelor (direkt, reversibel), Cangrelor (i.v., sehr kurz)',
-      'GP-IIb/IIIa-Antagonisten (Tirofiban, Eptifibatid): blockieren die Fibrinogenbrücke – nur stationär als Bailout bei PCI',
+      'ASS: irreversible Acetylierung der Cyclooxygenase (v. a. COX-1) → Thromboxan A₂ ↓ in Thrombozyten; Wirkung hält die Thrombozytenlebensdauer an (7–10 Tage); niedrige Dosis 75–100 mg/d, analgetisch/antipyretisch 1–2 g, antiphlogistisch 3–5 g; HWZ nur ca. 15 min (Spaltung zu Salicylsäure, die nur reversibel hemmt) – die Wirkung hält trotzdem, weil Thrombozyten keine neue COX bilden',
+      'P2Y₁₂-(ADP-)Rezeptorhemmer: Clopidogrel und Prasugrel (Prodrugs, irreversibel), Ticagrelor (direkt, reversibel, Wirkung 3–5 Tage), Cangrelor (i.v., Wirkdauer ca. 1 h); Ticlopidin wegen Agranulozytose/aplastischer Anämie obsolet',
+      'GP-IIb/IIIa-Antagonisten (Tirofiban, Eptifibatid): blockieren die gemeinsame Endstrecke (Fibrinogen-/vWF-Brücke) – stärkste Plättchenhemmer, nur stationär als Bailout bei PCI',
       'Weitere: Cilostazol (PDE-3-Hemmer, Claudicatio; KI Herzinsuffizienz), Dipyridamol'
     ] },
     { h: 'Indikationen', points: [
@@ -34,7 +34,7 @@ STUDY_CONTENT.add({
     { h: 'Nebenwirkungen', points: [
       'Alle: Blutungen (GI, intrakraniell) → bei DAPT und Risikofaktoren PPI-Prophylaxe',
       'ASS: Ulkus, ASS-Intoleranz mit Urtikaria/Angioödem, Analgetika-Asthma (Samter-Trias: Asthma, Nasenpolypen, ASS-Intoleranz), Reye-Syndrom bei Kindern/Jugendlichen mit fieberhaftem Virusinfekt',
-      'Ibuprofen (vor ASS eingenommen) blockiert den ASS-Effekt am Thrombozyten',
+      'Ibuprofen bindet stärker an die COX-1 und blockiert den ASS-Effekt → ASS mindestens 30 min (besser ca. 2 h) vor bzw. 6–8 h nach Ibuprofen einnehmen; ASS niedrig dosiert erhöht die Harnsäure (Gicht)',
       'Clopidogrel: GI-Beschwerden, Exanthem, selten Blutbildveränderungen (TTP sehr selten)'
     ] },
     { h: 'Kontraindikationen', points: [
@@ -51,6 +51,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Die Quelle nennt „Primärprophylaxe eines ACS bei KHK“ – bei bekannter KHK handelt es sich um Sekundärprävention. Ohne kardiovaskuläre Erkrankung wird ASS zur Primärprävention nicht routinemäßig empfohlen.', ref: 'ESC Prävention 2021' },
+    { text: 'Das Lehrbuch nennt nach Infarkt DAPT „6–12 Monate (mind. 1 Monat ohne PCI)“. Standard nach ACS sind 12 Monate DAPT unabhängig von der Revaskularisationsart; Verkürzung nur bei hohem Blutungsrisiko. Die dort genannte DAPT über 6 Monate nach TAVI ist überholt (siehe Klappenvitien).', ref: 'ESC ACS 2023; ESC/EACTS Klappen 2021/2025' },
     { text: 'Nach elektiver PCI bei chronischem Koronarsyndrom DAPT standardmäßig 6 Monate; bei hohem Blutungsrisiko verkürzt (1–3 Monate).', ref: 'ESC CCS 2024' }
   ],
   flashcards: [
@@ -61,6 +62,9 @@ STUDY_CONTENT.add({
     { q: 'Welcher PPI bei Clopidogrel?', a: 'Pantoprazol (Omeprazol/Esomeprazol hemmen CYP2C19).' },
     { q: 'DAPT-Dauer nach ACS?', a: '12 Monate (Standard).' },
     { q: 'Absetzen vor elektiver OP?', a: 'Ticagrelor 3–5, Clopidogrel 5, Prasugrel 7 Tage.' },
+    { q: 'Warum hält die Wirkung von ASS trotz einer Halbwertszeit von 15 min tagelang an?', a: 'Irreversible COX-1-Acetylierung; Thrombozyten haben keinen Zellkern und bilden keine neue COX (Wirkung 7–10 Tage).' },
+    { q: 'Wie nehmen Patienten ASS und Ibuprofen zusammen ein?', a: 'ASS mindestens 30 min (besser ca. 2 h) vor oder 6–8 h nach Ibuprofen, sonst ist die Plättchenhemmung abgeschwächt.' },
+    { q: 'Warum ist Ticlopidin obsolet?', a: 'Neutropenie, Agranulozytose, aplastische Anämie.' },
     { q: 'Was ist die Samter-Trias?', a: 'Asthma bronchiale, Polyposis nasi, ASS-/NSAR-Intoleranz.' },
     { q: 'Welcher P2Y₁₂-Hemmer bei gleichzeitiger oraler Antikoagulation?', a: 'Clopidogrel.' },
     { q: 'Wann ASS + Clopidogrel nach Schlaganfall?', a: 'Bei leichtem ischämischem Schlaganfall oder Hochrisiko-TIA für ca. 21 Tage.' }

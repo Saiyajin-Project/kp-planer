@@ -8,19 +8,19 @@ STUDY_CONTENT.add({
     'Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock (SCCM/ESICM 2021)',
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI, AWMF 001-020, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 315–319', 'Lernkarten S. 190–193', '444 S. 548–549'],
+  sources: ['Amboss-Zusammenfassung S. 315–319', 'Lernkarten S. 190–193', '444 S. 548–549', 'Lehrbuch KP Medizin S. 62, 244'],
   summary: [
     { h: 'Definition (Sepsis-3)', points: [
       'Sepsis = lebensbedrohliche Organdysfunktion durch eine fehlregulierte Wirtsantwort auf eine Infektion; Organdysfunktion = akuter Anstieg des SOFA-Scores um ≥ 2 Punkte; der Verdacht auf Infektion genügt',
       'Septischer Schock = Sepsis mit Vasopressorbedarf für MAP ≥ 65 mmHg trotz adäquater Volumengabe und Laktat > 2 mmol/l; Sterblichkeit ca. 40–60 %',
-      'SOFA: Lunge (PaO₂/FiO₂), Gerinnung (Thrombozyten), Leber (Bilirubin), Kreislauf (MAP/Katecholamine), ZNS (GCS), Niere (Kreatinin/Urinmenge)',
+      'SOFA: Lunge (PaO₂/FiO₂), Gerinnung (Thrombozyten), Leber (Bilirubin), Kreislauf (MAP/Katecholamine), ZNS (GCS), Niere (Kreatinin/Urinmenge) – je Organ 0 (normal) bis 4 Punkte',
       'qSOFA (je 1 Punkt): Atemfrequenz ≥ 22/min, RR sys ≤ 100 mmHg, veränderter Bewusstseinszustand (GCS < 15); ≥ 2 Punkte = erhöhtes Sterberisiko',
       'SIRS-Kriterien (Temperatur > 38 °C oder < 36 °C, HF > 90/min, AF > 20/min bzw. PaCO₂ < 32 mmHg, Leukozyten > 12.000 oder < 4.000/µl) sind unspezifisch und kein Bestandteil der aktuellen Definition'
     ] },
     { h: 'Ätiologie & Klinik', points: [
       'Häufigste Foki: Lunge (Pneumonie), Abdomen, Harnwege (Urosepsis), Haut/Weichteile, Katheter/Fremdmaterial, ZNS, Endokarditis',
       'Häufigste Erreger: E. coli, S. aureus, Streptokokken (u. a. Pneumokokken), Klebsiellen, Pseudomonas; selten Pilze',
-      'Pathophysiologie: Erregerbestandteile → Zytokinfreisetzung (TNF-α, IL-1, IL-6) → Vasodilatation (NO), Kapillarleck, Gerinnungsaktivierung (DIC), Mikrozirkulationsstörung → Organversagen',
+      'Pathophysiologie: Erregerbestandteile → Zytokinfreisetzung (TNF-α, IL-1, IL-6) → Vasodilatation (NO), Kapillarleck, Gerinnungsaktivierung (DIC), Mikrozirkulationsstörung → Organversagen; „Four-Hit-Modell“: Infektion/Verletzung → Multiorgandysfunktion (O₂-Radikale, Endothelschaden) → globales Kapillarleck → Hypovolämie',
       'Klinik: Fieber/Schüttelfrost oder Hypothermie, Tachykardie, Tachypnoe, Verwirrtheit, Hypotonie, Oligurie, anfangs warme, später marmorierte kalte Haut; Petechien (Waterhouse-Friderichsen bei Meningokokken)',
       'Ältere und Immunsupprimierte oft ohne Fieber – Verwirrtheit oder Sturz können das einzige Zeichen sein'
     ] },
@@ -31,7 +31,7 @@ STUDY_CONTENT.add({
       'Screening auf Stationen z. B. mit qSOFA oder Frühwarnscores (NEWS) – qSOFA allein ist als Screeninginstrument zu wenig sensitiv'
     ] },
     { h: 'Therapie – die erste Stunde', points: [
-      'Breite kalkulierte Antibiose i. v. möglichst innerhalb von 1 h (bei Schock sofort): z. B. Piperacillin/Tazobactam 4/0,5 g alle 6–8 h oder Meropenem 1 g alle 8 h, je nach Fokus und Resistenzlage; bei MRSA-Risiko zusätzlich Vancomycin oder Linezolid',
+      'Breite kalkulierte Antibiose i. v. möglichst innerhalb von 1 h (bei Schock sofort): z. B. Piperacillin/Tazobactam 4/0,5 g alle 6–8 h oder Meropenem 1 g alle 8 h, je nach Fokus und Resistenzlage; bei MRSA-Risiko zusätzlich Vancomycin oder Linezolid; ambulant erworben ohne Risiko für resistente Erreger auch Cephalosporin der 3. Generation (Ceftriaxon, Cefotaxim)',
       'Volumen: balancierte Kristalloide, bei Hypotonie oder Laktat ≥ 4 mmol/l initial ca. 30 ml/kgKG innerhalb von 3 h, danach nach Volumenreagibilität; kein HES, Albumin erwägen bei großem Volumenbedarf',
       'Noradrenalin als Vasopressor der ersten Wahl, Ziel-MAP ≥ 65 mmHg (Beginn bei Bedarf über peripheren Zugang möglich); bei steigendem Bedarf zusätzlich Vasopressin; Dobutamin bei septischer Kardiomyopathie',
       'Fokussanierung so früh wie möglich (Ziel innerhalb von 6–12 h): Abszessdrainage, Harnstauentlastung, OP bei Peritonitis, Entfernung infizierter Katheter',
@@ -58,6 +58,8 @@ STUDY_CONTENT.add({
     { text: 'Die Begriffe „schwere Sepsis“ und SIRS-basierte Sepsisdefinition sind veraltet (Sepsis-3 seit 2016).', ref: 'S3-Leitlinie Sepsis (AWMF 079-001, 2018)' }
   ],
   notes: {
+    'Four-Hit-Modell': 'Lehrmodell, wie aus einer lokalen Infektion ein Organversagen wird: Erst der Auslöser, dann die überschießende Abwehr mit Gefäßwandschaden, dann das Leck in allen Kapillaren, schließlich der intravasale Volumenmangel.',
+    'Cephalosporin der 3. Generation': 'β-Lactam-Antibiotika wie Ceftriaxon/Cefotaxim mit gutem gramnegativem Spektrum; erfassen weder Enterokokken noch Pseudomonas sicher – deshalb nur bei ambulant erworbener Infektion ohne Resistenzrisiko.',
     'Organdysfunktion': 'Ein Organ arbeitet nicht mehr richtig (z. B. Verwirrtheit, Nierenversagen, niedriger Blutdruck). Erst sie macht aus einer Infektion eine Sepsis.',
     'fehlregulierte Wirtsantwort': 'Das Immunsystem reagiert auf die Infektion überschießend und ungesteuert. Nicht der Erreger allein, sondern diese Reaktion schädigt die Organe.',
     'adäquater Volumengabe': 'Ausreichende Infusionsmenge. Erst wenn trotzdem Vasopressoren nötig sind, liegt ein septischer Schock vor.',

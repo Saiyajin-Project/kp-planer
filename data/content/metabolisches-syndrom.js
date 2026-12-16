@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['metabolisches-syndrom'],
   title: 'Metabolisches Syndrom',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'IDF-Konsensusdefinition des metabolischen Syndroms (International Diabetes Federation, 2005)',
@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Kardiovaskuläre Prävention in der klinischen Praxis (ESC, 2021)',
     'Nationale VersorgungsLeitlinie Typ-2-Diabetes (BÄK/KBV/AWMF, 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 162', '444 S. 161'],
+  sources: ['Amboss-Zusammenfassung S. 162', '444 S. 161', '50 EKG-Fälle S. 152', 'EKG-Kurs S. 31, 59'],
   summary: [
     { h: 'Definition (IDF)', points: [
       'Bündel kardiovaskulärer Risikofaktoren auf dem Boden einer viszeralen Adipositas und Insulinresistenz („Wohlstandssyndrom“)',
@@ -33,6 +33,7 @@ STUDY_CONTENT.add({
       'Anamnese: Gewichtsverlauf, Ernährung, Bewegung, Rauchen, Alkohol, Schlaf/Schnarchen, Medikamente, Familienanamnese (frühe kardiovaskuläre Ereignisse, Diabetes)',
       'Untersuchung: Gewicht, Größe, BMI, Taillenumfang, Blutdruck (korrekte Manschettengröße)',
       'Labor: Nüchternglukose, HbA1c, Lipidprofil (Gesamt-, LDL-, HDL-Cholesterin, Triglyzeride), Harnsäure, Leberwerte, Kreatinin/eGFR, Urin-Albumin, TSH',
+      'EKG bei Adipositas: Linkstyp (Zwerchfellhochstand), Niedervoltage, verzögerte R-Progression/S-Persistenz – nicht vorschnell als Infarkt oder Hypertrophie deuten',
       'Abschätzung des kardiovaskulären Gesamtrisikos (z. B. SCORE2), ggf. Oberbauchsonographie (Steatose), Schlafapnoe-Screening'
     ] },
     { h: 'Therapie', points: [
@@ -51,6 +52,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: '50 EKG-Fälle nennt einen BMI von 32 kg/m² „Adipositas permagna“. Falsch: das ist Adipositas Grad I; „permagna“ (Grad III) beginnt bei BMI ≥ 40 kg/m².', ref: 'WHO-Klassifikation; S3-Leitlinie Adipositas (DAG)' },
     { text: 'Die Quellen nennen als Adipositasmedikament nur Orlistat. Heute stehen GLP-1-Rezeptoragonisten (Semaglutid, Liraglutid) und Tirzepatid mit deutlich stärkerer Gewichtsreduktion zur Verfügung.', ref: 'S3-Leitlinie Prävention und Therapie der Adipositas (DAG, AWMF 050-001); EMA-Zulassungen' },
     { text: 'Die nicht-alkoholische Fettlebererkrankung (NAFLD) heißt seit 2023 metabolisch assoziierte steatotische Lebererkrankung (MASLD).', ref: 'Multisozietärer Delphi-Konsens zur Nomenklatur steatotischer Lebererkrankungen (EASL/AASLD/ALEH, 2023)' }
   ],

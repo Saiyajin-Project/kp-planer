@@ -7,11 +7,11 @@ STUDY_CONTENT.add({
     'International Guidelines for Groin Hernia Management (HerniaSurge Group, 2018; Update 2023)',
     'EHS/AHS-Leitlinie Behandlung von Nabel- und epigastrischen Hernien (European/Americas Hernia Society, 2020)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 422–426', 'Lernkarten S. 269–273', '444 S. 349–357 (Bruchpforten, Leistenkanal, Verfahrenswahl, Komplikationen)'],
+  sources: ['Amboss-Zusammenfassung S. 422–426', 'Lernkarten S. 269–273', '444 S. 349–357 (Bruchpforten, Leistenkanal, Verfahrenswahl, Komplikationen)', 'Lehrbuch KP Medizin S. 72, 261–262'],
   summary: [
     { h: 'Definition & Anatomie', points: [
       'Hernie = Bruchpforte + Bruchsack (parietales Peritoneum) + Bruchinhalt (Omentum, Dünndarm, selten Blase, Ovar) + Bruchhüllen; Leistenhernie tritt oberhalb des Leistenbandes durch den äußeren Leistenring',
-      'Leistenkanal: innerer → äußerer Leistenring; Inhalt beim Mann Samenstrang (Ductus deferens, Gefäße), bei der Frau Lig. teres uteri; Nerven: N. ilioinguinalis, R. genitalis des N. genitofemoralis, N. iliohypogastricus',
+      'Leistenkanal: innerer → äußerer Leistenring; Wände: vorn Externusaponeurose, hinten Fascia transversalis (Schwachstelle), oben M. obliquus internus/M. transversus, unten Leistenband; Inhalt beim Mann Samenstrang (Ductus deferens, Gefäße), bei der Frau Lig. teres uteri; Nerven: N. ilioinguinalis, R. genitalis des N. genitofemoralis, N. iliohypogastricus',
       'Indirekte (laterale) Hernie: lateral der Vasa epigastrica inferiora durch den inneren Leistenring im Samenstrang, parallel zur Bauchwand, kann bis ins Skrotum reichen (Skrotalhernie); angeboren (offener Processus vaginalis) oder erworben; häufigste Form, auch bei Kindern',
       'Direkte (mediale) Hernie: medial der epigastrischen Gefäße durch das Hesselbach-Dreieck, senkrecht zur Bauchwand, ohne Bezug zum Samenstrang; immer erworben, meist ältere Männer („direkt – medial – erworben“)',
       'Männer etwa 9-mal häufiger (Lebenszeitprävalenz etwa ein Viertel), rechts häufiger; Risikofaktoren: erhöhter Bauchdruck (chronischer Husten/COPD, Obstipation, Prostatahyperplasie, schweres Heben, Aszites), Bindegewebsschwäche, Rauchen, Frühgeburt'
@@ -20,7 +20,7 @@ STUDY_CONTENT.add({
       'Reponible Vorwölbung in der Leiste, Ziehen oder Fremdkörpergefühl, Zunahme beim Husten, Pressen, Stehen; im Liegen oft verschwunden',
       'Untersuchung im Stehen und Liegen, beidseitig: beim Mann mit dem Finger über die Skrotalhaut zum äußeren Leistenring, Hustenanprall; Auskultation (Darmgeräusche im Bruch), Diaphanoskopie zur Abgrenzung der Hydrozele',
       'Die Diagnose ist klinisch; Sonographie bei unklarem Befund, okkulter Hernie oder bei Frauen, MRT selten',
-      'DD: Schenkelhernie, Hydrozele, Varikozele, Hodentumor, Lymphknoten/Lymphom, Abszess, Lipom des Samenstrangs, Aneurysma der A. femoralis, Hodentorsion, Leistenzerrung („sportsman groin“)'
+      'DD: Schenkelhernie, Hydrozele, Varikozele, Hodentumor, Lymphknoten/Lymphom, Abszess, Lipom des Samenstrangs, Aneurysma der A. femoralis, Hodentorsion, Leistenzerrung („sportsman groin“), Coxarthrose (Leistenschmerz ohne Schwellung)'
     ] },
     { h: 'Therapie', points: [
       'Asymptomatische oder minimal symptomatische Leistenhernie beim Mann: „watchful waiting“ vertretbar (Inkarzerationsrisiko gering, viele werden im Verlauf symptomatisch)',
@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
       'Nabelhernie: bei Säuglingen meist Spontanverschluss bis etwa zum 3.–5. Lebensjahr; beim Erwachsenen (Adipositas, Aszites, Schwangerschaft) Naht bei kleinem Defekt, Netz bei Defekten ab etwa 1 cm',
       'Epigastrische Hernie: Lücke in der Linea alba zwischen Xiphoid und Nabel; Rektusdiastase ist keine Hernie (keine Bruchpforte)',
       'Narbenhernie: häufig nach medianer Laparotomie (Risiko: Wundinfekt, Adipositas, Rauchen, Steroide); Versorgung mit Netz (bevorzugt retromuskulär/Sublay); Prävention durch Small-bites-Nahttechnik',
-      'Weitere: Hiatushernie (axial/paraösophageal), Spieghel-Hernie (Linea semilunaris), Obturatorhernie (alte, schlanke Frauen, Schmerz an der Oberschenkelinnenseite = Howship-Romberg-Zeichen)'
+      'Weitere: Hiatushernie (axial/paraösophageal), Spieghel-Hernie (Linea semilunaris), Obturatorhernie (alte, schlanke Frauen, Schmerz an der Oberschenkelinnenseite = Howship-Romberg-Zeichen); innere Hernien ohne äußere Schwellung (z. B. Treitz-Hernie an der Flexura duodenojejunalis, parazökale Hernie) – Ursache eines unklaren Dünndarmileus'
     ] },
     { h: 'Prüfungsfalle', points: [
       'Bei jeder Frau mit Leistenhernie an eine Schenkelhernie denken – deshalb operieren, bevorzugt laparoendoskopisch',
@@ -48,7 +48,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Die Lernkarten nennen für offene Verfahren eine „Eröffnung des Peritoneums“ und Schonung für 2–6 Wochen. Bei Shouldice und Lichtenstein wird der Leistenkanal anterior eröffnet, nicht die Bauchhöhle; nach HerniaSurge sollen Patienten nach jeder Leistenhernienoperation früh mobilisiert werden und nach Beschwerden zu normaler Aktivität zurückkehren.', ref: 'HerniaSurge International Guidelines (2018; Update 2023)' }
+    { text: 'Die Lernkarten nennen für offene Verfahren eine „Eröffnung des Peritoneums“ und Schonung für 2–6 Wochen. Bei Shouldice und Lichtenstein wird der Leistenkanal anterior eröffnet, nicht die Bauchhöhle; nach HerniaSurge sollen Patienten nach jeder Leistenhernienoperation früh mobilisiert werden und nach Beschwerden zu normaler Aktivität zurückkehren.', ref: 'HerniaSurge International Guidelines (2018; Update 2023)' },
+    { text: 'Lehrbuch KP: Netz bei Lichtenstein „präperitoneal“. Richtig: Bei Lichtenstein liegt das Netz vor der Fascia transversalis auf der Hinterwand des Leistenkanals, unter der Externusaponeurose (Onlay); präperitoneal liegt es bei TAPP/TEP.', ref: 'HerniaSurge International Guidelines (2018; Update 2023)' }
   ],
   flashcards: [
     { q: 'Lage der indirekten Leistenhernie?', a: 'Lateral der Vasa epigastrica inferiora, durch den inneren Leistenring im Samenstrang.' },
@@ -57,6 +58,7 @@ STUDY_CONTENT.add({
     { q: 'Lage der Schenkelhernie?', a: 'Unterhalb des Leistenbandes durch die Lacuna vasorum, medial der V. femoralis.' },
     { q: 'Warum wird jede Leistenhernie der Frau operiert?', a: 'Eine Schenkelhernie mit hohem Inkarzerationsrisiko ist nicht sicher auszuschließen.' },
     { q: 'Prinzip der Lichtenstein-OP?', a: 'Offene, spannungsfreie Netzplastik über anterioren Zugang.' },
+    { q: 'Welche Struktur bildet die Hinterwand des Leistenkanals?', a: 'Die Fascia transversalis – Durchtrittsort der direkten Hernie (Hesselbach-Dreieck).' },
     { q: 'Was ist TEP?', a: 'Total extraperitoneale endoskopische Netzplastik ohne Eröffnung der Bauchhöhle.' },
     { q: 'Wann laparoendoskopisch bevorzugt?', a: 'Bei beidseitigen Hernien, Frauen, Rezidiv nach offener OP.' },
     { q: 'Was ist eine Richter-Hernie?', a: 'Einklemmung nur eines Teils der Darmwand – Ileus kann fehlen, Nekrose droht.' },

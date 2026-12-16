@@ -6,9 +6,11 @@ STUDY_CONTENT.add({
 
   guidelines: [
     'KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD (KDIGO 2024)',
-    'S3-Leitlinie Unkomplizierte Harnwegsinfektionen bei Erwachsenen (DGU/AWMF 043-044, Aktualisierung 2024)'
+    'S3-Leitlinie Unkomplizierte Harnwegsinfektionen bei Erwachsenen (DGU/AWMF 043-044, Aktualisierung 2024)',
+    'S3-Leitlinie Harnblasenkarzinom (Leitlinienprogramm Onkologie, AWMF 032-038OL, 2020)',
+    'S3-Leitlinie Nierenzellkarzinom (Leitlinienprogramm Onkologie, AWMF 043-017OL, 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 176, 178–179', '444 S. 464–465'],
+  sources: ['Amboss-Zusammenfassung S. 176, 178–179', '444 S. 464–465', 'Innere Medizin in Frage und Antwort S. 61–62, 76', 'Lehrbuch KP Medizin S. 199, 202–205'],
 
   summary: [
     { h: 'Nierengrundlagen', points: [
@@ -23,18 +25,21 @@ STUDY_CONTENT.add({
       'Spezifisches Gewicht: Hypersthenurie > 1,030 (Exsikkose, Herzinsuffizienz, Kontrastmittel, Glukosurie), Hyposthenurie < 1,010 (Diabetes insipidus, Polydipsie, tubuläre Schädigung), Isosthenurie ca. 1,010 (fortgeschrittene Niereninsuffizienz)'
     ] },
     { h: 'Urinfarbe & Teststreifen', points: [
-      'Rot: Erythrozyten, Hämoglobin, Myoglobin, rote Bete, Rifampicin; braun-schwarz: Methämoglobin, Melanin, Alkaptonurie, L-Dopa; dunkelbraun/bierbraun: Bilirubin; trüb: Leukozyten, Bakterien, Phosphate',
+      'Rot: Erythrozyten (schon ca. 1 ml Blut pro Liter färbt sichtbar – Blutverlust wird meist überschätzt), Hämoglobin, Myoglobin, rote Bete, Medikamente (Rifampicin, Phenytoin, Metronidazol); braun-schwarz: Methämoglobin, Melanin, Alkaptonurie, L-Dopa; dunkelbraun/bierbraun: Bilirubin; trüb: Leukozyten, Bakterien, Phosphate',
       'Leukozyten (Esterase) und Nitrit (gramnegative Bakterien reduzieren Nitrat): Hinweis auf HWI; Nitrit negativ bei Enterokokken, Staphylokokken, kurzer Blasenverweildauer',
       'Blut positiv, aber keine Erythrozyten im Sediment → Hämoglobinurie (Hämolyse) oder Myoglobinurie (Rhabdomyolyse)',
-      'Protein-Stix erfasst v. a. Albumin, nicht Leichtketten (Bence-Jones) → Quantifizierung mit Albumin-/Protein-Kreatinin-Quotient',
-      'Glukosurie: Blutzucker über Nierenschwelle (ca. 160–180 mg/dl), Schwangerschaft, tubuläre Störung (Fanconi), SGLT2-Hemmer; Ketone: Ketoazidose, Fasten'
+      'Protein-Stix erfasst v. a. Albumin, nicht Leichtketten (Bence-Jones) → Quantifizierung mit Albumin-/Protein-Kreatinin-Quotient; Spuren auch bei konzentriertem Urin oder vaginalem Fluor möglich, Art der Proteinurie nicht bestimmbar',
+      'Glukosurie: Blutzucker über Nierenschwelle (ca. 160–180 mg/dl), Schwangerschaft, tubuläre Störung (Fanconi), SGLT2-Hemmer; Ketone: Ketoazidose, Fasten',
+      'Fehlende Glukosurie trotz hohem Blutzucker: bei fortgeschrittener diabetischer Nephropathie wird weniger Glucose filtriert – täuscht gute Einstellung vor'
     ] },
     { h: 'Sediment & Proteinurie', points: [
       'Dysmorphe Erythrozyten/Akanthozyten und Erythrozytenzylinder → glomeruläre Blutung (Glomerulonephritis); eumorphe Erythrozyten → Blutung aus den ableitenden Harnwegen (Stein, Tumor, Infekt)',
       'Leukozytenzylinder → Pyelonephritis oder interstitielle Nephritis; Fettkörperchen/„Malteserkreuze“ → nephrotisches Syndrom; granulierte („schmutzig-braune“) Zylinder → akute Tubulusnekrose; hyaline Zylinder → unspezifisch',
       'Sterile Leukozyturie: Urogenital-TBC, Chlamydien/Gonokokken, interstitielle Nephritis, anbehandelter HWI, Analgetikanephropathie',
       'Albuminurie-Kategorien (Albumin-Kreatinin-Quotient): A1 < 30, A2 30–300, A3 > 300 mg/g',
-      'Proteinurie > 3,5 g/d = nephrotisch; glomerulär (Albumin) vs. tubulär (kleine Proteine wie α1-Mikroglobulin) vs. Überlauf (Leichtketten)'
+      'Proteinurie = > 150 mg/d in zwei Proben (klinisch: schaumiger Urin); > 3,5 g/d = nephrotisch',
+      'Einteilung: prärenal/Überlauf (Leichtketten bei Myelom, Hämoglobin, Myoglobin) – glomerulär selektiv (nur Albumin: Minimal Change, frühe diabetische/hypertensive Nephropathie) oder unselektiv (Albumin + IgG: fortgeschrittene Glomerulopathie) – tubulär (α1-Mikroglobulin: interstitielle Nephritis, Pyelonephritis, toxisch) – postrenal (Blutbeimengung bei Zystitis, Stein, Tumor)',
+      'Sediment zusätzlich: Erythrozytenzylinder auch bei Niereninfarkt; Tubulusepithelien bei interstitieller Entzündung oder Transplantatabstoßung'
     ] },
     { h: 'Urinkultur', points: [
       'Gewinnung: Mittelstrahlurin, Einmalkatheter oder suprapubische Punktion; rasch verarbeiten oder kühlen',
@@ -43,7 +48,9 @@ STUDY_CONTENT.add({
       'Erreger meist aus der Darmflora (E. coli ca. 70–80 %, Proteus, Klebsiellen, Enterokokken)'
     ] },
     { h: 'Prüfungsfalle', points: [
-      'Hämaturie bei älteren Patienten ohne Infekt → Urothelkarzinom ausschließen (Zystoskopie, Bildgebung)',
+      'Hämaturie bei älteren Patienten ohne Infekt → Urothelkarzinom ausschließen (Zystoskopie, Bildgebung); jede schmerzlose Makrohämaturie gilt als tumorverdächtig, bis das Gegenteil bewiesen ist',
+      'Zeitpunkt in der Miktion: initiale Hämaturie → Harnröhre; totale Hämaturie → Blase oder oberer Harntrakt (Niere, Harnleiter); Dreigläserprobe heute kaum noch üblich',
+      'Therapie-Grundzüge: Harnblasenkarzinom nicht muskelinvasiv → transurethrale Resektion der Blase (TUR-B) + Instillation in die Blase (Mitomycin früh postoperativ, bei hohem Risiko Bacillus Calmette-Guérin (BCG)); muskelinvasiv → radikale Zystektomie mit Lymphadenektomie nach neoadjuvanter cisplatinhaltiger Chemotherapie. Nierenzellkarzinom → möglichst nierenerhaltende Teilresektion; metastasiert → Immuncheckpoint-Hemmer-Kombinationen (konventionelle Chemotherapie wirkungslos)',
       'Makrohämaturie mit Infekt der oberen Atemwege: IgA-Nephropathie (synpharyngitisch) vs. postinfektiöse GN (1–3 Wochen später)',
       'Normales Kreatinin schließt eine eingeschränkte Nierenfunktion bei Älteren mit wenig Muskelmasse nicht aus'
     ] }
@@ -51,7 +58,9 @@ STUDY_CONTENT.add({
 
   updates: [
     { text: 'Signifikante Bakteriurie: bei symptomatischen Patientinnen genügen niedrigere Keimzahlen (ab 10³ KBE/ml); die Kass-Zahl 10⁵ gilt v. a. für asymptomatische Bakteriurie.', ref: 'S3-Leitlinie HWI (AWMF 043-044, 2024)' },
-    { text: 'Nierenfunktion wird nach KDIGO mit eGFR (CKD-EPI) und Albuminurie (A1–A3) beschrieben; die Cockcroft-Gault-Formel spielt nur noch für einzelne Medikamentendosierungen eine Rolle.', ref: 'KDIGO 2024' }
+    { text: 'Nierenfunktion wird nach KDIGO mit eGFR (CKD-EPI) und Albuminurie (A1–A3) beschrieben; die Cockcroft-Gault-Formel spielt nur noch für einzelne Medikamentendosierungen eine Rolle.', ref: 'KDIGO 2024' },
+    { text: 'Lehrbuch KP nennt beim Harnblasenkarzinom eine „adjuvante Chemotherapie mit Mitomycin“: Mitomycin wird als Instillation in die Blase gegeben (nicht systemisch); beim muskelinvasiven Tumor wird eine cisplatinhaltige Chemotherapie vor der Zystektomie (neoadjuvant) empfohlen.', ref: 'S3-Leitlinie Harnblasenkarzinom (AWMF 032-038OL, 2020)' },
+    { text: 'Lehrbuch KP nennt beim nicht resektablen Nierenzellkarzinom Sorafenib, Sunitinib und Bevacizumab: Erstlinie sind heute Kombinationen mit Immuncheckpoint-Hemmern (z. B. Pembrolizumab + Axitinib, Nivolumab + Ipilimumab); Tyrosinkinasehemmer allein nur noch in Einzelfällen.', ref: 'S3-Leitlinie Nierenzellkarzinom (AWMF 043-017OL, 2024)' }
   ],
 
   flashcards: [
@@ -64,13 +73,18 @@ STUDY_CONTENT.add({
     { q: 'Nierenschwelle für Glucose?', a: 'Ca. 160–180 mg/dl Blutzucker.' },
     { q: 'Albuminurie A3?', a: 'Albumin-Kreatinin-Quotient > 300 mg/g.' },
     { q: 'Was ist der kreatininblinde Bereich?', a: 'Kreatinin steigt erst nach Verlust von ca. 50 % der GFR.' },
-    { q: 'Was erfasst der Protein-Stix nicht?', a: 'Leichtketten (Bence-Jones-Proteine).' }
+    { q: 'Was erfasst der Protein-Stix nicht?', a: 'Leichtketten (Bence-Jones-Proteine).' },
+    { q: 'Ab welcher Menge spricht man von Proteinurie?', a: 'Über 150 mg Eiweiß pro Tag (in zwei Proben bestätigt).' },
+    { q: 'Welches Protein zeigt eine tubuläre Proteinurie an?', a: 'α1-Mikroglobulin.' },
+    { q: 'Hämaturie nur zu Beginn der Miktion – wo liegt die Blutungsquelle?', a: 'In der Harnröhre (z. B. Urethritis).' },
+    { q: 'Warum kann ein Diabetiker mit hohem Blutzucker keine Glukosurie haben?', a: 'Fortgeschrittene diabetische Nephropathie: weniger Glucose wird filtriert.' }
   ],
 
   pruefung: [
     { q: 'Im Urinstix eines 65-jährigen Rauchers findet sich Blut, sonst ist er unauffällig. Wie gehen Sie vor?', a: 'Zuerst bestätige ich die Hämaturie mit einem Urinsediment, weil der Stix auch auf Hämoglobin und Myoglobin reagiert. Im Phasenkontrastmikroskop beurteile ich, ob die Erythrozyten dysmorph sind, also glomerulär, oder eumorph, also aus den ableitenden Harnwegen. Bei eumorphen Erythrozyten und Rauchen muss ich ein Urothelkarzinom ausschließen, mit Sonographie, Urinzytologie, Zystoskopie und CT-Urographie. Außerdem schließe ich Infekt und Steine aus. Bei Akanthozyten, Proteinurie oder Kreatininanstieg denke ich an eine Glomerulonephritis und überweise zum Nephrologen.' },
     { q: 'Wie quantifizieren Sie eine Proteinurie und was bedeutet sie?', a: 'Im Alltag nutze ich den Albumin-Kreatinin-Quotienten im Spontanurin, alternativ den Protein-Kreatinin-Quotienten oder den 24-h-Sammelurin. Nach KDIGO teile ich die Albuminurie in A1 unter 30, A2 von 30 bis 300 und A3 über 300 mg/g ein. Eine Albuminurie ist ein Marker für Nierenschaden und kardiovaskuläres Risiko, typisch bei diabetischer und hypertensiver Nephropathie. Über 3,5 g Protein am Tag spricht man von einer großen, nephrotischen Proteinurie. Zur Unterscheidung glomerulär, tubulär oder Überlauf hilft eine Urin-Elektrophorese.' },
-    { q: 'Wie interpretieren Sie eine Urinkultur mit 10⁴ KBE/ml E. coli bei einer Patientin mit Dysurie?', a: 'Bei typischen Beschwerden werte ich bereits 10³ bis 10⁴ koloniebildende Einheiten pro Milliliter eines typischen Erregers wie E. coli als signifikant. Die klassische Kass-Zahl von 10⁵ stammt aus Untersuchungen an asymptomatischen Patientinnen und ist bei Symptomen zu streng. Wichtig sind die richtige Gewinnung als Mittelstrahlurin und die rasche Verarbeitung. Wachsen mehrere Keimarten, spricht das eher für eine Kontamination. Ich behandle also gemäß Antibiogramm.' }
+    { q: 'Wie interpretieren Sie eine Urinkultur mit 10⁴ KBE/ml E. coli bei einer Patientin mit Dysurie?', a: 'Bei typischen Beschwerden werte ich bereits 10³ bis 10⁴ koloniebildende Einheiten pro Milliliter eines typischen Erregers wie E. coli als signifikant. Die klassische Kass-Zahl von 10⁵ stammt aus Untersuchungen an asymptomatischen Patientinnen und ist bei Symptomen zu streng. Wichtig sind die richtige Gewinnung als Mittelstrahlurin und die rasche Verarbeitung. Wachsen mehrere Keimarten, spricht das eher für eine Kontamination. Ich behandle also gemäß Antibiogramm.' },
+    { q: 'Ein Patient bemerkt schaumigen Urin. Woran denken Sie und wie teilen Sie eine Proteinurie ein?', a: 'Schaumiger Urin spricht für eine Proteinurie, definiert als mehr als 150 mg Eiweiß pro Tag in wiederholten Proben. Ich unterscheide eine Überlaufproteinurie, etwa durch Leichtketten beim Myelom, von einer renalen und einer postrenalen Form. Renal kann sie glomerulär sein – selektiv mit nur Albumin bei Minimal-Change-Glomerulopathie oder früher diabetischer Nephropathie, unselektiv mit Albumin und IgG bei fortgeschrittenem Glomerulusschaden – oder tubulär mit α1-Mikroglobulin bei interstitieller Nephritis. Postrenal entsteht sie durch Blutbeimengung, etwa bei Zystitis, Stein oder Tumor. Ich quantifiziere mit dem Albumin- bzw. Protein-Kreatinin-Quotienten und ergänze Sediment und Nierenfunktion.' }
   ],
 
   mcqs: [

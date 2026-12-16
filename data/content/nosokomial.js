@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['nosokomial'],
   title: 'Nosokomiale Infektionen und Hygiene',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'KRINKO-Empfehlung Prävention und Kontrolle von MRSA in medizinischen und pflegerischen Einrichtungen (RKI 2014)',
@@ -9,9 +9,11 @@ STUDY_CONTENT.add({
     'KRINKO-Empfehlung Hygienemaßnahmen zur Prävention der Infektion durch Enterokokken mit speziellen Antibiotikaresistenzen (RKI 2018)',
     'KRINKO-Empfehlung Prävention und Kontrolle Katheter-assoziierter Harnwegsinfektionen (RKI 2015)',
     'KRINKO-Empfehlung Prävention postoperativer Wundinfektionen (RKI 2018)',
-    'Infektionsschutzgesetz §§ 6, 7, 23 (IfSG, Stand 2025)'
+    'Infektionsschutzgesetz §§ 6, 7, 23 (IfSG, Stand 2025)',
+    'KRINKO-Empfehlung Händehygiene in Einrichtungen des Gesundheitswesens (RKI 2016)',
+    'LAGA-Mitteilung 18 – Vollzugshilfe zur Entsorgung von Abfällen aus Einrichtungen des Gesundheitsdienstes (2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 510–513', '444 S. 550–551'],
+  sources: ['Amboss-Zusammenfassung S. 510–513', '444 S. 550–551', 'Lehrbuch KP Medizin S. 106, 316–317', 'Last Minute Pharmakologie S. 185, 188, 190'],
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Nosokomiale Infektion: Infektion im zeitlichen Zusammenhang mit einer stationären oder ambulanten medizinischen Maßnahme, die bei Aufnahme weder vorlag noch in Inkubation war – in der Regel ab dem 3. Behandlungstag (≥ 48 h nach Aufnahme)',
@@ -20,10 +22,19 @@ STUDY_CONTENT.add({
       'Hauptübertragungsweg: Kontakt über die Hände des Personals → hygienische Händedesinfektion ist die wichtigste Einzelmaßnahme'
     ] },
     { h: 'Basishygiene', points: [
-      'Händedesinfektion nach den 5 Indikationen (WHO): vor Patientenkontakt, vor aseptischen Tätigkeiten, nach Kontakt mit potenziell infektiösem Material, nach Patientenkontakt, nach Kontakt mit der unmittelbaren Patientenumgebung; Einwirkzeit meist 30 s, Hände bis zur Trocknung benetzt halten',
-      'Keine Ringe, Uhren, künstlichen Nägel; Handschuhe ersetzen nicht die Händedesinfektion',
+      'Händedesinfektion nach den 5 Indikationen (WHO): vor Patientenkontakt, vor aseptischen Tätigkeiten, nach Kontakt mit potenziell infektiösem Material, nach Patientenkontakt, nach Kontakt mit der unmittelbaren Patientenumgebung; Einwirkzeit meist 30 s, Hände bis zur Trocknung benetzt halten; mindestens etwa 3 ml alkoholisches Präparat auf trockene Hände, alle Flächen einschließlich Daumen, Fingerkuppen, Zwischenräume; Waschen mit Seife nur bei sichtbarer Verschmutzung (oder Sporenbildnern), da es die Haut schädigt',
+      'Keine Ringe, Uhren, künstlichen Nägel, kein Nagellack; Handschuhe ersetzen nicht die Händedesinfektion',
+      'Übertragungswege: direkt (Kontakt, Tröpfchen), indirekt (Hände des Personals, Instrumente, Flächen, Wasser, Blutprodukte, Luft) und vertikal (Mutter → Kind)',
+      'Standardhygiene für alle Patienten: Händehygiene, PSA bei möglichem Kontakt zu Körperflüssigkeiten, Flächendesinfektion, Aufbereitung von Medizinprodukten (siehe Thema Instrumente), Husten-Etikette, sicherer Umgang mit spitzen Gegenständen, Personalimpfung, Schulung',
+      'Desinfektion = Keimreduktion, sodass keine Infektion mehr ausgeht (Sporen nicht sicher erfasst); Sterilisation = Abtötung aller Mikroorganismen einschließlich Sporen (z. B. Dampf im Autoklav)',
       'Chirurgische Händedesinfektion vor Operationen (Einwirkzeit nach Herstellerangabe, meist 1,5–3 min), Hautantiseptik mit alkoholischem Präparat, Wechsel und Pflege von Gefäßkathetern nach KRINKO',
       'Rechtsgrundlage: § 23 IfSG (Hygienepläne, Surveillance nosokomialer Infektionen und Resistenzen, Antibiotikaverbrauch – z. B. über KISS = Krankenhaus-Infektions-Surveillance-System)'
+    ] },
+    { h: 'Isolierung & Abfall', points: [
+      'Kontaktisolierung (MRSA, 4MRGN, C. difficile, Norovirus): Einzelzimmer/Kohorte, Schutzkittel, Handschuhe',
+      'Tröpfchenisolierung (Influenza, Pertussis, Mumps, Meningokokken in den ersten 24 h Therapie): Einzelzimmer, Mund-Nasen-Schutz',
+      'Aerogene Isolierung (offene Lungentuberkulose, Masern, Varizellen): Einzelzimmer mit Schleuse bzw. Unterdruck, FFP2-Maske für Personal, Patient trägt beim Verlassen Mund-Nasen-Schutz',
+      'Medizinische Abfälle am Entstehungsort trennen: spitze/scharfe Gegenstände in durchstichsichere Behälter (nie Recapping), infektiöse Abfälle (z. B. bei meldepflichtigen Erregern) gesondert und gekennzeichnet, Zytostatika und Chemikalien getrennt, übriger Praxis-/Stationsabfall wie Hausmüll'
     ] },
     { h: 'MRSA', points: [
       'S. aureus mit verändertem Penicillin-bindendem Protein (PBP2a, mecA) → resistent gegen fast alle Betalaktame; Kolonisation (Nase, Rachen, Haut, Wunden) häufiger als Infektion',
@@ -70,6 +81,8 @@ STUDY_CONTENT.add({
     { q: 'Welche MRSA-Nachweise sind meldepflichtig?', a: 'Nachweise aus Blut oder Liquor (§ 7 IfSG).' },
     { q: 'Warum genügt bei C. difficile keine alkoholische Händedesinfektion?', a: 'Alkohol wirkt nicht gegen Sporen – zusätzlich Hände mit Seife waschen.' },
     { q: 'Was muss bei einem nosokomialen Ausbruch gemeldet werden?', a: '≥ 2 nosokomiale Infektionen mit wahrscheinlichem Zusammenhang – nichtnamentlich an das Gesundheitsamt (§ 6 Abs. 3 IfSG).' },
+    { q: 'Welche Isolierung bei offener Lungentuberkulose?', a: 'Aerogene Isolierung: Einzelzimmer (Schleuse/Unterdruck), FFP2 für Personal.' },
+    { q: 'Unterschied Desinfektion – Sterilisation?', a: 'Desinfektion reduziert Keime (Sporen nicht sicher); Sterilisation tötet alle Mikroorganismen inkl. Sporen.' },
     { q: 'Wichtigste Prävention der katheterassoziierten HWI?', a: 'Strenge Indikation und frühestmögliche Entfernung des Blasenkatheters.' }
   ],
   pruefung: [

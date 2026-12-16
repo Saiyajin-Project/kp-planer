@@ -1,19 +1,19 @@
 STUDY_CONTENT.add({
   units: ['hyperparathyreoidismus'],
   title: 'Hyper- und Hypoparathyreoidismus',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
   guidelines: [
     'Fifth International Workshop – Leitlinie zur Behandlung des primären Hyperparathyreoidismus (2022)',
     'ESE-Leitlinie Behandlung des chronischen Hypoparathyreoidismus beim Erwachsenen (European Society of Endocrinology, 2015)',
     'KDIGO-Leitlinie CKD-Mineral and Bone Disorder (KDIGO, Update 2017)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 171', '444 S. 454–455'],
+  sources: ['Amboss-Zusammenfassung S. 171', '444 S. 454–455', 'Innere Medizin in Frage und Antwort S. 97', 'Lehrbuch KP Medizin S. 49, 210–211', 'Last Minute Pharmakologie S. 123'],
   summary: [
     { h: 'Formen & Ursachen', points: [
-      'Primärer HPT (pHPT): autonome PTH-Mehrsekretion → Hyperkalzämie; meist solitäres Nebenschilddrüsenadenom (ca. 80–85 %), seltener Mehrdrüsenhyperplasie (an MEN 1 bzw. MEN 2A denken), sehr selten Karzinom; häufig Frauen nach der Menopause',
+      'Primärer HPT (pHPT): autonome PTH-Mehrsekretion → Hyperkalzämie; meist solitäres Nebenschilddrüsenadenom (ca. 80–85 %), seltener Mehrdrüsenhyperplasie (an MEN 1 bzw. MEN 2A denken), sehr selten Karzinom; häufig Frauen nach der Menopause; Lithium-Dauertherapie kann einen pHPT auslösen',
       'Sekundärer HPT (sHPT): regulative PTH-Erhöhung bei Hypokalzämie-Tendenz – renal (chronische Niereninsuffizienz: Phosphat ↑, Calcitriol ↓) oder nicht-renal (Vitamin-D-Mangel, Malabsorption, Leberzirrhose/Cholestase, wenig Sonne)',
-      'Tertiärer HPT: Autonomie nach langjährigem sHPT (typisch nach Nierentransplantation) mit Hyperkalzämie',
+      'Tertiärer HPT: Autonomie nach langjährigem sHPT (typisch nach Nierentransplantation) mit Hyperkalzämie; Labor PTH ↑, Calcium ↑, Phosphat ↑ (solange die Niere insuffizient ist)',
       'Hypoparathyreoidismus: meist postoperativ nach Schilddrüsen-/Nebenschilddrüsenchirurgie (vorübergehend häufig, permanent wenn > 6 Monate), selten autoimmun (APS Typ 1), DiGeorge-Syndrom, Bestrahlung, Hypomagnesiämie (hemmt PTH-Sekretion und -Wirkung)'
     ] },
     { h: 'Klinik pHPT', points: [
@@ -37,15 +37,15 @@ STUDY_CONTENT.add({
       'Hyperkalzämische Krise: forcierte Rehydratation mit NaCl 0,9 % (mehrere Liter), Schleifendiuretikum erst nach Volumenausgleich; Bisphosphonat i. v. (z. B. Zoledronat, Wirkung nach 2–4 Tagen), Calcitonin für den raschen kurzfristigen Effekt, Glukokortikoide bei Vitamin-D-vermittelter Hyperkalzämie (Granulome, Lymphome), Denosumab bei Niereninsuffizienz; Dialyse bei Nierenversagen; kalziumhaltige Infusionen und Thiazide stoppen, Ursache behandeln (dringliche OP beim pHPT)'
     ] },
     { h: 'Sekundärer & tertiärer HPT', points: [
-      'Renaler sHPT (CKD-MBD): Phosphatrestriktion, Phosphatbinder, Ausgleich des 25-OH-Vitamin-D-Mangels (Cholecalciferol), aktives Vitamin D (Calcitriol), Calcimimetika (Cinacalcet, Etelcalcetid), bei Therapieversagen Parathyreoidektomie',
+      'Renaler sHPT (CKD-MBD): Phosphatrestriktion, Phosphatbinder (Calciumacetat/-carbonat, Sevelamer, Lanthancarbonat), Ausgleich des 25-OH-Vitamin-D-Mangels (Cholecalciferol), aktives Vitamin D (Calcitriol), Calcimimetika (Cinacalcet, Etelcalcetid), bei Therapieversagen Parathyreoidektomie',
       'Nicht-renaler sHPT: Ursache behandeln (Malabsorption, Zöliakie), Vitamin D und Calcium substituieren',
       'Folgen: renale Osteopathie, Gefäß- und Weichteilverkalkungen, Calciphylaxie; Hyperphosphatämie ist ein kardiovaskulärer Risikofaktor',
-      'Tertiärer HPT: meist Parathyreoidektomie'
+      'Tertiärer HPT: meist Parathyreoidektomie – bei Mehrdrüsenhyperplasie subtotal (3½ Drüsen) oder total mit Autotransplantation eines kleinen Drüsenrests in Unterarm- oder Halsmuskulatur (z. B. M. brachioradialis), dort bei Rezidiv leicht erreichbar'
     ] },
     { h: 'Hypoparathyreoidismus', points: [
       'Labor: Calcium ↓, Phosphat ↑, PTH ↓ bzw. inadäquat niedrig, Magnesium kontrollieren; Pseudohypoparathyreoidismus: PTH ↑ bei Endorganresistenz (Albright-Osteodystrophie)',
-      'Akut: perioral/akral Parästhesien, Tetanie mit Pfötchenstellung, Chvostek-Zeichen (Beklopfen des N. facialis vor dem Ohr → Zucken der Gesichtsmuskulatur), Trousseau-Zeichen (Blutdruckmanschette über systolisch → Pfötchenstellung), Laryngospasmus, Krampfanfälle, QT-Verlängerung',
-      'Chronisch: Katarakt, Basalganglienverkalkungen, Nephrokalzinose unter Therapie, trockene Haut, Haar- und Zahnveränderungen',
+      'Akut: perioral/akral Parästhesien, Tetanie mit Pfötchenstellung (Karpopedalspasmen) und viszeralen Spasmen (Stenokardien, Gallenkoliken, Bronchospasmus), Chvostek-Zeichen (Beklopfen des N. facialis vor dem Ohr → Zucken der Gesichtsmuskulatur), Trousseau-Zeichen (Blutdruckmanschette über systolisch → Pfötchenstellung), Laryngospasmus, Krampfanfälle, QT-Verlängerung',
+      'Chronisch: Katarakt, Papillenödem, Basalganglienverkalkungen, Nephrokalzinose unter Therapie, trockene Haut, Haar- und Zahnveränderungen',
       'Akuttherapie (symptomatisch oder Ca²⁺ sehr niedrig): Calciumgluconat 10 % 10–20 ml langsam i. v. unter EKG-Monitoring, dann Dauerinfusion; Magnesiummangel ausgleichen',
       'Dauertherapie: Calcium oral + aktives Vitamin D (Calcitriol oder Alfacalcidol) mit Ziel-Calcium im unteren Normbereich (Hyperkalziurie, Nephrokalzinose vermeiden; ggf. Thiazid), regelmäßige Kontrollen von Calcium, Phosphat, Kreatinin und Urin-Calcium; bei unzureichender Kontrolle PTH-Ersatztherapie',
       'Nach Thyreoidektomie: Calcium (ggf. PTH) postoperativ kontrollieren; Patienten bekommen einen Notfallausweis'

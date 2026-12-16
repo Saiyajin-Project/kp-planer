@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'Lugano-Klassifikation zu Staging und Response-Beurteilung von Lymphomen (2014)',
     'WHO-Klassifikation hämatolymphatischer Neoplasien, 5. Auflage (WHO 2022)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 197–200', 'Lernkarten S. 155–157'],
+  sources: ['Amboss-Zusammenfassung S. 197–200', 'Lernkarten S. 155–157', 'Innere Medizin in Frage und Antwort S. 51', 'Lehrbuch KP Medizin S. 226–227'],
   summary: [
     { h: 'Einteilung & Ätiologie', points: [
       'Maligne Lymphome = klonale Neoplasien von B- oder T-Lymphozyten. Hodgkin-Lymphom (HL, ca. 15–20 %): Nachweis von einkernigen Hodgkin- und mehrkernigen Reed-Sternberg-Zellen (CD30+, CD15+, B-Zell-Ursprung). Alle übrigen: Non-Hodgkin-Lymphome (NHL, ca. 90 % B-, 10 % T-Zell-Lymphome).',
@@ -43,7 +43,7 @@ STUDY_CONTENT.add({
       'Aggressive NHL (z. B. DLBCL): kurativ in allen Stadien; Standard 6 Zyklen R-CHOP (Rituximab, Cyclophosphamid, Doxorubicin, Vincristin, Prednison), bei höherem IPI alternativ Pola-R-CHP; Rezidiv: CAR-T-Zellen, Hochdosistherapie.',
       'Indolente NHL lokalisiert (Stadium I/II): kurative Involved-Site-Bestrahlung (follikuläres Lymphom 24 Gy).',
       'Indolente NHL fortgeschritten: nicht heilbar; „Watch and Wait“ bis zu Therapiekriterien (z. B. B-Symptome, Zytopenien, große Tumormasse, Organkompression), dann Rituximab/Obinutuzumab plus Bendamustin oder CHOP, ggf. Antikörper-Erhaltung.',
-      'Sonderfälle: MALT-Lymphom des Magens – H.-pylori-Eradikation; Burkitt-Lymphom – intensive ALL-ähnliche Protokolle, hohes Tumorlyserisiko; Haarzellleukämie – Cladribin; primäres ZNS-Lymphom – Hochdosis-Methotrexat-basierte Chemotherapie, Steroide möglichst erst nach der Biopsie.',
+      'Sonderfälle: MALT-Lymphom des Magens – H.-pylori-Eradikation; Burkitt-Lymphom – intensive ALL-ähnliche Protokolle, hohes Tumorlyserisiko; Haarzellleukämie (Panzytopenie mit Monozytopenie, massive Splenomegalie mit Rupturgefahr, „haarige“ B-Zellen im Ausstrich, BRAF-V600E) – Purinanalogon Cladribin; primäres ZNS-Lymphom – Hochdosis-Methotrexat-basierte Chemotherapie, Steroide möglichst erst nach der Biopsie.',
       'Internationaler Prognostischer Index (IPI) für aggressive NHL: Alter > 60, LDH ↑, ECOG ≥ 2, Stadium III/IV, > 1 Extranodalbefall (je 1 Punkt).'
     ]},
     { h: 'Differenzialdiagnosen & Prüfungsfalle', points: [

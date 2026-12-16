@@ -8,17 +8,17 @@ STUDY_CONTENT.add({
     'EAACI-Leitlinie Anaphylaxie (EAACI 2021)',
     'ERC-Leitlinien Reanimation – Kreislaufstillstand unter besonderen Umständen (ERC 2021)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 320–323'],
+  sources: ['Amboss-Zusammenfassung S. 320–323', 'Innere Medizin in Frage und Antwort S. 47', 'Lehrbuch KP Medizin S. 169', 'Last Minute Pharmakologie S. 188'],
   summary: [
     { h: 'Allergietypen nach Coombs und Gell', points: [
       'Typ I (Soforttyp, IgE, Mastzellen/Basophile, Sekunden bis Minuten): Urtikaria, Rhinokonjunktivitis, allergisches Asthma, Anaphylaxie',
-      'Typ II (zytotoxisch, IgG/IgM gegen zellgebundene Antigene, Komplement): hämolytische Transfusionsreaktion, medikamentös induzierte Zytopenien (z. B. Agranulozytose)',
+      'Typ II (zytotoxisch, IgG/IgM gegen zellgebundene Antigene, Komplement): hämolytische Transfusionsreaktion, medikamentös induzierte Zytopenien (z. B. Metamizol-Agranulozytose: dosisunabhängig, Granulozyten < 500/µl binnen Stunden, Fieber und nekrotisierende Angina; Auslöser absetzen, Schutzisolation, Breitspektrumantibiose bei Fieber)',
       'Typ III (Immunkomplexe, Stunden): Serumkrankheit, Vaskulitiden, exogen-allergische Alveolitis (Farmerlunge)',
       'Typ IV (Spättyp, T-Zell-vermittelt, 24–72 h): Kontaktekzem, Tuberkulintest, Transplantatabstoßung',
-      'Atopie = genetische Bereitschaft zur IgE-Bildung (atopische Dermatitis, allergisches Asthma, Rhinokonjunktivitis); Diagnostik: Anamnese, Prick-Test, spezifisches IgE, ggf. Provokation'
+      'Atopie = genetische Bereitschaft zur IgE-Bildung (atopische Dermatitis, allergisches Asthma, Rhinokonjunktivitis); Diagnostik: Anamnese, Prick-Test (Allergenlösung auf die Haut, mit Lanzette anstechen, nach 15 min ablesen; Quaddel ≥ 3 mm = positiv; Antihistaminika vorher absetzen), spezifisches IgE, ggf. Provokation'
     ] },
     { h: 'Anaphylaxie – Definition & Auslöser', points: [
-      'Akute systemische, potenziell lebensbedrohliche Überempfindlichkeitsreaktion, meist IgE-vermittelt; nicht IgE-vermittelt (früher „anaphylaktoid“, z. B. Röntgenkontrastmittel, NSAR, Opioide) klinisch gleich und gleich behandelt',
+      'Akute systemische, potenziell lebensbedrohliche Überempfindlichkeitsreaktion, meist IgE-vermittelt; nicht IgE-vermittelt (früher „anaphylaktoid“, z. B. Röntgenkontrastmittel, NSAR, Opioide) klinisch gleich und gleich behandelt; davon abzugrenzen das Red-Man-Syndrom bei zu schneller Vancomycin-Infusion (Flush, Hypotonie; langsamer infundieren)',
       'Auslöser: Kinder v. a. Nahrungsmittel (Erdnuss, Baumnüsse, Milch, Ei); Erwachsene v. a. Insektengift (Wespe, Biene) und Medikamente (Antibiotika, NSAR, Muskelrelaxanzien, Kontrastmittel)',
       'Mediatoren aus Mastzellen und Basophilen: Histamin, Tryptase, Leukotriene, Prostaglandine, PAF → Vasodilatation, Kapillarleck, Bronchokonstriktion',
       'Kofaktoren: körperliche Anstrengung, Infekt, Alkohol, NSAR, Mastozytose; Betablocker und ACE-Hemmer verschlechtern Verlauf und Therapieansprechen'
@@ -56,6 +56,9 @@ STUDY_CONTENT.add({
     { text: 'Volumentherapie bevorzugt mit balancierter Vollelektrolytlösung statt NaCl 0,9 %; Dopamin wird nicht mehr als Eskalationsoption empfohlen.', ref: 'S2k-Leitlinie Anaphylaxie (AWMF 061-025, 2021); S3 Volumentherapie (AWMF 001-020, 2020)' }
   ],
   notes: {
+    'Metamizol-Agranulozytose': 'Seltene, nicht vorhersehbare Immunreaktion auf Metamizol: Antikörper zerstören die Granulozyten. Warnzeichen sind Fieber, Halsschmerzen und Mundgeschwüre – dann sofort Blutbild.',
+    'Schutzisolation': 'Abschirmung eines abwehrgeschwächten Patienten vor Keimen (Einzelzimmer, Händedesinfektion, keine Pflanzen); nicht zum Schutz der anderen.',
+    'Red-Man-Syndrom': 'Nicht allergische Histaminfreisetzung bei zu schneller Vancomycin-Gabe mit Rötung von Gesicht und Oberkörper; bessert sich, wenn man langsamer infundiert.',
     'Mastzellen/Basophile': 'Immunzellen voller Histamin-Körnchen. Tragen IgE auf ihrer Oberfläche; bindet das Allergen daran, schütten sie ihren Inhalt schlagartig aus.',
     'Rhinokonjunktivitis': 'Entzündung von Nasen- und Augenbindehaut, z. B. Heuschnupfen.',
     'zytotoxisch': 'Zellzerstörend: Antikörper binden an Zellen und markieren sie zur Vernichtung durch Komplement oder Fresszellen.',
@@ -120,7 +123,8 @@ STUDY_CONTENT.add({
     { q: 'Schweregrad III der Anaphylaxie?', a: 'Schock, Bronchospasmus oder Larynxödem (vitale Bedrohung).' },
     { q: 'Was hilft bei Anaphylaxie unter Betablocker zusätzlich?', a: 'Glukagon.' },
     { q: 'Typ-IV-Reaktion – Beispiel?', a: 'Kontaktekzem (z. B. Nickel), T-Zell-vermittelt, 24–72 h.' },
-    { q: 'Häufigste Anaphylaxie-Auslöser bei Erwachsenen?', a: 'Insektengift und Medikamente.' }
+    { q: 'Häufigste Anaphylaxie-Auslöser bei Erwachsenen?', a: 'Insektengift und Medikamente.' },
+    { q: 'Wann ist ein Prick-Test positiv?', a: 'Quaddel ≥ 3 mm nach 15 min (Positiv- und Negativkontrolle mitführen).' }
   ],
   pruefung: [
     { q: 'Ein Patient entwickelt während einer Antibiotikainfusion Urtikaria, Atemnot und einen Blutdruckabfall. Was tun Sie?', a: 'Ich stoppe sofort die Infusion, rufe Hilfe und gehe nach ABCDE vor. Da eine Anaphylaxie mit Atemwegs- und Kreislaufbeteiligung vorliegt, gebe ich ohne Verzögerung 0,5 mg Adrenalin intramuskulär in den lateralen Oberschenkel und wiederhole es bei unzureichender Wirkung nach 5–10 Minuten. Ich lagere den Patienten flach mit erhöhten Beinen, gebe hoch dosiert Sauerstoff und einen raschen Bolus kristalloider Lösung über einen neuen Zugang. Bei Bronchospasmus inhaliert er Salbutamol. Erst danach gebe ich Antihistaminikum und Kortison und überwache ihn wegen möglicher biphasischer Reaktion stationär.' },

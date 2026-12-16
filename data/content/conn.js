@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['conn'],
   title: 'Primärer Hyperaldosteronismus (Conn-Syndrom)',
-  verified: '2026-12-05',
+  verified: '2026-12-15',
   tiefe: 'kompakt',
 
   guidelines: [
@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
     'Clinical Practice Guideline Management of Primary Aldosteronism (Endocrine Society 2016, ergänzend)'
   ],
-  sources: ['444 S. 452–453'],
+  sources: ['444 S. 452–453', 'Innere Medizin in Frage und Antwort S. 95', 'Lehrbuch KP Medizin S. 213'],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
@@ -39,10 +39,12 @@ STUDY_CONTENT.add({
       'Einseitige Produktion (Adenom): laparoskopische unilaterale Adrenalektomie → Hypokaliämie verschwindet, Blutdruck bessert sich oft deutlich',
       'Bilaterale Hyperplasie oder Inoperabilität: Mineralokortikoid-Rezeptorantagonist – Spironolacton (NW: Gynäkomastie, Libidoverlust, Zyklusstörung) oder Eplerenon',
       'Unter MRA Kalium und Kreatinin kontrollieren (Hyperkaliämie)',
+      'Spironolacton typisch 50–100 mg/d (einschleichend); vor einer Adrenalektomie Hypokaliämie und Blutdruck medikamentös einstellen',
       'Ggf. zusätzliche Antihypertensiva, Kochsalzrestriktion'
     ] },
     { h: 'Differenzialdiagnosen & Prüfungsfalle', points: [
-      'Sekundärer Hyperaldosteronismus: Aldosteron ↑ und Renin ↑ (Nierenarterienstenose, Herzinsuffizienz, Leberzirrhose, Diuretika)',
+      'Sekundärer Hyperaldosteronismus: Aldosteron ↑ und Renin ↑ (Nierenarterienstenose, Herzinsuffizienz, Leberzirrhose, nephrotisches Syndrom, Diuretika, Laxanzienabusus, Erbrechen)',
+      'Klinischer Unterschied: primär → Hypertonie ohne Ödeme; sekundär bei Zirrhose/Herzinsuffizienz → Ödeme und Aszites ohne Hypertonie (Ausnahme: renovaskuläre Ursache, Renin-produzierender Tumor)',
       'Pseudohyperaldosteronismus: Aldosteron ↓ und Renin ↓ (Lakritzabusus, Cushing, Liddle-Syndrom)',
       'Normokaliämie schließt ein Conn-Syndrom nicht aus',
       'Bildgebung erst nach hormoneller Sicherung – Inzidentalome sind häufig'

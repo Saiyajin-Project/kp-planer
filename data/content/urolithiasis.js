@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Diagnostik, Therapie und Metaphylaxe der Urolithiasis (AWMF 043-025, DGU 2019)',
     'EAU Guidelines on Urolithiasis (EAU 2025)'
   ],
-  sources: ['444 S. 673–677'],
+  sources: ['444 S. 673–677', 'Lehrbuch KP Medizin S. 201'],
   summary: [
     { h: 'Definition & Steinarten', points: [
       'Harnsteine in Niere (Nephrolithiasis), Harnleiter (Ureterolithiasis), Blase oder Harnröhre; Männer häufiger, Gipfel 30–60 Jahre, hohe Rezidivrate (etwa 50 % in 10 Jahren)',
@@ -18,6 +18,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Klinik & Differenzialdiagnosen', points: [
       'Nierenkolik: plötzliche, wellenförmige, stärkste Flankenschmerzen mit Ausstrahlung je nach Steinlage in Unterbauch, Leiste, Hoden/Labien; motorische Unruhe (Patient läuft umher), Übelkeit, Erbrechen, reflektorischer Subileus',
+      'Steine bleiben an den drei physiologischen Ureterengen hängen: Nierenbecken-Harnleiter-Übergang, Überkreuzung der Iliakalgefäße, Eintritt in die Blasenwand (intramural – häufigste Lage); Schmerzausstrahlung wandert mit dem Stein nach distal',
       'Mikro-/Makrohämaturie, Klopfschmerz des Nierenlagers; tiefe Uretersteine: Pollakisurie/Harndrang',
       'Alarmzeichen: Fieber/Schüttelfrost bei Harnstau (infizierte Harnstauungsniere → Urosepsis), Anurie (Einzelniere, beidseitige Obstruktion)',
       'DD: rupturiertes Bauchaortenaneurysma (älterer Patient!), Appendizitis, Divertikulitis, Cholezystitis, Pyelonephritis, Niereninfarkt, Extrauteringravidität/Adnextorsion, Hodentorsion, Lumboischialgie, Ileus'
@@ -65,7 +66,8 @@ STUDY_CONTENT.add({
     { q: 'Therapie eines Nierensteins > 2 cm?', a: 'Perkutane Nephrolitholapaxie (PCNL).' },
     { q: 'Welcher Harnstein lässt sich medikamentös auflösen?', a: 'Harnsäurestein – durch Harnalkalisierung (Alkalizitrat).' },
     { q: 'Empfohlene Trinkmenge zur Steinprophylaxe?', a: '2,5–3 l pro Tag (Urinvolumen ≥ 2–2,5 l).' },
-    { q: 'Soll ein Kalziumoxalat-Steinpatient kalziumarm essen?', a: 'Nein – normale Kalziumzufuhr (1000–1200 mg/Tag), da Kalzium Oxalat im Darm bindet.' }
+    { q: 'Soll ein Kalziumoxalat-Steinpatient kalziumarm essen?', a: 'Nein – normale Kalziumzufuhr (1000–1200 mg/Tag), da Kalzium Oxalat im Darm bindet.' },
+    { q: 'Drei physiologische Ureterengen?', a: 'Nierenbecken-Harnleiter-Übergang, Kreuzung der Iliakalgefäße, Durchtritt durch die Blasenwand.' }
   ],
   pruefung: [
     { q: 'Ein 38-jähriger Mann kommt mit plötzlichen, wellenförmigen Schmerzen in der linken Flanke mit Ausstrahlung in die Leiste. Wie gehen Sie vor?', a: 'Ich vermute eine Nierenkolik durch einen Harnleiterstein. Ich behandle zuerst die Schmerzen mit Metamizol oder einem NSAR intravenös, bei Bedarf ergänzt durch ein Opioid. Dann bestimme ich Urinstatus, Kreatinin, Entzündungswerte und Blutbild und untersuche sonographisch auf einen Harnstau. Zur Sicherung führe ich eine Niedrigdosis-Nativ-CT durch, die Lage und Größe des Steins zeigt. Bei einem distalen Stein bis 10 mm ohne Infektion kann man unter Analgesie und Tamsulosin den Spontanabgang abwarten; der Patient soll den Urin sieben.' },

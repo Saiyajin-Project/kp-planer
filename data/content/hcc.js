@@ -8,7 +8,7 @@ STUDY_CONTENT.add({
     'BCLC-Staging- und Therapiealgorithmus, Update (Barcelona Clinic Liver Cancer, 2022)',
     'EASL Clinical Practice Guidelines on the management of benign liver tumours (2016)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 412–413', 'Lernkarten S. 338–342', '444 S. 368–372 (HCC, Lebermetastasen, Echinokokkus, Radspeichenphänomen)'],
+  sources: ['Amboss-Zusammenfassung S. 412–413', 'Lernkarten S. 338–342', '444 S. 368–372 (HCC, Lebermetastasen, Echinokokkus, Radspeichenphänomen)', 'Lehrbuch KP Medizin S. 45, 196'],
   summary: [
     { h: 'HCC: Definition & Risikofaktoren', points: [
       'Hepatozelluläres Karzinom = häufigster primärer maligner Lebertumor; Männer häufiger; entsteht in etwa 80 % auf dem Boden einer Leberzirrhose',
@@ -23,9 +23,9 @@ STUDY_CONTENT.add({
       'BCLC-Klassifikation verbindet Tumorlast, Leberfunktion und Allgemeinzustand (ECOG): 0 sehr früh (solitär < 2 cm), A früh (solitär oder ≤ 3 Herde ≤ 3 cm), B intermediär (multifokal, Leber kompensiert), C fortgeschritten (Gefäßinvasion/extrahepatisch, ECOG 1–2), D terminal (Child C bzw. ECOG > 2)'
     ] },
     { h: 'HCC: Therapie', points: [
-      'Kurativ (BCLC 0/A): Resektion bei fehlender Zirrhose oder Child A ohne relevante portale Hypertension; Lokalablation (Radiofrequenz- oder Mikrowellenablation) bei Herden ≤ 3 cm gleichwertig; Lebertransplantation bei Zirrhose innerhalb der Milan-Kriterien',
+      'Kurativ (BCLC 0/A): Resektion bei fehlender Zirrhose oder Child A ohne relevante portale Hypertension; Lokalablation (Radiofrequenz- oder Mikrowellenablation) bei Herden ≤ 3 cm gleichwertig; Lebertransplantation bei Zirrhose innerhalb der Milan-Kriterien – bei mehreren Herden innerhalb Milan Mittel der Wahl, weil sie Tumor und Zirrhose zugleich behandelt',
       'Milan-Kriterien: 1 Herd ≤ 5 cm oder bis 3 Herde je ≤ 3 cm, keine makrovaskuläre Invasion, keine extrahepatischen Metastasen; Bridging bis zur Transplantation mit TACE/Ablation',
-      'BCLC B: transarterielle Chemoembolisation (TACE); Alternativen SIRT (selektive interne Radiotherapie) bzw. Systemtherapie bei TACE-Versagen',
+      'BCLC B: transarterielle Chemoembolisation (TACE), auch als Downstaging in die Milan-Kriterien mit anschließender Transplantation; Alternativen SIRT (selektive interne Radiotherapie) bzw. Systemtherapie bei TACE-Versagen',
       'BCLC C (und B bei Progress): Systemtherapie bei erhaltener Leberfunktion (Child A) – Erstlinie Immuntherapie: Atezolizumab + Bevacizumab oder Durvalumab + Tremelimumab; Sorafenib/Lenvatinib, wenn Immuntherapie nicht möglich',
       'BCLC D: bestmögliche supportive Therapie; Transplantation prüfen nur, wenn Tumor innerhalb der Milan-Kriterien',
       'Leberresektion: Ausmaß nach Leberfunktion; Pringle-Manöver = Abklemmen des Lig. hepatoduodenale (A. hepatica propria, V. portae, Ductus choledochus) zur Blutungsreduktion'
@@ -50,6 +50,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Amboss und Lernkarten nennen Sorafenib als palliative Systemtherapie. Erstlinie bei fortgeschrittenem HCC mit Child A ist heute eine Immuntherapie-Kombination (Atezolizumab + Bevacizumab oder Durvalumab + Tremelimumab); Tyrosinkinasehemmer (Sorafenib, Lenvatinib) nur bei Kontraindikationen oder in späteren Linien.', ref: 'S3-Leitlinie HCC und biliäre Karzinome (Leitlinienprogramm Onkologie 2023); BCLC 2022' },
+    { text: 'Lehrbuch KP: BCLC A–C „Child A–B“ und Skelettszintigrafie im Routine-Staging. Nach BCLC 2022 setzen kurative Verfahren und Systemtherapie eine erhaltene Leberfunktion (im Wesentlichen Child A) voraus; Standard-Staging ist kontrastverstärktes MRT/CT der Leber plus CT Thorax, Knochenszintigrafie nur bei Verdacht (z. B. Knochenschmerzen).', ref: 'S3-Leitlinie HCC und biliäre Karzinome (2023); BCLC 2022' },
     { text: 'Amboss zählt TACE, PEI und SIRT zu den kurativen Ablationsverfahren. TACE und SIRT sind lokoregionäre, nicht kurative Verfahren (BCLC B bzw. Bridging); kurativ sind Resektion, Transplantation und thermische Ablation kleiner Herde. Die Ethanolinjektion ist weitgehend verlassen.', ref: 'S3-Leitlinie HCC und biliäre Karzinome (2023)' }
   ],
   flashcards: [
@@ -57,7 +58,8 @@ STUDY_CONTENT.add({
     { q: 'HCC-Früherkennung bei Zirrhose?', a: 'Sonographie alle 6 Monate (ggf. plus AFP).' },
     { q: 'Typisches KM-Verhalten des HCC?', a: 'Früharterielle Anreicherung und rasches portalvenöses Auswaschen (wash-in/wash-out).' },
     { q: 'Milan-Kriterien?', a: '1 Herd ≤ 5 cm oder ≤ 3 Herde je ≤ 3 cm, keine Gefäßinvasion, keine extrahepatischen Metastasen.' },
-    { q: 'Standardtherapie BCLC B?', a: 'Transarterielle Chemoembolisation (TACE).' },
+    { q: 'Standardtherapie BCLC B?', a: 'Transarterielle Chemoembolisation (TACE) – ggf. als Downstaging zur Transplantation.' },
+    { q: 'Wann ist die Lebertransplantation beim HCC Mittel der Wahl?', a: 'Bei Zirrhose mit mehreren Herden innerhalb der Milan-Kriterien (bzw. wenn Resektion wegen Leberfunktion/portaler Hypertension nicht möglich).' },
     { q: 'Erstlinien-Systemtherapie beim fortgeschrittenen HCC?', a: 'Atezolizumab + Bevacizumab oder Durvalumab + Tremelimumab.' },
     { q: 'Was ist das Pringle-Manöver?', a: 'Abklemmen des Lig. hepatoduodenale zur Blutungskontrolle bei Leberresektion.' },
     { q: 'Häufigster benigner Lebertumor?', a: 'Hämangiom.' },
