@@ -431,19 +431,45 @@ function cardData(cid) {
   const x = (m[2] === 'f' ? c.flashcards : c.pruefung || [])[+m[3]];
   return x ? { uid: m[1], q: x.q, a: x.a, ref: x.ref } : null;
 }
+// Wiederholung wie in Anki: FSRS-6 mit Standardgewichten, Ziel 90 % Behalten. s = Stabilität (Tage), d = Schwierigkeit 1–10
+const FW = [0.212, 1.2931, 2.3065, 8.2956, 6.4133, 0.8334, 3.0194, 0.001, 1.8722, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014, 1.8729, 0.5425, 0.0912, 0.0658, 0.1542];
+const FF = Math.pow(0.9, -1 / FW[20]) - 1, MAX_IVL = 365;
+function fsrs(c, q) {
+  const cl = x => Math.min(10, Math.max(1, x)), d0 = g => FW[4] - Math.exp(FW[5] * (g - 1)) + 1;
+  let s = c.s, d = c.d;
+  if (!s && c.last) {   // Stand aus dem alten Verfahren (SM-2) übernehmen
+    s = Math.max(FW[0], c.ivl || 0);
+    d = cl(11 - ((c.ease || 2.5) - 1) / (Math.exp(FW[8]) * Math.pow(s, -FW[9]) * (Math.exp(FW[10] * 0.1) - 1)));
+  }
+  if (!s) { s = FW[q - 1]; d = cl(d0(q)); }
+  else {
+    const t = Math.max(0, diffDays(c.last, today()));
+    if (!t) { const f = Math.exp(FW[17] * (q - 3 + FW[18])) * Math.pow(s, -FW[19]); s *= q >= 3 ? Math.max(1, f) : f; }
+    else {
+      const R = Math.pow(1 + FF * t / s, -FW[20]);
+      s = q === 1 ? Math.min(s, FW[11] * Math.pow(d, -FW[12]) * (Math.pow(s + 1, FW[13]) - 1) * Math.exp(FW[14] * (1 - R)))
+        : s * (1 + Math.exp(FW[8]) * (11 - d) * Math.pow(s, -FW[9]) * (Math.exp(FW[10] * (1 - R)) - 1) * (q === 2 ? FW[15] : q === 4 ? FW[16] : 1));
+    }
+    d = cl(FW[7] * d0(4) + (1 - FW[7]) * (d - FW[6] * (q - 3) * (10 - d) / 9));
+  }
+  return { s: +Math.max(0.01, s).toFixed(3), d: +d.toFixed(3), ivl: q === 1 ? 0 : Math.min(MAX_IVL, Math.max(1, Math.round(s))) };
+}
 function gradeCard(cid, q) {
   const c = S.cards[cid] || { ease: 2.5, ivl: 0, reps: 0, lapses: 0 };
-  if (q === 1) { c.reps = 0; c.lapses++; c.ivl = 0; c.ease = Math.max(1.3, c.ease - 0.2); }
-  else {
-    c.reps++;
-    if (c.reps === 1) c.ivl = q === 4 ? 3 : 1;
-    else if (c.reps === 2) c.ivl = q === 2 ? 3 : 6;
-    else c.ivl = Math.round(c.ivl * (q === 2 ? 1.2 : q === 4 ? c.ease * 1.3 : c.ease));
-    c.ease = Math.max(1.3, c.ease + (q === 2 ? -0.15 : q === 4 ? 0.15 : 0));
-  }
+  Object.assign(c, fsrs(c, q));
+  if (q === 1) { c.reps = 0; c.lapses++; } else c.reps++;
   c.due = addDays(today(), c.ivl); c.last = today();
   if (!S.cards[cid]) c.firstSeen = today();
   S.cards[cid] = c;
+}
+// MCQs: richtig = „Gut“, falsch = morgen wieder. Ältere Antworten ohne Termin: je richtiger Antwort 3 Tage Abstand
+const mcqIvl = r => r.lastOk ? Math.min(30, 3 * r.ok) : 0;
+const mcqDue = r => r.due || addDays(r.last, mcqIvl(r));
+function gradeMcq(id, ok) {
+  const r = S.mcq[id] || { n: 0, ok: 0 };
+  const f = fsrs(r.last && !r.s ? { s: Math.max(FW[0], mcqIvl(r)), d: 5, last: r.last } : r, ok ? 3 : 1);
+  r.n++; if (ok) r.ok++; r.s = f.s; r.d = f.d; r.last = today(); r.lastOk = ok; r.due = addDays(today(), Math.max(1, f.ivl));
+  S.mcq[id] = r;
 }
 function studiedIds() { return Object.keys(S.units).filter(id => S.units[id].st === 'done' && ITEM[id]); }
 // fällige Karten (kind 'karten') oder Prüferfragen (kind 'pruefung') der gelernten Themen
@@ -458,7 +484,13 @@ function dueOf(kind, limitNew) {
   const introducedToday = Object.entries(S.cards).filter(([k, c]) => c.firstSeen === t && (isP ? k.includes(':p') : /:[fa]/.test(k))).length;
   const lim = limitNew == null ? (kind === 'pruefung' ? S.settings.newPruefPerDay : S.settings.newCardsPerDay) : limitNew;
   const room = Math.max(0, lim - introducedToday);
-  return { due, fresh: fresh.slice(0, room), totalFresh: fresh.length };
+  // Anki „Geschwister zurückstellen“: von derselben Notiz nur eine Lücke pro Tag, die übrigen ab morgen
+  const note = new Map(), nk = k => /:a.*_/.test(k) ? k.replace(/_[^_]*$/, '') : null;
+  for (const [k, c] of Object.entries(S.cards)) if (c.last === t && nk(k)) note.set(nk(k), k);
+  const one = k => { const n = nk(k); if (!n) return true; if (!note.has(n)) note.set(n, k); return note.get(n) === k; };
+  const dueToday = due.filter(one), freshToday = [];
+  for (const k of fresh) { if (freshToday.length >= room) break; if (one(k)) freshToday.push(k); }
+  return { due: dueToday, fresh: freshToday, totalFresh: fresh.length };
 }
 const dueCards = l => dueOf('karten', l);
 function allMcqs(unitIds) {
@@ -466,11 +498,11 @@ function allMcqs(unitIds) {
   for (const uid of uniqCanon(unitIds)) { const c = CONTENT[uid]; if (c && c.mcqs) c.mcqs.forEach((q, i) => out.push({ id: uid + ':q' + i, uid, q })); }
   return out;
 }
-function mcqPriority(item) {
-  const r = S.mcq[item.id];
-  if (!r) return 2;
-  if (!r.lastOk) return 3;
-  return r.ok / r.n < 0.7 ? 1.5 : Math.min(1, diffDays(r.last, today()) / 30);
+// fällige MCQs der gelernten Themen: falsch beantwortete zuerst, dann am längsten fällige, dann neue
+function dueMcqs() {
+  const t = today(), key = r => !r ? '2' : (r.lastOk ? '1' : '0') + mcqDue(r);
+  return shuffle(allMcqs(itemUnits(studiedIds()))).filter(x => !S.mcq[x.id] || mcqDue(S.mcq[x.id]) <= t)
+    .sort((a, b) => key(S.mcq[a.id]).localeCompare(key(S.mcq[b.id])));
 }
 
 // ---------- Lernreihenfolge: Kapitel für Kapitel ----------
@@ -532,7 +564,7 @@ function buildPlan(date) {
   if (nCards && cap > 0) { const m = Math.min(Math.ceil(nCards * 0.4), Math.round(cap * 0.15)); tasks.push({ k: 'cards', type: 'cards', n: nCards, min: Math.max(3, m) }); used += Math.max(3, m); }
   const pf = dueOf('pruefung'), nPf = pf.due.length + pf.fresh.length;
   if (nPf && cap > 0) { const m = Math.min(nPf * 2, Math.round(cap * 0.15)); tasks.push({ k: 'pruefung', type: 'pruefung', n: nPf, min: Math.max(5, m) }); used += Math.max(5, m); }
-  const pool = allMcqs(itemUnits(studiedIds()));
+  const pool = dueMcqs();
   if (pool.length && cap > 0) { const n = Math.min(pool.length, S.settings.mcqPerDay, Math.max(5, Math.floor(cap * 0.12 / 1.5))); tasks.push({ k: 'mcq', type: 'mcq', n, min: Math.round(n * 1.5) }); used += Math.round(n * 1.5); }
   if (cap > 0) pickNew(sequence(), 0, cap - used, cap).picked.forEach(it => tasks.push({ k: 'new:' + it.id, type: 'new', id: it.id, min: itemMinutes(it) }));
   return { cap, tasks, built: new Date().toISOString(), remainingDue: Math.max(0, due.length - tasks.filter(t => t.type === 'rev').length) };
@@ -688,6 +720,7 @@ window.addEventListener('popstate', e => {
 });
 function applyLook() {
   const st = S.settings, root = document.documentElement;
+  root.classList.toggle('eng', innerWidth / (st.zoom || 1) < 900);   // große Schrift: Knopfleiste nur mit Symbolen
   if (st.theme === 'auto') root.removeAttribute('data-theme'); else root.dataset.theme = st.theme;
   root.style.setProperty('--zoom', st.zoom);
   root.style.setProperty('--readw', st.readWidth + 'rem');
@@ -988,8 +1021,12 @@ let bite = { for: null, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false };
 function splitSec(html) {
   const d = document.createElement('div'); d.innerHTML = html;
   const kt = [...d.querySelectorAll('.kt')].map(e => { e.remove(); return e.innerHTML.replace(/^\s*<b>\s*Merke\s*:?\s*<\/b>\s*:?\s*/i, ''); });
-  return { kt, rest: d.innerHTML };
+  // Kurz-Ansicht: Merksätze, Tabellen und Bilder sofort, der übrige Text eingeklappt. Ohne Merksatz bleibt alles sichtbar.
+  if (!kt.length) return { kt, kern: d.innerHTML, mehr: '' };
+  const kern = [...d.querySelectorAll('table, figure')].filter(e => !e.parentElement.closest('table, figure')).map(e => { e.remove(); return e.outerHTML; }).join('');
+  return { kt, kern, mehr: strip(d.innerHTML).trim() ? d.innerHTML : '' };
 }
+const lesMin = html => Math.max(1, Math.round(strip(html.replace(/<svg[\s\S]*?<\/svg>/g, '')).split(/\s+/).length / 160));
 function wordsOf(s) { return new Set(strip(s).toLowerCase().match(/[a-zäöüß0-9-]{6,}/g) || []); }
 // Jedem Abschnitt die Frage aus dem Paket zuordnen, die am meisten Begriffe mit ihm teilt (jede nur einmal)
 function quizFor(secs, packs) {
@@ -1009,7 +1046,7 @@ function quizFor(secs, packs) {
 }
 function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
   const n = secs.length, i = Math.min(bite.i, n - 1), cleanH = h => esc(h.replace(/^\d+\.\s*/, ''));
-  const mins = secs.map(s => Math.max(1, Math.round(strip(s.html).split(/\s+/).length / 160)));
+  const mins = secs.map(s => { const x = splitSec(s.html); return lesMin(x.kt.join(' ') + ' ' + x.kern); });
   if (bite.fin) {
     const nr = secs.filter((_, k) => rd[k]).length;
     return `<div class="bite"><div class="bite-done">
@@ -1020,7 +1057,7 @@ function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
         ${nC || nA ? `<button class="btn ${st ? 'primary' : ''}" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? '<button class="btn" data-tabgo="pf">Prüferfragen</button>' : ''}
         <button class="btn ghost" id="bAgain">Nochmal von vorn</button></div></div></div>`;
   }
-  const s = secs[i], { kt, rest } = splitSec(s.html), q = (quizFor(secs, packs))[i], a = bite.ans[i];
+  const s = secs[i], { kt, kern, mehr } = splitSec(s.html), q = (quizFor(secs, packs))[i], a = bite.ans[i];
   const left = mins.slice(i).reduce((x, y) => x + y, 0);
   let quiz = '';
   if (q && q.t === 'mcq') {
@@ -1037,10 +1074,10 @@ function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
       <div class="bite-meta"><span>Häppchen ${i + 1} von ${n}</span><span>noch ≈ ${left} Min.</span><span id="exhint" class="exhint" hidden>Unterstrichenes antippen = Erklärung</span><span class="xpn">${bite.xp} Punkte</span></div></div>
     <article class="rsec bite-card ${rd[i] ? 'read' : ''}" id="biteCard"><div class="rh"><div class="num">${i + 1}</div><h3>${cleanH(s.h)}</h3><span class="bmin">≈ ${mins[i]} Min.</span></div>
       ${kt.length ? `<div class="tldr"><div class="tldr-h">Das Wichtigste in 10 Sekunden</div><ul>${kt.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}
-      <div class="bite-body">${rest}</div>${quiz}</article>
+      <div class="bite-body">${kern}${mehr ? `<details class="mehr" id="bMehr" ${bite.mehr === i ? 'open' : ''}><summary>Genauer erklären <span class="small muted">≈ ${lesMin(mehr)} Min.</span></summary>${mehr}</details>` : ''}</div>${quiz}</article>
     <div class="bite-nav"><button class="btn" id="bPrev" ${i ? '' : 'disabled'}>← Zurück</button>
       <button class="btn primary" id="bNext">${i === n - 1 ? 'Fertig' : 'Verstanden, weiter →'}</button></div>
-    <p class="small muted" style="text-align:center">Pfeiltasten ← → blättern · <a href="#" id="bAll">Alles auf einer Seite lesen</a></p></div>`;
+    <p class="small muted" style="text-align:center">Pfeiltasten ← → blättern · <a href="#" id="bAll">Alles ausführlich auf einer Seite lesen</a></p></div>`;
 }
 function bindBite(m, it, secs, packs) {
   const n = secs.length, rd = () => (S.read[it.id] = S.read[it.id] || {});
@@ -1048,6 +1085,7 @@ function bindBite(m, it, secs, packs) {
   const goI = k => { bite.i = Math.max(0, Math.min(n - 1, k)); bite.fin = false; render(); top(); };
   const next = () => { const r = rd(); if (!r[bite.i]) { r[bite.i] = 1; bite.xp += 5; save(); } if (bite.i >= n - 1) { bite.fin = true; render(); top(); } else goI(bite.i + 1); };
   m.querySelectorAll('[data-bj]').forEach(b => b.onclick = () => goI(+b.dataset.bj));
+  if ($('#bMehr')) $('#bMehr').ontoggle = e => { bite.mehr = e.target.open ? bite.i : null; };   // bleibt nach der Kurzfrage offen
   if ($('#bNext')) $('#bNext').onclick = next;
   if ($('#bPrev')) $('#bPrev').onclick = () => goI(bite.i - 1);
   if ($('#bAgain')) $('#bAgain').onclick = () => { bite = { for: it.id, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false }; render(); top(); };
@@ -1077,7 +1115,8 @@ function vUnit(m) {
     : (c.summary || []).map(s => ({ h: s.h, html: `<ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>` }))));
   const guide = [...new Set(packs.flatMap(c => c.guidelines || []))];
   const words = secs.map(s => strip(s.html.replace(/<svg[\s\S]*?<\/svg>/g, ''))).join(' ').split(/\s+/).length;
-  const readMin = Math.max(3, Math.round(words / 160));
+  const kurz = S.settings.readMode !== 'all' && secs.length > 1;
+  const readMin = kurz ? secs.reduce((a, s) => { const x = splitSec(s.html); return a + lesMin(x.kt.join(' ') + ' ' + x.kern); }, 0) : Math.max(3, Math.round(words / 160));
   const rd = S.read[it.id] || {}, nRead = secs.filter((_, i) => rd[i]).length;
   const cleanH = h => esc(h.replace(/^\d+\.\s*/, ''));
   const upd = packs.flatMap(c => c.updates || []);
@@ -1136,7 +1175,7 @@ function vUnit(m) {
   m.innerHTML = `<p style="margin:0 0 .75rem" class="small"><a href="#" id="back">← Themen</a></p>
   <div class="hero"><div class="eyebrow row" style="gap:.5rem">${chIcon(it.ch, 16)}<span><bdi>${esc(it.track)}</bdi> · <bdi>${esc(it.chTitle)}</bdi></span></div>
     <h1>${esc(it.t)}</h1>
-    <div class="chips">${status}${packs.length ? `<span class="chip">≈ ${readMin} Min. Lesezeit</span><span class="chip">${secs.length} Abschnitte</span>` : '<span class="chip">nur PDF-Fundstellen</span>'}${guide.length ? `<span class="chip">${guide.length} Leitlinie${guide.length > 1 ? 'n' : ''}</span>` : ''}</div>
+    <div class="chips">${status}${packs.length ? `<span class="chip">≈ ${readMin} Min. ${kurz ? 'Kurz-Ansicht' : 'Lesezeit'}</span><span class="chip">${secs.length} Abschnitte</span>` : '<span class="chip">nur PDF-Fundstellen</span>'}${guide.length ? `<span class="chip">${guide.length} Leitlinie${guide.length > 1 ? 'n' : ''}</span>` : ''}</div>
     ${actions}</div>
   <div class="tabs">${tabs.map(t => `<button data-tab="${t[0]}" class="${unitTab === t[0] ? 'on' : ''}">${t[1]}</button>`).join('')}</div>
   <div id="ubody">${body}</div>`;
@@ -1244,7 +1283,7 @@ function vCards(m, kind) {
   ${stripH}
   <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
   <div class="row rates">${rated ? `<span class="rated r${rated}">Bewertet mit <b>${RATE[rated]}</b></span>`
-    : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">(${q})</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
+    : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">${q === 1 ? 'gleich' : fsrs(rec || {}, q).ivl + ' T.'}</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
   ${stepRow(s.i > 0, !last || open < 0, last && open < 0 ? 'Fertig' : 'Weiter', rated && open >= 0 ? `Weiter bei ${open + 1}` : '')}
   <p class="small muted" style="text-align:center">Thema: <a href="#" id="lect">${itemName(card.uid)}</a></p>`;
   const flip = () => { s.show = true; render(); };
@@ -1311,7 +1350,7 @@ function vMcq(m) {
     const pct = nAns ? Math.round(z.right / nAns * 100) : 0;
     const bad = z.list.map((x, i) => [i, x]).filter(([i]) => isDone(i) && !z.ok[i]);
     m.innerHTML = `<h1>MCQs</h1><div class="card"><h2 style="margin-top:0">${z.right}/${nAns} richtig (${pct} %)</h2>
-      ${bad.length ? `<p>Falsch beantwortete Fragen kommen in den nächsten Runden zuerst. Zum Nachsehen anklicken:</p>${bad.map(([i, x]) => `<div class="hit wrongq" data-num="${i}"><span class="num wrong">${i + 1}</span><span>${esc(strip(x.q.q).slice(0, 120))}</span></div>`).join('')}` : nAns ? '<p>Alles richtig.</p>' : '<p>Keine Frage beantwortet.</p>'}
+      ${bad.length ? `<p>Falsch beantwortete Fragen kommen morgen zuerst wieder. Zum Nachsehen anklicken:</p>${bad.map(([i, x]) => `<div class="hit wrongq" data-num="${i}"><span class="num wrong">${i + 1}</span><span>${esc(strip(x.q.q).slice(0, 120))}</span></div>`).join('')}` : nAns ? '<p>Alles richtig.</p>' : '<p>Keine Frage beantwortet.</p>'}
       <p class="small muted">Klicke unten auf eine Nummer, um die Frage noch einmal zu sehen.</p>
       <button class="btn primary" id="mh">Weitere Fragen</button> <button class="btn" id="home">Zurück zu Heute</button></div>${stripH}`;
     bindStrip(m, at);
@@ -1344,8 +1383,8 @@ function vMcq(m) {
   const submit = a => {
     if (z.ans[z.i] != null) return;
     z.ans[z.i] = a;
-    const ok = multi ? a.length === q.answer.length && a.every(x => q.answer.includes(x)) : a === q.answer, r = S.mcq[it.id] || { n: 0, ok: 0 };
-    r.n++; if (ok) r.ok++; r.last = today(); r.lastOk = ok; S.mcq[it.id] = r;
+    const ok = multi ? a.length === q.answer.length && a.every(x => q.answer.includes(x)) : a === q.answer;
+    gradeMcq(it.id, ok);
     z.ok[z.i] = ok; if (ok) z.right++;
     save(); render();
   };
@@ -1363,21 +1402,21 @@ function vMcq(m) {
     else if (e.key === 'ArrowRight' && (!last || open < 0)) at(z.i + 1);
   };
 }
-function pickDaily(n) { return allMcqs(itemUnits(studiedIds())).map(x => ({ x, p: mcqPriority(x) + Math.random() * 0.5 })).sort((a, b) => b.p - a.p).slice(0, n).map(o => o.x); }
+function pickDaily(n) { return dueMcqs().slice(0, n); }
 function startQuiz(list, label, daily) {
   quiz = keepSession({ list: daily ? list : shuffle(list), i: 0, right: 0, ans: [], ok: [], sels: [], label, daily });
   // Reihenfolge behalten, wenn Optionen aufeinander verweisen („alle genannten“, „A und B“ …)
   quiz.order = quiz.list.map(it => optionOrder(it.q, shuffle));
 }
 function mcqHome(m) {
-  const studied = allMcqs(itemUnits(studiedIds())), all = allMcqs(Object.keys(CONTENT));
+  const studied = dueMcqs(), all = allMcqs(Object.keys(CONTENT));
   const wrong = all.filter(x => S.mcq[x.id] && !S.mcq[x.id].lastOk);
   const chs = CHAPTERS.filter(c => c.items.some(it => itemPacks(it).some(p => (p.mcqs || []).length)));
   const attempted = Object.values(S.mcq), acc = attempted.length ? Math.round(attempted.reduce((a, r) => a + r.ok, 0) / attempted.reduce((a, r) => a + r.n, 0) * 100) : null;
   m.innerHTML = `<h1>MCQs</h1><p class="sub">${all.length} Fragen vorhanden · ${attempted.length} bearbeitet${acc != null ? ` · Trefferquote ${acc} %` : ''}. Lösung und Erklärung zu jeder Option erscheinen erst nach deiner Wahl.</p>
   ${lastQuiz && lastQuiz.i < lastQuiz.list.length ? `<div class="card row" style="justify-content:space-between"><span><b>Runde fortsetzen</b><span class="small muted" style="display:block">${esc(lastQuiz.label)} · Frage ${lastQuiz.i + 1} von ${lastQuiz.list.length}</span></span><button class="btn primary" id="cont">Fortsetzen</button></div>` : ''}
   <div class="grid g2">
-    <div class="card"><b>Tagesrunde</b><p class="small muted">Schwache und falsch beantwortete Fragen aus gelernten Themen zuerst.</p><button class="btn primary" id="d" ${studied.length ? '' : 'disabled'}>Starten (${Math.min(studied.length, S.settings.mcqPerDay)})</button></div>
+    <div class="card"><b>Tagesrunde</b><p class="small muted">${studied.length ? 'Heute fällige Fragen aus gelernten Themen, falsch beantwortete zuerst.' : 'Heute ist keine Frage fällig.'}</p><button class="btn primary" id="d" ${studied.length ? '' : 'disabled'}>Starten (${Math.min(studied.length, S.settings.mcqPerDay)})</button></div>
     <div class="card"><b>Fehler wiederholen</b><p class="small muted">Fragen, deren letzte Antwort falsch war.</p><button class="btn" id="w" ${wrong.length ? '' : 'disabled'}>Starten (${wrong.length})</button></div>
     <div class="card"><b>Gemischter Test</b><p class="small muted">Zufällige Mischung aus allen Themen mit Fragen.</p><div class="row"><input type="number" id="en" value="50" min="5" style="width:80px"><button class="btn" id="e" ${all.length ? '' : 'disabled'}>Starten</button></div></div>
     <div class="card"><b>Nach Kapitel</b><div class="row" style="margin-top:6px">${chs.map(c => `<button class="btn small" data-c="${c.id}">${chIcon(c.id, 14)}${esc(c.title)}</button>`).join('') || '<span class="muted small">Noch keine Fragenpakete.</span>'}</div></div>
@@ -1528,7 +1567,7 @@ function vSettings(m) {
     <div class="grid g2">
       <label>Farbschema<br><select id="thSel">${THEMES.map(t => `<option value="${t[0]}" ${st.theme === t[0] ? 'selected' : ''}>${t[2]}</option>`).join('')}</select></label>
       <label>Schriftgröße: <b id="zLbl">${Math.round(st.zoom * 100)}%</b><br><input type="range" id="zRange" min="0.8" max="1.8" step="0.05" value="${st.zoom}" style="width:100%"></label>
-      <label>Lesen<br><select id="rmSel"><option value="bite" ${st.readMode !== 'all' ? 'selected' : ''}>Häppchen: ein Abschnitt nach dem anderen, mit Kurzfrage</option><option value="all" ${st.readMode === 'all' ? 'selected' : ''}>Alles auf einer Seite</option></select></label>
+      <label>Lesen<br><select id="rmSel"><option value="bite" ${st.readMode !== 'all' ? 'selected' : ''}>Häppchen: kurz, ein Abschnitt nach dem anderen, mit Kurzfrage</option><option value="all" ${st.readMode === 'all' ? 'selected' : ''}>Alles auf einer Seite</option></select></label>
       <label>Schrift beim Lesen<br><select id="rfSel"><option value="serif" ${st.readFont === 'serif' ? 'selected' : ''}>Buchschrift (Serifen), angenehm bei langen Texten</option><option value="sans" ${st.readFont === 'sans' ? 'selected' : ''}>Schlicht (serifenlos)</option></select></label>
       <label>Zeilenbreite: <b id="rwLbl">${st.readWidth}</b><br><input type="range" id="rwRange" min="34" max="60" step="2" value="${st.readWidth}" style="width:100%"></label>
     </div>
