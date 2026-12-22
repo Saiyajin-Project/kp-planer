@@ -454,21 +454,48 @@ function fsrs(c, q) {
   }
   return { s: +Math.max(0.01, s).toFixed(3), d: +d.toFixed(3), ivl: q === 1 ? 0 : Math.min(MAX_IVL, Math.max(1, Math.round(s))) };
 }
-function gradeCard(cid, q) {
-  const c = S.cards[cid] || { ease: 2.5, ivl: 0, reps: 0, lapses: 0 };
-  Object.assign(c, fsrs(c, q));
-  if (q === 1) { c.reps = 0; c.lapses++; } else c.reps++;
+// Streuung wie in Anki, damit gemeinsam gelernte Karten nicht am selben Tag wiederkommen; aus seed fest, damit der Knopf stimmt
+function fuzz(x, min, seed) {
+  let d = 0, h = 2166136261;
+  if (x >= 2.5) d = 1 + 0.15 * (Math.min(x, 7) - 2.5) + 0.1 * Math.max(0, Math.min(x, 20) - 7) + 0.05 * Math.max(0, x - 20);
+  for (const ch of seed) h = Math.imul(h ^ ch.charCodeAt(0), 16777619);
+  h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); h = (h ^ h >>> 16) >>> 0;
+  const cl = v => Math.min(MAX_IVL, Math.max(min, 1, Math.round(v))), lo = cl(x - d), hi = cl(x + d);
+  return lo + Math.floor((h / 4294967296) * (1 + hi - lo));
+}
+// Abstand in Tagen; steigt die Stabilität, dann mindestens einen Tag länger als zuletzt
+const ankiIvl = (x, prev, min, seed) => fuzz(x, Math.max(min, prev && Math.round(x) > prev ? prev + 1 : Math.min(prev, Math.round(x))), seed);
+// die vier Knöpfe wie in Anki: Lernschritte 1 und 10 Minuten, nach „Nochmal“ bei gelernten Karten 10 Minuten (step 2)
+function nextStates(c, cid) {
+  const learn = !c.last || c.step != null, re = c.step === 2, seed = cid + (c.last || '') + (c.reps || 0), prev = learn ? 0 : c.ivl || 0;
+  const iv = (q, min) => ({ ivl: ankiIvl(fsrs(c, q).s, prev, min, seed) });
+  const again = { min: learn && !re ? 1 : 10, step: learn && !re ? 0 : 2 };
+  const hard = !learn ? iv(2, 1) : { min: re ? 15 : c.step === 1 ? 10 : 5.5, step: c.step || 0 };
+  const g = iv(3, hard.ivl ? hard.ivl + 1 : 1), good = learn && !re && c.step !== 1 ? { min: 10, step: 1 } : g;
+  return { 1: again, 2: hard, 3: good, 4: iv(4, g.ivl + 1) };
+}
+const ivlText = n => n.min ? `&lt; ${Math.ceil(n.min)} Min.` : n.ivl < 30 ? n.ivl + ' T.' : (n.ivl < 365 ? (n.ivl / 30.4).toFixed(1) + ' Mon.' : (n.ivl / 365).toFixed(1) + ' J.').replace('.', ',');
+// steps: mit Lernschritten (Kartenrunde); Simulation und Fall zeigen die Karte nicht noch einmal, dort gilt gleich der Tagesabstand
+function gradeCard(cid, q, steps) {
+  const c = S.cards[cid] || { ease: 2.5, ivl: 0, reps: 0, lapses: 0 }, f = fsrs(c, q);
+  let n = nextStates(c, cid)[q];
+  if (n.min && q > 1 && !steps) n = { ivl: f.ivl };
+  if (q === 1 && c.last && c.step == null) c.lapses++;
+  c.s = f.s; c.d = f.d; c.ivl = n.ivl || 0; c.reps++;
+  if (n.min) c.step = n.step; else delete c.step;
   c.due = addDays(today(), c.ivl); c.last = today();
   if (!S.cards[cid]) c.firstSeen = today();
   S.cards[cid] = c;
+  return n;
 }
 // MCQs: richtig = „Gut“, falsch = morgen wieder. Ältere Antworten ohne Termin: je richtiger Antwort 3 Tage Abstand
 const mcqIvl = r => r.lastOk ? Math.min(30, 3 * r.ok) : 0;
 const mcqDue = r => r.due || addDays(r.last, mcqIvl(r));
 function gradeMcq(id, ok) {
-  const r = S.mcq[id] || { n: 0, ok: 0 };
+  const r = S.mcq[id] || { n: 0, ok: 0 }, prev = r.last ? diffDays(r.last, mcqDue(r)) : 0;
   const f = fsrs(r.last && !r.s ? { s: Math.max(FW[0], mcqIvl(r)), d: 5, last: r.last } : r, ok ? 3 : 1);
-  r.n++; if (ok) r.ok++; r.s = f.s; r.d = f.d; r.last = today(); r.lastOk = ok; r.due = addDays(today(), Math.max(1, f.ivl));
+  r.n++; if (ok) r.ok++; r.s = f.s; r.d = f.d; r.lastOk = ok;
+  r.due = addDays(today(), ok ? ankiIvl(f.s, prev, 1, id + r.n) : 1); r.last = today();
   S.mcq[id] = r;
 }
 function studiedIds() { return Object.keys(S.units).filter(id => S.units[id].st === 'done' && ITEM[id]); }
@@ -1254,7 +1281,7 @@ function vCards(m, kind) {
     let list, label, item = null;
     if (arg && arg.item) { item = arg.item; list = uniqCanon(ITEM[item].units).flatMap(u => isP ? ids(u) : ids(u).concat(ankiIds(u))); label = ITEM[item].t; }
     else { const fc = dueOf(isP ? 'pruefung' : 'karten'); list = shuffle(fc.due).concat(fc.fresh); label = 'Heute fällig'; }
-    cardSess[kind] = keepSession({ list, i: 0, show: false, label, item, graded: [], base: list.length, stats: { 1: 0, 2: 0, 3: 0, 4: 0 } });
+    cardSess[kind] = keepSession({ list, i: 0, show: false, label, item, graded: [], wait: {}, base: list.length, stats: { 1: 0, 2: 0, 3: 0, 4: 0 } });
     arg = null;
   }
   const s = cardSess[kind];
@@ -1277,13 +1304,13 @@ function vCards(m, kind) {
   }
   const cid = s.list[s.i], card = cardData(cid);
   if (!card) { s.list.splice(s.i, 1); return vCards(m, kind); }
-  const rec = S.cards[cid], rated = s.graded[s.i], shown = s.show || !!rated;
+  const rec = S.cards[cid], nexts = nextStates(rec || {}, cid), rated = s.graded[s.i], shown = s.show || !!rated;
   const open = s.list.findIndex((_, i) => !s.graded[i]), last = s.i === s.list.length - 1;
   m.innerHTML = `<h1>${title}</h1><p class="sub">${esc(s.label)} · ${s.i + 1} von ${s.list.length} ${rec ? '' : '<span class="tag new">neu</span>'}${s.i >= s.base ? '<span class="tag late">Wiederholung</span>' : ''}</p>
   ${stripH}
   <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
   <div class="row rates">${rated ? `<span class="rated r${rated}">Bewertet mit <b>${RATE[rated]}</b></span>`
-    : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">${q === 1 ? 'gleich' : fsrs(rec || {}, q).ivl + ' T.'}</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
+    : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">${ivlText(nexts[q])}</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
   ${stepRow(s.i > 0, !last || open < 0, last && open < 0 ? 'Fertig' : 'Weiter', rated && open >= 0 ? `Weiter bei ${open + 1}` : '')}
   <p class="small muted" style="text-align:center">Thema: <a href="#" id="lect">${itemName(card.uid)}</a></p>`;
   const flip = () => { s.show = true; render(); };
@@ -1294,9 +1321,10 @@ function vCards(m, kind) {
   $('#lect').onclick = e => { e.preventDefault(); go('unit', UNIT_ITEM[card.uid]); };
   function grade(q) {
     if (s.graded[s.i]) return;
-    gradeCard(cid, q);
-    s.graded[s.i] = q; s.stats[q]++; if (q === 1) s.list.push(cid);
-    s.i = nextOpen(s.list, s.i, i => s.graded[i]); s.show = false; save(); render();
+    const n = gradeCard(cid, q, true);
+    s.graded[s.i] = q; s.stats[q]++;
+    if (n.min) { s.wait[s.list.length] = Date.now() + n.min * 60000; s.list.push(cid); }
+    s.i = nextCard(s); s.show = false; save(); render();
   }
   document.onkeydown = e => {
     if (view !== kind || e.altKey || e.ctrlKey || e.metaKey || /INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
@@ -1311,6 +1339,13 @@ function vCards(m, kind) {
 let sidN = 0;
 const sessions = {};
 function keepSession(s) { s.sid = ++sidN; sessions[s.sid] = s; return s; }
+// wie Anki: abgelaufene Lernschritte zuerst, dann die übrigen Karten, zuletzt wartende Lernkarten vorziehen
+function nextCard(s) {
+  const w = i => s.wait[i] || 0, open = s.list.map((_, i) => i).filter(i => !s.graded[i]);
+  const learn = open.filter(w).sort((a, b) => w(a) - w(b)), rest = open.filter(i => !w(i));
+  if (learn.length && (w(learn[0]) <= Date.now() || !rest.length)) return learn[0];
+  return rest.length ? (rest.find(i => i > s.i) ?? rest[0]) : s.list.length;
+}
 function nextOpen(list, from, isDone) {
   for (let i = from + 1; i < list.length; i++) if (!isDone(i)) return i;
   for (let i = 0; i < list.length; i++) if (!isDone(i)) return i;
