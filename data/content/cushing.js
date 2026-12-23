@@ -1,14 +1,116 @@
 STUDY_CONTENT.add({
   units: ['cushing'],
   title: 'Cushing-Syndrom',
-  verified: '2026-12-15',
-  tiefe: 'kompakt',
+  verified: '2026-12-23',
+  tiefe: 'voll',
 
   guidelines: [
     'Consensus on Diagnosis and Management of Cushing’s Disease – Guideline Update (Pituitary Society, internationaler Konsens 2021)',
-    'ESE/ENSAT-Leitlinie Management von Nebenniereninzidentalomen (European Society of Endocrinology 2023)'
+    'ESE/ENSAT-Leitlinie Management von Nebenniereninzidentalomen (European Society of Endocrinology 2023)',
+    'Konsens Biomarker beim ACTH-abhängigen Cushing-Syndrom (Pituitary Society, internationaler Konsens 2026)',
+    'Positionspapier Thromboseprophylaxe beim endogenen Cushing-Syndrom (European Journal of Endocrinology 2025)',
+    'Leitlinie Glucocorticoid-induzierte Nebenniereninsuffizienz (ESE/Endocrine Society 2024)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 174', 'Lernkarten S. 81–84', '444 S. 447–449', 'Innere Medizin in Frage und Antwort S. 94', 'Lehrbuch KP Medizin S. 211–212'],
+  sources: ['Amboss-Zusammenfassung S. 174', 'Lernkarten S. 81–84', '444 S. 447–449', 'Innere Medizin in Frage und Antwort S. 94', 'Lehrbuch KP Medizin S. 50, 211–212'],
+
+  lecture: [
+    { h: '1. Einführung', html: `<p>Frau B., 44, hat in einem Jahr 11 kg zugenommen, aber dünne Arme und Beine. Beim Heben einer Einkaufstasche bricht ein Wirbel. Was verbindet das?</p>
+<ul><li><b>Cushing-Syndrom</b> heißt: Der Körper steht dauerhaft unter zu viel Cortisol, egal woher es kommt.</li><li>Fast immer stammt es aus Cortisontabletten. Ein hormonbildender Tumor ist selten, wird aber oft erst nach Jahren erkannt.</li><li>Unbehandelt drohen Thrombose, Infektion, Herzinfarkt und Knochenbrüche.</li></ul>
+<p class="kt"><b>Merke:</b> Cushing-<b>Syndrom</b> = jedes Zuviel an Cortisol. <b>Morbus</b> Cushing = nur die Form durch ein ACTH-bildendes Hypophysenadenom.</p>` },
+    { h: '2. Grundlagen', html: `<p>Die Befehlskette: Hypothalamus (<b>CRH</b>) → Hypophyse (<b>ACTH</b>) → Nebennierenrinde (<b>Cortisol</b>). Genug Cortisol bremst die beiden oberen Stufen.</p>
+<ul><li><b>Tagesrhythmus:</b> morgens hoch, um Mitternacht fast null. Ein Einzelwert am Tag sagt deshalb wenig.</li><li><b>Cortisol macht Energie frei:</b> Es baut Eiweiß in Muskel, Haut und Knochen ab und hebt den Blutzucker.</li><li><b>In hoher Menge wirkt es wie Aldosteron:</b> Natrium und Wasser bleiben, Kalium geht verloren.</li><li><b>Dexamethason</b> ist künstliches Cortison. Es bremst die Hypophyse, stört aber die Cortisolmessung nicht. Darauf beruht der Hemmtest.</li></ul>
+<p class="kt"><b>Merke:</b> Drei Dinge gehen beim Cushing-Syndrom verloren: der nächtliche Abfall, die Bremsbarkeit durch Dexamethason und die normale Tagesmenge. Genau diese drei testet man.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Form</th><th>Woher kommt das Cortisol?</th><th>ACTH</th></tr>
+<tr><td><b>Exogen</b> (am häufigsten)</td><td>Cortison als Tablette, Spritze, Spray, Salbe</td><td>↓</td></tr>
+<tr><td><b>Zentral</b> = Morbus Cushing (häufigste endogene Form)</td><td>Hypophysenadenom, meist kleiner als 1 cm</td><td>normal oder ↑</td></tr>
+<tr><td><b>Ektop</b></td><td>ACTH aus einem anderen Tumor: kleinzelliges Bronchialkarzinom, neuroendokriner Tumor</td><td>↑, oft sehr hoch</td></tr>
+<tr><td><b>Adrenal</b></td><td>Adenom, Karzinom oder Hyperplasie der Nebenniere</td><td>↓</td></tr></table>
+<ul><li><b>Warum ACTH ↓ beim Nebennierentumor?</b> Das viele Cortisol bremst die gesunde Hypophyse.</li><li><b>Warum schrumpft die gesunde Nebenniere?</b> Ihr fehlt ACTH. Nach der Operation bildet sie deshalb zunächst kein Cortisol.</li><li><b>Pseudo-Cushing:</b> Alkohol, Depression oder starkes Übergewicht treiben die Achse etwas an, ohne Tumor.</li></ul>
+<p class="kt"><b>Merke:</b> ACTH teilt die endogenen Formen: niedrig = Nebenniere; normal oder hoch = Hypophyse oder ektoper Tumor.</p>
+<p class="kt"><b>Merke:</b> Ein „normales“ ACTH ist bei hohem Cortisol nicht normal. Es müsste gebremst sein, also ist die Ursache ACTH-abhängig.</p>` },
+    { h: '4. Klinik', html: `<p>Fast alles folgt aus „Abbau, Zucker, Salz“:</p>
+<table><tr><th>Bereich</th><th>Zeichen</th><th>Warum</th></tr>
+<tr><td>Fett</td><td>Vollmondgesicht, Stiernacken, dicker Rumpf</td><td>Fett wird umverteilt</td></tr>
+<tr><td>Muskel</td><td>Schwäche an Oberschenkel und Schulter: Treppe, Aufstehen</td><td>Eiweißabbau, vor allem rumpfnah (proximal)</td></tr>
+<tr><td>Haut</td><td>breite rot-violette Striae, blaue Flecken, schlechte Heilung</td><td>Kollagen fehlt, Gefäße scheinen durch</td></tr>
+<tr><td>Knochen</td><td>Osteoporose, Wirbelbruch</td><td>weniger Knochenaufbau, weniger Calciumaufnahme</td></tr>
+<tr><td>Kreislauf</td><td>Hypertonie, Ödeme, Kalium ↓</td><td>Aldosteronwirkung</td></tr>
+<tr><td>Stoffwechsel</td><td>Diabetes, hohe Blutfette</td><td>Leber bildet Glukose, Insulin wirkt schlechter</td></tr>
+<tr><td>Abwehr, Blut</td><td>Infekte, Thrombosen</td><td>Lymphozyten ↓, Gerinnungsfaktoren ↑</td></tr>
+<tr><td>Psyche</td><td>Depression, Reizbarkeit, Schlafstörung</td><td>Cortisol wirkt im Gehirn</td></tr>
+<tr><td>Frauen</td><td>Zyklusstörung, Hirsutismus</td><td>ACTH regt auch Androgene an</td></tr></table>
+<p class="kt"><b>Merke:</b> Übergewicht allein ist kein Cushing. Beweisend wirken: breite violette Striae, blaue Flecken ohne Anlass, proximale Muskelschwäche, Knochenbruch in jungen Jahren.</p>
+<p class="kt"><b>Merke:</b> Ektopes ACTH sieht anders aus: Verlauf über Wochen, Gewichts<b>verlust</b>, sehr niedriges Kalium, dunkle Haut.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum</th></tr>
+<tr><td>„Nehmen Sie Cortison – Tabletten, Spray, Salbe, Spritzen ins Gelenk, Mittel aus dem Internet?“</td><td>häufigste Ursache, zuerst klären</td></tr>
+<tr><td>„Haben Sie Fotos von vor zwei bis drei Jahren?“</td><td>Veränderung wird sichtbar</td></tr>
+<tr><td>„Kommen Sie aus der Hocke hoch, ohne sich abzustützen?“</td><td>proximale Schwäche</td></tr>
+<tr><td>„Bekommen Sie leicht blaue Flecken? Hatten Sie Knochenbrüche?“</td><td>Gewebeabbau</td></tr>
+<tr><td>„Haben Sie hohen Blutdruck, Zucker, eine Thrombose?“</td><td>Folgen</td></tr>
+<tr><td>„Ist Ihre Regel ausgeblieben? Nehmen Sie die Pille?“</td><td>Androgene; Pille verfälscht den Test</td></tr>
+<tr><td>„Wie viel Alkohol trinken Sie? Wie ist Ihre Stimmung? Arbeiten Sie nachts?“</td><td>Pseudo-Cushing, gestörter Tagesrhythmus</td></tr>
+<tr><td>„Husten Sie, rauchen Sie, haben Sie abgenommen?“</td><td>Bronchialkarzinom</td></tr></table>
+<p class="kt"><b>Merke:</b> Vor jedem Hormontest drei Dinge klären: Cortison in jeder Form, Pille, Alkohol.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Gesamtbild im Stehen:</b> dicker Rumpf bei dünnen Armen und Beinen, rotes rundes Gesicht, Fett im Nacken und über den Schlüsselbeinen.</li><li><b>Blutdruck</b> an beiden Armen, Gewicht, Größe. Größenverlust = Wirbelbruch.</li><li><b>Haut:</b> Striae an Bauch, Achsel, Oberschenkel messen; über 1 cm breit und violett ist typisch. Hautfalte am Handrücken: papierdünn.</li><li><b>Kraft:</b> fünfmal ohne Hilfe der Arme vom Stuhl aufstehen lassen.</li><li><b>Wirbelsäule</b> vorsichtig klopfen: Schmerz = Bruchverdacht.</li><li><b>Beine:</b> einseitige Schwellung = Thrombose?</li><li><b>Gesichtsfeld:</b> Finger von außen heranführen. Ausfall außen beidseits = großer Hypophysentumor.</li></ol>
+<p class="kt"><b>Merke:</b> Schmale, blasse Streifen nach Gewichtszunahme sind harmlos. Breite, violette Striae bei dünner Haut sprechen für Cortisolüberschuss.</p>` },
+    { h: '7. Diagnostik', html: `<p>Drei Fragen, immer in dieser Reihenfolge.</p>
+<p><b>Frage 1: Ist wirklich zu viel Cortisol da?</b> Mindestens zwei verschiedene Tests müssen auffällig sein:</p>
+<table><tr><th>Test</th><th>So geht es</th><th>Nicht geeignet bei</th></tr>
+<tr><td><b>1-mg-Dexamethason-Hemmtest</b></td><td>1 mg um 23 Uhr, Cortisol um 8 Uhr. Normal: höchstens 1,8 µg/dl (50 nmol/l)</td><td>Pille, Carbamazepin, Phenytoin, Rifampicin</td></tr>
+<tr><td><b>Speichelcortisol spät abends</b></td><td>an mindestens 2 Abenden auf Watte kauen, vorher nicht essen, rauchen, Zähne putzen</td><td>Nachtarbeit</td></tr>
+<tr><td><b>Freies Cortisol im 24-h-Urin</b></td><td>2–3 Sammlungen; erster Morgenurin wird verworfen</td><td>Niereninsuffizienz, sehr großer Urinmenge</td></tr></table>
+<p><b>Frage 2: Hängt es an ACTH?</b> Blut morgens, EDTA, gekühlt.</p>
+<ul><li>ACTH ↓ → CT der Nebennieren.</li><li>ACTH normal oder ↑ → MRT der Hypophyse.</li></ul>
+<p><b>Frage 3: Hypophyse oder ektoper Tumor?</b></p>
+<table><tr><th>MRT der Hypophyse</th><th>Nächster Schritt</th></tr>
+<tr><td>Adenom ab 10 mm, Funktionstests passen</td><td>Diagnose steht, Operation planen</td></tr>
+<tr><td>unter 6 mm oder nichts sichtbar</td><td><b>Sinus-petrosus-Katheter</b></td></tr>
+<tr><td>6–9 mm</td><td>uneinheitlich, meist Katheter</td></tr></table>
+<ul><li><b>Katheter:</b> misst ACTH direkt neben der Hypophyse und am Arm. Zentral mindestens 2-fach, nach Stimulation 3-fach höher = Morbus Cushing.</li><li><b>Stimulationstests:</b> CRH oder Desmopressin lässt ACTH beim Adenom steigen, beim ektopen Tumor meist nicht. CRH ist vielerorts nicht lieferbar.</li><li><b>Ektop:</b> CT von Hals bis Becken, dann Somatostatinrezeptor-PET.</li></ul>
+<p><b>Warum nicht gleich ein MRT?</b> Kleine zufällige Adenome sind häufig, und etwa jedes dritte echte Adenom bleibt unsichtbar. Das Bild allein führt in beide Richtungen irre.</p>
+<p class="kt"><b>Merke:</b> Erst Cortison ausschließen, dann Cortisol beweisen (2 Tests), dann ACTH, erst dann Bildgebung.</p>
+<p class="kt"><b>Merke:</b> 1 mg Dexamethason um 23 Uhr: Cortisol um 8 Uhr über 1,8 µg/dl (50 nmol/l) = auffällig. Bei Pille falsch positiv.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>Exogenes Cushing-Syndrom</td><td>Cortison in der Anamnese, ACTH und eigenes Cortisol ↓</td></tr>
+<tr><td>Morbus Cushing</td><td>langsam über Jahre, meist Frauen, ACTH normal oder leicht ↑, Stimulation positiv</td></tr>
+<tr><td>Ektopes ACTH</td><td>schnell, Kalium stark ↓, dunkle Haut, Gewichtsverlust, Stimulation meist negativ</td></tr>
+<tr><td>Nebennierentumor</td><td>ACTH ↓, Raumforderung im CT; rasche Vermännlichung = Karzinomverdacht</td></tr>
+<tr><td>Metabolisches Syndrom</td><td>kräftige Muskeln, normale Haut, Dexamethason bremst</td></tr>
+<tr><td>Pseudo-Cushing</td><td>Alkohol oder Depression, keine Muskelschwäche, Mitternachtswert niedrig, Besserung nach Behandlung</td></tr>
+<tr><td>PCO-Syndrom</td><td>Zyklusstörung und Hirsutismus seit der Jugend, keine dünne Haut</td></tr>
+<tr><td>Conn-Syndrom</td><td>Hypertonie und Kalium ↓ ohne Cushing-Aussehen, Aldosteron ↑</td></tr></table>
+<p class="kt"><b>Merke:</b> Übergewicht macht kräftige Beine und normale Haut, Cushing macht dünne Beine und dünne Haut.</p>` },
+    { h: '9. Therapie', html: `<p>Ziel ist, die Quelle zu entfernen. Medikamente überbrücken oder ersetzen das nur.</p>
+<table><tr><th>Ursache</th><th>1. Wahl</th><th>Wenn das nicht reicht</th></tr>
+<tr><td>Exogen</td><td>Cortison langsam ausschleichen, wenn die Grundkrankheit es erlaubt</td><td>steroidsparendes Medikament</td></tr>
+<tr><td>Morbus Cushing</td><td>Adenom durch die Nase entfernen (transsphenoidal)</td><td>zweite Operation, Medikamente, Bestrahlung, beide Nebennieren entfernen</td></tr>
+<tr><td>Nebennierenadenom</td><td>minimalinvasive Adrenalektomie</td><td>Synthesehemmer</td></tr>
+<tr><td>Nebennierenkarzinom</td><td>offene Operation im Zentrum</td><td>Mitotan, Chemotherapie</td></tr>
+<tr><td>Ektoper Tumor</td><td>Tumor entfernen</td><td>Synthesehemmer, beide Nebennieren entfernen</td></tr></table>
+<p><b>Medikamente</b> gibt die Endokrinologie, wenn eine Operation nicht möglich ist, nicht genügt oder warten muss:</p>
+<table><tr><th>Mittel</th><th>Dosis pro Tag</th><th>Darauf achten</th></tr>
+<tr><td>Metyrapon</td><td>0,5–6 g, alle 6–8 h</td><td>Hypertonie, Kalium ↓, Behaarung</td></tr>
+<tr><td>Osilodrostat</td><td>2 × 2–7 mg</td><td>QT-Zeit, Kalium ↓</td></tr>
+<tr><td>Ketoconazol</td><td>400–1200 mg in 2 Dosen</td><td>Leberwerte, QT-Zeit, viele Wechselwirkungen; nicht mit PPI, nicht bei Leberkrankheit oder Schwangerschaft</td></tr>
+<tr><td>Pasireotid (nur Hypophyse)</td><td>2 × 0,3–0,9 mg s. c.</td><td>Blutzucker steigt stark</td></tr></table>
+<ul><li><b>Gemeinsame Gefahr:</b> Zu starke Hemmung führt zum Cortisolmangel. Übelkeit, Schwäche oder niedriger Blutdruck: Mittel pausieren, Cortisol messen, Hydrocortison geben.</li><li><b>Folgen mitbehandeln:</b> Blutdruck, Kalium, Blutzucker, Knochen (Vitamin D, gegebenenfalls Bisphosphonat).</li><li><b>Thromboseprophylaxe</b> mit niedermolekularem Heparin ab Diagnose erwägen, bis etwa 3 Monate nach Heilung (Konsens 2025).</li></ul>
+<p><b>Ausschleichen von Prednisolon</b> (ESE 2024): über 20 mg wöchentlich um 5 mg, bei 10–20 mg um 2,5 mg alle 1–4 Wochen, bei 5–10 mg um 1 mg alle 1–4 Wochen.</p>
+<p class="kt"><b>Merke:</b> Morbus Cushing: transsphenoidale Operation. Nebennierenadenom: minimalinvasive Adrenalektomie. Exogen: ausschleichen, nie plötzlich absetzen.</p>
+<p class="kt"><b>Merke:</b> Nach erfolgreicher Operation fehlt Cortisol: Hydrocortison geben, bis die eigene Achse nach Monaten wieder arbeitet.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Der Verdacht entsteht oft auf einer anderen Station: Unfallchirurgie (Wirbelbruch), Kardiologie (schwere Hypertonie), Psychiatrie.</p>
+<ol><li><b>Medikamentenplan prüfen</b> und beim Hausarzt nachfragen, auch nach Spritzen und Salben.</li><li><b>Test anordnen:</b> „Dexamethason 1 mg um 23 Uhr, Cortisol um 8 Uhr nüchtern.“ Die Pflege dokumentiert die Uhrzeit. Vergessene Tablette = falsch positiver Test.</li><li><b>Zeitpunkt:</b> nicht mitten in akuter Krankheit testen, weil Stress Cortisol erhöht.</li><li><b>Konsil Endokrinologie</b>, sobald ein Test auffällig ist. Katheter und Operation gehören ins Zentrum.</li><li><b>Oberarzt sofort:</b> Kalium unter 3,0 mmol/l, Fieber, Luftnot, einseitig dickes Bein, Psychose.</li><li><b>Vor der Operation:</b> Blutdruck, Kalium und Blutzucker einstellen, Hydrocortison mit der Anästhesie absprechen.</li><li><b>Danach:</b> Cortisol morgens messen. Unter 2 µg/dl (55 nmol/l) spricht für Heilung und verlangt Hydrocortison.</li><li><b>Entlassung:</b> Notfallausweis, Schulung, Termin; im Arztbrief Dosis und „nicht absetzen“.</li></ol>
+<p>So erklären Sie es: „Ihr Körper bildet zu viel von einem Stresshormon. Das erklärt Gewicht, Blutdruck und den Knochenbruch. Wir suchen jetzt Schritt für Schritt, woher es kommt.“</p>
+<p class="kt"><b>Merke:</b> Ein sehr niedriges Cortisol nach der Operation ist ein gutes Zeichen – und zugleich lebensgefährlich ohne Hydrocortison.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Lungenembolie, Thrombose:</b> Risiko stark erhöht, auch noch Monate nach der Operation. Luftnot immer abklären.</li><li><b>Infektion:</b> Cortisol versteckt Fieber und Bauchabwehr. Schon bei geringen Zeichen Blutkulturen und Bildgebung.</li><li><b>Schwere Hypokaliämie</b>, vor allem bei ektopem ACTH: Monitor, Kalium ersetzen, Spironolacton.</li><li><b>Addison-Krise</b> nach Operation, unter Synthesehemmern oder nach plötzlichem Cortisonstopp: sofort Hydrocortison 100 mg i. v. und NaCl 0,9 %.</li><li><b>Nelson-Syndrom:</b> Nach Entfernung beider Nebennieren fehlt die Bremse, das Hypophysenadenom wächst. Zeichen: dunkle Haut, Kopfschmerz, Gesichtsfeldausfall.</li></ul>
+<p>Zweiter Tag nach der Operation, die Patientin ist schwach, RR 80/50. Was zuerst? Hydrocortison – und parallel nach Blutung und Embolie suchen.</p>
+<p class="kt"><b>Merke:</b> Cushing-Patienten sterben an Embolie, Infektion und Herz-Kreislauf-Krankheiten. Daran bei jeder Verschlechterung denken.</p>
+<p class="kt"><b>Merke:</b> Wenig Fieber und weicher Bauch schließen unter viel Cortisol weder Sepsis noch Perforation aus.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → exogen zuerst → Klinik → 2 Tests → ACTH → Bildgebung → Operation → Hydrocortison danach.</p>
+<ul><li>„Syndrom oder Morbus?“ – Der Morbus ist nur die Form aus der Hypophyse.</li><li>„Warum Dexamethason und nicht Hydrocortison?“ – Hydrocortison würde als Cortisol mitgemessen.</li><li>„Zufällig entdeckter Nebennierentumor?“ – 1-mg-Dexamethason-Test bei jedem; Metanephrine, wenn das CT kein typisches Adenom zeigt.</li></ul>
+<p>Beliebte Falle: Das MRT zeigt 4 mm Adenom. „Also Operation?“ Nein. Erst Cortisol und ACTH beweisen, dann den Katheter.</p>
+<p class="kt"><b>Merke:</b> Beginnen Sie jede Antwort mit: „Zuerst schließe ich eine Cortisoneinnahme aus.“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACTH</dt><dd>Adrenocorticotropes Hormon</dd><dt>CBG</dt><dd>Cortisol-bindendes Globulin</dd><dt>CRH</dt><dd>Corticotropin-Releasing-Hormon</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EDTA</dt><dd>Gerinnungshemmer im Blutröhrchen</dd><dt>ESE</dt><dd>European Society of Endocrinology</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NaCl</dt><dd>Natriumchlorid (Kochsalz)</dd><dt>NNR</dt><dd>Nebennierenrinde</dd><dt>PCO</dt><dd>Polyzystische Ovarien</dd><dt>PET</dt><dd>Positronen-Emissions-Tomographie</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>QT-Zeit</dt><dd>EKG-Abschnitt für Erregung und Rückbildung der Kammern</dd><dt>RR</dt><dd>Blutdruck nach Riva-Rocci</dd></dl>` }
+  ],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
@@ -33,8 +135,8 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Diagnostik Schritt 2–3: Ursache', points: [
       'Plasma-ACTH: niedrig → adrenal (CT/MRT Nebennieren); normal/hoch → ACTH-abhängig',
-      'ACTH-abhängig: MRT Hypophyse; CRH-Test (zentral: ACTH- und Cortisolanstieg, ektop: kein Anstieg); hochdosierter Dexamethason-Test (8 mg) wird heute kaum noch eingesetzt',
-      'Goldstandard bei unklarem Befund: Sinus-petrosus-inferior-Katheter mit CRH-Stimulation (zentraler/peripherer ACTH-Gradient)',
+      'ACTH-abhängig: MRT Hypophyse; CRH- oder Desmopressin-Test (zentral: ACTH- und Cortisolanstieg, ektop: meist kein Anstieg); hochdosierter Dexamethason-Test (8 mg) allein zu ungenau, nur noch ergänzend',
+      'Goldstandard bei unklarem Befund: Sinus-petrosus-inferior-Katheter mit CRH- oder Desmopressin-Stimulation (zentraler/peripherer ACTH-Gradient); nötig bei Adenom unter 6 mm oder unauffälligem MRT, nicht ab 10 mm',
       'Ektope Quelle suchen: CT Thorax/Abdomen, Somatostatinrezeptor-PET'
     ] },
     { h: 'Therapie', points: [
@@ -46,7 +148,7 @@ STUDY_CONTENT.add({
       'Postoperativ: Hydrocortison-Substitution, bis sich die supprimierte Achse erholt hat (oft Monate)'
     ] },
     { h: 'Komplikationen & Prüfungsfalle', points: [
-      'Unbehandelt erhöhte Mortalität (kardiovaskulär, Thromboembolien, Infektionen) → Thromboseprophylaxe perioperativ',
+      'Unbehandelt erhöhte Mortalität (kardiovaskulär, Thromboembolien, Infektionen) → Thromboseprophylaxe mit niedermolekularem Heparin ab Diagnose erwägen, perioperativ und bis etwa 3 Monate nach Heilung',
       'Nelson-Syndrom: nach bilateraler Adrenalektomie wachsendes Hypophysenadenom mit ACTH ↑ und Hyperpigmentierung',
       'Inzidentalom der Nebenniere: immer 1-mg-Dexamethason-Test (milde autonome Cortisolsekretion)',
       'Bildgebung erst nach biochemischer Sicherung – Hypophysen-Inzidentalome sind häufig'
@@ -55,7 +157,10 @@ STUDY_CONTENT.add({
 
   updates: [
     { text: 'Screening mit 1 mg Dexamethason (nicht 2 mg wie in den Lernkarten); Grenzwert Cortisol 1,8 µg/dl (50 nmol/l).', ref: 'Pituitary Society 2021; ESE 2023' },
-    { text: 'Hochdosierter Dexamethason-Langtest gilt als weitgehend verlassen; zur Unterscheidung zentral vs. ektop dienen CRH-Test, MRT und Sinus-petrosus-Katheter.', ref: 'Pituitary Society 2021' },
+    { text: 'Hochdosierter Dexamethason-Langtest: allein zu ungenau, wird aber in manchen Zentren noch ergänzend genutzt; zur Unterscheidung zentral vs. ektop dienen vor allem MRT, Stimulationstest und Sinus-petrosus-Katheter.', ref: 'Pituitary Society 2021 und 2026' },
+    { text: 'CRH ist in den meisten Ländern kaum noch verfügbar; statt des CRH-Tests aus den Quellen nutzt man oft Desmopressin.', ref: 'Pituitary Society 2026' },
+    { text: 'Quellen (Amboss, 444, Lernkarten): „peripher betonte Muskelatrophie“ – typisch ist die Schwäche der rumpfnahen (proximalen) Muskeln an Hüfte und Schulter.', ref: 'Lehrbuchwissen' },
+    { text: 'Thromboseprophylaxe nicht nur um die Operation: ab Diagnose erwägen und etwa 3 Monate nach Normalisierung des Cortisols fortsetzen.', ref: 'Positionspapier European Journal of Endocrinology 2025' },
     { text: 'Medikamentös neben Ketoconazol und Metyrapon heute auch Osilodrostat und Pasireotid; Ketoconazol nicht „mit Zytostatika“, Mitotan ist dem NNR-Karzinom vorbehalten.', ref: 'Pituitary Society 2021' }
   ],
 
@@ -98,7 +203,22 @@ STUDY_CONTENT.add({
     'milde autonome Cortisolsekretion': 'Ein Nebennierenadenom bildet etwas zu viel Cortisol, ohne typische Cushing-Zeichen – erhöht aber Risiko für Diabetes, Bluthochdruck und Knochenschwund.',
     'Hypophysenmikroadenom': 'Gutartiger Hypophysentumor unter 1 cm.',
     'Mitotan': 'Medikament gegen Nebennierenkarzinom, das Nebennierenrindenzellen zerstört.',
-    'OP': 'Operation.'
+    'OP': 'Operation.',
+    'EDTA': 'Zusatz im Blutröhrchen, der die Gerinnung verhindert. ACTH wird aus gekühltem EDTA-Blut gemessen, weil es schnell zerfällt.',
+    'ESE': 'European Society of Endocrinology: europäische Fachgesellschaft für Hormonkrankheiten.',
+    'NaCl': 'Natriumchlorid; NaCl 0,9 % ist isotone Kochsalzlösung zum Volumenersatz.',
+    'PCO-Syndrom': 'Syndrom der polyzystischen Ovarien: Zyklusstörung, zu viele Androgene und viele kleine Eibläschen im Ultraschall.',
+    'PPI': 'Protonenpumpenhemmer (z. B. Pantoprazol). Ketoconazol braucht Magensäure, um aufgenommen zu werden, und wirkt mit PPI schlecht.',
+    'QT-Zeit': 'Zeit im EKG vom Beginn der Kammererregung bis zum Ende der Rückbildung. Ist sie zu lang, drohen gefährliche Rhythmusstörungen.',
+    'RR': 'Blutdruck, nach dem Messverfahren von Riva-Rocci. Übliche Abkürzung in deutschen Krankenakten.',
+    'Metyrapon': 'Hemmt den letzten Schritt der Cortisolbildung. Vorstufen stauen sich und können Blutdruck und Behaarung verstärken.',
+    'Osilodrostat': 'Neuerer Hemmstoff desselben Enzyms wie Metyrapon, wird zweimal täglich genommen.',
+    'Ketoconazol': 'Eigentlich ein Pilzmittel; hemmt in hoher Dosis mehrere Schritte der Cortisolbildung. Kann die Leber schädigen.',
+    'Desmopressin': 'Künstliches ADH. ACTH-bildende Hypophysenadenome reagieren darauf mit ACTH-Anstieg, deshalb als Ersatz für den CRH-Test nutzbar.',
+    'Metanephrine': 'Abbauprodukte von Adrenalin und Noradrenalin. Erhöht beim Phäochromozytom, das vor jeder Nebennierenoperation ausgeschlossen sein muss.',
+    'Adrenalektomie': 'Operative Entfernung einer Nebenniere.',
+    'Hyperplasie': 'Vergrößerung eines Organs durch mehr Zellen, hier beider Nebennierenrinden.',
+    'Spironolacton': 'Medikament, das den Aldosteronrezeptor blockiert. Es senkt den Blutdruck und hält Kalium im Körper.'
   },
   flashcards: [
     { q: 'Häufigste Ursache eines Cushing-Syndroms?', a: 'Exogene Glucocorticoidtherapie.' },
@@ -107,20 +227,52 @@ STUDY_CONTENT.add({
     { q: 'Screeningtests auf Hypercortisolismus?', a: '1-mg-Dexamethason-Hemmtest, Mitternachts-Speichelcortisol, freies Cortisol im 24-h-Urin.' },
     { q: 'Grenzwert im 1-mg-Dexamethason-Test?', a: 'Cortisol morgens > 1,8 µg/dl (50 nmol/l) = fehlende Suppression.' },
     { q: 'Plasma-ACTH bei adrenalem Cushing?', a: 'Supprimiert (niedrig).' },
-    { q: 'Goldstandard zur Unterscheidung zentral vs. ektop?', a: 'Sinus-petrosus-inferior-Katheter mit CRH-Stimulation.' },
+    { q: 'Goldstandard zur Unterscheidung zentral vs. ektop?', a: 'Sinus-petrosus-inferior-Katheter mit Stimulation (CRH oder Desmopressin).' },
     { q: 'Therapie der Wahl beim Morbus Cushing?', a: 'Transsphenoidale Adenomentfernung.' },
-    { q: 'Was ist das Nelson-Syndrom?', a: 'Progrediente Hypophysentumoren mit ACTH ↑ und Hyperpigmentierung nach bilateraler Adrenalektomie.' },
+    { q: 'Was ist das Nelson-Syndrom?', a: 'Wachsender ACTH-bildender Hypophysentumor mit ACTH ↑ und Hyperpigmentierung nach bilateraler Adrenalektomie.' },
     { q: 'Was spricht bei Hypercortisolismus-Verdacht für ein Pseudo-Cushing?', a: 'Fehlende proximale Muskelschwäche und niedriges Mitternachts-Cortisol (z. B. bei Depression, Alkohol).' },
-    { q: 'Was müssen Patienten nach Cushing-OP erhalten?', a: 'Hydrocortison-Substitution bis zur Erholung der Achse, sonst Addison-Krise.' }
+    { q: 'Was müssen Patienten nach Cushing-OP erhalten?', a: 'Hydrocortison-Substitution bis zur Erholung der Achse, sonst Addison-Krise.' },
+    { q: 'Unterschied zwischen Cushing-Syndrom und Morbus Cushing?', a: 'Syndrom = jedes Zuviel an Cortisol. Morbus = nur die Form durch ein ACTH-bildendes Hypophysenadenom.' },
+    { q: 'Warum ist Dexamethason für den Hemmtest geeignet?', a: 'Es bremst die Hypophyse wie Cortisol, wird im Labor aber nicht als Cortisol mitgemessen.' },
+    { q: 'Warum ist ein normales ACTH bei bewiesenem Cortisolüberschuss auffällig?', a: 'Hohes Cortisol müsste ACTH unterdrücken. Ist es normal, liegt eine ACTH-abhängige Form vor.' },
+    { q: 'Welche klinischen Zeichen sprechen eher für Cushing als für einfache Adipositas?', a: 'Breite violette Striae, blaue Flecken ohne Anlass, proximale Muskelschwäche, dünne Haut, Osteoporose in jungen Jahren.' },
+    { q: 'Warum kommt es beim Cushing-Syndrom zu Hypertonie und Hypokaliämie?', a: 'Sehr viel Cortisol wirkt in der Niere wie Aldosteron: Natrium und Wasser bleiben, Kalium wird ausgeschieden.' },
+    { q: 'Warum macht die Pille den Dexamethason-Hemmtest falsch positiv?', a: 'Östrogen erhöht das Transporteiweiß CBG; das gemessene Gesamtcortisol steigt, obwohl das freie normal ist.' },
+    { q: 'Welcher Screeningtest ist bei Nachtarbeit ungeeignet, welcher besser?', a: 'Ungeeignet: Speichelcortisol spät abends (Rhythmus verschoben). Besser: 1-mg-Dexamethason-Hemmtest.' },
+    { q: 'ACTH-abhängiges Cushing-Syndrom, MRT zeigt 4 mm Adenom. Nächster Schritt?', a: 'Sinus-petrosus-inferior-Katheter. Erst ab 10 mm mit passenden Funktionstests ist er nicht nötig.' },
+    { q: 'Cortisol 1,2 µg/dl am Morgen nach Hypophysenoperation bei Morbus Cushing. Deutung?', a: 'Spricht für vollständige Entfernung (unter 2 µg/dl). Hydrocortison ist jetzt zwingend.' },
+    { q: 'Thromboseprophylaxe beim endogenen Cushing-Syndrom?', a: 'Niedermolekulares Heparin ab Diagnose erwägen, bis etwa 3 Monate nach Normalisierung des Cortisols (Konsens 2025).' }
   ],
 
   pruefung: [
     { q: 'Eine 38-jährige Frau hat zugenommen, livide Striae, Hypertonie und einen neu aufgetretenen Diabetes. Wie gehen Sie vor?', a: 'Ich denke an ein Cushing-Syndrom und frage zuerst nach jeder Form von Glucocorticoidanwendung, weil die exogene Form am häufigsten ist. Ist das ausgeschlossen, sichere ich den Hypercortisolismus mit mindestens zwei Tests, etwa dem 1-mg-Dexamethason-Hemmtest und dem Mitternachts-Speichelcortisol oder dem 24-h-Urin. Bei Bestätigung bestimme ich das Plasma-ACTH: Ist es niedrig, folgt eine Bildgebung der Nebennieren, ist es normal oder hoch, eine MRT der Hypophyse. Bei unklarem Befund folgt ein Sinus-petrosus-Katheter. Erst nach der biochemischen Sicherung veranlasse ich die Bildgebung.' },
     { q: 'Wie unterscheiden Sie zentrales und ektopes Cushing-Syndrom?', a: 'Beide sind ACTH-abhängig, das Plasma-ACTH ist also normal oder erhöht. Beim zentralen Cushing ist die Rückkopplung teilweise erhalten, daher steigen ACTH und Cortisol im CRH-Test an. Ektope Tumoren reagieren meist nicht. Klinisch spricht ein rascher Verlauf mit ausgeprägter Hypokaliämie und Gewichtsverlust für eine ektope Quelle, etwa ein kleinzelliges Bronchialkarzinom. Den sichersten Nachweis liefert der Sinus-petrosus-inferior-Katheter mit einem zentralen ACTH-Gradienten.' },
-    { q: 'Worauf achten Sie, wenn Sie eine langjährige Prednisolontherapie beenden?', a: 'Die exogenen Glucocorticoide haben die Achse aus Hypothalamus, Hypophyse und Nebenniere supprimiert, die Rinde kann atrophiert sein. Deshalb setze ich nie abrupt ab, sondern reduziere schrittweise, unterhalb der physiologischen Dosis langsamer. Der Patient braucht während dieser Zeit bei Infekten oder Operationen eine Stressdosis und sollte einen Notfallausweis tragen. Bei Beschwerden oder vor dem endgültigen Absetzen kann ich die Achse mit dem morgendlichen Cortisol oder einem ACTH-Test prüfen.' }
+    { q: 'Worauf achten Sie, wenn Sie eine langjährige Prednisolontherapie beenden?', a: 'Die exogenen Glucocorticoide haben die Achse aus Hypothalamus, Hypophyse und Nebenniere supprimiert, die Rinde kann atrophiert sein. Deshalb setze ich nie abrupt ab, sondern reduziere schrittweise, unterhalb der physiologischen Dosis langsamer. Der Patient braucht während dieser Zeit bei Infekten oder Operationen eine Stressdosis und sollte einen Notfallausweis tragen. Bei Beschwerden oder vor dem endgültigen Absetzen kann ich die Achse mit dem morgendlichen Cortisol oder einem ACTH-Test prüfen.' },
+    { q: 'Erklären Sie den 1-mg-Dexamethason-Hemmtest: Prinzip, Durchführung, Fehlerquellen.', a: 'Dexamethason ist ein künstliches Glucocorticoid, das die Hypophyse bremst, im Labor aber nicht als Cortisol gemessen wird. Der Patient nimmt um 23 Uhr 1 mg ein, und ich bestimme das Cortisol um 8 Uhr. Ein Wert bis 1,8 µg/dl, das sind 50 nmol/l, ist normal; ein höherer Wert bedeutet fehlende Hemmung. Falsch positiv wird der Test durch die Pille, durch Medikamente wie Carbamazepin oder Rifampicin, durch Alkohol, Depression und eine vergessene Tablette. Deshalb brauche ich mindestens einen zweiten auffälligen Test. Der Test zeigt nur den Cortisolüberschuss, nicht seine Ursache.' },
+    { q: 'Bei einem Patienten wird im CT zufällig ein 2,5 cm großer Nebennierentumor gefunden. Was tun Sie?', a: 'Ich beantworte zwei Fragen: Ist der Tumor bösartig, und bildet er Hormone? Im nativen CT spricht eine homogene Raumforderung mit höchstens 10 Hounsfield-Einheiten für ein gutartiges, fettreiches Adenom. Bei jedem Patienten mache ich einen 1-mg-Dexamethason-Hemmtest; Metanephrine bestimme ich, wenn das Bild nicht typisch für ein Adenom ist, und Aldosteron mit Renin bei Hypertonie oder niedrigem Kalium. Liegt das Cortisol nach Dexamethason über 50 nmol/l ohne Cushing-Zeichen, nennt man das milde autonome Cortisolsekretion; dann prüfe ich ACTH, Blutdruck, Blutzucker und Knochen. Über eine Operation entscheidet ein interdisziplinäres Team. Ein hormoninaktives, eindeutig gutartiges Adenom muss weder operiert noch weiter abgebildet werden.' },
+    { q: 'Eine Patientin wurde vor zwei Tagen wegen eines Cortisol bildenden Nebennierenadenoms operiert. Jetzt hat sie RR 80/50 mmHg, Übelkeit und ist schwach. Woran denken Sie?', a: 'Ich denke zuerst an eine Addison-Krise. Der Tumor hat ACTH unterdrückt, die andere Nebenniere ist geschrumpft und kann noch kein Cortisol bilden. Ich nehme Blut für Cortisol, Elektrolyte, Blutbild und Blutgase ab und gebe sofort 100 mg Hydrocortison intravenös und 1000 ml Kochsalzlösung, ohne auf das Labor zu warten. Gleichzeitig suche ich eine Nachblutung, eine Lungenembolie und eine Sepsis, weil Cushing-Patienten dafür besonders gefährdet sind. Ich informiere sofort den Oberarzt und verlege die Patientin auf die Intensivstation. Danach prüfe ich, ob die Hydrocortison-Substitution zu niedrig war oder vergessen wurde.' }
   ],
 
+  fall: {
+    titel: 'Wirbelbruch beim Einkaufen',
+    grund: 'Frau B., 44 Jahre, kommt mit plötzlichen Rückenschmerzen nach dem Heben einer Einkaufstasche in die Notaufnahme.',
+    anamnese: '<p><b>Triage:</b> wach, kreislaufstabil, starke Schmerzen → dringlich. Sie bekommt zuerst ein Schmerzmittel, dann beginnt das Gespräch.</p><p>„Wie ist es passiert?“ – Sie habe nur eine Tasche gehoben. „Hatten Sie schon Brüche?“ – Vor vier Monaten zwei Rippen, beim Husten. „Was hat sich sonst verändert?“ – 11 kg mehr in einem Jahr, vor allem am Bauch; das Gesicht sei „rund wie ein Ballon“. „Kommen Sie gut die Treppe hoch?“ – Nur am Geländer. „Blaue Flecken?“ – Ständig. „Ihre Regel?“ – Seit sieben Monaten keine.</p><p>„Nehmen Sie Cortison, auch als Spray, Salbe oder Spritze ins Gelenk?“ – Nein, nie; der Hausarzt bestätigt das am Telefon. „Pille?“ – Nein. „Alkohol?“ – Ein Glas am Wochenende. Sie nimmt drei Blutdruckmittel, seit Kurzem Metformin und ein Antidepressivum.</p>',
+    befunde: '<p>RR 172/104 mmHg, Puls 88/min, Temperatur 36,8 °C, SpO₂ 98 %, 84 kg bei 1,64 m (früher 1,66 m).</p><p>Rundes gerötetes Gesicht, Fettpolster im Nacken, dicker Rumpf, dünne Beine. Am Bauch violette Striae, 1,5 cm breit; Hämatome an den Unterarmen; Haut papierdünn. Aufstehen vom Stuhl nur mit Abstützen. Klopfschmerz über dem 1. Lendenwirbel, keine Lähmung, keine Gefühlsstörung am Gesäß, Blase normal. Beine gleich dick. Gesichtsfeld frei.</p><p><b>Bedeutung:</b> Ein Bruch ohne Unfall mit 44 Jahren braucht eine Erklärung. Mit Striae, Hämatomen und Muskelschwäche ist das Cushing-Syndrom die Verdachtsdiagnose.</p>',
+    diagnostik: '<p><b>Röntgen und MRT der Wirbelsäule:</b> frischer Deckplattenbruch L1, Spinalkanal frei.</p><p><b>Labor:</b> Kalium 3,1 mmol/l, Glukose 214 mg/dl, HbA1c 8,1 %, Leukozyten 12,4/nl, Lymphozyten ↓, Calcium und Parathormon normal, Schwangerschaftstest negativ.</p><p><b>Frage 1 – Cortisolüberschuss?</b> 1-mg-Dexamethason-Hemmtest: Cortisol 14 µg/dl (normal bis 1,8). Speichelcortisol an zwei Abenden 4-fach erhöht. → bewiesen.</p><p><b>Frage 2 – ACTH?</b> 58 pg/ml (Norm 7–63). Bei diesem Cortisol müsste es unterdrückt sein → ACTH-abhängig.</p><p><b>Frage 3 – Quelle?</b> MRT der Hypophyse: 5 mm große Raumforderung links. Unter 6 mm, also möglicher Zufallsbefund → Sinus-petrosus-Katheter: ACTH zentral 9-mal, nach Stimulation 21-mal höher als am Arm → Hypophyse.</p>',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Frau B., 44 Jahre, vorstellen, die sich mit akuten Rückenschmerzen nach einem Bagatellereignis vorgestellt hat. Radiologisch zeigte sich eine osteoporotische Fraktur des ersten Lendenwirbelkörpers ohne neurologisches Defizit. Anamnestisch bestehen eine Gewichtszunahme von 11 kg in einem Jahr, eine sekundäre Amenorrhö, eine schwer einstellbare Hypertonie und ein neuer Diabetes mellitus; Glucocorticoide nimmt sie nicht ein. Klinisch fielen eine Stammfettsucht, breite livide Striae, Hämatome und eine proximale Muskelschwäche auf. Der Dexamethason-Hemmtest und das Speichelcortisol waren pathologisch, das ACTH inadäquat normal. Das MRT zeigte ein 5 mm großes Hypophysenadenom, der Sinus-petrosus-Katheter bestätigte die zentrale Quelle. Wir gehen von einem Morbus Cushing aus und haben die Patientin für die transsphenoidale Operation vorgestellt.',
+      diagnose: 'Morbus Cushing (ACTH-bildendes Hypophysenmikroadenom) mit osteoporotischer Wirbelfraktur, Hypertonie, Hypokaliämie und Diabetes mellitus.',
+      ddx: '<ul><li><b>Exogenes Cushing-Syndrom:</b> keine Einnahme, ACTH wäre niedrig.</li><li><b>Metabolisches Syndrom:</b> erklärt Gewicht, Blutdruck und Zucker, nicht aber Brüche, dünne Haut und Muskelschwäche.</li><li><b>Ektopes ACTH:</b> langsamer Verlauf und zentraler ACTH-Unterschied im Katheter sprechen dagegen.</li><li><b>Nebennierentumor:</b> ACTH wäre unterdrückt.</li><li><b>Andere Bruchursachen</b> (Plasmozytom, Metastase, Hyperparathyreoidismus): MRT ohne Tumorhinweis, Calcium und Parathormon normal.</li></ul>',
+      vorgehen: '<ol><li><b>Zuerst Neurologie prüfen</b> (Kraft, Reithosengefühl, Blase): Ein Druck auf das Rückenmark wäre ein Notfall.</li><li><b>Dann fragen: Warum bricht ein gesunder Wirbel?</b> Der Assistenzarzt meldet dem Oberarzt am selben Tag: „Fraktur ohne Trauma, violette Striae, Kalium 3,1 – Verdacht auf Cushing-Syndrom.“</li><li><b>Hormontests</b> erst, als die Schmerzen gelindert waren. Grund: Schmerz und Stress erhöhen Cortisol.</li><li><b>Reihenfolge eingehalten:</b> Cortison ausschließen → zwei Tests → ACTH → MRT → Katheter.</li><li><b>Konsil Endokrinologie</b>, Verlegung ins Zentrum. Über Katheter und Operation klärt der durchführende Arzt auf, mindestens am Tag vorher.</li><li><b>Dokumentiert:</b> neurologischer Status, Uhrzeit der Dexamethason-Gabe, Cortisonanamnese, Größe der Striae.</li></ol>',
+      therapie: '<p><b>Sofort:</b> Kalium oral und Spironolacton 25–50 mg (bremst die Aldosteronwirkung des Cortisols), Blutzucker mit Insulin, Schmerztherapie, Vitamin D. Niedermolekulares Heparin zur Prophylaxe, z. B. Enoxaparin 40 mg s. c. täglich, weil Cushing und wenig Bewegung zusammen ein hohes Embolierisiko bedeuten.</p><p><b>Operation:</b> transsphenoidale Entfernung, Hydrocortison nach Plan des Zentrums.</p><p><b>Tag 2 danach:</b> Cortisol am Morgen, vor der Hydrocortison-Dosis, 1,1 µg/dl → spricht für Heilung. Weiter Hydrocortison, schrittweise auf 15–25 mg/Tag.</p><p><b>Überwachung:</b> Blutdruck, Natrium und Trinkmenge (nach Hypophysenoperation droht ein Mangel an ADH), klare Flüssigkeit aus der Nase = Hirnwasser → sofort melden. Blutdruckmittel und Insulin rasch verringern, denn der Bedarf fällt.</p><p><b>Arztbrief:</b> Hydrocortison nicht absetzen, Notfallausweis und Stressregeln, Heparin bis etwa drei Monate nach Heilung prüfen, Osteoporosetherapie, Cortisolkontrolle in der Endokrinologie, danach jährlich Speichelcortisol wegen Rückfallgefahr.</p>'
+    }
+  },
+
   mcqs: [
-    { q: 'Cushing-Klinik, Cortisol im 1-mg-Dexamethason-Test nicht supprimiert, Plasma-ACTH supprimiert. Nächster Schritt?', options: ['MRT der Hypophyse', 'CT der Nebennieren', 'Sinus-petrosus-Katheter', 'CT Thorax'], answer: 1, explain: 'A falsch: Bei supprimiertem ACTH ist die Ursache nicht hypophysär. B richtig: ACTH-unabhängig → adrenale Ursache suchen. C falsch: nur bei ACTH-abhängiger Form. D falsch: Suche nach ektoper ACTH-Quelle nur bei hohem ACTH.' }
+    { q: 'Cushing-Klinik, Cortisol im 1-mg-Dexamethason-Test nicht supprimiert, Plasma-ACTH supprimiert. Nächster Schritt?', options: ['MRT der Hypophyse', 'CT der Nebennieren', 'Sinus-petrosus-Katheter', 'CT Thorax'], answer: 1, explain: 'A falsch: Bei supprimiertem ACTH ist die Ursache nicht hypophysär. B richtig: ACTH-unabhängig → adrenale Ursache suchen. C falsch: nur bei ACTH-abhängiger Form. D falsch: Suche nach ektoper ACTH-Quelle nur bei hohem ACTH.' },
+    { q: 'Eine 29-jährige Frau mit Adipositas nimmt die Pille. Im 1-mg-Dexamethason-Test ist Cortisol 4,2 µg/dl. Keine violetten Striae, normale Muskelkraft. Was ist sinnvoll?', options: ['MRT der Hypophyse', 'Sinus-petrosus-Katheter', 'Anderen Test wählen, z. B. Speichelcortisol, oder nach Pillenpause wiederholen', 'Metyrapon beginnen', 'CT der Nebennieren'], answer: 2, explain: 'C richtig: Östrogen erhöht das Transporteiweiß CBG, das Gesamtcortisol ist falsch hoch; Speichelcortisol misst das freie Hormon. A falsch: Ohne bewiesenen Cortisolüberschuss findet man nur Zufallsbefunde. B falsch: Der Katheter klärt die Quelle, nicht die Diagnose. D falsch: Therapie ohne Diagnose. E falsch: erst bei bewiesenem Überschuss und niedrigem ACTH. Merkhilfe: Pille → Speichel statt Dexamethason.' },
+    { q: 'Ein 64-jähriger Raucher verliert in sechs Wochen 9 kg, ist sehr schwach, RR 185/105 mmHg, Kalium 2,3 mmol/l, neuer Diabetes, dunkle Haut. ACTH stark erhöht. Wahrscheinlichste Ursache?', options: ['Nebennierenadenom', 'Ektopes ACTH bei kleinzelligem Bronchialkarzinom', 'Morbus Addison', 'Cortisontabletten', 'Conn-Syndrom'], answer: 1, explain: 'B richtig: Schneller Verlauf, Gewichtsverlust, sehr niedriges Kalium und dunkle Haut bei einem Raucher passen zum ektopen ACTH. A falsch: ACTH wäre niedrig. C falsch: Addison macht dunkle Haut, aber niedrigen Blutdruck und hohes Kalium. D falsch: ACTH wäre unterdrückt. E falsch: erklärt Hypertonie und Kalium, nicht ACTH, Haut und Diabetes. Merkhilfe: schnell, dünn, dunkel, Kalium tief = ektop.' },
+    { q: 'Cortisolüberschuss ist mit zwei Tests bewiesen, ACTH 62 pg/ml, das MRT der Hypophyse ist unauffällig. Was folgt?', options: ['Morbus Cushing ist ausgeschlossen', 'Adrenalektomie beidseits', 'Sinus-petrosus-inferior-Katheter im Zentrum', 'MRT in fünf Jahren wiederholen', 'Fludrocortison geben'], answer: 2, explain: 'C richtig: Die Form ist ACTH-abhängig, und der Katheter zeigt, ob das ACTH aus der Hypophyse kommt. A falsch: Etwa ein Drittel der Adenome ist im MRT nicht sichtbar. B falsch: letzte Möglichkeit, solange die Quelle nicht gesucht ist. D falsch: Das Risiko für Embolie und Infektion besteht jetzt. E falsch: verstärkt Hypertonie und Hypokaliämie. Merkhilfe: MRT leer, ACTH da → Katheter.' },
+    { q: 'Ein Patient nimmt seit acht Monaten 15 mg Prednisolon wegen Polymyalgia rheumatica, hat ein Vollmondgesicht und möchte „das Zeug sofort absetzen“. Was raten Sie?', options: ['Sofort absetzen, dann klingt das Cushing-Syndrom ab', 'Schrittweise reduzieren, Krankheitsaktivität prüfen, Stressregeln und Notfallausweis erklären', 'Auf Dexamethason wechseln', 'Dosis verdoppeln', 'Ketoconazol dazugeben'], answer: 1, explain: 'B richtig: Seine Nebennierenrinde ist gebremst und braucht Zeit; auch die Grundkrankheit kann aufflammen. A falsch: Es droht eine Addison-Krise. C falsch: wirkt länger und bremst die Achse noch stärker. D falsch: verstärkt die Nebenwirkungen. E falsch: hemmt die eigene Cortisolbildung, die Ursache sind aber die Tabletten. Merkhilfe: Cortison absetzen heißt Treppe gehen, nicht springen.' }
   ]
 });
