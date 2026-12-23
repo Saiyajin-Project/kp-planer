@@ -1,17 +1,148 @@
 STUDY_CONTENT.add({
   units: ['schlaganfall'],
   title: 'Ischämischer Schlaganfall',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-23',
+  tiefe: 'voll',
 
   guidelines: [
-    'S2e-Leitlinie Akuttherapie des ischämischen Schlaganfalls (DGN, AWMF 030-046, 2021)',
-    'S2k-Leitlinie Sekundärprophylaxe ischämischer Schlaganfall und TIA, Teil 1 und 2 (DGN/DSG, AWMF 030-133, 2022)',
+    'S2e-Leitlinie Akuttherapie des ischämischen Schlaganfalls (DGN, AWMF 030-046, 2021, Ergänzung 2022; Gültigkeit abgelaufen, wird überarbeitet)',
+    'S2k-Leitlinie Sekundärprophylaxe ischämischer Schlaganfall und TIA, Teil 1 und 2 (DGN/DSG, AWMF 030-133 und 030-143, 2022)',
     'ESO-Leitlinie Intravenöse Thrombolyse beim akuten ischämischen Schlaganfall (ESO 2021) und ESO-Empfehlung Tenecteplase (ESO 2023)',
-    'ESO/ESMINT-Leitlinie Mechanische Thrombektomie (ESO 2019; Basilarisverschluss 2022)',
+    'ESO/ESMINT-Leitlinie Mechanische Thrombektomie (ESO 2019) und ESO/ESMINT-Leitlinie Basilarisverschluss (2024)',
     'S3-Leitlinie Diagnostik, Therapie und Nachsorge der extracraniellen Carotisstenose (DGG, AWMF 004-028, 2020)'
   ],
   sources: ['Amboss-Zusammenfassung S. 242–251', '444 S. 579, 586–594', 'Innere Medizin in Frage und Antwort S. 111–113', 'Lehrbuch KP Medizin S. 65–66, 248–250', 'Last Minute Pharmakologie S. 47'],
+
+  lecture: [
+    { h: '1. Einführung', html: `<p>Beim Frühstück fällt Herrn M. die Tasse aus der Hand. Er will etwas sagen, es kommt nur „da, da, da“. Seine Frau will warten, bis es besser wird. Genau das wäre der Fehler.</p>
+<ul><li><b>Schlaganfall:</b> plötzlicher Ausfall einer Hirnfunktion durch eine Gefäßstörung.</li>
+<li><b>Ischämisch</b> (Gefäß verstopft): 80–85 %. <b>Hämorrhagisch</b> (Gefäß geplatzt): der Rest.</li>
+<li><b>Transitorische ischämische Attacke (TIA):</b> Die Ausfälle verschwinden, meist in unter einer Stunde, und das MRT zeigt keinen Infarkt.</li>
+<li><b>Bedeutung:</b> rund 270.000 Schlaganfälle pro Jahr in Deutschland, viele Patienten bleiben behindert.</li></ul>
+<p class="kt"><b>Merke:</b> Jeder plötzliche neurologische Ausfall ist ein Schlaganfall, bis das Gegenteil bewiesen ist. Zeit ist Hirn.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Vorderer Kreislauf:</b> Die innere Halsschlagader (A. carotis interna, ACI) speist A. cerebri media und anterior.</li>
+<li><b>Hinterer Kreislauf:</b> Zwei Aa. vertebrales bilden die A. basilaris. Sie versorgt Hirnstamm und Kleinhirn und endet in der A. cerebri posterior.</li>
+<li><b>Kreuzung:</b> Bewegungs- und Gefühlsbahnen kreuzen. Ein Infarkt links lähmt also rechts.</li>
+<li><b>Sprache</b> sitzt meist links, <b>Raumaufmerksamkeit</b> eher rechts.</li></ul>
+<p><b>Woher kommt der Verschluss?</b></p>
+<table><tr><th>Ursache</th><th>Mechanismus</th><th>Hinweis</th></tr>
+<tr><td>Herz</td><td>Gerinnsel, meist bei Vorhofflimmern (VHF)</td><td>unregelmäßiger Puls, Infarkte in mehreren Gebieten</td></tr>
+<tr><td>Große Arterie</td><td>Plaque an der Karotisgabel reißt, Teile schwimmen ins Gehirn</td><td>Amaurosis fugax, Strömungsgeräusch</td></tr>
+<tr><td>Kleine Arterie</td><td>Hochdruck und Diabetes verdicken die Gefäßwand</td><td>kleine, tiefe Infarkte (Lakunen)</td></tr>
+<tr><td>Selten</td><td>Dissektion (Einriss der Gefäßwand), Vaskulitis, Gerinnungsstörung</td><td>junger Patient, Halsschmerz</td></tr>
+<tr><td>Unklar</td><td>trotz Suche keine Ursache</td><td>länger nach VHF suchen</td></tr></table>
+<p class="kt"><b>Merke:</b> Herz, große Arterie, kleine Arterie: Diese drei Quellen suchen Sie bei jedem Patienten, denn sie bestimmen die Vorbeugung.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ol><li><b>Verschluss:</b> Nervenzellen haben keinen Energievorrat und fallen in Sekunden aus.</li>
+<li><b>Infarktkern:</b> Wo fast kein Blut ankommt, sterben die Zellen in Minuten. Das ist nicht umkehrbar.</li>
+<li><b>Penumbra:</b> Am Rand liefern Umgehungsgefäße noch etwas Blut. Diese Zellen schweigen, leben aber.</li>
+<li><b>Ohne Wiedereröffnung</b> frisst sich der Kern in die Penumbra hinein.</li>
+<li><b>Nach Tagen</b> schwillt das tote Gewebe an. Der Hirndruck steigt.</li></ol>
+<p><b>Was folgt daraus?</b> Das Gefäß muss schnell auf. Und der Blutdruck darf hoch bleiben, weil er die Penumbra durch die Umgehungsgefäße versorgt.</p>
+<p class="kt"><b>Merke:</b> Wir behandeln nicht den Kern, sondern retten die Penumbra: Gefäß öffnen, Blutdruck nicht unnötig senken.</p>` },
+    { h: '4. Klinik', html: `<p>Die Ausfälle verraten das Gefäß:</p>
+<table><tr><th>Gefäß</th><th>Typische Ausfälle</th><th>Warum?</th></tr>
+<tr><td><b>A. cerebri media</b></td><td>Gegenseite: Gesicht und Arm schwächer als Bein; links Aphasie, rechts Neglect; Blick zum Herd</td><td>versorgt die seitliche Hirnrinde</td></tr>
+<tr><td><b>A. cerebri anterior</b></td><td>Bein schwächer als Arm, Antrieb vermindert</td><td>Beinfeld liegt innen an der Mantelkante</td></tr>
+<tr><td><b>A. cerebri posterior</b></td><td>Gesichtsfeldausfall der Gegenseite an beiden Augen</td><td>Sehrinde liegt hinten</td></tr>
+<tr><td><b>A. basilaris</b></td><td>Schläfrigkeit bis Koma, Lähmung aller Extremitäten, Doppelbilder</td><td>Hirnstamm: Wachheit, Hirnnerven, alle Bahnen</td></tr>
+<tr><td><b>PICA</b> (Wallenberg-Syndrom)</td><td>Schwindel, Schluckstörung, Horner-Syndrom; Schmerz und Temperatur gestört: Gesicht gleiche, Körper andere Seite</td><td>seitliches verlängertes Mark</td></tr>
+<tr><td><b>Kleine Arterien</b></td><td>rein motorisch oder rein sensibel, Sprache normal</td><td>nur eine Bahn in der Tiefe betroffen</td></tr></table>
+<p><b>Aphasie</b> ist eine Störung der Sprache selbst. <b>Dysarthrie</b> ist undeutliches Sprechen bei erhaltener Sprache. Beim <b>Neglect</b> beachtet der Patient eine Körper- und Raumhälfte nicht.</p>
+<p class="kt"><b>Merke:</b> Media = Arm und Gesicht, Anterior = Bein, Posterior = Sehen, Basilaris = Bewusstsein.</p>
+<p class="kt"><b>Merke:</b> Schwindel mit Doppelbildern, Schluck- oder Sprechstörung kommt vom Hirnstamm und ist ein Notfall.</p>` },
+    { h: '5. Anamnese', html: `<p>Sie haben zwei Minuten. Fragen Sie auch Angehörige und den Rettungsdienst und notieren Sie eine Handynummer.</p>
+<table><tr><th>So fragen Sie</th><th>Warum?</th></tr>
+<tr><td>„Wann war sie zuletzt sicher gesund?“</td><td>Ab hier läuft das Zeitfenster, nicht ab dem Auffinden</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner? Welchen, wann zuletzt?“</td><td>Entscheidet über die Lyse</td></tr>
+<tr><td>„Gab es eine Operation, einen Unfall, eine Blutung oder einen Schlaganfall in den letzten Monaten?“</td><td>Kontraindikationen</td></tr>
+<tr><td>„Hatte er einen Krampfanfall? Hat er Diabetes?“</td><td>Nachahmer erkennen</td></tr>
+<tr><td>„Haben Sie Herzrhythmusstörungen? Waren Sie schon einmal kurz blind oder gelähmt?“</td><td>Vorhofflimmern, frühere TIA</td></tr>
+<tr><td>„Haben Sie Hals- oder Nackenschmerzen?“</td><td>Dissektion</td></tr>
+<tr><td>„Was konnte er vorher allein? Wie viel wiegt er?“</td><td>Vorzustand, Dosis</td></tr></table>
+<p class="kt"><b>Merke:</b> Zwei Antworten brauchen Sie sofort: „Zuletzt gesund gesehen um …“ und „Blutverdünner ja oder nein“.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>ABCDE und Blutzucker:</b> Atemweg, Atmung, Kreislauf, Bewusstsein. Eine Unterzuckerung ahmt alles nach.</li>
+<li><b>FAST-Test:</b> „Lächeln Sie bitte.“ – „Heben Sie beide Arme, Handflächen nach oben, Augen zu.“ – „Sprechen Sie mir nach: Der Himmel ist blau.“ Ein auffälliger Punkt genügt.</li>
+<li><b>NIHSS:</b> Skala von 0 bis 42 für Bewusstsein, Blick, Gesichtsfeld, Gesicht, Arme, Beine, Koordination, Gefühl, Sprache und Neglect. Je höher, desto schwerer.</li>
+<li><b>Herz und Hals:</b> Puls eine Minute tasten, Herz und Karotiden abhören, Blutdruck an beiden Armen messen. Eine Seitendifferenz lässt an Aortendissektion denken.</li></ol>
+<p>Ein niedriger NIHSS heißt nicht harmlos: Eine reine Aphasie ergibt wenige Punkte und beendet doch viele Berufe.</p>
+<p class="kt"><b>Merke:</b> Erst Blutzucker, dann FAST und NIHSS, dann sofort ins CT. Der vollständige Status folgt später.</p>` },
+    { h: '7. Diagnostik', html: `<ol><li><b>Nativ-CT (ohne Kontrastmittel):</b> Blutung ist hell. Ein früher Infarkt ist oft unsichtbar. Ein normales CT bestätigt also den Verdacht, es widerlegt ihn nicht. Ziel: Beginn in 25 Minuten.</li>
+<li><b>CT-Angiographie</b> direkt danach: Ist ein großes Gefäß verschlossen? Dann kommt die Thrombektomie infrage. Nicht auf das Kreatinin warten.</li>
+<li><b>CT-Perfusion oder MRT</b> bei unklarem Beginn oder spätem Eintreffen: Gibt es noch Penumbra?</li>
+<li><b>Labor:</b> Blutbild, Gerinnung, Elektrolyte, Kreatinin, Troponin. Die Lyse wartet nur auf den Blutzucker, bei Blutverdünnern oder Blutungsneigung auch auf die Gerinnung.</li></ol>
+<p><b>MRT einfach erklärt:</b> Die DWI zeigt einen Infarkt nach Minuten, die FLAIR erst nach etwa 4–5 Stunden. DWI hell und FLAIR normal heißt: wahrscheinlich noch frisch.</p>
+<p><b>Danach die Ursache suchen:</b> EKG und Monitor (VHF?), Ultraschall der Hals- und Hirngefäße (Stenose?), Echokardiographie (Thrombus, PFO?), Lipide, HbA1c.</p>
+<p class="kt"><b>Merke:</b> Das Nativ-CT beantwortet eine Frage: Blutung ja oder nein? Die CT-Angiographie die zweite: großes Gefäß zu?</p>
+<p class="kt"><b>Merke:</b> Keine Lyse und kein ASS vor dem CT, denn Blutung und Infarkt sehen am Bett gleich aus.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td><b>Hypoglykämie</b></td><td>Blutzucker niedrig, Ausfälle bilden sich nach Glukose zurück</td></tr>
+<tr><td><b>Intrazerebrale Blutung (ICB)</b></td><td>häufiger Kopfschmerz, Erbrechen, Bewusstseinsstörung; sicher nur im CT</td></tr>
+<tr><td><b>Subarachnoidalblutung</b></td><td>schlagartiger Vernichtungskopfschmerz, Nackensteife</td></tr>
+<tr><td><b>Todd-Parese</b></td><td>Lähmung nach Krampfanfall; Zungenbiss, Anfall beobachtet</td></tr>
+<tr><td><b>Migräne mit Aura</b></td><td>Symptome wandern über Minuten, erst Flimmern, dann Kribbeln; frühere Attacken</td></tr>
+<tr><td><b>Periphere Fazialisparese</b></td><td>auch die Stirn ist gelähmt, Arm und Sprache normal</td></tr>
+<tr><td><b>Neuritis vestibularis</b></td><td>Drehschwindel ohne Doppelbilder, Dysarthrie oder Lähmung</td></tr>
+<tr><td><b>Subduralhämatom, Tumor</b></td><td>Beginn über Tage bis Wochen, Sturz in der Vorgeschichte</td></tr></table>
+<p class="kt"><b>Merke:</b> Der Schlaganfall kommt plötzlich und macht Minus-Symptome (etwas fehlt). Wandernde Plus-Symptome wie Flimmern oder Zucken sprechen eher für Migräne oder Anfall.</p>` },
+    { h: '9. Therapie', html: `<p><b>A. Thrombolyse</b> – löst das Gerinnsel, wenn der Beginn höchstens 4,5 Stunden zurückliegt und der Ausfall behindert:</p>
+<ul><li><b>Alteplase</b> 0,9 mg/kg i. v., höchstens 90 mg: 10 % als Bolus in einer Minute, Rest über 60 Minuten.</li>
+<li><b>Oder Tenecteplase</b> 0,25 mg/kg, höchstens 25 mg, als einmaliger Bolus.</li>
+<li><b>Blutdruck</b> vorher unter 185/110 mmHg, danach 24 Stunden unter 180/105 mmHg, zum Beispiel mit Urapidil. Sonst droht eine Hirnblutung.</li>
+<li><b>Später oder Beginn unklar:</b> bis 9 Stunden oder beim Erwachen nur, wenn die Bildgebung rettbares Gewebe zeigt.</li></ul>
+<p><b>Nicht lysieren bei:</b> Blutung, Thrombozyten unter 100.000/µl, INR über 1,7, wirksamem DOAK, kürzlicher großer Operation, Schlaganfall in den letzten 3 Monaten, Endokarditis oder nicht senkbarem Blutdruck.</p>
+<p>Blutzucker unter 50 oder über 400 mg/dl: zuerst korrigieren, dann neu untersuchen.</p>
+<p><b>B. Mechanische Thrombektomie</b> – Katheter zieht das Gerinnsel aus ACI, Mediahauptstamm (M1) oder A. basilaris:</p>
+<ul><li>bis 6 Stunden, mit rettbarem Gewebe in der Bildgebung bis 24 Stunden.</li>
+<li>Die Lyse läuft vorher an und wird nicht abgewartet (Bridging).</li></ul>
+<p><b>C. Stroke Unit für alle:</b></p>
+<table><tr><th>Ziel</th><th>Warum?</th></tr>
+<tr><td>Ohne Lyse/Thrombektomie: Blutdruck erst über 220/120 mmHg vorsichtig senken</td><td>Penumbra braucht Druck</td></tr>
+<tr><td>Blutzucker 70–200 mg/dl, ab 180 behandeln</td><td>beide Extreme schaden Nervenzellen</td></tr>
+<tr><td>Über 37,5 °C: Ursache suchen, Paracetamol</td><td>Fieber erhöht den Sauerstoffbedarf</td></tr>
+<tr><td>Sauerstoff nur bei SpO₂ unter 95 %</td><td>sonst kein Nutzen</td></tr>
+<tr><td>Nüchtern bis zum Schlucktest</td><td>Aspirationspneumonie verhindern</td></tr></table>
+<p><b>D. Zweiten Schlaganfall verhindern:</b></p>
+<ul><li><b>Kein VHF:</b> ASS 100 mg täglich, nach Lyse erst ab 24 Stunden und Kontroll-CT.</li>
+<li><b>Leichter Schlaganfall oder Hochrisiko-TIA ohne Lyse:</b> ASS plus Clopidogrel (300 mg am ersten Tag, dann 75 mg) für 21 Tage, danach ein Mittel.</li>
+<li><b>VHF:</b> DOAK statt Plättchenhemmer; Beginn nach Infarktgröße, meist in wenigen Tagen.</li>
+<li><b>Statin:</b> Atorvastatin 40–80 mg; LDL bei Atherosklerose unter 70 mg/dl, nach ESC unter 55 mg/dl. Muskelschmerzen und Leberwerte beachten.</li>
+<li><b>Blutdruck:</b> langfristig unter 140/90 mmHg, bei guter Verträglichkeit systolisch 120–130 mmHg.</li>
+<li><b>Karotisstenose</b> ab 50 % auf der passenden Seite: Operation möglichst in 2 Wochen.</li></ul>
+<p class="kt"><b>Merke:</b> Lyse bis 4,5 Stunden, Thrombektomie bis 6 Stunden, mit rettbarem Gewebe länger. Wer beides braucht, bekommt beides.</p>
+<p class="kt"><b>Merke:</b> Blutdruckgrenzen: ohne Lyse 220/120, vor Lyse 185/110, nach Lyse 180/105 mmHg.</p>
+<p class="kt"><b>Merke:</b> Nach Lyse 24 Stunden kein ASS und kein Heparin, dann Kontroll-CT.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Voranmeldung:</b> Der Rettungsdienst meldet „Schlaganfall, Lysefenster“. Der Schlaganfall-Alarm ruft Neurologie, Radiologie und Pflege zusammen.</li>
+<li><b>Minute 0–10:</b> Sie untersuchen, die Pflege misst Blutzucker und Vitalwerte, legt zwei Zugänge, nimmt Blut ab und wiegt den Patienten.</li>
+<li><b>Minute 10–25:</b> CT und CT-Angiographie. Sie fahren mit und rufen den Neurologie-Oberarzt an.</li>
+<li><b>Lyse:</b> Oberarzt entscheidet, Sie klären kurz auf. Start möglichst im CT-Raum.</li>
+<li><b>Großer Verschluss:</b> Neuroradiologie rufen oder mit laufender Lyse in ein Zentrum verlegen.</li>
+<li><b>Stroke Unit:</b> spezialisierte Überwachungsstation. Blutdruck und Neurostatus nach Lyse zuerst alle 15 Minuten.</li>
+<li><b>Ab Tag 1:</b> Logopädie, Physio- und Ergotherapie. Der Sozialdienst beantragt früh die Rehabilitation.</li></ol>
+<p><b>So klären Sie auf:</b> „Ein Blutgerinnsel verstopft ein Gefäß in Ihrem Gehirn. Wir können es mit einem Medikament auflösen. Die wichtigste Gefahr ist eine Blutung, auch im Kopf. Je früher wir beginnen, desto größer ist die Chance.“</p>
+<p><b>Patient kann nicht antworten?</b> Ist kein Vertreter rechtzeitig erreichbar, handeln Sie nach dem mutmaßlichen Willen (§ 630d BGB).</p>
+<p><b>Dokumentieren:</b> zuletzt gesund gesehen, Ankunft, NIHSS, CT-Befund, Kontraindikationen, Aufklärung, Dosis, Uhrzeit der Lyse.</p>
+<p class="kt"><b>Merke:</b> Oberarzt sofort anrufen: bei jedem Verdacht im Zeitfenster und bei jeder Verschlechterung. Niemand wartet auf die Visite.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Szene:</b> 40 Minuten nach Lysebeginn klagt die Patientin über Kopfschmerz, erbricht und wird schläfrig. Was tun Sie zuerst?</p>
+<ol><li>Lyse stoppen, ABCDE, Oberarzt rufen.</li>
+<li>Sofort Nativ-CT, Gerinnung mit Fibrinogen, Kreuzblut.</li>
+<li>Bei Blutung: Blutdruck senken, Fibrinogen ersetzen, Tranexamsäure erwägen, Neurochirurgie anrufen.</li></ol>
+<table><tr><th>Notfall</th><th>Erkennen</th><th>Handeln</th></tr>
+<tr><td>Angioödem unter Lyse</td><td>Zunge schwillt an, oft bei ACE-Hemmer</td><td>Lyse stoppen, Anästhesie, Kortison, Antihistaminikum</td></tr>
+<tr><td>Maligner Mediainfarkt</td><td>zunehmend schläfrig, Tag 1–5</td><td>Entlastungsoperation in 48 Stunden, vor allem bis 60 Jahre</td></tr>
+<tr><td>Großer Kleinhirninfarkt</td><td>Erbrechen, schläfrig</td><td>Neurochirurgie: Hirnstamm und Liquorabfluss bedroht</td></tr>
+<tr><td>Aspirationspneumonie</td><td>Fieber, Husten beim Trinken</td><td>nüchtern lassen, Röntgen, Antibiotikum</td></tr>
+<tr><td>Thrombose, Lungenembolie</td><td>Bein geschwollen, Atemnot</td><td>vorbeugen: mobilisieren, Heparin in niedriger Dosis</td></tr></table>
+<p>Später häufig: Depression, epileptische Anfälle, Spastik. Fragen Sie danach.</p>
+<p class="kt"><b>Merke:</b> Kopfschmerz, Erbrechen, Blutdruckanstieg oder Schläfrigkeit unter Lyse: stoppen und sofort ins CT.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwort in sechs Schritten:</b> Verdacht nennen → ABCDE und Blutzucker → Zeitpunkt und Blutverdünner → CT mit CT-Angiographie → Lyse und/oder Thrombektomie → Stroke Unit, Ursache, Vorbeugung.</p>
+<p><b>Typische Fallen:</b></p>
+<ul><li>„Blutdruck 200/100, was tun Sie?“ – Ohne Lyse nichts, vor Lyse senken.</li>
+<li>„Das CT ist normal, also kein Schlaganfall?“ – Doch, frühe Infarkte sieht man oft nicht.</li>
+<li>„Die Symptome sind weg, darf er heim?“ – Nein, die TIA ist ein Notfall.</li>
+<li>„Der Patient ist 88, noch Lyse?“ – Ja, es gibt keine Altersgrenze.</li></ul>
+<p class="kt"><b>Merke:</b> Beginnen Sie mit „Das ist ein zeitkritischer Notfall“ und nennen Sie dann Uhrzeit, Blutzucker, CT.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACI</dt><dd>Arteria carotis interna</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>DWI</dt><dd>diffusionsgewichtete MRT-Bildgebung</dd><dt>FAST</dt><dd>Face, Arm, Speech, Time</dd><dt>FLAIR</dt><dd>MRT-Sequenz mit unterdrücktem Liquorsignal</dd><dt>ICB</dt><dd>intrazerebrale Blutung</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NIHSS</dt><dd>National Institutes of Health Stroke Scale</dd><dt>PFO</dt><dd>persistierendes Foramen ovale</dd><dt>PICA</dt><dd>Arteria cerebelli inferior posterior</dd><dt>TIA</dt><dd>transitorische ischämische Attacke</dd><dt>VHF</dt><dd>Vorhofflimmern</dd></dl>` }
+  ],
 
   summary: [
     { h: 'Definition & Ätiologie', points: [
@@ -38,15 +169,15 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Rekanalisation', points: [
       'i.v. Thrombolyse bis 4,5 h nach Symptombeginn (bei Wake-up-Stroke oder 4,5–9 h nur mit Mismatch in MRT bzw. CT-Perfusion, off-label): Alteplase (rekombinanter Gewebeplasminogenaktivator, rt-PA: Plasminogen → Plasmin → Fibrinspaltung) 0,9 mg/kg KG (max. 90 mg), 10 % als Bolus, Rest über 60 min; alternativ Tenecteplase 0,25 mg/kg KG (max. 25 mg) als Einmalbolus',
-      'Vor Lyse RR < 185/110 mmHg, danach 24 h < 180/105 mmHg; keine Altersgrenze',
-      'Kontraindikationen u. a.: Blutung im CT, Thrombozyten < 100.000/µl, INR > 1,7, DOAK-Einnahme < 48 h (ohne Spiegelbestimmung/Antidot), größere OP/Trauma in den letzten 14 Tagen, Schlaganfall oder SHT in den letzten 3 Monaten, unkontrollierbarer RR, Verdacht auf SAB, bakterielle Endokarditis, Aortendissektion, akute Pankreatitis, Ösophagusvarizen, frische GI-Blutung',
+      'Vor Lyse RR < 185/110 mmHg, danach 24 h < 180/105 mmHg (DGN: schon vorher ≤ 180/105 mmHg anstreben); keine Altersgrenze',
+      'Kontraindikationen u. a.: Blutung im CT, Thrombozyten < 100.000/µl, INR > 1,7, DOAK-Einnahme < 48 h (ohne Spiegelbestimmung/Antidot), größere OP/Trauma in den letzten 14 Tagen (Fachinformationen strenger: 2–3 Monate → Einzelfallentscheidung), Schlaganfall oder SHT in den letzten 3 Monaten, unkontrollierbarer RR, Verdacht auf SAB, bakterielle Endokarditis, Aortendissektion, akute Pankreatitis, Ösophagusvarizen, frische GI-Blutung',
       'Mechanische Thrombektomie bei Verschluss großer Gefäße (ACI, M1, ggf. M2, A. basilaris): vordere Zirkulation bis 6 h, mit Perfusions-/MRT-Mismatch bis 24 h; Basilaris bis 24 h; zusätzlich zur Lyse („Bridging“), nicht stattdessen',
       'Komplikationen der Lyse: symptomatische Hirnblutung (Kontroll-CT nach 24 h; Lyse stoppen, Fibrinogen/Kryopräzipitat und Tranexamsäure), orolinguales Angioödem (v. a. unter ACE-Hemmer)'
     ] },
     { h: 'Stroke Unit & Allgemeinmaßnahmen', points: [
       'Monitoring (EKG, RR, SpO₂, Temperatur, BZ, Neurostatus/NIHSS), Oberkörper 30°; Physio-, Ergotherapie und Logopädie ab dem ersten Tag',
       'Blutdruck ohne Lyse erst ab > 220/120 mmHg vorsichtig senken (Penumbra braucht Perfusionsdruck); Ausnahmen: Aortendissektion, Lungenödem, ACS',
-      'BZ: Hyperglykämie > 180 mg/dl behandeln, Hypoglykämie sofort ausgleichen; Temperatur > 37,5 °C senken; SpO₂ > 94 %',
+      'BZ: Hyperglykämie > 180 mg/dl behandeln (Zielbereich 70–200 mg/dl), Hypoglykämie sofort ausgleichen; Temperatur > 37,5 °C: Ursache suchen, senken; Sauerstoff nur bei SpO₂ < 95 %',
       'Dysphagie-Screening vor erster oraler Gabe (Aspirationspneumonie); Frühmobilisation, Thromboseprophylaxe (NMH bzw. intermittierende pneumatische Kompression)',
       'Maligner Mediainfarkt: dekompressive Hemikraniektomie innerhalb von 48 h (v. a. ≤ 60 Jahre); raumfordernder Kleinhirninfarkt: Ventrikeldrainage/subokzipitale Dekompression'
     ] },
@@ -54,7 +185,7 @@ STUDY_CONTENT.add({
       'Ohne Vorhofflimmern: ASS 100 mg/d (Alternative Clopidogrel 75 mg/d), Beginn nach Blutungsausschluss bzw. 24 h nach Lyse',
       'Leichter Schlaganfall (NIHSS ≤ 3) oder Hochrisiko-TIA (ABCD²-Score ≥ 4): ASS + Clopidogrel (Aufsättigung) für 21 Tage, danach Monotherapie',
       'Mit Vorhofflimmern: orale Antikoagulation, bevorzugt DOAK; Beginn je nach Infarktgröße früh (leicht/mittel ca. ≤ 48 h, groß ca. Tag 6–7)',
-      'Hochdosiertes Statin, LDL-Ziel < 55 mg/dl (mindestens < 70 mg/dl), ggf. + Ezetimib; Blutdruck-Ziel < 130/80 mmHg; Rauchstopp, Bewegung, Diabeteseinstellung',
+      'Hochdosiertes Statin, LDL-Ziel bei Atherosklerose < 70 mg/dl (DGN/DSG), nach ESC < 55 mg/dl, ggf. + Ezetimib; Blutdruck-Ziel < 140/90 mmHg, bei guter Verträglichkeit systolisch 120–130 mmHg; Rauchstopp, Bewegung, Diabeteseinstellung',
       'Symptomatische Karotisstenose 50–99 % (NASCET): Karotis-TEA möglichst innerhalb von 2 Wochen, Stent als Alternative; asymptomatisch 60–99 %: Operation nur bei erhöhtem Schlaganfallrisiko und niedrigem OP-Risiko erwägen',
       'PFO-Verschluss bei Patienten bis ca. 60 Jahre mit kryptogenem Infarkt und hochrisikoreichem PFO'
     ] },
@@ -68,12 +199,12 @@ STUDY_CONTENT.add({
 
   updates: [
     { text: 'Tenecteplase (0,25 mg/kg, max. 25 mg, Einmalbolus) ist inzwischen eine gleichwertige Alternative zur Alteplase und in der EU für den Schlaganfall zugelassen.', ref: 'ESO 2023; EMA-Zulassung 2024' },
-    { text: 'Thrombektomie: nicht nur bis 6 h – bei Perfusions-/Bildgebungs-Mismatch bis 24 h, Basilarisverschluss ebenfalls bis 24 h; zunehmend auch bei großem Infarktkern.', ref: 'ESO/ESMINT 2019/2022; DGN 2021' },
-    { text: 'NIHSS > 25 ist keine absolute Kontraindikation für die Lyse mehr; entscheidend ist die Bildgebung.', ref: 'DGN 2021' },
-    { text: 'LDL-Ziel nach Schlaganfall strenger als „< 100 mg/dl“: heute < 70 mg/dl, nach ESC/DGN möglichst < 55 mg/dl.', ref: 'DGN/DSG 2022; ESC 2019' },
+    { text: 'Thrombektomie: nicht nur bis 6 h – bei Perfusions-/Bildgebungs-Mismatch bis 24 h, Basilarisverschluss ebenfalls bis 24 h (Nutzen vor allem ab NIHSS 10); zunehmend auch bei großem Infarktkern.', ref: 'ESO/ESMINT 2019/2024; DGN 2021' },
+    { text: 'NIHSS > 25 ist nach der DGN-Leitlinie kein Ausschlussgrund für die Lyse mehr; entscheidend ist die Bildgebung. Die Fachinformationen von Alteplase und Tenecteplase nennen ihn weiterhin als Gegenanzeige – dann off-label und Oberarztentscheidung.', ref: 'DGN 2021; Fachinformation Actilyse und Metalyse 25 mg (2026 geprüft)' },
+    { text: 'LDL-Ziel nach Schlaganfall strenger als „< 100 mg/dl“: bei Atherosklerose < 70 mg/dl (DGN/DSG), nach ESC < 55 mg/dl.', ref: 'DGN/DSG 2022; ESC 2019' },
     { text: 'Duale Plättchenhemmung nach leichtem Schlaganfall/Hochrisiko-TIA in der Regel 21 Tage (nicht länger, Blutungsrisiko).', ref: 'DGN/DSG 2022' },
     { text: 'Innere Medizin in Frage und Antwort: Akuttherapie mit Vollheparinisierung, Hämodilution mit HAES, Glukokortikoiden gegen das Hirnödem; TIA = Rückbildung < 24 h, PRIND; bei TIA Heparin, Karotis-OP erst ab 70 %. Aktuell: keine therapeutische Heparinisierung und keine Hämodilution in der Akutphase, keine Steroide beim ischämischen Hirnödem; TIA gewebebasiert (DWI-negativ); nach TIA Plättchenhemmung (Hochrisiko: ASS + Clopidogrel 21 Tage), Karotis-TEA bei symptomatischer Stenose ab 50 % (NASCET).', ref: 'S2e-Leitlinie Akuttherapie (DGN 2021); S2k Sekundärprophylaxe (DGN/DSG 2022); S3 Karotisstenose (2020)' },
-    { text: 'Lehrbuch KP Medizin: Thrombektomie auch bei Verschluss der A. cerebri anterior/posterior genannt – gesicherte Indikation sind Verschlüsse von ACI, M1 (ggf. M2) und A. basilaris; distale Verschlüsse nur im Einzelfall.', ref: 'ESO/ESMINT 2019/2022; DGN 2021' }
+    { text: 'Lehrbuch KP Medizin: Thrombektomie auch bei Verschluss der A. cerebri anterior/posterior genannt – gesichert ist der Nutzen bei Verschluss von ACI und M1 (auch M2 und A. basilaris werden behandelt); bei A. cerebri anterior/posterior kann die Thrombektomie nach DGN von Vorteil sein, ist aber eine Einzelfallentscheidung.', ref: 'ESO/ESMINT 2019/2024; DGN 2021' }
   ],
 
   notes: {
@@ -154,7 +285,18 @@ STUDY_CONTENT.add({
     'SAB': 'Subarachnoidalblutung: Blutung in den Raum mit Nervenwasser um das Gehirn, meist durch ein geplatztes Aneurysma. Leitsymptom ist der schlagartige Vernichtungskopfschmerz.',
     'SHT': 'Schädel-Hirn-Trauma: Verletzung von Schädel und Gehirn durch Gewalt, zum Beispiel Sturz oder Unfall. Einteilung nach der Glasgow Coma Scale in leicht, mittelschwer und schwer.',
     'TIA': 'Transitorische ischämische Attacke: kurze Durchblutungsstörung des Gehirns, deren Symptome ganz verschwinden und die keinen Infarkt hinterlässt. Trotzdem ein Notfall, weil bald ein echter Schlaganfall folgen kann.',
-    'aPTT': 'Aktivierte partielle Thromboplastinzeit: Gerinnungstest, mit dem man vor allem unfraktioniertes Heparin steuert. Verlängert heißt: Das Blut gerinnt langsamer.'
+    'aPTT': 'Aktivierte partielle Thromboplastinzeit: Gerinnungstest, mit dem man vor allem unfraktioniertes Heparin steuert. Verlängert heißt: Das Blut gerinnt langsamer.',
+    'ABCDE': 'Reihenfolge der Notfalluntersuchung: Atemweg (Airway), Atmung (Breathing), Kreislauf (Circulation), Bewusstsein (Disability), Entkleiden und Umgebung (Exposure). Man behandelt zuerst, was zuerst tötet.',
+    'BGB': 'Bürgerliches Gesetzbuch. § 630d regelt die Einwilligung: Ist eine Behandlung unaufschiebbar und der Patient nicht ansprechbar oder nicht einwilligungsfähig, zählt sein mutmaßlicher Wille.',
+    'DGN': 'Deutsche Gesellschaft für Neurologie. Sie gibt die deutschen Leitlinien zum Schlaganfall heraus.',
+    'DSG': 'Deutsche Schlaganfall-Gesellschaft. Sie prüft und zertifiziert auch die Stroke Units.',
+    'ESC': 'European Society of Cardiology, europäische Fachgesellschaft für Herzkrankheiten. Ihre LDL-Ziele sind strenger als die der deutschen Schlaganfall-Leitlinie.',
+    'Horner-Syndrom': 'Enge Pupille, hängendes Oberlid und scheinbar eingesunkenes Auge auf einer Seite, weil die Sympathikusbahn gestört ist. Mit Halsschmerz an eine Dissektion der Halsschlagader denken.',
+    'Neglect': 'Der Patient beachtet eine Seite nicht, obwohl er sehen und fühlen kann: Er isst nur den halben Teller leer oder rasiert nur eine Gesichtshälfte. Meist Infarkt rechts, vernachlässigt wird links.',
+    'Stroke Unit': 'Spezialstation für Schlaganfälle mit Überwachung, geschulter Pflege, Logopädie und Physiotherapie. Sie senkt Sterblichkeit und Behinderung bei allen Patienten, auch ohne Lyse.',
+    'Dissektion': 'Einriss der inneren Gefäßwand, zum Beispiel nach einem Autounfall oder ohne Anlass. Blut wühlt sich in die Wand, dort entstehen Gerinnsel. Typisch: junger Mensch mit einseitigem Hals- oder Nackenschmerz.',
+    'mutmaßlichen Willen': 'Was der Patient vermutlich wollen würde. Hinweise geben Patientenverfügung, frühere Äußerungen und Angehörige. Ist nichts bekannt, darf man die medizinisch gebotene Behandlung annehmen.',
+    'Fibrinogen': 'Gerinnungsfaktor, aus dem das Fibrinnetz entsteht. Die Lyse verbraucht ihn. Ist er bei einer Blutung zu niedrig, wird er ersetzt.'
   },
   flashcards: [
     { q: 'Zeitfenster der i.v. Thrombolyse?', a: 'Bis 4,5 h nach Symptombeginn (bei unklarem Beginn: DWI-FLAIR-Mismatch im MRT).' },
@@ -169,18 +311,46 @@ STUDY_CONTENT.add({
     { q: 'Thrombolyse bei Wake-up-Stroke möglich?', a: 'Ja, mit DWI-FLAIR-Mismatch im MRT oder Perfusions-Mismatch (bis ca. 9 h, off-label).' },
     { q: 'Was ist eine Amaurosis fugax?', a: 'Sekundenlange einseitige Erblindung = retinale TIA, meist bei Stenose der A. carotis interna → Notfallabklärung.' },
     { q: 'Therapie des malignen Mediainfarkts?', a: 'Dekompressive Hemikraniektomie innerhalb von 48 h.' },
-    { q: 'Was zeigt das Nativ-CT in den ersten Stunden eines Infarkts?', a: 'Oft nichts oder nur Frühzeichen (verstrichene Mark-Rinden-Grenze, hyperdenses Mediazeichen); sicher hypodens nach ca. 12–24 h.' }
+    { q: 'Was zeigt das Nativ-CT in den ersten Stunden eines Infarkts?', a: 'Oft nichts oder nur Frühzeichen (verstrichene Mark-Rinden-Grenze, hyperdenses Mediazeichen); sicher hypodens nach ca. 12–24 h.' },
+    { q: 'Was ist die Penumbra?', a: 'Minderdurchblutetes, funktionsloses, aber noch lebendes Gewebe um den Infarktkern – das Ziel der Akuttherapie.' },
+    { q: 'Warum lässt man den Blutdruck beim Infarkt ohne Lyse erhöht?', a: 'Die Penumbra wird nur noch über Umgehungsgefäße versorgt und braucht den Druck.' },
+    { q: 'Welche zwei Fragen klären Sie bei Schlaganfallverdacht zuerst?', a: 'Wann zuletzt sicher gesund gesehen? Blutverdünner, und wann zuletzt eingenommen?' },
+    { q: 'Wie unterscheiden Sie Aphasie und Dysarthrie?', a: 'Aphasie: Die Sprache selbst ist gestört (Wortfindung, Verstehen). Dysarthrie: Nur die Aussprache ist undeutlich.' },
+    { q: 'Wann darf nach der Lyse mit ASS begonnen werden?', a: 'Nach 24 Stunden, wenn das Kontroll-CT keine Blutung zeigt.' },
+    { q: 'Patientin wird unter laufender Lyse schläfrig und erbricht – erster Schritt?', a: 'Lyse stoppen, dann sofort Nativ-CT (Verdacht auf Hirnblutung).' },
+    { q: 'Dosis Tenecteplase beim Schlaganfall?', a: '0,25 mg/kg KG als Einmalbolus, max. 25 mg.' },
+    { q: 'Langfristiges Blutdruckziel nach Schlaganfall?', a: '< 140/90 mmHg; bei guter Verträglichkeit systolisch 120–130 mmHg.' }
   ],
 
   pruefung: [
     { q: 'Ein 68-jähriger Mann wird mit seit 90 Minuten bestehender rechtsseitiger Hemiparese und Sprachstörung gebracht. Wie gehen Sie vor?', a: 'Ich gehe von einem akuten Schlaganfall aus, Zeit ist Hirn. Nach ABCDE-Sicherung messe ich sofort den Blutzucker, erhebe den genauen Symptombeginn, die Medikamente – vor allem Antikoagulanzien – und den NIHSS. Dann folgt ohne Verzögerung ein Nativ-CT zum Blutungsausschluss mit CT-Angiographie. Bei fehlender Blutung und ohne Kontraindikationen beginne ich die Lyse mit Alteplase 0,9 mg/kg oder Tenecteplase, bei Verschluss eines großen Gefäßes veranlasse ich zusätzlich die Thrombektomie. Anschließend wird der Patient auf der Stroke Unit überwacht.' },
     { q: 'Welche Kontraindikationen der Thrombolyse kennen Sie?', a: 'Absolute Kontraindikation ist eine Blutung im CT. Weitere wichtige Gründe sind Thrombozyten unter 100.000/µl, ein INR über 1,7, eine DOAK-Einnahme innerhalb der letzten 48 Stunden ohne Spiegelbestimmung, eine größere Operation oder ein Trauma in den letzten 14 Tagen sowie ein Schlaganfall oder schweres Schädel-Hirn-Trauma in den letzten drei Monaten. Ein nicht senkbarer Blutdruck über 185/110 mmHg schließt die Lyse ebenfalls aus. Hohes Alter allein ist keine Kontraindikation.' },
-    { q: 'Wie sieht die Sekundärprophylaxe aus, wenn im Langzeit-EKG Vorhofflimmern gefunden wird?', a: 'Dann ist eine orale Antikoagulation indiziert, bevorzugt mit einem DOAK wie Apixaban oder Edoxaban statt eines Vitamin-K-Antagonisten. Der Beginn richtet sich nach der Infarktgröße: bei kleinen und mittleren Infarkten früh innerhalb von etwa 48 Stunden, bei großen Infarkten nach etwa sechs bis sieben Tagen. Eine zusätzliche Plättchenhemmung ist nicht nötig. Daneben behandle ich alle Risikofaktoren: Statin mit niedrigem LDL-Ziel, Blutdruck unter 130/80 mmHg, Rauchstopp und Diabeteseinstellung.' },
-    { q: 'Wie unterscheiden Sie eine TIA von einem Schlaganfall, und warum ist die TIA ein Notfall?', a: 'Die TIA ist ein vorübergehendes fokal-neurologisches Defizit ohne Nachweis eines Infarkts in der diffusionsgewichteten MRT; die Symptome bilden sich meist innerhalb einer Stunde zurück. Beim Schlaganfall ist ein Infarkt nachweisbar. Die TIA ist ein Notfall, weil das Schlaganfallrisiko in den ersten Tagen sehr hoch ist. Deshalb nehme ich den Patienten stationär auf, kläre die Ursache mit Gefäßdiagnostik, EKG-Monitoring und Echokardiographie ab und beginne sofort eine Sekundärprophylaxe, bei hohem Risiko als duale Plättchenhemmung für 21 Tage.' }
+    { q: 'Wie sieht die Sekundärprophylaxe aus, wenn im Langzeit-EKG Vorhofflimmern gefunden wird?', a: 'Dann ist eine orale Antikoagulation indiziert, bevorzugt mit einem DOAK wie Apixaban oder Edoxaban statt eines Vitamin-K-Antagonisten. Der Beginn richtet sich nach der Infarktgröße: bei kleinen und mittleren Infarkten früh innerhalb von etwa 48 Stunden, bei großen Infarkten nach etwa sechs bis sieben Tagen. Eine zusätzliche Plättchenhemmung ist nicht nötig. Daneben behandle ich alle Risikofaktoren: Statin mit niedrigem LDL-Ziel, Blutdruck langfristig unter 140/90 mmHg und bei guter Verträglichkeit systolisch 120 bis 130 mmHg, Rauchstopp und Diabeteseinstellung.' },
+    { q: 'Wie unterscheiden Sie eine TIA von einem Schlaganfall, und warum ist die TIA ein Notfall?', a: 'Die TIA ist ein vorübergehendes fokal-neurologisches Defizit ohne Nachweis eines Infarkts in der diffusionsgewichteten MRT; die Symptome bilden sich meist innerhalb einer Stunde zurück. Beim Schlaganfall ist ein Infarkt nachweisbar. Die TIA ist ein Notfall, weil das Schlaganfallrisiko in den ersten Tagen sehr hoch ist. Deshalb nehme ich den Patienten stationär auf, kläre die Ursache mit Gefäßdiagnostik, EKG-Monitoring und Echokardiographie ab und beginne sofort eine Sekundärprophylaxe, bei hohem Risiko als duale Plättchenhemmung für 21 Tage.' },
+    { q: 'Ein aphasischer Patient ist im Lysefenster, Angehörige sind nicht erreichbar. Dürfen Sie lysieren?', a: 'Ja, wenn die Lyse medizinisch klar angezeigt ist und keine Kontraindikation besteht. Der Patient kann nicht wirksam einwilligen, und ein Vertreter ist nicht rechtzeitig erreichbar. Deshalb handle ich nach seinem mutmaßlichen Willen, wie es § 630d BGB für unaufschiebbare Maßnahmen erlaubt. Ich erkläre dem Patienten trotzdem in einfachen Worten, was geschieht, und achte auf Zeichen der Ablehnung. Die Entscheidung treffe ich mit dem Oberarzt und dokumentiere Uhrzeit, Begründung und die Versuche, Angehörige zu erreichen.' },
+    { q: 'Wie suchen Sie nach der Ursache eines Schlaganfalls, und warum ist das wichtig?', a: 'Die Ursache bestimmt die Vorbeugung. Zuerst suche ich nach Vorhofflimmern mit EKG, Monitor und Langzeit-EKG, weil dann eine Antikoagulation nötig ist. Mit Ultraschall oder CT-Angiographie suche ich eine Karotisstenose, die möglichst innerhalb von zwei Wochen operiert werden sollte. Die Echokardiographie zeigt Thromben, Klappenfehler oder ein offenes Foramen ovale. Lakunäre Infarkte bei Hochdruck und Diabetes sprechen für eine Mikroangiopathie. Bei jungen Patienten denke ich zusätzlich an Dissektion, Vaskulitis und Gerinnungsstörungen.' }
   ],
 
   mcqs: [
     { q: 'Eine 74-jährige Patientin mit akuter Hemiparese links (Beginn vor 2 h) hat einen RR von 200/110 mmHg, das CT zeigt keine Blutung. Was ist vor der Lyse zu tun?', options: ['Keine Lyse, da RR zu hoch', 'RR vorsichtig auf < 185/110 mmHg senken, dann lysieren', 'RR auf < 140 mmHg senken', 'Erst ASS 500 mg i.v. geben'], answer: 1, explain: 'B richtig: Vor Lyse wird der RR z. B. mit Urapidil auf < 185/110 mmHg gesenkt. A falsch: ein senkbarer RR ist keine Kontraindikation. C falsch: so starke Senkung gefährdet die Penumbra. D falsch: ASS ist vor bzw. innerhalb von 24 h nach Lyse kontraindiziert.' },
-    { q: 'Welcher Befund spricht für einen Infarkt im Versorgungsgebiet der A. cerebri anterior?', options: ['Brachiofazial betonte Hemiparese', 'Beinbetonte Hemiparese', 'Homonyme Hemianopsie', 'Drehschwindel und Diplopie'], answer: 1, explain: 'B richtig: Die Anterior versorgt die Mantelkante mit dem Beinareal. A ist typisch für die Media, C für die Posterior, D für das vertebrobasiläre Stromgebiet.' }
-  ]
+    { q: 'Welcher Befund spricht für einen Infarkt im Versorgungsgebiet der A. cerebri anterior?', options: ['Brachiofazial betonte Hemiparese', 'Beinbetonte Hemiparese', 'Homonyme Hemianopsie', 'Drehschwindel und Diplopie'], answer: 1, explain: 'B richtig: Die Anterior versorgt die Mantelkante mit dem Beinareal. A ist typisch für die Media, C für die Posterior, D für das vertebrobasiläre Stromgebiet.' },
+    { q: 'Ein 70-Jähriger ohne Lyseindikation (Beginn vor 14 h, kein Gefäßverschluss) hat einen RR von 195/100 mmHg. Was tun Sie?', options: ['Sofort auf 120/80 mmHg senken', 'Nitroglycerin sublingual geben', 'Auf < 140 mmHg systolisch senken wie bei einer Blutung', 'Überwachen, aber nicht medikamentös senken'], answer: 3, explain: 'D richtig: Ohne Lyse oder Thrombektomie senkt man erst über 220/120 mmHg. A falsch: Der Druckabfall lässt die Penumbra sterben. B falsch: Nitrate senken unkontrolliert und erweitern Hirngefäße. C falsch: Das Ziel 140 mmHg gilt für die Hirnblutung. Merkhilfe: Infarkt braucht Druck, Blutung nicht.' },
+    { q: 'Eine 66-Jährige wacht um 7 Uhr mit Hemiparese auf, um 23 Uhr war sie gesund. Das Nativ-CT ist normal. Was entscheidet über die Lyse?', options: ['Bildgebung mit Nachweis von rettbarem Gewebe, z. B. DWI-FLAIR-Mismatch', 'Die Zeit seit dem Aufwachen allein', 'Der Blutdruck allein', 'Lyse ist beim Erwachen immer verboten'], answer: 0, explain: 'A richtig: Ist der Infarkt in der DWI sichtbar und in der FLAIR noch nicht, ist er vermutlich jünger als 4,5 Stunden. B falsch: Gezählt wird ab „zuletzt gesund“, also ab 23 Uhr. C falsch: Der Blutdruck muss stimmen, beweist aber kein rettbares Gewebe. D falsch: Das galt früher. Merkhilfe: Fehlt die Uhr, entscheidet das Bild.' },
+    { q: 'Ein 59-Jähriger hatte 20 Minuten lang eine Sprachstörung, jetzt ist er beschwerdefrei. EKG normal. Welches Vorgehen ist richtig?', options: ['Entlassung, Vorstellung beim Hausarzt in vier Wochen', 'Lyse mit Alteplase', 'Aufnahme auf die Stroke Unit, Gefäßdiagnostik und rasch Plättchenhemmung nach Bildgebung', 'Therapeutisches Heparin ohne Bildgebung'], answer: 2, explain: 'C richtig: Nach einer TIA ist das Schlaganfallrisiko in den ersten Tagen am höchsten. A falsch: Eine Karotisstenose oder Vorhofflimmern würde zu spät entdeckt. B falsch: Ohne bestehenden Ausfall gibt es nichts zu lysieren. D falsch: Heparin erhöht das Blutungsrisiko ohne Nutzen. Merkhilfe: Die TIA ist die Warnlampe, nicht das Ende der Gefahr.' },
+    { q: 'Eine 77-Jährige mit Hemiparese links (Beginn vor 2 h) hat vor 5 h Apixaban genommen. Die CT-Angiographie zeigt einen M1-Verschluss rechts. Was ist am sinnvollsten?', options: ['Alteplase in halber Dosis', 'Mechanische Thrombektomie', 'ASS und Clopidogrel, dann abwarten', 'Lyse sofort, der INR ist ja normal'], answer: 1, explain: 'B richtig: Der Katheter öffnet das große Gefäß auch dann, wenn die Lyse wegen Apixaban nicht infrage kommt. A falsch: Eine halbe Dosis ist nicht zugelassen und bleibt gefährlich. C falsch: Der Verschluss bliebe bestehen. D falsch: Der INR zeigt die Wirkung von Apixaban nicht zuverlässig. Merkhilfe: Blutverdünner sperrt die Lyse, nicht den Katheter.' }
+  ],
+  fall: {
+    titel: '„Da, da, da“ – Sprachstörung beim Frühstück',
+    grund: 'Herr M., 71 Jahre, wird um 8:35 Uhr mit Voranmeldung „Schlaganfall, Lysefenster“ in die Notaufnahme gebracht.',
+    anamnese: 'Herr M. versteht einfache Sätze, findet aber keine Worte. Seine Frau antwortet. „Wann war er zuletzt sicher gesund?“ – um 7:45 Uhr, er hat noch die Zeitung vorgelesen. „Was ist passiert?“ – die Tasse fiel aus der rechten Hand, der Mund hing. „Nimmt er Blutverdünner?“ – nein, nur Ramipril 5 mg. „Operation, Unfall, Blutung, früherer Schlaganfall?“ – nichts. „Hat er gekrampft?“ – nein. „Herzrasen?“ – manchmal „stolpert“ das Herz. „Was konnte er allein?“ – alles, er fährt Rad. Gewicht 70 kg.',
+    befunde: 'Wach, Atmung unauffällig. Blutdruck 198/104 mmHg, Puls 96/min unregelmäßig, SpO₂ 96 %, Temperatur 36,8 °C, Blutzucker 128 mg/dl. Rechter Mundwinkel hängt, Stirn kann er runzeln. Rechter Arm sinkt auf die Liege, rechtes Bein sinkt leicht ab. Blick nach links gewendet, Aphasie. NIHSS 13.',
+    diagnostik: 'Nativ-CT um 8:52 Uhr: keine Blutung, linke Mediaarterie hell, keine großen Frühzeichen. CT-Angiographie: Verschluss des linken Mediahauptstamms (M1). EKG: Vorhofflimmern. Labor (später eingetroffen): Thrombozyten 232/nl, INR 1,0, Kreatinin 1,0 mg/dl.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Herrn M., 71 Jahre, vorstellen, der sich mit plötzlicher Sprachstörung und Schwäche der rechten Körperseite seit 7:45 Uhr vorgestellt hat. Vorerkrankt ist er mit einer arteriellen Hypertonie, Blutverdünner nimmt er nicht. In der Untersuchung zeigten sich eine Aphasie, eine Blickwendung nach links und eine rechtsseitige, arm- und gesichtsbetonte Parese, NIHSS 13. Das CT zeigte keine Blutung, die CT-Angiographie einen Verschluss des linken Mediahauptstamms. Im EKG fand sich Vorhofflimmern. Ich stelle die Diagnose eines akuten Mediainfarkts links, vermutlich kardioembolisch. Wir haben die Lyse begonnen, die Thrombektomie wird vorbereitet.',
+      diagnose: 'Akuter ischämischer Schlaganfall im Mediastromgebiet links bei M1-Verschluss, wahrscheinlich kardioembolisch bei neu entdecktem Vorhofflimmern.',
+      ddx: 'Intrazerebrale Blutung (im CT ausgeschlossen); Hypoglykämie (Blutzucker 128 mg/dl); Todd-Parese (kein Anfall beobachtet, Gefäßverschluss nachgewiesen); periphere Fazialisparese (Stirn beweglich, Arm mitbetroffen); Migräne mit Aura (plötzlicher Beginn, keine Vorgeschichte).',
+      vorgehen: 'Befund → Interpretation: Aphasie und Schwäche von Arm und Gesicht rechts bedeuten Media links. Die Pflege misst den Blutzucker und legt zwei Zugänge. Sie fahren mit ins CT und rufen dabei den Oberarzt an, weil das Zeitfenster läuft. Keine Blutung, keine Kontraindikation: Lyse. 198/104 mmHg ist dafür zu hoch, deshalb Urapidil fraktioniert bis unter 185/110 mmHg. Auf die Gerinnung warten Sie nicht, weil es keinen Hinweis auf Blutverdünner gibt. Sie erklären Herrn M. und seiner Frau Nutzen und Blutungsgefahr. Wegen des M1-Verschlusses kommt sofort die Neuroradiologie. Dokumentiert werden 7:45 Uhr, NIHSS, CT-Befund, Aufklärung und Lysebeginn um 9:05 Uhr.',
+      therapie: 'Alteplase 0,9 mg/kg × 70 kg = 63 mg: 6,3 mg als Bolus, 56,7 mg über 60 Minuten. Danach ohne Wartezeit Thrombektomie, Gefäß offen um 9:58 Uhr. Stroke Unit: Blutdruck unter 180/105 mmHg, engmaschige Neurokontrollen, auf Zungenschwellung achten (Ramipril erhöht das Risiko). Nüchtern bis zum Schlucktest. Für 24 Stunden kein ASS, kein Heparin. Kontroll-CT am nächsten Tag: kleiner Infarkt, keine Blutung, NIHSS 3. Wegen Vorhofflimmerns Apixaban 2 × 5 mg ab Tag 2 nach Oberarztentscheid, kein zusätzliches ASS. Atorvastatin 40 mg, Blutdruckeinstellung, Logopädie, Anschlussrehabilitation. Arztbrief: Ursache, NIHSS bei Aufnahme und Entlassung, Beginn der Antikoagulation, vorerst kein Autofahren.'
+    }
+  }
 });

@@ -1,14 +1,16 @@
 STUDY_CONTENT.add({
   units: ['vigilanz'],
   title: 'Vigilanzminderung, Hirndruck und Hydrozephalus',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-23',
+  tiefe: 'voll',
   guidelines: [
-    'S2e-Leitlinie Schädel-Hirn-Trauma im Erwachsenenalter (DGNC/DGN, AWMF 008-001, 2015)',
-    'S1-Leitlinie Normaldruckhydrozephalus (DGN, AWMF 030-063, 2018)',
+    'S1-Leitlinie Intrakranieller Druck (DGN, AWMF 030-105, 2023)',
+    'S2e-Leitlinie Schädel-Hirn-Trauma im Erwachsenenalter (DGNC/DGN, AWMF 008-001, 2015; Gültigkeit abgelaufen, noch Referenz)',
+    'S1-Leitlinie Normaldruckhydrozephalus (DGN, AWMF 030-063, 2018; seit Dezember 2022 abgelaufen, in Überarbeitung)',
+    'Übersicht Akute Bewusstseinsstörung (Deutsches Ärzteblatt 2024; ergänzend)',
     'Guidelines for the Management of Severe Traumatic Brain Injury (Brain Trauma Foundation, 2016; ergänzend)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 238–241'],
+  sources: ['Amboss-Zusammenfassung S. 238–241', 'Lehrbuch KP Medizin S. 248'],
   summary: [
     { h: 'Bewusstseinsstörung: Einteilung & Erstversorgung', points: [
       'Quantitativ: Somnolenz (schläfrig, leicht erweckbar) – Sopor (nur durch starke Reize kurz erweckbar) – Koma (nicht erweckbar, keine gezielte Reaktion auf Schmerz); qualitativ: Verwirrtheit, Delir',
@@ -19,7 +21,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Hirndruck: Ursachen & Pathophysiologie', points: [
       'Monro-Kellie-Doktrin: Schädel ist starr; Hirngewebe, Blut und Liquor teilen sich das Volumen – nimmt eines zu, steigt nach Erschöpfung der Kompensation der Druck rasch an',
-      'Normaler intrakranieller Druck (ICP) ca. 5–15 mmHg; behandlungsbedürftig ab ca. 20–22 mmHg',
+      'Normaler intrakranieller Druck (ICP) ca. 5–15 mmHg; behandlungsbedürftig ab ca. 20–22 mmHg (DGN 2023: Ziel unter 20 mmHg)',
       'Zerebraler Perfusionsdruck CPP = mittlerer arterieller Druck − ICP; Ziel ca. 60–70 mmHg (Hypotonie vermeiden!)',
       'Ursachen: Hirnödem (vasogen bei Tumor/Abszess, zytotoxisch bei Ischämie/Hypoxie, SHT), Raumforderungen (Blutungen, Tumor), Hydrozephalus, venöse Abflussstörung (Sinusvenenthrombose), Hyperkapnie, Meningitis/Enzephalitis'
     ] },
@@ -31,7 +33,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie des erhöhten Hirndrucks', points: [
       'Basismaßnahmen: Oberkörperhochlagerung 30°, Kopf in Mittelstellung (venöser Abfluss), Normoxie, Normokapnie (paCO₂ ca. 35–40 mmHg), Normothermie, Normoglykämie, Normonatriämie, Analgesie/Sedierung, Krampfanfälle behandeln, ausreichender Blutdruck für CPP',
-      'Osmotherapie: Mannitol oder hypertone Kochsalzlösung (Natrium und Serumosmolalität kontrollieren)',
+      'Osmotherapie: Mannitol 0,25–1 g/kg über 15–20 min oder hypertone Kochsalzlösung (Natrium und Serumosmolalität kontrollieren)',
       'Kurzfristige Hyperventilation nur als Notfallmaßnahme bis zur definitiven Therapie (z. B. bei drohender Einklemmung) – prophylaktisch nicht, da Vasokonstriktion Ischämie verstärkt',
       'Ursache beseitigen: Hämatomentlastung, Tumorresektion, externe Ventrikeldrainage (EVD) bei Hydrozephalus, Dekompressionskraniektomie bei refraktärem Druck (z. B. maligner Mediainfarkt)',
       'Dexamethason nur beim vasogenen Ödem um Tumoren/Metastasen (und bei bakterieller Meningitis) – nicht beim SHT oder Schlaganfall',
@@ -53,9 +55,131 @@ STUDY_CONTENT.add({
       'Falle: Neue einseitige weite, lichtstarre Pupille beim komatösen Patienten = Einklemmungszeichen → sofort cCT/Neurochirurgie, Osmotherapie'
     ] }
   ],
+  lecture: [
+    { h: '1. Einführung', html: `<p><b>Vigilanz</b> heißt Wachheit. Ist sie vermindert, ist der Patient schläfrig oder bewusstlos. Das ist keine Diagnose, sondern ein <b>Notfallzeichen</b>: Der Atemweg ist in Gefahr, und die Ursache kann in Minuten töten.</p>
+<p>Diese Lektion verbindet drei Themen: Bewusstseinsstörung, <b>Hirndruck</b> (zu hoher Druck im Schädel) und <b>Hydrozephalus</b> (zu viel Nervenwasser, also Liquor). Details zum Unfall stehen im Paket „Schädel-Hirn-Trauma“.</p>
+<table><tr><th>Stufe</th><th>So erkennen Sie sie</th></tr>
+<tr><td>Somnolenz</td><td>schläfrig, durch Ansprechen leicht weckbar</td></tr>
+<tr><td>Sopor</td><td>nur durch starken Reiz kurz weckbar</td></tr>
+<tr><td>Koma</td><td>nicht weckbar, Augen bleiben zu</td></tr></table>
+<p class="kt"><b>Merke:</b> Somnolenz: Ansprechen reicht. Sopor: nur Schmerz weckt. Koma: nichts weckt.</p>` },
+    { h: '2. Grundlagen', html: `<p><b>Wach bleiben</b> braucht zwei Dinge: das Wecksystem im Hirnstamm (Formatio reticularis) und mindestens eine arbeitende Großhirnhälfte. Ein kleiner Infarkt in <i>einer</i> Hirnhälfte macht daher meist eine Lähmung, aber kein Koma.</p>
+<p><b>Der Schädel ist eine starre Kiste</b> mit Gehirn, Blut und Liquor. Wächst ein Teil, müssen die anderen weichen. Ist dieser Puffer verbraucht, steigt der Druck plötzlich steil an (<b>Monro-Kellie-Doktrin</b>).</p>
+<p><b>Durchblutung:</b> zerebraler Perfusionsdruck (CPP) = mittlerer arterieller Druck (MAP) − Hirndruck (ICP). Beispiel: MAP 90, ICP 30, also CPP 60 mmHg. Fällt der Blutdruck, bekommt das Gehirn zu wenig Blut.</p>
+<p><b>Liquor</b> entsteht im Plexus choroideus, fließt durch die Hirnkammern (Ventrikel) und den engen Aquädukt nach außen und wird dort ins Blut aufgenommen.</p>
+<p class="kt"><b>Merke:</b> CPP = MAP − ICP. Normaler ICP: 5–15 mmHg. Bei Hirndruck ist ein niedriger Blutdruck doppelt gefährlich.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Warum wird jemand bewusstlos?</b> Entweder ist das Wecksystem gequetscht oder verletzt, oder das ganze Gehirn ist vergiftet, unterzuckert oder ohne Sauerstoff.</p>
+<table><tr><th>Gruppe</th><th>Beispiele</th></tr>
+<tr><td>Gehirn (etwa die Hälfte)</td><td>Blutung, Schlaganfall, Trauma, Tumor, Meningitis, epileptischer Anfall</td></tr>
+<tr><td>Stoffwechsel, Infektion</td><td>Hypoglykämie, Hyponatriämie, Urämie, Leberversagen, Hyperkapnie, Sepsis</td></tr>
+<tr><td>Vergiftung</td><td>Alkohol, Opioide, Benzodiazepine, Kohlenmonoxid</td></tr>
+<tr><td>Kreislauf</td><td>Schock, Rhythmusstörung, Zustand nach Reanimation</td></tr></table>
+<p>Oft liegen zwei Ursachen zugleich vor: Der Alkoholisierte ist auch gestürzt.</p>
+<p><b>Hirndruck</b> entsteht durch Hirnödem, Raumforderung, Liquorstau oder gestauten Venenabfluss. <b>Vasogenes Ödem:</b> undichte Gefäße um einen Tumor – Kortison hilft. <b>Zytotoxisches Ödem:</b> sterbende Zellen beim Infarkt – Kortison hilft nicht.</p>
+<p><b>Hydrozephalus-Formen:</b></p>
+<ul><li><b>Occlusus:</b> Abfluss verstopft (Tumor, Blutung, Aquäduktstenose). Druck steigt schnell.</li>
+<li><b>Malresorptivus:</b> Aufnahme gestört, oft nach Subarachnoidalblutung oder Meningitis.</li>
+<li><b>Normaldruckhydrozephalus:</b> schleichend im Alter, Druck meist normal.</li>
+<li><b>E vacuo:</b> Gehirn geschrumpft, kein Überdruck.</li></ul>
+<p class="kt"><b>Merke:</b> Koma = Hirnstamm betroffen oder ganzes Gehirn gestört. Alkoholgeruch schließt eine Hirnblutung nie aus.</p>` },
+    { h: '4. Klinik', html: `<p><b>Hirndruckzeichen:</b> Kopfschmerz, morgens stärker (im Liegen fließt venöses Blut schlechter ab), Erbrechen im Schwall, Schläfrigkeit, Doppelbilder durch Abduzensparese. Die Stauungspapille braucht Stunden bis Tage; fehlt sie, kann der Druck trotzdem hoch sein.</p>
+<p><b>Einklemmung:</b> Gehirn wird durch eine Öffnung gepresst und drückt auf den Hirnstamm.</p>
+<table><tr><th>Stadium</th><th>Schmerzreaktion</th><th>Pupillen</th></tr>
+<tr><td>Zwischenhirn</td><td>Arme beugen, Beine strecken</td><td>eng, reagieren</td></tr>
+<tr><td>Mittelhirn</td><td>Arme und Beine strecken</td><td>weiter, träge oder starr</td></tr>
+<tr><td>Bulbärhirn</td><td>keine, schlaff</td><td>weit, starr; Atemstillstand</td></tr></table>
+<p><b>Einseitig weite, starre Pupille:</b> Der Schläfenlappen drückt auf den Nervus oculomotorius derselben Seite. <b>Cushing-Reflex</b> (Blutdruck hoch, Puls langsam, Atmung unregelmäßig) ist ein spätes Zeichen.</p>
+<p><b>Normaldruckhydrozephalus:</b> kleine Schritte, als klebten die Füße am Boden, dazu Vergesslichkeit und Dranginkontinenz. Der Gang ist meist zuerst gestört.</p>
+<p class="kt"><b>Merke:</b> Bewusstlos plus neue einseitig weite, starre Pupille = Einklemmung. Sofort handeln.</p>` },
+    { h: '5. Anamnese', html: `<p>Der Patient kann oft nicht antworten. Die <b>Fremdanamnese</b> ist deshalb eine Pflicht: Rettungsdienst, Angehörige, Zeugen, Pflegeheim – auch telefonisch.</p>
+<table><tr><th>Wörtliche Frage</th><th>Warum?</th></tr>
+<tr><td>„Wann war er zuletzt normal? Kam es plötzlich oder langsam?“</td><td>Sekunden: Blutung, Anfall. Stunden bis Tage: Stoffwechsel, Infekt</td></tr>
+<tr><td>„Ist er gestürzt? Nimmt er Blutverdünner?“</td><td>Hämatom</td></tr>
+<tr><td>„Hat er gezuckt oder sich auf die Zunge gebissen?“</td><td>Epileptischer Anfall</td></tr>
+<tr><td>„Hatte er starke Kopfschmerzen, Fieber oder einen steifen Nacken?“</td><td>Subarachnoidalblutung, Meningitis</td></tr>
+<tr><td>„Hat er Diabetes, Leber- oder Nierenkrankheit?“</td><td>Stoffwechselkoma</td></tr>
+<tr><td>„Lagen Tabletten, Spritzen oder Flaschen herum? Gab es einen Ofen oder Grill im Raum?“</td><td>Vergiftung, Kohlenmonoxid; an Suizidversuch denken</td></tr>
+<tr><td>„Hat er einen Shunt im Kopf?“</td><td>Verschluss oder Infektion</td></tr></table>
+<p>Bei Gangstörung im Alter: „Haben Sie das Gefühl, am Boden zu kleben? Verlieren Sie Urin? Seit wann vergessen Sie mehr?“</p>
+<p class="kt"><b>Merke:</b> „Zuletzt normal gesehen“, Sturz, Blutverdünner, Diabetes, Medikamente: diese fünf Punkte immer erfragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst ABCDE:</b> Atemweg, Atmung, Kreislauf, Nervensystem, Entkleiden. Jedes Problem sofort behandeln, dann weitergehen. Der Blutzucker gehört in die erste Minute.</p>
+<p><b>Glasgow Coma Scale (GCS)</b> – ansprechen, dann anfassen, dann Schmerzreiz (Trapezmuskel kneifen). Die beste Antwort zählt:</p>
+<table><tr><th>Punkte</th><th>Augen</th><th>Sprache</th><th>Motorik</th></tr>
+<tr><td>6</td><td>–</td><td>–</td><td>befolgt Aufforderung</td></tr>
+<tr><td>5</td><td>–</td><td>orientiert</td><td>gezielte Abwehr</td></tr>
+<tr><td>4</td><td>spontan</td><td>verwirrt</td><td>ungezielte Abwehr</td></tr>
+<tr><td>3</td><td>auf Ansprache</td><td>einzelne Wörter</td><td>Beugen</td></tr>
+<tr><td>2</td><td>auf Schmerz</td><td>Laute</td><td>Strecken</td></tr>
+<tr><td>1</td><td>keine</td><td>keine</td><td>keine</td></tr></table>
+<ul><li><b>Pupillen:</b> beidseits stecknadelklein: Opioide oder Brückenblutung. Einseitig weit: Einklemmung.</li>
+<li><b>Seitenvergleich:</b> Bewegt sich ein Arm weniger, spricht das für einen Herd im Gehirn.</li>
+<li><b>Meningismus:</b> Kopf passiv beugen. Nie bei möglicher Halsverletzung.</li>
+<li><b>Körper:</b> Zungenbiss, Einstiche, Prellmarken, Petechien, Gelbsucht, Geruch, Temperatur.</li></ul>
+<p class="kt"><b>Merke:</b> GCS immer einzeln notieren, zum Beispiel A2 V2 M4 = 8. Ab 8 oder weniger fehlt oft der Schutz der Atemwege.</p>` },
+    { h: '7. Diagnostik', html: `<table><tr><th>Untersuchung</th><th>Warum?</th><th>Was folgt?</th></tr>
+<tr><td><b>Blutzucker</b> sofort</td><td>Sekunden, leicht behandelbar</td><td>niedrig: Glukose</td></tr>
+<tr><td><b>Blutgasanalyse</b></td><td>CO₂, Sauerstoff, Laktat, Natrium, Kohlenmonoxid</td><td>Hyperkapnie: Beatmung</td></tr>
+<tr><td><b>Labor</b></td><td>Blutbild, Niere, Leber, Gerinnung, Entzündung, Alkohol, Ammoniak</td><td>Ursache behandeln</td></tr>
+<tr><td><b>EKG</b></td><td>Rhythmus, Vergiftung</td><td>Monitor</td></tr>
+<tr><td><b>cCT, meist mit Gefäßen</b></td><td>Blutung, Hydrozephalus, Schwellung, Basilarisverschluss</td><td>Neurochirurgie oder Stroke Unit</td></tr>
+<tr><td><b>Lumbalpunktion</b></td><td>Meningitis, Enzephalitis</td><td>erst <b>nach</b> dem cCT</td></tr>
+<tr><td><b>EEG</b></td><td>Koma ohne Erklärung</td><td>Anfall ohne sichtbare Zuckungen behandeln</td></tr></table>
+<p><b>Warum CT vor Punktion?</b> Bei einer Raumforderung sinkt durch die Punktion unten der Druck, das Gehirn rutscht nach und wird eingeklemmt. Bei Meningitisverdacht wartet das Antibiotikum aber nicht auf das CT.</p>
+<p><b>Normaldruckhydrozephalus:</b> MRT zeigt weite Ventrikel und enge Furchen am Scheitel. Dann 30–50 ml Liquor ablassen (<b>Spinal-Tap-Test</b>) und den Gang vorher und nachher messen.</p>
+<p class="kt"><b>Merke:</b> Blutzucker, Blutgase, cCT. Lumbalpunktion bei Bewusstseinsstörung erst nach dem Bild.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Pupillen, Seitenzeichen und Verlauf führen schnell zur richtigen Gruppe:</p>
+<table class="mix"><tr><th>Ursache</th><th>Typischer Hinweis</th><th>Beweis</th></tr>
+<tr><td><b>Hypoglykämie</b></td><td>schwitzig, Diabetes; kann Lähmung nachahmen</td><td>Blutzucker</td></tr>
+<tr><td><b>Opioide</b></td><td>enge Pupillen, langsame Atmung</td><td>Besserung nach Naloxon</td></tr>
+<tr><td><b>Hirnblutung, Hämatom</b></td><td>Seitenzeichen, weite Pupille, Sturz</td><td>cCT</td></tr>
+<tr><td><b>Basilarisverschluss</b></td><td>plötzlich, Augen- und Schluckstörung, beide Seiten schwach</td><td>CT-Angiographie</td></tr>
+<tr><td><b>Meningitis</b></td><td>Fieber, steifer Nacken, Petechien</td><td>Blutkulturen, Liquor</td></tr>
+<tr><td><b>Postiktal</b></td><td>Zungenbiss, wird langsam wacher</td><td>Verlauf, EEG</td></tr>
+<tr><td><b>Leberkoma</b></td><td>Gelbsucht, Aszites, flatternde Hände vorher</td><td>Leberwerte, Ammoniak</td></tr>
+<tr><td><b>Kohlenmonoxid</b></td><td>mehrere Betroffene, Ofen; Pulsoxymeter falsch normal</td><td>CO-Hämoglobin</td></tr></table>
+<p><b>Normaldruckhydrozephalus oder Parkinson?</b> Beide gehen kleinschrittig. Beim Hydrozephalus ist der Gang breitbeinig, die Arme schwingen mit, Zittern fehlt meist.</p>
+<p class="kt"><b>Merke:</b> Symmetrisch mit erhaltener Pupillenreaktion: eher Stoffwechsel oder Gift. Seitenzeichen oder ungleiche Pupillen: eher Herd im Gehirn.</p>` },
+    { h: '9. Therapie', html: `<p><b>Sofort behandelbare Ursachen:</b></p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Beachten</th></tr>
+<tr><td><b>Glukose 40 %</b></td><td>20–60 ml i. v.</td><td>Sicherer Zugang (Gewebeschaden); Blutzucker nach 5 Minuten prüfen</td></tr>
+<tr><td><b>Thiamin</b></td><td>mindestens 100 mg i. v., bei Alkohol oder Mangelernährung</td><td>vor oder mit Glukose; Glukose nie verzögern; selten Anaphylaxie</td></tr>
+<tr><td><b>Naloxon</b></td><td>0,4–2 mg langsam i. v., bei Abhängigen kleinere Schritte; alle 2–3 Minuten wiederholbar</td><td>Wirkt kürzer als viele Opioide: überwachen. Entzug möglich</td></tr></table>
+<p><b>Hirndruck – Stufen:</b></p>
+<ol><li><b>Basis:</b> Oberkörper 30° hoch, Kopf gerade (Venenabfluss), Schmerz und Unruhe behandeln, Sauerstoff, Temperatur, Zucker und Natrium normal halten. CO₂ 35–40 mmHg, weil CO₂ Hirngefäße weitet.</li>
+<li><b>Blutdruck sichern:</b> Ziel CPP etwa 60–70 mmHg.</li>
+<li><b>Osmotherapie:</b> Mannitol 0,25–1 g/kg über 15–20 Minuten oder hypertone Kochsalzlösung. Sie zieht Wasser aus dem Gehirn.</li>
+<li><b>Ursache beseitigen:</b> Hämatom entlasten, externe Ventrikeldrainage, notfalls Schädelknochen entfernen (Dekompressionskraniektomie).</li></ol>
+<p><b>Mannitol:</b> nicht bei Anurie, Lungenödem oder schwerer Herzinsuffizienz. Natrium, Osmolalität und Nierenwerte kontrollieren.</p>
+<p><b>Dexamethason</b> nur beim Tumorödem, nie beim Trauma. <b>Hyperventilation</b> nur kurz bei drohender Einklemmung: Sie verengt Hirngefäße und kann einen Infarkt machen.</p>
+<p><b>Hydrozephalus:</b> akut externe Ventrikeldrainage, dauerhaft Shunt in den Bauchraum. Beim Verschluss kann auch ein endoskopisches Loch im Ventrikelboden helfen.</p>
+<p class="kt"><b>Merke:</b> Hirndruck: lagern, Schmerz nehmen, Blutdruck halten, Mannitol, Neurochirurgie. Kortison nur beim Tumorödem.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Szene:</b> Der Rettungsdienst meldet: „Mann, 58, bewusstlos gefunden, GCS 7, Ankunft in fünf Minuten.“ Was tun Sie?</p>
+<ol><li><b>Schockraum</b> (Raum für Lebensbedrohte) vorbereiten; Oberarzt und Anästhesie <b>vor</b> der Ankunft rufen.</li>
+<li><b>Übergabe</b> anhören, dann ABCDE. Die Pflege schließt den Monitor an und misst Blutzucker.</li>
+<li><b>Zwei Zugänge</b>, Labor, Blutgase, EKG. GCS und Pupillen <b>vor</b> der Narkose notieren – danach sind sie nicht mehr beurteilbar.</li>
+<li><b>Atemweg:</b> Intubation durch die Anästhesie, wenn Schutzreflexe fehlen und keine schnelle Umkehr möglich ist.</li>
+<li><b>cCT</b> mit Arzt und Monitor, danach Neurochirurgie, Intensivstation oder Stroke Unit.</li></ol>
+<p><b>Auf Station:</b> „Neurokontrollen“ heißt: Die Pflege prüft GCS, Pupillen und Kraft anfangs etwa stündlich. Fällt der GCS um 2 Punkte, kommt der Arzt sofort.</p>
+<p><b>Einwilligung:</b> Bewusstlose können nicht zustimmen. Im Notfall gilt der mutmaßliche Wille (§ 630d BGB). Fragen Sie nach Patientenverfügung und Vertretung.</p>
+<p class="kt"><b>Merke:</b> Oberarzt sofort bei GCS ≤ 8, ungleichen Pupillen, GCS-Abfall um 2 Punkte oder Koma ohne klare Ursache.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Die Pupille wird plötzlich weit – was zuerst?</b> Hilfe rufen, Atemweg sichern, Oberkörper hoch, Mannitol, kurz stärker beatmen, sofort cCT und Neurochirurgie. Hohen Blutdruck nicht senken: Er hält das Gehirn noch durchblutet.</p>
+<ul><li><b>Aspiration:</b> Erbrochenes gelangt in die Lunge. Atmet der Patient sicher: stabile Seitenlage.</li>
+<li><b>Shunt-Verschluss:</b> Kopfschmerz, Erbrechen, Schläfrigkeit – Notfall für die Neurochirurgie.</li>
+<li><b>Shunt-Infektion:</b> Fieber, Nackensteife, gerötete Haut über dem Schlauch.</li>
+<li><b>Überdrainage:</b> Kopfschmerz im Stehen, Gefahr eines Subduralhämatoms.</li></ul>
+<p class="kt"><b>Merke:</b> Shunt-Träger mit Kopfschmerz, Erbrechen oder Schläfrigkeit: Shunt-Problem, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Startsatz:</b> „Ich gehe nach ABCDE vor, rufe Hilfe und messe sofort den Blutzucker. Danach erhebe ich GCS, Pupillen und Seitenzeichen und veranlasse Blutgase, Labor und ein cCT.“</p>
+<p><b>Typische Fallen:</b></p>
+<ul><li>Lumbalpunktion vor dem cCT: Einklemmungsgefahr.</li>
+<li>„Er ist nur betrunken“: ohne Untersuchung und Verlauf nie sagen.</li>
+<li>Dexamethason beim Schädel-Hirn-Trauma: erhöht die Sterblichkeit.</li>
+<li>Blutdruck beim Cushing-Reflex senken: Hirndurchblutung bricht ein.</li></ul>
+<p class="kt"><b>Merke:</b> Erst Leben sichern, dann Zucker, dann Bild. Diese Reihenfolge wollen Prüfer hören.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>cCT</dt><dd>kraniale Computertomographie</dd><dt>CO</dt><dd>Kohlenmonoxid</dd><dt>CO₂</dt><dd>Kohlendioxid</dd><dt>CPP</dt><dd>zerebraler Perfusionsdruck</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EEG</dt><dd>Elektroenzephalographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>EVD</dt><dd>externe Ventrikeldrainage</dd><dt>GCS</dt><dd>Glasgow Coma Scale</dd><dt>ICP</dt><dd>intrakranieller Druck</dd><dt>LP</dt><dd>Lumbalpunktion</dd><dt>MAP</dt><dd>mittlerer arterieller Druck</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>SHT</dt><dd>Schädel-Hirn-Trauma</dd></dl>` }
+  ],
   updates: [
     { text: 'Quelle nennt Hypothermie und milde Hyperventilation als Hirndrucktherapie: Prophylaktische Hypothermie wird nicht mehr empfohlen; Ziel ist Normothermie. Hyperventilation nur kurzzeitig als Überbrückung bei drohender Einklemmung.', ref: 'Brain Trauma Foundation (2016) / S2e SHT (DGNC 2015)' },
-    { text: 'Quelle: ICP-Ziel < 20 mmHg – neuere Empfehlungen nennen als Behandlungsschwelle ca. 22 mmHg; zusätzlich Ziel-CPP 60–70 mmHg.', ref: 'Brain Trauma Foundation (2016)' },
+    { text: 'ICP-Ziel < 20 mmHg (Quelle) entspricht der DGN-Leitlinie 2023, die zudem einen CPP über 60 mmHg nennt. Die Brain Trauma Foundation behandelt beim SHT erst ab 22 mmHg, Ziel-CPP 60–70 mmHg.', ref: 'DGN S1 Intrakranieller Druck (2023); Brain Trauma Foundation (2016)' },
     { text: 'Glukokortikoide senken den Hirndruck nur beim vasogenen Tumorödem; beim SHT sind sie schädlich.', ref: 'S2e-Leitlinie SHT (DGNC 2015)' }
   ],
   notes: {
@@ -111,7 +235,21 @@ STUDY_CONTENT.add({
     'LP': 'Lumbalpunktion: Mit einer dünnen Nadel wird zwischen den unteren Lendenwirbeln Nervenwasser (Liquor) entnommen. Vorher müssen Hirndruck und Gerinnungsstörung bedacht werden.',
     'OP': 'Operation.',
     'SHT': 'Schädel-Hirn-Trauma: Verletzung von Schädel und Gehirn durch Gewalt, zum Beispiel Sturz oder Unfall. Einteilung nach der Glasgow Coma Scale in leicht, mittelschwer und schwer.',
-    'cCT': 'Kraniale Computertomographie, also CT des Schädels. Schnell verfügbar und sehr gut zum Erkennen von Blutung, Hydrozephalus und Raumforderung.'
+    'cCT': 'Kraniale Computertomographie, also CT des Schädels. Schnell verfügbar und sehr gut zum Erkennen von Blutung, Hydrozephalus und Raumforderung.',
+    'Formatio reticularis': 'Netz aus Nervenzellen im Hirnstamm, das die Hirnrinde wach hält – wie ein Lichtschalter. Wird es gequetscht oder vergiftet, verliert der Patient das Bewusstsein.',
+    'Plexus choroideus': 'Gefäßgeflecht in den Hirnkammern, das den Liquor bildet, etwa einen halben Liter am Tag.',
+    'Aquädukt': 'Enger Kanal zwischen dritter und vierter Hirnkammer. Er ist die häufigste Engstelle: Schon ein kleiner Tumor kann ihn verschließen und den Liquor stauen.',
+    'Stauungspapille': 'Der Sehnervenkopf ist bei der Augenspiegelung unscharf und geschwollen, weil der Hirndruck auf den Sehnerv übertragen wird. Sie entsteht erst nach Stunden bis Tagen und fehlt daher bei akutem Hirndruck oft.',
+    'Schockraum': 'Speziell ausgestatteter Raum der Notaufnahme für lebensbedrohlich Kranke. Das Team mehrerer Fächer wartet schon bei Ankunft und arbeitet nach ABCDE.',
+    'Spinal-Tap-Test': 'Probeweise werden 30–50 ml Liquor am Rücken abgelassen. Vorher und in den Stunden bis Tagen danach misst man Gehzeit und Schrittzahl, zum Beispiel über 10 Meter. Bessert sich der Gang, hilft wahrscheinlich ein Shunt.',
+    'Basilarisverschluss': 'Verschluss der Arterie, die den Hirnstamm versorgt. Der Patient kann plötzlich bewusstlos werden. Ohne schnelle Lyse oder Thrombektomie sehr hohe Sterblichkeit. Man sieht ihn nur mit Gefäßdarstellung.',
+    'mutmaßliche Wille': 'Was der Patient vermutlich wollen würde, wenn er sprechen könnte. Bei Lebensgefahr darf der Arzt danach handeln, solange keine Patientenverfügung und kein Vertreter rechtzeitig erreichbar ist.',
+    'Aspiration': 'Mageninhalt oder Speichel gelangt in die Atemwege, weil Husten- und Schluckreflex fehlen. Folgen sind Atemnot und Lungenentzündung.',
+    'EKG': 'Elektrokardiogramm: zeichnet die elektrische Herzaktivität auf. Bei Bewusstlosen wichtig, weil Rhythmusstörungen und manche Vergiftungen darin sichtbar sind.',
+    'MRT': 'Magnetresonanztomographie: Schichtbilder mit Magnetfeld, ohne Röntgenstrahlen. Zeigt Hirngewebe genauer als das CT, dauert aber länger. Vorher nach Herzschrittmacher und Metall fragen.',
+    'CO₂': 'Kohlendioxid, das Abfallgas der Atmung. Zu viel davon macht schläfrig und weitet die Hirngefäße, der Hirndruck steigt.',
+    'BGB': 'Bürgerliches Gesetzbuch. Die Paragrafen 630a bis 630h regeln Behandlung, Aufklärung und Einwilligung.',
+    'DGN': 'Deutsche Gesellschaft für Neurologie. Sie schreibt die deutschen Leitlinien zu Krankheiten des Nervensystems, zum Beispiel zum Hirndruck (2023).'
   },
   flashcards: [
     { q: 'Unterschied Somnolenz, Sopor, Koma?', a: 'Somnolenz: leicht erweckbar; Sopor: nur durch starke Reize kurz erweckbar; Koma: nicht erweckbar.' },
@@ -125,14 +263,42 @@ STUDY_CONTENT.add({
     { q: 'Wann wirkt Dexamethason gegen Hirnödem?', a: 'Beim vasogenen Ödem um Tumoren/Metastasen – nicht beim SHT oder Infarkt.' },
     { q: 'Hakim-Trias des Normaldruckhydrozephalus?', a: 'Gangstörung, Demenz, Harninkontinenz.' },
     { q: 'Diagnostischer Test beim Normaldruckhydrozephalus?', a: 'Liquorablassversuch (Spinal-Tap-Test) mit Besserung des Gangs.' },
-    { q: 'Was ist ein Hydrocephalus e vacuo?', a: 'Ventrikelerweiterung durch Hirnatrophie, ohne erhöhten Hirndruck.' }
+    { q: 'Was ist ein Hydrocephalus e vacuo?', a: 'Ventrikelerweiterung durch Hirnatrophie, ohne erhöhten Hirndruck.' },
+    { q: 'Warum macht ein kleiner Infarkt in einer Großhirnhälfte meist kein Koma?', a: 'Für Wachheit genügen das Wecksystem im Hirnstamm und eine arbeitende Hirnhälfte.' },
+    { q: 'MAP 80 mmHg, ICP 30 mmHg: Wie hoch ist der CPP, und reicht das?', a: '50 mmHg – zu niedrig, Ziel etwa 60–70 mmHg.' },
+    { q: 'Warum bei Hirndruck den Oberkörper hoch und den Kopf gerade lagern?', a: 'Das venöse Blut fließt besser ab, der Druck im Schädel sinkt.' },
+    { q: 'Warum cCT vor der Lumbalpunktion bei Bewusstseinsstörung?', a: 'Bei einer Raumforderung kann die Punktion eine Einklemmung auslösen.' },
+    { q: 'Koma, stecknadelkleine Pupillen, langsame Atmung: Verdacht und Gegenmittel?', a: 'Opioidvergiftung; Beatmung und Naloxon titriert i. v. Danach überwachen, weil es kürzer wirkt als viele Opioide.' },
+    { q: 'Dosis Mannitol bei erhöhtem Hirndruck?', a: '0,25–1 g/kg als Kurzinfusion über 15–20 Minuten; Natrium, Osmolalität und Niere kontrollieren.' },
+    { q: 'GCS: Augen auf Schmerz, unverständliche Laute, gezielte Abwehr?', a: '2 + 2 + 5 = 9.' },
+    { q: 'Patient mit Shunt hat Kopfschmerz, Erbrechen und wird schläfrig. Woran denken?', a: 'Shunt-Verschluss mit Hirndruck: sofort cCT und Neurochirurgie.' }
   ],
   pruefung: [
     { q: 'Sie werden zu einem bewusstlos aufgefundenen Patienten gerufen. Wie gehen Sie vor?', a: 'Ich gehe nach dem ABCDE-Schema vor, sichere die Atemwege, prüfe Atmung und Kreislauf und lege einen Zugang. Sofort bestimme ich den Blutzucker, weil eine Hypoglykämie rasch behandelbar ist. Danach erhebe ich den GCS, beurteile Pupillen, Meningismus, Lateralisationszeichen und suche nach Verletzungen, Einstichstellen oder Geruch nach Alkohol. Bei einem GCS von 8 oder weniger sichere ich die Atemwege durch Intubation. Diagnostisch folgen Labor mit Elektrolyten, Leber- und Nierenwerten, Blutgasanalyse und Toxikologie, ein cCT und je nach Verdacht Lumbalpunktion und EEG.' },
     { q: 'Wie behandeln Sie einen erhöhten Hirndruck?', a: 'Zuerst lagere ich den Oberkörper 30 Grad hoch mit dem Kopf in Mittelstellung und sorge für Normoxie, Normokapnie, Normothermie und Normoglykämie sowie ausreichende Analgosedierung. Der Blutdruck muss hoch genug sein, damit der zerebrale Perfusionsdruck bei etwa 60–70 mmHg liegt. Als Osmotherapie gebe ich Mannitol oder hypertone Kochsalzlösung. Entscheidend ist die Behandlung der Ursache, etwa die Entlastung eines Hämatoms, eine Ventrikeldrainage beim Hydrozephalus oder eine Dekompressionskraniektomie. Eine kurze Hyperventilation setze ich nur als Überbrückung bei drohender Einklemmung ein, Kortison nur beim Tumorödem.' },
-    { q: 'Ein 76-jähriger Mann hat seit Monaten einen kleinschrittigen Gang, wird vergesslich und ist inkontinent. Woran denken Sie?', a: 'Diese Trias aus Gangstörung, kognitiven Defiziten und Harninkontinenz spricht für einen Normaldruckhydrozephalus. Ich veranlasse eine Bildgebung mit cCT oder besser MRT, die erweiterte Ventrikel bei engen hochparietalen Furchen zeigt. Zur Sicherung führe ich einen Liquorablassversuch mit etwa 30–50 ml durch und dokumentiere das Gangbild vorher und nachher. Bessert sich der Gang, ist ein ventrikuloperitonealer Shunt angezeigt. Differenzialdiagnostisch denke ich an Morbus Parkinson, vaskuläre Enzephalopathie und Alzheimer-Demenz.' }
+    { q: 'Ein 76-jähriger Mann hat seit Monaten einen kleinschrittigen Gang, wird vergesslich und ist inkontinent. Woran denken Sie?', a: 'Diese Trias aus Gangstörung, kognitiven Defiziten und Harninkontinenz spricht für einen Normaldruckhydrozephalus. Ich veranlasse eine Bildgebung mit cCT oder besser MRT, die erweiterte Ventrikel bei engen hochparietalen Furchen zeigt. Zur Sicherung führe ich einen Liquorablassversuch mit etwa 30–50 ml durch und dokumentiere das Gangbild vorher und nachher. Bessert sich der Gang, ist ein ventrikuloperitonealer Shunt angezeigt. Differenzialdiagnostisch denke ich an Morbus Parkinson, vaskuläre Enzephalopathie und Alzheimer-Demenz.' },
+    { q: 'Ein Patient mit bekanntem Hirntumor wird schläfrig, und die rechte Pupille ist plötzlich weit und lichtstarr. Was passiert hier, und was tun Sie?', a: 'Das ist eine drohende obere Einklemmung: Der Schläfenlappen drückt auf den rechten Nervus oculomotorius und den Hirnstamm. Ich rufe sofort Oberarzt, Anästhesie und Neurochirurgie und sichere die Atemwege. Ich lagere den Oberkörper 30 Grad hoch, den Kopf gerade, und gebe Mannitol. Zur Überbrückung kann kurz hyperventiliert werden. Wegen des vasogenen Tumorödems gebe ich zusätzlich Dexamethason. Parallel folgt ein Notfall-cCT, danach entscheidet die Neurochirurgie über die Entlastung.' },
+    { q: 'Welche Formen des Hydrozephalus kennen Sie, und wie werden sie behandelt?', a: 'Beim Hydrocephalus occlusus ist der Abfluss verlegt, zum Beispiel durch einen Tumor oder eine Blutung. Er kann schnell lebensgefährlich werden und braucht akut eine externe Ventrikeldrainage. Beim Hydrocephalus malresorptivus ist die Aufnahme des Liquors gestört, oft nach Subarachnoidalblutung oder Meningitis; dauerhaft hilft ein Shunt. Der Normaldruckhydrozephalus zeigt Gangstörung, Demenz und Inkontinenz; bessert der Liquorablassversuch den Gang, empfiehlt man einen ventrikuloperitonealen Shunt. Der Hydrocephalus e vacuo entsteht durch Hirnatrophie und braucht keinen Shunt.' }
   ],
   mcqs: [
-    { q: 'Welche Maßnahme ist bei erhöhtem Hirndruck nach SHT nicht empfohlen?', options: ['Oberkörperhochlagerung 30°', 'Hochdosis-Glukokortikoide', 'Osmotherapie mit Mannitol', 'Normokapnie'], answer: 1, explain: 'A, C und D gehören zur leitliniengerechten Hirndrucktherapie. B richtig: Glukokortikoide erhöhen beim SHT die Mortalität und wirken nur beim vasogenen Tumorödem.' }
-  ]
+    { q: 'Welche Maßnahme ist bei erhöhtem Hirndruck nach SHT nicht empfohlen?', options: ['Oberkörperhochlagerung 30°', 'Hochdosis-Glukokortikoide', 'Osmotherapie mit Mannitol', 'Normokapnie'], answer: 1, explain: 'A, C und D gehören zur leitliniengerechten Hirndrucktherapie. B richtig: Glukokortikoide erhöhen beim SHT die Mortalität und wirken nur beim vasogenen Tumorödem.' },
+    { q: 'Eine 72-jährige Diabetikerin ist bewusstlos und schwitzt, der rechte Arm bewegt sich weniger. Was tun Sie nach Sicherung von Atmung und Kreislauf zuerst?', options: ['cCT anmelden', 'Blutzucker messen', 'Lumbalpunktion', 'Lyse vorbereiten'], answer: 1, explain: 'B richtig: Eine Hypoglykämie kann eine Halbseitenlähmung nachahmen und ist in Minuten behandelbar. A falsch als erster Schritt: Das cCT folgt, wenn der Zucker normal ist oder die Lähmung bleibt. C falsch: Bei Bewusstseinsstörung erst nach dem Bild. D falsch: Vor einer Lyse müssen Unterzucker und Blutung ausgeschlossen sein. Merkhilfe: erst Zucker, dann Bild.' },
+    { q: 'Ein Patient öffnet die Augen auf Schmerzreiz, gibt unverständliche Laute von sich und wehrt ungezielt ab. Welcher GCS-Wert und welche Folge sind richtig?', options: ['GCS 6 – beobachten', 'GCS 8 – Atemwegssicherung prüfen', 'GCS 10 – Normalstation', 'GCS 12 – Entlassung mit Aufklärung'], answer: 1, explain: 'B richtig: Augen 2 + Sprache 2 + Motorik 4 = 8; die Schutzreflexe sind unsicher. A falsch: falsch addiert, und Beobachten allein genügt nicht. C und D falsch: zu hohe Punktzahl; so würde ein Schwerkranker unterschätzt. Merkhilfe: Augen 4, Sprache 5, Motorik 6.' },
+    { q: 'Ein beatmeter Patient mit Hirndruck hat ein paCO₂ von 55 mmHg. Warum ist das schädlich?', options: ['CO₂ verengt die Hirngefäße', 'CO₂ steigert die Liquoraufnahme', 'CO₂ erweitert die Hirngefäße, der Hirndruck steigt', 'CO₂ senkt den Blutdruck im Schädel'], answer: 2, explain: 'C richtig: Hohes CO₂ weitet die Hirngefäße, das Blutvolumen im starren Schädel nimmt zu. A falsch: Das macht niedriges CO₂, dabei droht Minderdurchblutung. B falsch: Einen solchen nützlichen Effekt gibt es nicht. D falsch: Der Druck im Schädel steigt. Merkhilfe: CO₂ hoch = Gefäße weit = Druck hoch.' },
+    { q: 'Ein 77-jähriger Mann geht kleinschrittig und breitbeinig, ist vergesslich und inkontinent. Das MRT zeigt weite Ventrikel und enge Furchen am Scheitel. Was ist der nächste Schritt?', options: ['Levodopa auf Dauer', 'Sofort externe Ventrikeldrainage', 'Keine Diagnostik, normale Alterung', 'Dexamethason', 'Liquorablassversuch mit Gangprüfung vorher und nachher'], answer: 4, explain: 'E richtig: Bessert sich der Gang nach 30–50 ml Liquorentnahme, spricht das für einen Nutzen durch den Shunt. A falsch: Das Bild passt nicht zu Parkinson. B falsch: Die Drainage ist für akuten Hirndruck gedacht. C falsch: Diese Demenzform ist behandelbar. D falsch: Es gibt kein Tumorödem. Merkhilfe: Gang, Gedächtnis, Blase – erst ablassen, dann Shunt.' }
+  ],
+  fall: {
+    titel: 'Bewusstlos in der Wohnung – betrunken oder Hirnblutung?',
+    grund: 'Herr M., 58 Jahre, wird vom Rettungsdienst bewusstlos und mit Alkoholgeruch in den Schockraum gebracht.',
+    anamnese: 'Der Patient antwortet nicht, deshalb Fremdanamnese mit der Schwester am Telefon. „Wann war er zuletzt normal?“ – „Gestern Abend hat er noch mit mir telefoniert, aber über Kopfschmerzen geklagt.“ „Ist er gestürzt?“ – „Ja, vorgestern auf der Treppe. Er war kurz weg und wollte nicht zum Arzt.“ „Welche Medikamente nimmt er?“ – „Apixaban wegen Vorhofflimmern und etwas gegen Bluthochdruck.“ „Trinkt er Alkohol?“ – „Ja, jeden Tag Bier.“ „Hat er Diabetes oder Epilepsie?“ – „Nein.“ Der Rettungsdienst berichtet: Blutzucker 104 mg/dl, keine Tablettenpackungen, kein Ofen im Raum, erster GCS 9.',
+    befunde: 'Atemweg frei, aber schnarchende Atmung; Atemfrequenz 12/min, Sauerstoffsättigung 92 %. Blutdruck 188/96 mmHg, Puls 54/min, Temperatur 36,2 °C. GCS 7: Augen auf Schmerz 2, unverständliche Laute 2, Beugen 3. Linke Pupille weit und lichtstarr, rechte eng und reagiert. Rechter Arm und rechtes Bein bewegen sich kaum. Prellmarke links an der Schläfe. Kein Zungenbiss.',
+    diagnostik: 'Blutzucker 101 mg/dl. Blutgasanalyse: paCO₂ 50 mmHg, Laktat 1,8 mmol/l, Natrium 137 mmol/l, kein erhöhtes CO-Hämoglobin. Alkohol 1,1 ‰. cCT: sichelförmiges akutes Subduralhämatom links, 16 mm breit, Mittellinie 11 mm nach rechts verschoben, linker Ventrikel zusammengedrückt. Halswirbelsäule im CT ohne Bruch. Apixaban-Spiegel erhöht.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Herrn M., 58 Jahre, vorstellen, der bewusstlos in seiner Wohnung gefunden wurde. Vor zwei Tagen ist er unter Apixaban auf der Treppe gestürzt, gestern klagte er über Kopfschmerzen. Bei Aufnahme war der GCS 7, die linke Pupille weit und lichtstarr, rechts bestand eine Hemiparese. Blutdruck 188/96 mmHg und Puls 54/min passen zu einem Cushing-Reflex. Der Blutzucker war normal, und 1,1 Promille Alkohol erklären dieses Koma nicht. Das cCT zeigt ein akutes Subduralhämatom links mit 11 mm Mittellinienverlagerung. Es handelt sich um eine obere Einklemmung. Der Patient ist intubiert, hat Mannitol erhalten, die Apixaban-Wirkung wird aufgehoben, und die Neurochirurgie bereitet die Notfalloperation vor.',
+      diagnose: 'Akutes Subduralhämatom links unter Apixaban mit Hirndruck und oberer (transtentorieller) Einklemmung.',
+      ddx: 'Alkoholvergiftung (1,1 ‰ zu wenig, erklärt keine einseitig weite Pupille); Hypoglykämie (Blutzucker normal); Opioidvergiftung (beide Pupillen wären eng); intrazerebrale Blutung (klinisch gleich, cCT zeigt die Blutung außerhalb des Gehirns); postiktaler Zustand (kein Zungenbiss, Pupillenbefund passt nicht).',
+      vorgehen: 'Schritt 1: Nach der Voranmeldung ruft der Assistenzarzt Oberarzt, Anästhesie und Neurochirurgie schon vor der Ankunft. Schritt 2: ABCDE mit Schutz der Halswirbelsäule, weil ein Sturz vorausging. Schritt 3: Blutzucker normal, also weiter suchen. Schritt 4: GCS und Pupillen vor der Narkose dokumentieren. Befund: weite Pupille links, Schwäche rechts. Interpretation: Druck von links auf den Nervus oculomotorius. Verdacht: Hämatom mit Einklemmung. Schritt 5: Intubation durch die Anästhesie, weil Schutzreflexe fehlen und CO₂ den Hirndruck erhöht. Schritt 6: Mannitol noch vor dem cCT, denn jede Minute zählt. Schritt 7: cCT mit Halswirbelsäule in ärztlicher Begleitung. Die Einwilligung ist nicht möglich: Es gilt der mutmaßliche Wille, die Schwester wird informiert, eine Patientenverfügung erfragt und alles dokumentiert.',
+      therapie: 'Oberkörper 30° hoch, Kopf gerade, Analgosedierung, paCO₂ 35–40 mmHg, Blutdruck nicht abrupt senken. Mannitol 0,25–1 g/kg i. v. Gerinnung sofort optimieren: Apixaban-Wirkung nach Hausstandard mit Prothrombinkomplex-Konzentrat oder spezifischem Antidot aufheben, Rücksprache mit der Gerinnungsmedizin. Notfall-Kraniotomie zur Entlastung, anschließend Intensivstation mit Hirndruckmessung und Ziel-CPP etwa 60–70 mmHg. Thiamin und Beobachtung auf Alkoholentzug. Kein Dexamethason, weil es beim Trauma schadet. Kontroll-cCT nach der Operation. Über den Neubeginn der Antikoagulation entscheiden Neurochirurgie und Kardiologie gemeinsam. Danach neurologische Frührehabilitation; der Sozialdienst wird früh eingeschaltet.'
+    }
+  }
 });
