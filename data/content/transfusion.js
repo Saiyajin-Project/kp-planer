@@ -28,7 +28,7 @@ STUDY_CONTENT.add({
     { h: 'Erythrozytenkonzentrate (EK)', points: [
       'Leukozytendepletiert in Additivlösung; Lagerung bei 2–6 °C, Haltbarkeit je nach Additivlösung ca. 5–7 Wochen; einmal angestochen innerhalb von 6 h transfundieren',
       '1 EK hebt das Hb beim Erwachsenen um ca. 1 g/dl (Hkt ca. 3 %)',
-      'Akute Anämie: Hb ≤ 6 g/dl → Transfusion in der Regel unabhängig von der Kompensation; 6–8 g/dl → bei Zeichen anämischer Hypoxie (Tachykardie, Hypotonie, Laktat ↑, EKG-Ischämie) oder eingeschränkter Kompensation/Risikofaktoren (KHK, Herzinsuffizienz, zerebrovaskuläre Erkrankung); 8–10 g/dl → nur bei manifester anämischer Hypoxie; > 10 g/dl → in der Regel keine Transfusion',
+      'Akute Anämie: Hb < 7 g/dl → Transfusion in der Regel ja; 7 bis < 8 g/dl → bei Zeichen anämischer Hypoxie (Tachykardie, Hypotonie, Laktat ↑, EKG-Ischämie) oder eingeschränkter Kompensation/Risikofaktoren (KHK, Herzinsuffizienz, zerebrovaskuläre Erkrankung); 8 bis < 10 g/dl → nur bei manifester anämischer Hypoxie; ≥ 10 g/dl → in der Regel keine Transfusion',
       'Chronische Anämie: Indikation individuell nach Symptomen und Begleiterkrankungen, Ursache behandeln (Eisen, B12, Folsäure)',
       'Bestrahlte EK (Prävention der transfusionsassoziierten Graft-versus-Host-Erkrankung): Stammzelltransplantation, schwere Immundefekte, bestimmte Chemotherapien, Blut von Blutsverwandten; gewaschene EK z. B. bei IgA-Mangel mit Anti-IgA-Antikörpern',
       'Notfall mit unbekannter Blutgruppe: ungekreuzte EK der Gruppe 0 RhD negativ (bei Männern und älteren Frauen ggf. 0 RhD positiv), Blutproben vorher abnehmen'
@@ -60,7 +60,7 @@ STUDY_CONTENT.add({
     { text: 'Rechtsmedizin-Skript: Transfusionszwischenfälle „ans Gesundheitsamt nach Infektionsschutzgesetz“ melden. Richtig: Meldung nach § 16 TFG an Transfusionsverantwortlichen/-beauftragten, pharmazeutischen Unternehmer und bei schwerwiegenden Reaktionen an das Paul-Ehrlich-Institut; nur eine meldepflichtige Infektion (z. B. HIV, Hepatitis) geht zusätzlich nach IfSG an Gesundheitsamt bzw. RKI.', ref: 'Transfusionsgesetz § 16; Richtlinie Hämotherapie (BÄK 2023)' },
     { text: 'Rechtsmedizin-Skript: allergische Reaktionen „durch Kreuzprobe vermeiden“. Die Kreuzprobe erfasst nur Antikörper gegen Erythrozyten; allergische Reaktionen richten sich gegen Plasmaproteine und sind dadurch nicht vermeidbar.', ref: 'Querschnitts-Leitlinien BÄK 2020' },
     { text: 'Quelle nennt Infektionsrisiken von 1:500.000 (HBV) bzw. 1:1 Mio. (HIV, HCV); durch NAT-Testung liegen die Restrisiken heute noch deutlich niedriger.', ref: 'Querschnitts-Leitlinien BÄK 2020' },
-    { text: 'EK-Indikation nach der Querschnitts-Leitlinie: Hb ≤ 6 g/dl in der Regel transfundieren, 6–8 g/dl abhängig von Kompensation und Risikofaktoren, 8–10 g/dl nur bei anämischer Hypoxie.', ref: 'Querschnitts-Leitlinien BÄK 2020' }
+    { text: 'EK-Indikation nach der Querschnitts-Leitlinie: Hb < 7 g/dl in der Regel transfundieren (nicht mehr erst ab ≤ 6 g/dl), 7 bis < 8 g/dl abhängig von Kompensation und Risikofaktoren, 8 bis < 10 g/dl nur bei anämischer Hypoxie.', ref: 'Querschnitts-Leitlinien BÄK 2020' }
   ],
   notes: {
     'Major-Test': 'Hauptteil der Kreuzprobe: Serum des Empfängers wird mit den Erythrozyten der Konserve gemischt. Verklumpen sie, hat der Empfänger Antikörper gegen die Spenderzellen – die Konserve darf nicht gegeben werden.',
@@ -136,7 +136,7 @@ STUDY_CONTENT.add({
     { q: 'Was prüft der Bedside-Test?', a: 'Die AB0-Blutgruppe des Empfängers unmittelbar vor der Transfusion.' },
     { q: 'Wie lange ist eine Kreuzprobe gültig?', a: '3 Tage.' },
     { q: 'Um wie viel hebt 1 EK das Hb?', a: 'Um ca. 1 g/dl.' },
-    { q: 'Ab welchem Hb wird bei akuter Anämie in der Regel immer transfundiert?', a: 'Hb ≤ 6 g/dl.' },
+    { q: 'Ab welchem Hb wird bei akuter Anämie in der Regel immer transfundiert?', a: 'Hb < 7 g/dl.' },
     { q: 'Bei welcher Temperatur werden EK bzw. TK gelagert?', a: 'EK bei 2–6 °C, TK bei 20–24 °C unter Agitation.' },
     { q: 'Wozu bestrahlte EK?', a: 'Prävention der transfusionsassoziierten Graft-versus-Host-Erkrankung bei Immunsuppression/Stammzelltransplantation.' },
     { q: 'Was ist TRALI?', a: 'Transfusionsassoziierte akute Lungeninsuffizienz durch Spender-Antikörper gegen Empfänger-Leukozyten, bis 6 h nach Transfusion.' },
