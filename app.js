@@ -467,13 +467,15 @@ function fuzz(x, min, seed) {
 const ankiIvl = (x, prev, min, seed) => fuzz(x, Math.max(min, prev && Math.round(x) > prev ? prev + 1 : Math.min(prev, Math.round(x))), seed);
 // die vier Knöpfe wie in Anki: Lernschritte 1 und 10 Minuten, nach „Nochmal“ bei gelernten Karten 10 Minuten (step 2)
 function nextStates(c, cid) {
-  const learn = !c.last || c.step != null, re = c.step === 2, seed = cid + (c.last || '') + (c.reps || 0), prev = learn ? 0 : c.ivl || 0;
+  const learn = !c.last || c.step != null, re = c.step === 2, seed = noteOf(cid) + (c.last || '') + (c.reps || 0), prev = learn ? 0 : c.ivl || 0;
   const iv = (q, min) => ({ ivl: ankiIvl(fsrs(c, q).s, prev, min, seed) });
   const again = { min: learn && !re ? 1 : 10, step: learn && !re ? 0 : 2 };
   const hard = !learn ? iv(2, 1) : { min: re ? 15 : c.step === 1 ? 10 : 5.5, step: c.step || 0 };
   const g = iv(3, hard.ivl ? hard.ivl + 1 : 1), good = learn && !re && c.step !== 1 ? { min: 10, step: 1 } : g;
   return { 1: again, 2: hard, 3: good, 4: iv(4, g.ivl + 1) };
 }
+// Lücken derselben Anki-Notiz: gleiche Streuung, damit sie am selben Tag kommen statt an mehreren Tagen hintereinander
+const noteOf = cid => cid.replace(/(:a\d+)_\d+$/, '$1');
 const ivlText = n => n.min ? `&lt; ${Math.ceil(n.min)} Min.` : n.ivl < 30 ? n.ivl + ' T.' : (n.ivl < 365 ? (n.ivl / 30.4).toFixed(1) + ' Mon.' : (n.ivl / 365).toFixed(1) + ' J.').replace('.', ',');
 // steps: mit Lernschritten (Kartenrunde); Simulation und Fall zeigen die Karte nicht noch einmal, dort gilt gleich der Tagesabstand
 function gradeCard(cid, q, steps) {
@@ -511,13 +513,7 @@ function dueOf(kind, limitNew) {
   const introducedToday = Object.entries(S.cards).filter(([k, c]) => c.firstSeen === t && (isP ? k.includes(':p') : /:[fa]/.test(k))).length;
   const lim = limitNew == null ? (kind === 'pruefung' ? S.settings.newPruefPerDay : S.settings.newCardsPerDay) : limitNew;
   const room = Math.max(0, lim - introducedToday);
-  // Anki „Geschwister zurückstellen“: von derselben Notiz nur eine Lücke pro Tag, die übrigen ab morgen
-  const note = new Map(), nk = k => /:a.*_/.test(k) ? k.replace(/_[^_]*$/, '') : null;
-  for (const [k, c] of Object.entries(S.cards)) if (c.last === t && nk(k)) note.set(nk(k), k);
-  const one = k => { const n = nk(k); if (!n) return true; if (!note.has(n)) note.set(n, k); return note.get(n) === k; };
-  const dueToday = due.filter(one), freshToday = [];
-  for (const k of fresh) { if (freshToday.length >= room) break; if (one(k)) freshToday.push(k); }
-  return { due: dueToday, fresh: freshToday, totalFresh: fresh.length };
+  return { due, fresh: fresh.slice(0, room), totalFresh: fresh.length };
 }
 const dueCards = l => dueOf('karten', l);
 function allMcqs(unitIds) {
@@ -1355,7 +1351,7 @@ function numStrip(cells, cur, info, legend) {
   const n = cells.filter(c => c.cls).length;
   return `<div class="numbox"><div class="numhead"><b>${info}</b><span class="numleg">${legend.map(([c, l]) => `<span><i class="${c}"></i>${l}</span>`).join('')}</span></div>
     <div class="bar numbar"><i style="width:${cells.length ? n / cells.length * 100 : 0}%"></i></div>
-    <div class="nums" role="group" aria-label="Zu Nummer springen">${cells.map((c, i) => `<button class="num ${c.cls}${i === cur ? ' cur' : ''}" data-num="${i}" title="${c.tip}" aria-label="${c.tip}"${i === cur ? ' aria-current="true"' : ''}>${i + 1}</button>`).join('')}</div></div>`;
+    <div class="nums" role="group" aria-label="Zu Nummer springen">${cells.map((c, i) => `<button class="num ${c.cls}${i === cur ? ' cur' : ''}" data-num="${i}" title="${c.tip}" aria-label="${c.tip}"${i === cur ? ' aria-current="true"' : ''}>${i + 1}</button>`).slice(Math.max(0, cur - 100), cur + 100).join('')}</div></div>`;   // nur die Umgebung: über 1000 Knöpfe bremsen das Tablet
 }
 function bindStrip(m, at) {
   const box = m.querySelector('.nums'), c = m.querySelector('.num.cur');
