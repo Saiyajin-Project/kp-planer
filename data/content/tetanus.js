@@ -1,13 +1,162 @@
 STUDY_CONTENT.add({
   units: ['tetanus'],
   title: 'Tetanus',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-23',
+  tiefe: 'voll',
   guidelines: [
-    'STIKO-Impfempfehlungen inkl. Tetanus-Immunprophylaxe im Verletzungsfall (RKI, Epid. Bull. 4/2025)',
-    'Infektionsschutzgesetz – Meldepflicht für Labornachweise und Impfkomplikationen (IfSG §§ 6, 7, Stand 2025)'
+    'S1-Leitlinie Tetanus (DGN, AWMF 030-104, 2024)',
+    'STIKO-Impfempfehlungen 2026 inkl. Tetanus-Immunprophylaxe im Verletzungsfall (RKI, Epid. Bull. 4/2026)',
+    'Infektionsschutzgesetz: Meldung des Verdachts auf Impfkomplikationen (§ 6) und Impfdokumentation (§ 22), Stand 2026; Tetanus selbst ist nicht bundesweit meldepflichtig'
   ],
   sources: ['Amboss-Zusammenfassung S. 217'],
+  lecture: [
+    { h: '1. Einführung',
+      html: `<p>Eine 76-Jährige sticht sich an einem Rosendorn. Pflaster drauf, vergessen. Acht Tage später bekommt sie beim Frühstück den Mund nicht mehr auf. Der Zahnarzt findet nichts. Was hat der Dorn damit zu tun?</p>
+<ul><li><b>Tetanus (Wundstarrkrampf):</b> schwere Muskelkrämpfe durch das Gift des Bakteriums Clostridium tetani.</li>
+<li><b>Häufigkeit:</b> in Deutschland unter 15 Fälle pro Jahr, vor allem ältere Menschen ohne vollständigen Impfschutz.</li>
+<li><b>Sterblichkeit:</b> trotz Intensivstation etwa 10–20 %.</li>
+<li><b>Warum wichtig?</b> Sie werden Tetanus selten sehen, aber bei <b>jeder Wunde</b> verhindern müssen. Genau das wird geprüft.</li></ul>
+<p class="kt"><b>Merke:</b> Tetanus ist selten, oft tödlich und durch Impfung vermeidbar. Deshalb gehört zu jeder Wunde die Frage nach dem Impfausweis.</p>` },
+    { h: '2. Grundlagen',
+      html: `<p><b>Das Bakterium</b> lebt als Spore in Erde, Staub und Tierkot. Sporen sind Dauerformen, die Jahre überleben. In einer Wunde ohne Sauerstoff wachsen sie aus und bilden Gift.</p>
+<ul><li><b>Gefährliche Wunden:</b> tief, verschmutzt, gequetscht, mit Fremdkörper oder totem Gewebe; auch Bisse, Verbrennungen, Erfrierungen.</li>
+<li><b>Aber:</b> Auch ein winziger Stich genügt. Manchmal findet man gar keine Wunde.</li>
+<li><b>Keine Ansteckung</b> von Mensch zu Mensch.</li></ul>
+<p><b>Normale Muskelsteuerung:</b> Das Motoneuron im Rückenmark gibt dem Muskel Gas. Kleine Nervenzellen (Interneurone) bremsen es mit den Botenstoffen GABA und Glycin. Beugt der Bizeps, bremsen sie den Trizeps.</p>
+<p class="kt"><b>Merke:</b> Sporen aus Erde plus Wunde ohne Sauerstoff ergibt Gift. Muskeln brauchen eine Bremse: GABA und Glycin.</p>` },
+    { h: '3. Krankheitsverständnis',
+      html: `<ol><li>In der Wunde entsteht das Gift <b>Tetanospasmin</b>.</li>
+<li>Es wandert in den Nerven rückwärts zum Rückenmark und Hirnstamm. Das dauert Tage: die Inkubationszeit.</li>
+<li>Dort blockiert es die Freisetzung von GABA und Glycin. <b>Die Bremse fällt aus.</b></li>
+<li>Die Motoneurone feuern ungebremst: Dauerspannung und Krämpfe.</li>
+<li>Auch das vegetative Nervensystem verliert seine Bremse: Puls und Blutdruck entgleisen.</li></ol>
+<p><b>Daraus folgt die Therapie:</b></p>
+<table><tr><th>Tatsache</th><th>Folge</th></tr>
+<tr><td>Gebundenes Gift ist nicht mehr erreichbar</td><td>Immunglobulin so früh wie möglich</td></tr>
+<tr><td>Die Wunde bildet weiter Gift</td><td>Wunde ausschneiden, Metronidazol</td></tr>
+<tr><td>Die Wirkung hält 4–12 Wochen an</td><td>lange Intensivbehandlung</td></tr>
+<tr><td>Die Giftmenge ist zu klein für eine Immunantwort</td><td>Impfen trotz überstandener Krankheit</td></tr></table>
+<p class="kt"><b>Merke:</b> Tetanospasmin schaltet die Bremse aus (GABA, Glycin). Immunglobulin fängt nur freies Gift, deshalb zählt jede Stunde.</p>` },
+    { h: '4. Klinik',
+      html: `<p>Der Beginn liegt im Mittel <b>8 Tage</b> nach der Verletzung (meist 3 Tage bis 3 Wochen, selten länger). Je kürzer, desto schwerer. Die Krämpfe steigen <b>von oben nach unten</b> ab:</p>
+<table><tr><th>Zeichen</th><th>Was der Patient erlebt</th></tr>
+<tr><td>Trismus</td><td>„Ich bekomme den Mund nicht auf.“ Oft das erste Zeichen</td></tr>
+<tr><td>Dysphagie</td><td>verschluckt sich, Aspirationsgefahr</td></tr>
+<tr><td>Risus sardonicus</td><td>starres Grinsen durch Gesichtskrämpfe</td></tr>
+<tr><td>Nackensteife, Opisthotonus</td><td>Körper überstreckt sich nach hinten; Wirbel können brechen</td></tr>
+<tr><td>Bretthartes Abdomen</td><td>wirkt wie ein akutes Abdomen</td></tr>
+<tr><td>Krämpfe durch Geräusch, Licht, Berührung</td><td>sehr schmerzhaft, <b>bei vollem Bewusstsein</b></td></tr>
+<tr><td>Schwitzen, Herzrasen, Blutdruckspitzen</td><td>vegetative Entgleisung, oft in den folgenden Tagen</td></tr></table>
+<ul><li><b>Fieber</b> fehlt am Anfang meist.</li>
+<li><b>Lokaler Tetanus:</b> Steife nur nahe der Wunde, gute Prognose, kann sich ausbreiten.</li>
+<li><b>Kopftetanus:</b> nach Kopfverletzung, Beginn schon nach 1–2 Tagen, mit Gesichtslähmung.</li>
+<li><b>Neugeborenen-Tetanus:</b> über den Nabel, wenn die Mutter nicht geimpft ist.</li></ul>
+<p class="kt"><b>Merke:</b> Kieferklemme, Grinsen, Überstreckung: von oben nach unten. Der Patient ist wach und hat starke Schmerzen.</p>` },
+    { h: '5. Anamnese',
+      html: `<p>Kann der Patient kaum sprechen, fragen Sie die Angehörigen. Leise sprechen, wenig berühren.</p>
+<table><tr><th>Ihre Frage</th><th>Warum</th></tr>
+<tr><td>„Seit wann geht der Mund nicht auf? Wie schnell wurde es schlimmer?“</td><td>Schneller Verlauf heißt schwerer Tetanus</td></tr>
+<tr><td>„Können Sie schlucken? Bekommen Sie Luft?“</td><td>Atemweg in Gefahr</td></tr>
+<tr><td>„Haben Sie sich in den letzten vier Wochen verletzt? Auch nur ein Splitter oder Dorn?“</td><td>Eintrittspforte</td></tr>
+<tr><td>„Haben Sie offene Beine, eine Bisswunde? Spritzen Sie Drogen?“</td><td>übersehene Eintrittspforten</td></tr>
+<tr><td>„Haben Sie einen Impfausweis? Wie oft wurden Sie gegen Tetanus geimpft, wann zuletzt?“</td><td>Es zählen nur <b>dokumentierte</b> Dosen</td></tr>
+<tr><td>„Nehmen Sie Mittel gegen Übelkeit oder Psychosen?“</td><td>Dyskinesie durch Metoclopramid oder Neuroleptika</td></tr>
+<tr><td>„Haben Sie Zahnschmerzen, Halsschmerzen, Fieber?“</td><td>Abszess als Ursache der Kieferklemme</td></tr></table>
+<p class="kt"><b>Merke:</b> Drei Fragen: Wunde? Impfausweis mit wie vielen Dosen? Schlucken und Atmen möglich? „Bestimmt geimpft“ ohne Nachweis gilt als unbekannt.</p>` },
+    { h: '6. Körperliche Untersuchung',
+      html: `<p><b>Zuerst Atmung und Kreislauf.</b> Dann ruhig und kurz untersuchen, denn jeder Reiz kann einen Krampf auslösen.</p>
+<ul><li><b>Mundöffnung:</b> Abstand der Schneidezähne messen. Unter etwa 3 cm ist auffällig.</li>
+<li><b>Muskeltonus:</b> Nacken, Rücken, Bauch sind auch <b>zwischen</b> den Krämpfen steif.</li>
+<li><b>Neurologie:</b> Bewusstsein klar, Reflexe gesteigert, Gefühl normal.</li>
+<li><b>Ganze Haut:</b> Füße, Zehenzwischenräume, Nägel, Rücken, Einstichstellen. Verbände abnehmen.</li>
+<li><b>Mund und Rachen:</b> Zahnabszess, einseitige Vorwölbung?</li></ul>
+<p><b>Spateltest:</b> Der Spatel berührt die Rachenhinterwand. Normal ist Würgen. Bei Tetanus <b>beißt der Patient auf den Spatel</b>. Nur vorsichtig und in Intubationsbereitschaft, weil ein Kehlkopfkrampf folgen kann.</p>
+<p class="kt"><b>Merke:</b> Wacher Patient, dauerhaft steife Muskeln, Krämpfe bei Reizen: Tetanus. Die Wunde aktiv suchen, sie kann winzig sein.</p>` },
+    { h: '7. Diagnostik',
+      html: `<p><b>Die Diagnose ist klinisch.</b> Kein Test ist schnell und sicher genug. Behandelt wird bei Verdacht.</p>
+<table><tr><th>Untersuchung</th><th>Wozu</th><th>Achtung</th></tr>
+<tr><td>Toxinnachweis im Serum, vor Immunglobulin abnehmen</td><td>kann bestätigen</td><td>negativ schließt nicht aus</td></tr>
+<tr><td>Wundabstrich</td><td>Bakterium suchen</td><td>gelingt selten</td></tr>
+<tr><td>Tetanus-Antikörper</td><td>hoher Wert macht Tetanus unwahrscheinlich</td><td>schließt ihn nicht sicher aus</td></tr>
+<tr><td>Calcium, Blutgasanalyse</td><td>Tetanie durch Calciummangel, Atmung</td><td>sofort verfügbar</td></tr>
+<tr><td>CK, Kreatinin, Kalium</td><td>Muskelzerfall</td><td>täglich kontrollieren</td></tr>
+<tr><td>EKG, Troponin</td><td>vegetative Entgleisung</td><td>dauerhaft am Monitor</td></tr>
+<tr><td>Lumbalpunktion, EEG, CT</td><td>Meningitis, Epilepsie, Abszess</td><td>nur bei Zweifel; jeder Transport ist ein Reiz</td></tr></table>
+<p><b>Schweregrad nach Ablett:</b></p>
+<table><tr><th>Grad</th><th>Kennzeichen</th></tr>
+<tr><td>I leicht</td><td>Kieferklemme, keine Krämpfe</td></tr>
+<tr><td>II mäßig</td><td>kurze Krämpfe, leichte Schluckstörung, Atemfrequenz über 30</td></tr>
+<tr><td>III schwer</td><td>lange Krämpfe, Atempausen, Puls über 120</td></tr>
+<tr><td>IV sehr schwer</td><td>dazu schwere Kreislaufentgleisung</td></tr></table>
+<p class="kt"><b>Merke:</b> Tetanus erkennen Sie am Bett. Ein negativer Toxin- oder Bakteriennachweis schließt ihn nicht aus und darf die Therapie nie verzögern.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln',
+      html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>Peritonsillarabszess, Zahnabszess</td><td>einseitiger Schmerz, Fieber, übrige Muskeln locker</td></tr>
+<tr><td>Dyskinesie durch Medikamente</td><td>Metoclopramid oder Neuroleptikum, Blickkrampf; bessert sich nach Biperiden i.v.</td></tr>
+<tr><td>Hypokalzämische Tetanie</td><td>Kribbeln, Pfötchenstellung, Calcium niedrig, oft Hyperventilation</td></tr>
+<tr><td>Bakterielle Meningitis</td><td>Fieber, Kopfschmerz, Bewusstsein getrübt, keine Kieferklemme</td></tr>
+<tr><td>Epileptischer Anfall</td><td>bewusstlos, danach verwirrt, Muskeln dazwischen locker</td></tr>
+<tr><td>Strychninvergiftung</td><td>Beginn in Minuten bis Stunden, zwischen den Krämpfen locker</td></tr>
+<tr><td>Tollwut</td><td>Tierbiss im Ausland, Angst vor Wasser, Verwirrtheit</td></tr>
+<tr><td>Stiff-Person-Syndrom</td><td>Beginn über Monate, Antikörper gegen GAD</td></tr>
+<tr><td>Botulismus</td><td>das Gegenteil: schlaffe Lähmung, Doppelbilder</td></tr></table>
+<p class="kt"><b>Merke:</b> Tetanus: wach, Kieferklemme, dauernd steif. Tetanie: Calcium niedrig, Pfötchenstellung. Meningitis: Fieber und getrübt.</p>` },
+    { h: '9. Therapie',
+      html: `<p><b>Immer Intensivstation.</b> Zuerst Atemweg und Krämpfe, dann freies Gift, dann die Giftquelle.</p>
+<table><tr><th>Schritt</th><th>Wie (DGN 2024)</th><th>Achtung</th></tr>
+<tr><td>Krämpfe lösen</td><td>Diazepam 5–10 mg oder Lorazepam 1–2 mg i.v., wiederholen; sonst Midazolam oder Propofol</td><td>Atemdepression; sehr hohe Tagesdosen möglich</td></tr>
+<tr><td>Atemweg</td><td>früh intubieren; ab Grad II frühe Tracheotomie erwägen</td><td>nur mit tiefer Sedierung und Relaxierung</td></tr>
+<tr><td>Gift neutralisieren</td><td>Tetanus-Immunglobulin einmalig 500–10.000 IE i.m., ein Teil um die Wunde</td><td>nie i.v. spritzen (i.m.-Präparat); Anaphylaxie selten</td></tr>
+<tr><td>Quelle entfernen</td><td>Débridement, Fremdkörper heraus</td><td>möglichst nach Immunglobulin und Sedierung</td></tr>
+<tr><td>Bakterien töten</td><td>Metronidazol 500 mg i.v. alle 6 h, 7–10 Tage</td><td>Alkohol meiden, verstärkt Vitamin-K-Antagonisten</td></tr>
+<tr><td>Aktiv impfen</td><td>Td oder Tdap in eine andere Extremität</td><td>Serie später vervollständigen</td></tr></table>
+<p><b>Magnesium</b> hilft gegen Krämpfe und Kreislaufentgleisung: 75 mg/kg i.v. über 30 Minuten, dann 1–3 g/h. Prüfen Sie den Patellarsehnenreflex: Fehlt er, droht Überdosierung mit Atemlähmung. Vorsicht bei Nierenschwäche.</p>
+<p><b>Kreislauf:</b> Esmolol, Clonidin oder Dexmedetomidin über Perfusor. Propranolol meiden: Herzstillstände sind beschrieben.</p>
+<p><b>Dazu:</b> dunkles, ruhiges Zimmer, Schmerzmittel, Magensonde mit viel Energie, Thromboseprophylaxe, Lagerung.</p>
+<p><b>Vorbeugen bei Verletzung</b> (STIKO 2026) <span class="tag new">NEU</span>:</p>
+<table><tr><th>Dokumentierte Dosen</th><th>Saubere, geringfügige Wunde</th><th>Alle anderen Wunden</th></tr>
+<tr><td>Keine oder unbekannt</td><td><b>Impfung + Immunglobulin</b></td><td><b>Impfung + Immunglobulin</b></td></tr>
+<tr><td>1 oder 2</td><td>nur Impfung</td><td><b>Impfung + Immunglobulin</b></td></tr>
+<tr><td>3 oder mehr</td><td>Impfung, wenn letzte ≥ 10 Jahre her</td><td>Impfung, wenn letzte ≥ 5 Jahre her</td></tr></table>
+<ul><li><b>Dosis zur Vorbeugung:</b> 250 IE i.m., auf der anderen Körperseite als die Impfung.</li>
+<li><b>500 IE</b> möglich bei tiefen, verschmutzten oder infizierten Wunden, Fremdkörper, Biss, schwerer Verbrennung oder Erfrierung.</li>
+<li><b>Bei 1–2 Dosen:</b> Am Verletzungstag nur impfen, wenn die letzte Dosis mindestens 28 Tage zurückliegt.</li></ul>
+<p class="kt"><b>Merke:</b> Tetanus behandeln: Benzodiazepin und Atemweg, Immunglobulin, Wunde ausschneiden, Metronidazol, impfen.</p>
+<p class="kt"><b>Merke:</b> Impfstatus unbekannt: immer Impfung plus Immunglobulin. Ab 3 Dosen nie Immunglobulin; Auffrischung nach 10 Jahren, bei schmutziger Wunde nach 5.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland',
+      html: `<p><b>Häufig: eine Wunde in der Notaufnahme</b></p>
+<ol><li>Die Pflege fragt nach dem Impfausweis. <b>Sie</b> entscheiden nach der Tabelle.</li>
+<li>Wunde untersuchen, spülen, totes Gewebe entfernen.</li>
+<li>Kurz aufklären, Einwilligung einholen, nach Allergien fragen: „Ihr Arm kann zwei Tage wehtun. Eine schwere Allergie ist sehr selten.“</li>
+<li>Impfen und <b>dokumentieren:</b> Datum, Impfstoff, Chargennummer, Unterschrift; auch im Arztbrief.</li>
+<li>Fehlende Impfungen: Hausarzt gibt Dosis 2 nach mindestens 4 Wochen, Dosis 3 nach weiteren 6–12 Monaten.</li>
+<li>Arbeitsunfall: Vorstellung beim Durchgangsarzt.</li></ol>
+<p><b>Selten: Verdacht auf Tetanus</b></p>
+<ol><li>Schockraum oder ruhiger Überwachungsplatz, Monitor, Zugang, Licht dämpfen.</li>
+<li><b>Sofort Oberarzt und Anästhesie:</b> „76 Jahre, Kieferklemme, Krämpfe, Wunde, keine Impfung. Ich bitte um einen Intensivplatz.“</li>
+<li>Immunglobulin aus der Apotheke anfordern, Chirurgie und Neurologie rufen.</li></ol>
+<p><b>Meldung:</b> Keine bundesweite Meldepflicht nach Infektionsschutzgesetz; einzelne Bundesländer haben eigene Regeln. Isolierung ist unnötig.</p>
+<p class="kt"><b>Merke:</b> Bei jeder Wunde: Impfausweis ansehen, nach STIKO-Tabelle handeln, Charge dokumentieren, fehlende Impfungen planen.</p>` },
+    { h: '11. Komplikationen und Notfälle',
+      html: `<p><b>Die Tür knallt. Der Patient krampft, wird blau, die Sättigung fällt auf 78 %. Was tun?</b> Hilfe rufen, 100 % Sauerstoff, Midazolam oder Propofol i.v., Beatmung und Intubation durch die Anästhesie.</p>
+<table><tr><th>Komplikation</th><th>Warum</th><th>Reaktion</th></tr>
+<tr><td>Laryngospasmus, Atemstillstand</td><td>Kehlkopf und Zwerchfell verkrampfen</td><td>sedieren, relaxieren, intubieren</td></tr>
+<tr><td>Kreislaufentgleisung bis Asystolie</td><td>Sympathikus ohne Bremse</td><td>tiefer sedieren, Magnesium, kurz wirksame Mittel</td></tr>
+<tr><td>Rhabdomyolyse</td><td>Muskeln zerfallen</td><td>Volumen, Kalium und CK kontrollieren</td></tr>
+<tr><td>Wirbelbrüche</td><td>Kraft der Rückenmuskeln</td><td>Bildgebung nach Stabilisierung</td></tr>
+<tr><td>Pneumonie, Thrombose, Dekubitus</td><td>wochenlange Beatmung</td><td>täglich vorbeugen und untersuchen</td></tr></table>
+<p><b>Verlauf:</b> Etwa die Hälfte der Beatmeten braucht das Gerät länger als 20 Tage. Wer überlebt, erholt sich oft gut, braucht aber Rehabilitation.</p>
+<p class="kt"><b>Merke:</b> Früh tötet der Kehlkopfkrampf, später das vegetative Nervensystem. Deshalb früh den Atemweg sichern und den Kreislauf ständig überwachen.</p>` },
+    { h: '12. Kenntnisprüfung',
+      html: `<p><b>Antwortgerüst:</b> Erreger und Gift → GABA und Glycin → Kieferklemme zuerst → klinische Diagnose → Intensivstation → fünf Therapieschritte → STIKO-Tabelle.</p>
+<ul><li>„Warum nicht Penicillin?“ – Es hemmt GABA und könnte Krämpfe verstärken. Es wirkt aber und gilt als Alternative.</li>
+<li>„Warum impfen, obwohl er Tetanus hatte?“ – Die Krankheit macht nicht immun.</li>
+<li>„Warum zwei Körperseiten?“ – Damit die fertigen Antikörper den Impfstoff nicht abfangen.</li></ul>
+<p><b>Typische Fehler:</b> auf Laborwerte warten, Tetanus und Tetanie verwechseln, bei unbekanntem Impfstatus das Immunglobulin vergessen, Bewusstlosigkeit erwarten.</p>
+<p class="kt"><b>Merke:</b> Erster Satz: „Kieferklemme bei wachem Patienten mit Wunde und fehlendem Impfschutz ist Tetanus; ich sichere den Atemweg und rufe die Intensivstation.“</p>` },
+    { h: 'Abkürzungen',
+      html: `<dl class="abbr"><dt>CK</dt><dd>Kreatinkinase</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DGN</dt><dd>Deutsche Gesellschaft für Neurologie</dd><dt>EEG</dt><dd>Elektroenzephalogramm</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>GABA</dt><dd>Gamma-Aminobuttersäure</dd><dt>GAD</dt><dd>Glutamat-Decarboxylase</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>i.m.</dt><dd>intramuskulär</dd><dt>i.v.</dt><dd>intravenös</dd><dt>IPV</dt><dd>inaktivierte Polio-Vakzine</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>Td</dt><dd>Tetanus-Diphtherie-Impfstoff</dd><dt>Tdap</dt><dd>Tetanus-Diphtherie-Pertussis-Impfstoff</dd><dt>TIG</dt><dd>Tetanus-Immunglobulin</dd></dl>` }
+  ],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Wundstarrkrampf durch das Toxin von Clostridium tetani: grampositives, obligat anaerobes, sporenbildendes Stäbchen; Sporen ubiquitär in Erde und Tierkot',
@@ -28,9 +177,9 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie', points: [
       'Intensivstation, reizarme Umgebung; frühzeitige Sicherung der Atemwege (Intubation/Tracheotomie), Beatmung',
-      'Toxinneutralisation: humanes Tetanus-Immunglobulin (TIG) i. m. so früh wie möglich – wirkt nur gegen noch freies, nicht gegen bereits gebundenes Toxin',
+      'Toxinneutralisation: humanes Tetanus-Immunglobulin (TIG) i. m. so früh wie möglich, einmalig 500–10.000 IE (DGN 2024) – wirkt nur gegen noch freies, nicht gegen bereits gebundenes Toxin',
       'Chirurgische Wundsanierung (Débridement) zur Beseitigung der Toxinquelle',
-      'Antibiotikum: Metronidazol i. v. (Mittel der Wahl); Penicillin G nur alternativ, da es selbst GABA-antagonistisch wirkt',
+      'Antibiotikum: Metronidazol 500 mg i. v. alle 6 Stunden für 7–10 Tage (Mittel der Wahl); Penicillin G nur alternativ, da es selbst GABA-antagonistisch wirkt',
       'Spasmen: Benzodiazepine (z. B. Diazepam, Midazolam), ggf. Magnesium, Propofol, bei Bedarf Muskelrelaxation unter Beatmung; Behandlung der autonomen Instabilität',
       'Aktive Impfung (Td) gleichzeitig beginnen: Die durchgemachte Erkrankung hinterlässt keine Immunität'
     ] },
@@ -38,19 +187,35 @@ STUDY_CONTENT.add({
       'Tetanus-Toxoid ist ein Totimpfstoff, immer als Kombination (Td, Tdap, im Säuglingsalter 6-fach-Impfstoff)',
       'Grundimmunisierung Säuglinge (2+1-Schema): mit 2, 4 und 11 Monaten; Frühgeborene 3+1',
       'Auffrischung mit 5–6 Jahren (Tdap) und 9–16 Jahren (Tdap-IPV), danach alle 10 Jahre Td; die nächste fällige Auffrischung bei Erwachsenen einmalig als Tdap (Pertussis)',
-      'Verletzungsfall, Impfstatus unbekannt oder < 3 Dosen: saubere, geringfügige Wunde → Td(ap); alle anderen Wunden → Td(ap) + TIG (simultan, kontralateral)',
-      'Verletzungsfall, ≥ 3 Dosen: saubere, geringfügige Wunde → Td(ap) nur, wenn letzte Dosis > 10 Jahre; alle anderen Wunden → Td(ap), wenn letzte Dosis > 5 Jahre; TIG nicht nötig'
+      'Verletzungsfall, ungeimpft oder Impfstatus unbekannt: bei jeder Wunde Td(ap) + TIG (simultan, kontralateral)',
+      'Verletzungsfall, 1–2 dokumentierte Dosen: saubere, geringfügige Wunde → nur Td(ap); alle anderen Wunden → Td(ap) + TIG',
+      'Verletzungsfall, ≥ 3 Dosen: saubere, geringfügige Wunde → Td(ap) nur, wenn letzte Dosis ≥ 10 Jahre her; alle anderen Wunden → Td(ap), wenn letzte Dosis ≥ 5 Jahre her; TIG nicht nötig'
     ] },
     { h: 'Prognose & Prüfungsfalle', points: [
-      'Letalität auch unter Intensivtherapie hoch (etwa 10–25 %, höher bei kurzer Inkubationszeit und im Alter)',
+      'Letalität auch unter Intensivtherapie hoch (10–20 % laut DGN 2024, ältere Angaben etwa 25 %; höher bei kurzer Inkubationszeit und im Alter)',
       'In Deutschland v. a. ältere Menschen mit lückenhaftem Impfschutz betroffen – bei jeder Wunde Impfpass prüfen',
       'Falle: Kleine Gartenverletzung bei 75-Jähriger ohne Impfpass → Td(ap) + TIG, nicht „nur Pflaster“'
     ] }
   ],
   updates: [
-    { text: 'Laut Quelle „Penicillin G oder Metronidazol“: Heute ist Metronidazol bevorzugt, weil Penicillin G GABA-antagonistisch wirkt und Spasmen verstärken kann.', ref: 'RKI-Ratgeber Tetanus / internationale Empfehlungen' },
-    { text: 'Grundimmunisierung bei reifgeborenen Säuglingen heute im 2+1-Schema (2, 4, 11 Monate) statt vier Dosen.', ref: 'STIKO (Epid. Bull. 4/2025)' }
+    { text: 'Laut Quelle „Penicillin G oder Metronidazol“: Heute ist Metronidazol bevorzugt, weil Penicillin G GABA-antagonistisch wirkt und Spasmen verstärken kann.', ref: 'S1-Leitlinie Tetanus (DGN 2024)' },
+    { text: 'Ungeimpft oder Impfstatus unbekannt: Laut STIKO gehört auch bei sauberer, geringfügiger Wunde TIG zur Impfung. Ältere Tabellen nennen hier nur die Impfung.', ref: 'STIKO (Epid. Bull. 4/2026, Tabelle 9)' },
+    { text: 'Grundimmunisierung bei reifgeborenen Säuglingen heute im 2+1-Schema (2, 4, 11 Monate) statt vier Dosen.', ref: 'STIKO (Epid. Bull. 4/2026)' }
   ],
+  fall: {
+    titel: 'Der Mund geht nicht mehr auf',
+    grund: 'Frau K., 76 Jahre, wird von ihrem Zahnarzt in die Notaufnahme geschickt, weil sie seit gestern den Mund kaum öffnen kann.',
+    anamnese: `<p><b>Triage:</b> sehr dringend, denn sie verschluckt sich an Wasser. Sie kommt in ein ruhiges Zimmer mit Monitor.</p><p>„Seit wann geht der Mund nicht auf?“ – Seit gestern früh, heute ist auch der Nacken steif. „Können Sie schlucken?“ – Schlecht. „Bekommen Sie Luft?“ – Ja, aber bei Krämpfen wird es eng. „Haben Sie sich verletzt?“ – Nein … doch, vor neun Tagen ein Rosendorn im Daumen. „Haben Sie einen Impfausweis?“ – Nie gehabt. „Nehmen Sie Mittel gegen Übelkeit oder Psychopharmaka?“ – Nein, nur Amlodipin. „Fieber, Zahnschmerzen?“ – Nein.</p>`,
+    befunde: `<p>Wach, voll orientiert, ängstlich. RR 178/95 mmHg, Puls 116/min, Atemfrequenz 24/min, SpO₂ 95 %, Temperatur 37,2 °C, Gewicht 60 kg. Mundöffnung 1 cm, Mundwinkel nach außen gezogen. Nacken, Rücken und Bauch dauerhaft steif. Als eine Schüssel fällt, überstreckt sie sich 15 Sekunden lang schmerzhaft. Reflexe lebhaft, Gefühl normal. Rechter Daumen: gerötete Einstichstelle mit dunklem Punkt.</p><p><b>Bedeutung:</b> Klares Bewusstsein, Kieferklemme und Dauersteife sprechen für Tetanus. Der harte Bauch ist Muskelspannung, keine Peritonitis.</p>`,
+    diagnostik: `<p><b>Labor:</b> Calcium 2,35 mmol/l (normal), Leukozyten 9.200/µl, CRP 12 mg/l, CK 1.450 U/l ↑, Kreatinin 0,9 mg/dl, Kalium 4,2 mmol/l. <b>Blutgasanalyse:</b> normal. <b>EKG:</b> Sinustachykardie. Serum für Toxin und Antikörper vor dem Immunglobulin abgenommen; das Ergebnis dauert Tage.</p><p><b>Deutung:</b> Normales Calcium schließt eine hypokalzämische Tetanie aus. Die CK ist durch die Krämpfe erhöht. Die Diagnose steht klinisch, Ablett-Grad II.</p>`,
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Frau K., 76 Jahre, vorstellen, die sich mit seit gestern zunehmender Kieferklemme, Schluckstörung und schmerzhaften Muskelkrämpfen vorgestellt hat. Neun Tage zuvor verletzte sie sich an einem Rosendorn, ein Impfschutz ist nicht dokumentiert. Bei der Untersuchung war sie wach und orientiert, es fielen Trismus, Risus sardonicus, eine Rigidität von Nacken, Rücken und Bauch sowie reizausgelöste Spasmen auf. Das Calcium ist normal, die CK erhöht. Wir gehen von einem generalisierten Tetanus, Ablett-Grad II, aus. Geplant sind Aufnahme auf die Intensivstation, frühe Atemwegssicherung, Tetanus-Immunglobulin, Wundsanierung, Metronidazol und eine aktive Impfung.',
+      diagnose: 'Generalisierter Tetanus (Ablett-Grad II) nach Dornverletzung am rechten Daumen bei fehlendem dokumentiertem Impfschutz.',
+      ddx: `<ul><li><b>Zahn- oder Peritonsillarabszess:</b> Zahnarzt fand nichts, kein Fieber, Steife im ganzen Rumpf.</li><li><b>Dyskinesie durch Medikamente:</b> kein auslösendes Mittel eingenommen.</li><li><b>Hypokalzämische Tetanie:</b> Calcium normal.</li><li><b>Meningitis:</b> kein Fieber, klares Bewusstsein, Kieferklemme.</li><li><b>Epileptischer Anfall:</b> Bewusstsein bleibt während der Krämpfe erhalten.</li></ul>`,
+      vorgehen: `<ol><li><b>Reize vermindern, Monitor, Sauerstoff, zwei Zugänge.</b> Nichts zu essen oder trinken: Aspirationsgefahr.</li><li><b>Lorazepam 1 mg i.v.</b>, wiederholbar, unter Überwachung der Atmung.</li><li><b>Oberarzt und Anästhesie sofort:</b> „Verdacht auf generalisierten Tetanus, Schluckstörung, Krämpfe auf Geräusche.“ Entscheidung: Intensivstation und geplante Intubation, bevor der Kehlkopf krampft.</li><li><b>Blut abnehmen, dann Immunglobulin.</b> Auf das Ergebnis wird nicht gewartet.</li><li><b>Chirurgie:</b> Nach Intubation Daumen eröffnen, Dornrest und totes Gewebe entfernen.</li><li><b>Tochter aufklären:</b> „Ihre Mutter schläft unter Medikamenten und wird beatmet. Das kann mehrere Wochen dauern.“</li><li><b>Dokumentiert:</b> Wunde, Impfstatus unbekannt, Uhrzeit und Charge von Impfstoff und Immunglobulin.</li></ol>`,
+      therapie: `<p><b>Tetanus-Immunglobulin</b> hoch dosiert nach Festlegung des Oberarztes, hier 5.000 IE (Leitlinie: 500–10.000 IE), i.m. auf mehrere Stellen verteilt, ein Teil um die Wunde. <b>Tdap</b> in den linken Oberarm.</p><p><b>Metronidazol</b> 500 mg i.v. alle 6 Stunden für 7–10 Tage.</p><p><b>Intensivstation:</b> Midazolam-Sedierung und Schmerztherapie, Magnesium 75 mg/kg = 4,5 g über 30 Minuten, dann 1 g/h mit Kontrolle von Spiegel, Calcium und Patellarsehnenreflex. Tracheotomie an Tag 4, weil eine lange Beatmung erwartet wird.</p><p><b>Verlauf:</b> In Woche 2 Blutdruckspitzen, Clonidin über Perfusor. Nach 24 Tagen ohne Beatmung, danach Frührehabilitation.</p><p><b>Arztbrief:</b> zweite Impfung nach mindestens 4 Wochen, dritte nach weiteren 6–12 Monaten. Die Krankheit schützt nicht vor einer neuen Erkrankung.</p>`
+    }
+  },
   notes: {
     'obligat anaerobes': 'Das Bakterium kann nur ohne Sauerstoff wachsen. Deshalb sind tiefe, verschmutzte Wunden mit abgestorbenem Gewebe gefährlich: Dort fehlt Sauerstoff.',
     'sporenbildendes Stäbchen': 'Unter schlechten Bedingungen bildet das Bakterium Sporen, eine sehr widerstandsfähige Dauerform. Sie überlebt Jahre im Boden und wird mit Erde in die Wunde gebracht.',
@@ -87,7 +252,30 @@ STUDY_CONTENT.add({
     'Frühgeborene 3+1': 'Frühgeborene bekommen eine zusätzliche Dosis (2, 3, 4 und 11 Monate), weil ihr Immunsystem noch unreifer ist und schlechter auf die Impfung reagiert.',
     'Tdap-IPV': 'Kombinationsimpfstoff gegen Tetanus, Diphtherie, Pertussis (Keuchhusten) und Polio (IPV = inaktivierte Polio-Vakzine, als Spritze). Wird im Schulalter zur Auffrischung gegeben.',
     'simultan, kontralateral': 'Aktive Impfung und Immunglobulin werden zur gleichen Zeit, aber auf verschiedenen Körperseiten gespritzt. So fängt das Immunglobulin nicht direkt den Impfstoff an der Einstichstelle ab.',
-    'Letalität': 'Anteil der Erkrankten, die an der Krankheit sterben. Bei Tetanus trotz Intensivmedizin hoch, darum ist die Impfung so wichtig.'
+    'Letalität': 'Anteil der Erkrankten, die an der Krankheit sterben. Bei Tetanus trotz Intensivmedizin hoch, darum ist die Impfung so wichtig.',
+    'Spore': 'Dauerform eines Bakteriums mit harter Hülle. Sie übersteht Hitze, Trockenheit und viele Desinfektionsmittel und wächst erst unter günstigen Bedingungen wieder aus.',
+    'Motoneuron': 'Nervenzelle im Rückenmark oder Hirnstamm, die einen Muskel direkt ansteuert.',
+    'Dysphagie': 'Schluckstörung. Bei Tetanus verkrampfen die Schluckmuskeln; Speichel oder Essen kann in die Lunge geraten (Aspiration).',
+    'Ablett': 'International benutzte Einteilung des Tetanus in vier Schweregrade. Ab Grad II wird über einen frühen Luftröhrenschnitt nachgedacht.',
+    'CK': 'Kreatinkinase, ein Muskelenzym. Es steigt, wenn Muskeln durch Krämpfe geschädigt werden. Sehr hohe Werte gefährden die Niere.',
+    'EKG': 'Elektrokardiogramm: Aufzeichnung der Herzströme. Bei Tetanus wichtig, weil Rhythmusstörungen drohen.',
+    'EEG': 'Elektroenzephalogramm: Aufzeichnung der Hirnströme. Es hilft, epileptische Anfälle abzugrenzen.',
+    'CT': 'Computertomographie: Röntgen-Schnittbilder, hier zur Suche nach Abszess oder Hirnerkrankung.',
+    'Biperiden': 'Anticholinergikum. Es gleicht die Dopaminblockade durch Neuroleptika oder Metoclopramid aus und löst die Verkrampfung innerhalb von Minuten.',
+    'GAD': 'Glutamat-Decarboxylase, das Enzym, das GABA herstellt. Antikörper dagegen finden sich beim Stiff-Person-Syndrom, einer seltenen Autoimmunkrankheit mit Muskelsteife.',
+    'DGN': 'Deutsche Gesellschaft für Neurologie. Sie gibt die deutsche Leitlinie Tetanus heraus.',
+    'IE': 'Internationale Einheiten: Maß für die Wirkung, zum Beispiel von Immunglobulin, Insulin oder Heparin.',
+    'STIKO': 'Ständige Impfkommission am Robert Koch-Institut. Ihre Empfehlungen sind in Deutschland der medizinische Standard für Impfungen.',
+    'Tdap': 'Impfstoff gegen Tetanus, Diphtherie und Keuchhusten (Pertussis) mit niedrigerer Dosis für Jugendliche und Erwachsene.',
+    'TIG': 'Tetanus-Immunglobulin: fertige menschliche Antikörper gegen das Gift. Sie schützen sofort, aber nur einige Wochen.',
+    'GABA': 'Gamma-Aminobuttersäure, der wichtigste hemmende Botenstoff im Gehirn. Benzodiazepine verstärken seine Wirkung und helfen deshalb bei Tetanus.',
+    'Esmolol': 'Sehr kurz wirkender Betablocker als Infusion. Seine Wirkung endet nach Minuten; das ist wichtig, weil der Blutdruck bei Tetanus plötzlich abstürzen kann.',
+    'Dexmedetomidin': 'Sedierendes Mittel für die Intensivstation, das zugleich den Sympathikus dämpft. Nebenwirkungen: langsamer Puls, niedriger Blutdruck.',
+    'Rhabdomyolyse': 'Zerfall von Muskelgewebe. Kalium und Myoglobin treten ins Blut: Gefahr für Herzrhythmus und Nieren.',
+    'Durchgangsarzt': 'Von der Unfallversicherung zugelassener Facharzt (D-Arzt). Er übernimmt Patienten nach Arbeits- und Wegeunfällen.',
+    'Chargennummer': 'Kennnummer der Herstellungsserie eines Impfstoffs. Sie muss dokumentiert werden, damit man bei Problemen alle Betroffenen findet.',
+    'Botulismus': 'Vergiftung durch Clostridium botulinum. Das Gift hemmt die Freisetzung von Acetylcholin am Muskel; die Folge ist eine schlaffe, absteigende Lähmung.',
+    'Perfusor': 'Spritzenpumpe, die ein Medikament gleichmäßig in die Vene gibt. So lässt sich die Dosis fein steuern.'
   },
   flashcards: [
     { q: 'Erreger des Tetanus?', a: 'Clostridium tetani – grampositives, anaerobes Sporenbildner-Stäbchen.' },
@@ -98,15 +286,31 @@ STUDY_CONTENT.add({
     { q: 'Antibiotikum der Wahl bei Tetanus?', a: 'Metronidazol i. v.' },
     { q: 'Wogegen wirkt Tetanus-Immunglobulin?', a: 'Nur gegen noch zirkulierendes, nicht gebundenes Toxin.' },
     { q: 'Tetanus-Auffrischung bei Erwachsenen?', a: 'Alle 10 Jahre Td; die nächste fällige Dosis einmalig als Tdap.' },
-    { q: 'Verschmutzte Wunde, letzte Tetanusimpfung vor 7 Jahren, Grundimmunisierung vollständig?', a: 'Td(ap)-Auffrischung (letzte Dosis > 5 Jahre), kein TIG.' },
-    { q: 'Wann TIG im Verletzungsfall?', a: 'Bei unbekanntem Impfstatus oder < 3 Dosen und nicht sauberer/nicht geringfügiger Wunde.' }
+    { q: 'Verschmutzte Wunde, letzte Tetanusimpfung vor 7 Jahren, Grundimmunisierung vollständig?', a: 'Td(ap)-Auffrischung (letzte Dosis ≥ 5 Jahre her), kein TIG.' },
+    { q: 'Wann TIG im Verletzungsfall?', a: 'Ungeimpft oder Impfstatus unbekannt: bei jeder Wunde. 1–2 Dosen: nur bei nicht sauberer oder nicht geringfügiger Wunde. Ab 3 Dosen: nie.' },
+    { q: 'Warum beginnt Tetanus erst Tage nach der Verletzung?', a: 'Das Gift muss in den Nerven rückwärts bis zum Rückenmark und Hirnstamm wandern.' },
+    { q: 'Mittlere Inkubationszeit des Tetanus?', a: 'Etwa 8 Tage, meist 3 Tage bis 3 Wochen; je kürzer, desto schwerer.' },
+    { q: 'Was zeigt der Spateltest bei Tetanus?', a: 'Der Patient beißt auf den Spatel, statt zu würgen.' },
+    { q: 'Schließt ein negativer Toxinnachweis Tetanus aus?', a: 'Nein, die Diagnose ist klinisch.' },
+    { q: 'Dosis Tetanus-Immunglobulin: Vorbeugung und Behandlung?', a: 'Vorbeugung 250 IE (Risikowunden 500 IE) i.m.; Behandlung einmalig 500–10.000 IE i.m. (DGN 2024).' },
+    { q: 'Saubere kleine Schnittwunde, Impfstatus unbekannt: Was geben Sie (STIKO 2026)?', a: 'Impfung (Tdap) plus TIG 250 IE.' },
+    { q: 'Saubere kleine Schnittwunde, zwei dokumentierte Dosen: Was geben Sie?', a: 'Nur die Impfung, kein TIG (Abstand zur letzten Dosis mindestens 28 Tage).' },
+    { q: 'Wie unterscheiden Sie Tetanus und Tetanie?', a: 'Tetanus: Kieferklemme, Dauersteife, Calcium normal. Tetanie: Kribbeln, Pfötchenstellung, meist Calcium niedrig oder Hyperventilation.' },
+    { q: 'Woran erkennt man am Bett eine Magnesium-Überdosierung?', a: 'Der Patellarsehnenreflex fehlt; danach droht Atemlähmung.' },
+    { q: 'Metronidazol-Dosis bei Tetanus?', a: '500 mg i.v. alle 6 Stunden für 7–10 Tage.' }
   ],
   pruefung: [
     { q: 'Eine 78-jährige Patientin hat sich vor zwei Tagen bei der Gartenarbeit an einem Rosendorn verletzt. Einen Impfpass hat sie nicht. Wie gehen Sie vor?', a: 'Zuerst versorge ich die Wunde chirurgisch mit Reinigung und gegebenenfalls Débridement. Da der Impfstatus unbekannt ist und es sich um eine verschmutzte Wunde handelt, gebe ich nach STIKO simultan eine Td(ap)-Impfung und humanes Tetanus-Immunglobulin an unterschiedlichen Körperstellen. Die Grundimmunisierung vervollständige ich anschließend nach Schema mit weiteren Dosen. Außerdem nutze ich die Gelegenheit, andere Standardimpfungen für Ältere wie Pneumokokken, Influenza und Herpes zoster anzusprechen.' },
     { q: 'Ein Patient kommt mit Kieferklemme und schmerzhaften Muskelkrämpfen bei vollem Bewusstsein. Woran denken Sie und wie behandeln Sie?', a: 'Ich denke an einen generalisierten Tetanus, besonders wenn eine Wunde und ein unklarer Impfstatus vorliegen. Die Diagnose ist klinisch, ein negativer Toxin- oder Erregernachweis schließt sie nicht aus. Der Patient gehört auf die Intensivstation in eine reizarme Umgebung, mit frühzeitiger Sicherung der Atemwege. Ich gebe Tetanus-Immunglobulin, saniere die Wunde chirurgisch und behandle antibiotisch mit Metronidazol. Die Spasmen behandle ich mit Benzodiazepinen, bei Bedarf mit Sedierung und Relaxation unter Beatmung, und beginne parallel die aktive Impfung, weil die Erkrankung keine Immunität hinterlässt.' },
-    { q: 'Welche Differenzialdiagnosen kommen bei Trismus und Muskelspasmen infrage?', a: 'Lokal kommen ein Peritonsillarabszess, eine Kiefergelenkserkrankung oder ein dentogener Abszess infrage. Medikamentös muss ich an akute Dyskinesien durch Neuroleptika oder Metoclopramid denken, die auf Biperiden ansprechen. Toxikologisch ist eine Strychninvergiftung möglich, metabolisch eine hypokalzämische Tetanie. Außerdem sind Meningitis und Tollwut abzugrenzen.' }
+    { q: 'Welche Differenzialdiagnosen kommen bei Trismus und Muskelspasmen infrage?', a: 'Lokal kommen ein Peritonsillarabszess, eine Kiefergelenkserkrankung oder ein dentogener Abszess infrage. Medikamentös muss ich an akute Dyskinesien durch Neuroleptika oder Metoclopramid denken, die auf Biperiden ansprechen. Toxikologisch ist eine Strychninvergiftung möglich, metabolisch eine hypokalzämische Tetanie. Außerdem sind Meningitis und Tollwut abzugrenzen.' },
+    { q: 'Erklären Sie mir, wie Tetanospasmin wirkt und warum das Immunglobulin so früh gegeben werden muss.', a: 'Clostridium tetani bildet in der sauerstoffarmen Wunde das Gift Tetanospasmin. Es gelangt in die Endigungen der motorischen Nerven und wandert rückwärts zum Rückenmark und Hirnstamm. Dort hemmt es die Freisetzung von GABA und Glycin aus den hemmenden Interneuronen, sodass die Motoneurone ungebremst feuern. Das Immunglobulin bindet nur Gift, das noch frei ist. Gift in der Nervenzelle erreicht es nicht mehr, deshalb gebe ich es sofort und warte keine Laborwerte ab. Weil die Giftwirkung 4 bis 12 Wochen anhält, muss der Patient lange intensivmedizinisch unterstützt werden.' },
+    { q: 'Ein 35-Jähriger schneidet sich mit einem sauberen Küchenmesser oberflächlich in den Finger. Er weiß nicht, ob er je geimpft wurde. Was tun Sie?', a: 'Ich untersuche die Wunde, prüfe Durchblutung, Motorik und Sensibilität, reinige und versorge sie. Ein unbekannter Impfstatus zählt wie ungeimpft. Nach der aktuellen STIKO-Tabelle erhält er deshalb auch bei sauberer, geringfügiger Wunde eine Tdap-Impfung und 250 IE Tetanus-Immunglobulin, an verschiedenen Körperseiten. Hätte er ein oder zwei dokumentierte Dosen, würde bei dieser Wunde die Impfung allein genügen. Ich dokumentiere Impfstoff und Charge und empfehle, die Grundimmunisierung beim Hausarzt abzuschließen und den alten Impfausweis zu suchen.' }
   ],
   mcqs: [
-    { q: 'Vollständig grundimmunisierter Patient, tiefe verschmutzte Stichwunde, letzte Tetanusimpfung vor 6 Jahren. Was ist korrekt?', options: ['Keine Maßnahme nötig', 'Td(ap)-Impfung, kein Immunglobulin', 'Td(ap)-Impfung plus Tetanus-Immunglobulin', 'Nur Tetanus-Immunglobulin'], answer: 1, explain: 'A falsch: Bei nicht sauberer Wunde wird bei > 5 Jahren aufgefrischt. B richtig: ≥ 3 Dosen, letzte > 5 Jahre → Td(ap). C falsch: TIG nur bei unbekanntem Status oder < 3 Dosen. D falsch: Passive Impfung allein ersetzt die Auffrischung nicht.' }
+    { q: 'Vollständig grundimmunisierter Patient, tiefe verschmutzte Stichwunde, letzte Tetanusimpfung vor 6 Jahren. Was ist korrekt?', options: ['Keine Maßnahme nötig', 'Td(ap)-Impfung, kein Immunglobulin', 'Td(ap)-Impfung plus Tetanus-Immunglobulin', 'Nur Tetanus-Immunglobulin'], answer: 1, explain: 'A falsch: Bei nicht sauberer Wunde wird ab 5 Jahren aufgefrischt. B richtig: ≥ 3 Dosen, letzte vor ≥ 5 Jahren → Td(ap). C falsch: TIG nur bei fehlendem oder unbekanntem Impfschutz und bei 1–2 Dosen mit nicht sauberer Wunde. D falsch: Passive Impfung allein ersetzt die Auffrischung nicht.' },
+    { q: 'Ein 40-Jähriger hat einen Tierbiss mit zerfetzten Wundrändern. Im Impfausweis stehen zwei Tetanusimpfungen, die letzte vor 15 Jahren. Was geben Sie?', options: ['Nichts, zwei Dosen reichen', 'Nur Tdap', 'Nur Tetanus-Immunglobulin', 'Tdap und Tetanus-Immunglobulin an verschiedenen Körperstellen', 'Nur Metronidazol'], answer: 3, explain: 'D richtig: weniger als 3 Dosen und keine saubere, geringfügige Wunde – aktiv plus passiv. A falsch: Erst drei Dosen ergeben die Grundimmunisierung. B falsch: Das genügt bei 1–2 Dosen nur bei sauberer, geringfügiger Wunde. C falsch: Der passive Schutz hält nur Wochen. E falsch: Ein Antibiotikum ersetzt keine Impfung. Merkhilfe: unter drei und schmutzig = beides.' },
+    { q: 'Eine wache 70-Jährige hat Kieferklemme, Nackensteife und Krämpfe bei Geräuschen. Der Toxinnachweis ist negativ. Was tun Sie?', options: ['Tetanus ausschließen und Meningitis behandeln', 'Entlassen und in einer Woche kontrollieren', 'Weiter als Tetanus auf der Intensivstation behandeln', 'Auf die Wundkultur warten', 'Nur Calcium geben'], answer: 2, explain: 'C richtig: Die Diagnose ist klinisch, der Toxinnachweis ist oft falsch negativ. A falsch: klares Bewusstsein und Kieferklemme passen zu Tetanus; bei echtem Zweifel zusätzlich abklären, nicht umstellen. B falsch: Ein Kehlkopfkrampf kann jederzeit tödlich sein. D falsch: Die Kultur gelingt selten. E falsch: nur bei nachgewiesenem Calciummangel. Merkhilfe: Tetanus sieht man, man misst ihn nicht.' },
+    { q: 'Ein 24-Jähriger bekam Metoclopramid gegen Übelkeit. Eine Stunde später verdreht er die Augen, der Kiefer ist verkrampft. Keine Wunde, vollständig geimpft. Beste Maßnahme?', options: ['Biperiden i.v.', 'Tetanus-Immunglobulin', 'Metronidazol i.v.', 'Notfall-Tracheotomie', 'Td-Auffrischung'], answer: 0, explain: 'A richtig: akute Dyskinesie durch Dopaminblockade; Biperiden stellt das Gleichgewicht her, die Besserung kommt in Minuten. B, C und E falsch: Tetanus ist bei vollem Impfschutz, ohne Wunde und mit Blickkrampf unwahrscheinlich. D falsch: Der Atemweg ist nicht verlegt. Merkhilfe: neues Medikament plus Blickkrampf = Biperiden.' },
+    { q: 'Warum ist Metronidazol bei Tetanus dem Penicillin G vorzuziehen?', options: ['Penicillin wirkt nicht gegen Clostridien', 'Metronidazol neutralisiert das Gift', 'Penicillin macht immer eine Allergie', 'Metronidazol ersetzt das Débridement', 'Penicillin hemmt GABA und könnte die Krämpfe verstärken'], answer: 4, explain: 'E richtig: Das Tetanusgift nimmt schon GABA weg, Penicillin könnte diesen Effekt theoretisch verstärken. A falsch: Penicillin wirkt und ist die Alternative. B falsch: Das kann nur das Immunglobulin. C falsch: Echte Allergien sind selten. D falsch: Ohne Entfernung von totem Gewebe bleibt die Giftquelle. Merkhilfe: Die Bremse ist schon kaputt, also nicht noch mehr GABA wegnehmen.' }
   ]
 });

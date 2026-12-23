@@ -5,7 +5,7 @@ STUDY_CONTENT.add({
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Lokaltherapie schwerheilender und/oder chronischer Wunden aufgrund von pAVK, Diabetes mellitus oder CVI (AWMF 091-001, DGfW 2023)',
-    'STIKO-Empfehlungen – Tetanusprophylaxe im Verletzungsfall (RKI, Epidemiologisches Bulletin 2025)',
+    'STIKO-Empfehlungen – Tetanusprophylaxe im Verletzungsfall (RKI, Epidemiologisches Bulletin 4/2026)',
     'Expertenstandard Dekubitusprophylaxe in der Pflege (DNQP, 2. Aktualisierung 2017)',
     'EPUAP/NPIAP/PPPIA International Guideline Prevention and Treatment of Pressure Ulcers/Injuries (2019)'
   ],
@@ -25,8 +25,9 @@ STUDY_CONTENT.add({
       'Fadenzug (Richtwerte): Gesicht 4–6 Tage, Kopfhaut/Hals 7–10, Rumpf/Arm 10–12, Bein/Fuß und Gelenke 12–14 Tage'
     ] },
     { h: 'Tetanusprophylaxe (STIKO)', points: [
-      'Impfstatus unbekannt oder < 3 Dosen: saubere geringfügige Wunde → Td(ap)-Impfung; alle anderen Wunden → Td(ap) + Tetanus-Immunglobulin (250 IE i.m., kontralateral = Simultanimpfung); bei genau 2 dokumentierten Dosen Immunglobulin nur, wenn die Verletzung > 24 h zurückliegt',
-      '≥ 3 Dosen: saubere geringfügige Wunde → Auffrischung, wenn letzte Dosis > 10 Jahre; alle anderen Wunden → Auffrischung, wenn letzte Dosis > 5 Jahre; kein Immunglobulin',
+      'Ungeimpft oder Impfstatus unbekannt: bei jeder Wunde Td(ap) + Tetanus-Immunglobulin (250 IE i.m., kontralateral = Simultanimpfung)',
+      '1–2 dokumentierte Dosen: saubere geringfügige Wunde → nur Td(ap)-Impfung; alle anderen Wunden → Td(ap) + Tetanus-Immunglobulin (STIKO 2026)',
+      '≥ 3 Dosen: saubere geringfügige Wunde → Auffrischung, wenn letzte Dosis ≥ 10 Jahre her; alle anderen Wunden → Auffrischung, wenn letzte Dosis ≥ 5 Jahre her; kein Immunglobulin',
       'Kombinationsimpfstoff mit Diphtherie (und ggf. Pertussis) verwenden'
     ] },
     { h: 'Bisswunden', points: [
@@ -93,11 +94,12 @@ STUDY_CONTENT.add({
     'OP': 'Operation, auch der Operationssaal. „Re-OP“ bedeutet: erneute Operation.',
     'STIKO': 'Ständige Impfkommission am Robert Koch-Institut. Sie gibt die offiziellen Impfempfehlungen in Deutschland heraus, auch für Tetanus nach Verletzung.',
     'pAVK': 'Periphere arterielle Verschlusskrankheit: verengte Beinarterien, meist durch Arteriosklerose. Vor Kompression und vor jeder Fußoperation Pulse tasten und den Knöchel-Arm-Index messen.',
-    'pDMS': 'Periphere Durchblutung, Motorik, Sensibilität. Man prüft jenseits der Verletzung Puls, Bewegung und Gefühl, vor und nach jeder Behandlung, und dokumentiert es. Sonst bleibt unklar, ob ein Schaden vom Unfall oder vom Arzt stammt.'
+    'pDMS': 'Periphere Durchblutung, Motorik, Sensibilität. Man prüft jenseits der Verletzung Puls, Bewegung und Gefühl, vor und nach jeder Behandlung, und dokumentiert es. Sonst bleibt unklar, ob ein Schaden vom Unfall oder vom Arzt stammt.',
+    'IE': 'Internationale Einheiten: Maß für die Wirkstärke, zum Beispiel von Immunglobulin, nicht für das Gewicht. 250 IE Tetanus-Immunglobulin sind die übliche vorbeugende Dosis nach einer Verletzung.'
   },
   flashcards: [
     { q: 'Was bedeutet pDMS?', a: 'Periphere Durchblutung, Motorik, Sensibilität – distal jeder Extremitätenverletzung prüfen.' },
-    { q: 'Wann gibt man Tetanus-Immunglobulin?', a: 'Bei unbekanntem oder unvollständigem Impfstatus (< 3 Dosen) und nicht sauberer/nicht geringfügiger Wunde – simultan zur Impfung.' },
+    { q: 'Wann gibt man Tetanus-Immunglobulin?', a: 'Ungeimpft oder Impfstatus unbekannt: bei jeder Wunde. 1–2 Dosen: nur bei nicht sauberer oder nicht geringfügiger Wunde. Immer simultan zur Impfung.' },
     { q: 'Auffrischung bei vollständig geimpftem Patienten mit tiefer, verschmutzter Wunde?', a: 'Wenn die letzte Dosis > 5 Jahre zurückliegt.' },
     { q: 'Typischer Erreger nach Katzenbiss?', a: 'Pasteurella multocida.' },
     { q: 'Mittel der Wahl zur Antibiotikaprophylaxe bei Bisswunden?', a: 'Amoxicillin/Clavulansäure.' },
