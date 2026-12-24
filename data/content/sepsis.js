@@ -4,7 +4,7 @@ STUDY_CONTENT.add({
   verified: '2026-12-05',
   tiefe: 'kompakt',
   guidelines: [
-    'S3-Leitlinie Sepsis – Prävention, Diagnose, Therapie und Nachsorge (DSG/DIVI, AWMF 079-001, 2018)',
+    'S3-Leitlinie Sepsis – Prävention, Diagnose, Therapie und Nachsorge (DSG, AWMF 079-001, Update 2025)',
     'Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock (SCCM/ESICM 2021)',
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI, AWMF 001-020, 2020)'
   ],
@@ -31,7 +31,7 @@ STUDY_CONTENT.add({
       'Screening auf Stationen z. B. mit qSOFA oder Frühwarnscores (NEWS) – qSOFA allein ist als Screeninginstrument zu wenig sensitiv'
     ] },
     { h: 'Therapie – die erste Stunde', points: [
-      'Breite kalkulierte Antibiose i. v. möglichst innerhalb von 1 h (bei Schock sofort): z. B. Piperacillin/Tazobactam 4/0,5 g alle 6–8 h oder Meropenem 1 g alle 8 h, je nach Fokus und Resistenzlage; bei MRSA-Risiko zusätzlich Vancomycin oder Linezolid; ambulant erworben ohne Risiko für resistente Erreger auch Cephalosporin der 3. Generation (Ceftriaxon, Cefotaxim)',
+      'Breite kalkulierte Antibiose i. v. so schnell wie möglich, bei septischem Schock innerhalb von 1 h: z. B. Piperacillin/Tazobactam 4/0,5 g alle 6–8 h oder Meropenem 1 g alle 8 h, je nach Fokus und Resistenzlage; bei MRSA-Risiko zusätzlich Vancomycin oder Linezolid; ambulant erworben ohne Risiko für resistente Erreger auch Cephalosporin der 3. Generation (Ceftriaxon, Cefotaxim)',
       'Volumen: balancierte Kristalloide, bei Hypotonie oder Laktat ≥ 4 mmol/l initial ca. 30 ml/kgKG innerhalb von 3 h, danach nach Volumenreagibilität; kein HES, Albumin erwägen bei großem Volumenbedarf',
       'Noradrenalin als Vasopressor der ersten Wahl, Ziel-MAP ≥ 65 mmHg (Beginn bei Bedarf über peripheren Zugang möglich); bei steigendem Bedarf zusätzlich Vasopressin; Dobutamin bei septischer Kardiomyopathie',
       'Fokussanierung so früh wie möglich (Ziel innerhalb von 6–12 h): Abszessdrainage, Harnstauentlastung, OP bei Peritonitis, Entfernung infizierter Katheter',
@@ -55,7 +55,8 @@ STUDY_CONTENT.add({
     { text: 'qSOFA-Kriterien: Atemfrequenz ≥ 22/min (Lernkarten: „> 22/min“) und RR sys ≤ 100 mmHg; qSOFA soll nicht als alleiniges Screeninginstrument verwendet werden.', ref: 'Surviving Sepsis Campaign (SCCM/ESICM 2021)' },
     { text: 'Stressulkusprophylaxe nicht routinemäßig, sondern nur bei Blutungsrisikofaktoren; Bicarbonat nur bei pH ≤ 7,2 und akutem Nierenversagen.', ref: 'Surviving Sepsis Campaign 2021' },
     { text: 'Kombination mit Fluorchinolon oder Aminoglykosid nicht routinemäßig, sondern bei hohem Risiko multiresistenter Erreger.', ref: 'Surviving Sepsis Campaign 2021' },
-    { text: 'Die Begriffe „schwere Sepsis“ und SIRS-basierte Sepsisdefinition sind veraltet (Sepsis-3 seit 2016).', ref: 'S3-Leitlinie Sepsis (AWMF 079-001, 2018)' }
+    { text: 'Die Begriffe „schwere Sepsis“ und SIRS-basierte Sepsisdefinition sind veraltet (Sepsis-3 seit 2016).', ref: 'S3-Leitlinie Sepsis (AWMF 079-001, Update 2025)' },
+    { text: 'Die 1-Stunden-Grenze für die Antibiose gilt nur noch für den septischen Schock. Ohne Schock heißt es „so schnell wie möglich“, bei nur möglicher Sepsis nach rascher Abklärung innerhalb von 3 h.', ref: 'S3-Leitlinie Sepsis (AWMF 079-001, Update 2025)' }
   ],
   notes: {
     'Four-Hit-Modell': 'Lehrmodell, wie aus einer lokalen Infektion ein Organversagen wird: Erst der Auslöser, dann die überschießende Abwehr mit Gefäßwandschaden, dann das Leck in allen Kapillaren, schließlich der intravasale Volumenmangel.',
@@ -136,7 +137,7 @@ STUDY_CONTENT.add({
     { q: 'Kriterien des septischen Schocks?', a: 'Vasopressorbedarf für MAP ≥ 65 mmHg trotz Volumen plus Laktat > 2 mmol/l.' },
     { q: 'Die drei qSOFA-Kriterien?', a: 'AF ≥ 22/min, RR sys ≤ 100 mmHg, veränderter Bewusstseinszustand.' },
     { q: 'Wie viele Blutkulturen vor der Antibiose?', a: 'Mindestens 2 Paare (aerob und anaerob) aus getrennten Punktionen.' },
-    { q: 'Zeitziel für die Antibiose?', a: 'Innerhalb von 1 h nach Erkennen der Sepsis bzw. des Schocks.' },
+    { q: 'Zeitziel für die Antibiose?', a: 'Septischer Schock: innerhalb von 1 h. Sepsis ohne Schock: so schnell wie möglich. Sepsis nur möglich und kein Schock: erst rasch weiter abklären; bleibt der Verdacht auf eine Infektion, Antibiose innerhalb von 3 h.' },
     { q: 'Initiale Volumenmenge bei Sepsis mit Hypotonie?', a: 'Ca. 30 ml/kgKG balancierte Kristalloide in den ersten 3 h, dann nach Reagibilität.' },
     { q: 'Vasopressor der ersten Wahl?', a: 'Noradrenalin, Ziel-MAP ≥ 65 mmHg.' },
     { q: 'Wann Hydrocortison?', a: 'Bei steigendem Vasopressorbedarf im septischen Schock, 200 mg/d.' },
@@ -149,7 +150,7 @@ STUDY_CONTENT.add({
     { q: 'Wie überwachen und steuern Sie die Kreislauftherapie bei septischem Schock?', a: 'Ich lege eine arterielle Druckmessung und einen Blasenkatheter und strebe einen MAP von mindestens 65 mmHg an. Ich verfolge Laktat, Urinausscheidung, Rekapillarisierungszeit und Bewusstsein. Volumen gebe ich nur, solange der Patient volumenreagibel ist, geprüft zum Beispiel mit Passive Leg Raising oder Echokardiographie, um eine Überwässerung zu vermeiden. Noradrenalin ist der Vasopressor der ersten Wahl, bei hohem Bedarf ergänze ich Vasopressin und Hydrocortison, bei eingeschränkter Pumpfunktion Dobutamin.' }
   ],
   mcqs: [
-    { q: 'Welche Aussage zur Sepsis ist richtig?', options: ['Ein Erregernachweis ist für die Diagnose zwingend', 'Antibiose erst nach Eintreffen der Blutkulturergebnisse', 'Noradrenalin ist der Vasopressor der ersten Wahl', 'HES ist das Volumenmittel der Wahl'], answer: 2, explain: 'C richtig. A falsch: der Verdacht auf Infektion genügt. B falsch: Antibiose innerhalb 1 h nach Abnahme der Kulturen, nicht nach Ergebnis. D falsch: HES ist bei Sepsis kontraindiziert.' },
+    { q: 'Welche Aussage zur Sepsis ist richtig?', options: ['Ein Erregernachweis ist für die Diagnose zwingend', 'Antibiose erst nach Eintreffen der Blutkulturergebnisse', 'Noradrenalin ist der Vasopressor der ersten Wahl', 'HES ist das Volumenmittel der Wahl'], answer: 2, explain: 'C richtig. A falsch: der Verdacht auf Infektion genügt. B falsch: Antibiose gleich nach Abnahme der Kulturen (bei Schock innerhalb 1 h), nicht erst nach dem Ergebnis. D falsch: HES ist bei Sepsis kontraindiziert.' },
     { q: 'Welcher Wert gehört nicht zum qSOFA?', options: ['Atemfrequenz ≥ 22/min', 'Laktat > 2 mmol/l', 'RR sys ≤ 100 mmHg', 'Veränderter Bewusstseinszustand'], answer: 1, explain: 'B richtig: Laktat gehört zur Definition des septischen Schocks, nicht zum qSOFA. A, C und D sind die drei qSOFA-Kriterien.' }
   ]
 });
