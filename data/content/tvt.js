@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['tvt'],
   title: 'Tiefe Beinvenenthrombose (TVT)',
-  verified: '2026-12-24',
+  verified: '2026-12-25',
   tiefe: 'voll',
   guidelines: [
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und der Lungenembolie (AWMF 065-002, 2023)',
@@ -11,173 +11,144 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 117–118', 'Lernkarten S. 295–299', '444 S. 49–52', 'Lehrbuch KP Medizin S. 27, 120, 160–162, 345'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Bei der <b>tiefen Beinvenenthrombose (TVT)</b> verstopft ein Blutgerinnsel eine tiefe Vene des Beins oder Beckens. Ein anderer Name ist <b>Phlebothrombose</b>. „Tief“ heißt: Die Vene liegt zwischen den Muskeln und führt den größten Teil des Blutes zum Herzen zurück. Davon zu trennen ist die Thrombose einer oberflächlichen Hautvene, die <b>Thrombophlebitis</b>.</p>
-<p class="kt"><b>Merke:</b> TVT = Gerinnsel in einer tiefen Vene. Oberflächlich = Thrombophlebitis.</p>
-<p><b>Warum das Thema wichtig ist:</b> Das Bein selbst ist selten das Problem. Gefährlich ist, dass sich das Gerinnsel löst und mit dem Blut in die Lunge schwimmt: <b>Lungenembolie</b>. Beide Krankheiten sind deshalb zwei Formen derselben Sache und heißen zusammen <b>venöse Thromboembolie (VTE)</b>. Langfristig kann das Bein durch zerstörte Venenklappen geschädigt bleiben (<b>postthrombotisches Syndrom, PTS</b>). Sie beantworten bei jedem dicken Bein drei Fragen: <b>Ist es eine TVT? Gibt es Zeichen einer Lungenembolie? Darf ich den Patienten antikoagulieren, und kann er nach Hause?</b></p>
-<p class="kt"><b>Merke:</b> Behandelt wird die TVT vor allem, um Lungenembolie, Wachstum und Rückfall zu verhindern.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Wie das Blut aus dem Bein nach oben kommt:</b> Es muss gegen die Schwerkraft fließen. Dafür sorgen die <b>Wadenmuskelpumpe</b> (jeder Schritt drückt die tiefen Venen aus) und die <b>Venenklappen</b> (sie lassen Blut nur nach oben). Wer liegt, lange sitzt oder einen Gips trägt, schaltet die Pumpe ab: Das Blut steht.</p>
-<p class="kt"><b>Merke:</b> Bewegung ist die natürliche Thromboseprophylaxe, weil die Wade das Blut nach oben pumpt.</p>
-<p><b>Die Etagen von unten nach oben:</b> Unterschenkelvenen (V. tibialis posterior, V. tibialis anterior, V. fibularis) → V. poplitea in der Kniekehle → V. femoralis am Oberschenkel → V. iliaca im Becken → V. cava inferior. <b>Distal</b> heißt: nur unterhalb der Kniekehle. <b>Proximal</b> heißt: V. poplitea oder höher. Die Trennung ist wichtig, weil proximale Thrombosen viel häufiger eine Lungenembolie auslösen. Achtung beim Namen: Die alte Bezeichnung „V. femoralis superficialis“ meint eine <b>tiefe</b> Vene.</p>
-<p class="kt"><b>Merke:</b> Etagenmodell: Unterschenkel (am häufigsten), Kniekehle, Oberschenkel, Becken, mehrere Etagen. Ab der V. poplitea ist die Thrombose proximal und gefährlicher.</p>
-<p><b>Zwei Arten von Gerinnseln:</b> In Arterien reißt eine Plaque auf, Blutplättchen kleben daran: <b>weißer</b> Thrombus. Dagegen helfen Plättchenhemmer wie ASS. In Venen fließt das Blut langsam, die Gerinnungskaskade läuft an, Fibrin fängt rote Blutkörperchen ein: <b>roter</b> Thrombus. Dagegen helfen Gerinnungshemmer (Antikoagulanzien).</p>
-<p class="kt"><b>Merke:</b> Arterie = weiß = Plättchenhemmer. Vene = rot = Antikoagulation.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Die Entstehung erklärt die <b>Virchow-Trias</b>. Meist kommen mehrere Faktoren zusammen.</p>
-<table><tr><th>Faktor</th><th>Was passiert?</th><th>Beispiele</th></tr>
-<tr><td><b>Gefäßwand geschädigt</b></td><td>Das Endothel schützt nicht mehr vor Gerinnung</td><td>Operation, Trauma, Entzündung, Katheter</td></tr>
-<tr><td><b>Blutfluss verlangsamt</b> (Stase)</td><td>Aktivierte Gerinnungsfaktoren werden nicht weggespült</td><td>Bettruhe, Gips, Lähmung, lange Reise, Varizen, Herzinsuffizienz, Druck von außen (Tumor, Schwangerschaft)</td></tr>
-<tr><td><b>Blut gerinnt leichter</b> (Hyperkoagulabilität)</td><td>Mehr Gerinnungsfaktoren oder weniger Hemmstoffe</td><td>Krebs, Östrogene (Pille, Hormonersatz), Schwangerschaft und Wochenbett, Sepsis, angeborene Thrombophilie, Antiphospholipid-Syndrom</td></tr></table>
-<p class="kt"><b>Merke:</b> Virchow: Wand, Fluss, Blutzusammensetzung. Der stärkste Hinweis ist eine frühere Thrombose (Risiko etwa 30-fach).</p>
-<p><b>Angeborene Thrombophilie:</b> Am häufigsten ist die <b>Faktor-V-Leiden-Mutation</b>. Normalerweise bremst aktiviertes Protein C (APC) den Gerinnungsfaktor V. Der veränderte Faktor V reagiert nicht auf diese Bremse (APC-Resistenz), die Gerinnung läuft länger. Weitere Formen: Prothrombin-Mutation, Mangel an Protein C, Protein S oder Antithrombin. <b>Provoziert oder unprovoziert?</b> Fragen Sie immer, ob es einen Auslöser gab. Ein vorübergehender Auslöser (Operation, Gips) ist günstig: Fällt er weg, sinkt das Risiko. Ohne Auslöser ist das Rückfallrisiko hoch. Davon hängt später die Therapiedauer ab.</p>
-<p class="kt"><b>Merke:</b> Auslöser suchen und aufschreiben. Er entscheidet, wie lange behandelt wird.</p>
-<p><b>Wie es weitergeht:</b> Der Thrombus beginnt meist in der Wade und wächst nach oben (<b>Aszension</b>). Frisch haftet er nur locker an der Wand, daher ist die Emboliegefahr in den ersten Tagen am größten. Später wird er teilweise aufgelöst, teilweise zu Narbengewebe umgebaut. Dabei gehen Venenklappen kaputt: Das Blut sackt zurück, der Druck im Bein bleibt hoch, es entsteht das PTS.</p>
-<p><b>Warum häufiger links?</b> Die rechte Beckenarterie kreuzt die linke Beckenvene und drückt sie gegen die Wirbelsäule. Die Vene bildet innen narbige Stränge (<b>Beckenvenensporn</b>, May-Thurner-Syndrom).</p>
-<p class="kt"><b>Merke:</b> Wade → Knie → Becken → Lunge. Links häufiger, weil die Arterie die Vene drückt.</p>` },
-    { h: '4. Klinik', html: `<p>Das venöse Blut kommt hinein, aber schlecht hinaus. Daraus erklären sich alle Zeichen:</p>
-<table><tr><th>Beschwerde oder Befund</th><th>Warum?</th></tr>
-<tr><td>Einseitige Schwellung, eindrückbares Ödem</td><td>Der Druck in den Venen steigt und presst Wasser ins Gewebe</td></tr>
-<tr><td>Schwere- und Spannungsgefühl, Wadenschmerz „wie Muskelkater“</td><td>Muskel und Haut stehen unter Druck; Besserung beim Hochlagern</td></tr>
-<tr><td>Bläuliche (livide) Verfärbung</td><td>Sauerstoffarmes Blut staut sich; der Körper insgesamt hat genug Sauerstoff</td></tr>
-<tr><td>Überwärmung, glänzende Haut</td><td>Entzündungsreaktion und umgeleitetes Blut in der Haut</td></tr>
-<tr><td>Sichtbare Venen am Schienbein (Pratt-Warnvenen)</td><td>Oberflächliche Venen dienen als Umgehungsweg (Kollateralen)</td></tr></table>
-<p class="kt"><b>Merke:</b> Klassische Trias: Schwellung, dumpfer Schmerz, livide Farbe – vollständig nur bei etwa jedem Zehnten.</p>
-<p><b>Die Klinik täuscht.</b> Bis zur Hälfte der Patienten hat kaum Beschwerden, besonders bettlägerige Patienten: Sie belasten das Bein nicht, und das Ödem verteilt sich im Liegen. Manchmal ist die Lungenembolie das erste Zeichen. Umgekehrt hat die Mehrheit der Patienten mit dicker, schmerzhafter Wade keine Thrombose.</p>
-<p class="kt"><b>Merke:</b> Ein unauffälliges Bein schließt eine TVT nicht aus, ein dickes Bein beweist sie nicht.</p>
-<p><b>Sonderform Phlegmasia coerulea dolens</b> („blaue, schmerzhafte Schwellung“): Fast alle Venen eines Beins sind zu. Der Druck im Gewebe wird so hoch, dass auch die Arterien kein Blut mehr hineinbringen. Das Bein ist extrem geschwollen, blau, <b>kalt</b>, sehr schmerzhaft, Pulse fehlen. Viel Flüssigkeit versackt im Bein: Schock.</p>
-<p class="kt"><b>Merke:</b> Dickes blaues Bein + kalt + pulslos = Notfall für die Gefäßchirurgie.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie sammeln vier Dinge: Beschwerden, Risikofaktoren (sie fließen in den Wells-Score ein), Warnzeichen der Lungenembolie und das Blutungsrisiko.</p>
-<table><tr><th>Thema</th><th>Wörtliche Frage</th><th>Warum?</th></tr>
-<tr><td>Beginn</td><td>„Seit wann ist das Bein dicker? Kam es plötzlich oder langsam? Ist nur ein Bein betroffen?“</td><td>Stunden bis Tage, einseitig: TVT. Monate, beidseitig: eher Herz, Niere, Venenschwäche</td></tr>
-<tr><td>Schmerz</td><td>„Wo genau tut es weh? Gab es einen Unfall oder einen plötzlichen Stich beim Sport?“</td><td>Peitschenartiger Stich: Muskelfaserriss</td></tr>
-<tr><td>Lunge – <b>immer fragen</b></td><td>„Bekommen Sie schlechter Luft? Haben Sie Schmerzen beim Einatmen, Bluthusten, oder waren Sie ohnmächtig?“</td><td>Ein Ja bedeutet Verdacht auf Lungenembolie: Vorgehen ändert sich sofort</td></tr>
-<tr><td>Ruhigstellung</td><td>„Wurden Sie in den letzten drei Monaten operiert? Hatten Sie einen Gips, lagen Sie im Bett, sind Sie lange gereist?“</td><td>Vorübergehender Auslöser</td></tr>
-<tr><td>Früher, Familie</td><td>„Hatten Sie oder nahe Verwandte schon einmal eine Thrombose oder Lungenembolie?“</td><td>Rückfall, Thrombophilie</td></tr>
-<tr><td>Krebs</td><td>„Haben Sie ungewollt abgenommen, Nachtschweiß oder Blut im Stuhl? Ist eine Krebserkrankung bekannt?“</td><td>Die TVT kann das erste Zeichen eines Tumors sein</td></tr>
-<tr><td>Hormone, Schwangerschaft</td><td>„Nehmen Sie die Pille oder Hormone? Könnten Sie schwanger sein? Hatten Sie Fehlgeburten?“</td><td>Östrogene; mehrere Fehlgeburten: Antiphospholipid-Syndrom. Schwangerschaft verbietet DOAK</td></tr>
-<tr><td>Blutung</td><td>„Hatten Sie schon Magengeschwüre, eine Hirnblutung, starke Regelblutungen? Nehmen Sie ASS, Ibuprofen oder Blutverdünner?“</td><td>Sicherheit der Antikoagulation</td></tr>
-<tr><td>Niere, Leber, Allergie</td><td>„Ist eine Nieren- oder Leberkrankheit bekannt? Haben Sie Heparin schon einmal schlecht vertragen?“</td><td>Wahl des Medikaments; frühere HIT</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jedem dicken Bein nach der Lunge fragen, bei jeder Thrombose nach Auslöser, Krebs, Hormonen und Blutungen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>1. Vitalwerte zuerst:</b> Puls, Blutdruck, Atemfrequenz, SpO₂, Temperatur. Tachykardie oder niedrige Sättigung lenken den Verdacht auf eine Lungenembolie.</p>
-<p><b>2. Inspektion im Stehen und Liegen:</b> beide Beine ganz frei machen, vergleichen. Achten Sie auf Schwellung, Farbe, glänzende Haut, sichtbare Venen, Wunden (Eintrittspforte für ein Erysipel) und Narben.</p>
-<p><b>3. Umfang messen:</b> mit dem Maßband an beiden Beinen an <b>derselben</b> Stelle, z. B. 10 cm unterhalb der Tuberositas tibiae, zusätzlich am Oberschenkel. Notieren Sie die Messstelle, sonst kann morgen niemand vergleichen. Mehr als 3 cm Unterschied am Unterschenkel zählt im Wells-Score.</p>
-<p><b>4. Palpation:</b> Temperatur mit dem Handrücken; Ödem (Daumen einige Sekunden gegen das Schienbein drücken, bleibt eine Delle?); Druckschmerz entlang der tiefen Venen von der Wade über Kniekehle und Oberschenkelinnenseite bis zur Leiste. <b>5. Durchblutung und Nerven:</b> Fußpulse, Kapillarfüllung, Gefühl, Zehen bewegen. Fehlende Pulse sprechen für Phlegmasia, Arterienverschluss oder Kompartmentsyndrom.</p>
-<p class="kt"><b>Merke:</b> Beide Beine, gleiche Messstelle, immer Fußpulse. Ergebnis mit Zahl dokumentieren.</p>
-<table><tr><th>Zeichen</th><th>Durchführung</th><th>Positiv, wenn</th></tr>
-<tr><td><b>Meyer</b></td><td>Wade mit der Hand zusammendrücken</td><td>Wadenschmerz</td></tr>
-<tr><td><b>Homans</b></td><td>Knie gestreckt, Fuß zum Schienbein beugen (Dorsalextension)</td><td>Wadenschmerz</td></tr>
-<tr><td><b>Payr</b></td><td>Auf die Innenseite der Fußsohle drücken</td><td>Schmerz in der Sohle</td></tr></table>
-<p><b>Für die Prüfung:</b> Sie müssen die drei Zeichen zeigen können. <b>Für die Klinik:</b> Sie beweisen und widerlegen nichts, entscheidend sind Score und Ultraschall. Hören Sie zuletzt Herz und Lunge ab, tasten Sie Bauch und Lymphknoten ab (Tumor?).</p>
-<p class="kt"><b>Merke:</b> Homans = Fuß hoch, Meyer = Wade drücken, Payr = Planta drücken. Alle drei sind unsicher.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Wahrscheinlichkeit schätzen.</b> Sie rechnen den <b>Wells-Score für die TVT</b> aus, <b>bevor</b> Sie D-Dimere abnehmen. Warum? Ein Test ist nur so gut wie die Frage, die man ihm stellt: Bei niedriger Wahrscheinlichkeit reicht ein negativer Bluttest, bei hoher nicht.</p>
-<table><tr><th>Wells-Kriterium (TVT)</th><th>Punkte</th></tr>
+    { h: '1. Einführung', html: `<p>Bei der <b>tiefen Beinvenenthrombose (TVT)</b>, auch <b>Phlebothrombose</b>, verstopft ein Blutgerinnsel eine tiefe Vene in Bein oder Becken. Sitzt es in einer Hautvene, heißt das <b>Thrombophlebitis</b>.</p>
+<p>Gefährlich ist selten das Bein, sondern die <b>Lungenembolie (LAE)</b>: Das Gerinnsel löst sich und schwimmt in die Lunge. Beide zusammen heißen <b>venöse Thromboembolie (VTE)</b>.</p>
+<p class="kt"><b>Merke:</b> Drei Fragen bei jedem dicken Bein: Ist es eine TVT? Ist die Lunge betroffen? Darf ich antikoagulieren?</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Wadenmuskelpumpe:</b> Jeder Schritt drückt das Blut nach oben. Wer liegt oder einen Gips trägt, schaltet sie ab.</li>
+<li><b>Venenklappen</b> lassen das Blut nur nach oben fließen.</li>
+<li><b>Etagen:</b> Unterschenkelvenen → V. poplitea (Kniekehle) → V. femoralis → V. iliaca (Becken) → V. cava inferior.</li>
+<li><b>Distal</b> heißt unterhalb der Kniekehle, <b>proximal</b> ab der V. poplitea. Proximale Thromben führen häufiger zur Lungenembolie.</li>
+<li><b>Falle:</b> Die alte „V. femoralis superficialis“ ist eine <b>tiefe</b> Vene.</li></ul>
+<p class="kt"><b>Merke:</b> Arterie = <b>weißer</b> Thrombus aus Plättchen = Plättchenhemmer. Vene = <b>roter</b> Thrombus aus Fibrin = Antikoagulation.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Die <b>Virchow-Trias</b> erklärt, warum ein Thrombus entsteht:</p>
+<table><tr><th>Faktor</th><th>Beispiele</th></tr>
+<tr><td><b>Gefäßwand geschädigt</b></td><td>Operation, Trauma, Entzündung, Katheter</td></tr>
+<tr><td><b>Blutfluss langsam</b> (Stase)</td><td>Bettruhe, Gips, Lähmung, lange Reise, Herzinsuffizienz, Druck durch Tumor</td></tr>
+<tr><td><b>Blut gerinnt leichter</b> (Hyperkoagulabilität)</td><td>Krebs, Östrogene, Schwangerschaft, Wochenbett, Thrombophilie, Antiphospholipid-Syndrom</td></tr></table>
+<ul><li><b>Faktor-V-Leiden-Mutation:</b> häufigste angeborene Thrombophilie. Aktiviertes Protein C (APC) kann Faktor V nicht mehr bremsen (APC-Resistenz).</li>
+<li><b>Verlauf:</b> Der Thrombus beginnt meist in der Wade und wächst nach oben (<b>Aszension</b>). Frisch haftet er locker, daher ist die Emboliegefahr am Anfang am größten.</li>
+<li><b>Spätfolge:</b> Zerstörte Klappen lassen das Blut zurücksacken: <b>postthrombotisches Syndrom (PTS)</b>.</li>
+<li><b>Links häufiger:</b> Die rechte Beckenarterie drückt auf die linke Beckenvene (<b>Beckenvenensporn</b>, May-Thurner-Syndrom).</li></ul>
+<p class="kt"><b>Merke:</b> Auslöser suchen und aufschreiben. Er entscheidet, wie lange behandelt wird.</p>` },
+    { h: '4. Klinik', html: `<p>Das Blut kommt ins Bein hinein, aber schlecht hinaus:</p>
+<table><tr><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td>Einseitige Schwellung, Ödem</td><td>Hoher Venendruck presst Wasser ins Gewebe</td></tr>
+<tr><td>Spannung, Wadenschmerz „wie Muskelkater“</td><td>Gewebe steht unter Druck</td></tr>
+<tr><td>Bläuliche (livide) Farbe</td><td>Sauerstoffarmes Blut staut sich</td></tr>
+<tr><td>Wärme, glänzende Haut</td><td>Entzündung, mehr Blut in der Haut</td></tr>
+<tr><td>Sichtbare Venen am Schienbein (Pratt-Warnvenen)</td><td>Umgehungsweg (Kollateralen)</td></tr></table>
+<p><b>Die Klinik täuscht:</b> Bis zur Hälfte der Patienten hat kaum Beschwerden, besonders im Liegen. Manchmal ist die Lungenembolie das erste Zeichen.</p>
+<p><b>Phlegmasia coerulea dolens:</b> Fast alle Beinvenen sind zu. Der Gewebedruck drosselt auch die Arterien. Das Bein ist extrem dick, blau, <b>kalt</b> und pulslos; es droht ein Schock.</p>
+<p class="kt"><b>Merke:</b> Ein unauffälliges Bein schließt eine TVT nicht aus, ein dickes Bein beweist sie nicht.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann ist das Bein dicker? Nur eines?“</td><td>Tage, einseitig: TVT. Monate, beidseitig: Herz, Niere</td></tr>
+<tr><td>„Gab es einen plötzlichen Stich beim Sport?“</td><td>Muskelfaserriss</td></tr>
+<tr><td>„Haben Sie Luftnot, Schmerzen beim Einatmen, Bluthusten? Waren Sie ohnmächtig?“</td><td>Lungenembolie: <b>immer fragen</b></td></tr>
+<tr><td>„Operation, Gips, Bettruhe oder lange Reise in den letzten drei Monaten?“</td><td>Vorübergehender Auslöser</td></tr>
+<tr><td>„Hatten Sie oder Verwandte schon eine Thrombose?“</td><td>Rückfall, Thrombophilie</td></tr>
+<tr><td>„Haben Sie abgenommen? Nachtschweiß? Krebs bekannt?“</td><td>TVT als erstes Tumorzeichen</td></tr>
+<tr><td>„Nehmen Sie Hormone? Schwanger? Fehlgeburten?“</td><td>Östrogene; Antiphospholipid-Syndrom; keine DOAK in der Schwangerschaft</td></tr>
+<tr><td>„Hatten Sie Blutungen oder Magengeschwüre? Nehmen Sie ASS, Ibuprofen?“</td><td>Blutungsrisiko</td></tr>
+<tr><td>„Nieren- oder Leberkrankheit? Heparin schlecht vertragen?“</td><td>Wahl des Mittels; frühere HIT</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei jedem dicken Bein nach der Lunge fragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Schneller Puls oder niedrige SpO₂ lenken den Verdacht auf die Lunge.</li>
+<li><b>Ansehen:</b> beide Beine frei machen, Schwellung, Farbe, Venen und Wunden vergleichen.</li>
+<li><b>Umfang messen:</b> beidseits an derselben Stelle, z. B. 10 cm unterhalb der Tuberositas tibiae. Messstelle notieren, damit man den Verlauf vergleichen kann.</li>
+<li><b>Tasten:</b> Wärme, eindrückbares Ödem, Druckschmerz von der Wade bis zur Leiste.</li>
+<li><b>Fußpulse, Gefühl, Zehen bewegen:</b> Fehlende Pulse sprechen für Phlegmasia, Arterienverschluss oder Kompartmentsyndrom.</li>
+<li><b>Herz, Lunge, Bauch, Lymphknoten:</b> Embolie oder Tumor?</li></ol>
+<table><tr><th>Zeichen</th><th>Schmerz bei</th></tr>
+<tr><td><b>Meyer</b></td><td>Druck auf die Wade</td></tr>
+<tr><td><b>Homans</b></td><td>Fuß zum Schienbein beugen (Dorsalextension), Knie gestreckt</td></tr>
+<tr><td><b>Payr</b></td><td>Druck auf die innere Fußsohle</td></tr></table>
+<p class="kt"><b>Merke:</b> Die drei Zeichen müssen Sie zeigen können. Sie beweisen aber nichts.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Wells-Score für die TVT</b>, noch vor der Blutabnahme. Die Wahrscheinlichkeit entscheidet, welcher Test etwas aussagt.</p>
+<table><tr><th>Kriterium</th><th>Punkte</th></tr>
 <tr><td>Aktive Krebserkrankung</td><td>+1</td></tr>
 <tr><td>Lähmung oder kürzliche Ruhigstellung des Beins</td><td>+1</td></tr>
 <tr><td>Bettruhe über 3 Tage oder große Operation in den letzten 12 Wochen</td><td>+1</td></tr>
-<tr><td>Schmerz oder Verhärtung entlang der tiefen Venen</td><td>+1</td></tr>
+<tr><td>Schmerz entlang der tiefen Venen</td><td>+1</td></tr>
 <tr><td>Ganzes Bein geschwollen</td><td>+1</td></tr>
 <tr><td>Unterschenkel über 3 cm dicker als die Gegenseite</td><td>+1</td></tr>
 <tr><td>Eindrückbares Ödem am kranken Bein</td><td>+1</td></tr>
 <tr><td>Sichtbare Kollateralvenen</td><td>+1</td></tr>
 <tr><td>Frühere gesicherte TVT</td><td>+1</td></tr>
 <tr><td>Andere Diagnose mindestens gleich wahrscheinlich</td><td>−2</td></tr></table>
-<p>Auswertung: <b>≥ 2 Punkte</b> = TVT wahrscheinlich; <b>&lt; 2</b> = nicht wahrscheinlich. Der Wells-Score für die Lungenembolie ist ein anderer Score mit anderen Punkten.</p>
-<p class="kt"><b>Merke:</b> Erst Wells, dann entscheiden: unter 2 D-Dimere, ab 2 sofort Ultraschall.</p>
-<p><b>Schritt 2 – D-Dimere (nur bei Wells &lt; 2).</b> D-Dimere sind Bruchstücke von abgebautem Fibrin. Sind sie normal (Grenze meist 500 µg/l), wird nirgends im Körper viel Gerinnsel abgebaut: TVT ausgeschlossen, Suche nach anderer Ursache. Sind sie erhöht, beweist das nichts, denn auch Operation, Krebs, Infekt, Schwangerschaft und hohes Alter erhöhen sie. Dann folgt der Ultraschall. Die altersangepasste Grenze (ab 50 Jahren Alter × 10 µg/l) ist vor allem bei der Lungenembolie gebräuchlich; richten Sie sich bei der TVT nach dem Hausstandard.</p>
-<p class="kt"><b>Merke:</b> D-Dimere schließen aus, sie beweisen nie. Bei Wells ≥ 2 zählt auch ein negativer Wert nicht.</p>
-<p><b>Schritt 3 – Kompressionssonographie (Methode der Wahl).</b> Der Arzt der Angiologie, Radiologie oder Notaufnahme setzt den Schallkopf quer auf und drückt die tiefen Venen von der Leiste bis zum Knöchel alle paar Zentimeter zusammen. Eine gesunde Vene verschwindet unter Druck, die Arterie daneben bleibt rund. <b>Lässt sich die Vene nicht zusammendrücken, steckt ein Thrombus darin.</b> Mit Farbduplex sieht man zusätzlich den Fluss; das hilft im Becken, wo man nicht drücken kann. Vorbereitung ist nicht nötig, Strahlen gibt es nicht. Bei Phlegmasia oder Verdacht auf Lungenembolie nichts verzögern: am Bett schallen.</p>
-<p class="kt"><b>Merke:</b> Nicht komprimierbar = Thrombus. Das ist der Satz, den Prüfer hören wollen.</p>
-<table><tr><th>Ergebnis</th><th>Nächster Schritt</th></tr>
-<tr><td>Thrombus gesichert</td><td>Etage und Länge beschreiben lassen, Antikoagulation, Ursache klären</td></tr>
-<tr><td>Unauffällig, ganzes Bein beurteilt</td><td>TVT ausgeschlossen; andere Diagnose suchen</td></tr>
-<tr><td>Unklar oder nur Oberschenkel und Knie beurteilt, Verdacht bleibt</td><td>Kontrolle nach etwa 4–7 Tagen, weil eine Wadenthrombose in dieser Zeit nach oben wachsen kann</td></tr>
-<tr><td>Verdacht auf Becken- oder Hohlvenenthrombose, Ultraschall unklar</td><td>MR- oder CT-Phlebographie; die klassische Phlebographie nur noch in Ausnahmen</td></tr>
-<tr><td>Ultraschall jetzt nicht verfügbar, Wells ≥ 2</td><td>Bei vertretbarem Blutungsrisiko schon antikoagulieren, Ultraschall so schnell wie möglich</td></tr></table>
-<p class="kt"><b>Merke:</b> Hohe Wahrscheinlichkeit: Behandlung wartet nicht auf das Bild.</p>
-<p><b>Schritt 4 – Labor vor der Therapie:</b> Blutbild (Hb als Ausgangswert, <b>Thrombozyten</b> vor Heparin), Kreatinin mit eGFR (Dosis und Wahl), Leberwerte, Quick/INR und aPTT, bei Frauen im gebärfähigen Alter Schwangerschaftstest. CRP hilft gegen das Erysipel.</p>
-<p><b>Schritt 5 – Ursache suchen, aber gezielt.</b> <b>Tumor:</b> bei unprovozierter TVT Anamnese, Untersuchung, Basislabor, Röntgen-Thorax und die für das Alter empfohlene Krebsvorsorge nachholen; CT nur bei konkretem Hinweis. <b>Thrombophilie:</b> nur wenn das Ergebnis die Behandlung ändert, z. B. jung, familiär belastet, ungewöhnliche Lokalisation. Nicht in der Akutphase und nicht unter laufender Antikoagulation messen, denn Heparin, VKA und DOAK verfälschen die Werte; Gentests sind jederzeit möglich. An das <b>Antiphospholipid-Syndrom</b> denken bei Fehlgeburten, arteriellen Thrombosen oder unerklärt verlängerter aPTT.</p>
-<p class="kt"><b>Merke:</b> Kein Ganzkörper-CT „zur Sicherheit“. Gerinnungstests frühestens einige Wochen nach Ende der Antikoagulation.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Fragen Sie zuerst: <b>ein Bein oder beide?</b> Beidseitige Ödeme kommen meist von Herz, Niere, Leber oder Medikamenten wie Amlodipin. Beim einseitig dicken Bein hilft die Tabelle.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th><th>Beweis oder nächster Schritt</th></tr>
-<tr><td><b>TVT</b></td><td>Schwellung über Tage, livide, warm, Risikofaktoren</td><td>Vene nicht komprimierbar</td></tr>
-<tr><td><b>Thrombophlebitis</b></td><td>Tastbarer, roter, schmerzhafter Strang in der Haut; Bein kaum dick</td><td>Trotzdem Ultraschall: Reicht der Thrombus in die tiefe Vene?</td></tr>
-<tr><td><b>Erysipel</b></td><td>Scharf begrenzte, hellrote Haut, Fieber, Schüttelfrost, Eintrittspforte (z. B. Fußpilz)</td><td>CRP und Leukozyten ↑; Penicillin</td></tr>
-<tr><td><b>Rupturierte Baker-Zyste</b></td><td>Bekannte Kniearthrose oder Rheuma, plötzlicher Schmerz in der Kniekehle, Bluterguss am Knöchel</td><td>Ultraschall: Flüssigkeit zwischen den Muskeln</td></tr>
-<tr><td><b>Muskelfaserriss, Hämatom</b></td><td>Stich bei Bewegung, Trauma; Blutverdünner</td><td>Ultraschall. Vorsicht: Antikoagulation würde schaden</td></tr>
-<tr><td><b>Kompartmentsyndrom</b></td><td>Brettharte Muskulatur, stärkster Schmerz, vor allem bei passiver Dehnung, Gefühlsstörung</td><td>Druckmessung, sofort Fasziotomie; nicht hochlagern</td></tr>
-<tr><td><b>Lymphödem</b></td><td>Schmerzlos, blass, Zehen mit geschwollen, kaum eindrückbar; Stemmer-Zeichen positiv (Hautfalte über der Zehe nicht abhebbar)</td><td>Klinisch; Lymphdrainage</td></tr>
-<tr><td><b>Akuter Arterienverschluss</b></td><td>Blass, kalt, pulslos, Bein <b>nicht</b> dick</td><td>Heparin, Gefäßchirurgie</td></tr>
-<tr><td><b>Chronische Venenschwäche, PTS</b></td><td>Seit Monaten, abends stärker, braune Haut, Varizen</td><td>Duplexsonographie: Rückfluss</td></tr></table>
-<p class="kt"><b>Merke:</b> Strang = Phlebitis, scharf rot mit Fieber = Erysipel, bretthart = Kompartment, dicke Zehen = Lymphödem, blass und dünn = Arterie.</p>
-<p><b>Thrombophlebitis behandeln:</b> Bewegung, Kühlen, Kompression, Schmerzmittel (NSAR). Ist der Thrombus im Ultraschall mindestens 5 cm lang, zusätzlich Fondaparinux 2,5 mg s.c. einmal täglich für 45 Tage. Liegt er höchstens 3 cm vor der Mündung in die tiefe Vene, behandeln Sie wie eine TVT, weil er dort leicht hineinwächst. Kurze Thromben brauchen meist nur lokale Behandlung.</p>
-<p class="kt"><b>Merke:</b> Phlebitis: Länge und Abstand zur Mündung messen. ≥ 5 cm Fondaparinux, ≤ 3 cm Abstand wie TVT.</p>` },
-    { h: '9. Therapie', html: `<p><b>Ziel und Prinzip:</b> Antikoagulanzien lösen das Gerinnsel nicht auf. Sie stoppen das Wachstum; den Abbau übernimmt der Körper selbst. Deshalb wirkt die Behandlung nur, wenn sie sofort beginnt und lange genug dauert. Man teilt sie in drei Phasen: <b>Anfang</b> (5–21 Tage, höhere Dosis), <b>Erhaltung</b> (bis mindestens 3 Monate), <b>Verlängerung</b> (nur bei hohem Rückfallrisiko).</p>
-<p class="kt"><b>Merke:</b> Anfang – Erhaltung – Verlängerung. Die Anfangsdosis ist höher, weil der frische Thrombus am gefährlichsten ist.</p>
-<table><tr><th>Medikament</th><th>Dosis bei TVT</th><th>Nicht geben bei</th><th>Worauf achten?</th></tr>
-<tr><td><b>Apixaban</b> (Xa-Hemmer)</td><td>10 mg 2×/d für 7 Tage, dann 5 mg 2×/d</td><td>eGFR &lt; 15 ml/min, Schwangerschaft und Stillzeit, aktive Blutung, schwere Leberkrankheit mit Gerinnungsstörung, Antiphospholipid-Syndrom</td><td>Umstellung am 8. Tag im Plan notieren</td></tr>
-<tr><td><b>Rivaroxaban</b> (Xa-Hemmer)</td><td>15 mg 2×/d für 21 Tage, dann 20 mg 1×/d</td><td>wie Apixaban</td><td><b>Mit dem Essen</b> einnehmen, sonst zu wenig Aufnahme; stärkere Regelblutung möglich</td></tr>
-<tr><td><b>Edoxaban</b> (Xa-Hemmer)</td><td>Erst ≥ 5 Tage Heparin, dann 60 mg 1×/d; 30 mg bei eGFR 15–50 oder ≤ 60 kg</td><td>wie Apixaban</td><td>Heparin-Vorlauf nicht vergessen</td></tr>
-<tr><td><b>Dabigatran</b> (Thrombinhemmer)</td><td>Erst ≥ 5 Tage Heparin, dann 150 mg 2×/d; 110 mg 2×/d ab 80 Jahren</td><td>eGFR &lt; 30 ml/min</td><td>Magenbeschwerden; Kapsel nicht öffnen</td></tr>
-<tr><td><b>Enoxaparin</b> (NMH)</td><td>1 mg/kg s.c. 2×/d; bei eGFR 15–30 nur 1×/d</td><td>Frühere HIT, aktive Blutung</td><td>Thrombozyten kontrollieren; Mittel der Wahl in der Schwangerschaft</td></tr>
-<tr><td><b>Fondaparinux</b></td><td>7,5 mg s.c. 1×/d (&lt; 50 kg: 5 mg; &gt; 100 kg: 10 mg)</td><td>eGFR &lt; 30 ml/min</td><td>Kaum HIT-Risiko, kein Gegenmittel</td></tr>
-<tr><td><b>UFH</b></td><td>Bolus 80 IE/kg (etwa 5.000 IE) i.v., dann etwa 18 IE/kg/h nach aPTT (1,5–2,5-fach)</td><td>Frühere HIT</td><td>Für schwere Niereninsuffizienz oder geplanten Eingriff, weil schnell abstellbar und mit Protamin aufhebbar</td></tr>
-<tr><td><b>Phenprocoumon</b> (VKA)</td><td>Tablettenzahl nach INR, Ziel 2–3</td><td>Schwangerschaft</td><td>Mindestens 5 Tage überlappend mit Heparin, bis der INR an 2 Tagen ≥ 2 ist</td></tr></table>
-<p>Warum die Überlappung bei Phenprocoumon? Es senkt zuerst das schützende Protein C und erst Tage später die Gerinnungsfaktoren. Allein gegeben kann es die Gerinnung anfangs sogar fördern. Einzelheiten zu Wirkung und Gegenmitteln stehen im Paket „Antikoagulation“.</p>
-<p class="kt"><b>Merke:</b> Apixaban und Rivaroxaban sofort als Tablette. Edoxaban und Dabigatran erst nach 5 Tagen Heparin. Phenprocoumon immer überlappend.</p>
-<p><b>Wer bekommt etwas anderes als ein DOAK?</b></p>
-<ul><li><b>Schwangere:</b> NMH bis zur Geburt und mindestens 6 Wochen danach, insgesamt mindestens 3 Monate. DOAK und VKA gehen auf das Kind über.</li>
-<li><b>Antiphospholipid-Syndrom</b>, vor allem mit drei positiven Antikörpertests: VKA, denn unter DOAK traten mehr arterielle Thrombosen auf.</li>
-<li><b>Krebs:</b> NMH oder Xa-Hemmer. Bei Tumoren in Magen, Darm, Harnwegen oder Gebärmutter bluten DOAK häufiger, dort eher NMH. Wechselwirkungen mit der Chemotherapie prüfen.</li>
+<p><b>Schritt 2a – unter 2 Punkten: D-Dimere.</b> Das sind Bruchstücke von abgebautem Fibrin. Normal (meist unter 500 µg/l): TVT ausgeschlossen. Erhöht: Ultraschall, denn auch Operation, Krebs, Infekt, Schwangerschaft und Alter erhöhen sie.</p>
+<p><b>Schritt 2b – ab 2 Punkten: sofort Kompressionssonographie.</b> Der Schallkopf drückt die Vene zusammen. Eine gesunde Vene verschwindet, eine mit Thrombus nicht. Farbduplex zeigt zusätzlich den Fluss, z. B. im Becken.</p>
+<ul><li><b>Unklar, Verdacht bleibt:</b> Kontrolle nach 4–7 Tagen, weil eine Wadenthrombose nach oben wachsen kann.</li>
+<li><b>Becken unklar:</b> MR- oder CT-Phlebographie.</li>
+<li><b>Ultraschall nicht sofort verfügbar, Wells ≥ 2:</b> bei vertretbarem Blutungsrisiko schon antikoagulieren.</li>
+<li><b>Labor vor Therapie:</b> Blutbild (Thrombozyten vor Heparin), Kreatinin mit eGFR, Leberwerte, INR, aPTT, Schwangerschaftstest. CRP hilft gegen das Erysipel.</li>
+<li><b>Tumorsuche</b> ohne Auslöser: Anamnese, Untersuchung, Basislabor, Röntgen-Thorax, fällige Krebsvorsorge. CT nur bei Hinweis.</li>
+<li><b>Thrombophilie-Test:</b> nur, wenn er die Behandlung ändert. Nicht akut und nicht unter Antikoagulation, die Werte sind dann verfälscht.</li></ul>
+<p class="kt"><b>Merke:</b> D-Dimere schließen aus, sie beweisen nie. Nicht komprimierbar = Thrombus.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Beidseitige Ödeme kommen meist von Herz, Niere, Leber oder Medikamenten wie Amlodipin. Ein dickes Bein kann sein:</p>
+<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>TVT</b></td><td>Schwellung über Tage, livide, warm</td><td>Kompressionssonographie</td></tr>
+<tr><td><b>Thrombophlebitis</b></td><td>Roter, schmerzhafter Strang</td><td>Ultraschall: Länge, Abstand zur tiefen Vene</td></tr>
+<tr><td><b>Erysipel</b></td><td>Scharf begrenzte Röte, Fieber, Eintrittspforte</td><td>CRP; Penicillin</td></tr>
+<tr><td><b>Rupturierte Baker-Zyste</b></td><td>Knieleiden, plötzlicher Schmerz in der Kniekehle</td><td>Ultraschall</td></tr>
+<tr><td><b>Muskelfaserriss, Hämatom</b></td><td>Stich bei Bewegung</td><td>Ultraschall; Antikoagulation schadet</td></tr>
+<tr><td><b>Kompartmentsyndrom</b></td><td>Brettharter Muskel, Schmerz bei passiver Dehnung</td><td>Sofort Fasziotomie</td></tr>
+<tr><td><b>Lymphödem</b></td><td>Schmerzlos, Zehen dick, Stemmer-Zeichen positiv</td><td>Lymphdrainage</td></tr>
+<tr><td><b>Arterienverschluss</b></td><td>Blass, kalt, pulslos, <b>nicht</b> dick</td><td>Heparin, Gefäßchirurgie</td></tr>
+<tr><td><b>PTS, Venenschwäche</b></td><td>Seit Monaten, braune Haut</td><td>Duplexsonographie</td></tr></table>
+<p><b>Thrombophlebitis behandeln:</b> Bewegung, Kühlen, Kompression, NSAR. Ab 5 cm Länge zusätzlich Fondaparinux 2,5 mg s.c. 1×/d für 45 Tage. Höchstens 3 cm vor der Mündung in die tiefe Vene: wie eine TVT behandeln.</p>
+<p class="kt"><b>Merke:</b> Strang = Phlebitis, scharf rot mit Fieber = Erysipel, bretthart = Kompartment, blass und dünn = Arterie.</p>` },
+    { h: '9. Therapie', html: `<p>Antikoagulanzien stoppen das Wachstum, den Abbau übernimmt der Körper. Die Dosis ist anfangs höher, weil der frische Thrombus am gefährlichsten ist.</p>
+<table><tr><th>Medikament</th><th>Dosis bei TVT</th><th>Achtung</th></tr>
+<tr><td><b>Apixaban</b></td><td>10 mg 2×/d für 7 Tage, dann 5 mg 2×/d</td><td>Nicht bei eGFR &lt; 15, Schwangerschaft, Stillzeit, aktiver Blutung, schwerer Leberkrankheit</td></tr>
+<tr><td><b>Rivaroxaban</b></td><td>15 mg 2×/d für 21 Tage, dann 20 mg 1×/d</td><td>Wie Apixaban; <b>mit dem Essen</b></td></tr>
+<tr><td><b>Edoxaban</b></td><td>Erst ≥ 5 Tage Heparin, dann 60 mg 1×/d</td><td>30 mg bei eGFR 15–50 oder ≤ 60 kg</td></tr>
+<tr><td><b>Dabigatran</b></td><td>Erst ≥ 5 Tage Heparin, dann 150 mg 2×/d</td><td>Ab 80 Jahren 110 mg 2×/d; nicht bei eGFR &lt; 30</td></tr>
+<tr><td><b>Enoxaparin</b> (NMH)</td><td>1 mg/kg s.c. 2×/d</td><td>Bei eGFR 15–30 nur 1×/d; nicht bei früherer HIT</td></tr>
+<tr><td><b>Fondaparinux</b></td><td>7,5 mg s.c. 1×/d (&lt; 50 kg: 5 mg; &gt; 100 kg: 10 mg)</td><td>Nicht bei eGFR &lt; 30; kein Gegenmittel</td></tr>
+<tr><td><b>UFH</b></td><td>Bolus 80 IE/kg i.v., dann etwa 18 IE/kg/h nach aPTT</td><td>Schnell abstellbar; nicht bei früherer HIT</td></tr>
+<tr><td><b>Phenprocoumon</b> (VKA)</td><td>Nach INR, Ziel 2–3</td><td>≥ 5 Tage mit Heparin überlappen, bis INR an 2 Tagen ≥ 2: Es senkt zuerst das schützende Protein C</td></tr></table>
+<p><b>Wer bekommt kein DOAK?</b></p>
+<ul><li><b>Schwangere:</b> NMH bis mindestens 6 Wochen nach der Geburt, insgesamt mindestens 3 Monate. DOAK und VKA erreichen das Kind.</li>
+<li><b>Antiphospholipid-Syndrom:</b> VKA, denn unter DOAK gab es mehr arterielle Thrombosen.</li>
 <li><b>Schwere Niereninsuffizienz:</b> UFH, danach meist VKA.</li>
-<li><b>Hohes Blutungsrisiko oder Eingriff geplant:</b> UFH über Perfusor.</li></ul>
-<p class="kt"><b>Merke:</b> Schwanger = NMH, Antiphospholipid = VKA, Niere kaputt = UFH/VKA, sonst DOAK.</p>
-<p><b>Wie lange?</b> Mindestens 3 Monate, dann neu entscheiden:</p>
-<table><tr><th>Situation</th><th>Dauer</th><th>Grund</th></tr>
-<tr><td>Vorübergehender Auslöser (Operation, Gips)</td><td>3 Monate</td><td>Rückfallrisiko danach gering</td></tr>
-<tr><td>Nur Unterschenkel betroffen (distal)</td><td>Meist nicht länger als 3 Monate</td><td>Seltener Lungenembolie</td></tr>
-<tr><td>Kein Auslöser, proximal</td><td>3–6 Monate, danach verlängerte Therapie anbieten</td><td>Hohes Rückfallrisiko</td></tr>
-<tr><td>Rückfall, aktiver Krebs, Antiphospholipid-Syndrom</td><td>Ohne festes Ende, solange der Grund besteht</td><td>Auslöser bleibt</td></tr></table>
-<p>Nach 6 Monaten kann man oft auf Apixaban 2,5 mg 2×/d oder Rivaroxaban 10 mg 1×/d senken. Mindestens einmal im Jahr werden Nutzen, Blutungen, Blutbild und Nierenwerte geprüft.</p>
-<p class="kt"><b>Merke:</b> Nach 3 Monaten nie automatisch absetzen und nie automatisch weiterlaufen lassen: entscheiden und begründen.</p>
-<p><b>Begleitende Maßnahmen:</b> <b>Aufstehen und gehen</b>, keine Bettruhe – Bewegung aktiviert die Muskelpumpe, und unter Antikoagulation steigt das Embolierisiko dadurch nicht. Bein beim Sitzen hochlagern. <b>Kompression</b>: anfangs Wickelverband, nach Abschwellen Kniestrumpf Klasse II; sie lindert Schwellung und Schmerz. Vorher Fußpulse tasten: Bei fortgeschrittener pAVK, Phlegmasia oder dekompensierter Herzinsuffizienz darf nicht komprimiert werden. <b>Schmerz:</b> Paracetamol oder Metamizol, möglichst kein Ibuprofen, weil es zusammen mit dem Blutverdünner Magenblutungen fördert.</p>
-<p class="kt"><b>Merke:</b> Laufen ist erlaubt und erwünscht. Vor jedem Wickeln Fußpulse tasten.</p>
-<p><b>Gerinnsel entfernen (Rekanalisation):</b> mit Katheter (lokale Lyse, Absaugen) oder Operation. Das kommt nur bei Phlegmasia coerulea dolens und bei ausgewählten jungen Patienten mit frischer Becken-Oberschenkel-Thrombose und geringem Blutungsrisiko infrage. Ein <b>Vena-cava-Filter</b> (Schirm in der Hohlvene) ist die Notlösung bei frischer proximaler TVT, wenn Antikoagulation verboten ist oder trotz richtiger Dosis Embolien auftreten; er soll wieder entfernt werden.</p>
-<p class="kt"><b>Merke:</b> Normalfall Tablette, Ausnahme Katheter, Notlösung Filter.</p>
-<p><b>Pille und Thrombose:</b> Östrogenhaltige Pillen sind nach einer TVT auf Dauer verboten. Es muss aber nicht am ersten Tag abgesetzt werden: Solange voll antikoaguliert wird, ist die Patientin geschützt, und plötzliches Absetzen kann starke Blutungen und eine ungewollte Schwangerschaft unter DOAK bedeuten. Spätestens 6 Wochen <b>vor</b> dem Ende der Antikoagulation wird auf eine östrogenfreie Methode umgestellt (z. B. Hormon- oder Kupferspirale, Gestagenpille), gemeinsam mit der Gynäkologie.</p>
-<p class="kt"><b>Merke:</b> Pille geordnet umstellen, sichere Verhütung unter DOAK nicht vergessen.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Ankunft:</b> Viele Patienten kommen mit einer Einweisung vom Hausarzt („V. a. TVT links“) in die Notaufnahme oder angiologische Praxis. Die Pflege misst Vitalwerte und triagiert. Luftnot, Synkope oder ein blaues kaltes Bein: sofort zum Arzt.</p>
-<p><b>Schritt 2 – Sie erheben Anamnese und Befund,</b> messen beide Beine, rechnen den Wells-Score und tragen die Punkte einzeln in die Akte ein. Dann legen Sie fest: D-Dimere oder direkt Ultraschall. Labor abnehmen, Ultraschall telefonisch oder im Krankenhausinformationssystem (KIS) anmelden mit klarer Frage: „Schwellung links seit 3 Tagen, Wells 3, Frage nach TVT, proximale Ausdehnung?“</p>
-<p class="kt"><b>Merke:</b> Eine gute Anmeldung nennt Seite, Dauer, Wells-Score und Frage.</p>
-<p><b>Schritt 3 – Entscheidung</b> nach dem Muster Befund → Interpretation → Handlung: „Umfang links +4 cm, Ödem, Wells 4 → TVT wahrscheinlich → Ultraschall → V. poplitea nicht komprimierbar → proximale TVT → Apixaban heute noch.“</p>
-<p><b>Schritt 4 – Zu Hause oder Station?</b> Die meisten Patienten werden <b>ambulant</b> behandelt. Aufnehmen sollten Sie bei: Verdacht auf Lungenembolie mit Risikozeichen, Phlegmasia, ausgedehnter Beckenvenenthrombose, hohem Blutungsrisiko, schwerer Niereninsuffizienz, starken Schmerzen, Schwangerschaft mit unklarer Lage oder wenn die Versorgung zu Hause nicht klappt.</p>
-<p class="kt"><b>Merke:</b> Stabil, versorgt, geringes Blutungsrisiko: ambulant. Lunge, blaues Bein oder Blutung: stationär.</p>
-<p><b>Schritt 5 – Oberarzt informieren:</b> sofort bei Lungenembolie-Verdacht, Phlegmasia, Beckenvenenthrombose, Schwangerschaft, Kontraindikation gegen Antikoagulation; außerdem vor der Entlassung. Übergabe nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung): „Ich habe hier eine 47-jährige Patientin mit frischer Thrombose der linken V. poplitea und femoralis. Sie trug drei Wochen eine Orthese. Kreislauf und Sättigung sind normal, keine Luftnot, Nierenwerte normal. Ich halte die ambulante Behandlung mit Apixaban für möglich. Sind Sie einverstanden?“</p>
-<p><b>Schritt 6 – Aufklärungsgespräch</b> in einfacher Sprache: „In einer tiefen Vene Ihres Beins sitzt ein Blutgerinnsel. Das Medikament verhindert, dass es wächst oder in die Lunge wandert. Auflösen muss es der Körper selbst, das dauert Wochen. Nehmen Sie morgens und abends eine Dosis und setzen Sie es nie ohne Rücksprache ab. Sie dürfen und sollen laufen. <b>Rufen Sie sofort die 112</b> bei Luftnot, Brustschmerz, Ohnmacht oder Bluthusten. Kommen Sie auch bei schwarzem Stuhl, einer Blutung, die nicht aufhört, oder nach einem Sturz auf den Kopf.“ Lassen Sie den Patienten den Plan wiederholen und dokumentieren Sie das Gespräch.</p>
-<p class="kt"><b>Merke:</b> Aufklären über: Einnahme, Dosiswechsel, Blutungszeichen, Zeichen der Lungenembolie, Bewegung.</p>
-<p><b>Schritt 7 – Entlassung:</b> Der Patient geht nie ohne Tabletten für die nächsten Tage (Mitgabe oder Entlassrezept), Antikoagulanzien-Ausweis und Termin. Kontrolle beim Hausarzt oder Angiologen nach etwa einer Woche, dann nach 3 Monaten.</p>
-<p><b>Schritt 8 – Arztbrief:</b> Diagnose mit Seite, Etage und Auslöser („Tiefe Venenthrombose links, V. poplitea und V. femoralis, provoziert durch Orthese; ICD-10 I80.1“), Ultraschallbefund, Medikament mit <b>Datum des Dosiswechsels</b> und geplantem Datum der Entscheidung über das Ende, Laborwerte, Empfehlung zu Kompression, Verhütung und Vorsorge.</p>
-<p class="kt"><b>Merke:</b> Die häufigsten Fehler nach der Entlassung sind ein vergessener Dosiswechsel und ein fehlendes Therapieende. Beides gehört in den Brief.</p>
-<p><b>Vorbeugen auf Station:</b> Bei jeder Aufnahme schätzen Sie das Thromboserisiko ein (Eingriff plus Patient). Alle: früh aufstehen, Fußübungen, trinken. Mittleres und hohes Risiko: zusätzlich NMH, z. B. Enoxaparin 40 mg s.c. einmal täglich, sofern keine Kontraindikation besteht. Details zur Zeit nach Operationen stehen im Paket „Peri- und postoperatives Management“.</p>
-<p class="kt"><b>Merke:</b> Thromboseprophylaxe ist eine tägliche Visitenfrage: Braucht der Patient sie, bekommt er sie, braucht er sie noch?</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Lungenembolie:</b> wichtigste akute Komplikation; jederzeit möglich, vor allem in den ersten Tagen.</li>
-<li><b>Aszension und Rückfall:</b> meist durch ausgelassene Tabletten oder zu niedrige Dosis. Erst nach Einnahme fragen, dann an Krebs, Antiphospholipid-Syndrom und HIT denken.</li>
-<li><b>Postthrombotisches Syndrom</b> (20–50 %): Schweregefühl, Ödem, braune Haut, offenes Bein (Ulcus cruris). Behandlung: Kompression, Bewegung, Wundversorgung.</li>
-<li><b>Blutung</b> unter Antikoagulation und <b>HIT</b> unter Heparin.</li></ul>
-<p class="kt"><b>Merke:</b> Früh droht die Lunge, spät das chronisch kranke Bein.</p>
-<p><b>Notfall 1 – Patient mit TVT bekommt plötzlich Luftnot:</b> Verdacht auf Lungenembolie. Monitor, Sauerstoff bei SpO₂ unter 90 %, Zugang, EKG, Oberarzt. Stabil: CT-Angiographie der Lunge. Instabil (Schock): Reanimationsteam oder Intensivarzt, Echo am Bett, UFH, Lyse prüfen (Paket „Lungenembolie (LAE)“).</p>
-<p><b>Notfall 2 – Phlegmasia coerulea dolens:</b> sofort Gefäßchirurgie und Oberarzt rufen, UFH, Volumen, Schmerzmittel, Bein hochlagern, <b>keine Kompression</b>. Ziel ist die Entfernung des Thrombus (Thrombektomie oder Katheter), oft mit Spaltung der Muskelfaszien (Fasziotomie), weil der Druck Muskel und Nerven tötet.</p>
-<p><b>Notfall 3 – starke Blutung:</b> Medikament stoppen, Blutung abdrücken, Zugänge, Kreuzprobe, letzte Einnahme erfragen, Oberarzt. Gegenmittel je nach Wirkstoff: Protamin (Heparin), Vitamin K und Prothrombinkomplex PPSB (VKA), Idarucizumab (Dabigatran), PPSB oder Andexanet alfa nach Hausstandard (Xa-Hemmer).</p>
-<p><b>Notfall 4 – Thrombozyten fallen unter Heparin um mehr als die Hälfte (Tag 5–14):</b> an <b>HIT</b> Typ II denken. Antikörper aktivieren die Plättchen, deshalb drohen trotz niedriger Zahl neue Thrombosen. Jedes Heparin stoppen, auch Spüllösungen, auf Argatroban oder Danaparoid umstellen, Test auf PF4-Antikörper. Keine Plättchen transfundieren.</p>
-<p class="kt"><b>Merke:</b> HIT: Heparin weg, anderes Mittel in voller Dosis hinein. Nur absetzen reicht nicht.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie Ihre Antwort auf:</b> Verdacht nennen → nach Luftnot fragen → Risikofaktoren mit Virchow → Untersuchung im Seitenvergleich → Wells-Score → D-Dimere <i>oder</i> Ultraschall → Antikoagulation mit Dosis → Dauer → Ursache → Aufklärung. Guter Eröffnungssatz: „Ich vermute eine tiefe Beinvenenthrombose und bestimme zuerst die klinische Wahrscheinlichkeit mit dem Wells-Score.“</p>
-<p><b>Beliebte Nachfragen und kurze Antworten:</b></p>
-<ul><li>„Warum keine D-Dimere bei hohem Wells-Score?“ – Ein negativer Wert würde die TVT nicht sicher ausschließen, ein positiver nichts Neues sagen.</li>
-<li>„Wie sieht die Thrombose im Ultraschall aus?“ – Die Vene lässt sich nicht zusammendrücken, im Duplex fehlt der Fluss.</li>
-<li>„Weißer oder roter Thrombus?“ – Roter Gerinnungsthrombus, daher Antikoagulation und nicht ASS.</li>
-<li>„Was ist Faktor-V-Leiden?“ – Faktor V wird durch aktiviertes Protein C nicht mehr gebremst.</li>
-<li>„TVT oder pAVK?“ – TVT: dick, warm, livide, Pulse tastbar. pAVK: blass, kühl, Pulse schwach, Schmerz beim Gehen.</li>
-<li>„Bettruhe?“ – Nein, frühes Gehen mit Kompression.</li></ul>
-<p><b>Häufige Fehler:</b> Lungenembolie nicht erfragen; D-Dimere bei jedem abnehmen; Dosis der Anfangsphase vergessen; Rivaroxaban ohne Essen; DOAK bei Schwangeren; Bettruhe verordnen; Dauer nicht begründen.</p>
+<li><b>Eingriff geplant oder hohes Blutungsrisiko:</b> UFH über Perfusor.</li>
+<li><b>Krebs:</b> NMH oder Xa-Hemmer; bei Tumoren in Magen, Darm oder Harnwegen eher NMH.</li></ul>
+<table><tr><th>Situation</th><th>Dauer</th></tr>
+<tr><td>Vorübergehender Auslöser oder nur distal</td><td>3 Monate</td></tr>
+<tr><td>Kein Auslöser, proximal</td><td>3–6 Monate, dann Verlängerung anbieten</td></tr>
+<tr><td>Rückfall, aktiver Krebs, Antiphospholipid-Syndrom</td><td>Solange der Grund besteht</td></tr></table>
+<p>Nach 6 Monaten reicht oft Apixaban 2,5 mg 2×/d oder Rivaroxaban 10 mg 1×/d. Mindestens jährlich Nutzen, Blutungen, Blutbild und Nierenwerte prüfen.</p>
+<ul><li><b>Gehen statt Bettruhe:</b> Das aktiviert die Muskelpumpe und erhöht unter Antikoagulation das Embolierisiko nicht.</li>
+<li><b>Kompression</b> (Kniestrumpf Klasse II) lindert Schwellung und Schmerz. Vorher Fußpulse tasten: verboten bei fortgeschrittener pAVK, Phlegmasia, dekompensierter Herzinsuffizienz.</li>
+<li><b>Schmerz:</b> Paracetamol oder Metamizol. Kein Ibuprofen, es fördert Magenblutungen.</li>
+<li><b>Gerinnsel entfernen</b> (Rekanalisation): nur bei Phlegmasia oder ausgewählten frischen Becken-Oberschenkel-Thrombosen.</li>
+<li><b>Vena-cava-Filter:</b> Notlösung, wenn Antikoagulation verboten ist oder versagt.</li>
+<li><b>Östrogenhaltige Pille:</b> spätestens 6 Wochen vor Ende der Antikoagulation auf eine östrogenfreie Methode umstellen. Bis dahin schützt die Antikoagulation.</li></ul>
+<p class="kt"><b>Merke:</b> Nach 3 Monaten nie automatisch absetzen oder weiterlaufen lassen, sondern entscheiden und begründen.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Ankunft:</b> Die Pflege misst Vitalwerte und triagiert. Luftnot oder blaues, kaltes Bein: sofort zum Arzt.</li>
+<li><b>Befund und Wells-Score</b> dokumentieren, Labor abnehmen.</li>
+<li><b>Ultraschall im KIS anmelden</b> mit Seite, Dauer, Score und Frage: „Schwellung links seit 3 Tagen, Wells 3, TVT?“</li>
+<li><b>Ambulant oder Station?</b> Meist ambulant. Aufnehmen bei Lungenembolie, Phlegmasia, Beckenvenenthrombose, hohem Blutungsrisiko, schwerer Niereninsuffizienz oder fehlender Versorgung.</li>
+<li><b>Oberarzt anrufen</b> bei diesen Fällen, bei Schwangerschaft und vor der Entlassung, nach SBAR: „47-jährige Patientin, frische Thrombose der linken V. poplitea, stabil, keine Luftnot. Ambulant mit Apixaban einverstanden?“</li>
+<li><b>Aufklären:</b> „Das Medikament verhindert, dass das Gerinnsel wächst. Setzen Sie es nie allein ab. Rufen Sie bei Luftnot, Brustschmerz oder Ohnmacht die 112. Kommen Sie bei schwarzem Stuhl oder nach Sturz auf den Kopf.“</li>
+<li><b>Entlassen</b> mit Tabletten oder Entlassrezept, Antikoagulanzien-Ausweis und Kontrolle nach etwa einer Woche und 3 Monaten.</li>
+<li><b>Arztbrief:</b> Seite, Etage, Auslöser, ICD-10-Code, <b>Datum des Dosiswechsels</b> und Datum der Entscheidung über das Ende.</li></ol>
+<p><b>Vorbeugen auf Station:</b> Alle stehen früh auf. Bei mittlerem und hohem Risiko zusätzlich NMH, z. B. Enoxaparin 40 mg s.c. 1×/d. Dauer nach Operationen: Paket „Peri- und postoperatives Management“.</p>
+<p class="kt"><b>Merke:</b> Thromboseprophylaxe ist eine tägliche Visitenfrage.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Rückfall oder Aszension:</b> zuerst nach ausgelassenen Tabletten fragen, dann an Krebs, Antiphospholipid-Syndrom und HIT denken.</li>
+<li><b>PTS</b> (20–50 %): Schweregefühl, Ödem, braune Haut, offenes Bein (Ulcus cruris). Kompression und Bewegung helfen.</li></ul>
+<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Plötzliche Luftnot</b> (Lungenembolie)</td><td>Monitor, Sauerstoff bei SpO₂ &lt; 90 %, Zugang, EKG, Oberarzt. Stabil: CT-Angiographie. Schock: Intensivteam, Echo am Bett, UFH, Lyse prüfen</td></tr>
+<tr><td><b>Phlegmasia</b></td><td>Gefäßchirurgie, UFH, Volumen, Schmerzmittel, hochlagern, <b>keine Kompression</b>. Thrombus entfernen, oft Fasziotomie</td></tr>
+<tr><td><b>Starke Blutung</b></td><td>Mittel stoppen, abdrücken, Zugänge, Kreuzprobe. Gegenmittel: Protamin (Heparin), Vitamin K und PPSB (VKA), Idarucizumab (Dabigatran), PPSB oder Andexanet alfa (Xa-Hemmer)</td></tr>
+<tr><td><b>Thrombozyten halbiert unter Heparin</b>, Tag 5–14 (HIT Typ II)</td><td>Jedes Heparin stoppen, auch Spüllösungen. Argatroban oder Danaparoid geben, PF4-Antikörper testen, keine Plättchen transfundieren</td></tr></table>
+<p class="kt"><b>Merke:</b> HIT: Antikörper aktivieren die Plättchen, es drohen neue Thrombosen. Nur absetzen reicht nicht.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Verdacht → Luftnot erfragen → Risikofaktoren (Virchow) → Seitenvergleich → Wells-Score → D-Dimere <i>oder</i> Ultraschall → Antikoagulation mit Dosis → Dauer → Ursache → Aufklärung.</p>
+<ul><li>„Warum keine D-Dimere bei hohem Score?“ – Ein negativer Wert schließt die TVT dann nicht sicher aus.</li>
+<li>„TVT oder pAVK?“ – TVT: dick, warm, livide. pAVK: blass, kühl, Schmerz beim Gehen.</li>
+<li>„Bettruhe?“ – Nein, früh gehen.</li></ul>
+<p><b>Häufige Fehler:</b> Lungenembolie nicht erfragen, Anfangsdosis vergessen, Rivaroxaban ohne Essen, DOAK bei Schwangeren, Dauer nicht begründen.</p>
 <p class="kt"><b>Merke:</b> Wells → D-Dimere oder Ultraschall → DOAK → 3 Monate → neu entscheiden.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>APC</dt><dd>aktiviertes Protein C</dd><dt>aPTT</dt><dd>aktivierte partielle Thromboplastinzeit</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>NMH</dt><dd>niedermolekulares Heparin</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat</dd><dt>PTS</dt><dd>postthrombotisches Syndrom</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd><dt>UFH</dt><dd>unfraktioniertes Heparin</dd><dt>VKA</dt><dd>Vitamin-K-Antagonist</dd><dt>VTE</dt><dd>venöse Thromboembolie</dd></dl>` }
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>APC</dt><dd>aktiviertes Protein C</dd><dt>aPTT</dt><dd>aktivierte partielle Thromboplastinzeit</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>LAE</dt><dd>Lungenarterienembolie</dd><dt>NMH</dt><dd>niedermolekulares Heparin</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat</dd><dt>PTS</dt><dd>postthrombotisches Syndrom</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd><dt>UFH</dt><dd>unfraktioniertes Heparin</dd><dt>VKA</dt><dd>Vitamin-K-Antagonist</dd><dt>VTE</dt><dd>venöse Thromboembolie</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Risikofaktoren', points: [

@@ -102,7 +102,7 @@ STUDY_CONTENT.add({
 <tr><td>Magensonde am OP-Ende ziehen, Katheter meist binnen 24 h</td><td>weniger Lungen- und Harnwegsinfekte</td></tr>
 <tr><td>Trinken nach wenigen Stunden, Essen ab Tag 1</td><td>Darm kommt früher in Gang</td></tr>
 <tr><td>Am OP-Tag aufstehen</td><td>gegen Thrombose und Pneumonie</td></tr></table>
-<ul><li><b>Antibiotikum:</b> Dosis bei langer OP oder großem Blutverlust wiederholen. Bei schwerer Penicillinallergie Alternative nach Hausliste wählen.</li><li><b>Enoxaparin 40 mg s. c.</b> täglich, nach großer Tumor-OP etwa 4 Wochen. Nicht bei Blutung oder früherer HIT; bei schwerer Nierenschwäche Dosis senken. Thrombozyten kontrollieren.</li><li><b>Metamizol 1 g</b> bis 4 × täglich, als Infusion langsam: Blutdruck kann fallen. Fieber und Halsschmerz heißt Blutbild (Agranulozytose).</li><li><b>Periduralkatheter</b> vor allem bei offener OP.</li></ul>
+<ul><li><b>Antibiotikum:</b> Dosis bei langer OP oder großem Blutverlust wiederholen. Bei schwerer Penicillinallergie Alternative nach Hausliste wählen.</li><li><b>Enoxaparin 40 mg s. c.</b> täglich, nach großer Tumor-OP 4–6 Wochen. Nicht bei Blutung oder früherer HIT; bei schwerer Nierenschwäche Dosis senken. Thrombozyten kontrollieren.</li><li><b>Metamizol 1 g</b> bis 4 × täglich, als Infusion langsam: Blutdruck kann fallen. Fieber und Halsschmerz heißt Blutbild (Agranulozytose).</li><li><b>Periduralkatheter</b> vor allem bei offener OP.</li></ul>
 <p><b>Darmvorbereitung:</b> <span class="tag new">NEU</span> ERAS (2025) verzichtet am Kolon darauf und erwägt sie am Rektum mit Schutzstoma. Wird abgeführt, dann zusammen mit oralem Antibiotikum. Klistiere allein sind Hausregel.</p>
 <p class="kt"><b>Merke:</b> Stabil: verbinden, bei Risiko mit Schutzstoma. Instabil oder septisch: Hartmann.</p>
 <p class="kt"><b>Merke:</b> Wenige Schläuche, wenig Opioide, früh trinken, früh aufstehen.</p>` },
@@ -163,7 +163,7 @@ STUDY_CONTENT.add({
       'Trinken ab OP-Tag, Kostaufbau ab Tag 1 nach Verträglichkeit; Frühmobilisation am OP-Tag; Atemtherapie',
       'Magensonde nicht routinemäßig belassen, Blasenkatheter möglichst ≤ 24 h, Drainagen nicht routinemäßig',
       'Multimodale, opioidsparende Analgesie (Metamizol, ggf. Periduralkatheter bei Laparotomie); Laxans (z. B. Macrogol) bei Bedarf',
-      'Thromboseprophylaxe mit NMH; nach großer Tumoroperation im Bauchraum verlängert über ca. 4 Wochen',
+      'Thromboseprophylaxe mit NMH; nach großer Tumoroperation im Bauchraum verlängert über 4–6 Wochen',
       'Täglich Bauch untersuchen, Drainagesekret beurteilen (serös-blutig normal, blutig → Nachblutung, trüb/kotig → Insuffizienz), Labor mit CRP, Wundkontrolle; Fadenzug um Tag 10–14',
       'Stomaversorgung und -schulung, Entlassplanung mit Sozialdienst/Anschlussheilbehandlung'
     ] },
@@ -248,7 +248,7 @@ STUDY_CONTENT.add({
     { q: 'Wann tritt eine Anastomoseninsuffizienz typischerweise auf?', a: 'Etwa am 3.–10. postoperativen Tag.' },
     { q: 'Häufigste Spätkomplikation eines Stomas?', a: 'Parastomale Hernie.' },
     { q: 'Wann wählt man eine End-zu-Seit-Anastomose?', a: 'Bei unterschiedlichem Darmkaliber, z. B. ileokolisch nach Hemikolektomie rechts.' },
-    { q: 'Wie lange Thromboseprophylaxe nach großer abdomineller Tumoroperation?', a: 'Verlängert über ca. 4 Wochen.' },
+    { q: 'Wie lange Thromboseprophylaxe nach großer abdomineller Tumoroperation?', a: 'Verlängert über 4–6 Wochen (S3-Leitlinie 2026).' },
     { q: 'Warnzeichen eines Platzbauchs?', a: 'Seröse, fleischwasserfarbene Sekretion aus der Wunde, meist um den 5.–8. Tag.' },
     { q: 'Bei welchen Erkrankungen restaurative Proktokolektomie mit J-Pouch?', a: 'Colitis ulcerosa und FAP – nicht bei Morbus Crohn.' },
     { q: 'Warum ist die Naht am 3.–5. Tag besonders schwach?', a: 'Altes Kollagen wird abgebaut, neues ist noch nicht fest. Es halten fast nur Faden oder Klammern.' },
