@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['femur-proximal'],
   title: 'Proximale Femurfraktur',
-  verified: '2026-12-05',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'S2e-Leitlinie Schenkelhalsfraktur des Erwachsenen (AWMF 012-001, DGU, 2015)',
     'S2e-Leitlinie Pertrochantäre Oberschenkelfraktur (AWMF 012-002, DGU, 2016)',
     'G-BA-Richtlinie zur Versorgung der hüftgelenknahen Femurfraktur (QSFFx-RL, 2020)',
     'DVO-Leitlinie Osteoporose (AWMF 183-001, 2023)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)'
   ],
   sources: ['Amboss-Zusammenfassung S. 464–470', 'Lernkarten S. 222–223', '444 S. 643–648', 'Lehrbuch KP Medizin S. 80–81, 277–278', 'Frakturen S. 5', 'Radiologie und Strahlenschutz S. 33–34'],
   summary: [
@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
       'Schenkelhalsfraktur älter, disloziert (Garden III–IV): Endoprothese – Duokopf-/Hemiprothese bei geringem Anspruch/eingeschränkter Lebenserwartung, Hüft-TEP bei hohem Anspruch oder Koxarthrose; beim Älteren meist zementiert',
       'Pertrochantäre Fraktur: intramedullärer Nagel (PFN, Gammanagel), stabile A1-Frakturen auch DHS; subtrochantäre Fraktur: langer Marknagel (selten dynamische Kondylenschraube, DCS)',
       'Konservativ nur in Ausnahmen (nicht operationsfähige Patienten, ggf. stabile eingestauchte Garden-I-Fraktur mit Kontrollen – hohes Risiko sekundärer Dislokation)',
-      'Postoperativ sofortige Vollbelastung anstreben (Prothese, Nagel, DHS), Frühmobilisation innerhalb 24 h, Thromboseprophylaxe ca. 28–35 Tage, Delir- und Dekubitusprophylaxe'
+      'Postoperativ sofortige Vollbelastung anstreben (Prothese, Nagel, DHS), Frühmobilisation innerhalb 24 h, Thromboseprophylaxe 28–35 Tage (nach Osteosynthese vorzugsweise NMH oder Fondaparinux), Delir- und Dekubitusprophylaxe'
     ] },
     { h: 'Komplikationen & Prognose', points: [
       'Allgemein: Delir, Pneumonie, Harnwegsinfekt, Thromboembolie, Dekubitus, Verlust der Selbstständigkeit',
@@ -54,7 +54,8 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Operation innerhalb von 24 Stunden nach Aufnahme ist in Deutschland verbindliche Strukturvorgabe; orthogeriatrische Mitbehandlung und Frühmobilisation sind gefordert.', ref: 'G-BA QSFFx-RL (2020)' },
-    { text: 'Nach Hüftfraktur besteht laut DVO in der Regel unmittelbar eine Indikation zur spezifischen Osteoporosetherapie (bei sehr hohem Risiko auch osteoanabol).', ref: 'DVO-Leitlinie Osteoporose (2023)' }
+    { text: 'Nach Hüftfraktur besteht laut DVO in der Regel unmittelbar eine Indikation zur spezifischen Osteoporosetherapie (bei sehr hohem Risiko auch osteoanabol).', ref: 'DVO-Leitlinie Osteoporose (2023)' },
+    { text: 'Nach Osteosynthese einer hüftgelenknahen Fraktur vorzugsweise NMH oder Fondaparinux; für DOAK und Acetylsalicylsäure (ASS) reichen die Daten hier nicht. Auch konservativ behandelte Patienten sollten eine medikamentöse Prophylaxe bekommen.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'pertrochantäre': 'Bruch durch die Rollhügel (Trochanteren) unterhalb des Schenkelhalses. Er liegt außerhalb der Kapsel, gut durchblutet und heilt meist, blutet aber mehr.',
@@ -102,7 +103,9 @@ STUDY_CONTENT.add({
     'heterotope Ossifikation': 'Knochen bildet sich an falscher Stelle, in Muskel oder Weichteilen neben dem Gelenk. Das macht das Gelenk steif.',
     'Lauenstein': 'Seitliche Röntgenaufnahme der Hüfte mit gebeugtem und abgespreiztem Bein. Zeigt Kopf und Hals in der zweiten Ebene. Bei Verdacht auf frischen Bruch nicht so lagern, sondern axial aufnehmen.',
     'Timed-up-and-go': 'Test auf Sturzgefahr: vom Stuhl aufstehen, 3 Meter gehen, umdrehen, zurück und setzen. Wer deutlich über 12 Sekunden braucht, ist gefährdet.',
-    'Endoprothese': 'Künstliches Gelenk, das im Körper bleibt. Alte Menschen dürfen damit sofort aufstehen, das verhindert Lungenentzündung und Thrombose.'
+    'Endoprothese': 'Künstliches Gelenk, das im Körper bleibt. Alte Menschen dürfen damit sofort aufstehen, das verhindert Lungenentzündung und Thrombose.',
+    'NMH': 'Niedermolekulares Heparin (z. B. Enoxaparin): einmal täglich unter die Haut gespritzt, beugt Thrombosen vor. Bei schlechter Nierenfunktion Dosis anpassen.',
+    'Fondaparinux': 'Spritze, die den Gerinnungsfaktor Xa hemmt. Kein Heparin; bei schwerer Niereninsuffizienz nicht geben.'
   },
   flashcards: [
     { q: 'Typische Beinstellung bei dislozierter Schenkelhalsfraktur?', a: 'Verkürzt und außenrotiert.' },
@@ -111,7 +114,7 @@ STUDY_CONTENT.add({
     { q: 'Wichtigste Arterie für den Femurkopf?', a: 'A. circumflexa femoris medialis.' },
     { q: 'Standardversorgung der pertrochantären Fraktur?', a: 'Intramedullärer Nagel (PFN/Gammanagel), stabile Fraktur auch DHS.' },
     { q: 'Zeitrahmen für die OP einer hüftgelenknahen Femurfraktur?', a: 'So früh wie möglich, innerhalb von 24 h.' },
-    { q: 'Dauer der Thromboseprophylaxe nach Hüftfraktur-OP?', a: 'Ca. 28–35 Tage.' },
+    { q: 'Dauer der Thromboseprophylaxe nach Hüftfraktur-OP?', a: '28–35 Tage; nach Osteosynthese vorzugsweise NMH oder Fondaparinux.' },
     { q: 'Welche Röntgenaufnahmen bei Verdacht auf Schenkelhalsfraktur?', a: 'Beckenübersicht und Hüfte axial bzw. Lauenstein.' },
     { q: 'Pipkin IV?', a: 'Femurkopffraktur bei Luxation mit Azetabulumfraktur.' },
     { q: 'Häufigste Form der Schenkelhalsfraktur?', a: 'Mediale (intrakapsuläre) Adduktionsfraktur.' },

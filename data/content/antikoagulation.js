@@ -1,13 +1,13 @@
 STUDY_CONTENT.add({
   units: ['antikoagulation'],
   title: 'Antikoagulanzien (Heparine, Phenprocoumon, DOAK)',
-  verified: '2026-12-05',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
     'ESC-Leitlinie Akute Lungenembolie (ESC/ERS 2019)',
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002, 2023)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)',
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)',
     'EHRA Practical Guide zum Einsatz von NOAK bei Vorhofflimmern (EHRA 2021)',
     'ESC/EACTS-Leitlinie Herzklappenerkrankungen (ESC/EACTS 2025)'
   ],
@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
   summary: [
     { h: 'Heparine & Fondaparinux', points: [
       'Unfraktioniertes Heparin (UFH): verstärkt Antithrombin → Hemmung von Thrombin (IIa) und Xa; kurze HWZ, Monitoring über aPTT (Ziel ca. 1,5–2,5-fach); Antidot Protamin (vollständig)',
-      'UFH therapeutisch: Bolus 70–80 IE/kg i.v., dann ca. 15–20 IE/kg/h per Perfusor nach aPTT; Prophylaxe 5.000 IE s.c. 2–3×/d; bevorzugt bei schwerer Niereninsuffizienz, instabilen Patienten und vor Eingriffen',
+      'UFH therapeutisch: Bolus 70–80 IE/kg i.v., dann ca. 15–20 IE/kg/h per Perfusor nach aPTT; Prophylaxe 5.000 IE s.c. 2–3×/d nur noch, wenn NMH, Fondaparinux und DOAK nicht möglich sind; UFH bevorzugt bei schwerer Niereninsuffizienz, instabilen Patienten und vor Eingriffen',
       'Niedermolekulares Heparin (NMH, z. B. Enoxaparin): v. a. Anti-Xa; s.c., kein Routine-Monitoring (ggf. Anti-Xa-Aktivität); Protamin nur partiell wirksam; Dosisreduktion/Vorsicht bei CrCl < 30 ml/min',
       'Enoxaparin: therapeutisch 1 mg (100 IE)/kg s.c. 2×/d; Prophylaxe 40 mg (4.000 IE) 1×/d bei hohem, 20 mg bei mittlerem Risiko',
       'Fondaparinux (synthetisches Pentasaccharid, Anti-Xa): keine HIT-Kreuzreaktion, KI bei schwerer Niereninsuffizienz',
@@ -61,7 +61,8 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Bridging bei Phenprocoumon ist nicht mehr Routine (Quelle 444 beschreibt es allgemein); bei Vorhofflimmern ohne Hochrisiko erhöht es nur Blutungen (BRIDGE-Studie).', ref: 'EHRA 2021 / ESC 2022 nicht kardiale OP' },
     { text: 'DOAK sind bei Vorhofflimmern und VTE gegenüber VKA bevorzugt (außer mechanische Klappe, mittel-/hochgradige Mitralstenose, APS). Indikation nach CHA₂DS₂-VA.', ref: 'ESC Vorhofflimmern 2024' },
-    { text: 'Andexanet alfa ist für Apixaban und Rivaroxaban zugelassen; für Edoxaban nicht (PPSB als Alternative).', ref: 'Fachinformation' }
+    { text: 'Andexanet alfa ist für Apixaban und Rivaroxaban zugelassen; für Edoxaban nicht (PPSB als Alternative).', ref: 'Fachinformation' },
+    { text: 'Thromboseprophylaxe: UFH ist nicht mehr Standard, weil NMH besser wirkt und seltener eine HIT auslöst; UFH bleibt eine Möglichkeit bei schwerer Niereninsuffizienz. Neu ist Acetylsalicylsäure (ASS) als Kann-Empfehlung nach orthopädischen und unfallchirurgischen Eingriffen am Bein.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'Ziel-INR': 'Bereich, in dem die Gerinnungshemmung schützt, ohne zu viele Blutungen zu machen. Er steht im Marcumar-Ausweis des Patienten. Darunter droht ein Gerinnsel, darüber eine Blutung.',

@@ -1,13 +1,13 @@
 STUDY_CONTENT.add({
   units: ['arthrose'],
   title: 'Arthrose (Koxarthrose, Gonarthrose)',
-  verified: '2026-12-05',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'S2k-Leitlinie Gonarthrose (DGOU, AWMF 033-004, 2018)',
     'S2k-Leitlinie Koxarthrose (DGOU, AWMF 033-001, 2019)',
     'S2k-Leitlinie Indikationskriterien für die Knietotalendoprothese bei Gonarthrose (EKIT-Knie, 2018)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)'
   ],
   sources: ['Amboss-Zusammenfassung S. 491–494', 'Lernkarten S. 231–234', '444 S. 663–664'],
   summary: [
@@ -44,14 +44,15 @@ STUDY_CONTENT.add({
       'Arthrodese heute nur noch Ausnahme (z. B. Sprunggelenk, Fingergelenke, nach Protheseninfekt)'
     ] },
     { h: 'Komplikationen der Endoprothetik', points: [
-      'Früh: Blutung, Thrombose/Lungenembolie (Prophylaxe nach Hüft-TEP ca. 28–35 Tage, nach Knie-TEP ca. 11–14 Tage), Luxation (Hüfte; je nach Zugang bestimmte Bewegungen meiden, z. B. tiefe Beugung > 90° mit Adduktion/Innenrotation beim dorsalen Zugang), Nervenläsion, Zement-/Fettembolie',
+      'Früh: Blutung, Thrombose/Lungenembolie (Prophylaxe nach Hüft-TEP 28–35 Tage, nach Knie-TEP 10–14 Tage; NMH, Fondaparinux oder DOAK, bei niedrigem Risiko auch ASS möglich), Luxation (Hüfte; je nach Zugang bestimmte Bewegungen meiden, z. B. tiefe Beugung > 90° mit Adduktion/Innenrotation beim dorsalen Zugang), Nervenläsion, Zement-/Fettembolie',
       'Spät: Protheseninfektion (Frühinfekt < 4 Wochen ggf. mit Implantaterhalt, sonst Wechsel), aseptische Lockerung (häufigste Spätkomplikation), periprothetische Fraktur, Verschleiß, heterotope Ossifikationen (Prophylaxe NSAR oder Einmalbestrahlung)',
       'Standzeit moderner Prothesen meist > 15 Jahre'
     ] }
   ],
   updates: [
     { text: 'Lernkarten: Duokopfprothese bei Koxarthrose älterer, immobiler Patienten. Bei Koxarthrose ist die Hüft-TEP Standard, weil die arthrotische Pfanne sonst weiter schmerzt; die Duokopfprothese ist der Schenkelhalsfraktur ohne Koxarthrose vorbehalten.', ref: 'S2k-Leitlinie Koxarthrose (2019)' },
-    { text: 'Lernkarten: Umstellungsosteotomie „nur, wenn noch keine Arthrose besteht“. Tatsächlich ist die Hauptindikation eine beginnende, auf ein Kompartiment begrenzte Arthrose (z. B. medial bei Varus) beim jüngeren, aktiven Patienten.', ref: 'S2k-Leitlinie Gonarthrose (2018)' }
+    { text: 'Lernkarten: Umstellungsosteotomie „nur, wenn noch keine Arthrose besteht“. Tatsächlich ist die Hauptindikation eine beginnende, auf ein Kompartiment begrenzte Arthrose (z. B. medial bei Varus) beim jüngeren, aktiven Patienten.', ref: 'S2k-Leitlinie Gonarthrose (2018)' },
+    { text: 'Thromboseprophylaxe nach Knie-TEP 10–14 Tage (früher 11–14), nach Hüft-TEP weiter 28–35 Tage, auch wenn der Patient nach einem Schnellprogramm (Fast-Track) früh entlassen wird. Neu ist ASS als Kann-Empfehlung; die Auswahl richtet sich nach Thrombose- und Blutungsrisiko.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'Krepitation': 'Knirschen im Gelenk beim Bewegen, das man mit der aufgelegten Hand fühlt. Raue Knorpelflächen reiben aneinander.',
@@ -108,7 +109,11 @@ STUDY_CONTENT.add({
     'Umstellungsosteotomie': 'Der Knochen wird durchtrennt und in neuer Achse fixiert, damit der gesunde Gelenkteil das Gewicht trägt. So gewinnt der Patient Jahre bis zur Prothese.',
     'Endoprothese': 'Künstliches Gelenk, das im Körper bleibt. Alte Menschen dürfen damit sofort aufstehen, das verhindert Lungenentzündung und Thrombose.',
     'Fettembolie': 'Fett aus dem Knochenmark gelangt nach Bruch eines großen Knochens ins Blut und verstopft kleine Gefäße in Lunge und Gehirn. Folgen: Luftnot, Verwirrtheit, kleine Hautblutungen.',
-    'Rhizarthrose': 'Arthrose des Daumensattelgelenks. Es schmerzt beim Öffnen von Gläsern und beim Schlüsseldrehen.'
+    'Rhizarthrose': 'Arthrose des Daumensattelgelenks. Es schmerzt beim Öffnen von Gläsern und beim Schlüsseldrehen.',
+    'ASS': 'Acetylsalicylsäure: hemmt die Blutplättchen, wird als Tablette genommen. Nach Gelenkersatz eine Möglichkeit bei niedrigem Thromboserisiko.',
+    'NMH': 'Niedermolekulares Heparin (z. B. Enoxaparin): einmal täglich unter die Haut gespritzt, beugt Thrombosen vor. Bei schlechter Nierenfunktion Dosis anpassen.',
+    'DOAK': 'Direkte orale Antikoagulanzien, z. B. Apixaban oder Rivaroxaban: Tabletten, die die Gerinnung hemmen. Nach Gelenkersatz in niedriger Dosis statt Spritzen.',
+    'Fondaparinux': 'Spritze, die den Gerinnungsfaktor Xa hemmt. Kein Heparin; bei schwerer Niereninsuffizienz nicht geben.'
   },
   flashcards: [
     { q: 'Vier radiologische Arthrosezeichen?', a: 'Gelenkspaltverschmälerung, subchondrale Sklerose, Osteophyten, Geröllzysten.' },
@@ -119,7 +124,7 @@ STUDY_CONTENT.add({
     { q: 'Genu varum führt zu welcher Arthrose?', a: 'Medialer Gonarthrose.' },
     { q: 'Wann zementierte Hüft-TEP?', a: 'Bei älteren Patienten bzw. schlechter Knochenqualität (sofortige Vollbelastung).' },
     { q: 'Häufigste Spätkomplikation nach Endoprothese?', a: 'Aseptische Lockerung.' },
-    { q: 'Dauer der Thromboseprophylaxe nach Hüft-TEP?', a: 'Ca. 28–35 Tage (Knie-TEP ca. 11–14 Tage).' },
+    { q: 'Dauer der Thromboseprophylaxe nach Hüft-TEP?', a: '28–35 Tage (Knie-TEP 10–14 Tage).' },
     { q: 'Heberden- vs. Bouchard-Arthrose?', a: 'Heberden = DIP-Gelenke, Bouchard = PIP-Gelenke.' }
   ],
   pruefung: [

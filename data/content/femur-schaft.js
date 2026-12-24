@@ -1,12 +1,12 @@
 STUDY_CONTENT.add({
   units: ['femur-schaft'],
   title: 'Femurschaft- und distale Femurfrakturen',
-  verified: '2026-12-05',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, DGU, 2022)',
     'AO/OTA Fracture and Dislocation Classification Compendium (AO Foundation/OTA 2018)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)'
   ],
   sources: ['Amboss-Zusammenfassung S. 471–472'],
   summary: [
@@ -35,13 +35,16 @@ STUDY_CONTENT.add({
     { h: 'Komplikationen', points: [
       'Früh: hämorrhagischer Schock, Fettembolie-Syndrom (24–72 h: Hypoxämie/ARDS, Verwirrtheit, petechiale Blutungen an Konjunktiven/Achseln), Kompartmentsyndrom (selten am Oberschenkel), Thrombose/Lungenembolie, Gefäß-/Nervenverletzung',
       'Spät: Infekt/Osteomyelitis, verzögerte Heilung/Pseudarthrose, Implantatversagen, Rotations- und Längenfehler, Gonarthrose (bei Gelenkfraktur) bzw. Koxarthrose, Kniesteife, Myositis ossificans (heterotope Ossifikation)',
-      'Postoperativ Thromboseprophylaxe mit niedermolekularem Heparin (NMH) bis zur ausreichenden Mobilisation, Physiotherapie'
+      'Postoperativ Thromboseprophylaxe mit niedermolekularem Heparin (NMH) bis zur Vollbelastung des Beins, Physiotherapie'
     ] },
     { h: 'Prüfungsfalle', points: [
       'Immer angrenzende Gelenke mit abbilden – ipsilaterale Schenkelhalsfraktur bei Schaftfraktur wird häufig übersehen',
       'Konservative Extensionsbehandlung beim Erwachsenen ist obsolet (nur noch Ausnahme)',
       'Nach Marknagelung Rotation klinisch mit der Gegenseite vergleichen (Rotationsfehler häufigste Fehlstellung)'
     ] }
+  ],
+  updates: [
+    { text: 'Muss das Bein nach der Operation entlastet werden, läuft die medikamentöse Thromboseprophylaxe bis zur Vollbelastung.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'diaphysäre': 'Im Schaft, also im langen mittleren Teil des Knochens. Metaphyse = der breitere Teil am Ende, Epiphyse = das Gelenkende.',
