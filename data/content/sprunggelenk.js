@@ -1,12 +1,12 @@
 STUDY_CONTENT.add({
   units: ['sprunggelenk'],
   title: 'Sprunggelenksfraktur',
-  verified: '2026-12-15',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'S2e-Leitlinie Sprunggelenkfraktur (DGU, 2015; in Überarbeitung)',
     'AO/OTA Fracture and Dislocation Classification Compendium (AO Foundation/OTA 2018)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)'
   ],
   sources: ['Amboss-Zusammenfassung S. 474–475', 'Lernkarten S. 219–221', '444 S. 659–660', 'Lehrbuch KP Medizin S. 84, 280–281'],
   summary: [
@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
       'Operativ (offene Reposition und interne Fixation): dislozierte oder instabile Frakturen, Weber C, bi-/trimalleolär, Luxationsfraktur – Fibula mit Zugschraube und Platte (Drittelrohr-/winkelstabile Platte), Innenknöchel mit Zugschrauben/Zuggurtung',
       'Syndesmose: nach Fibulaosteosynthese intraoperativ prüfen (Haken-/Cotton-Test); bei Instabilität Stellschraube (Teilbelastung, Entfernung nach ca. 6–8 Wochen) oder dynamisches Fadenanker-System; größeres/gelenkrelevantes Volkmann-Fragment verschrauben',
       'OP-Zeitpunkt: früh (innerhalb von ca. 6–8 h) vor der Schwellung oder nach Abschwellung (Hautfältelung wieder sichtbar, oft 5–10 Tage); massiver Weichteilschaden/Trümmerbruch → zweizeitig mit Fixateur externe',
-      'Nachbehandlung: Hochlagerung, nach Osteosynthese meist Teilbelastung (ca. 15–20 kg, mit Stellschraube bis zur Entfernung), Physiotherapie, Thromboseprophylaxe (NMH) während Immobilisation, Röntgenkontrollen; Diabetes/Polyneuropathie → vorsichtige Belastung (Charcot-Gefahr)'
+      'Nachbehandlung: Hochlagerung, nach Osteosynthese meist Teilbelastung (ca. 15–20 kg, mit Stellschraube bis zur Entfernung), Physiotherapie, Thromboseprophylaxe (NMH) bis Gips oder Orthese ab ist bzw. bis zur Vollbelastung, Röntgenkontrollen; Diabetes/Polyneuropathie → vorsichtige Belastung (Charcot-Gefahr)'
     ] },
     { h: 'Komplikationen', points: [
       'Weichteilnekrose, Wundheilungsstörung, Infektion (dünner Weichteilmantel, v. a. bei Diabetes, Rauchern)',
@@ -52,7 +52,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Die Lernunterlagen nennen „immer Weber B → OP“. Aktuell werden isolierte, stabile Weber-B-Frakturen (normale Gabel, auch im Belastungsröntgen) konservativ-funktionell mit Orthese und früher Belastung behandelt; operiert wird bei Instabilität bzw. Dislokation.', ref: 'S2e-Leitlinie Sprunggelenkfraktur (DGU 2015); aktuelle unfallchirurgische Praxis' }
+    { text: 'Die Lernunterlagen nennen „immer Weber B → OP“. Aktuell werden isolierte, stabile Weber-B-Frakturen (normale Gabel, auch im Belastungsröntgen) konservativ-funktionell mit Orthese und früher Belastung behandelt; operiert wird bei Instabilität bzw. Dislokation.', ref: 'S2e-Leitlinie Sprunggelenkfraktur (DGU 2015); aktuelle unfallchirurgische Praxis' },
+    { text: 'Thromboseprophylaxe bei operierter Fraktur oder Ruhigstellung und mittlerem oder hohem Thromboserisiko. Muss das Bein nach der Operation entlastet werden, läuft sie bis zur Vollbelastung.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'Malleolengabel': 'Innen- und Außenknöchel fassen das Sprungbein wie eine Gabel. Schon 1–2 mm Verschiebung ändern den Druck im Gelenk und führen zu Arthrose.',

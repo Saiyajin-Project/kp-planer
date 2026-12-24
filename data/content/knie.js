@@ -1,11 +1,11 @@
 STUDY_CONTENT.add({
   units: ['knie'],
   title: 'Bandverletzungen des Knies (vordere Kreuzbandruptur)',
-  verified: '2026-12-05',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'S2k-Leitlinie Vordere Kreuzbandruptur (DGU/DGOU, 2018)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)'
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)'
   ],
   sources: ['Amboss-Zusammenfassung S. 495', 'Lernkarten S. 221–222', '444 S. 662'],
   summary: [
@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
       'MRT = Methode der Wahl zur Sicherung der Bandruptur und von Begleitverletzungen (Menisken, Knorpel, Bone bruise); Sonographie für Erguss'
     ] },
     { h: 'Therapie', points: [
-      'Akut: PECH-Schema (Pause, Eis, Kompression, Hochlagern), Analgesie (NSAR), Orthese/Gehstützen, Thromboseprophylaxe bei Immobilisation; Punktion nur bei sehr praller, schmerzhafter Schwellung unter sterilen Bedingungen',
+      'Akut: PECH-Schema (Pause, Eis, Kompression, Hochlagern), Analgesie (NSAR), Orthese/Gehstützen, Thromboseprophylaxe bei Immobilisation oder Entlastung; Punktion nur bei sehr praller, schmerzhafter Schwellung unter sterilen Bedingungen',
       'Konservativ (neuromuskuläres Training, Quadrizeps- und v. a. Hamstring-Kräftigung) bei geringem Aktivitätsanspruch, älteren Patienten, ohne relevante Instabilität und ohne rekonstruktionspflichtige Begleitverletzung',
       'Operativ: arthroskopische VKB-Plastik mit autologer Sehne (Semitendinosus-/Gracilissehne, Patellarsehnendrittel, Quadrizepssehne) – bei jungen, sportlich aktiven Patienten, persistierender Instabilität, reparablen Meniskusrissen, Kombinationsverletzungen; reine Naht nur ausnahmsweise',
       'Zeitpunkt: meist nach Abklingen des Reizzustands und mit freier Streckung; bei Kindern mit offenen Fugen fugenschonende Techniken',
@@ -47,7 +47,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Lernkarten: chronische Instabilität sei „immer OP-Indikation“ und eine Punktion des Hämarthros routinemäßig. Laut Leitlinie hängt die OP-Entscheidung von Aktivitätsanspruch, Instabilität und Begleitverletzungen ab; konservative Therapie ist bei geeigneten Patienten gleichwertig. Punktiert wird nur bei schmerzhaft gespanntem Erguss.', ref: 'S2k-Leitlinie Vordere Kreuzbandruptur (2018)' }
+    { text: 'Lernkarten: chronische Instabilität sei „immer OP-Indikation“ und eine Punktion des Hämarthros routinemäßig. Laut Leitlinie hängt die OP-Entscheidung von Aktivitätsanspruch, Instabilität und Begleitverletzungen ab; konservative Therapie ist bei geeigneten Patienten gleichwertig. Punktiert wird nur bei schmerzhaft gespanntem Erguss.', ref: 'S2k-Leitlinie Vordere Kreuzbandruptur (2018)' },
+    { text: 'Nach einer Arthroskopie ist keine medikamentöse Thromboseprophylaxe nötig, wenn das Bein weder ruhiggestellt noch entlastet wird und keine zusätzlichen Risikofaktoren bestehen. Nach Eingriffen wie der Kreuzbandplastik kann man sie geben, bis Beweglichkeit und Belastbarkeit zurück sind.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'Femurkondylus': 'Gelenkrolle am unteren Ende des Oberschenkelknochens. Es gibt eine innere (mediale) und eine äußere (laterale).',

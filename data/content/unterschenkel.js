@@ -1,12 +1,12 @@
 STUDY_CONTENT.add({
   units: ['unterschenkel'],
   title: 'Unterschenkelfrakturen',
-  verified: '2026-12-05',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, DGU, 2022)',
     'AO/OTA Fracture and Dislocation Classification Compendium (AO Foundation/OTA 2018)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)',
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)',
     'STIKO-Empfehlungen Tetanusprophylaxe im Verletzungsfall (2024)'
   ],
   sources: ['Amboss-Zusammenfassung S. 473'],
@@ -34,7 +34,7 @@ STUDY_CONTENT.add({
       'Tibiaschaft: Standard = verriegelter Marknagel; proximal/distal metaphysär winkelstabile Platte; Tibiakopf: Anhebung der Gelenkfläche, Spongiosa/Knochenersatz, Platte',
       'Schwerer Weichteilschaden/Pilon: zweizeitig – Fixateur externe gelenküberbrückend, Abschwellung, definitive Osteosynthese nach Konsolidierung der Weichteile',
       'Offene Fraktur: sterile Abdeckung (Foto zur Dokumentation, keine wiederholte Inspektion), Antibiose so früh wie möglich (z. B. Cefazolin, bei Typ III erweitert), Tetanusschutz, Débridement, ggf. Vakuumversiegelung, frühe Weichteildeckung',
-      'Thromboseprophylaxe (NMH) bei Immobilisation der unteren Extremität, Physiotherapie'
+      'Thromboseprophylaxe (NMH) nach Operation oder bei Immobilisation der unteren Extremität, bis zur Vollbelastung, Physiotherapie'
     ] },
     { h: 'Komplikationen', points: [
       'Kompartmentsyndrom (v. a. Tibialis-anterior-Loge), Peroneusläsion (proximale Fibula), Gefäßverletzung (Trifurkation der A. poplitea bei Tibiakopffraktur)',
@@ -46,6 +46,9 @@ STUDY_CONTENT.add({
       'Hohe Fibulafraktur + Sprunggelenkschmerz = Maisonneuve → Syndesmose instabil, operativ',
       'Bei Tibiakopffraktur immer Bandapparat und Menisken mitbeurteilen (MRT)'
     ] }
+  ],
+  updates: [
+    { text: 'Thromboseprophylaxe bei operierter Fraktur oder Ruhigstellung und mittlerem oder hohem Thromboserisiko. Muss das Bein nach der Operation entlastet werden, läuft sie bis zur Vollbelastung. Bei kniegelenknahen Frakturen NMH oder Fondaparinux.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'Pilon tibiale': 'Tragende Gelenkfläche der Tibia am Sprunggelenk. „Pilon“ heißt Stampfer: Bei Sturz aus Höhe schlägt der Talus von unten hinein und zertrümmert sie.',

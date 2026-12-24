@@ -1,12 +1,12 @@
 STUDY_CONTENT.add({
   units: ['periop'],
   title: 'Peri- und postoperatives Management',
-  verified: '2026-12-15',
+  verified: '2026-12-24',
   tiefe: 'kompakt',
   guidelines: [
     'ESC-Leitlinie Kardiovaskuläre Beurteilung und Management von Patienten vor nicht-kardialen Operationen (ESC 2022)',
     'ESAIC-Leitlinie Präoperative Evaluation erwachsener Patienten vor elektiven, nicht-kardiochirurgischen Eingriffen (ESAIC 2018)',
-    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2015)',
+    'S3-Leitlinie Prophylaxe der venösen Thromboembolie (AWMF 003-001, 2026)',
     'KRINKO-Empfehlung Prävention postoperativer Wundinfektionen (RKI 2018)'
   ],
   sources: ['Amboss-Zusammenfassung S. 498–501', 'Lehrbuch KP Medizin S. 86–87, 222, 257–258, 284–286'],
@@ -38,7 +38,7 @@ STUDY_CONTENT.add({
       'Schmerztherapie: Basis Nicht-Opioid (Metamizol, Paracetamol, NSAR) + bei Bedarf Opioid (z. B. Piritramid i.v., Oxycodon p.o.); Regionalverfahren, Periduralkatheter bei großen Bauch-/Thoraxeingriffen',
       'PONV-Risiko nach Apfel-Score (weiblich, Nichtraucher, PONV/Kinetose in der Anamnese, postoperative Opioide; 0/1/2/3/4 Punkte ≈ 10/20/40/60/80 %); weitere Faktoren: volatile Anästhetika, Lachgas, Narkose > 60 min, junges Alter; Prophylaxe z. B. Dexamethason, Ondansetron',
       'ERAS/Fast-Track: kurze Nüchternheit, Kohlenhydratdrink, opioidsparende Analgesie, Verzicht auf routinemäßige Magensonden/Drainagen, frühe orale Kost und Mobilisation am OP-Tag',
-      'Thromboseprophylaxe nach Risiko (Eingriff + Patientenfaktoren): Basismaßnahmen (Mobilisation) bei allen; mittleres/hohes Risiko: NMH (z. B. Enoxaparin 40 mg s.c. 1 × tgl.) bzw. Fondaparinux; Dauer z. B. Hüft-TEP 28–35 Tage, Knie-TEP 11–14 Tage, große onkologische Bauch-OP etwa 4 Wochen'
+      'Thromboseprophylaxe nach Risiko (Eingriff + Patientenfaktoren): Basismaßnahmen (Mobilisation) bei allen; mittleres/hohes Risiko: NMH (z. B. Enoxaparin 40 mg s.c. 1 × tgl.) bzw. Fondaparinux; Dauer z. B. Hüft-TEP 28–35 Tage, Knie-TEP 10–14 Tage, große onkologische Bauch-OP 4–6 Wochen'
     ] },
     { h: 'Postoperative Komplikationen', points: [
       'Atmung: Atelektasen, Pneumonie, Aspiration, Bronchospasmus → Atemtherapie, Frühmobilisation; Kreislauf: Hypotonie (Blutung, Volumenmangel), Rhythmusstörungen, perioperativer Myokardschaden (Troponinanstieg)',
@@ -56,7 +56,8 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Amboss: Metformin 48 h prä- bis 48 h postoperativ pausieren – heute meist nur am OP-Tag pausieren (länger bei eingeschränkter Nierenfunktion oder Kontrastmittelgabe); SGLT2-Hemmer 3 Tage (Ertugliflozin 4 Tage) vorher absetzen.', ref: 'ESC 2022' },
     { text: 'Amboss: EKG und Röntgen-Thorax als Routine – heute nur bei klinischer Indikation bzw. kardialen Risikofaktoren; NT-proBNP/hs-Troponin zur Risikoeinschätzung bei Risikopatienten.', ref: 'ESC 2022; ESAIC 2018' },
-    { text: 'Ticagrelor wird vor Eingriffen mit Blutungsrisiko meist 3–5 Tage vorher pausiert; VKA etwa 5 Tage (Amboss 4–7 Tage).', ref: 'ESC 2022' }
+    { text: 'Ticagrelor wird vor Eingriffen mit Blutungsrisiko meist 3–5 Tage vorher pausiert; VKA etwa 5 Tage (Amboss 4–7 Tage).', ref: 'ESC 2022' },
+    { text: 'Thromboseprophylaxe bei elektiven Operationen innerhalb von 24 Stunden nach dem Eingriff beginnen. Sind Medikamente kontraindiziert, physikalisch vorbeugen, am besten mit intermittierender pneumatischer Kompression (aufblasbare Beinmanschetten). Neu ist ASS als Kann-Empfehlung nach orthopädischen und unfallchirurgischen Eingriffen am Bein.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
     'früh-elektiv': 'Die Operation ist nicht sofort nötig, soll aber in wenigen Tagen stattfinden. Es bleibt Zeit, Befunde zu holen und den Patienten vorzubereiten, aber nicht, ihn wochenlang auf die Warteliste zu setzen.',
