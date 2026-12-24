@@ -148,7 +148,7 @@ STUDY_CONTENT.add({
 <tr><td>Hämolyse</td><td>Auslöser meiden, Ursache behandeln, Transfusion bei Bedarf (→ Thema Anämie)</td><td>die Leber selbst ist gesund</td></tr>
 <tr><td>Gilbert-Meulengracht</td><td>nur Aufklärung</td><td>harmlos</td></tr></table>
 <p class="kt"><b>Merke:</b> Gestaute und infizierte Galle muss abfließen – Antibiotika allein reichen bei der Cholangitis nicht.</p>
-<p><b>Cholangitis genauer:</b> Antibiotikum innerhalb der ersten Stunde bei Sepsis. Beispiel: <b>Ceftriaxon</b> 2 g i. v. 1×/Tag plus <b>Metronidazol</b> 500 mg i. v. 3×/Tag; bei Sepsis, liegendem Stent oder Infektion im Krankenhaus <b>Piperacillin/Tazobactam</b> 4,5 g i. v. 3–4×/Tag (Dosis an die Niere anpassen; nicht bei schwerer Penicillinallergie). Hausstandard und Resistenzen beachten. <b>Zeitpunkt der ERCP:</b> im septischen Schock so früh wie möglich, spätestens innerhalb von etwa 12 Stunden nach Stabilisierung; sonst je nach Schwere innerhalb von 24–72 Stunden. Gelingt sie nicht, legt die Radiologie eine Drainage durch die Haut (perkutane transhepatische Cholangiodrainage, PTCD).</p>
+<p><b>Cholangitis genauer:</b> Antibiotikum innerhalb der ersten Stunde bei Sepsis. Beispiel: <b>Ceftriaxon</b> 2 g i. v. 1×/Tag plus <b>Metronidazol</b> 500 mg i. v. 3×/Tag; bei Sepsis, liegendem Stent oder Infektion im Krankenhaus <b>Piperacillin/Tazobactam</b> 4,5 g i. v. 3–4×/Tag (Dosis an die Niere anpassen; nicht bei schwerer Penicillinallergie). Hausstandard und Resistenzen beachten. <b>Zeitpunkt der ERCP:</b> im septischen Schock so früh wie möglich, spätestens innerhalb von etwa 12 Stunden nach Stabilisierung; sonst möglichst innerhalb von 24 Stunden (deutsche S3-Leitlinie). Die europäische ESGE erlaubt je nach Schwere bis zu 72 Stunden. Gelingt sie nicht, legt die Radiologie eine Drainage durch die Haut (perkutane transhepatische Cholangiodrainage, PTCD).</p>
 <p><b>Rund um die ERCP:</b> nüchtern, Gerinnung bekannt, schriftliche Aufklärung. Zur Vorbeugung der Pankreatitis erhält der Patient <b>Diclofenac oder Indometacin 100 mg rektal</b> (nicht bei Allergie, schwerer Nierenschwäche oder blutendem Ulkus). Danach Bauch, Temperatur und Kreislauf kontrollieren; bei Bauchschmerz Lipase bestimmen.</p>
 <p class="kt"><b>Merke:</b> Bauchschmerz nach ERCP: an Pankreatitis und Perforation denken – Lipase, Untersuchung, Oberarzt.</p>
 <p><b>Folgen der Cholestase behandeln:</b></p>
@@ -227,7 +227,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Therapie', points: [
       'Behandlung der Ursache: z. B. ERCP mit Steinextraktion bei Choledocholithiasis (danach Cholezystektomie), Stent bei malignem Verschluss, Absetzen auslösender Medikamente, Ursodeoxycholsäure bei PBC.',
-      'Akute Cholangitis: Blutkulturen, Antibiose (Ceftriaxon plus Metronidazol, bei Sepsis Piperacillin/Tazobactam), biliäre Drainage per ERCP – im septischen Schock so früh wie möglich (≤ 12 h), sonst innerhalb von 24–72 h.',
+      'Akute Cholangitis: Blutkulturen, Antibiose (Ceftriaxon plus Metronidazol, bei Sepsis Piperacillin/Tazobactam), biliäre Drainage per ERCP – im septischen Schock so früh wie möglich (≤ 12 h), sonst möglichst innerhalb von 24 h (ESGE: je nach Schwere bis 72 h).',
       'Cholestatischer Pruritus: Colestyramin 4 g 1–4 ×/Tag (bindet Gallensäuren im Darm; andere Medikamente zeitversetzt), weitere Optionen Rifampicin, Naltrexon, Sertralin, Bezafibrat (off-label; bei PSC laut S3-Leitlinie 2025 Bezafibrat oder Rifampicin als erste Wahl).',
       'Bei Cholestase fettlösliche Vitamine substituieren; Vitamin K i. v. bessert den INR bei Malabsorption, nicht bei Syntheseschaden (Koller-Test).'
     ]},
@@ -330,7 +330,8 @@ STUDY_CONTENT.add({
     'PPSB': 'Konzentrat der Gerinnungsfaktoren II, VII, IX und X. Wirkt sofort und wird bei lebensbedrohlicher Blutung gegeben.',
     'PTCD': 'Perkutane transhepatische Cholangiodrainage: Die Radiologie sticht durch die Haut in einen gestauten Gallengang und leitet die Galle ab.',
     'RR': 'Blutdruck, benannt nach der Messmethode von Riva-Rocci.',
-    'TSH': 'Steuerhormon der Schilddrüse. Suchtest für Über- und Unterfunktion.'
+    'TSH': 'Steuerhormon der Schilddrüse. Suchtest für Über- und Unterfunktion.',
+    'ESGE': 'European Society of Gastrointestinal Endoscopy, die europäische Fachgesellschaft für Endoskopie. Ihre Leitlinien sagen zum Beispiel, wann eine ERCP gemacht werden soll.'
   },
   flashcards: [
     { q: 'Ab welchem Bilirubin wird ein Sklerenikterus sichtbar?', a: 'Ab ca. 2 mg/dl (Haut ab ca. 3 mg/dl).' },
