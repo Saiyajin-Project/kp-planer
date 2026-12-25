@@ -15,181 +15,167 @@ STUDY_CONTENT.add({
   ],
   sources: ['Lernkarten S. 366–368', '444 S. 153–157 (Tabellen akute/chronische Dyspnoe, handschriftliche Merkschemata)'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Dyspnoe</b> heißt Atemnot oder Luftnot. Es ist das <b>Gefühl</b> des Patienten, schwer oder nicht genug Luft zu bekommen. Dyspnoe ist also keine Diagnose, sondern ein Leitsymptom: ein Hauptbeschwerdebild, hinter dem viele Krankheiten stehen können. Ihre Aufgabe ist, die gefährliche Ursache schnell zu finden und den Patienten währenddessen zu stabilisieren.</p>
-<p>Unterscheiden Sie das Gefühl von dem, was Sie messen. <b>Tachypnoe</b> ist eine zu schnelle Atmung (über 20 Atemzüge pro Minute). <b>Hypoxämie</b> ist zu wenig Sauerstoff im Blut. Ein Patient kann starke Luftnot haben und eine normale Sättigung (Lungenembolie, Anämie, Panik) – oder kaum Luftnot trotz schlechter Sättigung.</p>
-<p class="kt"><b>Merke:</b> Dyspnoe ist ein Gefühl, Tachypnoe und Hypoxämie sind Messwerte; das eine kann ohne das andere vorkommen.</p>
-<p><b>Warum so wichtig?</b> Luftnot gehört zu den häufigsten Gründen, in die Notaufnahme zu kommen, und ist ein Lieblingsfall in der Prüfung. Man teilt nach der Zeit ein, weil das die Dringlichkeit und die Liste der Ursachen bestimmt:</p>
+    { h: '1. Einführung', html: `<p><b>Dyspnoe</b> heißt Atemnot oder Luftnot. Sie ist ein <b>Gefühl</b> und ein Leitsymptom, keine Diagnose. Finden Sie schnell die gefährliche Ursache und stabilisieren Sie gleichzeitig.</p>
+<ul><li><b>Tachypnoe</b> = Atemfrequenz über 20/min, ein Messwert.</li>
+<li><b>Hypoxämie</b> = zu wenig Sauerstoff im Blut, ebenfalls ein Messwert.</li>
+<li>Starke Luftnot bei normaler Sättigung gibt es z. B. bei Lungenembolie, Anämie oder Panik.</li></ul>
 <table><tr><th>Form</th><th>Zeit</th><th>Typische Ursachen</th></tr>
-<tr><td>akut</td><td>Minuten bis Tage</td><td>Lungenödem, Lungenembolie, Pneumothorax, Asthmaanfall, Pneumonie, Infarkt, Anaphylaxie</td></tr>
-<tr><td>chronisch</td><td>Wochen bis Monate (meist über 4 Wochen)</td><td>Herzinsuffizienz, COPD, Asthma, Lungenfibrose, Anämie, Trainingsmangel</td></tr>
-<tr><td>akut auf chronisch</td><td>bekannte Krankheit, plötzlich schlechter</td><td>COPD-Exazerbation, dekompensierte Herzinsuffizienz – oder eine neue zweite Ursache</td></tr></table>
-<p class="kt"><b>Merke:</b> Zuerst fragen: akut, chronisch oder akut auf chronisch? Akute Dyspnoe ist ein Notfall, bis das Gegenteil feststeht.</p>` },
-    { h: '2. Grundlagen', html: `<p>Damit Sauerstoff im Gewebe ankommt, müssen vier Stationen funktionieren. Wer sie der Reihe nach durchgeht, vergisst keine Ursache.</p>
-<table><tr><th>Station</th><th>Aufgabe</th><th>Störung (Beispiele)</th></tr>
-<tr><td>1. Atemwege und Atempumpe</td><td>Luft hinein und hinaus bewegen (Ventilation)</td><td>Fremdkörper, Asthma, COPD, Muskelschwäche, Pneumothorax</td></tr>
-<tr><td>2. Lungenbläschen</td><td>Sauerstoff ins Blut, Kohlendioxid heraus (Gasaustausch)</td><td>Pneumonie, Lungenödem, Lungenfibrose</td></tr>
-<tr><td>3. Kreislauf</td><td>Blut durch die Lunge und zum Gewebe pumpen (Perfusion)</td><td>Lungenembolie, Herzinsuffizienz, Tamponade</td></tr>
-<tr><td>4. Blut und Gewebe</td><td>Sauerstoff binden und verbrauchen</td><td>Anämie, Kohlenmonoxid, Azidose, Sepsis</td></tr></table>
-<p class="kt"><b>Merke:</b> Luftweg – Lungenbläschen – Kreislauf – Blut: Mit diesen vier Stationen leiten Sie jede Ursache ab.</p>
-<p><b>Die zwei Formen des Lungenversagens</b> erkennen Sie in der Blutgasanalyse. Bei <b>Typ 1</b> (Oxygenierungsstörung) ist nur der Sauerstoff niedrig: Das Blut fließt an schlecht belüfteten Bläschen vorbei, Kohlendioxid wird durch schnelles Atmen noch abgegeben. Bei <b>Typ 2</b> (Ventilationsstörung, Pumpversagen) ist zusätzlich das Kohlendioxid erhöht, weil zu wenig Luft bewegt wird. Das ist der gefährlichere Zustand: Der Patient erschöpft sich, wird schläfrig und das Blut wird sauer (Einzelheiten → Thema Blutgasanalyse und Lungenfunktion).</p>
-<p class="kt"><b>Merke:</b> Nur Sauerstoff niedrig = Lunge krank; Kohlendioxid zusätzlich hoch = Atempumpe versagt, an Beatmung denken.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Wie entsteht das Gefühl Luftnot?</b> Das Atemzentrum im Hirnstamm vergleicht ständig, wie viel Luft gebraucht wird und wie viel ankommt. Es bekommt Meldungen von drei Seiten: <b>1.</b> Chemorezeptoren melden viel Kohlendioxid, viel Säure oder wenig Sauerstoff. <b>2.</b> Muskeln und Brustwand melden hohe Atemarbeit. <b>3.</b> Sensoren in der Lunge melden Wasser, Entzündung oder Dehnung. Passt der Aufwand nicht zum Ergebnis, entsteht Atemnot. Angst verstärkt sie, und Atemnot macht Angst: ein Teufelskreis, den ruhiges Auftreten durchbricht.</p>
-<p class="kt"><b>Merke:</b> Atemnot = Missverhältnis zwischen Atembedarf und dem, was die Atmung leistet; Angst verstärkt sie.</p>
-<p><b>Fünf Mechanismen, die Sie erklären können müssen:</b></p>
-<table><tr><th>Krankheit</th><th>Was im Körper passiert</th><th>Daraus folgt der Befund</th></tr>
-<tr><td>Lungenödem</td><td>linkes Herz schwach oder Druck zu hoch → Stau in den Lungenvenen → Wasser in den Bläschen</td><td>feuchte Rasselgeräusche, schlechter im Liegen</td></tr>
-<tr><td>Lungenembolie</td><td>Gerinnsel verstopft Lungenarterie → belüftete Bläschen ohne Blut, rechtes Herz überlastet</td><td>Luftnot bei <b>freier</b> Lunge, schneller Puls</td></tr>
-<tr><td>Asthma, COPD</td><td>Bronchien eng → Luft kommt vor allem schlecht heraus</td><td>Giemen, lange Ausatmung, Überblähung</td></tr>
-<tr><td>Pneumothorax</td><td>Luft im Pleuraspalt → Unterdruck weg → Lunge fällt zusammen</td><td>Atemgeräusch einseitig leise, Klopfschall hypersonor</td></tr>
-<tr><td>Azidose</td><td>Körper atmet Säure als Kohlendioxid ab</td><td>tiefe, regelmäßige Atmung bei freier Lunge und guter Sättigung</td></tr></table>
-<p><b>Warum schlechter im Liegen (Orthopnoe)?</b> Im Liegen fließt Blut aus den Beinen zurück zum Herzen. Ein schwaches linkes Herz kann die Mehrmenge nicht weiterpumpen, sie staut sich in die Lunge. Im Sitzen sinkt der Rückfluss, deshalb schlafen die Patienten mit mehreren Kissen.</p>
-<p class="kt"><b>Merke:</b> Luftnot im Liegen, die im Sitzen besser wird, spricht für Stau aus dem linken Herzen.</p>` },
-    { h: '4. Klinik', html: `<p><b>Wie schwer ist die Atemnot?</b> Das sehen Sie von der Tür aus, bevor Sie ein Gerät anschließen: Kann der Patient einen ganzen Satz sprechen? Sitzt er aufrecht und stützt die Arme ab? Ziehen sich die Räume zwischen den Rippen ein? Ist er blau, grau oder schweißig?</p>
-<table><tr><th>Warnzeichen</th><th>Warum gefährlich</th></tr>
-<tr><td>spricht nur einzelne Wörter</td><td>Luft reicht nicht mehr für einen Satz</td></tr>
-<tr><td>Atemfrequenz über 25–30/min oder unter 10/min</td><td>hohe Atemarbeit bzw. drohender Atemstillstand</td></tr>
-<tr><td>Stille Lunge (kaum Atemgeräusch)</td><td>es strömt fast keine Luft mehr – schlimmer als lautes Giemen</td></tr>
-<tr><td>Schläfrigkeit, Verwirrtheit</td><td>Kohlendioxid steigt oder Sauerstoffmangel im Gehirn</td></tr>
-<tr><td>paradoxe Atmung (Bauch zieht sich beim Einatmen ein)</td><td>Zwerchfell ist erschöpft oder gelähmt</td></tr>
+<tr><td>Akut</td><td>Minuten bis Tage</td><td>Lungenödem, Lungenembolie, Pneumothorax, Asthmaanfall, Pneumonie, Infarkt, Anaphylaxie</td></tr>
+<tr><td>Chronisch</td><td>Meist über 4 Wochen</td><td>Herzinsuffizienz, COPD, Asthma, Lungenfibrose, Anämie</td></tr>
+<tr><td>Akut auf chronisch</td><td>Plötzlich schlechter</td><td>COPD-Exazerbation, dekompensierte Herzinsuffizienz oder neue zweite Ursache</td></tr></table>
+<p class="kt"><b>Merke:</b> Akute Dyspnoe ist ein Notfall, bis das Gegenteil feststeht.</p>` },
+    { h: '2. Grundlagen', html: `<p>Sauerstoff braucht vier Stationen. Gehen Sie sie der Reihe nach durch, dann vergessen Sie keine Ursache.</p>
+<table><tr><th>Station</th><th>Störung</th></tr>
+<tr><td>1. Atemwege und Atempumpe</td><td>Fremdkörper, Asthma, COPD, Muskelschwäche, Pneumothorax</td></tr>
+<tr><td>2. Lungenbläschen</td><td>Pneumonie, Lungenödem, Lungenfibrose</td></tr>
+<tr><td>3. Kreislauf</td><td>Lungenembolie, Herzinsuffizienz, Tamponade</td></tr>
+<tr><td>4. Blut und Gewebe</td><td>Anämie, Kohlenmonoxid, Azidose, Sepsis</td></tr></table>
+<p><b>Zwei Formen des Lungenversagens</b> in der Blutgasanalyse (BGA):</p>
+<ul><li><b>Typ 1:</b> Nur der Sauerstoff ist niedrig. Kohlendioxid wird durch schnelles Atmen noch abgegeben.</li>
+<li><b>Typ 2:</b> Zusätzlich ist Kohlendioxid hoch, weil zu wenig Luft bewegt wird. Gefährlicher: Der Patient erschöpft und wird schläfrig.</li></ul>
+<p class="kt"><b>Merke:</b> Nur Sauerstoff niedrig = Lunge krank. Kohlendioxid zusätzlich hoch = Atempumpe versagt, an Beatmung denken.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Das Atemzentrum vergleicht Bedarf und Leistung. Passt der Aufwand nicht zum Ergebnis, entsteht Atemnot. Angst verstärkt sie, darum hilft ruhiges Auftreten.</p>
+<table><tr><th>Krankheit</th><th>Was passiert</th><th>Befund</th></tr>
+<tr><td>Lungenödem</td><td>Linkes Herz staut Blut zurück, Wasser in den Bläschen</td><td>Feuchtes Rasseln, schlechter im Liegen</td></tr>
+<tr><td>Lungenembolie</td><td>Gerinnsel verstopft Lungenarterie, rechtes Herz überlastet</td><td>Luftnot bei <b>freier</b> Lunge, schneller Puls</td></tr>
+<tr><td>Asthma, COPD</td><td>Enge Bronchien, Luft kommt schlecht heraus</td><td>Giemen, lange Ausatmung</td></tr>
+<tr><td>Pneumothorax</td><td>Luft im Pleuraspalt, Lunge fällt zusammen</td><td>Einseitig leise, hypersonor</td></tr>
+<tr><td>Azidose</td><td>Körper atmet Säure als Kohlendioxid ab</td><td>Tiefe Atmung, freie Lunge, gute Sättigung</td></tr></table>
+<p><b>Orthopnoe:</b> Im Liegen fließt mehr Blut aus den Beinen zum Herzen. Ein schwaches linkes Herz schafft das nicht, das Blut staut sich in die Lunge.</p>
+<p class="kt"><b>Merke:</b> Luftnot im Liegen, die im Sitzen besser wird, spricht für das linke Herz.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Warnzeichen</th><th>Warum gefährlich?</th></tr>
+<tr><td>Spricht nur einzelne Wörter</td><td>Luft reicht nicht für einen Satz</td></tr>
+<tr><td>Atemfrequenz über 25–30/min oder unter 10/min</td><td>Hohe Atemarbeit oder drohender Atemstillstand</td></tr>
+<tr><td>Stille Lunge</td><td>Fast keine Luft strömt, schlimmer als lautes Giemen</td></tr>
+<tr><td>Schläfrig, verwirrt</td><td>Kohlendioxid steigt oder Sauerstoff fehlt</td></tr>
+<tr><td>Paradoxe Atmung (Bauch zieht sich beim Einatmen ein)</td><td>Zwerchfell erschöpft oder gelähmt</td></tr>
 <tr><td>Zyanose, Blutdruck unter 90 mmHg systolisch</td><td>Sauerstoffmangel, Schock</td></tr></table>
-<p class="kt"><b>Merke:</b> Einzelne Wörter, stille Lunge, Schläfrigkeit oder niedriger Blutdruck = sofort Hilfe holen.</p>
-<p><b>Chronische Luftnot</b> misst man an der Belastung. Bei Herzkranken nimmt man die NYHA-Klassen I–IV, bei Lungenkranken die mMRC-Skala:</p>
-<table><tr><th>mMRC</th><th>Atemnot …</th></tr>
-<tr><td>0</td><td>nur bei starker Anstrengung</td></tr>
-<tr><td>1</td><td>bei schnellem Gehen oder leichtem Anstieg</td></tr>
-<tr><td>2</td><td>geht in der Ebene langsamer als Gleichaltrige oder muss Pausen machen</td></tr>
-<tr><td>3</td><td>muss nach etwa 100 Metern stehen bleiben</td></tr>
-<tr><td>4</td><td>beim An- und Ausziehen, verlässt das Haus nicht</td></tr></table>
-<p class="kt"><b>Merke:</b> NYHA für das Herz, mMRC für die Lunge; immer in Alltagsbeispielen dokumentieren („ein Stockwerk mit Pause“).</p>` },
-    { h: '5. Anamnese', html: `<p>Bei schwerer Luftnot stellen Sie zuerst kurze Ja/Nein-Fragen und behandeln gleichzeitig. Die ausführliche Anamnese folgt, wenn der Patient wieder sprechen kann. Fragen Sie Angehörige und den Rettungsdienst. Die wichtigste Frage ist die nach dem <b>Beginn</b>.</p>
+<p><b>Chronische Luftnot</b> misst man an der Belastung: beim Herzen mit NYHA I–IV, bei der Lunge mit mMRC.</p>
+<table><tr><th>mMRC</th><th>Atemnot</th></tr>
+<tr><td>0</td><td>Nur bei starker Anstrengung</td></tr>
+<tr><td>1</td><td>Bei schnellem Gehen oder leichtem Anstieg</td></tr>
+<tr><td>2</td><td>In der Ebene langsamer als Gleichaltrige oder Pausen</td></tr>
+<tr><td>3</td><td>Stopp nach etwa 100 Metern</td></tr>
+<tr><td>4</td><td>Beim Anziehen, verlässt das Haus nicht</td></tr></table>
+<p class="kt"><b>Merke:</b> Einzelne Wörter, stille Lunge, Schläfrigkeit oder niedriger Blutdruck: sofort Hilfe holen.</p>` },
+    { h: '5. Anamnese', html: `<p>Bei schwerer Luftnot kurze Ja-Nein-Fragen stellen und gleichzeitig behandeln. Auch Angehörige und Rettungsdienst fragen.</p>
 <table><tr><th>Beginn</th><th>Denken Sie an</th></tr>
 <tr><td>Sekunden bis Minuten</td><td>Lungenembolie, Pneumothorax, Fremdkörper, Anaphylaxie, Rhythmusstörung, Infarkt</td></tr>
 <tr><td>Stunden</td><td>Lungenödem, Asthmaanfall, Azidose</td></tr>
-<tr><td>Tage</td><td>Pneumonie, COPD-Exazerbation, Pleuraerguss, dekompensierte Herzinsuffizienz</td></tr>
-<tr><td>Wochen bis Monate</td><td>Herzinsuffizienz, COPD, Lungenfibrose, Tumor, Anämie</td></tr></table>
-<p class="kt"><b>Merke:</b> Schlagartiger Beginn = Verschluss oder Riss (Embolie, Pneumothorax, Fremdkörper), bis er ausgeschlossen ist.</p>
-<table><tr><th>Thema</th><th>Wörtliche Frage</th><th>Bedeutung der Antwort</th></tr>
-<tr><td>Beginn</td><td>„Seit wann bekommen Sie schlecht Luft? Kam es plötzlich oder langsam? Was haben Sie gerade gemacht?“</td><td>siehe Tabelle oben; beim Essen → Fremdkörper</td></tr>
-<tr><td>Belastung</td><td>„Wie viele Stockwerke schaffen Sie ohne Pause? Und vor einem halben Jahr?“</td><td>Schweregrad und Verlauf</td></tr>
-<tr><td>Lage</td><td>„Mit wie vielen Kissen schlafen Sie? Wachen Sie nachts auf und müssen sich aufsetzen?“</td><td>Orthopnoe, nächtliche Atemnot → Herz; Husten gegen Morgen → Asthma</td></tr>
-<tr><td>Schmerz</td><td>„Tut etwas in der Brust weh? Beim Einatmen stärker? Oder drückt es und strahlt aus?“</td><td>atemabhängig → Embolie, Pleura, Pneumothorax; Druck → Koronarsyndrom</td></tr>
-<tr><td>Husten</td><td>„Husten Sie? Kommt etwas heraus – welche Farbe? Blut?“</td><td>eitrig → Pneumonie; rosa-schaumig → Lungenödem; Blut → Embolie, Tumor</td></tr>
-<tr><td>Fieber</td><td>„Hatten Sie Fieber oder Schüttelfrost?“</td><td>Pneumonie, Sepsis</td></tr>
-<tr><td>Thrombose</td><td>„Ist ein Bein dicker oder schmerzhaft? Operation, Gips, lange Reise, Pille, Krebs, frühere Thrombose?“</td><td>Lungenembolie</td></tr>
-<tr><td>Allergie</td><td>„Haben Sie etwas Neues gegessen oder eingenommen? Ein Insektenstich? Juckt es, schwillt etwas an?“</td><td>Anaphylaxie, Angioödem</td></tr>
-<tr><td>Vorgeschichte</td><td>„Haben Sie eine Herz- oder Lungenkrankheit? Rauchen Sie – wie viel, seit wann? Womit arbeiten Sie?“</td><td>COPD, Herzinsuffizienz, Asbestose</td></tr>
-<tr><td>Medikamente</td><td>„Welche Tabletten nehmen Sie? Haben Sie welche weggelassen? Seit wann den Blutdrucksenker?“</td><td>Diuretikum vergessen; ACE-Hemmer → Angioödem; Betablocker → Asthma; Ticagrelor macht selbst Luftnot</td></tr></table>
-<p class="kt"><b>Merke:</b> Beginn, Belastung, Lage, Schmerz, Husten, Fieber, Beine, Allergie, Vorerkrankung, Medikamente – in dieser Reihenfolge fragen.</p>
-<p><b>Patientensprache:</b> Sagen Sie „Luftnot“ statt „Dyspnoe“ und „Blutgerinnsel in der Lunge“ statt „Lungenembolie“. Beruhigen Sie: „Ich bleibe bei Ihnen. Sie bekommen jetzt Sauerstoff, und wir finden die Ursache.“</p>
-<p class="kt"><b>Merke:</b> Ruhig sprechen und beim Patienten bleiben ist Teil der Behandlung, weil Angst die Luftnot verstärkt.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Schritt 1 – ABCDE in den ersten zwei Minuten.</b> Das Schema behandelt zuerst, was am schnellsten tötet. Finden Sie ein Problem, wird es sofort behandelt, erst dann geht es weiter.</p>
-<table><tr><th>Buchstabe</th><th>Was Sie prüfen</th><th>Was Sie tun</th></tr>
-<tr><td>A – Atemweg</td><td>Spricht der Patient? Stridor? Zunge geschwollen? Fremdkörper?</td><td>Atemweg freimachen, Anästhesie rufen</td></tr>
-<tr><td>B – Atmung</td><td>Atemfrequenz <b>selbst zählen</b>, SpO₂, beide Seiten abhören und beklopfen</td><td>aufsetzen, Sauerstoff nach Ziel, Spannungspneumothorax entlasten</td></tr>
-<tr><td>C – Kreislauf</td><td>Puls, Blutdruck, Halsvenen, Haut, Rekapillarisierungszeit</td><td>Zugang, Monitor, EKG</td></tr>
-<tr><td>D – Bewusstsein</td><td>wach? verwirrt? Blutzucker</td><td>bei Schläfrigkeit: Blutgasanalyse sofort</td></tr>
+<tr><td>Tage</td><td>Pneumonie, COPD-Exazerbation, Pleuraerguss</td></tr>
+<tr><td>Wochen bis Monate</td><td>Herzinsuffizienz, COPD, Fibrose, Tumor, Anämie</td></tr></table>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann bekommen Sie schlecht Luft? Plötzlich oder langsam?“</td><td>Siehe oben; beim Essen: Fremdkörper</td></tr>
+<tr><td>„Wie viele Stockwerke schaffen Sie? Und vor einem halben Jahr?“</td><td>Schweregrad, Verlauf</td></tr>
+<tr><td>„Mit wie vielen Kissen schlafen Sie? Wachen Sie nachts auf?“</td><td>Herz; Husten gegen Morgen: Asthma</td></tr>
+<tr><td>„Tut die Brust weh? Beim Einatmen stärker? Oder drückt es?“</td><td>Atemabhängig: Embolie, Pneumothorax; Druck: Koronarsyndrom</td></tr>
+<tr><td>„Husten, Auswurf, Blut? Fieber?“</td><td>Eitrig: Pneumonie; rosa-schaumig: Lungenödem; Blut: Embolie, Tumor</td></tr>
+<tr><td>„Ist ein Bein dicker? Operation, Gips, lange Reise, Pille, Krebs, Thrombose?“</td><td>Lungenembolie</td></tr>
+<tr><td>„Etwas Neues gegessen oder eingenommen? Insektenstich? Juckt es?“</td><td>Anaphylaxie</td></tr>
+<tr><td>„Herz- oder Lungenkrankheit? Rauchen Sie? Womit arbeiten Sie?“</td><td>COPD, Herzinsuffizienz, Asbestose</td></tr>
+<tr><td>„Welche Tabletten nehmen Sie? Welche weggelassen?“</td><td>Diuretikum vergessen; ACE-Hemmer: Angioödem; Betablocker: Asthma; Ticagrelor: Luftnot</td></tr></table>
+<p class="kt"><b>Merke:</b> Schlagartiger Beginn heißt Embolie, Pneumothorax oder Fremdkörper, bis sie ausgeschlossen sind.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Schritt 1 – ABCDE:</b> Jedes Problem sofort behandeln, erst dann weitergehen.</p>
+<table><tr><th>Buchstabe</th><th>Prüfen</th><th>Tun</th></tr>
+<tr><td>A – Atemweg</td><td>Spricht er? Stridor? Schwellung? Fremdkörper?</td><td>Freimachen, Anästhesie rufen</td></tr>
+<tr><td>B – Atmung</td><td>Frequenz <b>selbst zählen</b>, SpO₂, abhören, beklopfen</td><td>Aufsetzen, Sauerstoff nach Ziel, Spannungspneumothorax entlasten</td></tr>
+<tr><td>C – Kreislauf</td><td>Puls, Blutdruck, Halsvenen, Rekapillarisierungszeit</td><td>Zugang, Monitor, EKG</td></tr>
+<tr><td>D – Bewusstsein</td><td>Wach? Verwirrt? Blutzucker</td><td>Schläfrig: sofort BGA</td></tr>
 <tr><td>E – Entkleiden</td><td>Beine, Ausschlag, Fieber, Verletzungen</td><td>Wärme erhalten</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst ABCDE und stabilisieren, dann die ausführliche Untersuchung.</p>
-<p><b>Schritt 2 – gezielt untersuchen.</b> Inspektion, Palpation, Perkussion, Auskultation: immer im Seitenvergleich, am sitzenden Patienten, von oben nach unten.</p>
-<table><tr><th>Atemgeräusch</th><th>Klopfschall</th><th>Zusatzbefund</th><th>Spricht für</th></tr>
-<tr><td>beidseits feinblasig-feuchtes Rasseln unten</td><td>normal oder unten gedämpft</td><td>gestaute Halsvenen, Ödeme, 3. Herzton</td><td>Lungenödem, Herzinsuffizienz</td></tr>
-<tr><td>Giemen, lange Ausatmung</td><td>hypersonor</td><td>Fassthorax, Lippenbremse</td><td>Asthma, COPD</td></tr>
-<tr><td>einseitig Rasseln oder Bronchialatmen</td><td>gedämpft</td><td>Fieber, Stimmfremitus verstärkt</td><td>Pneumonie</td></tr>
-<tr><td>einseitig leise oder fehlend</td><td>hypersonor</td><td>plötzlicher Schmerz</td><td>Pneumothorax</td></tr>
-<tr><td>einseitig leise unten</td><td>gedämpft</td><td>Stimmfremitus abgeschwächt</td><td>Pleuraerguss</td></tr>
-<tr><td>Knistern am Ende der Einatmung</td><td>normal</td><td>Trommelschlägelfinger</td><td>Lungenfibrose</td></tr>
-<tr><td>völlig frei</td><td>normal</td><td>schneller Puls, dickes Bein</td><td>Lungenembolie; auch Anämie, Azidose</td></tr></table>
-<p class="kt"><b>Merke:</b> Einseitig leise: hypersonor = Luft, gedämpft = Flüssigkeit. Luftnot bei freier Lunge = an Embolie denken.</p>
-<p><b>Stridor oder Giemen?</b> Ein <b>inspiratorischer Stridor</b> ist ein ziehendes Geräusch beim Einatmen, oft ohne Stethoskop hörbar. Die Enge liegt über dem Brustkorb (Kehlkopf, obere Luftröhre), denn dort zieht der Sog beim Einatmen die Wände zusammen. <b>Giemen</b> entsteht beim Ausatmen in engen Bronchien. <b>Nie</b> mit dem Spatel in den Rachen gehen, wenn eine Epiglottitis möglich ist (hohes Fieber, Speichelfluss, kloßige Sprache): Der Reiz kann den Atemweg ganz verschließen.</p>
-<p><b>Schritt 3 – Beine und Hals:</b> Beide Unterschenkel messen (Umfangsdifferenz über 3 cm spricht für Thrombose), Ödeme eindrücken, Halsvenen bei 45 Grad Oberkörperhochlage ansehen. Ein <b>Pulsus paradoxus</b> (systolischer Druck fällt beim Einatmen um mehr als 10 mmHg) kommt bei Tamponade und schwerem Asthma vor.</p>
-<p class="kt"><b>Merke:</b> Stridor beim Einatmen = obere Atemwege; Giemen beim Ausatmen = Bronchien.</p>` },
-    { h: '7. Diagnostik', html: `<p>In der Notaufnahme laufen Untersuchung, Behandlung und Diagnostik gleichzeitig. Die Reihenfolge richtet sich danach, was am Bett sofort möglich ist.</p>
-<table><tr><th>Untersuchung</th><th>Wann und wer</th><th>Was Sie erwarten und was daraus folgt</th></tr>
-<tr><td>Pulsoxymetrie</td><td>sofort, Pflege</td><td>unter 92 % → Sauerstoff; falsch hoch bei Kohlenmonoxid, unzuverlässig bei kalten Fingern und Nagellack</td></tr>
-<tr><td>12-Kanal-EKG</td><td>in 10 Minuten</td><td>ST-Hebung → Herzkatheter; Vorhofflimmern; Rechtsherzbelastung → Embolie</td></tr>
-<tr><td>Blutgasanalyse (BGA)</td><td>bei schwerer Luftnot, SpO₂ unter 92 %, Schläfrigkeit, COPD</td><td>Sauerstoff, Kohlendioxid, pH, Laktat, oft auch Hämoglobin in 2 Minuten; Sauerstoffmenge dazuschreiben</td></tr>
-<tr><td>Labor</td><td>mit dem Zugang</td><td>Blutbild, CRP, Elektrolyte, Kreatinin, Glukose, Troponin, NT-proBNP; D-Dimer nur gezielt</td></tr>
-<tr><td>Notfallsonographie</td><td>am Bett, erfahrener Arzt</td><td>B-Linien, Erguss, fehlendes Lungengleiten, Perikarderguss, großes rechtes Herz, Beinvenen</td></tr>
-<tr><td>Röntgen-Thorax</td><td>wenn stabil; instabil im Bett</td><td>Stauung, Infiltrat, Erguss, Pneumothorax; bei Embolie oft normal</td></tr>
-<tr><td>CT-Angiographie</td><td>bei Verdacht auf Embolie</td><td>vorher: Kontrastmittelallergie, Kreatinin, Schilddrüse, Schwangerschaft klären – beim Instabilen nicht deshalb verzögern</td></tr></table>
-<p class="kt"><b>Merke:</b> Sättigung, EKG, Blutgas, Labor, Sonographie, Röntgen; ein Spannungspneumothorax wird klinisch erkannt und nicht erst geröntgt.</p>
-<p><b>Drei Laborwerte richtig benutzen:</b> <b>NT-proBNP</b> steigt, wenn das Herz gedehnt wird. Unter 300 pg/ml ist eine akute Herzinsuffizienz unwahrscheinlich; erhöht ist es auch im Alter, bei Nierenschwäche, Vorhofflimmern und Embolie, also beweist ein hoher Wert nichts allein. <b>D-Dimer</b> ist nur sinnvoll, wenn die Embolie nach dem Wells-Score <b>nicht</b> wahrscheinlich ist: Ein negativer Wert schließt sie dann aus. Über 50 Jahren gilt als Grenze Alter × 10 µg/l. Bei hoher Wahrscheinlichkeit geht es direkt ins CT. <b>Troponin</b> zeigt Schaden am Herzmuskel, auch bei Embolie, und wird nach der Zeitvorgabe des Labors wiederholt.</p>
-<p class="kt"><b>Merke:</b> NT-proBNP und D-Dimer sind Ausschlusstests: niedrig hilft, hoch beweist nichts.</p>
-<p><b>Blutgas in drei Fragen lesen:</b> 1. Ist der Sauerstoff niedrig (pO₂ unter 60 mmHg)? 2. Ist das Kohlendioxid hoch (pCO₂ über 45 mmHg)? 3. Ist das Blut sauer (pH unter 7,35)? Vorsicht bei Asthma: Der Patient atmet schnell, das pCO₂ müsste niedrig sein. Ein <b>normales</b> pCO₂ im schweren Anfall bedeutet, dass er erschöpft.</p>
-<p class="kt"><b>Merke:</b> Normales Kohlendioxid beim schweren Asthmaanfall ist ein Alarmzeichen, keine Entwarnung.</p>
-<p><b>Chronische Dyspnoe abklären:</b> Meist reicht am Anfang ein kleines Paket: Blutbild (Anämie), TSH, NT-proBNP, EKG, Röntgen-Thorax, Spirometrie und Echokardiographie. Unklare Fälle: Bodyplethysmographie mit Diffusionskapazität, hochauflösendes CT (Lungenfibrose), Ventilations-Perfusions-Szintigraphie (alte Embolien), Spiroergometrie (zeigt, ob Herz, Lunge oder Trainingsmangel begrenzt). NT-proBNP unter 125 pg/ml macht eine chronische Herzinsuffizienz unwahrscheinlich.</p>
-<p class="kt"><b>Merke:</b> Chronisch: Blutbild, NT-proBNP, EKG, Röntgen, Spirometrie, Echo klären die meisten Fälle.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Ordnen Sie Ihre Antwort nach Gruppen. So zeigen Sie Struktur und vergessen nichts: <b>Herz, Lunge, obere Atemwege, Stoffwechsel und Blut, Nerven und Muskeln, Psyche, Sonstige</b> (Sepsis, Vergiftung, Anaphylaxie).</p>
-<table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th><th>Test, der entscheidet</th></tr>
-<tr><td><b>Lungenödem</b></td><td>schlechter im Liegen, feuchtes Rasseln beidseits, Ödeme</td><td>B-Linien, Röntgen, NT-proBNP, Echo</td></tr>
-<tr><td><b>Akutes Koronarsyndrom</b></td><td>Druck in der Brust, Schweiß, Übelkeit; bei Älteren und Diabetikern oft nur Luftnot</td><td>EKG, Troponin im Verlauf</td></tr>
-<tr><td><b>Perikardtamponade</b></td><td>niedriger Blutdruck, gestaute Halsvenen, leise Herztöne, Lunge frei</td><td>Echo</td></tr>
-<tr><td><b>Lungenembolie</b></td><td>plötzlich, Lunge frei, Puls schnell, Thromboserisiko</td><td>Wells-Score, D-Dimer, CT-Angiographie</td></tr>
-<tr><td><b>Pneumothorax</b></td><td>plötzlich, einseitig leise und hypersonor</td><td>Sonographie, Röntgen; bei Spannung klinisch</td></tr>
-<tr><td><b>Asthmaanfall</b></td><td>jung, anfallsartig, Allergie, Giemen, zwischen den Anfällen frei</td><td>Peak-Flow, Besserung auf Salbutamol</td></tr>
-<tr><td><b>COPD-Exazerbation</b></td><td>Raucher, dauernde Beschwerden, mehr und eitriger Auswurf</td><td>Blutgasanalyse; Spirometrie später</td></tr>
-<tr><td><b>Pneumonie</b></td><td>Fieber, einseitiges Rasseln, Tage</td><td>CRP, Röntgen</td></tr>
-<tr><td><b>Anaphylaxie</b></td><td>Minuten nach Auslöser, Quaddeln, niedriger Blutdruck, Giemen oder Stridor</td><td>klinische Diagnose, sofort behandeln</td></tr>
-<tr><td><b>Azidose (Kussmaul-Atmung)</b></td><td>tief und regelmäßig, Lunge frei, Sättigung gut, Acetongeruch</td><td>Blutgas, Glukose, Ketone, Laktat</td></tr>
-<tr><td><b>Anämie</b></td><td>blass, müde, nur bei Belastung, Sättigung normal</td><td>Hämoglobin</td></tr>
-<tr><td><b>Psychogene Hyperventilation</b></td><td>Kribbeln um den Mund und in den Händen, Angst, Sättigung 98–100 %</td><td>Blutgas: pCO₂ niedrig; Ausschlussdiagnose</td></tr></table>
-<p class="kt"><b>Merke:</b> Psychogen ist immer die letzte Diagnose – vorher Embolie, Herz, Asthma und Azidose ausschließen.</p>
-<p><b>Herz oder Lunge?</b> Ältere Patienten haben oft beides. Auch ein gestautes Herz kann Giemen machen, weil die Bronchialschleimhaut anschwillt (früher „Asthma cardiale“). Neu aufgetretenes „Asthma“ mit 75 Jahren ist deshalb eher eine Herzinsuffizienz. Entscheidend sind Lage, Halsvenen, Ödeme, NT-proBNP und die Sonographie der Lunge.</p>
-<p class="kt"><b>Merke:</b> Erstes Giemen im hohen Alter: zuerst an das Herz denken.</p>
-<p><b>Seltenere Ursachen, die Prüfer gern hören:</b> pulmonale Hypertonie (Luftnot ohne erklärenden Lungenbefund, Echo), Mukoviszidose (junge Patienten mit zähem Auswurf, Schweißtest), Myasthenia gravis und Guillain-Barré-Syndrom (Muskelschwäche; Vitalkapazität messen, denn die Sättigung fällt erst spät), beidseitige Zwerchfellparese (Luftnot sofort beim Hinlegen), Hämatothorax nach Unfall, Kohlenmonoxidvergiftung (mehrere Personen im Haus mit Kopfschmerz). Der früher übliche Edrophonium-Test („Tensilon-Test“, in 444 genannt) bei Myasthenie wird kaum noch gemacht; man bestimmt Antikörper gegen Acetylcholinrezeptoren und misst elektrophysiologisch.</p>
-<p class="kt"><b>Merke:</b> Bei Muskelschwäche die Vitalkapazität messen – eine gute Sättigung täuscht.</p>` },
-    { h: '9. Therapie', html: `<p><b>Sofortmaßnahmen für alle:</b> 1. Oberkörper hoch, Beine tief (bei Schock flach). 2. Sauerstoff, wenn die Sättigung zu niedrig ist. 3. Monitor (EKG, Blutdruck, SpO₂). 4. Venöser Zugang mit Blutentnahme. 5. Beruhigen. 6. Früh Hilfe holen.</p>
-<p><b>Sauerstoff ist ein Medikament</b> mit Zielbereich und Nebenwirkung:</p>
-<table><tr><th>Patient</th><th>Beginnen, wenn</th><th>Ziel-SpO₂</th></tr>
-<tr><td>ohne Risiko für hohes Kohlendioxid</td><td>SpO₂ unter 92 %</td><td>92–96 %</td></tr>
-<tr><td>mit Risiko (COPD, starkes Übergewicht mit Hypoventilation, Muskelkrankheit)</td><td>SpO₂ unter 88 %</td><td>88–92 %</td></tr>
-<tr><td>Kohlenmonoxidvergiftung</td><td>immer, auch bei „100 %“</td><td>100 % Sauerstoff über dichte Maske, Zielsättigung gilt nicht</td></tr></table>
-<p>Geräte: Nasenbrille 1–6 l/min, einfache Maske 5–10 l/min, Maske mit Reservoir 10–15 l/min. Bei COPD beginnt man mit 1–2 l/min über die Nasenbrille oder mit einer Venturi-Maske und kontrolliert die Blutgase nach 30–60 Minuten.</p>
-<p><b>Warum schadet zu viel Sauerstoff bei COPD?</b> Er öffnet Gefäße in schlecht belüfteten Lungenteilen, das Blut fließt dorthin und gibt Kohlendioxid schlechter ab; zusätzlich sinkt der Atemantrieb. Das Kohlendioxid steigt, der Patient wird schläfrig (CO₂-Narkose). <b>Aber:</b> Sauerstoffmangel tötet schneller. Bei lebensbedrohlicher Hypoxämie wird Sauerstoff nie verweigert, sondern gegeben und eng kontrolliert.</p>
-<p class="kt"><b>Merke:</b> Ziel 92–96 %, bei COPD 88–92 %; nie Sauerstoff vorenthalten, sondern steuern und Blutgas kontrollieren.</p>
-<p><b>Dann die Ursache behandeln.</b> Die Tabelle nennt den ersten Schritt; Einzelheiten stehen in den jeweiligen Themen.</p>
-<table><tr><th>Ursache</th><th>Erste Behandlung (Erwachsene)</th><th>Vorsicht, Überwachung</th></tr>
-<tr><td>Lungenödem</td><td>Furosemid 20–40 mg i.v. (bei Dauertherapie mindestens die orale Tagesdosis), Glyceroltrinitrat bei systolisch über 110 mmHg, früh CPAP</td><td>kein Nitrat bei Aortenstenose oder nach Sildenafil; Kalium, Ausscheidung, Blutdruck</td></tr>
-<tr><td>Asthmaanfall</td><td>Salbutamol 2–4 Hübe (je 100 µg) über Spacer alle 10–20 min oder vernebelt, bei schwerem Anfall plus Ipratropium 0,5 mg; Prednisolon 50–100 mg</td><td>keine Beruhigungsmittel; Zittern, Tachykardie, Kalium sinkt</td></tr>
-<tr><td>COPD-Exazerbation</td><td>Salbutamol plus Ipratropium, Prednisolon 40 mg/d für 5 Tage, Antibiotikum bei eitrigem Auswurf</td><td>pH ≤ 7,35 mit hohem pCO₂ → nichtinvasive Beatmung; Blutzucker</td></tr>
-<tr><td>Lungenembolie</td><td>Antikoagulation schon bei hohem Verdacht: stabil z. B. niedermolekulares Heparin oder Apixaban/Rivaroxaban, instabil unfraktioniertes Heparin 80 IE/kg i.v. und Lyse</td><td>Blutungsrisiko, Nierenfunktion; Lyse nur mit Oberarzt</td></tr>
-<tr><td>Spannungspneumothorax</td><td>sofort entlasten: 2. ICR medioklavikular oder 4.–5. ICR vordere Axillarlinie, danach Thoraxdrainage</td><td>nicht auf Röntgen warten</td></tr>
-<tr><td>Anaphylaxie</td><td>Adrenalin 0,5 mg i.m. in den Oberschenkel außen, nach 5–10 min wiederholbar; Volumen, Sauerstoff</td><td>Antihistaminikum und Kortison erst danach</td></tr>
-<tr><td>Pneumonie</td><td>Antibiotikum nach Schweregrad, bei Sepsis innerhalb einer Stunde</td><td>vorher Blutkulturen, Allergie erfragen</td></tr>
-<tr><td>Fremdkörper</td><td>husten lassen; hustet er nicht wirksam: 5 Rückenschläge, dann 5 Oberbauchkompressionen im Wechsel; bewusstlos → Reanimation</td><td>unter 1 Jahr Brustkorb- statt Bauchkompressionen; nach Oberbauchkompression auf innere Verletzungen untersuchen</td></tr></table>
-<p class="kt"><b>Merke:</b> Ödem: Furosemid, Nitrat, CPAP. Bronchien: Salbutamol, Ipratropium, Prednisolon. Anaphylaxie: Adrenalin i.m. Spannung: sofort entlasten.</p>
-<p><b>Nichtinvasive Beatmung (NIV)</b> bedeutet Atemhilfe über eine dicht sitzende Maske, ohne Schlauch in der Luftröhre. <b>CPAP</b> gibt dauernden Druck und hilft beim Lungenödem; <b>NIV mit Druckunterstützung</b> nimmt zusätzlich Atemarbeit ab und hilft bei hohem Kohlendioxid. Nicht geeignet bei Atemstillstand, verlegtem Atemweg, fehlenden Schutzreflexen oder massivem Erbrechen; dann Intubation. Nach 1–2 Stunden muss sich etwas bessern, sonst wird neu entschieden.</p>
-<p class="kt"><b>Merke:</b> CPAP für Sauerstoff und Herz, Druckunterstützung für hohes Kohlendioxid; Erfolg nach 1–2 Stunden prüfen.</p>
-<p><b>Psychogene Hyperventilation:</b> beruhigen, langsam ausatmen lassen („vier Sekunden ein, sechs Sekunden aus“). Rückatmung in eine Tüte empfiehlt man nicht mehr: Liegt doch eine Embolie oder ein Infarkt vor, sinkt der Sauerstoff gefährlich.</p>
-<p><b>Unheilbar Kranke:</b> Bleibt die Luftnot trotz Behandlung der Ursache, lindert niedrig dosiertes Morphin (z. B. 2,5–5 mg oral alle 4 Stunden, bei Nierenschwäche weniger oder Hydromorphon) das Gefühl der Atemnot. Dazu ein Handventilator, frische Luft, Lagerung. Abführmittel mitverordnen, Atmung und Wachheit beobachten.</p>
-<p class="kt"><b>Merke:</b> Morphin lindert Luftnot in der Palliativmedizin; beim Asthmaanfall sind Beruhigungsmittel gefährlich.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Vor der Klinik:</b> Bei akuter Luftnot kommt nach dem Notruf 112 der Rettungswagen, oft mit Notarzt. Die Leitstelle meldet schwere Fälle im Voraus an. Bei der <b>Übergabe</b> hören alle zu: Was ist passiert, welche Werte, welche Medikamente mit Uhrzeit?</p>
-<p><b>Schritt 1 – Triage:</b> Die Pflege schätzt nach dem Manchester-Triage-System oder dem Emergency Severity Index die Dringlichkeit ein. Schwere Luftnot kommt sofort in den Schockraum oder ans Monitorbett.</p>
-<p><b>Schritt 2 – die ersten 10 Minuten (Sie und die Pflege):</b> Klare Ansagen mit Namen und Rückmeldung: „Bitte Oberkörper hoch, Monitor an, zwei Liter Sauerstoff über die Nasenbrille, Ziel 88 bis 92 Prozent. Ich lege den Zugang und nehme Blut ab. Bitte danach EKG.“ Sie zählen die Atemfrequenz, hören ab, entscheiden über Sofortmaßnahmen.</p>
-<p class="kt"><b>Merke:</b> Aufgaben mit Namen verteilen, Sauerstoffziel laut ansagen, Atemfrequenz selbst zählen.</p>
-<p><b>Schritt 3 – Oberarzt oder Intensivteam rufen:</b> sofort bei SpO₂ unter 90 % trotz Sauerstoff, wenn über 6 l/min nicht für den Zielbereich reichen, bei Atemfrequenz über 30/min, Schläfrigkeit, Stridor, Blutdruck unter 90 mmHg, pH unter 7,35, ST-Hebungen oder wenn Sie unsicher sind. Nutzen Sie SBAR (Situation, Vorgeschichte, Einschätzung, Vorschlag): „Herr M., 71 Jahre, schwere Luftnot seit zwei Stunden, SpO₂ 86 Prozent unter zwei Litern. Bekannte COPD und Bluthochdruck. Feuchtes Rasseln beidseits, B-Linien, ich denke an ein Lungenödem. Furosemid ist gegeben, ich möchte CPAP beginnen. Können Sie kommen?“</p>
-<p class="kt"><b>Merke:</b> Früh rufen ist professionell; Situation, Vorgeschichte, Einschätzung, Vorschlag in vier Sätzen.</p>
-<p><b>Schritt 4 – wohin?</b> Intensivstation: Beatmung, Schock, steigendes Kohlendioxid. Überwachungsstation (Intermediate Care): NIV, hoher Sauerstoffbedarf. Normalstation: stabil unter wenig Sauerstoff. Ambulant: Ursache klar, SpO₂ in Ruhe <b>und</b> beim Gehen gut, Weiterbehandlung gesichert.</p>
-<p><b>Schritt 5 – Dokumentation:</b> Uhrzeit, Atemfrequenz, SpO₂ <b>mit Sauerstoffmenge</b>, Auskultation, EKG-Befund, Verdachtsdiagnose, ausgeschlossene Notfälle, jede Gabe mit Dosis, wer informiert wurde. Sauerstoff wird wie ein Medikament mit Zielbereich verordnet. Klären Sie früh, ob eine Patientenverfügung vorliegt und ob der Patient eine Intubation möchte.</p>
-<p><b>Schritt 6 – Verlauf und Entlassung:</b> Nach jeder Maßnahme neu beurteilen (Atemfrequenz, SpO₂, Sprechen). Auf Visite: Sauerstoffbedarf, Gewicht, Mobilisation. Konsile je nach Ursache: Kardiologie, Pneumologie, HNO. Der Arztbrief nennt Ursache, Auslöser, Sättigung ohne Sauerstoff, Medikamentenplan, Kontrollen und Warnzeichen, bei denen der Patient wiederkommen soll.</p>
-<p class="kt"><b>Merke:</b> Eine Sättigung ohne Angabe der Sauerstoffmenge ist wertlos; nach jeder Maßnahme neu beurteilen.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p>Vier Ursachen töten in Minuten und werden <b>klinisch</b> erkannt und behandelt, bevor Bilder da sind:</p>
+<p><b>Schritt 2 – gezielt</b>, immer im Seitenvergleich:</p>
+<table><tr><th>Atemgeräusch</th><th>Klopfschall und Zusatz</th><th>Spricht für</th></tr>
+<tr><td>Beidseits feuchtes Rasseln unten</td><td>Gestaute Halsvenen, Ödeme</td><td>Lungenödem</td></tr>
+<tr><td>Giemen, lange Ausatmung</td><td>Hypersonor</td><td>Asthma, COPD</td></tr>
+<tr><td>Einseitig Rasseln</td><td>Gedämpft, Fieber, Stimmfremitus verstärkt</td><td>Pneumonie</td></tr>
+<tr><td>Einseitig leise</td><td>Hypersonor, plötzlicher Schmerz</td><td>Pneumothorax</td></tr>
+<tr><td>Einseitig leise unten</td><td>Gedämpft, Stimmfremitus schwach</td><td>Pleuraerguss</td></tr>
+<tr><td>Knistern am Ende der Einatmung</td><td>Trommelschlägelfinger</td><td>Lungenfibrose</td></tr>
+<tr><td>Frei</td><td>Schneller Puls, dickes Bein (über 3 cm Differenz)</td><td>Lungenembolie; auch Anämie, Azidose</td></tr></table>
+<ul><li><b>Stridor</b> beim Einatmen: Enge in den oberen Atemwegen. <b>Giemen</b> beim Ausatmen: enge Bronchien.</li>
+<li><b>Epiglottitis möglich</b> (hohes Fieber, Speichelfluss, kloßige Sprache): <b>nie</b> mit dem Spatel in den Rachen, der Atemweg kann sich verschließen.</li></ul>
+<p class="kt"><b>Merke:</b> Einseitig leise: hypersonor = Luft, gedämpft = Flüssigkeit.</p>` },
+    { h: '7. Diagnostik', html: `<table><tr><th>Untersuchung</th><th>Wann</th><th>Was Sie suchen</th></tr>
+<tr><td>Pulsoxymetrie</td><td>Sofort</td><td>Falsch hoch bei Kohlenmonoxid, unzuverlässig bei kalten Fingern</td></tr>
+<tr><td>12-Kanal-EKG</td><td>In 10 Minuten</td><td>ST-Hebung: Herzkatheter; Vorhofflimmern; Rechtsherzbelastung</td></tr>
+<tr><td>BGA</td><td>Schwere Luftnot, SpO₂ unter 92 %, Schläfrigkeit, COPD</td><td>pO₂, pCO₂, pH, Laktat; Sauerstoffmenge dazuschreiben</td></tr>
+<tr><td>Labor</td><td>Mit dem Zugang</td><td>Blutbild, CRP, Elektrolyte, Kreatinin, Glukose, Troponin, NT-proBNP</td></tr>
+<tr><td>Sonographie</td><td>Am Bett</td><td>B-Linien, Erguss, fehlendes Lungengleiten, großes rechtes Herz, Beinvenen</td></tr>
+<tr><td>Röntgen-Thorax</td><td>Wenn stabil</td><td>Stauung, Infiltrat, Pneumothorax; bei Embolie oft normal</td></tr>
+<tr><td>CT-Angiographie</td><td>Verdacht auf Embolie</td><td>Vorher Allergie, Kreatinin, Schilddrüse, Schwangerschaft klären; bei Instabilen nicht verzögern</td></tr></table>
+<ul><li><b>NT-proBNP</b> unter 300 pg/ml: akute Herzinsuffizienz unwahrscheinlich. Hohe Werte gibt es auch im Alter und bei Nierenschwäche.</li>
+<li><b>D-Dimer</b> nur, wenn die Embolie nach Wells-Score <b>nicht</b> wahrscheinlich ist. Negativ schließt aus. Grenze über 50 Jahren: Alter × 10 µg/l.</li>
+<li><b>Hohe Wahrscheinlichkeit:</b> direkt ins CT.</li>
+<li><b>Troponin</b> zeigt Herzmuskelschaden, auch bei Embolie. Wiederholen.</li>
+<li><b>BGA lesen:</b> pO₂ unter 60 mmHg? pCO₂ über 45 mmHg? pH unter 7,35?</li>
+<li><b>Chronische Dyspnoe:</b> Blutbild, TSH, NT-proBNP, EKG, Röntgen, Spirometrie, Echo; bei Unklarheit z. B. Spiroergometrie. NT-proBNP unter 125 pg/ml: chronische Herzinsuffizienz unwahrscheinlich.</li></ul>
+<p class="kt"><b>Merke:</b> Ein <b>normales</b> pCO₂ im schweren Asthmaanfall ist ein Alarmzeichen: Der Patient erschöpft.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Ordnen Sie nach Gruppen: Herz, Lunge, obere Atemwege, Stoffwechsel und Blut, Nerven und Muskeln, Psyche, Sonstige.</p>
+<table class="mix"><tr><th>Krankheit</th><th>Merkmal</th><th>Entscheidender Test</th></tr>
+<tr><td><b>Lungenödem</b></td><td>Schlechter im Liegen, Rasseln beidseits</td><td>B-Linien, Röntgen, NT-proBNP, Echo</td></tr>
+<tr><td><b>Akutes Koronarsyndrom</b></td><td>Brustdruck, Schweiß; bei Älteren und Diabetikern oft nur Luftnot</td><td>EKG, Troponin</td></tr>
+<tr><td><b>Perikardtamponade</b></td><td>Blutdruck niedrig, Halsvenen gestaut, leise Herztöne</td><td>Echo</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Plötzlich, Lunge frei, Thromboserisiko</td><td>Wells-Score, D-Dimer, CT-Angiographie</td></tr>
+<tr><td><b>Pneumothorax</b></td><td>Plötzlich, einseitig leise</td><td>Sonographie, Röntgen; Spannung klinisch</td></tr>
+<tr><td><b>Asthmaanfall</b></td><td>Jung, anfallsartig, Giemen</td><td>Peak-Flow, besser auf Salbutamol</td></tr>
+<tr><td><b>COPD-Exazerbation</b></td><td>Raucher, mehr eitriger Auswurf</td><td>BGA</td></tr>
+<tr><td><b>Pneumonie</b></td><td>Fieber, einseitiges Rasseln</td><td>CRP, Röntgen</td></tr>
+<tr><td><b>Anaphylaxie</b></td><td>Minuten nach Auslöser, Quaddeln</td><td>Klinisch, sofort behandeln</td></tr>
+<tr><td><b>Azidose</b> (Kussmaul-Atmung)</td><td>Tief, regelmäßig, Lunge frei</td><td>BGA, Glukose, Ketone</td></tr>
+<tr><td><b>Anämie</b></td><td>Blass, Sättigung normal</td><td>Hämoglobin</td></tr>
+<tr><td><b>Muskelschwäche</b></td><td>Sättigung fällt erst spät</td><td>Vitalkapazität</td></tr>
+<tr><td><b>Hyperventilation</b></td><td>Kribbeln, Angst, Sättigung 98–100 %</td><td>pCO₂ niedrig; Ausschlussdiagnose</td></tr></table>
+<p>Erstes Giemen im hohen Alter: zuerst an das Herz denken, weil auch Stauung die Bronchien eng macht.</p>
+<p class="kt"><b>Merke:</b> „Psychogen“ ist die letzte Diagnose, nach Ausschluss von Embolie, Herz, Asthma und Azidose.</p>` },
+    { h: '9. Therapie', html: `<p><b>Sofort für alle:</b> Oberkörper hoch, Beine tief (bei Schock flach) → Sauerstoff nach Ziel → Monitor → Zugang mit Blutentnahme → beruhigen → früh Hilfe holen.</p>
+<table><tr><th>Patient</th><th>Sauerstoff ab</th><th>Ziel-SpO₂</th></tr>
+<tr><td>Ohne Risiko für hohes Kohlendioxid</td><td>SpO₂ unter 92 %</td><td>92–96 %</td></tr>
+<tr><td>Mit Risiko: COPD, starkes Übergewicht mit Hypoventilation, Muskelkrankheit</td><td>SpO₂ unter 88 %</td><td>88–92 %</td></tr>
+<tr><td>Kohlenmonoxid</td><td>Immer</td><td>100 % Sauerstoff über dichte Maske, kein Zielwert</td></tr></table>
+<ul><li><b>Geräte:</b> Nasenbrille 1–6 l/min, einfache Maske 5–10 l/min, Maske mit Reservoir 10–15 l/min.</li>
+<li><b>COPD:</b> mit 1–2 l/min oder Venturi-Maske beginnen, BGA nach 30–60 Minuten. Zu viel Sauerstoff lässt Kohlendioxid steigen.</li>
+<li><b>Lebensbedrohliche Hypoxämie:</b> Sauerstoff nie verweigern, denn Sauerstoffmangel tötet schneller.</li></ul>
+<table><tr><th>Ursache</th><th>Erste Behandlung (Erwachsene)</th><th>Vorsicht</th></tr>
+<tr><td>Lungenödem</td><td>Furosemid 20–40 mg i.v. (bei Dauertherapie mindestens orale Tagesdosis), Glyceroltrinitrat bei systolisch über 110 mmHg, früh CPAP</td><td>Kein Nitrat bei Aortenstenose oder nach Sildenafil; Kalium</td></tr>
+<tr><td>Asthmaanfall</td><td>Salbutamol 2–4 Hübe (je 100 µg) über Spacer alle 10–20 min, schwer: plus Ipratropium 0,5 mg; Prednisolon 50–100 mg</td><td>Keine Beruhigungsmittel; Kalium sinkt</td></tr>
+<tr><td>COPD-Exazerbation</td><td>Salbutamol + Ipratropium, Prednisolon 40 mg/d für 5 Tage, Antibiotikum bei eitrigem Auswurf</td><td>pH ≤ 7,35 mit hohem pCO₂: NIV</td></tr>
+<tr><td>Lungenembolie</td><td>Antikoagulation schon bei hohem Verdacht. Stabil: niedermolekulares Heparin oder Apixaban/Rivaroxaban. Instabil: unfraktioniertes Heparin 80 IE/kg i.v. und Lyse</td><td>Blutungsrisiko, Niere; Lyse nur mit Oberarzt</td></tr>
+<tr><td>Spannungspneumothorax</td><td>Sofort entlasten: 2. ICR medioklavikular oder 4.–5. ICR vordere Axillarlinie, dann Thoraxdrainage</td><td>Nicht auf Röntgen warten</td></tr>
+<tr><td>Anaphylaxie</td><td>Adrenalin 0,5 mg i.m. Oberschenkel außen, nach 5–10 min wiederholbar; Volumen, Sauerstoff</td><td>Antihistaminikum und Kortison erst danach</td></tr>
+<tr><td>Pneumonie</td><td>Antibiotikum nach Schweregrad, bei Sepsis innerhalb einer Stunde</td><td>Vorher Blutkulturen, Allergie</td></tr>
+<tr><td>Fremdkörper</td><td>Husten lassen. Unwirksam: 5 Rückenschläge, 5 Oberbauchkompressionen im Wechsel. Bewusstlos: Reanimation</td><td>Unter 1 Jahr Brustkorb- statt Bauchkompressionen</td></tr></table>
+<ul><li><b>CPAP</b> gibt dauernden Druck und hilft beim Lungenödem. <b>NIV</b> nimmt zusätzlich Atemarbeit ab und hilft bei hohem Kohlendioxid.</li>
+<li><b>Keine NIV</b> bei Atemstillstand, verlegtem Atemweg, fehlenden Schutzreflexen, massivem Erbrechen: Intubation.</li>
+<li><b>Erfolg der NIV</b> nach 1–2 Stunden prüfen.</li>
+<li><b>Hyperventilation:</b> beruhigen, langsam ausatmen lassen. Keine Rückatmung in die Tüte, weil der Sauerstoff gefährlich sinken kann.</li>
+<li><b>Palliativ:</b> Morphin 2,5–5 mg oral alle 4 Stunden, bei Nierenschwäche weniger. Abführmittel dazu.</li></ul>
+<p class="kt"><b>Merke:</b> Sauerstoffziel 92–96 %, bei COPD 88–92 %. Sauerstoff steuern, nie vorenthalten.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Übergabe und Triage:</b> Schwere Luftnot kommt sofort in den Schockraum oder ans Monitorbett.</li>
+<li><b>Erste 10 Minuten, klare Ansagen:</b> „Oberkörper hoch, Monitor an, zwei Liter Sauerstoff, Ziel 88 bis 92 Prozent. Ich lege den Zugang. Danach EKG.“</li>
+<li><b>Oberarzt rufen</b> bei den Kriterien unten oder wenn Sie unsicher sind.</li>
+<li><b>SBAR:</b> „Herr M., 71 Jahre, schwere Luftnot, SpO₂ 86 Prozent unter zwei Litern. Bekannte COPD. Ich denke an ein Lungenödem und möchte CPAP beginnen. Können Sie kommen?“</li>
+<li><b>Aufklären:</b> „Ich bleibe bei Ihnen. Sie bekommen jetzt Sauerstoff, und wir finden die Ursache.“</li>
+<li><b>Patientenwille:</b> früh nach Patientenverfügung und Intubation fragen.</li>
+<li><b>Wohin?</b> Intensivstation: Beatmung, Schock, steigendes Kohlendioxid. Überwachungsstation: NIV. Ambulant: Ursache klar, SpO₂ in Ruhe <b>und</b> beim Gehen gut.</li>
+<li><b>Dokumentieren:</b> Uhrzeit, Atemfrequenz, SpO₂ <b>mit Sauerstoffmenge</b>, jede Dosis. Nach jeder Maßnahme neu beurteilen.</li>
+<li><b>Arztbrief:</b> Ursache, Sättigung ohne Sauerstoff, Medikamente, Kontrollen, Warnzeichen.</li></ol>
+<p><b>Oberarzt sofort:</b> SpO₂ unter 90 % trotz Sauerstoff, Bedarf über 6 l/min, Atemfrequenz über 30/min, Schläfrigkeit, Stridor, Blutdruck unter 90 mmHg, pH unter 7,35, ST-Hebung.</p>
+<p class="kt"><b>Merke:</b> Früh rufen ist professionell.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p>Diese vier Notfälle erkennt und behandelt man <b>klinisch</b>, bevor Bilder da sind:</p>
 <table><tr><th>Notfall</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td>Spannungspneumothorax</td><td>einseitig kein Atemgeräusch, hypersonor, gestaute Halsvenen, Blutdruck fällt</td><td>Entlastung sofort</td></tr>
-<tr><td>Verlegter Atemweg</td><td>Stridor oder Stille, Griff an den Hals, Schwellung</td><td>Fremdkörpermanöver, Adrenalin bei Anaphylaxie, Anästhesie und HNO</td></tr>
-<tr><td>Lungenembolie mit Schock</td><td>Blutdruck unter 90 mmHg, freie Lunge, großes rechtes Herz im Echo</td><td>Heparin, Lyse, Intensivteam</td></tr>
-<tr><td>Erschöpfung der Atmung</td><td>Atemfrequenz <b>fällt</b>, Patient wird ruhig und schläfrig, pCO₂ steigt</td><td>Maskenbeatmung, NIV oder Intubation</td></tr></table>
-<p>Wird ein Patient mit schwerer Luftnot plötzlich ruhig, ist das nicht immer Besserung. Prüfen Sie: Spricht er wieder in Sätzen? Dann geht es ihm besser. Ist er kaum weckbar? Dann versagt die Atmung.</p>
-<p class="kt"><b>Merke:</b> Ruhiger und wacher = besser; ruhiger und schläfrig = Atemversagen.</p>
-<p><b>Gefährliche Sonderfälle:</b> Bei <b>Kohlenmonoxid</b> zeigt das Pulsoxymeter normale Werte, weil es Kohlenmonoxid-Hämoglobin mit Sauerstoff-Hämoglobin verwechselt; die Blutgasanalyse mit CO-Hämoglobin klärt das. Beim <b>Angioödem durch ACE-Hemmer</b> hilft Adrenalin nur unsicher, denn Ursache ist Bradykinin und nicht Histamin: Atemweg früh sichern, Icatibant (zulassungsüberschreitend) mit dem Oberarzt besprechen, ACE-Hemmer nie wieder geben. Bei der <b>Epiglottitis</b> bleibt der Patient sitzen, und das Atemwegsteam kommt zu ihm.</p>
-<p class="kt"><b>Merke:</b> Bei Kohlenmonoxid lügt das Pulsoxymeter; beim ACE-Hemmer-Angioödem reichen Antihistaminikum und Kortison nicht.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie die Antwort auf:</b> 1. „Zuerst beurteile ich, ob der Patient vital bedroht ist, nach ABCDE.“ 2. Sofortmaßnahmen mit Sauerstoffziel. 3. Gezielte Anamnese mit Beginn und Begleitsymptomen. 4. Differenzialdiagnosen in Gruppen, die gefährlichen zuerst. 5. Diagnostik, jeweils mit Begründung. 6. Therapie der wahrscheinlichsten Ursache. 7. Überwachung, Station, Oberarzt.</p>
-<p><b>Gedankengang am Beispiel:</b> Befund: plötzliche Luftnot, freie Lunge, Puls 118/min, dickes linkes Bein → Interpretation: Durchblutung der Lunge gestört → Verdacht: Lungenembolie → Differenzialdiagnosen: Pneumothorax, Infarkt, Panik → Diagnostik: Wells-Score über 4, also CT-Angiographie statt D-Dimer → Therapie: Antikoagulation schon vor dem CT → Überwachung: Blutdruck, Troponin, rechtes Herz im Echo.</p>
-<p class="kt"><b>Merke:</b> Beginnen Sie immer mit ABCDE und begründen Sie jeden Test mit der Frage, die er beantwortet.</p>
-<p><b>Typische Prüfungsfallen:</b> normale Sättigung als Ausschluss einer Embolie werten; D-Dimer bei hoher Wahrscheinlichkeit bestimmen; jedem Patienten viel Sauerstoff geben oder ihn einer COPD ganz verweigern; ein normales pCO₂ beim schweren Asthma für gut halten; beim Spannungspneumothorax ein Röntgenbild anfordern; Hyperventilation ohne Ausschlussdiagnostik als psychogen bezeichnen; die Anämie vergessen.</p>
-<p><b>Neue Begriffe:</b> <span class="tag new">NEU</span> Die europäische Herzinsuffizienz-Leitlinie 2026 spricht statt von „akuter“ von <b>dekompensierter Herzinsuffizienz</b> und teilt nur noch in verminderte (LVEF unter 50 %) und erhaltene Pumpfunktion (ab 50 %) ein. In Klinik und Prüfung hören Sie noch beide Bezeichnungen.</p>
-<p class="kt"><b>Merke:</b> „Akute“ heißt jetzt „dekompensierte“ Herzinsuffizienz; das Vorgehen beginnt weiter mit Aufsetzen, Sauerstoff nach Ziel und ABCDE.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CO</dt><dd>Kohlenmonoxid</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CPAP</dt><dd>kontinuierlicher positiver Atemwegsdruck</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>FEV1</dt><dd>Einsekundenkapazität</dd><dt>FVC</dt><dd>forcierte Vitalkapazität</dd><dt>HNO</dt><dd>Hals-Nasen-Ohren-Heilkunde</dd><dt>ICR</dt><dd>Interkostalraum (Raum zwischen zwei Rippen)</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>LE</dt><dd>Lungenembolie (auch LAE)</dd><dt>LVEF</dt><dd>linksventrikuläre Ejektionsfraktion</dd><dt>mMRC</dt><dd>modified Medical Research Council (Atemnot-Skala)</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NT-proBNP</dt><dd>N-terminales pro B-Typ natriuretisches Peptid</dd><dt>NYHA</dt><dd>New York Heart Association (Einteilung der Herzinsuffizienz)</dd><dt>pCO₂ / pO₂</dt><dd>Kohlendioxid- / Sauerstoffpartialdruck</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation (Übergabeschema)</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
+<tr><td>Spannungspneumothorax</td><td>Einseitig kein Atemgeräusch, gestaute Halsvenen, Blutdruck fällt</td><td>Sofort entlasten</td></tr>
+<tr><td>Verlegter Atemweg</td><td>Stridor oder Stille, Griff an den Hals</td><td>Fremdkörpermanöver, Adrenalin bei Anaphylaxie, Anästhesie und HNO</td></tr>
+<tr><td>Lungenembolie mit Schock</td><td>Blutdruck unter 90 mmHg, freie Lunge, großes rechtes Herz</td><td>Heparin, Lyse, Intensivteam</td></tr>
+<tr><td>Erschöpfung</td><td>Atemfrequenz <b>fällt</b>, schläfrig, pCO₂ steigt</td><td>Maskenbeatmung, NIV oder Intubation</td></tr></table>
+<ul><li><b>Kohlenmonoxid:</b> Das Pulsoxymeter zeigt falsch normale Werte. Die BGA mit CO-Hämoglobin klärt es.</li>
+<li><b>Angioödem durch ACE-Hemmer:</b> Ursache ist Bradykinin, Adrenalin hilft unsicher. Atemweg früh sichern, Icatibant (zulassungsüberschreitend) mit dem Oberarzt besprechen, ACE-Hemmer nie wieder.</li>
+<li><b>Epiglottitis:</b> sitzen lassen, das Atemwegsteam kommt zum Patienten.</li></ul>
+<p class="kt"><b>Merke:</b> Ruhiger und wacher = besser. Ruhiger und schläfrig = Atemversagen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> „Zuerst prüfe ich nach ABCDE, ob der Patient vital bedroht ist“ → Sofortmaßnahmen mit Sauerstoffziel → Anamnese (Beginn) → Differenzialdiagnosen, gefährliche zuerst → Diagnostik mit Begründung → Therapie → Überwachung, Oberarzt.</p>
+<p><b>Beispiel:</b> Plötzliche Luftnot, freie Lunge, dickes Bein → Lungenembolie → Wells-Score über 4 → CT-Angiographie statt D-Dimer → Antikoagulation schon vor dem CT.</p>
+<p><b>Häufige Fehler:</b> Embolie bei normaler Sättigung ausschließen, D-Dimer bei hoher Wahrscheinlichkeit, Röntgen beim Spannungspneumothorax, Anämie vergessen.</p>
+<p><span class="tag new">NEU</span> <b>Europäische Leitlinie 2026:</b> Statt „akuter“ spricht man von <b>dekompensierter Herzinsuffizienz</b>. Einteilung: vermindert (LVEF unter 50 %) oder erhalten (ab 50 %).</p>
+<p class="kt"><b>Merke:</b> Immer mit ABCDE beginnen und jeden Test begründen.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CO</dt><dd>Kohlenmonoxid</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CPAP</dt><dd>kontinuierlicher positiver Atemwegsdruck</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>HNO</dt><dd>Hals-Nasen-Ohren-Heilkunde</dd><dt>ICR</dt><dd>Interkostalraum (Raum zwischen zwei Rippen)</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>LVEF</dt><dd>linksventrikuläre Ejektionsfraktion</dd><dt>mMRC</dt><dd>modified Medical Research Council (Atemnot-Skala)</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NT-proBNP</dt><dd>N-terminales pro B-Typ natriuretisches Peptid</dd><dt>NYHA</dt><dd>New York Heart Association (Einteilung der Herzinsuffizienz)</dd><dt>pCO₂ / pO₂</dt><dd>Kohlendioxid- / Sauerstoffpartialdruck</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation (Übergabeschema)</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [

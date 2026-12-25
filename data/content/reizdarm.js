@@ -11,183 +11,158 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 136', '444 S. 408–410 (Obstipation, Hämorrhoiden)', 'Innere Medizin in Frage und Antwort S. 28', 'Lehrbuch KP Medizin S. 42', 'Last Minute Pharmakologie S. 92–93'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Dieses Kapitel behandelt zwei sehr häufige Beschwerdebilder, die sich überschneiden:</p>
-<ul><li><b>Reizdarmsyndrom (RDS):</b> Bauchschmerzen, Blähungen und veränderter Stuhlgang über mehr als drei Monate, ohne dass die übliche Diagnostik eine andere Krankheit als Ursache zeigt.</li>
-<li><b>Chronische Obstipation (Verstopfung):</b> Die Stuhlentleerung ist über mindestens drei Monate zu selten, zu hart oder zu mühsam.</li></ul>
-<p>Weltweit leiden je nach Definition etwa 7–11 % der Menschen an einem Reizdarmsyndrom, Frauen häufiger als Männer. Viele suchen deshalb eine Hausarztpraxis oder Notaufnahme auf. Das RDS verkürzt das Leben nicht und geht nicht in Krebs über. Es belastet aber stark: Betroffene planen ihren Tag nach der nächsten Toilette.</p>
-<p class="kt"><b>Merke:</b> Reizdarm ist gutartig, aber nicht eingebildet. Die Beschwerden sind echt.</p>
-<p><b>Ihre Aufgabe als Arzt</b> hat zwei Seiten. Sie dürfen eine gefährliche Krankheit (Darmkrebs, chronisch-entzündliche Darmerkrankung, Zöliakie, bei Frauen auch Eierstockkrebs) <b>nicht übersehen</b>. Und Sie dürfen den Patienten nicht durch immer neue Untersuchungen verunsichern, wenn die nötige Abklärung einmal gründlich gemacht wurde.</p>
-<p class="kt"><b>Merke:</b> Erst Alarmzeichen suchen, dann einmal gründlich abklären, dann die Diagnose klar aussprechen und behandeln.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Was der Dickdarm tut:</b> Er entzieht dem flüssigen Speisebrei Wasser und Salze und schiebt ihn langsam weiter. Je länger der Stuhl bleibt, desto trockener und härter wird er. Der normale Weg durch den Dickdarm dauert ungefähr einen bis drei Tage. Normal sind Stuhlgänge zwischen <b>dreimal täglich und dreimal pro Woche</b>.</p>
-<p class="kt"><b>Merke:</b> Langsame Passage = harter Stuhl, schnelle Passage = flüssiger Stuhl. Täglicher Stuhlgang ist keine Pflicht.</p>
-<p><b>Die Darm-Hirn-Achse:</b> In der Darmwand liegt ein eigenes Nervennetz (enterisches Nervensystem). Es steuert Bewegung und Flüssigkeitsabgabe selbstständig und nutzt vor allem den Botenstoff <b>Serotonin (5-HT)</b>. Über Vagusnerv, Rückenmark und Hormone ist es mit dem Gehirn verbunden. Deshalb bekommen viele Menschen vor einer Prüfung Durchfall. Zugleich erklärt das, warum Medikamente an Serotoninrezeptoren den Darm schneller (5-HT₄-Agonist) oder langsamer (5-HT₃-Blocker) machen.</p>
-<p class="kt"><b>Merke:</b> Serotonin steuert den Darm: 5-HT₄ anregen → schneller, 5-HT₃ blockieren → langsamer.</p>
-<p><b>So läuft eine normale Stuhlentleerung ab:</b></p>
-<ol><li>Stuhl dehnt das Rektum (Enddarm), man spürt Stuhldrang.</li><li>Der innere Schließmuskel (Sphincter ani internus, unwillkürlich) erschlafft von selbst.</li><li>Der äußere Schließmuskel und die Beckenbodenschlinge (Musculus puborectalis) werden willkürlich <b>entspannt</b>; der Knick zwischen Rektum und Analkanal streckt sich.</li><li>Die Bauchpresse hilft, der Stuhl tritt aus.</li></ol>
-<p>Fehlt Schritt 3 oder spannt der Patient sogar an, kommt trotz starken Pressens nichts heraus (Beckenbodendyssynergie). Wer den Drang ständig unterdrückt, gewöhnt das Rektum an Dehnung und spürt ihn später kaum noch.</p>
-<p class="kt"><b>Merke:</b> Entleeren heißt Beckenboden <b>entspannen</b>, nicht nur pressen.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Reizdarmsyndrom: mehrere Mechanismen, keine einzelne Ursache.</b></p>
-<table><tr><th>Mechanismus</th><th>Was passiert</th><th>Welche Beschwerde daraus folgt</th></tr>
-<tr><td>viszerale Hypersensitivität</td><td>Nerven der Darmwand melden schon normale Dehnung als Schmerz</td><td>Bauchschmerz bei wenig Luft oder Stuhl</td></tr>
-<tr><td>gestörte Motilität</td><td>Bewegung zu schnell, zu langsam oder ungeordnet</td><td>Durchfall, Verstopfung, Krämpfe</td></tr>
-<tr><td>Schleimhautbarriere und Immunzellen</td><td>leicht aktivierte Abwehr, oft nach Darminfektion (postinfektiöses RDS)</td><td>Beginn nach Magen-Darm-Infekt</td></tr>
-<tr><td>Mikrobiom, vergärbare Zucker</td><td>Bakterien bilden Gas, Zucker ziehen Wasser an</td><td>Blähungen, weicher Stuhl</td></tr>
-<tr><td>Gallensäuren</td><td>zu viele erreichen den Dickdarm und regen die Flüssigkeitsabgabe an</td><td>wässriger Durchfall</td></tr>
-<tr><td>Stress, Angst, belastende Erfahrungen</td><td>verstärken die Signale über die Darm-Hirn-Achse</td><td>Schübe in Belastungszeiten</td></tr></table>
-<p class="kt"><b>Merke:</b> Empfindlicher Darm + veränderte Bewegung + verstärkende Darm-Hirn-Achse. Stress verstärkt, ist aber nicht „die Ursache“.</p>
-<p><b>Diagnosekriterien (S3-Leitlinie 2021):</b> Alle drei müssen erfüllt sein. (1) Darmbezogene Beschwerden bestehen länger als 3 Monate oder kehren immer wieder, meist mit Stuhlveränderungen. (2) Der Patient sucht Hilfe oder sorgt sich, und die Lebensqualität ist relevant eingeschränkt. (3) Es gibt keine Veränderungen einer anderen Krankheit, die die Beschwerden wahrscheinlich erklären. Die internationalen <b>Rom-IV-Kriterien</b> sind enger: Bauchschmerz an mindestens einem Tag pro Woche in den letzten 3 Monaten, verbunden mit zwei von drei Merkmalen (Zusammenhang mit der Entleerung, veränderte Stuhlfrequenz, veränderte Stuhlform), Beginn vor mindestens 6 Monaten.</p>
-<p><b>Subtypen</b> richten sich nach der vorherrschenden Stuhlform auf der <b>Bristol-Skala</b> (Typ 1 harte Kügelchen bis Typ 7 flüssig): RDS-D (Durchfall, Typ 6–7), RDS-O (Obstipation, Typ 1–2), RDS-M (gemischt) und ein nicht klassifizierbarer Typ. Der Subtyp bestimmt die Therapie und kann sich ändern.</p>
-<p class="kt"><b>Merke:</b> Dreimal „drei“: über 3 Monate Beschwerden, eingeschränkte Lebensqualität, keine andere Erklärung. Subtyp nach Stuhlform.</p>
-<p><b>Chronische Obstipation:</b> Es genügt nicht, Stuhlgänge zu zählen. Laut S2k-Leitlinie bestehen seit mindestens 3 Monaten zwei oder mehr dieser Merkmale bei über einem Viertel der Entleerungen: starkes Pressen, harter Stuhl (Bristol 1–2), Gefühl der unvollständigen Entleerung, Gefühl der Blockade, Nachhelfen mit der Hand; oder weniger als 3 Stuhlgänge pro Woche.</p>
-<table><tr><th>Form</th><th>Mechanismus</th><th>Beispiele</th></tr>
-<tr><td>primär: normale Passagezeit</td><td>Transport normal, Beschwerden trotzdem vorhanden; häufigste Form</td><td>überschneidet sich mit RDS-O</td></tr>
-<tr><td>primär: verzögerte Passage</td><td>Dickdarm transportiert zu langsam (Slow-Transit-Obstipation)</td><td>oft junge Frauen, wenig Stuhldrang</td></tr>
-<tr><td>primär: Entleerungsstörung</td><td>Beckenboden spannt beim Pressen an oder ein mechanisches Hindernis im Enddarm</td><td>Beckenbodendyssynergie, Rektozele</td></tr>
-<tr><td>sekundär: Medikamente</td><td>hemmen Bewegung oder Flüssigkeit</td><td>Opioide, Eisen, Anticholinergika, trizyklische Antidepressiva, Verapamil, Diuretika, Aluminium-Antazida</td></tr>
-<tr><td>sekundär: Stoffwechsel, Hormone</td><td>Darmmuskel arbeitet träge</td><td>Hypothyreose, hohes Kalzium (Hyperparathyreoidismus), niedriges Kalium, Diabetes</td></tr>
-<tr><td>sekundär: Nerven</td><td>Steuerung gestört</td><td>Parkinson, Multiple Sklerose, diabetische Neuropathie, Querschnittlähmung</td></tr>
-<tr><td>sekundär: Engstelle oder Schmerz</td><td>Stuhl kommt nicht vorbei oder wird zurückgehalten</td><td>Dickdarmkrebs, Crohn-Stenose; Analfissur</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jeder Verstopfung zuerst die Medikamentenliste lesen, dann Kalzium, Kalium und TSH bedenken, dann an den Tumor.</p>` },
-    { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Warum</th><th>Typisch für Reizdarm</th></tr>
-<tr><td>Bauchschmerz, krampfartig, wechselnder Ort</td><td>überempfindliche Nerven, Krämpfe</td><td>ändert sich mit dem Stuhlgang, oft Besserung</td></tr>
-<tr><td>Blähbauch, Völlegefühl nach dem Essen</td><td>Gas durch Vergärung, träge Weiterleitung</td><td>nimmt im Laufe des Tages zu</td></tr>
-<tr><td>Durchfall</td><td>schnelle Passage</td><td>morgens und nach dem Essen, <b>nicht</b> nachts</td></tr>
-<tr><td>Verstopfung, unvollständige Entleerung</td><td>langsame Passage, empfindliches Rektum</td><td>wechselt oft mit weichem Stuhl</td></tr>
-<tr><td>Schleim auf dem Stuhl</td><td>gereizte Schleimdrüsen</td><td>ohne Blut</td></tr></table>
-<p>Häufig bestehen zusätzlich Müdigkeit, Kopfschmerzen, Rückenschmerzen, Reizblase, Fibromyalgie, Angst oder Depression. Das Körpergewicht bleibt stabil, und der Schlaf wird durch den Darm nicht gestört: Im Schlaf ruht auch die Darmbewegung. Wacht jemand wegen Durchfall auf, spricht das für eine Entzündung oder Flüssigkeitsabgabe der Darmwand.</p>
-<p class="kt"><b>Merke:</b> Typisch: Schmerz mit Bezug zum Stuhlgang, Blähbauch, Wechsel, nachts Ruhe, stabiles Gewicht.</p>
-<p><b>Alarmsymptome</b> – dann ist „Reizdarm“ zunächst keine zulässige Erklärung:</p>
-<ul><li>Blut im Stuhl, sichtbar oder im Test; Anämie</li><li>ungewollter Gewichtsverlust, Fieber, erhöhte Entzündungswerte</li><li>nächtliche Durchfälle oder Schmerzen</li><li>Beginn nach dem 50. Lebensjahr oder kurze Vorgeschichte unter 3 Monaten</li><li>stetige Verschlechterung</li><li>tastbare Resistenz, vergrößerte Lymphknoten</li><li>Darmkrebs, CED oder Zöliakie in der Familie</li><li>bei Verstopfung: <b>paradoxe Diarrhö</b> – flüssiger Stuhl läuft an einem Tumor oder Kotballen vorbei – und sehr dünner Stuhl („bleistiftdünn“)</li></ul>
-<p>Fehlende Alarmzeichen beweisen das RDS nicht, sie machen nur eine gefährliche Ursache weniger wahrscheinlich.</p>
-<p class="kt"><b>Merke:</b> Blut, Gewicht, Fieber, Nacht, Alter über 50, Familie – diese sechs Punkte immer abfragen und dokumentieren.</p>` },
-    { h: '5. Anamnese', html: `<p>Lassen Sie den Patienten zuerst frei erzählen. Viele haben schon oft gehört: „Sie haben nichts.“ Ein guter Einstieg ist: „Erzählen Sie bitte, was Sie am meisten belastet.“ Danach fragen Sie gezielt:</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Dauer, Beginn</td><td>„Seit wann haben Sie die Beschwerden? Gab es am Anfang einen Magen-Darm-Infekt, Antibiotika oder eine Reise?“</td><td>über 3 Monate? postinfektiös? Lamblien?</td></tr>
-<tr><td>Schmerz</td><td>„Wo tut es weh? Wird es nach dem Stuhlgang besser oder schlechter? Wachen Sie davon auf?“</td><td>Bezug zur Entleerung; nächtlicher Schmerz = Alarm</td></tr>
-<tr><td>Stuhl</td><td>„Welches Bild auf dieser Skala passt meistens? Wie oft gehen Sie? Müssen Sie stark pressen oder mit dem Finger nachhelfen?“</td><td>Subtyp; Nachhelfen → Entleerungsstörung</td></tr>
-<tr><td>Alarmzeichen</td><td>„Haben Sie Blut gesehen? Ungewollt abgenommen? Fieber oder Nachtschweiß? Hatte jemand in der Familie Darmkrebs oder eine Darmentzündung?“</td><td>ein Ja → Abklärung statt Probetherapie</td></tr>
-<tr><td>Ernährung</td><td>„Was essen und trinken Sie an einem normalen Tag? Werden die Beschwerden nach Milch, Obst, Zwiebeln, Brot, Kaffee oder zuckerfreiem Kaugummi stärker?“</td><td>Laktose, Fruktose, Sorbit; Zöliakie</td></tr>
-<tr><td>Medikamente</td><td>„Welche Medikamente nehmen Sie, auch ohne Rezept? Nehmen Sie Abführmittel – welche, wie oft?“</td><td>Opioide, Eisen; Metformin und Magnesium machen Durchfall</td></tr>
-<tr><td>Frauen</td><td>„Hängen die Schmerzen mit Ihrer Regel zusammen? Haben Sie Schmerzen beim Geschlechtsverkehr? Ist Ihr Bauch neu dicker geworden?“</td><td>Endometriose; neue Beschwerden → Eierstockkrebs</td></tr>
-<tr><td>Belastung</td><td>„Was können Sie wegen der Beschwerden nicht mehr tun? Wie ist es zurzeit bei der Arbeit und zu Hause? Wie ist Ihre Stimmung?“</td><td>Lebensqualität ist ein Diagnosekriterium; Depression und Angst behandeln</td></tr>
-<tr><td>Befürchtung</td><td>„Haben Sie Sorge, dass etwas Bestimmtes dahintersteckt?“</td><td>meist Angst vor Krebs; darauf eingehen</td></tr></table>
-<p>Fragen Sie nach seelischer Belastung als normalem Teil der Anamnese, nicht erst, wenn alles „negativ“ war. Sonst klingt es wie: „Dann ist es eben psychisch.“ Nach Gewalterfahrung fragen Sie nur behutsam und bei gutem Vertrauen.</p>
-<p class="kt"><b>Merke:</b> Stuhl, Schmerz, Alarmzeichen, Medikamente, Essen, Belastung – und die Frage nach der Sorge des Patienten.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Obstipation“ → „Verstopfung“; „Meteorismus“ → „Blähungen“; „Defäkation“ → „Stuhlgang“; „funktionell“ → „Der Darm ist gesund gebaut, arbeitet aber überempfindlich“. In der Akte steht: „Seit 14 Monaten rezidivierende krampfartige Unterbauchschmerzen, Besserung post defaecationem, Stuhl Bristol 6, 4–5/Tag, nicht nächtlich. Keine Alarmsymptome.“</p>
-<p class="kt"><b>Merke:</b> Dokumentieren Sie auch, was <b>nicht</b> da ist: „kein Blut, kein Gewichtsverlust, keine nächtlichen Beschwerden“.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Beim Reizdarm ist die Untersuchung meist normal. Sie wird trotzdem vollständig gemacht, weil sie Tumor, Entzündung und Kotstau findet und dem Patienten zeigt, dass er ernst genommen wird.</p>
-<table><tr><th>Schritt</th><th>So geht es</th><th>Befund und Bedeutung</th></tr>
-<tr><td>Allgemein</td><td>Gewicht, Blutdruck, Puls, Temperatur; Bindehaut, Schilddrüse, Haut</td><td>Blässe → Blutung oder Zöliakie; trockene Haut, langsamer Puls → Hypothyreose</td></tr>
-<tr><td>Bauch ansehen und abhören</td><td>Patient flach, Beine angewinkelt; in allen Quadranten hören</td><td>Narben, Vorwölbung; klingend und hochgestellt → Verengung</td></tr>
-<tr><td>Abklopfen, abtasten</td><td>von der schmerzfernen Stelle aus, erst leicht, dann tief</td><td>Druckschmerz über dem Sigma ist häufig; feste Walze links, die sich eindrücken lässt → Stuhl; harte, nicht verschiebliche Masse → Tumor</td></tr>
-<tr><td>Lymphknoten, Leber</td><td>Leiste, über dem linken Schlüsselbein; Leberrand</td><td>vergrößert → Metastasen</td></tr>
-<tr><td>Neurologisch bei Verstopfung</td><td>Reflexe, Gefühl am Gesäß (Reithosengebiet), Gangbild, Tremor</td><td>Gefühlsausfall mit Blasenstörung → Notfall Cauda equina; Parkinson</td></tr></table>
-<p class="kt"><b>Merke:</b> Eindrückbare Walze = Stuhl. Harte, fixierte Masse = Tumorverdacht.</p>
-<p><b>Digital-rektale Untersuchung (DRU) – so geht es:</b></p>
-<ol><li>Erklären und Einverständnis holen: „Ich möchte den Enddarm mit dem Finger untersuchen. Das ist unangenehm, sollte aber nicht wehtun. Sagen Sie jederzeit Stopp.“ Eine Begleitperson aus dem Team anbieten.</li><li>Linksseitenlage, Knie angezogen. Handschuh, Gleitmittel.</li><li><b>Ansehen:</b> Fissur (Einriss), Marisken, Hämorrhoidalprolaps, Ekzem, Fistel. Einmal pressen lassen.</li><li><b>Tasten:</b> Finger langsam einführen, Ruhespannung prüfen, ringsum die Wand austasten.</li><li>„<b>Kneifen Sie bitte zu.</b>“ → Kraft des äußeren Schließmuskels.</li><li>„<b>Pressen Sie bitte wie beim Stuhlgang.</b>“ → Der Muskel muss nachgeben. Spannt er an, spricht das für eine Beckenbodendyssynergie.</li><li>Handschuh ansehen: Blut, schwarzer Stuhl, Schleim. Bei starkem Schmerz (Fissur) abbrechen.</li></ol>
-<p><b>Dokumentation:</b> „DRU: äußerlich reizlos, Sphinktertonus regelrecht, Kneifdruck kräftig, beim Pressen regelrechte Relaxation, Ampulle leer, keine Resistenz, kein Blut am Fingerling.“</p>
-<p class="kt"><b>Merke:</b> Bei jeder Verstopfung und jedem Verdacht auf Reizdarm: rektal untersuchen, mit „Kneifen“ und „Pressen“.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>A. Verdacht auf Reizdarmsyndrom.</b> Das RDS ist eine <b>positive Diagnose</b>: Die Beschwerden passen, <b>und</b> wichtige andere Krankheiten sind gezielt ausgeschlossen. Einen Bluttest, der Reizdarm beweist, gibt es nicht.</p>
-<table><tr><th>Basisdiagnostik bei allen</th><th>Warum</th></tr>
-<tr><td>Anamnese mit Alarmsymptomen, körperliche Untersuchung mit DRU</td><td>entscheidet über die Dringlichkeit</td></tr>
-<tr><td>Blutbild, CRP, dazu je nach Bild Elektrolyte, Kreatinin, Leberwerte, Lipase, TSH, Blutzucker</td><td>Anämie, Entzündung, Organ- und Schilddrüsenkrankheit</td></tr>
-<tr><td>Transglutaminase-IgA (tTG-IgA) mit Gesamt-IgA</td><td>Zöliakie; der Patient muss dabei Gluten essen</td></tr>
-<tr><td>Calprotectin im Stuhl</td><td>stark erhöht → Entzündung der Darmwand (CED). Normal macht eine Colitis unwahrscheinlich, übersieht aber etwa 30 % der reinen Dünndarmentzündungen</td></tr>
-<tr><td>Stuhl auf Erreger, auch Lamblien</td><td>vor allem bei Durchfall und Mischtyp</td></tr>
-<tr><td>Ultraschall des Bauchs</td><td>verdickte Darmwand, Gallensteine, Tumor, freie Flüssigkeit</td></tr>
-<tr><td>Vorstellung in der Gynäkologie bei Frauen</td><td>Endometriose, Zyste, Eierstockkrebs</td></tr></table>
-<p><b>Danach individuell:</b> Die Leitlinie hält in der Regel auch eine <b>Ileokoloskopie</b> (Spiegelung von Dickdarm und letztem Dünndarmabschnitt) für nötig, um die Diagnose sicher zu stellen, oft auch eine Magenspiegelung mit Duodenalbiopsien. Bei <b>Durchfall</b> ist die Koloskopie mit <b>Stufenbiopsien</b> Pflicht, weil man eine mikroskopische Kolitis nur im Mikroskop sieht. Ohne Durchfall und bei unauffälliger Basisdiagnostik darf man bis zu <b>2 Monate</b> probeweise behandeln; die Diagnose bleibt so lange offen.</p>
-<p class="kt"><b>Merke:</b> Durchfall → immer vollständig abklären, mit Koloskopie und Stufenbiopsien. Ohne Durchfall und ohne Alarmzeichen → höchstens 2 Monate Probetherapie.</p>
-<p><b>Atemtest auf Laktose oder Fruktose:</b> Der Patient trinkt nüchtern die Zuckerlösung und atmet alle 15–30 Minuten in ein Gerät. Nicht aufgenommener Zucker wird im Dickdarm vergoren; der Wasserstoff (H₂) in der Atemluft steigt. Alternative ist der Laktosetoleranztest: Nach 50 g Laktose steigt der Blutzucker bei Laktasemangel um weniger als 20 mg/dl. Aussagekräftig ist der Test nur, wenn dabei auch die <b>bekannten Beschwerden</b> auftreten.</p>
-<p><b>Nicht sinnvoll</b> sind bezahlte Analysen der Darmflora („Darmökogramm“) und IgG-Tests auf Nahrungsmittel. Sagen Sie das aktiv, denn viele Patienten fragen danach.</p>
-<p class="kt"><b>Merke:</b> Calprotectin filtert CED, tTG-IgA die Zöliakie. IgG-Nahrungstests und Mikrobiomanalysen helfen nicht.</p>
-<p><b>B. Chronische Obstipation – Stufenplan:</b></p>
-<table><tr><th>Situation</th><th>Vorgehen</th></tr>
-<tr><td>keine Warnzeichen, Untersuchung unauffällig</td><td>keine Technik nötig: Medikamente prüfen, Lebensstil, Laxans; nach etwa 4 Wochen Erfolg prüfen</td></tr>
-<tr><td>Warnzeichen, starke Beschwerden oder kein Erfolg</td><td>Blutbild, CRP, Kreatinin, Natrium, Kalium, Kalzium, TSH, Blutzucker/HbA1c, Leberwerte; Ultraschall; Koloskopie</td></tr>
-<tr><td>weiter ohne Erfolg, Koloskopie normal</td><td>Funktionstests im Zentrum: Ballonexpulsionstest, anorektale Manometrie, Defäkographie, Kolontransitzeit</td></tr></table>
-<p><b>Hinton-Test:</b> Der Patient schluckt röntgendichte Marker, einige Tage später folgt ein Röntgenbild des Bauchs. Verteilte Marker sprechen für langsamen Transport, Marker nur im Enddarm für eine Entleerungsstörung. Schwangerschaft vorher ausschließen, Laxanzien pausieren.</p>
-<p><b>Koloskopie praktisch:</b> Aufklärung rechtzeitig vorher (Blutung, Durchstoßung, Sedierung), Eisentabletten etwa eine Woche vorher absetzen, Abführlösung aufgeteilt auf Vorabend und Morgen, Gerinnungshemmer und Diabetesmedikamente besprechen. Bei Verdacht auf <b>Darmverschluss</b> keine Abführlösung, sondern CT und Chirurgie. Ein auffälliger Befund wird mit dem Oberarzt besprochen.</p>
-<p class="kt"><b>Merke:</b> Neue Verstopfung im Alter über 50 oder mit Warnzeichen → Koloskopie, nicht erst Laxans.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th><th>Nachweis</th></tr>
-<tr><td><b>Reizdarmsyndrom</b></td><td>über 3 Monate, Bezug zum Stuhlgang, nachts Ruhe, Gewicht stabil</td><td>Basisdiagnostik und Koloskopie normal</td></tr>
-<tr><td>Morbus Crohn, Colitis ulcerosa</td><td>Blut, Schleim, Fieber, Gewichtsverlust, nächtlicher Durchfall</td><td>Calprotectin, CRP; Koloskopie</td></tr>
-<tr><td>Zöliakie</td><td>Eisenmangel, Fettstuhl, Autoimmunkrankheiten</td><td>tTG-IgA, Duodenalbiopsie</td></tr>
-<tr><td>Dickdarmkrebs</td><td>über 50 Jahre, neue Stuhländerung, Blut, Anämie, paradoxe Diarrhö</td><td>Koloskopie</td></tr>
-<tr><td>Mikroskopische Kolitis</td><td>ältere Frau, wässrig auch nachts; NSAR, PPI, SSRI als Auslöser</td><td>Stufenbiopsien bei normalem Bild</td></tr>
-<tr><td>Laktose-/Fruktosemalabsorption</td><td>nur nach Milch oder Obst</td><td>H₂-Atemtest mit Beschwerden</td></tr>
-<tr><td>Gallensäureverlust</td><td>wässrig, nach Gallenblasen- oder Ileumoperation</td><td>Besserung unter Colestyramin</td></tr>
-<tr><td>Lambliasis</td><td>Reise, übel riechende Blähungen</td><td>Antigen im Stuhl</td></tr>
-<tr><td>Hyperthyreose / Hypothyreose</td><td>Herzrasen, Schwitzen, Durchfall / Frieren, Müdigkeit, Verstopfung</td><td>TSH</td></tr>
+    { h: '1. Einführung', html: `<ul><li><b>Reizdarmsyndrom (RDS):</b> Bauchschmerzen, Blähungen und veränderter Stuhl über mehr als drei Monate, ohne andere Krankheit als Erklärung. Weltweit etwa 7–11 %, Frauen häufiger.</li>
+<li><b>Chronische Obstipation (Verstopfung):</b> Stuhlentleerung über mindestens drei Monate zu selten, zu hart oder zu mühsam.</li></ul>
+<p>Das RDS geht nicht in Krebs über, belastet aber stark. Sie dürfen keine gefährliche Krankheit übersehen und den Patienten nicht durch immer neue Untersuchungen verunsichern.</p>
+<p class="kt"><b>Merke:</b> Reizdarm ist gutartig, aber nicht eingebildet.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Dickdarm:</b> entzieht dem Stuhl Wasser. Langsame Passage = harter Stuhl, schnelle = flüssiger.</li>
+<li><b>Normal</b> sind dreimal täglich bis dreimal pro Woche.</li>
+<li><b>Darm-Hirn-Achse:</b> Das Nervennetz der Darmwand (enterisches Nervensystem) ist mit dem Gehirn verbunden. Deshalb macht Prüfungsangst Durchfall.</li>
+<li><b>Serotonin (5-HT)</b> steuert den Darm: 5-HT₄ anregen → schneller, 5-HT₃ blockieren → langsamer.</li></ul>
+<p><b>Normale Entleerung:</b> Stuhl dehnt das Rektum → Drang → innerer Schließmuskel erschlafft von selbst → äußerer Schließmuskel und Beckenboden werden willkürlich <b>entspannt</b> → Bauchpresse.</p>
+<p class="kt"><b>Merke:</b> Wer den Beckenboden beim Pressen anspannt, bekommt nichts heraus (Beckenbodendyssynergie).</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Mechanismus beim Reizdarm</th><th>Folge</th></tr>
+<tr><td>Viszerale Hypersensitivität: Nerven melden normale Dehnung als Schmerz</td><td>Bauchschmerz</td></tr>
+<tr><td>Gestörte Motilität</td><td>Durchfall, Verstopfung, Krämpfe</td></tr>
+<tr><td>Aktivierte Abwehr nach Darminfekt</td><td>Postinfektiöses RDS</td></tr>
+<tr><td>Bakterien vergären Zucker</td><td>Blähungen, weicher Stuhl</td></tr>
+<tr><td>Zu viele Gallensäuren im Dickdarm</td><td>Wässriger Durchfall</td></tr>
+<tr><td>Stress, Angst</td><td>Verstärken die Signale, sind nicht „die Ursache“</td></tr></table>
+<p><b>Diagnose RDS (S3-Leitlinie 2021), alle drei:</b></p>
+<ol><li>Darmbeschwerden über 3 Monate oder immer wieder, meist mit Stuhlveränderung</li>
+<li>Patient sucht Hilfe oder sorgt sich, Lebensqualität relevant eingeschränkt</li>
+<li>Keine andere Krankheit erklärt die Beschwerden wahrscheinlich</li></ol>
+<p>Die <b>Rom-IV-Kriterien</b> sind enger: Bauchschmerz mindestens einen Tag pro Woche in den letzten 3 Monaten, Beginn vor mindestens 6 Monaten. Dazu zwei von drei: Bezug zur Entleerung, andere Stuhlfrequenz, andere Stuhlform.</p>
+<p><b>Subtypen</b> nach <b>Bristol-Skala</b>: RDS-D (Durchfall, Typ 6–7), RDS-O (Obstipation, Typ 1–2), RDS-M (gemischt), nicht klassifizierbar.</p>
+<p><b>Chronische Obstipation:</b> seit mindestens 3 Monaten zwei oder mehr Merkmale. Bei über einem Viertel der Entleerungen: Pressen, harter Stuhl, unvollständige Entleerung, Blockade, Nachhelfen mit der Hand. Oder: weniger als 3 Stuhlgänge pro Woche.</p>
+<table><tr><th>Form</th><th>Beispiele</th></tr>
+<tr><td>Primär</td><td>Normale Passage (häufigste Form), verzögerte Passage (Slow-Transit-Obstipation), Entleerungsstörung (Beckenboden, Rektozele)</td></tr>
+<tr><td>Medikamente</td><td>Opioide, Eisen, Anticholinergika, trizyklische Antidepressiva, Verapamil, Diuretika</td></tr>
+<tr><td>Stoffwechsel</td><td>Hypothyreose, Kalzium hoch, Kalium niedrig, Diabetes</td></tr>
+<tr><td>Nerven</td><td>Parkinson, Multiple Sklerose, Querschnittlähmung</td></tr>
+<tr><td>Engstelle, Schmerz</td><td>Dickdarmkrebs, Crohn-Stenose; Analfissur</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei Verstopfung zuerst die Medikamentenliste lesen, dann Kalzium, Kalium und TSH, dann an den Tumor denken.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Typisch für Reizdarm</th><th>Warum?</th></tr>
+<tr><td>Krampfartiger Bauchschmerz</td><td>Ändert sich mit dem Stuhlgang</td><td>Überempfindliche Nerven</td></tr>
+<tr><td>Blähbauch</td><td>Nimmt am Tag zu</td><td>Gas durch Vergärung</td></tr>
+<tr><td>Durchfall</td><td>Morgens, nach dem Essen, <b>nicht</b> nachts</td><td>Im Schlaf ruht der Darm</td></tr>
+<tr><td>Verstopfung</td><td>Wechselt mit weichem Stuhl</td><td>Langsame Passage</td></tr>
+<tr><td>Schleim</td><td>Ohne Blut</td><td>Gereizte Schleimdrüsen</td></tr></table>
+<p><b>Alarmsymptome</b> – dann nicht mit „Reizdarm“ erklären:</p>
+<ul><li>Blut im Stuhl, Anämie</li>
+<li>ungewollter Gewichtsverlust, Fieber, erhöhte Entzündungswerte</li>
+<li>nächtliche Durchfälle oder Schmerzen</li>
+<li>Beginn nach dem 50. Lebensjahr, Vorgeschichte unter 3 Monaten, stetige Verschlechterung</li>
+<li>tastbare Resistenz, große Lymphknoten</li>
+<li>Darmkrebs, CED oder Zöliakie in der Familie</li>
+<li><b>paradoxe Diarrhö:</b> Flüssiger Stuhl läuft an Tumor oder Kotballen vorbei; bleistiftdünner Stuhl</li></ul>
+<p class="kt"><b>Merke:</b> Blut, Gewicht, Fieber, Nacht, Alter über 50 und Familie immer abfragen und dokumentieren.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann? Gab es am Anfang einen Magen-Darm-Infekt oder eine Reise?“</td><td>Über 3 Monate? Postinfektiös? Lamblien?</td></tr>
+<tr><td>„Wird der Schmerz nach dem Stuhlgang besser? Wachen Sie davon auf?“</td><td>Bezug zur Entleerung; nachts = Alarm</td></tr>
+<tr><td>„Welches Bild auf dieser Skala passt? Müssen Sie pressen oder mit dem Finger nachhelfen?“</td><td>Subtyp; Entleerungsstörung</td></tr>
+<tr><td>„Haben Sie Blut gesehen, abgenommen, Fieber? Darmkrebs in der Familie?“</td><td>Ein Ja: abklären, keine Probetherapie</td></tr>
+<tr><td>„Wird es nach Milch, Obst, Brot oder zuckerfreiem Kaugummi schlimmer?“</td><td>Laktose, Fruktose, Sorbit; Zöliakie</td></tr>
+<tr><td>„Welche Medikamente und Abführmittel nehmen Sie?“</td><td>Opioide, Eisen; Metformin und Magnesium machen Durchfall</td></tr>
+<tr><td>„Hängt es mit der Regel zusammen? Ist der Bauch neu dicker?“</td><td>Endometriose; Eierstockkrebs</td></tr>
+<tr><td>„Was können Sie nicht mehr tun? Wie ist Ihre Stimmung?“</td><td>Lebensqualität ist Kriterium; Depression</td></tr>
+<tr><td>„Haben Sie Sorge, dass etwas Bestimmtes dahintersteckt?“</td><td>Meist Angst vor Krebs</td></tr></table>
+<p class="kt"><b>Merke:</b> Nach Belastung von Anfang an fragen, sonst klingt es wie „Dann ist es eben psychisch“.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Beim Reizdarm meist normal. Trotzdem vollständig untersuchen, um Tumor, Entzündung und Kotstau zu finden.</p>
+<ul><li><b>Allgemein:</b> Blässe → Blutung, Zöliakie. Trockene Haut, langsamer Puls → Hypothyreose.</li>
+<li><b>Bauch:</b> eindrückbare Walze links = Stuhl. Harte, fixierte Masse = Tumorverdacht. Klingende Geräusche = Verengung.</li>
+<li><b>Nerven:</b> Taubes Gesäß (Reithosengebiet) mit Blasenstörung = Notfall Cauda equina.</li></ul>
+<p><b>Digital-rektale Untersuchung (DRU):</b></p>
+<ol><li>Erklären, Einverständnis, Begleitperson anbieten. Linksseitenlage, Gleitmittel.</li>
+<li>Ansehen: Fissur, Hämorrhoiden, Fistel. Dann Wand austasten.</li>
+<li>„Kneifen Sie bitte zu.“ → Kraft des äußeren Schließmuskels.</li>
+<li>„Pressen Sie wie beim Stuhlgang.“ → Der Muskel muss nachgeben, sonst Beckenbodendyssynergie.</li>
+<li>Handschuh ansehen: Blut, schwarzer Stuhl? Bei starkem Schmerz abbrechen.</li></ol>
+<p class="kt"><b>Merke:</b> Bei jeder Verstopfung und jedem Reizdarmverdacht rektal untersuchen, mit „Kneifen“ und „Pressen“.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>A. Reizdarm – Basis bei allen:</b></p>
+<table><tr><th>Test</th><th>Warum?</th></tr>
+<tr><td>Blutbild, CRP; je nach Bild Elektrolyte, Leberwerte, TSH</td><td>Anämie, Entzündung, Schilddrüse</td></tr>
+<tr><td>tTG-IgA mit Gesamt-IgA</td><td>Zöliakie; Patient muss Gluten essen</td></tr>
+<tr><td>Calprotectin im Stuhl</td><td>Stark erhöht: CED. Übersieht etwa 30 % der reinen Dünndarmentzündungen</td></tr>
+<tr><td>Stuhl auf Erreger, Lamblien</td><td>Vor allem bei Durchfall</td></tr>
+<tr><td>Ultraschall, bei Frauen Gynäkologie</td><td>Darmwand, Tumor; Endometriose, Eierstockkrebs</td></tr></table>
+<ul><li><b>Ileokoloskopie:</b> in der Regel nötig, um die Diagnose zu sichern. Bei Durchfall Pflicht mit <b>Stufenbiopsien</b>, weil man die mikroskopische Kolitis nur im Mikroskop sieht.</li>
+<li><b>Kein Durchfall, keine Alarmzeichen, Basis normal:</b> höchstens <b>2 Monate</b> Probetherapie; die Diagnose bleibt so lange offen.</li>
+<li><b>H₂-Atemtest</b> auf Laktose oder Fruktose: zählt nur, wenn dabei die bekannten Beschwerden auftreten.</li>
+<li><b>Nicht sinnvoll:</b> „Darmökogramm“ und IgG-Tests auf Nahrungsmittel.</li></ul>
+<p><b>B. Obstipation:</b></p>
+<ol><li><b>Keine Warnzeichen:</b> keine Technik. Medikamente prüfen, Lebensstil, Laxans, Kontrolle nach etwa 4 Wochen.</li>
+<li><b>Warnzeichen oder kein Erfolg:</b> Blutbild, CRP, Kreatinin, Kalium, Kalzium, TSH, Blutzucker, Ultraschall, Koloskopie.</li>
+<li><b>Koloskopie normal, weiter kein Erfolg:</b> Ballonexpulsionstest, Manometrie, Defäkographie, Kolontransitzeit (Hinton-Test mit röntgendichten Markern).</li></ol>
+<p><b>Vor der Koloskopie:</b> aufklären, Eisen etwa eine Woche vorher absetzen, Gerinnungshemmer besprechen. Bei Verdacht auf <b>Darmverschluss</b> keine Abführlösung, sondern CT und Chirurgie.</p>
+<p class="kt"><b>Merke:</b> Neue Verstopfung über 50 oder mit Warnzeichen: Koloskopie, nicht erst Laxans.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Merkmal</th><th>Nachweis</th></tr>
+<tr><td><b>Reizdarm</b></td><td>Bezug zum Stuhlgang, nachts Ruhe, Gewicht stabil</td><td>Basis und Koloskopie normal</td></tr>
+<tr><td>Crohn, Colitis ulcerosa</td><td>Blut, Fieber, nächtlicher Durchfall</td><td>Calprotectin, Koloskopie</td></tr>
+<tr><td>Zöliakie</td><td>Eisenmangel, Fettstuhl</td><td>tTG-IgA, Duodenalbiopsie</td></tr>
+<tr><td>Dickdarmkrebs</td><td>Über 50, neue Stuhländerung, Blut</td><td>Koloskopie</td></tr>
+<tr><td>Mikroskopische Kolitis</td><td>Ältere Frau, wässrig auch nachts; NSAR, PPI, SSRI</td><td>Stufenbiopsien</td></tr>
+<tr><td>Laktose-/Fruktosemalabsorption</td><td>Nach Milch oder Obst</td><td>H₂-Atemtest</td></tr>
+<tr><td>Gallensäureverlust</td><td>Nach Gallenblasen- oder Ileumoperation</td><td>Colestyramin hilft</td></tr>
+<tr><td>Schilddrüse</td><td>Überfunktion: Durchfall; Unterfunktion: Verstopfung</td><td>TSH</td></tr>
 <tr><td>Endometriose</td><td>Schmerz im Rhythmus der Regel</td><td>Gynäkologie</td></tr>
-<tr><td>Eierstockkrebs</td><td>Frau meist über 50, seit Monaten neuer Blähbauch</td><td>transvaginaler Ultraschall</td></tr>
-<tr><td>Divertikelkrankheit</td><td>fester Schmerz links unten, bei Entzündung Fieber</td><td>CRP, Ultraschall, CT</td></tr>
-<tr><td>Ileus</td><td>akut: Erbrechen, geblähter Bauch, weder Stuhl noch Winde</td><td>CT; Notfall</td></tr></table>
-<p><b>RDS-O oder funktionelle Obstipation?</b> Beim RDS-O steht der <b>Bauchschmerz</b> im Vordergrund, bei der chronischen Obstipation die erschwerte Entleerung. Die Übergänge sind fließend, die Anfangstherapie ist fast gleich.</p>
+<tr><td>Lambliasis</td><td>Reise, übel riechende Blähungen</td><td>Antigen im Stuhl</td></tr>
+<tr><td>Eierstockkrebs</td><td>Meist über 50, neuer Blähbauch</td><td>Transvaginaler Ultraschall</td></tr>
+<tr><td>Divertikelkrankheit</td><td>Schmerz links unten, Fieber</td><td>CRP, Ultraschall, CT</td></tr>
+<tr><td>Ileus</td><td>Erbrechen, weder Stuhl noch Winde</td><td>CT; Notfall</td></tr></table>
+<p><b>RDS-O oder Obstipation?</b> Beim RDS-O steht der Bauchschmerz im Vordergrund, sonst die erschwerte Entleerung.</p>
 <p class="kt"><b>Merke:</b> Nächtlicher Durchfall ist kein Reizdarm, bis Entzündung und mikroskopische Kolitis ausgeschlossen sind.</p>` },
-    { h: '9. Therapie', html: `<p><b>A. Reizdarmsyndrom – Schritt 1: erklären.</b> Das Gespräch ist der erste und wichtigste Teil der Behandlung: Diagnose klar nennen, Mechanismus erklären, Harmlosigkeit und Behandelbarkeit betonen, realistische Ziele setzen (weniger Beschwerden, nicht immer Heilung). Unnötige Wiederholungen von Untersuchungen vermeiden.</p>
-<p><b>Schritt 2: Ernährung und Alltag.</b></p>
-<ul><li>Symptomtagebuch über 2–4 Wochen: Essen, Stuhl, Schmerz, Belastung. Nur echte Auslöser weglassen.</li><li><b>Lösliche Ballaststoffe</b> (Flohsamenschalen) langsam steigern, vor allem bei Verstopfung. Weizenkleie bläht und kann verschlechtern.</li><li><b>Low-FODMAP-Diät</b> bei Schmerz und Blähungen: vergärbare Zucker (z. B. in Zwiebeln, Weizen, Hülsenfrüchten, Milch, Äpfeln, Sorbit) 6–8 Wochen meiden, dann <b>schrittweise wieder einführen</b>, dann eine persönliche Dauerkost. Nur mit Ernährungsfachkraft, sonst drohen Mangel und Essstörung.</li><li>Regelmäßige Bewegung, Schlaf, Entspannungsverfahren.</li></ul>
-<p class="kt"><b>Merke:</b> Low-FODMAP hat drei Phasen: weglassen, testen, individuell dauerhaft. Sie ist keine Diät für immer.</p>
-<p><b>Schritt 3: Medikament nach dem Leitsymptom.</b> Jedes Mittel ist ein Versuch: ohne Wirkung spätestens nach 3 Monaten absetzen.</p>
-<table><tr><th>Ziel</th><th>Mittel und Dosis (Erwachsene)</th><th>Kontraindikationen, Nebenwirkungen, Hinweise</th></tr>
-<tr><td>Schmerz, Krämpfe</td><td><b>Butylscopolamin</b> 10–20 mg 3–5 ×/Tag oral bei Bedarf; <b>Mebeverin</b> 135 mg 3 ×/Tag oder 200 mg retard 2 ×/Tag; <b>Pfefferminzöl</b> in magensaftresistenten Kapseln nach Fachinformation</td><td>Butylscopolamin nicht bei Engwinkelglaukom, Harnverhalt, Darmverengung, Megakolon, Tachyarrhythmie, Myasthenia gravis; Mundtrockenheit. Pfefferminzöl: Sodbrennen, Kapsel nicht zerkauen</td></tr>
-<tr><td>hartnäckiger Schmerz</td><td><b>Amitriptylin</b> 12,5–25 mg abends, wöchentlich steigern, meist bis 50 mg (höchstens 75 mg); Off-Label</td><td>macht Verstopfung, daher nicht bei RDS-O. Nicht bei frischem Herzinfarkt, Erregungsleitungsstörung, Engwinkelglaukom, Harnverhalt; vorher EKG (QT-Zeit). Müdigkeit, Mundtrockenheit</td></tr>
-<tr><td>Durchfall</td><td><b>Loperamid</b> 2 mg nach jedem flüssigen Stuhl, höchstens 16 mg/Tag unter ärztlicher Kontrolle; bei Durchfall am Morgen am Vorabend</td><td>nicht bei Fieber, blutigem Stuhl, C. difficile, akutem Colitisschub, Ileus; Überdosis macht Rhythmusstörungen</td></tr>
-<tr><td>Durchfall durch Gallensäuren</td><td><b>Colestyramin</b> 4 g 1–3 ×/Tag</td><td>andere Medikamente 1 Stunde vorher oder 4–6 Stunden später; Verstopfung</td></tr>
-<tr><td>Durchfall, sonst nichts wirksam</td><td><b>Ondansetron</b> 4 mg 1 ×/Tag, langsam bis höchstens 8 mg 3 ×/Tag (Off-Label); <b>Rifaximin</b> 550 mg 3 ×/Tag für 2 Wochen (Off-Label, auch bei Blähungen)</td><td>Ondansetron: Verstopfung, QT-Verlängerung, selten ischämische Kolitis</td></tr>
-<tr><td>Verstopfung</td><td>Flohsamenschalen, dann <b>Macrogol</b>; bei Versagen Prucaloprid oder Linaclotid (siehe unten)</td><td>Macrogol lindert den Schmerz kaum; Linaclotid wirkt auch auf Schmerz</td></tr></table>
-<p>Ausgewählte Probiotika kann man versuchen. Antidepressiva vom Typ SSRI kommen vor allem bei begleitender Angst oder Depression infrage. <b>Nicht</b> geeignet sind normale Schmerzmittel (Ibuprofen, Paracetamol, Metamizol) und vor allem <b>Opioide</b>: Sie lähmen den Darm und verstärken auf Dauer den Schmerz.</p>
-<p class="kt"><b>Merke:</b> Schmerz → Spasmolytikum, Pfefferminzöl, später Amitriptylin; Durchfall → Loperamid; Verstopfung → Macrogol. Keine Opioide.</p>
-<p><b>Schritt 4: Psychotherapie.</b> Kognitive Verhaltenstherapie und darmgerichtete Hypnotherapie sind wirksam und werden bei passender Indikation angeboten. So erklären Sie es: „Das heißt nicht, dass Sie sich die Schmerzen einbilden. Die Therapie dämpft die Verstärkung zwischen Kopf und Darm.“</p>
-<p class="kt"><b>Merke:</b> Psychotherapie ist ein gleichwertiger Baustein und kein letzter Ausweg.</p>
-<p><b>B. Chronische Obstipation – Stufentherapie:</b></p>
-<table><tr><th>Stufe</th><th>Maßnahme</th><th>Worauf achten</th></tr>
-<tr><td>1. Basis</td><td>auslösende Medikamente ersetzen; Ballaststoffe insgesamt etwa 30 g/Tag, z. B. <b>Flohsamenschalen</b> 2–6 ×/Tag 1 Beutel mit je mindestens 150 ml Wasser; 1,5–2 Liter trinken; Stuhldrang nicht unterdrücken, nach dem Frühstück in Ruhe zur Toilette</td><td>Flohsamen nicht bei Engstelle, Ileus oder Schluckstörung. Mehr als 2 Liter bringt keinen Zusatznutzen; bei Herz- oder Nierenschwäche Trinkmenge absprechen</td></tr>
-<tr><td>2. Laxanzien der ersten Wahl</td><td><b>Macrogol</b> (etwa 13 g) 1–3 Beutel/Tag; <b>Bisacodyl</b> 5–10 mg abends oral oder 10 mg als Zäpfchen; <b>Natriumpicosulfat</b> 5–10 mg abends</td><td>Macrogol braucht 1–3 Tage. Bisacodyl und Natriumpicosulfat wirken oral nach etwa 6–12 Stunden, das Zäpfchen nach rund 30 Minuten; Bisacodyl nicht mit Milch oder Antazida. Krämpfe möglich</td></tr>
-<tr><td>Alternativen</td><td><b>Lactulose</b> 10–20 ml 1–4 ×/Tag; Sennoside</td><td>Lactulose bläht; bei Leberzirrhose zugleich Schutz vor Enzephalopathie. Magnesiumsalze bei Nierenschwäche gefährlich, Paraffinöl vermeiden</td></tr>
-<tr><td>3. bei Versagen</td><td><b>Prucaloprid</b> 2 mg 1 ×/Tag (über 65 Jahre und bei GFR unter 30 mit 1 mg beginnen); <b>Linaclotid</b> 290 µg 1 ×/Tag, mindestens 30 Minuten vor einer Mahlzeit (zugelassen für RDS-O)</td><td>beide nicht bei Darmverschluss; Prucaloprid nicht bei Dialyse: Kopfschmerz, Übelkeit am ersten Tag. Linaclotid: Durchfall bei bis zu 20 %, die Kasse erstattet es in der Regel nicht</td></tr>
-<tr><td>4. Spezialfälle</td><td>Entleerungsstörung: <b>Biofeedback</b>; Kombination zweier Wirkprinzipien; Spülung des Enddarms; Operation nur im Zentrum</td><td>vorher Funktionstests</td></tr></table>
-<p class="kt"><b>Merke:</b> Macrogol, Bisacodyl und Natriumpicosulfat sind gleichberechtigt erste Wahl. Eine feste Zeitgrenze gibt es laut Leitlinie nicht.</p>
-<p><b>Machen Abführmittel abhängig?</b> 444 und ältere Bücher warnen allgemein vor Gewöhnung und Kaliumverlust. In normaler Dosis ist das selten. Gefährlich ist der <b>Missbrauch</b> hoher Dosen, etwa bei Essstörung: Hypokaliämie (lähmt den Darm zusätzlich, stört den Herzrhythmus) und sekundärer Hyperaldosteronismus. Eine braune Schleimhaut nach Anthrachinonen (Pseudomelanosis coli) ist harmlos.</p>
-<p><b>Obstipation durch Opioide (OIC):</b> Opioide hemmen µ-Rezeptoren im Darm; daran gewöhnt sich der Darm – anders als bei Übelkeit – kaum. Deshalb mit dem Opioid zugleich ein Laxans (z. B. Macrogol) ansetzen. Reicht das nicht: peripher wirksame Opioidantagonisten (PAMORA) wie <b>Naloxegol</b> 25 mg morgens nüchtern (bei schwerer Nierenschwäche mit 12,5 mg beginnen) oder <b>Methylnaltrexon</b> s. c. nach Gewicht. Nicht bei Darmverschluss oder Tumor mit Perforationsgefahr; Naloxegol nicht mit starken CYP3A4-Hemmern (z. B. Clarithromycin).</p>
-<p class="kt"><b>Merke:</b> Kein Opioid ohne Laxans. PAMORA lösen die Bremse im Darm, die Schmerzlinderung bleibt.</p>
-<p><b>Kinder</b> halten den Stuhl nach schmerzhafter Entleerung zurück; er wird härter, und der Kreislauf beginnt von vorn. Mittel der Wahl ist Macrogol nach Körpergewicht, dazu Sitzen auf der Toilette nach dem Essen und Lob. Das Kind hat keine Schuld. <b>Schwangere</b> bekommen Ballaststoffe, Macrogol oder Lactulose.</p>
-<p><b>Überwachung:</b> Stuhltagebuch, Kontrolle nach 4 Wochen; bei Dauertherapie mit Diuretika, Herz- oder Nierenkrankheit Kalium und Kreatinin prüfen.</p>
+    { h: '9. Therapie', html: `<p><b>A. Reizdarm</b></p>
+<ol><li><b>Erklären:</b> Diagnose klar nennen, Mechanismus, Harmlosigkeit, realistische Ziele.</li>
+<li><b>Ernährung:</b> Tagebuch 2–4 Wochen, Flohsamenschalen langsam steigern; Weizenkleie bläht.</li>
+<li><b>Low-FODMAP</b> bei Schmerz und Blähungen: vergärbare Zucker 6–8 Wochen meiden, schrittweise wieder einführen, dann Dauerkost. Nur mit Ernährungsfachkraft, sonst droht Mangel.</li>
+<li><b>Medikament nach Leitsymptom:</b> ohne Wirkung spätestens nach 3 Monaten absetzen.</li>
+<li><b>Psychotherapie</b> (Verhaltenstherapie, Hypnotherapie): dämpft die Verstärkung zwischen Kopf und Darm.</li></ol>
+<table><tr><th>Ziel</th><th>Mittel und Dosis</th><th>Nicht bei / Achtung</th></tr>
+<tr><td>Krämpfe</td><td><b>Butylscopolamin</b> 10–20 mg 3–5×/Tag; <b>Mebeverin</b> 135 mg 3×/Tag; Pfefferminzöl-Kapseln</td><td>Butylscopolamin: Engwinkelglaukom, Harnverhalt, Darmverengung, Megakolon, Tachyarrhythmie, Myasthenia gravis</td></tr>
+<tr><td>Hartnäckiger Schmerz</td><td><b>Amitriptylin</b> 12,5–25 mg abends, meist bis 50 mg (höchstens 75 mg); Off-Label</td><td>RDS-O, frischer Herzinfarkt, Erregungsleitungsstörung, Engwinkelglaukom, Harnverhalt; vorher EKG (QT-Zeit)</td></tr>
+<tr><td>Durchfall</td><td><b>Loperamid</b> 2 mg nach jedem flüssigen Stuhl, höchstens 16 mg/Tag unter ärztlicher Kontrolle</td><td>Fieber, blutiger Stuhl, C. difficile, Colitisschub, Ileus</td></tr>
+<tr><td>Gallensäuren</td><td><b>Colestyramin</b> 4 g 1–3×/Tag</td><td>Andere Medikamente 1 Stunde vorher oder 4–6 Stunden später</td></tr>
+<tr><td>Durchfall, Reserve</td><td>Ondansetron 4 mg 1×/Tag, langsam bis höchstens 8 mg 3×/Tag; Rifaximin 550 mg 3×/Tag für 2 Wochen; Off-Label</td><td>Ondansetron: Verstopfung, QT-Verlängerung</td></tr></table>
+<p><b>Keine</b> normalen Schmerzmittel und vor allem keine <b>Opioide</b>: Sie lähmen den Darm.</p>
+<p><b>B. Obstipation</b></p>
+<table><tr><th>Stufe</th><th>Mittel und Dosis</th><th>Achtung</th></tr>
+<tr><td>1. Basis</td><td>Auslöser ersetzen; Ballaststoffe 30 g/Tag, <b>Flohsamenschalen</b> 2–6×/Tag mit je mindestens 150 ml Wasser; 1,5–2 Liter trinken</td><td>Flohsamen nicht bei Engstelle, Ileus, Schluckstörung; Trinkmenge bei Herz- oder Nierenschwäche absprechen</td></tr>
+<tr><td>2. Erste Wahl</td><td><b>Macrogol</b> (13 g) 1–3 Beutel/Tag; <b>Bisacodyl</b> 5–10 mg abends oder 10 mg Zäpfchen; <b>Natriumpicosulfat</b> 5–10 mg abends</td><td>Macrogol wirkt nach 1–3 Tagen, Bisacodyl oral nach 6–12 Stunden, Zäpfchen nach 30 Minuten; Bisacodyl nicht mit Milch oder Antazida</td></tr>
+<tr><td>Alternative</td><td>Lactulose 10–20 ml 1–4×/Tag</td><td>Bläht. Magnesiumsalze bei Nierenschwäche gefährlich</td></tr>
+<tr><td>3. Versagen</td><td><b>Prucaloprid</b> 2 mg 1×/Tag (über 65 Jahre oder GFR unter 30: mit 1 mg beginnen); <b>Linaclotid</b> 290 µg 1×/Tag, mindestens 30 Minuten vor dem Essen (RDS-O)</td><td>Beide nicht bei Darmverschluss; Prucaloprid nicht bei Dialyse; Linaclotid: Durchfall</td></tr>
+<tr><td>4. Spezialfall</td><td>Entleerungsstörung: <b>Biofeedback</b></td><td>Vorher Funktionstests</td></tr></table>
+<ul><li><b>Laxanzien</b> machen in normaler Dosis selten Probleme. Missbrauch hoher Dosen führt zu Hypokaliämie.</li>
+<li><b>Durch Opioide (OIC):</b> Laxans gleich mit ansetzen. Reicht das nicht: PAMORA, z. B. Naloxegol 25 mg morgens nüchtern (schwere Nierenschwäche: mit 12,5 mg beginnen).</li>
+<li><b>PAMORA nicht</b> bei Darmverschluss oder Tumor mit Perforationsgefahr; Naloxegol nicht mit starken CYP3A4-Hemmern, z. B. Clarithromycin.</li>
+<li><b>Kinder:</b> Macrogol nach Gewicht. <b>Schwangere:</b> Ballaststoffe, Macrogol oder Lactulose.</li></ul>
 <p class="kt"><b>Merke:</b> Erfolg ist weicher Stuhl ohne Pressen, nicht der tägliche Stuhlgang.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Situation A – Verdacht auf Reizdarm, meist ambulant:</b></p>
-<ol><li><b>Hausarzt:</b> Anamnese, Untersuchung, Basislabor, Calprotectin, Ultraschall. Eine Kontrolle nach wenigen Wochen wird sofort vereinbart.</li><li><b>Überweisung</b> an Gastroenterologie, bei Frauen auch an Gynäkologie. Fragestellung: „Chronische Diarrhö seit 7 Monaten, Calprotectin normal, tTG-IgA negativ. Bitte Ileokoloskopie mit Stufenbiopsien, V. a. RDS-D.“</li><li><b>Diagnosegespräch</b> mit Befunden, Erklärung und Plan. Ein fester Ansprechpartner verhindert, dass der Patient von Arzt zu Arzt wandert.</li></ol>
-<p>In der <b>Notaufnahme</b> stellen Sie die Diagnose Reizdarm nicht neu. Dort schließen Sie den Notfall aus (Vitalwerte, Bauchbefund, Labor, bei Frauen Schwangerschaftstest, Ultraschall) und schreiben: „Kein Anhalt für akutes Abdomen. Weitere ambulante Abklärung empfohlen.“</p>
-<p class="kt"><b>Merke:</b> Notaufnahme: Gefahr ausschließen. Praxis: Diagnose sichern und begleiten.</p>
-<p><b>Situation B – „Frau S. hat seit fünf Tagen nicht abgeführt.“</b> Diesen Anruf der Pflege bekommen Sie auf jeder Station. Gehen Sie so vor:</p>
-<ol><li><b>Zurückfragen:</b> „Gehen Winde ab? Hat sie erbrochen? Ist der Bauch gebläht oder schmerzhaft? Welche Medikamente bekommt sie?“</li><li><b>Hingehen:</b> Bauch ansehen, abhören, abtasten, DRU. Kein Laxans nur per Telefon bei Schmerzen oder Erbrechen, denn bei Ileus kann es zur Perforation beitragen.</li><li><b>Kurve lesen:</b> neues Opioid, Eisen, Anticholinergikum? Kalium, Kalzium? Bettlägerig?</li><li><b>Weich, Winde gehen ab, Stuhl im Rektum:</b> Zäpfchen oder kleiner Einlauf, dazu Macrogol. <b>Rektum leer:</b> Macrogol, abends Bisacodyl oder Natriumpicosulfat.</li><li><b>Dokumentieren:</b> Befund, Anordnung mit Dosis und Uhrzeit, Kontrolle am nächsten Tag.</li></ol>
-<p class="kt"><b>Merke:</b> Vor jedem Laxans: Winde? Erbrechen? Bauch weich? Erst dann anordnen.</p>
-<p><b>Oberarzt informieren</b> bei: Erbrechen mit geblähtem Bauch, Abwehrspannung, Blut, Hb-Abfall, tastbarer Masse, Kalium unter 3,0 mmol/l oder fehlendem Erfolg nach zwei Tagen Therapie. Beispiel: „Frau S., 81, Tag 5 nach Schenkelhalsfraktur, Oxycodon ohne Laxans. Seit fünf Tagen kein Stuhl, seit heute kein Windabgang, zweimal erbrochen, Bauch gebläht mit spärlichen Darmgeräuschen. Ich habe Verdacht auf Ileus, sie bleibt nüchtern, Kalium ist abgenommen. Ich möchte ein CT und die Chirurgie dazuholen.“</p>
-<p><b>Arztbrief bei RDS:</b> „Reizdarmsyndrom vom Diarrhö-Typ. Ausgeschlossen wurden CED, Zöliakie, mikroskopische Kolitis und Lamblien (Befunde anbei). Loperamid 2 mg bei Bedarf, Ernährungsberatung (Low-FODMAP) veranlasst. Eine erneute Endoskopie ist nur bei neuen Alarmsymptomen erforderlich; die reguläre Darmkrebsvorsorge bleibt unberührt.“</p>
-<p class="kt"><b>Merke:</b> Im Brief stehen die ausgeschlossenen Krankheiten. Das schützt vor doppelter Diagnostik.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p>Das RDS selbst macht keine Organschäden. Gefährlich sind übersehene andere Krankheiten, Mangelernährung durch zu strenge Diäten und eine unbehandelte Depression. Die Obstipation dagegen hat echte Komplikationen:</p>
-<table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td><b>Kotstau (Koprostase)</b></td><td>alter, unbeweglicher Patient; harter Stuhl im Rektum, Unruhe, Harnverhalt, <b>paradoxe Diarrhö</b></td><td>Einlauf, ggf. Ausräumen mit dem Finger nach Schmerzmittel; Macrogol hochdosiert (8 Beutel über 6 Stunden, höchstens 3 Tage; bei Herzkrankheit nicht mehr als 2 Beutel pro Stunde). Kein Loperamid!</td></tr>
-<tr><td><b>Ileus</b></td><td>Erbrechen, geblähter Bauch, kein Stuhl, keine Winde</td><td>nüchtern, Zugang, Volumen, Magensonde, CT, Chirurgie; <b>keine Laxanzien</b></td></tr>
-<tr><td>Darmdurchbruch durch Kotdruck</td><td>plötzlich stärkster Schmerz, bretthart, Sepsis</td><td>Notoperation</td></tr>
-<tr><td>Sigmavolvulus (Darm verdreht sich)</td><td>pflegebedürftiger alter Mensch, massiv geblähter Bauch</td><td>CT, endoskopische Entlastung, Chirurgie</td></tr>
-<tr><td>Hypokaliämie durch Laxanzienmissbrauch</td><td>Muskelschwäche, EKG mit U-Welle, Extrasystolen</td><td>EKG, Kalium ersetzen, Ursache ansprechen</td></tr>
-<tr><td>Analfissur</td><td>schneidender Schmerz beim Stuhlgang, etwas hellrotes Blut</td><td>Stuhl weich halten, Salbe mit Lokalanästhetikum, Diltiazem- oder Nitratsalbe</td></tr>
-<tr><td>Hämorrhoidalleiden</td><td>hellrotes Blut, meist schmerzlos; Vorfall beim Pressen</td><td>Stuhl regulieren, stadiengerecht behandeln</td></tr></table>
-<p class="kt"><b>Merke:</b> „Durchfall“ beim bettlägerigen alten Menschen: erst rektal untersuchen. Oft ist es Kotstau.</p>
-<p><b>Hämorrhoiden in Kürze</b> (ausführlich im eigenen Kapitel „Hämorrhoiden“): Langes Pressen vergrößert die Gefäßpolster oberhalb der Linea dentata. Die Einteilung nach Goligher fragt nur, was nach dem Pressen passiert: Grad I bleibt innen, Grad II gleitet von selbst zurück, Grad III nur mit dem Finger, Grad IV gar nicht. Basis ist in jedem Grad weicher Stuhl. Blut aus dem After wird immer abgeklärt, auch wenn Hämorrhoiden sichtbar sind.</p>
-<p class="kt"><b>Merke:</b> Hämorrhoiden und Darmkrebs können gleichzeitig bestehen. Hellrotes Blut ist keine Blickdiagnose.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird geprüft:</b> als Fall einer jungen Patientin mit wechselndem Stuhl („Alle Untersuchungen waren unauffällig – welche Diagnose, welche Subtypen, welche Therapie?“), als älterer Patient mit neuer Verstopfung oder als Pharmakologiefrage zu Laxanzien.</p>
-<p><b>Gerüst Reizdarm:</b></p>
-<ol><li>Drei Kriterien nennen.</li><li>Alarmsymptome aktiv verneinen.</li><li>Basisdiagnostik mit tTG-IgA und Calprotectin, Koloskopie mit Stufenbiopsien bei Durchfall.</li><li>Differenzialdiagnosen: CED, Zöliakie, Karzinom, Laktoseintoleranz, Gynäkologie.</li><li>Subtyp bestimmen.</li><li>Therapie: Gespräch, Ernährung, Leitsymptom, Psychotherapie.</li></ol>
-<p><b>Gerüst Obstipation:</b> Definition → primär oder sekundär → Medikamente, Kalzium, Kalium, TSH → Warnzeichen → DRU → Koloskopie bei Warnzeichen → Stufentherapie.</p>
-<p class="kt"><b>Merke:</b> Junge Patientin: Zöliakie und CED ausschließen. Alter Patient: Karzinom ausschließen.</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>„Sie hat nachts Durchfall – Reizdarm?“ → Nein, organische Ursache suchen.</li><li>„Der Patient hat Verstopfung und jetzt Durchfall.“ → paradoxe Diarrhö: Karzinom oder Kotstau.</li><li>„Geben Sie Weizenkleie?“ → Beim Reizdarm lieber Flohsamen.</li><li>„Loperamid bei blutigem Durchfall mit Fieber?“ → Kontraindiziert.</li><li>„Wie lange darf man Macrogol nehmen?“ → Solange nötig, keine feste Grenze.</li><li>„Ist Reizdarm psychisch?“ → Nein, eine Störung der Darm-Hirn-Achse; Stress verstärkt.</li></ul>
-<p class="kt"><b>Merke:</b> Positive Diagnose nach gezieltem Ausschluss, nicht „Wir finden nichts“.</p>
-<p><b>So klären Sie auf:</b> „Ihre Untersuchungen zeigen keine Entzündung und keinen Tumor. Sie haben ein Reizdarmsyndrom. Ihr Darm ist gesund gebaut, aber seine Nerven reagieren zu empfindlich, und die Bewegung ist aus dem Takt. Das ist unangenehm, aber nicht gefährlich, und es wird kein Krebs daraus. Wir finden gemeinsam heraus, was Ihnen hilft, und sehen uns in vier Wochen wieder. Melden Sie sich früher, wenn Sie Blut im Stuhl sehen, abnehmen oder Fieber bekommen.“</p>
-<p class="kt"><b>Merke:</b> Aufklärung = Name der Krankheit, Erklärung, Harmlosigkeit, Plan, Termin, Warnzeichen.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>5-HT</dt><dd>5-Hydroxytryptamin (Serotonin)</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CYP3A4</dt><dd>Leberenzym Cytochrom P450 3A4</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>FODMAP</dt><dd>fermentierbare Oligo-, Di-, Monosaccharide und Polyole</dd><dt>GFR</dt><dd>glomeruläre Filtrationsrate</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IgA, IgG</dt><dd>Immunglobuline A und G</dd><dt>KRK</dt><dd>kolorektales Karzinom</dd><dt>MS</dt><dd>Multiple Sklerose</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>OIC</dt><dd>opioidinduzierte Obstipation</dd><dt>PAMORA</dt><dd>peripher wirksame µ-Opioidrezeptor-Antagonisten</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>RDS</dt><dd>Reizdarmsyndrom (-D Diarrhö, -O Obstipation, -M Mischtyp)</dd><dt>SSRI</dt><dd>selektive Serotonin-Wiederaufnahmehemmer</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>tTG</dt><dd>Gewebetransglutaminase</dd></dl>` }
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Reizdarm:</b> Der Hausarzt macht die Basisdiagnostik und überweist zur Gastroenterologie. In der <b>Notaufnahme</b> schließen Sie nur den Notfall aus und empfehlen ambulante Abklärung.</p>
+<p><b>Anruf der Pflege: „Frau S. hat seit fünf Tagen nicht abgeführt.“</b></p>
+<ol><li><b>Zurückfragen:</b> Winde? Erbrechen? Bauch gebläht, schmerzhaft? Medikamente?</li>
+<li><b>Hingehen:</b> Bauch, DRU. Bei Schmerz oder Erbrechen kein Laxans per Telefon, denn bei Ileus droht Perforation.</li>
+<li><b>Kurve lesen:</b> neues Opioid, Eisen, Anticholinergikum? Kalium, Kalzium?</li>
+<li><b>Bauch weich, Winde, Stuhl im Rektum:</b> Zäpfchen oder kleiner Einlauf, dazu Macrogol. <b>Rektum leer:</b> Macrogol, abends Bisacodyl oder Natriumpicosulfat.</li>
+<li><b>Dokumentieren,</b> am nächsten Tag kontrollieren.</li></ol>
+<p><b>Oberarzt anrufen</b> bei Erbrechen mit Blähbauch, Abwehrspannung, Blut, Hb-Abfall, tastbarer Masse, Kalium unter 3,0 mmol/l oder zwei Tagen ohne Erfolg: „Frau S., 81, Oxycodon ohne Laxans, kein Windabgang, zweimal erbrochen. Verdacht auf Ileus, nüchtern. CT und Chirurgie?“</p>
+<p><b>Aufklären:</b> „Ihr Darm ist gesund gebaut, aber seine Nerven reagieren zu empfindlich. Das ist nicht gefährlich und wird kein Krebs. Kommen Sie früher, wenn Sie Blut sehen, abnehmen oder Fieber bekommen.“</p>
+<p><b>Arztbrief:</b> ausgeschlossene Krankheiten nennen. Neue Endoskopie nur bei Alarmsymptomen; die Darmkrebsvorsorge läuft weiter.</p>
+<p class="kt"><b>Merke:</b> Vor jedem Laxans: Winde? Erbrechen? Bauch weich?</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
+<tr><td><b>Kotstau (Koprostase)</b></td><td>Alt, unbeweglich; harter Stuhl im Rektum, Unruhe, Harnverhalt, <b>paradoxe Diarrhö</b></td><td>Einlauf, ggf. mit dem Finger ausräumen; Macrogol 8 Beutel über 6 Stunden, höchstens 3 Tage (Herzkrankheit: höchstens 2 Beutel pro Stunde). <b>Kein Loperamid</b></td></tr>
+<tr><td><b>Ileus</b></td><td>Erbrechen, Blähbauch, kein Stuhl, keine Winde</td><td>Nüchtern, Zugang, Volumen, Magensonde, CT, Chirurgie; <b>keine Laxanzien</b></td></tr>
+<tr><td>Darmdurchbruch</td><td>Stärkster Schmerz, bretthart</td><td>Notoperation</td></tr>
+<tr><td>Sigmavolvulus</td><td>Darm verdreht, massiver Blähbauch</td><td>CT, endoskopisch entlasten, Chirurgie</td></tr>
+<tr><td>Hypokaliämie</td><td>Muskelschwäche, U-Welle, Extrasystolen</td><td>EKG, Kalium ersetzen</td></tr>
+<tr><td>Analfissur</td><td>Schneidender Schmerz, hellrotes Blut</td><td>Stuhl weich halten, Diltiazem- oder Nitratsalbe</td></tr>
+<tr><td>Hämorrhoiden</td><td>Hellrotes Blut, meist schmerzlos</td><td>Stuhl regulieren; Blut trotzdem abklären</td></tr></table>
+<p class="kt"><b>Merke:</b> „Durchfall“ beim bettlägerigen alten Menschen: erst rektal untersuchen, oft ist es Kotstau.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst Reizdarm:</b> drei Kriterien → Alarmsymptome verneinen → tTG-IgA, Calprotectin → Koloskopie mit Stufenbiopsien bei Durchfall → Subtyp → Gespräch, Ernährung, Leitsymptom, Psychotherapie.</p>
+<p><b>Obstipation:</b> primär oder sekundär → Medikamente, Kalzium, Kalium, TSH → DRU → Koloskopie bei Warnzeichen → Stufentherapie.</p>
+<ul><li>„Verstopfung und jetzt Durchfall?“ – Paradoxe Diarrhö: Karzinom oder Kotstau.</li>
+<li>„Wie lange Macrogol?“ – Solange nötig.</li></ul>
+<p class="kt"><b>Merke:</b> Junge Patientin: Zöliakie und CED ausschließen. Alter Patient: Karzinom ausschließen.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>5-HT</dt><dd>5-Hydroxytryptamin (Serotonin)</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CYP3A4</dt><dd>Leberenzym Cytochrom P450 3A4</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>FODMAP</dt><dd>fermentierbare Oligo-, Di-, Monosaccharide und Polyole</dd><dt>GFR</dt><dd>glomeruläre Filtrationsrate</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IgA, IgG</dt><dd>Immunglobuline A und G</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>OIC</dt><dd>opioidinduzierte Obstipation</dd><dt>PAMORA</dt><dd>peripher wirksame µ-Opioidrezeptor-Antagonisten</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>RDS</dt><dd>Reizdarmsyndrom (-D Diarrhö, -O Obstipation, -M Mischtyp)</dd><dt>SSRI</dt><dd>selektive Serotonin-Wiederaufnahmehemmer</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>tTG</dt><dd>Gewebetransglutaminase</dd></dl>` }
   ],
   summary: [
     { h: 'Reizdarmsyndrom – Definition & Pathophysiologie', points: [

@@ -13,254 +13,167 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 145–149', 'Lernkarten S. 168–171', '444 S. 391–397 (chronische Virushepatitis, HBV-Serologie-Notizen)', 'Innere Medizin in Frage und Antwort S. 32–34', 'Lehrbuch KP Medizin S. 42, 191', 'Last Minute Pharmakologie S. 191'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Hepatitis</b> heißt Entzündung der Leber (griechisch „hepar“ = Leber, „-itis“ = Entzündung). Das Wort sagt noch nichts über die Ursache: Viren, Alkohol, Medikamente oder das eigene Immunsystem können sie auslösen. In diesem Thema geht es um die <b>Virushepatitis</b> durch fünf Viren, die nach Buchstaben benannt sind: Hepatitis-A-Virus (HAV), Hepatitis-B-Virus (HBV), Hepatitis-C-Virus (HCV), Hepatitis-D-Virus (HDV) und Hepatitis-E-Virus (HEV). Sie heißen ähnlich, sind aber nicht miteinander verwandt.</p>
-<p class="kt"><b>Merke:</b> Hepatitis ist ein Befund, keine fertige Diagnose. Immer die Ursache benennen.</p>
-<p><b>Warum das Thema wichtig ist:</b> Die akute Hepatitis ist meist harmlos, in seltenen Fällen aber innerhalb von Tagen tödlich (akutes Leberversagen). Die chronische Hepatitis B und C tut jahrelang nicht weh und führt still zu <b>Leberzirrhose</b> und <b>Leberkrebs</b>. Beide sind heute sehr gut behandelbar, wenn man sie findet: Hepatitis C ist mit Tabletten heilbar, Hepatitis B lässt sich mit einer Tablette am Tag unterdrücken. <span class="tag new">NEU</span> Weltweit schätzt die WHO etwa 254 Millionen Menschen mit chronischer Hepatitis B und etwa 50 Millionen mit Hepatitis C (WHO-Bericht 2024). In Deutschland ist unter 1 % der Bevölkerung betroffen; viele wissen nichts davon.</p>
-<p>Für Sie als Arzt kommt ein dritter Grund dazu: Sie arbeiten mit Blut. Die Nadelstichverletzung ist eine beliebte Prüfungsfrage und kann Ihnen schon in der ersten Arbeitswoche passieren.</p>
-<p class="kt"><b>Merke:</b> Drei Aufgaben: Leberversagen früh erkennen, chronische Hepatitis B und C finden und behandeln, sich und andere schützen.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Was die Leber tut – und wie man es misst:</b> Die Leberzelle (Hepatozyt) stellt Eiweiße her, zum Beispiel Albumin und Gerinnungsfaktoren (<b>Synthese</b>). Sie macht den gelben Abbaustoff Bilirubin wasserlöslich und gibt ihn in die Galle ab (<b>Ausscheidung</b>). Und sie baut Ammoniak und Medikamente ab (<b>Entgiftung</b>). In der Zelle liegen Enzyme, die Transaminasen ALT (Alanin-Aminotransferase, früher GPT) und AST (Aspartat-Aminotransferase, früher GOT). Geht die Zelle kaputt, laufen sie ins Blut.</p>
-<table><tr><th>Frage</th><th>Laborwert</th><th>Bedeutung</th></tr>
-<tr><td>Gehen Leberzellen kaputt?</td><td>ALT, AST ↑</td><td>zeigt den Schaden, nicht die Restfunktion</td></tr>
-<tr><td>Fließt die Galle ab?</td><td>direktes Bilirubin, alkalische Phosphatase (AP), γ-GT ↑</td><td>Gallestau (Cholestase)</td></tr>
-<tr><td>Arbeitet die Leber noch?</td><td>INR ↑ (Quick ↓), Albumin ↓, Cholinesterase (CHE) ↓</td><td>zeigt die Schwere</td></tr></table>
-<p>Der INR reagiert schnell, weil Gerinnungsfaktoren nur Stunden bis wenige Tage leben. Albumin hat eine Halbwertszeit von etwa drei Wochen und ist am Anfang einer akuten Hepatitis deshalb noch normal.</p>
-<p class="kt"><b>Merke:</b> Transaminasen = Schaden, INR = Funktion. Eine ALT von 2.000 U/l mit normalem INR ist weniger gefährlich als eine fallende ALT mit steigendem INR.</p>
-<p><b>Die fünf Viren:</b> Eine einfache Eselsbrücke hilft beim Weg: Die <b>Vokale A und E</b> gehen durch den Darm (fäkal-oral, über Wasser und Essen). Die <b>Konsonanten B, C und D</b> gehen über Blut und Körperflüssigkeiten.</p>
+    { h: '1. Einführung', html: `<p><b>Hepatitis</b> heißt Leberentzündung. Fünf Viren, A bis E: HAV, HBV, HCV, HDV, HEV.</p>
+<ul><li><b>Akut:</b> meist harmlos, selten in Tagen tödlich (akutes Leberversagen).</li>
+<li><b>Chronisch (B, C):</b> tut jahrelang nicht weh und führt still zu Leberzirrhose und Leberkrebs.</li>
+<li><span class="tag new">NEU</span> WHO: weltweit etwa 254 Millionen mit chronischer Hepatitis B, 50 Millionen mit C.</li></ul>
+<p class="kt"><b>Merke:</b> Leberversagen früh erkennen, chronische Hepatitis finden und behandeln, sich und andere schützen.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Frage</th><th>Laborwert</th></tr>
+<tr><td>Gehen Leberzellen kaputt?</td><td>ALT (GPT), AST (GOT) ↑</td></tr>
+<tr><td>Fließt die Galle ab?</td><td>Direktes Bilirubin, AP, γ-GT ↑ bei Gallestau</td></tr>
+<tr><td>Arbeitet die Leber noch?</td><td>INR ↑ (schnell, weil Gerinnungsfaktoren kurz leben), Albumin ↓ (erst spät)</td></tr></table>
 <table><tr><th></th><th>HAV</th><th>HBV</th><th>HCV</th><th>HDV</th><th>HEV</th></tr>
-<tr><td>Erbgut</td><td>RNA</td><td><b>DNA</b></td><td>RNA</td><td>RNA, unvollständig</td><td>RNA</td></tr>
-<tr><td>Weg</td><td>fäkal-oral</td><td>Sex, Blut, Geburt</td><td>vor allem Blut</td><td>wie HBV</td><td>fäkal-oral; in Deutschland rohes Schweine- und Wildfleisch</td></tr>
-<tr><td>Inkubationszeit</td><td>15–50 Tage</td><td>1–6 Monate</td><td>2–12 (bis 26) Wochen</td><td>1–6 Monate</td><td>15–60 Tage</td></tr>
-<tr><td>Wird chronisch?</td><td><b>nie</b></td><td>Erwachsene &lt; 5–10 %, Neugeborene etwa 90 %</td><td><b>50–85 %</b></td><td>bei Superinfektion meist</td><td>nur bei starker Immunschwäche</td></tr>
-<tr><td>Impfung</td><td>ja</td><td>ja</td><td><b>nein</b></td><td>durch die HBV-Impfung</td><td>in Europa keine zugelassen</td></tr></table>
-<p class="kt"><b>Merke:</b> A und E: Darm, akut. B, C, D: Blut, können bleiben. B ist das einzige DNA-Virus. Gegen C gibt es keine Impfung.</p>
-<p><b>Warum die Hülle zählt:</b> HAV und HEV sind im Stuhl unbehüllt und dadurch sehr widerstandsfähig – sie überstehen Magensäure und viele Desinfektionsmittel. Auf Station braucht man deshalb ein <b>viruzides</b> Händedesinfektionsmittel und eine eigene Toilette für den Patienten. HBV und HCV sind behüllt; hier genügen Standardhygiene und ein „begrenzt viruzides“ Mittel, eine Isolierung ist nicht nötig.</p>
-<p class="kt"><b>Merke:</b> Hepatitis A/E: Kontaktisolierung mit eigener Toilette. Hepatitis B/C: Standardhygiene, Handschuhe, sichere Nadelentsorgung.</p>
-<p><b>Aufbau von HBV – der Schlüssel zur Serologie:</b> Stellen Sie sich eine Frucht vor. Die <b>Schale</b> ist das Oberflächenantigen HBsAg (s = surface). Der <b>Kern</b> ist HBcAg (c = core); er bleibt in der Leberzelle und ist im Blut nicht messbar. Bei starker Vermehrung gibt die Zelle zusätzlich HBeAg ins Blut ab. Gegen jedes dieser drei Eiweiße bildet der Körper Antikörper: Anti-HBs, Anti-HBc und Anti-HBe. Der Impfstoff enthält <b>nur die Schale</b> – deshalb können Geimpfte nur Anti-HBs haben, niemals Anti-HBc.</p>
-<p class="kt"><b>Merke:</b> s = Schale (Infektion bzw. Schutz), c = Kern (Kontakt mit dem echten Virus), e = Vermehrung.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Nicht das Virus zerstört die Leber, sondern die Abwehr.</b> HBV selbst schadet der Zelle kaum. Infizierte Leberzellen zeigen Virusteile auf ihrer Oberfläche; zytotoxische T-Zellen (CD8-positiv) erkennen sie und töten die ganze Zelle. Dadurch wird das Virus entfernt, aber Lebergewebe geht verloren und die ALT steigt. Aus diesem Gedanken lassen sich mehrere Prüfungsfragen beantworten:</p>
-<ul><li><b>Starke Abwehr</b> (gesunder Erwachsener): deutliche Hepatitis mit Gelbsucht, dafür Ausheilung in über 90–95 %.</li>
-<li><b>Unreife Abwehr</b> (Neugeborenes): kaum Symptome, aber das Virus bleibt – etwa 90 % chronisch.</li>
-<li><b>Überschießende Abwehr:</b> fulminante Hepatitis mit Leberversagen (unter 1 %).</li>
-<li><b>Unterdrückte Abwehr</b> (Chemotherapie, Rituximab): Das ruhende Virus vermehrt sich wieder. Kehrt die Abwehr zurück, folgt ein schwerer Schub (<b>Reaktivierung</b>).</li></ul>
-<p class="kt"><b>Merke:</b> Die Immunantwort macht den Schaden. Viel Gelbsucht bedeutet bei Hepatitis B oft gute Ausheilung, wenig Symptome bedeuten oft Chronifizierung.</p>
-<p><b>Warum HBV nicht ganz verschwindet:</b> Das Virus legt sein Erbgut als stabilen Ring im Zellkern ab. Dieser Ring bleibt auch nach „Ausheilung“ in einzelnen Zellen liegen. Zusätzlich baut HBV Teile seines Erbguts in die menschliche DNA ein. Deshalb kann Leberkrebs (hepatozelluläres Karzinom, HCC) bei Hepatitis B <b>auch ohne Zirrhose</b> entstehen. HCV dagegen bleibt im Zellplasma und legt nichts im Kern ab – darum ist es mit Tabletten vollständig heilbar.</p>
-<p class="kt"><b>Merke:</b> HBV wird kontrolliert, HCV wird geheilt. HBV kann ohne Zirrhose Krebs machen, HCV fast nur über die Zirrhose.</p>
-<p><b>Vom Virus zur Zirrhose:</b> Dauerentzündung (länger als 6 Monate = chronisch) → Reparatur mit Bindegewebe (<b>Fibrose</b>, eingeteilt von F0 bis F4) → Umbau des ganzen Organs (<b>Zirrhose</b> = F4) → Pfortaderhochdruck, Leberversagen, HCC. Unter dem Mikroskop sieht der Pathologe Entzündungszellen in den Portalfeldern und angefressene Ränder der Leberläppchen („Mottenfraßnekrosen“, heute Interface-Hepatitis). Bei Hepatitis C entwickelt ohne Behandlung etwa jeder Fünfte mit chronischer Infektion in 20–30 Jahren eine Zirrhose. Alkohol, Übergewicht, Diabetes, HIV und eine zweite Virushepatitis beschleunigen den Weg.</p>
-<p class="kt"><b>Merke:</b> Chronisch = länger als 6 Monate. Kette: Entzündung → Fibrose → Zirrhose → HCC.</p>
-<p><b>Hepatitis D</b> ist ein Virus ohne eigene Hülle; es leiht sich das HBsAg. Stecken sich Menschen mit B und D <b>gleichzeitig</b> an (Koinfektion), heilt meist beides aus, der akute Verlauf ist aber oft schwerer. Trifft D auf eine <b>schon bestehende</b> chronische Hepatitis B (Superinfektion), wird D meist auch chronisch und führt am schnellsten von allen zur Zirrhose.</p>
-<p class="kt"><b>Merke:</b> Jeder HBsAg-positive Patient wird einmal auf Anti-HDV getestet. Verschlechtert sich eine bekannte Hepatitis B plötzlich, an HDV denken.</p>
-<p><b>Folgen außerhalb der Leber</b> entstehen durch Komplexe aus Virusteilen und Antikörpern, die sich in Gefäßen, Nieren und Gelenken ablagern:</p>
-<table><tr><th>Virus</th><th>Typische extrahepatische Erkrankung</th></tr>
-<tr><td>HBV</td><td>Panarteriitis nodosa, membranöse Glomerulonephritis, Gelenkschmerzen und Hautausschlag vor der Gelbsucht, Polyneuropathie</td></tr>
-<tr><td>HCV</td><td>gemischte Kryoglobulinämie (tastbare Purpura an den Beinen, Gelenkschmerz), membranoproliferative Glomerulonephritis, Porphyria cutanea tarda, Lichen ruber, B-Zell-Lymphome, Sjögren-Syndrom</td></tr>
-<tr><td>HEV</td><td>neurologische Bilder wie Guillain-Barré-Syndrom</td></tr></table>
-<p class="kt"><b>Merke:</b> Panarteriitis nodosa → an B denken. Kryoglobulinämie oder Porphyria cutanea tarda → an C denken.</p>` },
-    { h: '4. Klinik', html: `<p><b>Die akute Virushepatitis verläuft bei allen fünf Viren ähnlich.</b> Am Bett kann man sie nicht unterscheiden. Man teilt den Verlauf in Phasen:</p>
-<table><tr><th>Phase</th><th>Dauer</th><th>Was der Patient merkt</th><th>Warum</th></tr>
-<tr><td>Inkubationszeit</td><td>Wochen bis Monate</td><td>nichts</td><td>Virus vermehrt sich, Abwehr noch still</td></tr>
-<tr><td>Prodromalstadium (Vorboten)</td><td>etwa 2–10 Tage</td><td>Müdigkeit, leichtes Fieber (meist &lt; 39 °C), Übelkeit, kein Appetit, Abneigung gegen Fett, Alkohol und Zigaretten, Gelenkschmerzen, manchmal Ausschlag</td><td>Botenstoffe der Abwehr, Immunkomplexe</td></tr>
-<tr><td>Organphase</td><td>etwa 4–8 Wochen, bei A kürzer</td><td><b>dunkler Urin, heller Stuhl, dann gelbe Augen und Haut</b>, Juckreiz, Druck rechts unter den Rippen</td><td>direktes Bilirubin geht in den Urin statt in den Darm; die geschwollene Leber dehnt ihre Kapsel</td></tr>
-<tr><td>Erholung</td><td>Wochen bis Monate</td><td>Müdigkeit bleibt am längsten</td><td>Leber regeneriert sich</td></tr></table>
-<p>Etwa zwei Drittel der Verläufe bleiben <b>anikterisch</b>, also ohne Gelbsucht. Diese Patienten denken an eine Grippe. Mit Beginn der Gelbsucht fühlen sich viele schon besser. Verwechseln Sie nicht Inkubationszeit und Prodromalstadium: In der Inkubationszeit bestehen <b>keine</b> Beschwerden.</p>
-<p class="kt"><b>Merke:</b> Dunkler Urin kommt vor der Gelbsucht. Die Leberzelle selbst tut nicht weh – das Leitsymptom der chronischen Hepatitis ist Müdigkeit.</p>
-<p><b>Was die einzelnen Viren auszeichnet:</b></p>
-<ul><li><b>A:</b> Kinder oft ohne Symptome, Erwachsene in über 70–80 % mit Gelbsucht; Durchfall möglich; Reise oder Ausbruch in der Kita. Gelegentlich zweigipfliger Verlauf mit Rückfall nach Wochen. Ausheilung in Wochen bis sechs Monaten.</li>
-<li><b>B:</b> ein Drittel mit Gelbsucht; Gelenkschmerzen und Ausschlag als Vorboten in 5–10 %.</li>
-<li><b>C:</b> akut in etwa 80 % ohne Symptome; wird meist zufällig entdeckt.</li>
-<li><b>E:</b> ältere Männer nach Wurst- oder Wildverzehr; bei Schwangeren mit Genotyp 1 oder 2 (Südasien, Afrika) gefährlich.</li></ul>
-<p class="kt"><b>Merke:</b> Reise und Kita → A. Sexualkontakt → B. Nadel → C. Rohe Wurst, Wild → E.</p>
-<p><b>Chronische Hepatitis:</b> Meist nur Müdigkeit, Leistungsknick, gelegentlich Oberbauchdruck. Gelbsucht entsteht erst beim Schub oder bei Zirrhose. Dann kommen Aszites (Bauchwasser), Ösophagusvarizen und Verwirrtheit hinzu (→ Thema Leberzirrhose).</p>
-<p class="kt"><b>Merke:</b> Eine über 6 Monate erhöhte ALT ohne Beschwerden ist ein Grund für Hepatitis-Serologie, nicht für Abwarten.</p>
-<p><b>Warnzeichen des akuten Leberversagens:</b> zunehmende Schläfrigkeit, Verwirrtheit, umgekehrter Schlaf-Wach-Rhythmus, grobes Zittern der Hände (Asterixis), blaue Flecken, Blutungen, süßlicher Mundgeruch (Foetor hepaticus), Unterzuckerung. Eine rasch <b>kleiner werdende</b> Leber und fallende Transaminasen sind dann kein gutes Zeichen: Es gibt kaum noch Zellen, die zerfallen können.</p>
+<tr><td>Erbgut</td><td>RNA</td><td><b>DNA</b></td><td>RNA</td><td>RNA</td><td>RNA</td></tr>
+<tr><td>Weg</td><td>fäkal-oral</td><td>Sex, Blut, Geburt</td><td>vor allem Blut</td><td>wie HBV</td><td>fäkal-oral; rohes Schwein, Wild</td></tr>
+<tr><td>Inkubation</td><td>15–50 Tage</td><td>1–6 Monate</td><td>2–12 (bis 26) Wochen</td><td>1–6 Monate</td><td>15–60 Tage</td></tr>
+<tr><td>Chronisch?</td><td><b>nie</b></td><td>Erwachsene &lt; 5–10 %, Neugeborene 90 %</td><td><b>50–85 %</b></td><td>bei Superinfektion meist</td><td>nur bei Immunschwäche</td></tr>
+<tr><td>Impfung</td><td>ja</td><td>ja</td><td><b>nein</b></td><td>über HBV-Impfung</td><td>in Europa nein</td></tr></table>
+<ul><li><b>A und E</b> sind im Stuhl unbehüllt und widerstandsfähig: eigene Toilette, <b>viruzides</b> Händemittel. Bei B und C genügt Standardhygiene.</li>
+<li><b>HBV wie eine Frucht:</b> Schale = HBsAg, Kern = HBcAg (nur in der Zelle), HBeAg = starke Vermehrung. Der Impfstoff enthält nur die Schale.</li></ul>
+<p class="kt"><b>Merke:</b> Vokale A und E gehen durch den Darm, Konsonanten B, C und D über Blut und Körperflüssigkeiten.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Nicht das Virus zerstört die Leber, sondern die Abwehr:</b> T-Zellen töten infizierte Leberzellen, deshalb steigt die ALT.</p>
+<table><tr><th>Abwehr</th><th>Folge bei HBV</th></tr>
+<tr><td>Stark (Erwachsene)</td><td>Gelbsucht, aber über 90–95 % heilen aus</td></tr>
+<tr><td>Unreif (Neugeborene)</td><td>Kaum Symptome, etwa 90 % chronisch</td></tr>
+<tr><td>Überschießend</td><td>Leberversagen (unter 1 %)</td></tr>
+<tr><td>Unterdrückt (Chemotherapie, Rituximab)</td><td><b>Reaktivierung</b>: Das ruhende Virus vermehrt sich wieder</td></tr></table>
+<ul><li><b>HBV bleibt</b> als Ring im Zellkern und baut sich in die DNA ein. Leberkrebs (HCC) entsteht daher auch ohne Zirrhose.</li>
+<li><b>HCV</b> legt nichts im Kern ab, deshalb ist es heilbar.</li>
+<li><b>Chronisch</b> = über 6 Monate: Entzündung (Interface-Hepatitis)→ Fibrose → Zirrhose (F4) → HCC.</li>
+<li><b>HDV</b> leiht sich das HBsAg. Kommt es zu einer chronischen Hepatitis B dazu (Superinfektion), entsteht am schnellsten eine Zirrhose.</li>
+<li><b>Außerhalb der Leber</b> (Immunkomplexe): B → Panarteriitis nodosa; C → Kryoglobulinämie, Porphyria cutanea tarda.</li></ul>
+<p class="kt"><b>Merke:</b> HBV wird kontrolliert, HCV wird geheilt.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Phase</th><th>Beschwerden</th><th>Warum?</th></tr>
+<tr><td>Vorboten, 2–10 Tage</td><td>Müdigkeit, leichtes Fieber, Übelkeit, Gelenkschmerz, Ausschlag</td><td>Botenstoffe, Immunkomplexe</td></tr>
+<tr><td>Organphase, 4–8 Wochen</td><td><b>Dunkler Urin, heller Stuhl, dann Gelbsucht</b>, Juckreiz, Druck rechts oben</td><td>Bilirubin geht in den Urin statt in den Darm; Leberkapsel gedehnt</td></tr></table>
+<ul><li>Zwei Drittel verlaufen <b>ohne Gelbsucht</b>, Hepatitis C ist akut meist stumm.</li>
+<li><b>Typisch:</b> Reise, Kita → A. Sex → B. Nadel → C. Rohe Wurst, Wild → E (gefährlich für Schwangere bei Genotyp 1 oder 2).</li>
+<li><b>Chronisch:</b> oft nur Müdigkeit. ALT über 6 Monate erhöht: Serologie abnehmen.</li>
+<li><b>Warnzeichen des Leberversagens:</b> Schläfrigkeit, Verwirrtheit, Händezittern, Blutungen, süßlicher Mundgeruch, Unterzuckerung.</li>
+<li>Fallende ALT ist dann <b>kein</b> gutes Zeichen: Es gibt kaum noch Zellen.</li></ul>
 <p class="kt"><b>Merke:</b> Hepatitis + Verwirrtheit + INR ≥ 1,5 = akutes Leberversagen, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie suchen drei Dinge: den <b>Ansteckungsweg</b>, eine <b>andere Ursache</b> (Medikamente, Alkohol, Gallensteine) und <b>gefährdete Kontaktpersonen</b>. Fragen zu Sexualität und Drogen wirken weniger peinlich, wenn Sie sie ankündigen: „Ich stelle Ihnen jetzt einige persönliche Fragen. Die stelle ich allen Patienten mit einer Leberentzündung, weil sie für die Ursache wichtig sind. Alles bleibt unter uns.“</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Verlauf</td><td>„Seit wann sind Ihre Augen gelb? Wie sahen Urin und Stuhl aus? Ging eine Art Grippe voraus? Hatten Sie Gelenkschmerzen oder Ausschlag?“</td><td>Prodromi sprechen für Virushepatitis</td></tr>
-<tr><td>Gegen Gallenstein/Tumor</td><td>„Hatten Sie krampfartige Schmerzen oder Schüttelfrost? Haben Sie abgenommen?“</td><td>Kolik, Cholangitis, Pankreaskarzinom</td></tr>
-<tr><td>Reise, Essen</td><td>„Waren Sie in den letzten zwei Monaten im Ausland? Haben Sie Muscheln, rohes Fleisch, Mett oder Wild gegessen? Ist noch jemand krank?“</td><td>A, E; Ausbruch</td></tr>
-<tr><td>Sexualanamnese</td><td>„Haben Sie Sex mit Frauen, mit Männern oder mit beiden? Hatten Sie in den letzten sechs Monaten neue Partner? Mit Kondom?“</td><td>B, seltener A und C; HIV mittesten</td></tr>
-<tr><td>Blut</td><td>„Haben Sie jemals Drogen gespritzt oder geschnupft? Tätowierungen, Piercings? Operationen oder Transfusionen, vielleicht im Ausland? Haben Sie sich an einer Nadel verletzt?“</td><td>C, B; Blutprodukte in Deutschland vor den 1990er Jahren</td></tr>
-<tr><td>Herkunft, Familie</td><td>„Wo sind Sie geboren? Hat jemand in der Familie eine Leberkrankheit oder Leberkrebs?“</td><td>Ansteckung bei der Geburt; HCC-Risiko</td></tr>
-<tr><td><b>Medikamente</b></td><td>„Was nehmen Sie ein – auch pflanzliche Mittel, Schmerzmittel oder Aufbaupräparate? Wie viel Paracetamol am Tag? Hatten Sie kürzlich ein Antibiotikum?“</td><td>toxische Hepatitis; Paracetamol hat ein Gegenmittel</td></tr>
-<tr><td>Alkohol</td><td>„Wie oft und wie viel trinken Sie? Wann zuletzt?“</td><td>alkoholische Hepatitis, Beschleuniger</td></tr>
-<tr><td>Schutz</td><td>„Sind Sie gegen Hepatitis A und B geimpft? Haben Sie Ihren Impfpass dabei?“</td><td>macht A bzw. B unwahrscheinlich</td></tr>
-<tr><td>Kontakte</td><td>„Mit wem leben Sie zusammen? Sind Kinder oder Schwangere dabei? Arbeiten Sie mit Lebensmitteln, in der Pflege oder in einer Kita?“</td><td>Impfung der Kontakte, Tätigkeitsverbot</td></tr></table>
-<p class="kt"><b>Merke:</b> Pflichtfragen: Reise/Essen, Sex, Nadeln, Medikamente mit Paracetamol, Alkohol, Impfungen, Beruf und Haushalt.</p>
-<p><b>Patientensprache:</b> „Ikterus“ → „Gelbsucht“; „chronisch“ → „die Entzündung ist länger als ein halbes Jahr da“; „Viruslast“ → „Menge der Viren im Blut“; „Serologie“ → „Bluttest auf Antikörper“. <b>In der Akte:</b> „Seit 5 Tagen Ikterus, dunkler Urin, acholischer Stuhl, davor 1 Woche Prodromi mit Arthralgien. Neuer Sexualpartner vor 3 Monaten, ungeschützt. Kein Drogenkonsum, kein Paracetamol, Alkohol gelegentlich. HBV-Impfstatus unbekannt.“</p>
-<p class="kt"><b>Merke:</b> Sexual- und Drogenanamnese sachlich, angekündigt und ohne Wertung – und nie vor Angehörigen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Vor der Untersuchung sorgen Sie für Tageslicht oder helles weißes Licht; bei gelber Zimmerlampe übersieht man einen leichten Ikterus. Handschuhe gehören bei Blut und Schleimhautkontakt dazu.</p>
-<table><tr><th>Was</th><th>Wie</th><th>Was es bedeutet</th></tr>
-<tr><td>Bewusstsein</td><td>Fragen nach Datum und Ort; rückwärts rechnen lassen (100 minus 7)</td><td>verlangsamt → hepatische Enzephalopathie, Notfall</td></tr>
-<tr><td><b>Asterixis</b> (Flattertremor)</td><td>Arme vor, Hände nach oben abwinkeln, Finger spreizen, etwa 20–30 Sekunden halten</td><td>grobes, ruckartiges Absinken der Hände = Enzephalopathie</td></tr>
-<tr><td>Skleren, Haut</td><td>Unterlid herabziehen, Patient schaut nach oben</td><td>Sklerenikterus ab Bilirubin etwa 2 mg/dl (34 µmol/l), Hautikterus ab etwa 3–4 mg/dl; Kratzspuren = Cholestase</td></tr>
-<tr><td>Leberhautzeichen</td><td>Gesicht, Dekolleté, Hände, Bauch ansehen: Spider naevi, Palmarerythem, Lacklippen, Venen am Bauch</td><td>sprechen für eine <b>chronische</b> Krankheit oder Zirrhose, fehlen bei akuter Hepatitis</td></tr>
-<tr><td>Einstichstellen, Blutergüsse</td><td>Ellenbeugen, Unterarme, Beine</td><td>Drogenkonsum; Gerinnungsstörung</td></tr>
-<tr><td>Leber</td><td>rechte Hand unter dem Rippenbogen, Patient atmet tief ein; Rand, Oberfläche, Schmerz beurteilen</td><td>weich, glatt, druckschmerzhaft = akut; hart, höckrig = Zirrhose oder Tumor</td></tr>
-<tr><td>Milz</td><td>von rechts unten zum linken Rippenbogen tasten, rechte Seitenlage hilft</td><td>leicht vergrößert bei 10–20 % der akuten Hepatitis; deutlich groß = Pfortaderhochdruck oder EBV</td></tr>
-<tr><td>Aszites</td><td>Flanken beklopfen, Dämpfung verschiebt sich beim Drehen</td><td>Zirrhose oder schweres Leberversagen</td></tr>
-<tr><td>Lymphknoten, Rachen</td><td>Hals abtasten, in den Mund schauen</td><td>Angina mit Lymphknoten → EBV</td></tr>
-<tr><td>Haut der Beine, Handrücken</td><td>ansehen, Purpura mit dem Finger oder Glas drücken</td><td>nicht wegdrückbare tastbare Purpura = Kryoglobulinämie; Blasen am Handrücken = Porphyria cutanea tarda</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jeder Gelbsucht zuerst Bewusstsein und Asterixis prüfen, dann den Bauch.</p>
-<p><b>Dokumentationsbeispiel akute Hepatitis:</b> „Wach, voll orientiert, kein Asterixis. Sklerenikterus. Keine Leberhautzeichen, keine Hämatome. Abdomen weich, Leber 2 cm unter dem Rippenbogen, glatt, mäßig druckschmerzhaft, Murphy-Zeichen negativ. Milz nicht tastbar, kein Aszites.“ Das negative Murphy-Zeichen (kein Schmerzstopp beim Einatmen unter Druck auf die Gallenblase) spricht gegen eine Gallenblasenentzündung.</p>
-<p class="kt"><b>Merke:</b> Wichtige negative Befunde mitschreiben: orientiert, kein Asterixis, keine Blutungszeichen, kein Aszites.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Wie schwer ist es? (sofort, in der Notaufnahme oder Praxis)</b> Sie ordnen an: ALT, AST, γ-GT, AP, Bilirubin gesamt und direkt, <b>INR</b>, Albumin, Blutbild, Kreatinin, Elektrolyte, <b>Blutzucker</b>, bei schwerem Bild Laktat und Ammoniak. Bei unklarer Einnahme immer auch einen Paracetamolspiegel. Ergebnis nach etwa einer Stunde.</p>
-<ul><li>Akute Virushepatitis: ALT und AST oft über das Zehnfache, häufig 500–3.000 U/l, <b>ALT höher als AST</b> (De-Ritis-Quotient AST/ALT &lt; 1). Grund: Die Zelle hat zuerst eine undichte Wand, und ALT liegt frei im Zellplasma. AST steckt zum Teil in den Mitochondrien und kommt erst bei schwerem Schaden dazu.</li>
-<li>γ-GT und AP sind nur mäßig erhöht. Urin: Bilirubin positiv. Serumeisen kann durch den Zellzerfall steigen.</li>
-<li>Chronische Hepatitis: ALT nur leicht oder zeitweise erhöht, sogar normal.</li></ul>
-<p class="kt"><b>Merke:</b> ALT &gt; AST = Virus. AST &gt; ALT (Quotient ≥ 2, Werte meist &lt; 300–400 U/l) = Alkohol. Der INR entscheidet über die Gefahr.</p>
-<p><b>Schritt 2 – Ist es wirklich die Leberzelle?</b> Eine <b>Sonographie des Bauches</b> gehört zu jeder Gelbsucht. Sie zeigt, ob die Gallengänge erweitert sind (Stein, Tumor), und sucht Zirrhosezeichen, Aszites, einen Herd oder eine verschlossene Lebervene. Der Patient ist möglichst nüchtern, damit die Gallenblase gefüllt ist. Bei akuter Hepatitis erwartet man eine normale oder leicht große Leber, schlanke Gallenwege und oft eine verdickte Gallenblasenwand – das ist hier <b>keine</b> Cholezystitis.</p>
-<p class="kt"><b>Merke:</b> Gelbsucht → Sonographie. Weite Gallengänge = Verschluss, schlanke Gallengänge = Problem der Leberzelle.</p>
-<p><b>Schritt 3 – Welches Virus? (Serologie am selben Tag abnehmen)</b></p>
+    { h: '5. Anamnese', html: `<p>Ankündigen: „Diese persönlichen Fragen stelle ich allen Patienten mit Leberentzündung.“ Nie vor Angehörigen.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann sind die Augen gelb? Wie sehen Urin und Stuhl aus? Ging eine Grippe voraus?“</td><td>Vorboten: Virus</td></tr>
+<tr><td>„Hatten Sie Krämpfe, Schüttelfrost? Haben Sie abgenommen?“</td><td>Stein, Cholangitis, Tumor</td></tr>
+<tr><td>„Waren Sie im Ausland? Muscheln, Mett, Wild gegessen?“</td><td>A, E</td></tr>
+<tr><td>„Hatten Sie in den letzten sechs Monaten neue Sexualpartner? Mit Kondom?“</td><td>B; HIV mittesten</td></tr>
+<tr><td>„Haben Sie jemals Drogen gespritzt? Tätowierung, Transfusion, Nadelstich?“</td><td>C, B</td></tr>
+<tr><td>„Wo sind Sie geboren? Leberkrebs in der Familie?“</td><td>Ansteckung bei Geburt; HCC-Risiko</td></tr>
+<tr><td>„Welche Medikamente nehmen Sie, auch pflanzliche? Wie viel Paracetamol?“</td><td>Vergiftung mit Gegenmittel</td></tr>
+<tr><td>„Wie viel Alkohol trinken Sie?“</td><td>Alkoholische Hepatitis</td></tr>
+<tr><td>„Sind Sie gegen A und B geimpft?“</td><td>Macht A oder B unwahrscheinlich</td></tr>
+<tr><td>„Mit wem leben Sie? Was arbeiten Sie?“</td><td>Kontakte impfen; Tätigkeitsverbot</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer fragen: Reise, Essen, Sex, Nadeln, Paracetamol, Alkohol, Impfung, Beruf, Haushalt.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Bewusstsein:</b> nach Datum und Ort fragen. Verlangsamt = hepatische Enzephalopathie, Notfall.</li>
+<li><b>Asterixis:</b> Arme vor, Hände nach oben abwinkeln, 20–30 Sekunden halten. Ruckartiges Absinken ist positiv.</li>
+<li><b>Skleren</b> bei Tageslicht: gelb ab Bilirubin etwa 2 mg/dl.</li>
+<li><b>Haut:</b> Spider naevi, Palmarerythem = <b>chronisch</b>. Auch Einstichstellen, Blutergüsse und Purpura suchen.</li>
+<li><b>Leber:</b> weich, glatt, druckschmerzhaft = akut; hart, höckrig = Zirrhose oder Tumor. Ein negatives Murphy-Zeichen spricht gegen eine Cholezystitis.</li>
+<li><b>Milz und Aszites:</b> große Milz = Pfortaderhochdruck oder EBV.</li></ol>
+<p class="kt"><b>Merke:</b> Bei jeder Gelbsucht zuerst Bewusstsein und Asterixis prüfen, dann den Bauch.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Wie schwer?</b> ALT, AST, γ-GT, AP, Bilirubin, <b>INR</b>, Albumin, Blutbild, Kreatinin, Elektrolyte, Blutzucker. Bei unklarer Einnahme Paracetamolspiegel.</p>
+<ul><li><b>Virus:</b> ALT &gt; AST, oft 500–3.000 U/l.</li>
+<li><b>Alkohol:</b> AST/ALT ≥ 2, meist &lt; 300–400 U/l.</li></ul>
+<p><b>Schritt 2 – Sonographie bei jeder Gelbsucht:</b> Weite Gallengänge = Verschluss. Schlanke = Problem der Leberzelle.</p>
+<p><b>Schritt 3 – Welches Virus?</b> HIV-Test zusätzlich, nur mit Einwilligung.</p>
 <table><tr><th>Virus</th><th>Erster Test</th><th>Danach</th></tr>
-<tr><td>A</td><td><b>Anti-HAV-IgM</b> = frische Infektion</td><td>Anti-HAV-IgG = frühere Infektion oder Impfung, also Schutz</td></tr>
-<tr><td>B</td><td><b>HBsAg und Anti-HBc gesamt</b></td><td>bei Verdacht auf akut: Anti-HBc-IgM; bei HBsAg positiv: HBeAg, Anti-HBe, HBV-DNA, Anti-HDV</td></tr>
-<tr><td>C</td><td><b>Anti-HCV</b></td><td>positiv → <b>HCV-RNA</b>. Bei frischem Verdacht sofort HCV-RNA, denn sie ist nach 1–2 Wochen positiv, Anti-HCV erst nach etwa 7–8 Wochen</td></tr>
-<tr><td>D</td><td>Anti-HDV (nur bei HBsAg positiv)</td><td>positiv → HDV-RNA</td></tr>
-<tr><td>E</td><td>Anti-HEV-IgM</td><td>bei Immunsuppression direkt HEV-RNA, weil Antikörper fehlen können</td></tr></table>
-<p>Vor dem <b>HIV-Test</b> brauchen Sie die Einwilligung des Patienten nach Aufklärung; notieren Sie sie in der Akte.</p>
-<p class="kt"><b>Merke:</b> Startpaket bei akuter Hepatitis: Anti-HAV-IgM, HBsAg, Anti-HBc (mit IgM), Anti-HCV plus HCV-RNA, Anti-HEV-IgM – und HIV mit Einwilligung.</p>
-<p><b>Hepatitis-B-Serologie lesen – in drei Fragen:</b></p>
-<ol><li><b>HBsAg positiv?</b> Ja → der Patient ist infiziert. Nein → weiter mit Frage 3.</li>
-<li><b>Frisch oder alt?</b> Anti-HBc-IgM hoch positiv spricht für akut. HBsAg länger als 6 Monate = chronisch. Vorsicht: Auch ein Schub der chronischen Form kann niedrig positives IgM zeigen.</li>
-<li><b>Woher kommt der Schutz?</b> Anti-HBs mit Anti-HBc = durchgemacht. Anti-HBs allein = geimpft.</li></ol>
-<table><tr><th></th><th>HBsAg</th><th>Anti-HBc gesamt</th><th>Anti-HBc-IgM</th><th>Anti-HBs</th><th>HBV-DNA</th></tr>
-<tr><td>Akute Hepatitis B</td><td>+</td><td>+</td><td><b>+</b></td><td>−</td><td>+</td></tr>
-<tr><td>Chronische Hepatitis B</td><td><b>+ &gt; 6 Monate</b></td><td>+</td><td>− (selten schwach +)</td><td>−</td><td>niedrig bis sehr hoch</td></tr>
-<tr><td>Ausgeheilt</td><td>−</td><td><b>+</b></td><td>−</td><td><b>+</b></td><td>−</td></tr>
-<tr><td>Geimpft</td><td>−</td><td><b>−</b></td><td>−</td><td><b>+</b></td><td>−</td></tr>
-<tr><td>Diagnostisches Fenster</td><td>−</td><td>+</td><td><b>+</b></td><td>−</td><td>(+)</td></tr>
-<tr><td>Nur Anti-HBc positiv</td><td>−</td><td>+</td><td>−</td><td>−</td><td>bestimmen: alte, okkulte Infektion oder falsch positiv</td></tr></table>
-<p>HBeAg positiv bedeutet meist hohe Viruslast und hohe Ansteckungsgefahr. Fehlt HBeAg und ist Anti-HBe da, vermehrt sich das Virus meist weniger – aber nicht immer: Manche Virusvarianten können kein HBeAg bilden und sind trotzdem aktiv. Darum entscheidet immer die <b>HBV-DNA</b>, nicht das HBeAg.</p>
-<p class="kt"><b>Merke:</b> HBsAg = krank/infiziert, Anti-HBs = geschützt, Anti-HBc = Kontakt mit dem echten Virus, HBV-DNA = Menge. Suchtest immer HBsAg <b>und</b> Anti-HBc.</p>
-<p><b>Schritt 4 – Chronische Hepatitis: Wie weit ist die Leber geschädigt?</b> Die <b>Elastographie</b> ist ein Ultraschall, der misst, wie steif die Leber ist (in Kilopascal, kPa): schmerzlos, wenige Minuten, vorher etwa 2–3 Stunden nüchtern. Eine frische starke Entzündung oder Stauung macht die Leber ebenfalls steif, der Wert ist dann falsch hoch. Eine <b>Leberbiopsie</b> braucht man heute nur, wenn die Ursache unklar bleibt oder die Befunde nicht zusammenpassen. Vorher prüfen: Aufklärung und Einwilligung mindestens am Vortag, INR und Thrombozyten, Blutverdünner; danach liegt der Patient einige Stunden und Kreislauf und Schmerz werden überwacht, weil es bluten kann.</p>
-<p class="kt"><b>Merke:</b> Vor jeder Therapieentscheidung: Viruslast, ALT, Fibrosegrad und Koinfektionen (HBV, HCV, HDV, HIV).</p>
-<p><b>Phasen der chronischen Hepatitis B</b> – man unterscheidet „Infektion“ (Virus da, Leber ruhig) und „Hepatitis“ (Leber entzündet), jeweils mit oder ohne HBeAg:</p>
-<table><tr><th>Phase</th><th>HBV-DNA</th><th>ALT</th><th>Entzündung</th></tr>
-<tr><td>HBeAg-positive Infektion</td><td>sehr hoch</td><td>normal</td><td>keine bis gering (junge Menschen, Ansteckung bei Geburt)</td></tr>
-<tr><td>HBeAg-positive Hepatitis</td><td>hoch</td><td>↑</td><td>mäßig bis stark</td></tr>
-<tr><td>HBeAg-negative Infektion (früher „gesunder Träger“)</td><td>meist &lt; 2.000 IU/ml</td><td>normal</td><td>keine</td></tr>
-<tr><td>HBeAg-negative Hepatitis</td><td>meist &gt; 2.000 IU/ml</td><td>↑, schwankend</td><td>mäßig bis stark</td></tr></table>
-<p class="kt"><b>Merke:</b> „Hepatitis“ heißt ALT erhöht oder Gewebe entzündet. Auch „Infektion“ ohne Entzündung braucht lebenslange Kontrollen, meist alle 6–12 Monate.</p>
-<p><b>Suche bei Gesunden:</b> Jeder gesetzlich Versicherte ab 35 Jahren kann sich im Rahmen des Gesundheits-Check-ups <b>einmal</b> auf Hepatitis B und C testen lassen. Schwangere werden früh auf HBsAg getestet. Außerdem: vor Immunsuppression, bei erhöhter ALT, bei HIV, Drogenkonsum, Dialyse, Herkunft aus Regionen mit häufiger Hepatitis B und bei Kontaktpersonen.</p>
-<p class="kt"><b>Merke:</b> Vor Rituximab, Chemotherapie oder starker Immunsuppression immer HBsAg und Anti-HBc bestimmen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Die Leitfrage lautet: Passt das Muster der Leberwerte zu einem Virus – oder steckt etwas dahinter, das sofort anders behandelt werden muss? Zeitkritisch sind die Paracetamolvergiftung, der Verschluss mit Infektion und das Leberversagen.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td><b>Akute Virushepatitis</b></td><td>Prodromi, ALT &gt; AST, oft 500–3.000 U/l, schlanke Gallenwege, IgM bzw. Virusnachweis positiv</td></tr>
-<tr><td><b>Paracetamol-Vergiftung</b></td><td>Einnahme (auch über Tage verteilt), Transaminasen oft &gt; 5.000 U/l, früh INR ↑; Gegenmittel Acetylcystein sofort</td></tr>
-<tr><td>Medikamentöse Hepatitis (Amoxicillin/Clavulansäure, Isoniazid, Methyldopa, pflanzliche Mittel)</td><td>zeitlicher Zusammenhang, auch noch Wochen nach dem Antibiotikum; Virusdiagnostik negativ; Besserung nach Absetzen</td></tr>
-<tr><td>Alkoholische Hepatitis</td><td>AST/ALT ≥ 2, Werte meist &lt; 400 U/l, γ-GT und MCV ↑, Fieber, Leukozyten ↑, langjähriger Konsum</td></tr>
-<tr><td><b>Autoimmunhepatitis</b></td><td>etwa 80 % Frauen, IgG ↑, ANA und SMA (Typ 1) oder LKM (Typ 2), andere Autoimmunkrankheiten; Therapie Glukokortikoid plus Azathioprin – bei Virushepatitis wäre das falsch</td></tr>
-<tr><td>Ischämische Hepatitis („Schockleber“)</td><td>vorher Schock oder Herzversagen; ALT, AST und LDH sehr hoch, Abfall innerhalb weniger Tage</td></tr>
-<tr><td>EBV- oder CMV-Infektion</td><td>Fieber, Angina, Lymphknoten, große Milz, atypische Lymphozyten; ALT meist nur 2- bis 5-fach erhöht</td></tr>
-<tr><td>Verschlussikterus (Stein, Tumor), Cholangitis</td><td>AP und γ-GT führend, weite Gallengänge; Fieber + Schmerz + Ikterus = Cholangitis</td></tr>
-<tr><td>Morbus Wilson</td><td>unter etwa 40 Jahren, Coeruloplasmin ↓, Kupfer im Urin ↑, neurologische Zeichen, Hämolyse</td></tr>
-<tr><td>Budd-Chiari-Syndrom</td><td>Lebervenen verschlossen: Schmerz, rasch Aszites; Doppler-Sonographie</td></tr>
-<tr><td>Andere Infektionen</td><td>Leptospirose (Gewässer, Ratten; Nierenversagen), Malaria und Gelbfieber (Tropenreise), Q-Fieber, Brucellose</td></tr></table>
-<p class="kt"><b>Merke:</b> Transaminasen über 5.000 U/l: an Paracetamol und Schockleber denken. Tropenrückkehrer mit Fieber und Ikterus: Malaria ausschließen, bevor man „Hepatitis A“ sagt.</p>` },
-    { h: '9. Therapie', html: `<p><b>Akute Hepatitis A, E und unkomplizierte B – unterstützen und überwachen.</b> Gegen A gibt es kein Medikament, und die akute Hepatitis B heilt beim Erwachsenen in über 95 % von selbst; ein Virusmittel verbessert diese Zahl nicht. Unterstützen heißt konkret:</p>
-<ul><li>körperliche Schonung nach Befinden (strenge Bettruhe bringt nichts), Essen nach Appetit, genug trinken; eine „Leberdiät“ gibt es nicht</li>
-<li><b>kein Alkohol</b>, bis die Leberwerte normal sind</li>
-<li>alle unnötigen Medikamente absetzen; Paracetamol meiden; ibuprofenartige Mittel bei schlechter Gerinnung ebenfalls nicht</li>
-<li>bei Übelkeit z. B. Metoclopramid 10 mg höchstens 3×/Tag und höchstens 5 Tage; bei quälendem Juckreiz Colestyramin</li>
-<li>Kontrolle von ALT, Bilirubin und INR anfangs alle 1–3 Tage, dann wöchentlich</li></ul>
-<p class="kt"><b>Merke:</b> Akute Hepatitis A/B/E: keine antivirale Routinetherapie, keine Glukokortikoide. Kontrolliert wird vor allem der INR.</p>
-<p><b>Schwere akute Hepatitis B</b> (gestörte Synthese, INR ≥ 1,5): sofort Entecavir oder Tenofovir und Kontakt mit einem Transplantationszentrum. Das Ziel ist, das Leberversagen und eine Reinfektion der neuen Leber zu verhindern. <b>Akute Hepatitis C</b> wird behandelt, weil die meisten sonst chronisch werden und der Patient andere anstecken kann.</p>
-<p class="kt"><b>Merke:</b> Akute B: Therapie erst bei INR ≥ 1,5. Akute C: behandeln, nicht monatelang warten.</p>
-<p><b>Chronische Hepatitis B – wen behandeln?</b> <span class="tag new">NEU</span> Die europäische Leitlinie (EASL 2025) hat die Schwelle gesenkt: Grundsätzlich kommt <b>jeder HBsAg-Positive mit nachweisbarer HBV-DNA</b> für eine Therapie infrage. Klar behandelt wird bei:</p>
-<ul><li>HBV-DNA ≥ 2.000 IU/ml <b>und</b> ALT über der Norm und/oder deutlicher Fibrose</li>
-<li><b>Zirrhose</b> mit jeder nachweisbaren HBV-DNA, egal wie die ALT ist</li>
-<li>erhöhtem Krebsrisiko (z. B. HCC in der Familie) oder extrahepatischer Krankheit</li>
-<li>geplanter starker Immunsuppression (vorbeugend, auch wenn die Leber ruhig ist)</li>
-<li>Schwangerschaft mit HBV-DNA &gt; 200.000 IU/ml (Tenofovir, Schutz des Kindes)</li></ul>
-<p>Bei jungen Menschen unter 30 Jahren mit normaler ALT, ohne Fibrose und ohne HCC in der Familie darf man beobachten. Die deutsche S3-Leitlinie (2021) nennt ähnliche Kriterien.</p>
-<p class="kt"><b>Merke:</b> Drei Werte entscheiden: HBV-DNA (ab 2.000 IU/ml), ALT, Fibrose. Zirrhose + Virus nachweisbar = immer behandeln.</p>
-<p><b>Womit?</b> Nukleos(t)idanaloga sind falsche DNA-Bausteine: Sie blockieren die Polymerase des Virus, die Vermehrung stoppt. Der stabile Ring im Zellkern bleibt – deshalb dauert die Therapie meist Jahre bis lebenslang.</p>
-<table><tr><th>Medikament</th><th>Dosis</th><th>Beachten</th></tr>
-<tr><td><b>Entecavir</b></td><td>0,5 mg 1×/Tag oral; 1 mg bei Lamivudin-Resistenz (dann nüchtern) oder dekompensierter Leber</td><td>Dosis bei Kreatinin-Clearance &lt; 50 ml/min senken; nicht in der Schwangerschaft; nicht nach Lamivudin-Resistenz bevorzugen</td></tr>
-<tr><td><b>Tenofovirdisoproxil (TDF)</b></td><td>245 mg 1×/Tag zum Essen</td><td>Niere und Knochen: Kreatinin/eGFR und Phosphat kontrollieren, bei Clearance &lt; 50 ml/min anpassen; Mittel der Wahl in der Schwangerschaft</td></tr>
-<tr><td><b>Tenofoviralafenamid (TAF)</b></td><td>25 mg 1×/Tag zum Essen</td><td>schonender für Niere und Knochen; keine Anpassung bis Clearance 15 ml/min; nicht mit Rifampicin, Carbamazepin, Johanniskraut</td></tr>
-<tr><td>PEG-Interferon α-2a</td><td>180 µg 1×/Woche s. c. über 48 Wochen</td><td>nur ausgewählt; Grippesymptome, Depression, Blutbildabfall; <b>verboten</b> bei dekompensierter Zirrhose, Schwangerschaft, schwerer Depression, Autoimmunkrankheit</td></tr></table>
-<p><b>Überwachung:</b> ALT und HBV-DNA alle 3–6 Monate, bis das Virus nicht mehr nachweisbar ist, danach alle 6–12 Monate. HBsAg etwa jährlich – verschwindet es, spricht man von <b>funktioneller Heilung</b>. Vor dem Start <b>HIV ausschließen</b>: Entecavir und Tenofovir wirken auch gegen HIV; allein gegeben entstehen resistente HI-Viren.</p>
-<p class="kt"><b>Merke:</b> Entecavir oder Tenofovir, täglich, langfristig. Nie eigenmächtig absetzen lassen – sonst droht ein schwerer Schub.</p>
-<p><b>Hepatitis D:</b> zusätzlich zur B-Therapie im Zentrum. <b>Bulevirtid</b> 2 mg/Tag s. c. blockiert den Eintritt in die Leberzelle (Gallensäure-Transporter; Gallensäuren im Blut steigen, ggf. Juckreiz). Alternative oder Partner: PEG-Interferon α.</p>
-<p class="kt"><b>Merke:</b> Bulevirtid = Türschloss für HDV. Der beste Schutz vor D ist die Impfung gegen B.</p>
-<p><b>Hepatitis C – jeder mit HCV-RNA wird behandelt.</b> Direkt antiviral wirksame Substanzen (DAA) greifen drei Virus-Eiweiße an. An der <b>Endung</b> erkennt man den Angriffspunkt: „-<b>p</b>revir“ = Protease (NS3/4A), „-<b>a</b>svir“ = NS5A, „-<b>b</b>uvir“ = Polymerase NS5B. Man kombiniert immer zwei, damit das Virus nicht resistent wird.</p>
-<table><tr><th>Schema (alle Genotypen)</th><th>Dosis</th><th>Dauer</th><th>Nicht geben bei</th></tr>
-<tr><td><b>Glecaprevir/Pibrentasvir</b></td><td>3 Tabletten zu 100/40 mg (= 300/120 mg) 1×/Tag <b>mit Mahlzeit</b></td><td>8 Wochen (unbehandelt, auch bei kompensierter Zirrhose)</td><td>Child-Pugh C (verboten), Child-Pugh B (nicht empfohlen), <b>Atorvastatin, Simvastatin</b>, Dabigatran, Ethinylestradiol, Rifampicin, Carbamazepin, Johanniskraut</td></tr>
-<tr><td><b>Sofosbuvir/Velpatasvir</b></td><td>400/100 mg 1×/Tag</td><td>12 Wochen</td><td>Rifampicin, Carbamazepin, Phenytoin, Johanniskraut; <b>Amiodaron</b> (lebensbedrohliche Bradykardie); hohe PPI-Dosen senken die Wirkung</td></tr></table>
-<p>Bei <b>dekompensierter</b> Zirrhose (Aszites, Enzephalopathie, Child-Pugh B/C) sind Protease-Hemmer tabu; dort gibt man Sofosbuvir/Velpatasvir, meist mit Ribavirin, im Zentrum. <b>Vor dem Start immer:</b> vollständige Medikamentenliste gegen eine Wechselwirkungsdatenbank prüfen, HBsAg und Anti-HBc bestimmen (Hepatitis B kann aufflammen, wenn C verschwindet), Fibrosegrad, Schwangerschaft ausschließen. Nebenwirkungen sind mild: Kopfschmerz, Müdigkeit.</p>
-<p class="kt"><b>Merke:</b> 8 Wochen Glecaprevir/Pibrentasvir oder 12 Wochen Sofosbuvir/Velpatasvir, Heilung &gt; 95 %. Kontrolle: HCV-RNA 12 Wochen nach Ende (SVR12).</p>
-<p><b>Nach der Heilung:</b> Anti-HCV bleibt positiv und schützt nicht; eine neue Ansteckung ist möglich. Bei fortgeschrittener Fibrose oder Zirrhose (F3/F4) bleibt das Krebsrisiko – Sonographie alle 6 Monate weiterführen.</p>
-<p class="kt"><b>Merke:</b> Virus weg heißt nicht Zirrhose weg. Früherkennung auf HCC läuft weiter.</p>
-<p><b>Impfung und Vorbeugung:</b></p>
-<ul><li><b>Hepatitis A:</b> Totimpfstoff, 2 Dosen im Abstand von etwa 6–12 Monaten: Reisende, Männer mit Sex mit Männern, chronisch Leberkranke, Personal in Kita, Küche, Labor und Abwasser. Nach Kontakt: Impfung so früh wie möglich, spätestens innerhalb von 14 Tagen.</li>
-<li><b>Hepatitis B:</b> alle Säuglinge (Sechsfachimpfstoff im Alter von 2, 4 und 11 Monaten); Erwachsene mit Risiko nach dem Schema 0–1–6 Monate. Bei medizinischem Personal Anti-HBs nach 4–8 Wochen:</li></ul>
-<table><tr><th>Anti-HBs nach Grundimmunisierung</th><th>Bedeutung</th><th>Was tun?</th></tr>
-<tr><td>≥ 100 IE/l</td><td>Responder, geschützt</td><td>nichts; nur bei besonders hohem beruflichem Risiko Kontrolle nach 10 Jahren</td></tr>
-<tr><td>10–99 IE/l</td><td>Low-Responder</td><td>sofort eine weitere Dosis, erneute Kontrolle nach 4–8 Wochen</td></tr>
-<tr><td>&lt; 10 IE/l</td><td>Non-Responder</td><td>HBsAg und Anti-HBc bestimmen (ist der Mensch chronisch infiziert?), sonst weitere Dosen mit Kontrolle</td></tr></table>
-<p class="kt"><b>Merke:</b> Ziel ist Anti-HBs ≥ 100 IE/l. Wer nicht anspricht, könnte unerkannt chronisch infiziert sein.</p>
-<p><b>Mutter und Kind:</b> Ist die Mutter HBsAg-positiv, bekommt das Neugeborene innerhalb von <b>12 Stunden</b> aktiv und passiv: Impfstoff und Hepatitis-B-Immunglobulin an verschiedenen Stellen. Ist ihr Status unbekannt, wird sofort geimpft und das Immunglobulin bei positivem Befund bis zum 7. Lebenstag nachgeholt. Stillen ist erlaubt.</p>
-<p class="kt"><b>Merke:</b> Impfung + Immunglobulin in 12 Stunden verhindert die Chronifizierung des Kindes. Stillen ja.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Situation A: Der gelbe Patient in der Notaufnahme</b></p>
-<p><b>Schritt 1 – Triage und erster Blick:</b> Die Pflege misst Blutdruck, Puls, Temperatur, Sättigung und Blutzucker. Gelbsucht mit Verwirrtheit, Blutung oder Schock wird sofort gesehen, ein wacher, stabiler Patient innerhalb der normalen Wartezeit. Sie prüfen als Erstes Orientierung und Asterixis.</p>
-<p><b>Schritt 2 – Blut, Zugang, Sonographie:</b> Sie ordnen Labor mit INR, Hepatitis-Serologie und Paracetamolspiegel an und machen oder veranlassen die Sonographie. Warum in dieser Reihenfolge? Der INR sagt, ob es gefährlich ist, die Sonographie, ob ein Verschluss vorliegt. Welches Virus es ist, ändert in der ersten Stunde nichts.</p>
-<p><b>Schritt 3 – Aufnehmen oder nach Hause?</b></p>
-<table><tr><th>Ambulant möglich</th><th>Stationär (Innere/Gastroenterologie)</th><th>Intensivstation, Transplantationszentrum</th></tr>
-<tr><td>wach, trinkt, INR normal, Kontrolle in 1–3 Tagen gesichert</td><td>Erbrechen, Austrocknung, INR ansteigend, Bilirubin sehr hoch, alter oder leberkranker Patient, Schwangerschaft, niemand zu Hause</td><td>INR ≥ 1,5 mit <b>jeder</b> Bewusstseinsstörung; Unterzuckerung, Azidose, Nierenversagen</td></tr></table>
-<p class="kt"><b>Merke:</b> Oberarzt sofort anrufen bei INR ≥ 1,5, Verwirrtheit, Unterzuckerung, Schwangerschaft oder Verdacht auf Paracetamol.</p>
-<p><b>Telefonat nach dem SBAR-Schema</b> (Situation, Hintergrund, Einschätzung, Empfehlung): „Herr M., 34, akute ikterische Hepatitis seit fünf Tagen, vermutlich B. ALT 1.840, Bilirubin 8,2, INR 1,3, wach und orientiert, kein Asterixis. Gallenwege schlank. Ich möchte ihn aufnehmen und den INR in 12 Stunden kontrollieren. Ab INR 1,5 würde ich mit Tenofovir beginnen und das Transplantationszentrum anrufen. Sind Sie einverstanden?“</p>
-<p><b>Schritt 4 – Anordnungen auf Station:</b> „Vitalwerte und Bewusstsein alle 6 Stunden, INR, Blutzucker und Kreatinin 12-stündlich, ALT und Bilirubin täglich. Kein Paracetamol, keine Schlafmittel. Bei Verdacht auf A oder E eigene Toilette, viruzide Händedesinfektion. Arzt rufen bei Schläfrigkeit, Zittern, Blutung, Blutzucker &lt; 70 mg/dl.“ Warum keine Schlafmittel? Sie können eine Enzephalopathie auslösen und verdecken sie zugleich.</p>
-<p><b>Schritt 5 – Melden:</b> Nach <b>§ 6 Infektionsschutzgesetz (IfSG)</b> melden Sie den Verdacht, die Erkrankung und den Tod an <b>akuter Virushepatitis namentlich</b> an das Gesundheitsamt, unverzüglich und spätestens innerhalb von <b>24 Stunden</b>. Sie warten nicht auf das Labor. Das Labor meldet nach § 7 zusätzlich seine Nachweise; bei HBV, HCV und HDV alle, also auch chronische. Die Schweigepflicht ist dadurch nicht verletzt, weil das Gesetz die Meldung verlangt; der Patient wird informiert. Wer an Hepatitis A oder E leidet, darf nicht mit Lebensmitteln arbeiten (§ 42) und nicht in Kita oder Schule (§ 34).</p>
-<p class="kt"><b>Merke:</b> Akute Virushepatitis: Arzt meldet schon den Verdacht, namentlich, in 24 Stunden. Chronische HBV- und HCV-Nachweise meldet das Labor.</p>
-<p><b>Schritt 6 – Gespräch mit dem Patienten:</b> „Ihre Leber ist durch ein Virus entzündet. Bei Erwachsenen heilt das fast immer von allein. Wir kontrollieren Ihr Blut, weil es in seltenen Fällen schwer wird. Bitte trinken Sie keinen Alkohol, nehmen Sie kein Paracetamol und benutzen Sie Kondome. Teilen Sie Rasierer und Zahnbürste nicht. Ihre Partnerin und die Menschen in Ihrem Haushalt sollten getestet und geimpft werden. Wenn Sie sehr schläfrig oder verwirrt werden oder bluten, rufen Sie die 112.“ Anfassen, Umarmen und gemeinsames Geschirr sind bei B und C unbedenklich.</p>
-<p><b>Schritt 7 – Entlassung und Arztbrief:</b> Virus und Serologie mit Datum, höchste und letzte ALT, INR-Verlauf, Meldung erfolgt, Kontakte informiert, nächste Blutkontrolle. Bei Hepatitis B <b>zwingend</b>: „Bitte HBsAg und Anti-HBs nach 6 Monaten kontrollieren.“ Ohne diesen Satz fällt die Chronifizierung nicht auf.</p>
-<p class="kt"><b>Merke:</b> Akute Hepatitis B ist erst abgeschlossen, wenn HBsAg nach 6 Monaten negativ und Anti-HBs positiv ist.</p>
-<p><b>Situation B: Sie stechen sich an einer gebrauchten Nadel</b></p>
-<ol><li><b>Sofort:</b> Arbeit unterbrechen. Blutfluss kurz fördern, aber die Wunde nicht quetschen; mit Antiseptikum gründlich spülen. Auge oder Mund: reichlich mit Wasser spülen.</li>
-<li><b>Sofort melden:</b> Durchgangsarzt (D-Arzt) oder Notaufnahme, Vorgesetzten informieren, Verbandbuch. Warum gleich? Es ist ein Arbeitsunfall; ohne Dokumentation wird eine spätere Infektion schwer anerkannt.</li>
-<li><b>Quelle klären:</b> Beim Indexpatienten mit Einwilligung HBsAg, Anti-HCV (ggf. HCV-RNA) und HIV-Test.</li>
-<li><b>Eigenes Blut:</b> Anti-HBs, Anti-HBc, HBsAg, Anti-HCV, ALT, HIV. Das ist der Ausgangswert: Er beweist, dass Sie vorher gesund waren.</li>
-<li><b>Schutz vor HBV nach der Tabelle</b>, möglichst sofort, spätestens innerhalb von 48 Stunden. HIV-Prophylaxe möglichst innerhalb von 2 Stunden (→ Thema HIV). Gegen HCV gibt es keine Prophylaxe.</li></ol>
-<table><tr><th>Impfstatus / aktueller Anti-HBs-Wert</th><th>Impfstoff</th><th>Immunglobulin</th></tr>
-<tr><td>vollständig geimpft und Anti-HBs ≥ 100 IE/l <b>in den letzten 10 Jahren</b> gemessen</td><td>nein</td><td>nein</td></tr>
-<tr><td>sonst sofort testen: ≥ 100 IE/l</td><td>nein</td><td>nein</td></tr>
+<tr><td>A</td><td><b>Anti-HAV-IgM</b></td><td>IgG = Schutz</td></tr>
+<tr><td>B</td><td><b>HBsAg und Anti-HBc</b> (mit IgM)</td><td>HBsAg positiv: HBeAg, HBV-DNA, Anti-HDV</td></tr>
+<tr><td>C</td><td><b>Anti-HCV</b>; frischer Verdacht: sofort HCV-RNA</td><td>Positiv → <b>HCV-RNA</b>. Anti-HCV erst nach 7–8 Wochen positiv</td></tr>
+<tr><td>D</td><td>Anti-HDV</td><td>Positiv → HDV-RNA</td></tr>
+<tr><td>E</td><td>Anti-HEV-IgM</td><td>Immunsuppression: HEV-RNA</td></tr></table>
+<table><tr><th>Hepatitis B</th><th>HBsAg</th><th>Anti-HBc</th><th>IgM</th><th>Anti-HBs</th></tr>
+<tr><td>Akut</td><td>+</td><td>+</td><td><b>+</b></td><td>−</td></tr>
+<tr><td>Chronisch</td><td><b>+ &gt; 6 Monate</b></td><td>+</td><td>− (selten schwach +)</td><td>−</td></tr>
+<tr><td>Ausgeheilt</td><td>−</td><td><b>+</b></td><td>−</td><td><b>+</b></td></tr>
+<tr><td>Geimpft</td><td>−</td><td><b>−</b></td><td>−</td><td><b>+</b></td></tr>
+<tr><td>Diagnostisches Fenster</td><td>−</td><td>+</td><td><b>+</b></td><td>−</td></tr></table>
+<p>Nur Anti-HBc positiv: HBV-DNA bestimmen. Sie zeigt die Vermehrung sicherer als HBeAg, das manchen aktiven Varianten fehlt.</p>
+<p><b>Schritt 4 – Chronisch: Wie viel Fibrose?</b> Elastographie misst die Lebersteifigkeit, falsch hoch bei frischer Entzündung.Biopsie nur bei unklaren Befunden.</p>
+<p><b>Suchtest:</b> einmal ab 35 Jahren, in der Schwangerschaft (HBsAg), vor Rituximab, Chemotherapie oder starker Immunsuppression.</p>
+<p class="kt"><b>Merke:</b> HBsAg = infiziert, Anti-HBs = geschützt, Anti-HBc = Kontakt mit dem echten Virus.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td><b>Akute Virushepatitis</b></td><td>Vorboten, ALT &gt; AST, schlanke Gallenwege, Virustest positiv</td></tr>
+<tr><td><b>Paracetamol-Vergiftung</b></td><td>Oft &gt; 5.000 U/l, früh INR ↑; sofort Acetylcystein</td></tr>
+<tr><td>Medikamente (Amoxicillin/Clavulansäure, Isoniazid)</td><td>Auch Wochen nach Einnahme; besser nach Absetzen</td></tr>
+<tr><td>Alkoholische Hepatitis</td><td>AST/ALT ≥ 2, γ-GT und MCV ↑</td></tr>
+<tr><td><b>Autoimmunhepatitis</b></td><td>Meist Frauen, IgG ↑, ANA, SMA oder LKM; Glukokortikoid plus Azathioprin</td></tr>
+<tr><td>Schockleber</td><td>Vorher Schock; ALT, AST, LDH sehr hoch, rascher Abfall</td></tr>
+<tr><td>EBV, CMV</td><td>Angina, Lymphknoten, große Milz</td></tr>
+<tr><td>Verschluss, Cholangitis</td><td>AP, γ-GT führend, weite Gänge; Fieber + Schmerz + Ikterus</td></tr>
+<tr><td>Morbus Wilson</td><td>Unter 40 Jahren, Coeruloplasmin ↓, Neurologie, Hämolyse</td></tr>
+<tr><td>Malaria, Leptospirose</td><td>Tropenreise; Gewässer, Ratten</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei Fieber und Ikterus nach Tropenreise zuerst Malaria ausschließen.</p>` },
+    { h: '9. Therapie', html: `<p><b>Akut A, E und unkomplizierte B:</b> unterstützen, denn B heilt bei Erwachsenen in über 95 % von selbst.</p>
+<ul><li>Schonen nach Befinden, <b>kein Alkohol</b>, kein Paracetamol, unnötige Medikamente absetzen, <b>keine Glukokortikoide</b>.</li>
+<li>Übelkeit: Metoclopramid 10 mg, höchstens 3×/Tag, höchstens 5 Tage.</li>
+<li>ALT, Bilirubin, INR anfangs alle 1–3 Tage.</li>
+<li><b>Akute B mit INR ≥ 1,5:</b> sofort Entecavir oder Tenofovir, Transplantationszentrum anrufen.</li>
+<li><b>Akute C:</b> behandeln, weil sie sonst meist chronisch wird.</li></ul>
+<p><b>Chronische B – wen behandeln?</b> <span class="tag new">NEU</span> EASL 2025: Bei jeder nachweisbaren HBV-DNA kommt eine Therapie infrage. Klar behandeln:</p>
+<ul><li>HBV-DNA ≥ 2.000 IU/ml <b>und</b> ALT erhöht und/oder deutliche Fibrose</li>
+<li><b>Zirrhose</b> mit jeder nachweisbaren HBV-DNA</li>
+<li>HCC in der Familie, Krankheit außerhalb der Leber, geplante starke Immunsuppression</li>
+<li>Schwangerschaft mit HBV-DNA &gt; 200.000 IU/ml: Tenofovir schützt das Kind</li></ul>
+<p>Beobachten darf man unter 30 Jahren bei normaler ALT, ohne Fibrose und ohne HCC in der Familie.</p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Beachten</th></tr>
+<tr><td><b>Entecavir</b></td><td>0,5 mg 1×/Tag; 1 mg bei dekompensierter Leber</td><td>Clearance &lt; 50 ml/min: Dosis senken; nicht in der Schwangerschaft</td></tr>
+<tr><td><b>Tenofovirdisoproxil (TDF)</b></td><td>245 mg 1×/Tag zum Essen</td><td>Niere (eGFR), Phosphat; &lt; 50 ml/min anpassen; Wahl in der Schwangerschaft</td></tr>
+<tr><td><b>Tenofoviralafenamid (TAF)</b></td><td>25 mg 1×/Tag zum Essen</td><td>Schont Niere und Knochen; nicht mit Rifampicin, Carbamazepin, Johanniskraut</td></tr>
+<tr><td>PEG-Interferon α-2a</td><td>180 µg 1×/Woche s. c., 48 Wochen</td><td>Selten; <b>verboten</b> bei dekompensierter Zirrhose, Schwangerschaft, schwerer Depression, Autoimmunkrankheit</td></tr></table>
+<p>Vorher <b>HIV ausschließen</b>, sonst entstehen resistente HI-Viren. ALT und HBV-DNA alle 3–6 Monate prüfen. Verschwindet das HBsAg, spricht man von funktioneller Heilung. Nie eigenmächtig absetzen: schwerer Schub.</p>
+<p><b>Hepatitis D:</b> zusätzlich Bulevirtid 2 mg/Tag s. c. im Zentrum; es blockiert den Eintritt in die Leberzelle.</p>
+<p><b>Hepatitis C – jeder mit HCV-RNA wird behandelt.</b> Zwei Mittel hemmen verschiedene Virus-Eiweiße: „-previr“ NS3/4A, „-asvir“ NS5A, „-buvir“ NS5B.</p>
+<table><tr><th>Schema</th><th>Dosis, Dauer</th><th>Nicht geben bei</th></tr>
+<tr><td><b>Glecaprevir/ Pibrentasvir</b></td><td>300/120 mg (3 Tabletten) 1×/Tag <b>mit Mahlzeit</b>, 8 Wochen (unbehandelt)</td><td>Child-Pugh B/C, <b>Atorvastatin, Simvastatin</b>, Dabigatran, Ethinylestradiol, Rifampicin, Carbamazepin, Johanniskraut</td></tr>
+<tr><td><b>Sofosbuvir/ Velpatasvir</b></td><td>400/100 mg 1×/Tag, 12 Wochen</td><td><b>Amiodaron</b> (Bradykardie), Rifampicin, Carbamazepin, Phenytoin, Johanniskraut; hohe PPI-Dosen schwächen</td></tr></table>
+<ul><li><b>Vorher:</b> Wechselwirkungen, HBsAg und Anti-HBc (B kann aufflammen), Fibrose, Schwangerschaft prüfen.</li>
+<li><b>Dekompensierte Zirrhose:</b> kein „-previr“, sondern Sofosbuvir/Velpatasvir, meist mit Ribavirin, im Zentrum.</li>
+<li><b>Erfolg:</b> HCV-RNA 12 Wochen nach Ende negativ, über 95 %. Anti-HCV bleibt positiv und schützt nicht.</li></ul>
+<p><b>Impfung:</b></p>
+<ul><li><b>A:</b> 2 Dosen im Abstand von 6–12 Monaten; nach Kontakt innerhalb von 14 Tagen.</li>
+<li><b>B:</b> Säuglinge mit 2, 4, 11 Monaten; Erwachsene mit Risiko 0–1–6 Monate. Ziel: Anti-HBs ≥ 100 IE/l.</li>
+<li><b>Mutter HBsAg-positiv:</b> Kind bekommt in <b>12 Stunden</b> Impfung und Immunglobulin. Stillen erlaubt.</li></ul>
+<p class="kt"><b>Merke:</b> HBV-DNA, ALT und Fibrose entscheiden bei B; bei C zählt allein die nachweisbare HCV-RNA.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage:</b> Gelbsucht mit Verwirrtheit, Blutung oder Schock sofort sehen.</li>
+<li><b>Labor mit INR, Serologie, Sonographie</b></li>
+<li><b>Wohin?</b> Wach, trinkt, INR normal, Kontrolle in 1–3 Tagen: ambulant. Erbrechen, INR steigend, Schwangerschaft: Station. INR ≥ 1,5 mit Bewusstseinsstörung: Intensivstation, Transplantationszentrum.</li>
+<li><b>Oberarzt sofort anrufen</b> bei INR ≥ 1,5, Verwirrtheit, Unterzuckerung, Schwangerschaft, Verdacht auf Paracetamol. SBAR: „34 Jahre, akute Hepatitis, ALT 1.840, INR 1,3, wach. Aufnahme, INR in 12 Stunden. Einverstanden?“</li>
+<li><b>Station:</b> Bewusstsein alle 6 Stunden, INR und Blutzucker 12-stündlich. Keine Schlafmittel, sie verdecken eine Enzephalopathie.</li>
+<li><b>Melden</b> (§ 6 IfSG): schon den Verdacht auf akute Virushepatitis, namentlich, in <b>24 Stunden</b> ans Gesundheitsamt. Bei A oder E: keine Arbeit mit Lebensmitteln oder in der Kita.</li>
+<li><b>Aufklären:</b> „Ihre Leber ist durch ein Virus entzündet, das heilt meist von allein. Kein Alkohol, kein Paracetamol, Kondome benutzen. Partner und Haushalt testen und impfen lassen. Bei Verwirrtheit oder Blutung rufen Sie die 112.“</li>
+<li><b>Arztbrief</b> bei B: „HBsAg und Anti-HBs nach 6 Monaten kontrollieren“, sonst übersieht man die Chronifizierung.</li></ol>
+<p><b>Nadelstich bei Ihnen selbst:</b></p>
+<ol><li>Kurz bluten lassen, nicht quetschen, Antiseptikum.</li>
+<li>Sofort zum Durchgangsarzt oder in die Notaufnahme, denn es ist ein Arbeitsunfall.</li>
+<li>Blut des Indexpatienten (mit Einwilligung) und eigenes Blut auf HBV, HCV, HIV testen.</li>
+<li>HBV-Schutz spätestens in 48 Stunden, HIV-Prophylaxe möglichst in 2 Stunden. Gegen HCV gibt es keine.</li></ol>
+<table><tr><th>Anti-HBs</th><th>Impfstoff</th><th>Immunglobulin</th></tr>
+<tr><td>Geimpft und ≥ 100 IE/l (in den letzten 10 Jahren oder jetzt)</td><td>nein</td><td>nein</td></tr>
 <tr><td>10–99 IE/l</td><td><b>ja</b></td><td>nein</td></tr>
-<tr><td>&lt; 10 IE/l oder Wert nicht innerhalb von 48 Stunden da</td><td><b>ja</b></td><td><b>ja</b></td></tr>
-<tr><td>nicht geimpft oder bekannter Non-Responder</td><td><b>ja</b></td><td><b>ja</b></td></tr></table>
-<p>Das Immunglobulin gibt man, wenn die Quelle HBsAg-positiv oder unbekannt ist. Dosis: 0,06 ml/kg i. m. (höchstens 5 ml) oder je nach Präparat 6–12 IE/kg i. v., an einer anderen Stelle als die Impfung. <b>HCV-Kontrolle:</b> HCV-RNA nach 2–4 Wochen, bei negativem Befund erneut nach 6–8 Wochen; Anti-HCV und ALT nach 12 und 24 Wochen.</p>
-<p><b>Risiko pro Stich</b> (ungeschützt, positive Quelle): Hepatitis B bis etwa 30 %, Hepatitis C unter 1 % (in Europa etwa 0,4 %), HIV etwa 0,3 %. Alte Merkregel „30 – 3 – 0,3“: Der HCV-Wert ist heute niedriger.</p>
-<p class="kt"><b>Merke:</b> Nadelstich: bluten lassen, desinfizieren, melden, Quelle testen, eigenes Blut, Schutz in Stunden. Anti-HBs entscheidet: 100 nichts, 10–99 impfen, unter 10 impfen plus Immunglobulin.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Akutes Leberversagen</b> bedeutet: Gelbsucht, Gerinnungsstörung (INR ≥ 1,5) und Enzephalopathie bei einem Menschen <b>ohne</b> vorherige Leberkrankheit. Die Reihenfolge der Maßnahmen:</p>
-<ol><li><b>ABCDE</b> (Atemweg, Atmung, Kreislauf, Bewusstsein, Exposition), Monitor, Intensivstation, Oberarzt. Bei tiefer Bewusstlosigkeit Intubation, weil der Patient sonst Mageninhalt einatmet.</li>
-<li><b>Glukose</b> stündlich messen und i. v. geben: Die Leber kann keinen Zucker mehr freisetzen.</li>
-<li><b>Acetylcystein</b> i. v., sobald Paracetamol möglich ist – nicht auf den Spiegel warten.</li>
-<li><b>Ursache behandeln:</b> bei Hepatitis B sofort Entecavir oder Tenofovir.</li>
-<li><b>Früh ein Transplantationszentrum anrufen</b>, schon bei beginnender Verwirrtheit. Danach ist der Transport gefährlicher.</li>
-<li><b>Kein Plasma „für den INR“</b> ohne Blutung oder Eingriff: Der INR ist Ihr wichtigster Verlaufswert, Plasma verfälscht ihn.</li>
-<li>Hirnödem, Infektion, Nierenversagen und Blutung früh suchen.</li></ol>
-<p class="kt"><b>Merke:</b> Leberversagen: Intensivstation, Glukose, Acetylcystein bei Paracetamolverdacht, Zentrum anrufen, INR nicht mit Plasma verschönern.</p>
-<table><tr><th>Komplikation</th><th>Woran Sie sie erkennen</th><th>Was Sie tun</th></tr>
-<tr><td><b>Chronifizierung</b></td><td>HBsAg oder HCV-RNA nach 6 Monaten noch positiv</td><td>Gastroenterologie/Hepatologie, Therapie prüfen</td></tr>
-<tr><td><b>Zirrhose</b></td><td>Thrombozyten ↓, INR ↑, Aszites, Leber steif</td><td>ÖGD bzw. Risikoabschätzung für Varizen, HCC-Früherkennung</td></tr>
-<tr><td><b>HCC</b></td><td>meist stumm; Herd in der Sonographie, AFP ↑ möglich</td><td>Kontrastmittel-MRT oder -CT, Tumorkonferenz</td></tr>
-<tr><td><b>HBV-Reaktivierung</b></td><td>ALT- und HBV-DNA-Anstieg unter oder nach Immunsuppression</td><td>sofort Entecavir/Tenofovir; besser vorher Prophylaxe, nach dem Ende der Immunsuppression mindestens 12 Monate weiter, nach Rituximab länger</td></tr>
-<tr><td>Schub nach Absetzen der HBV-Tabletten</td><td>ALT stark ↑, Ikterus Wochen bis Monate später</td><td>Therapie wieder beginnen; Absetzen nur im Zentrum</td></tr>
-<tr><td>HDV-Superinfektion</td><td>bekannte Hepatitis B verschlechtert sich plötzlich</td><td>Anti-HDV, HDV-RNA</td></tr>
-<tr><td>Posthepatitisches Syndrom</td><td>Müdigkeit über Monate bei normalen Werten</td><td>erklären, begleiten, andere Ursachen ausschließen</td></tr></table>
-<p><b>HCC-Früherkennung:</b> Sonographie der Leber alle <b>6 Monate</b>, AFP ergänzend möglich. Wer? Alle mit Zirrhose, alle mit fortgeschrittener Fibrose sowie Hepatitis-B-Patienten mit erhöhtem Risiko (Risikoscore, HCC in der Familie). Sie läuft auch unter erfolgreicher Therapie weiter.</p>
-<p class="kt"><b>Merke:</b> Sonographie alle 6 Monate bei Zirrhose – und bei Hepatitis B mit Risiko auch ohne Zirrhose.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b></p>
-<ol><li><b>Definition:</b> Entzündung der Leber, akut unter, chronisch über 6 Monate.</li>
-<li><b>Viren ordnen:</b> A/E fäkal-oral und akut; B/C/D über Blut und Körperflüssigkeiten, können chronisch werden.</li>
-<li><b>Schwere:</b> Bewusstsein, INR, Blutzucker.</li>
-<li><b>Ursache:</b> Serologie, Sonographie, Medikamente und Alkohol.</li>
-<li><b>Therapie:</b> akut unterstützend; B Entecavir oder Tenofovir; C direkt wirksame Mittel.</li>
-<li><b>Melden, Kontakte, Impfung.</b> Diese drei Punkte vergessen die meisten.</li></ol>
-<p><b>Beliebte Nachfragen:</b> „Was ist das diagnostische Fenster?“ – HBsAg schon weg, Anti-HBs noch nicht da; nur Anti-HBc ist positiv. „Wer ist ansteckender: HBeAg-positiv oder -negativ?“ – meist HBeAg-positiv, sicher sagt es die HBV-DNA. „Warum schützt die B-Impfung vor D?“ – D braucht das HBsAg. „Warum ist HBcAg im Blut nicht messbar?“ – es bleibt in der Leberzelle. „Wie oft kann man Hepatitis C bekommen?“ – mehrmals, es gibt keine Immunität. „Dürfen HBV-Infizierte als Arzt arbeiten?“ – ja, bei niedriger Viruslast ohne Einschränkung; bei hoher Viruslast und verletzungsträchtigen Eingriffen entscheidet der Betriebsarzt mit einem Gremium.</p>
-<p><b>Typische Fehler:</b> Anti-HCV mit aktiver Infektion gleichsetzen; aus Anti-HBs allein auf eine durchgemachte Infektion schließen; Interferon als Therapie der ersten Wahl nennen; den INR vergessen; die Meldung erst nach dem Laborergebnis machen; Kortison bei Virushepatitis geben.</p>
-<p class="kt"><b>Merke:</b> Erster Satz beim gelben Patienten: „Ich prüfe zuerst Bewusstsein und Gerinnung, um ein akutes Leberversagen zu erkennen.“</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AFP</dt><dd>Alpha-Fetoprotein (Tumormarker)</dd><dt>ALT / AST</dt><dd>Alanin- / Aspartat-Aminotransferase (GPT / GOT)</dd><dt>ANA / SMA / LKM</dt><dd>antinukleäre Antikörper / Antikörper gegen glatte Muskulatur / gegen Leber-Nieren-Mikrosomen</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>CHE</dt><dd>Cholinesterase</dd><dt>CMV / EBV</dt><dd>Zytomegalievirus / Epstein-Barr-Virus</dd><dt>DAA</dt><dd>direkt antiviral wirksame Substanzen</dd><dt>EASL</dt><dd>European Association for the Study of the Liver</dd><dt>γ-GT</dt><dd>Gamma-Glutamyltransferase</dd><dt>HAV, HBV, HCV, HDV, HEV</dt><dd>Hepatitis-A- bis Hepatitis-E-Virus</dd><dt>HBsAg / HBcAg / HBeAg</dt><dd>Oberflächen- / Kern- / e-Antigen des Hepatitis-B-Virus</dd><dt>HCC</dt><dd>hepatozelluläres Karzinom</dd><dt>IE, IU</dt><dd>internationale Einheiten</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>IgG / IgM</dt><dd>Immunglobulin G / M</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>PEG</dt><dd>Polyethylenglykol</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>SVR12</dt><dd>anhaltendes virologisches Ansprechen 12 Wochen nach Therapieende</dd><dt>TDF / TAF</dt><dd>Tenofovirdisoproxil / Tenofoviralafenamid</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd></dl>` }
+<tr><td>&lt; 10 IE/l, Wert nicht in 48 Stunden da, ungeimpft, Non-Responder</td><td><b>ja</b></td><td><b>ja</b>, 0,06 ml/kg i. m. (höchstens 5 ml)</td></tr></table>
+<p>Immunglobulin nur, wenn die Quelle HBsAg-positiv oder unbekannt ist. Risiko pro Stich: HBV bis 30 %, HCV unter 1 %, HIV 0,3 %.</p>
+<p class="kt"><b>Merke:</b> Akute Hepatitis B ist erst abgeschlossen, wenn HBsAg nach 6 Monaten negativ und Anti-HBs positiv ist.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Akutes Leberversagen</b> = Gelbsucht, INR ≥ 1,5 und Enzephalopathie ohne frühere Leberkrankheit:</p>
+<ol><li><b>ABCDE</b>, Monitor, Intensivstation, Oberarzt. Bei tiefer Bewusstlosigkeit intubieren (Aspiration).</li>
+<li><b>Glukose</b> stündlich messen und i. v. geben: Die Leber setzt keinen Zucker frei.</li>
+<li><b>Acetylcystein</b> i. v., sobald Paracetamol möglich ist; nicht auf den Spiegel warten.</li>
+<li>Bei Hepatitis B sofort Entecavir oder Tenofovir.</li>
+<li><b>Früh Transplantationszentrum anrufen</b>, schon bei beginnender Verwirrtheit.</li>
+<li><b>Kein Plasma</b> ohne Blutung oder Eingriff, denn es verfälscht den INR.</li></ol>
+<table><tr><th>Komplikation</th><th>Was tun?</th></tr>
+<tr><td><b>Zirrhose</b></td><td>Varizen abklären (ÖGD)</td></tr>
+<tr><td><b>HCC</b></td><td>Herd: Kontrastmittel-MRT oder CT. Früherkennung: Sonographie alle 6 Monate, AFP möglich</td></tr>
+<tr><td><b>HBV-Reaktivierung</b></td><td>Sofort Entecavir/Tenofovir; besser Prophylaxe bis mindestens 12 Monate nach Immunsuppression, nach Rituximab länger</td></tr>
+<tr><td>Hepatitis B plötzlich schlechter</td><td>An HDV denken</td></tr></table>
+<p class="kt"><b>Merke:</b> Früherkennung alle 6 Monate bei F3/F4, auch nach HCV-Heilung, und bei Hepatitis B mit Risiko auch ohne Zirrhose.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → Viren ordnen (A/E, B/C/D) → Schwere (Bewusstsein, INR, Blutzucker) → Serologie, Sonographie, Medikamente → Therapie → Meldung, Kontakte, Impfung.</p>
+<ul><li>„Diagnostisches Fenster?“ – HBsAg schon weg, Anti-HBs noch nicht da; nur Anti-HBc positiv.</li>
+</ul>
+<p><b>Häufige Fehler:</b> Anti-HCV mit aktiver Infektion gleichsetzen, INR vergessen, Kortison geben.</p>
+<p class="kt"><b>Merke:</b> „Ich prüfe zuerst Bewusstsein und Gerinnung, um ein akutes Leberversagen zu erkennen.“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AFP</dt><dd>Alpha-Fetoprotein (Tumormarker)</dd><dt>ALT / AST</dt><dd>Alanin- / Aspartat-Aminotransferase (GPT / GOT)</dd><dt>ANA / SMA / LKM</dt><dd>antinukleäre Antikörper / Antikörper gegen glatte Muskulatur / gegen Leber-Nieren-Mikrosomen</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>CMV / EBV</dt><dd>Zytomegalievirus / Epstein-Barr-Virus</dd><dt>EASL</dt><dd>European Association for the Study of the Liver</dd><dt>γ-GT</dt><dd>Gamma-Glutamyltransferase</dd><dt>HAV, HBV, HCV, HDV, HEV</dt><dd>Hepatitis-A- bis Hepatitis-E-Virus</dd><dt>HBsAg / HBcAg / HBeAg</dt><dd>Oberflächen- / Kern- / e-Antigen des Hepatitis-B-Virus</dd><dt>HCC</dt><dd>hepatozelluläres Karzinom</dd><dt>IE, IU</dt><dd>internationale Einheiten</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>IgG / IgM</dt><dd>Immunglobulin G / M</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>PEG</dt><dd>Polyethylenglykol</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TDF / TAF</dt><dd>Tenofovirdisoproxil / Tenofoviralafenamid</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd></dl>` }
   ],
   summary: [
     { h: 'Überblick & gemeinsame Klinik', points: [

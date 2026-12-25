@@ -9,159 +9,147 @@ STUDY_CONTENT.add({
   ],
   sources: ['444 S. 162–164', '50 EKG-Fälle S. 119, 150–151', 'EKG-Kurs S. 26, 64, 93–96, 209'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Das Herz besteht aus drei Schichten und liegt in einem Beutel. Die <b>Perikarditis</b> ist die Entzündung dieses Herzbeutels (Perikard). Die <b>Myokarditis</b> ist die Entzündung des Herzmuskels (Myokard). Beide haben oft denselben Auslöser, meist ein Virus, und treten häufig zusammen auf. Die europäische Leitlinie fasst sie deshalb seit 2025 unter einem Oberbegriff zusammen: <b>inflammatorisches myoperikardiales Syndrom</b> (IMPS). Das ist eine vorläufige Sammeldiagnose, bis klar ist, welche Schicht betroffen ist.</p>
-<p class="kt"><b>Merke:</b> Perikarditis = Herzbeutel, Myokarditis = Herzmuskel. Häufig besteht eine Mischform.</p>
-<p><b>Warum das Thema klinisch wichtig ist:</b> Der typische Patient ist jung, vorher gesund und kommt mit Brustschmerz und einem auffälligen EKG in die Notaufnahme. Sie müssen dann drei Fragen klären: <b>Ist es doch ein Herzinfarkt?</b> <b>Ist der Herzmuskel beteiligt?</b> (Dann drohen Rhythmusstörungen und Herzschwäche.) <b>Gibt es einen Erguss, der das Herz zusammendrückt?</b> Die reine Perikarditis verläuft meist gutartig. Die Myokarditis ist dagegen eine wichtige Ursache des plötzlichen Herztods bei jungen Menschen.</p>
-<p class="kt"><b>Merke:</b> Drei Kernfragen: Infarkt ausgeschlossen? Herzmuskel beteiligt (Troponin, Echo)? Erguss oder Tamponade (Echo)?</p>
-<p><b>Die Namen der Mischformen</b> werden in der Klinik oft ungenau benutzt. Nach ESC 2025 gilt: Bei der <b>Myoperikarditis</b> führt die Perikarditis; Troponin ist erhöht, aber die Pumpfunktion ist normal. Man behandelt wie eine Perikarditis. Bei der <b>Perimyokarditis</b> führt die Myokarditis; Troponin ist erhöht und die Pumpfunktion ist neu gestört. Man behandelt wie eine Myokarditis.</p>
-<p class="kt"><b>Merke:</b> Das Echo entscheidet: Troponin hoch und Pumpfunktion normal = Myoperikarditis; Pumpfunktion gestört = Perimyokarditis.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Aufbau des Herzbeutels:</b> Das Perikard hat zwei Blätter. Das innere Blatt liegt direkt auf dem Herzen (viszerales Blatt, Epikard). Das äußere Blatt ist mit einer festen, kaum dehnbaren Bindegewebshülle verbunden (parietales Blatt). Dazwischen liegt ein schmaler Spalt mit etwa 15–50 ml Flüssigkeit. Sie wirkt wie ein Schmierfilm, damit das Herz bei jedem Schlag reibungsarm gleitet. Das äußere Blatt ist schmerzempfindlich; der Schmerz wird über den Nervus phrenicus geleitet, der auch das Zwerchfell versorgt.</p>
-<p class="kt"><b>Merke:</b> Zwei Blätter, wenig Flüssigkeit, harte Außenhülle. Der Nervus phrenicus erklärt den Schmerz an Schulter und Trapeziusrand.</p>
-<p><b>Warum die harte Hülle gefährlich werden kann:</b> Sammelt sich Flüssigkeit <i>schnell</i> an, kann sich die Hülle nicht dehnen. Schon 100–200 ml können dann das Herz zusammendrücken. Sammelt sie sich über Wochen an, dehnt sich die Hülle langsam, und auch mehr als ein Liter wird manchmal erstaunlich gut vertragen. Entscheidend ist also vor allem die <b>Geschwindigkeit</b>, nicht nur die Menge.</p>
-<p class="kt"><b>Merke:</b> Bei der Tamponade zählt, wie schnell der Erguss entsteht: Kleine Menge, schnell = gefährlich.</p>
-<p><b>Aufbau der Herzwand:</b> Von innen nach außen liegen Endokard, Myokard und Epikard. Eine Durchblutungsstörung schädigt zuerst die Innenschicht (subendokardial), denn dort ist die Versorgung am schlechtesten. Eine Entzündung des Herzbeutels greift dagegen von <i>außen</i> auf die Außenschicht über (subepikardial). Dieser Unterschied erklärt später das EKG und das Muster im Kardio-MRT.</p>
-<p class="kt"><b>Merke:</b> Ischämie beginnt innen, Perikarditis greift von außen an.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Wie eine Perikarditis entsteht:</b> Ein Reiz, meist ein Virus oder die Immunreaktion darauf, entzündet die Blätter. Gefäße werden durchlässig, Fibrin lagert sich ab, die Oberflächen werden rau. Reiben die rauen Blätter ohne viel Flüssigkeit aneinander, spricht man von einer <b>trockenen (fibrinösen) Perikarditis</b>: Sie macht starke Schmerzen und ein Reibegeräusch. Tritt viel Flüssigkeit aus, entsteht die <b>feuchte (exsudative) Perikarditis</b>. Die Flüssigkeit trennt die Blätter: Schmerz und Reiben nehmen ab, die Herztöne werden leiser. Der Patient wirkt dann „besser“, obwohl die Lage gefährlicher wird.</p>
-<p class="kt"><b>Merke:</b> Trocken = Schmerz und Reiben. Feucht = weniger Schmerz, leise Töne, Tamponadegefahr.</p>
-<table><tr><th>Ursache der Perikarditis</th><th>Beispiele und Hinweise</th></tr>
-<tr><td>Viral oder idiopathisch</td><td>In Industrieländern am häufigsten: Coxsackie, Echo-, Adeno-, Influenzaviren, SARS-CoV-2; „idiopathisch“ heißt: keine Ursache gefunden, meist vermutlich viral</td></tr>
-<tr><td>Bakteriell</td><td>Tuberkulose (weltweit wichtig; Herkunft, Gewichtsverlust, Nachtschweiß); eitrig durch Staphylokokken oder Streptokokken (schwer krank)</td></tr>
-<tr><td>Autoimmun</td><td>SLE, rheumatoide Arthritis, rheumatisches Fieber</td></tr>
-<tr><td>Nach Herzschädigung</td><td>Pericarditis epistenocardica (Tage 1–3 nach Infarkt); Dressler-Syndrom und Postkardiotomiesyndrom (Wochen später, autoimmun)</td></tr>
-<tr><td>Stoffwechsel</td><td>Urämie bei schwerer Niereninsuffizienz: Grund für eine dringliche Dialyse</td></tr>
-<tr><td>Tumor, Bestrahlung</td><td>Vor allem Lungen- und Mammakarzinom, Lymphome; oft großer, blutiger Erguss</td></tr>
-<tr><td>Verletzung, Eingriff, Aorta</td><td>Trauma, Schrittmacher- oder Katheterperforation, Aortendissektion: Blut im Herzbeutel (Hämoperikard)</td></tr></table>
-<p class="kt"><b>Merke:</b> Meist viral oder idiopathisch. Großer Erguss, schleichender Beginn oder Fieber > 38 °C sprechen für eine andere, behandlungsbedürftige Ursache.</p>
-<p><b>Wie eine Myokarditis entsteht:</b> Man kann drei Phasen unterscheiden. (1) Das Virus gelangt nach einem Atemwegs- oder Darminfekt in Herzmuskelzellen und schädigt sie direkt. (2) Das Immunsystem greift infizierte und manchmal auch gesunde Herzmuskelzellen an. (3) Entweder heilt die Entzündung aus, oder sie bleibt bestehen: Zellen gehen unter, Narben entstehen, die linke Kammer erweitert sich. Dann liegt eine <b>dilatative Kardiomyopathie</b> vor. Aus Entzündung und Narben entstehen auch elektrische Störstellen, die Rhythmusstörungen auslösen.</p>
-<p class="kt"><b>Merke:</b> Virus → Immunreaktion → Heilung oder Narbe. Narben erklären Herzschwäche und Rhythmusstörungen.</p>
-<p><b>Weitere Ursachen der Myokarditis:</b> Diphtherie und Borreliose (bei Borreliose typisch: AV-Block); Autoimmunkrankheiten, Kollagenosen und Vaskulitiden; Sarkoidose; <b>Medikamente und Gifte</b> wie Checkpoint-Inhibitoren (Krebs-Immuntherapie), Anthrazykline und Alkohol; selten nach mRNA-Impfung, vor allem bei jungen Männern wenige Tage nach der 2. Dosis und meist mild. Die sehr seltene <b>Riesenzellmyokarditis</b> verläuft innerhalb von Tagen bis Wochen lebensbedrohlich.</p>
-<p class="kt"><b>Merke:</b> Immer nach Infekt, Reise, Zecke, Impfung, Medikamenten (Immuntherapie!) und Autoimmunerkrankung fragen.</p>` },
-    { h: '4. Klinik', html: `<p><b>Perikarditis:</b> Leitsymptom ist ein plötzlich beginnender, <b>scharfer, stechender Schmerz hinter dem Brustbein</b>, den etwa neun von zehn Patienten haben. Er nimmt beim Einatmen, Husten, Schlucken und <b>im Liegen</b> zu und bessert sich <b>im Sitzen mit vorgebeugtem Oberkörper</b>. Warum? Im Liegen drückt das Herz auf die entzündeten hinteren Perikardabschnitte; beim Vorbeugen lässt dieser Druck nach. Die Ausstrahlung zum Trapeziusrand oder zur linken Schulter passt zum Nervus phrenicus. Oft gibt es leichtes Fieber und einen Infekt ein bis drei Wochen vorher.</p>
-<p class="kt"><b>Merke:</b> Stechend, atemabhängig, schlimmer im Liegen, besser im Vorbeugen = Perikarditis.</p>
-<p><b>Myokarditis:</b> Das Bild ist sehr verschieden, und das macht sie gefährlich. Man kann vier Verlaufsformen unterscheiden:</p>
-<ul><li><b>Wenig oder keine Beschwerden:</b> Müdigkeit, Leistungsknick, „der Infekt geht nicht weg“.</li>
+    { h: '1. Einführung', html: `<p>Bei der <b>Perikarditis</b> ist der Herzbeutel entzündet, bei der <b>Myokarditis</b> der Herzmuskel. Auslöser ist meist ein Virus, oft trifft es beide. Der Sammelbegriff der ESC 2025 heißt <b>IMPS</b> (inflammatorisches myoperikardiales Syndrom).</p>
+<p>Der typische Patient ist jung, vorher gesund und hat Brustschmerz. Die reine Perikarditis verläuft meist gutartig. Die Myokarditis ist eine wichtige Ursache des plötzlichen Herztods bei Jungen.</p>
+<table><tr><th>Mischform</th><th>Troponin</th><th>Pumpfunktion</th><th>Behandeln wie</th></tr>
+<tr><td><b>Myoperikarditis</b></td><td>erhöht</td><td>normal</td><td>Perikarditis</td></tr>
+<tr><td><b>Perimyokarditis</b></td><td>erhöht</td><td>neu gestört</td><td>Myokarditis</td></tr></table>
+<p class="kt"><b>Merke:</b> Drei Fragen: Infarkt ausgeschlossen? Herzmuskel beteiligt? Erguss, der das Herz zusammendrückt?</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Perikard:</b> zwei Blätter, dazwischen 15–50 ml Flüssigkeit als Schmierfilm.</li>
+<li><b>Schmerz:</b> Der <b>Nervus phrenicus</b> leitet ihn. Darum strahlt er zu Schulter und Trapeziusrand aus.</li>
+<li><b>Harte Außenhülle:</b> Ein schneller Erguss von 100–200 ml kann das Herz zusammendrücken. Wächst er über Wochen, wird manchmal mehr als ein Liter vertragen.</li>
+<li><b>Herzwand:</b> Ein Infarkt beginnt <b>innen</b> (subendokardial), weil dort die Versorgung am schlechtesten ist. Die Perikarditis reizt die Wand von <b>außen</b> (subepikardial).</li></ul>
+<p class="kt"><b>Merke:</b> Bei der Tamponade zählt vor allem, wie schnell der Erguss entsteht.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Trockene Perikarditis:</b> Fibrin macht die Blätter rau. Sie reiben: starker Schmerz, Reibegeräusch.</li>
+<li><b>Feuchte Perikarditis:</b> Flüssigkeit trennt die Blätter. Der Schmerz nimmt ab, obwohl die Gefahr steigt.</li></ul>
+<table><tr><th>Ursache der Perikarditis</th><th>Beispiele</th></tr>
+<tr><td><b>Viral, idiopathisch</b> (am häufigsten)</td><td>Coxsackie-, Adeno-, Influenzaviren, SARS-CoV-2</td></tr>
+<tr><td><b>Bakteriell</b></td><td>Tuberkulose; eitrig durch Staphylokokken, Streptokokken</td></tr>
+<tr><td><b>Autoimmun</b></td><td>SLE, rheumatoide Arthritis</td></tr>
+<tr><td><b>Nach Infarkt</b></td><td>Pericarditis epistenocardica (Tage 1–3); Dressler-Syndrom (Wochen später)</td></tr>
+<tr><td><b>Urämie</b></td><td>Grund für dringliche Dialyse</td></tr>
+<tr><td><b>Tumor</b></td><td>Lungen-, Mammakarzinom, Lymphom: oft großer, blutiger Erguss</td></tr>
+<tr><td><b>Blutung</b> (Hämoperikard)</td><td>Trauma, Katheter, Aortendissektion</td></tr></table>
+<p><b>Myokarditis:</b> Das Virus schädigt Herzmuskelzellen, dann greift das Immunsystem an. Entweder heilt es aus, oder Narben bleiben. Folgen: Rhythmusstörungen und <b>dilatative Kardiomyopathie</b>.</p>
+<p><b>Weitere Ursachen:</b> Borreliose (AV-Block), Diphtherie, Sarkoidose, Checkpoint-Inhibitoren, Anthrazykline, Alkohol, selten mRNA-Impfung (junge Männer, meist mild). Die seltene <b>Riesenzellmyokarditis</b> wird in Tagen bis Wochen lebensbedrohlich.</p>
+<p class="kt"><b>Merke:</b> Fieber &gt; 38 °C, schleichender Beginn oder großer Erguss: nach einer besonderen Ursache suchen.</p>` },
+    { h: '4. Klinik', html: `<p><b>Perikarditis:</b> plötzlicher, <b>stechender Schmerz hinter dem Brustbein</b>. Er wird schlimmer beim Einatmen, Husten und <b>im Liegen</b>. Er bessert sich <b>im Sitzen mit vorgebeugtem Oberkörper</b>, weil der Druck auf die hinteren Perikardblätter nachlässt.</p>
+<p>Oft kommen leichtes Fieber und ein Infekt ein bis drei Wochen vorher dazu.</p>
+<p><b>Myokarditis – vier Gesichter:</b></p>
+<ul><li><b>Fast stumm:</b> müde, Leistungsknick, „der Infekt geht nicht weg“.</li>
 <li><b>Wie ein Infarkt:</b> Brustschmerz, ST-Veränderungen, Troponin hoch.</li>
-<li><b>Rhythmusstörung:</b> Palpitationen, Extrasystolen, AV-Block, Synkope.</li>
-<li><b>Herzschwäche:</b> Belastungsdyspnoe, Ödeme, im schlimmsten Fall fulminant mit kardiogenem Schock innerhalb von Stunden bis Tagen.</li></ul>
-<p>Das reine Myokard schmerzt kaum; Brustschmerz zeigt oft, dass der Herzbeutel mit entzündet ist. Ein Puls, der viel schneller ist als das Fieber erwarten lässt, ist ein Hinweis auf eine Herzbeteiligung.</p>
-<p class="kt"><b>Merke:</b> Junger Mensch, Infekt vor Kurzem, jetzt Luftnot, Herzstolpern oder Leistungsknick: an Myokarditis denken und EKG plus Troponin bestimmen.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese trennt oft schon Perikarditis, Infarkt und Lungenembolie. Bei starkem Schmerz schreibt die Pflege parallel sofort ein EKG (Ziel: innerhalb von 10 Minuten nach Ankunft), weil ein Infarkt nicht warten kann.</p>
-<table><tr><th>Thema</th><th>Wörtliche Frage</th><th>Was die Antwort bedeutet</th></tr>
-<tr><td>Beginn, Charakter</td><td>„Wann hat der Schmerz angefangen? Ist er eher stechend oder drückend?“</td><td>Stechend: Perikard oder Pleura; drückend: Infarkt; plötzlich reißend: Aortendissektion</td></tr>
-<tr><td>Lage</td><td>„Wird es schlimmer, wenn Sie sich hinlegen? Und besser, wenn Sie sich nach vorne beugen?“</td><td>Ja: spricht stark für Perikarditis</td></tr>
-<tr><td>Atmung</td><td>„Tut es beim tiefen Einatmen oder Husten mehr weh?“</td><td>Perikarditis, Pleuritis, Lungenembolie, Pneumothorax</td></tr>
-<tr><td>Infekt</td><td>„Hatten Sie in den letzten Wochen eine Erkältung, Fieber oder Durchfall?“</td><td>Typischer viraler Auslöser</td></tr>
-<tr><td>Herzmuskel</td><td>„Bekommen Sie schlechter Luft? Haben Sie Herzstolpern? Waren Sie schon einmal bewusstlos?“</td><td>Ja: Myokardbeteiligung oder Tamponade, Überwachung</td></tr>
-<tr><td>Warnzeichen für besondere Ursachen</td><td>„Haben Sie abgenommen? Schwitzen Sie nachts? Kam es langsam über Wochen?“</td><td>Tuberkulose oder Tumor</td></tr>
-<tr><td>Vorgeschichte</td><td>„Hatten Sie einen Herzinfarkt, eine Herzoperation, einen Schrittmacher, eine Nierenkrankheit, Rheuma oder Krebs?“</td><td>Dressler-Syndrom, Perforation, Urämie, Autoimmunerkrankung, Tumor</td></tr>
-<tr><td>Medikamente, Impfung</td><td>„Nehmen Sie Blutverdünner? Bekommen Sie eine Immuntherapie? Wurden Sie kürzlich geimpft?“</td><td>Blutungsrisiko im Erguss; Auslöser einer Myokarditis</td></tr>
-<tr><td>Vor der Therapie</td><td>„Hatten Sie Magengeschwüre, Asthma durch Schmerzmittel oder Nierenprobleme? Können Sie schwanger sein?“</td><td>Kontraindikationen gegen NSAR und Vorsicht bei Colchicin</td></tr>
-<tr><td>Familie, Sport</td><td>„Ist jemand in der Familie jung plötzlich gestorben? Treiben Sie Sport?“</td><td>Erbliche Herzkrankheit; Beratung zur Sportpause</td></tr></table>
-<p class="kt"><b>Merke:</b> Lage, Atmung, Infekt, Luftnot, Herzstolpern, Blutverdünner: Diese sechs Punkte dürfen nicht fehlen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>1. Zuerst die Vitalwerte:</b> Blutdruck, Puls, Atemfrequenz, SpO₂, Temperatur. Niedriger Blutdruck und schneller Puls bedeuten: an Tamponade oder kardiogenen Schock denken und <b>sofort</b> das Echo holen, nicht erst fertig untersuchen.</p>
-<p><b>2. Perikardreiben suchen:</b> Der Patient sitzt, beugt sich nach vorne und hält nach dem Ausatmen kurz die Luft an. Drücken Sie die Membran des Stethoskops fest am linken unteren Sternalrand auf. Typisch ist ein kratzendes, ohrnahes Geräusch „wie Schritte im Schnee“, oft in Systole und Diastole. Es kommt und geht; man hört es nur bei höchstens einem Drittel der Patienten. Hören Sie deshalb mehrmals täglich nach. <b>Der Atemtest:</b> Bleibt das Reiben beim Luftanhalten, kommt es vom Perikard; verschwindet es, kommt es von der Pleura.</p>
-<p class="kt"><b>Merke:</b> Sitzend, vorgebeugt, ausgeatmet, linker unterer Sternalrand. Fehlendes Reiben schließt eine Perikarditis nicht aus.</p>
-<p><b>3. Zeichen von Erguss und Tamponade:</b> Lagern Sie den Oberkörper auf etwa 45° und betrachten Sie die Halsvenen: Sind sie gestaut? Sind die Herztöne leise? Messen Sie den <b>Pulsus paradoxus</b>: Manschette aufpumpen, sehr langsam ablassen. Notieren Sie den Wert, bei dem die Töne zuerst <i>nur beim Ausatmen</i> hörbar sind, und dann den Wert, bei dem sie <i>durchgehend</i> hörbar sind. Eine Differenz > 10 mmHg ist auffällig. Erklärung: Beim Einatmen strömt mehr Blut in das rechte Herz. Weil der Herzbeutel nicht nachgibt, wölbt sich das Septum nach links, die linke Kammer füllt sich schlechter, und der Druck fällt.</p>
-<p class="kt"><b>Merke:</b> Beck-Trias = Hypotonie, gestaute Halsvenen, leise Herztöne. Bei langsam entstandenem Erguss kann sie fehlen.</p>
-<p><b>4. Zeichen der Herzschwäche (Myokarditis):</b> feuchte Rasselgeräusche, dritter Herzton, Beinödeme, kühle Haut, unregelmäßiger Puls. <b>5. Zeichen der Konstriktion:</b> Halsvenen steigen beim Einatmen <i>an</i> (Kussmaul-Zeichen), große Leber, Aszites, Ödeme, bei oft normalem Herzschall mit frühdiastolischem Perikardton. <b>6. Hinweise auf die Ursache:</b> Gelenke, Hautausschlag, Lymphknoten, Zeckenstich, Operationsnarbe.</p>
-<p class="kt"><b>Merke:</b> Pulsus paradoxus passt zur Tamponade, das Kussmaul-Zeichen zur Pericarditis constrictiva.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Basis für jeden Patienten</b> (veranlasst der Assistenzarzt in der Notaufnahme): 12-Kanal-EKG, Labor, Echokardiographie und Röntgen-Thorax. Keine dieser Untersuchungen braucht eine besondere Vorbereitung.</p>
-<p><b>Diagnosekriterien der Perikarditis (ESC 2025)</b> <span class="tag new">NEU</span>: Voraussetzung ist ein passendes klinisches Bild, meist der typische Schmerz. Dazu zählt man fünf Zusatzkriterien: (1) Perikardreiben, (2) neue ausgedehnte ST-Hebungen oder PR-Senkungen, (3) CRP erhöht, (4) neuer oder zunehmender Perikarderguss, (5) Ödem oder Kontrastmittelanreicherung des Perikards im Kardio-MRT. <b>Zwei oder mehr = sichere, eines = mögliche, keines = unwahrscheinliche Perikarditis.</b> Viele Prüfer kennen noch die Regel von 2015: mindestens 2 von 4 (Schmerz, Reiben, EKG, Erguss). Nennen Sie am besten beide.</p>
-<p class="kt"><b>Merke:</b> Klinisches Bild + mindestens 2 von 5: Reiben, EKG, CRP, Erguss, MRT.</p>
-<p><b>EKG bei Perikarditis:</b> Das Perikard selbst erzeugt keinen Strom. EKG-Veränderungen zeigen, dass die Außenschicht des Herzmuskels mitgereizt ist; ein normales EKG schließt eine Perikarditis also nicht aus. Lesen Sie das EKG in dieser Reihenfolge:</p>
-<ol><li><b>Wo ist die ST-Hebung?</b> In vielen Ableitungen (I, II, aVF, V2–V6), nicht passend zu einem einzelnen Herzkranzgefäß.</li>
-<li><b>Welche Form?</b> Konkav, wie eine Schale nach oben offen, aus dem aufsteigenden Teil der S-Zacke. Beim Infarkt eher konvex aus dem absteigenden Teil der R-Zacke. Dieses Zeichen hilft, ist aber nicht sicher.</li>
-<li><b>Spiegelbild?</b> Keine gegenüberliegenden ST-Senkungen, außer in aVR und V1.</li>
-<li><b>PR-Strecke?</b> Oft gesenkt.</li>
-<li><b>Q-Zacken, R-Verlust?</b> Fehlen. Ihr Auftreten spricht für einen Infarkt.</li>
-<li><b>Ausschläge klein?</b> Niedervoltage (QRS ≤ 0,5 mV in den Extremitäten-, ≤ 0,7 mV in den Brustwandableitungen) oder wechselnd hohe QRS-Komplexe (elektrischer Alternans) sprechen für einen großen Erguss: sofort Echo.</li></ol>
-<p><b>Verlauf im EKG:</b> Stadium 1 ST-Hebung → Stadium 2 ST-Strecke wieder normal → Stadium 3 flache negative T-Wellen → Stadium 4 Normalisierung über Wochen bis Monate. Nicht jeder Patient durchläuft alle Stadien.</p>
-<p class="kt"><b>Merke:</b> Diffus, konkav, kein Spiegelbild, PR-Senkung, keine Q-Zacken = Perikarditis. Neue Niedervoltage = Tamponade-Alarm.</p>
-<p><b>EKG bei Myokarditis:</b> Es ist uneinheitlich: Sinustachykardie, ST-Senkungen oder -Hebungen, flache oder negative T-Wellen, verbreiterte QRS-Komplexe, Extrasystolen, AV-Block. Ein normales EKG schließt sie nicht aus.</p>
-<p class="kt"><b>Merke:</b> Jede neue Rhythmusstörung oder jeder neue AV-Block bei einem jungen Menschen kann eine Myokarditis sein.</p>
-<table><tr><th>Untersuchung</th><th>Warum?</th><th>Was ändert das Ergebnis?</th></tr>
-<tr><td>CRP, Blutbild</td><td>Entzündung sichern, Verlauf</td><td>CRP steuert, wie lange behandelt wird</td></tr>
-<tr><td>Troponin (Wiederholung nach 1–3 h)</td><td>Myokard beteiligt? Infarkt?</td><td>Erhöht: stationär, Monitor, Infarkt ausschließen</td></tr>
-<tr><td>NT-proBNP</td><td>Herzschwäche?</td><td>Hoch: Pumpfunktion prüfen, Therapie der Herzinsuffizienz</td></tr>
-<tr><td>Kreatinin, Harnstoff, Elektrolyte</td><td>Urämie? Dosis von NSAR und Colchicin?</td><td>Schwere Niereninsuffizienz: keine NSAR, Colchicin höchstens halbiert</td></tr>
-<tr><td>Echokardiographie</td><td>Erguss, Tamponadezeichen, Pumpfunktion, Wandbewegung</td><td>Wichtigste Akutuntersuchung; entscheidet über Punktion und Station</td></tr>
-<tr><td>Röntgen-Thorax</td><td>Lunge beurteilen, Herzgröße</td><td>Verbreitert erst bei größerem Erguss (etwa ab 250 ml); normales Bild schließt nichts aus</td></tr>
-<tr><td>Kardio-MRT</td><td>Ödem und Narbe sichtbar machen</td><td>Kann Myokarditis ohne Biopsie sichern; klärt unklare Perikarditis</td></tr>
-<tr><td>Koronarangiographie oder Koronar-CT</td><td>Infarkt oder KHK ausschließen</td><td>Bei Infarktverdacht vor der Diagnose „Myokarditis“</td></tr>
-<tr><td>Gezielte Suche</td><td>ANA, Tuberkulose-Test, HIV, Hepatitis C, Borrelien nur bei Hinweis</td><td>Behandelbare Ursache; keine allgemeine Virus-Serologie</td></tr></table>
-<p class="kt"><b>Merke:</b> EKG, Troponin, CRP und Echo klären in der ersten Stunde fast alles, was dringend ist.</p>
-<p><b>Kardio-MRT genauer:</b> Der Assistenzarzt meldet es nach Rücksprache mit der Kardiologie an, meist in den ersten Tagen. Vorher klären: Schrittmacher oder anderes Metall, Platzangst, Niereninsuffizienz (Kontrastmittel Gadolinium), Schwangerschaft. Nach den aktualisierten <b>Lake-Louise-Kriterien</b> braucht man für einen sicheren Befund ein T2-Zeichen (Ödem) und ein T1-Zeichen (Schädigung, z. B. Late Gadolinium Enhancement, LGE). Das LGE liegt bei Myokarditis typischerweise <b>subepikardial oder mittig in der Wand</b>, beim Infarkt immer mit Beteiligung der <b>Innenschicht</b> in einem Gefäßgebiet.</p>
-<p class="kt"><b>Merke:</b> MRT-Muster: außen oder mittig = Myokarditis; innen (subendokardial) = Infarkt.</p>
-<p><b>Endomyokardbiopsie:</b> Kardiologen entnehmen über einen Venen- oder Arterienkatheter kleine Proben. Sie ist keine Routine. Empfohlen ist sie bei hohem Risiko oder instabilem Kreislauf und bei fehlender Besserung unter Therapie. Der Grund: Nur das Gewebe zeigt, ob eine Riesenzell- oder eosinophile Myokarditis vorliegt und ob Virus im Herzmuskel ist. Davon hängt ab, ob Immunsuppression hilft oder schadet. Wichtige Risiken für die Aufklärung: Perforation mit Tamponade, Rhythmusstörungen, Blutung.</p>
-<p class="kt"><b>Merke:</b> Biopsie dann, wenn das Ergebnis die Therapie ändert: fulminant, instabil, therapierefraktär, Verdacht auf Riesenzellen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Bei Brustschmerz schließen Sie zuerst die gefährlichen Ursachen aus. Das allgemeine Vorgehen steht im Paket „Thoraxschmerz“; hier geht es um die Unterschiede zur Perikarditis.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Schmerz</th><th>EKG und Labor</th><th>Entscheidendes Merkmal</th></tr>
-<tr><td><b>Perikarditis</b></td><td>Stechend, atem- und lageabhängig, besser im Vorbeugen</td><td>Diffuse konkave ST-Hebung, PR-Senkung, CRP ↑</td><td>Reiben, Erguss im Echo, normale Wandbewegung</td></tr>
-<tr><td><b>Myokarditis</b></td><td>Variabel, oft Luftnot oder Palpitationen</td><td>Unspezifisch, Arrhythmien; Troponin ↑</td><td>MRT: Ödem, LGE subepikardial; Kranzgefäße frei</td></tr>
-<tr><td><b>STEMI</b></td><td>Drückend, lageunabhängig, vegetative Symptome</td><td>ST-Hebung in einem Gefäßgebiet mit Spiegelbild, später Q-Zacken; Troponin steigt dynamisch</td><td>Regionale Wandbewegungsstörung, Gefäßverschluss in der Angiographie</td></tr>
-<tr><td><b>Lungenembolie</b></td><td>Atemabhängig, plötzlich mit Dyspnoe</td><td>Tachykardie, evtl. SIQIII-Typ; D-Dimer ↑</td><td>Hypoxämie, Thrombosezeichen, CT-Angiographie</td></tr>
-<tr><td><b>Aortendissektion</b></td><td>Plötzlich, reißend, wandernd</td><td>EKG oft unauffällig</td><td>Blutdruckdifferenz zwischen den Armen, CT-Angiographie; kann eine Tamponade verursachen</td></tr>
-<tr><td><b>Pneumothorax, Pleuritis</b></td><td>Einseitig, atemabhängig</td><td>Meist unauffällig</td><td>Seitendifferentes Atemgeräusch; Pleurareiben verschwindet beim Luftanhalten</td></tr>
-<tr><td><b>Frühe Repolarisation</b></td><td>Kein typischer Schmerz</td><td>Dauerhafte ST-Hebung mit J-Welle bei jungen Gesunden, CRP normal</td><td>Frühere Aufzeichnungen sehen gleich aus</td></tr></table>
-<p class="kt"><b>Merke:</b> Diffuse Hebung ohne Spiegelbild spricht für Perikarditis. Bei Zweifel oder Wandbewegungsstörung gilt: Infarkt, bis die Angiographie das Gegenteil zeigt.</p>
-<p><b>Tamponade oder Konstriktion?</b> Beide behindern die Füllung des Herzens. Die Tamponade entsteht durch <i>Flüssigkeit</i>, meist akut, mit Pulsus paradoxus; sie wird punktiert. Die Pericarditis constrictiva entsteht durch eine <i>starre, oft verkalkte Hülle</i> über Monate, mit Kussmaul-Zeichen, Aszites und Ödemen. Sie wird mit einer Leberzirrhose verwechselt: Dort sind die Halsvenen meist nicht gestaut.</p>
-<p class="kt"><b>Merke:</b> Aszites plus gestaute Halsvenen: an das Herz denken, nicht nur an die Leber.</p>` },
-    { h: '9. Therapie', html: `<p><b>Akute Perikarditis – vier Bausteine:</b> (1) entzündungshemmendes Schmerzmittel, (2) Colchicin, (3) Magenschutz, (4) Schonung. Vor der ersten Dosis prüfen Sie Nierenwerte, Ulkusanamnese, Allergien, Schwangerschaft und Begleitmedikamente.</p>
-<table><tr><th>Medikament</th><th>Dosis</th><th>Nicht geben bei</th><th>Nebenwirkungen, Überwachung</th></tr>
-<tr><td><b>Ibuprofen</b></td><td>600 mg (bis 800 mg) alle 8 h für 1–2 Wochen, dann alle 1–2 Wochen um 200 mg je Dosis senken</td><td>Aktivem Ulkus, Blutung, schwerer Nieren- oder Herzinsuffizienz, Asthma durch Schmerzmittel, letztem Schwangerschaftsdrittel; nicht nach Infarkt</td><td>Magenblutung, Nierenschaden, Blutdruckanstieg; Kreatinin kontrollieren</td></tr>
-<tr><td><b>ASS</b> (Alternative)</td><td>750–1000 mg alle 8 h für 1–2 Wochen, dann alle 1–2 Wochen um 250 mg senken</td><td>Aktivem Ulkus, Blutung, Alter unter 16 Jahren mit Virusinfekt (Reye-Syndrom)</td><td>Bevorzugt nach Infarkt und bei Patienten, die ASS schon einnehmen</td></tr>
-<tr><td><b>Colchicin</b></td><td>0,5 mg 2×/d; bei < 70 kg oder schwerer Nierenfunktionsstörung 1×/d; erste Episode mindestens 3 Monate, Rezidiv mindestens 6 Monate</td><td>Schwerer Leberstörung, Blutbildstörung, Dialyse; Schwangerschaft nur nach Expertenrat</td><td>Durchfall (häufig), Muskelschwäche, Blutbildveränderung. Gefährliche Spiegel mit Clarithromycin, Ciclosporin, Verapamil; mit Statinen Muskelschäden</td></tr>
-<tr><td><b>Pantoprazol</b></td><td>20–40 mg 1×/d, solange NSAR oder ASS hochdosiert läuft</td><td>Überempfindlichkeit</td><td>Schützt die Magenschleimhaut</td></tr>
-<tr><td><b>Prednisolon</b> (Zweitlinie)</td><td>0,2–0,5 mg/kg/Tag, sehr langsam ausschleichen</td><td>Unbehandelter bakterieller oder tuberkulöser Ursache</td><td>Nur wenn NSAR nicht möglich oder unwirksam sind oder bei klarer Indikation (z. B. Autoimmunerkrankung)</td></tr></table>
-<p><b>Warum Colchicin?</b> Es hemmt die Beweglichkeit der Entzündungszellen und halbiert etwa die Zahl der Rückfälle. <b>Warum kein Kortison zuerst?</b> Es wirkt schnell, aber beim Absetzen kommt die Entzündung häufiger zurück, und der Patient wird abhängig davon. <b>Warum ausschleichen?</b> Wer die NSAR sofort absetzt, sobald der Schmerz weg ist, riskiert einen Rückfall. Deshalb senkt man erst, wenn Beschwerden <i>und</i> CRP normal sind; Colchicin läuft am längsten.</p>
-<p class="kt"><b>Merke:</b> NSAR oder ASS + Colchicin 3 Monate + Magenschutz + Schonung. Kortison ist nur Zweitlinie.</p>
-<p><b>Rückfall (rezidivierende Perikarditis):</b> erneut NSAR oder ASS plus Colchicin für mindestens 6 Monate, dann niedrig dosiertes Kortison dazu. Versagt auch das und ist das CRP erhöht, folgen IL-1-Blocker (Anakinra, Rilonacept) durch ein spezialisiertes Zentrum. <b>Ursache behandeln:</b> Dialyse bei Urämie, Tuberkulostatika, Antibiotika und Drainage bei eitriger Perikarditis, Therapie des Tumors oder der Autoimmunerkrankung.</p>
-<p class="kt"><b>Merke:</b> Stufen beim Rezidiv: NSAR + Colchicin → niedrig dosiertes Kortison → IL-1-Blockade → sehr selten Perikardektomie.</p>
-<p><b>Myokarditis:</b> Ein Medikament gegen die üblichen Viren gibt es nicht. Die Behandlung stützt das Herz, bis die Entzündung abklingt:</p>
-<ul><li><b>Aufnahme und Monitor</b>, weil Rhythmusstörungen unvorhersehbar auftreten. Bei mittlerem und hohem Risiko ist die Aufnahme empfohlen, bei niedrigem Risiko sollte sie erwogen werden.</li>
-<li><b>Herzinsuffizienz behandeln</b>, wenn die Pumpfunktion eingeschränkt ist: ACE-Hemmer, Betablocker, Mineralokortikoid-Antagonist, SGLT2-Hemmer, bei Stauung Diuretika (Dosen im Paket „Herzinsuffizienz“). Betablocker nicht bei Schock oder höhergradigem AV-Block.</li>
-<li><b>Schmerzen:</b> bei Perikardbeteiligung NSAR oder ASS so niedrig und so kurz wie nötig, dazu Colchicin; bei Herzinsuffizienz keine NSAR.</li>
-<li><b>Immunsuppression</b> nicht routinemäßig, sondern gezielt: Riesenzell-, eosinophile und Sarkoid-Myokarditis. Bei Checkpoint-Inhibitoren den Auslöser sofort stoppen und hochdosiert Kortison geben.</li>
-<li><b>Rhythmus:</b> vorübergehender Schrittmacher bei hochgradigem AV-Block. Mit einem dauerhaften ICD wartet man in der akuten Phase meist, weil sich das Herz erholen kann; bei hohem Risiko überbrückt eine Defibrillatorweste.</li></ul>
-<p class="kt"><b>Merke:</b> Myokarditis = Monitor, Pumpfunktion stützen, Ursache suchen, Schonung. Kortison nur bei bestimmten Formen.</p>
-<p><b>Schonung und Sport</b> <span class="tag new">NEU</span>: Nach ESC 2025 gilt für Sportler und Nichtsportler: kein Sport bis zur vollständigen Rückbildung, <b>mindestens 1 Monat</b>. Ältere Quellen nennen nach Myokarditis pauschal 3–6 Monate; bei auffälligem MRT, Rhythmusstörungen oder eingeschränkter Pumpfunktion dauert die Pause auch heute oft so lange. Der Grund: Belastung und Stresshormone können im entzündeten Herzmuskel tödliche Rhythmusstörungen auslösen.</p>
+<li><b>Rhythmusstörung:</b> Herzstolpern, AV-Block, Synkope.</li>
+<li><b>Herzschwäche:</b> Luftnot, Ödeme, selten fulminant mit kardiogenem Schock in Stunden bis Tagen.</li></ul>
+<p class="kt"><b>Merke:</b> Junger Mensch nach Infekt mit Luftnot, Herzstolpern oder Leistungsknick: EKG und Troponin.</p>` },
+    { h: '5. Anamnese', html: `<p>Parallel schreibt die Pflege ein EKG, Ziel innerhalb von 10 Minuten nach Ankunft, weil ein Infarkt nicht warten kann.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Ist der Schmerz stechend oder drückend? Seit wann?“</td><td>Stechend: Perikard, Pleura. Drückend: Infarkt. Reißend: Aortendissektion</td></tr>
+<tr><td>„Wird es im Liegen schlimmer und beim Vorbeugen besser?“</td><td>Spricht stark für Perikarditis</td></tr>
+<tr><td>„Tut tiefes Einatmen weh?“</td><td>Perikarditis, Pleuritis, Lungenembolie, Pneumothorax</td></tr>
+<tr><td>„Hatten Sie in den letzten Wochen Erkältung, Fieber oder Durchfall?“</td><td>Viraler Auslöser</td></tr>
+<tr><td>„Haben Sie Luftnot oder Herzstolpern? Waren Sie bewusstlos?“</td><td>Herzmuskel beteiligt oder Tamponade</td></tr>
+<tr><td>„Haben Sie abgenommen? Nachtschweiß?“</td><td>Tuberkulose, Tumor</td></tr>
+<tr><td>„Herzinfarkt, Herzoperation, Nierenkrankheit, Rheuma, Krebs?“</td><td>Besondere Ursache</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner? Immuntherapie? Kürzlich geimpft?“</td><td>Blutung in den Erguss; Auslöser</td></tr>
+<tr><td>„Magengeschwür, Asthma durch Schmerzmittel, Nierenprobleme? Schwanger?“</td><td>NSAR und Colchicin möglich?</td></tr>
+<tr><td>„Ist jemand in der Familie jung plötzlich gestorben? Treiben Sie Sport?“</td><td>Erbliche Herzkrankheit; Sportpause</td></tr></table>
+<p class="kt"><b>Merke:</b> Nie vergessen: Lage, Atmung, Infekt, Luftnot, Herzstolpern, Blutverdünner.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte zuerst:</b> Niedriger Blutdruck und schneller Puls = Tamponade oder Schock. Dann <b>sofort</b> Echo.</li>
+<li><b>Perikardreiben:</b> Patient sitzt vorgebeugt und hält ausgeatmet die Luft an. Membran fest am linken unteren Sternalrand aufdrücken. Geräusch „wie Schritte im Schnee“, es kommt und geht.</li>
+<li><b>Atemtest:</b> Bleibt das Reiben beim Luftanhalten, ist es Perikard. Verschwindet es, ist es Pleura.</li>
+<li><b>Halsvenen</b> bei etwa 45° ansehen, Herztöne abhören.</li>
+<li><b>Pulsus paradoxus:</b> Manschette sehr langsam ablassen. Zuerst hört man Töne nur beim Ausatmen, dann durchgehend. Differenz &gt; 10 mmHg ist auffällig.</li>
+<li><b>Herzschwäche:</b> Rasselgeräusche, dritter Herzton, Beinödeme, kühle Haut?</li></ol>
+<p><b>Warum paradox?</b> Beim Einatmen füllt sich das rechte Herz stärker. Der Beutel gibt nicht nach, das Septum drückt nach links, der Blutdruck fällt.</p>
+<p><b>Kussmaul-Zeichen:</b> Die Halsvenen steigen beim Einatmen an. Das passt zur Pericarditis constrictiva (starre Hülle).</p>
+<p class="kt"><b>Merke:</b> Beck-Trias der Tamponade: Hypotonie, gestaute Halsvenen, leise Herztöne. Sie kann fehlen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Basis für jeden:</b> 12-Kanal-EKG, Labor, Echo, Röntgen-Thorax.</p>
+<p><b>Kriterien der Perikarditis (ESC 2025)</b> <span class="tag new">NEU</span>: passendes klinisches Bild plus Zusatzkriterien:</p>
+<ul><li>Perikardreiben</li><li>neue ausgedehnte ST-Hebungen oder PR-Senkungen</li><li>CRP erhöht</li><li>neuer oder größerer Erguss</li><li>Ödem oder Kontrastmittelanreicherung des Perikards im MRT</li></ul>
+<p>Zwei oder mehr = sicher, eines = möglich, keines = unwahrscheinlich. Alte Regel von 2015: 2 von 4 (Schmerz, Reiben, EKG, Erguss).</p>
+<table><tr><th>EKG</th><th>Perikarditis</th><th>Infarkt</th></tr>
+<tr><td>Ort der ST-Hebung</td><td>viele Ableitungen</td><td>ein Gefäßgebiet</td></tr>
+<tr><td>Form</td><td>konkav, aus der S-Zacke</td><td>eher konvex, aus der R-Zacke</td></tr>
+<tr><td>Spiegelbild</td><td>fehlt (außer aVR, V1)</td><td>vorhanden</td></tr>
+<tr><td>PR-Strecke</td><td>oft gesenkt</td><td>–</td></tr>
+<tr><td>Q-Zacken</td><td>fehlen</td><td>später da</td></tr></table>
+<ul><li><b>Verlauf:</b> ST-Hebung → ST normal → T negativ → normal nach Wochen bis Monaten.</li>
+<li><b>Großer Erguss:</b> Niedervoltage (QRS ≤ 0,5 mV Extremitäten, ≤ 0,7 mV Brustwand) oder elektrischer Alternans: sofort Echo.</li>
+<li><b>Myokarditis:</b> uneinheitlich, z. B. Extrasystolen, AV-Block, ST- und T-Veränderungen. Ein normales EKG schließt beide Krankheiten nicht aus.</li></ul>
+<table><tr><th>Untersuchung</th><th>Wozu?</th></tr>
+<tr><td><b>Troponin</b>, erneut nach 1–3 h</td><td>Erhöht: stationär, Monitor, Infarkt ausschließen</td></tr>
+<tr><td><b>CRP</b></td><td>Steuert die Therapiedauer</td></tr>
+<tr><td><b>NT-proBNP</b></td><td>Herzschwäche?</td></tr>
+<tr><td><b>Kreatinin</b></td><td>Urämie? Schwere Niereninsuffizienz: keine NSAR, Colchicin höchstens halbiert</td></tr>
+<tr><td><b>Echo</b></td><td>Erguss, Tamponade, Pumpfunktion, Wandbewegung</td></tr>
+<tr><td><b>Röntgen</b></td><td>Herz erst ab etwa 250 ml Erguss breiter</td></tr>
+<tr><td><b>Kardio-MRT</b></td><td>Sichert Myokarditis ohne Biopsie: Ödem (T2) und Schädigung (T1, LGE). Vorher Metall, Niere, Schwangerschaft klären</td></tr>
+<tr><td><b>Koronarangiographie</b></td><td>Bei Infarktverdacht vor der Diagnose „Myokarditis“</td></tr>
+<tr><td><b>Gezielt</b></td><td>ANA, Tuberkulose, HIV, Borrelien nur bei Hinweis; keine allgemeine Virus-Serologie</td></tr></table>
+<p><b>Biopsie:</b> nur bei hohem Risiko, instabilem Kreislauf oder fehlender Besserung. Sie zeigt Riesenzellen und Virus und klärt damit, ob Immunsuppression hilft oder schadet.</p>
+<p class="kt"><b>Merke:</b> LGE außen oder mittig = Myokarditis, innen im Gefäßgebiet = Infarkt.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Schmerz</th><th>EKG, Labor</th><th>Entscheidend</th></tr>
+<tr><td><b>Perikarditis</b></td><td>stechend, besser im Vorbeugen</td><td>diffuse ST-Hebung, CRP hoch</td><td>Reiben, Erguss, normale Wandbewegung</td></tr>
+<tr><td><b>Myokarditis</b></td><td>variabel, oft Luftnot</td><td>Arrhythmien, Troponin hoch</td><td>MRT; Kranzgefäße frei</td></tr>
+<tr><td><b>STEMI</b></td><td>drückend, lageunabhängig</td><td>ST-Hebung mit Spiegelbild</td><td>Gefäßverschluss in der Angiographie</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>atemabhängig, plötzlich, Dyspnoe</td><td>Tachykardie, evtl. SIQIII-Typ, D-Dimer</td><td>CT-Angiographie</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>reißend, wandernd</td><td>EKG oft normal</td><td>Blutdruckdifferenz der Arme, CT-Angiographie</td></tr>
+<tr><td><b>Pneumothorax, Pleuritis</b></td><td>einseitig, atemabhängig</td><td>meist normal</td><td>Atemgeräusch seitendifferent</td></tr>
+<tr><td><b>Frühe Repolarisation</b></td><td>keiner</td><td>dauerhafte ST-Hebung, CRP normal</td><td>altes EKG sieht gleich aus</td></tr></table>
+<p><b>Tamponade oder Konstriktion?</b> Tamponade: Flüssigkeit, meist akut, Pulsus paradoxus, Punktion. Konstriktion: starre Hülle über Monate, Kussmaul-Zeichen, Aszites, Ödeme. Bei Leberzirrhose sind die Halsvenen meist nicht gestaut.</p>
+<p class="kt"><b>Merke:</b> Im Zweifel oder bei Wandbewegungsstörung gilt: Infarkt, bis die Angiographie das Gegenteil zeigt.</p>` },
+    { h: '9. Therapie', html: `<p><b>Akute Perikarditis:</b> NSAR oder ASS + Colchicin + Magenschutz + Schonung.</p>
+<table><tr><th>Medikament</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Ibuprofen</b></td><td>600 mg (bis 800 mg) alle 8 h für 1–2 Wochen, dann alle 1–2 Wochen um 200 mg je Dosis senken</td><td>Nicht bei Ulkus, Blutung, schwerer Nieren- oder Herzinsuffizienz, Schmerzmittel-Asthma, letztem Schwangerschaftsdrittel, nach Infarkt</td></tr>
+<tr><td><b>ASS</b> (nach Infarkt bevorzugt)</td><td>750–1000 mg alle 8 h für 1–2 Wochen, dann alle 1–2 Wochen um 250 mg senken</td><td>Nicht bei Ulkus, Blutung, unter 16 Jahren mit Virusinfekt (Reye-Syndrom)</td></tr>
+<tr><td><b>Colchicin</b></td><td>0,5 mg 2×/d; &lt; 70 kg oder schwere Nierenfunktionsstörung 1×/d. Mindestens 3 Monate, Rezidiv mindestens 6 Monate</td><td>Nicht bei schwerer Leberstörung, Blutbildstörung, Dialyse; Schwangerschaft nur nach Expertenrat. Vorsicht: Clarithromycin, Ciclosporin, Verapamil, Statine. Oft Durchfall</td></tr>
+<tr><td><b>Pantoprazol</b></td><td>20–40 mg 1×/d</td><td>Solange NSAR oder ASS hochdosiert läuft</td></tr>
+<tr><td><b>Prednisolon</b> (Zweitlinie)</td><td>0,2–0,5 mg/kg/d, sehr langsam ausschleichen</td><td>Nicht bei unbehandelter bakterieller oder tuberkulöser Ursache</td></tr></table>
+<ul><li><b>Warum Colchicin?</b> Es halbiert etwa die Rückfälle.</li>
+<li><b>Warum nicht zuerst Kortison?</b> Beim Absetzen kommt die Entzündung häufiger zurück.</li>
+<li><b>Wann senken?</b> Erst wenn Beschwerden <b>und</b> CRP normal sind.</li>
+<li><b>Rezidiv:</b> NSAR + Colchicin, dann niedrig dosiertes Kortison, dann bei hohem CRP IL-1-Blocker (Anakinra, Rilonacept) im Zentrum.</li>
+<li><b>Ursache behandeln:</b> Dialyse bei Urämie, Tuberkulostatika, bei Eiter Antibiotika und Drainage.</li></ul>
+<p><b>Myokarditis:</b> Gegen die üblichen Viren gibt es kein Medikament. Man stützt das Herz:</p>
+<ul><li><b>Aufnahme und Monitor</b>, weil Rhythmusstörungen unvorhersehbar sind.</li>
+<li><b>Schwache Pumpfunktion:</b> ACE-Hemmer, Betablocker, Mineralokortikoid-Antagonist, SGLT2-Hemmer, bei Stauung Diuretika. Kein Betablocker bei Schock oder höhergradigem AV-Block.</li>
+<li><b>Schmerz bei Perikardbeteiligung:</b> NSAR oder ASS niedrig und kurz, dazu Colchicin. Keine NSAR bei Herzinsuffizienz.</li>
+<li><b>Immunsuppression</b> nur gezielt: Riesenzell-, eosinophile, Sarkoid-Myokarditis. Bei Checkpoint-Inhibitor: sofort stoppen, hochdosiert Kortison.</li>
+<li><b>Hochgradiger AV-Block:</b> vorübergehender Schrittmacher. Mit dem ICD wartet man meist, weil sich das Herz erholen kann; bei hohem Risiko Defibrillatorweste.</li></ul>
+<p><b>Sportpause</b> <span class="tag new">NEU</span>: <b>mindestens 1 Monat</b> und bis zur vollständigen Rückbildung (ESC 2025). Bei auffälligem MRT, Rhythmusstörungen oder schwacher Pumpfunktion oft 3–6 Monate. Belastung kann tödliche Rhythmusstörungen auslösen.</p>
 <p class="kt"><b>Merke:</b> Kein Sport, bis Beschwerden, CRP, Troponin, EKG und Echo normal sind, mindestens 1 Monat.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Ankunft:</b> Die Pflege stuft Brustschmerz bei der Triage als dringlich ein, misst Vitalwerte und schreibt das 12-Kanal-EKG. Sie als Arzt sehen das EKG sofort an und zeichnen es mit Uhrzeit ab. Suchen Sie zuerst nach einem Infarkt.</p>
-<p><b>Schritt 2 – Erste halbe Stunde:</b> Zugang, Blutabnahme (Troponin, CRP, Blutbild, Kreatinin, Elektrolyte, NT-proBNP, Gerinnung), Monitor, Anamnese, Untersuchung. Danach Echo: Als Anfänger rufen Sie dafür den kardiologischen Dienstarzt oder Oberarzt. Sagen Sie genau, was Sie wissen möchten: „Frage nach Perikarderguss, Tamponadezeichen, Pumpfunktion und Wandbewegungsstörungen.“</p>
-<p class="kt"><b>Merke:</b> Reihenfolge: EKG → Vitalwerte und Monitor → Troponin und CRP → Echo. Erst dann heißt es „Perikarditis“.</p>
-<p><b>Schritt 3 – Nach Hause oder aufnehmen?</b></p>
-<table><tr><th>Stationär aufnehmen</th><th>Ambulant möglich, wenn alles zutrifft</th></tr>
-<tr><td>Fieber > 38 °C; schleichender Beginn; großer Erguss (> 20 mm) oder Tamponade; keine Besserung nach 1 Woche NSAR; Troponin erhöht; Immunsuppression; Blutverdünner; Trauma; jeder Verdacht auf Myokarditis</td><td>Stabil, kein Risikomerkmal, Troponin normal, höchstens kleiner Erguss, Infarkt ausgeschlossen, Kontrolle nach etwa 1 Woche gesichert, Rücksprache mit dem Oberarzt</td></tr></table>
-<p class="kt"><b>Merke:</b> Ein Risikomerkmal genügt für die Aufnahme.</p>
-<p><b>Schritt 4 – Oberarzt sofort anrufen</b> bei Hypotonie, gestauten Halsvenen, großem Erguss, ST-Hebungen mit unklarer Ursache, Kammertachykardie, AV-Block, Synkope oder eingeschränkter Pumpfunktion. Beispiel nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung): „Ich rufe an wegen einer 58-jährigen Patientin mit bekanntem Lungenkarzinom. Sie hat seit zwei Tagen zunehmende Luftnot, Blutdruck 85 zu 60, Puls 125, gestaute Halsvenen. Ich denke an eine Perikardtamponade. Bitte kommen Sie sofort zum Echo; ich bereite die Punktion vor und informiere die Intensivstation.“</p>
-<p><b>Schritt 5 – Anordnungen auf Station:</b> Monitor bei Troponinerhöhung, Vitalzeichen alle 4–6 Stunden, Medikamente mit Dosis und Dauer, Bettruhe oder leichte Mobilisation, tägliches EKG, Kontrolle von CRP und Troponin, Echo-Kontrolle bei Erguss. Eine <b>Thromboseprophylaxe</b> bei größerem Erguss besprechen Sie mit dem Oberarzt, weil es in den Erguss bluten kann.</p>
-<p><b>Schritt 6 – Visite:</b> Fragen Sie täglich nach Schmerz im Liegen, Luftnot und Herzstolpern, hören Sie nach Reiben und sehen Sie auf die Halsvenen. Beispiel: „Herr T., 28 Jahre, Tag 2 einer Myoperikarditis, unter Ibuprofen und Colchicin schmerzarm, Troponin fallend, am Monitor keine Rhythmusstörungen, Pumpfunktion normal. Heute steht das Kardio-MRT an.“</p>
-<p><b>Schritt 7 – Gespräch in einfacher Sprache:</b> „Der Beutel um Ihr Herz ist entzündet, wahrscheinlich nach Ihrer Erkältung. Einen Herzinfarkt haben wir ausgeschlossen. Die Entzündung heilt meist vollständig aus. Bitte nehmen Sie die Tabletten bis zum Ende, auch wenn die Schmerzen weg sind. Machen Sie mindestens einen Monat keinen Sport, bis wir Sie kontrolliert haben. Kommen Sie sofort oder rufen Sie die 112 bei Luftnot, Ohnmacht, Herzrasen oder stärkeren Schmerzen.“</p>
-<p class="kt"><b>Merke:</b> Aufklärung enthält: Diagnose, Dauer der Tabletten, Sportverbot, Warnzeichen, Kontrolltermin.</p>
-<p><b>Schritt 8 – Entlassung und Arztbrief:</b> Der Brief nennt Diagnose (z. B. I30.9 akute Perikarditis, I40.9 akute Myokarditis), Kriterien, Troponin- und CRP-Verlauf, Echo- und MRT-Befund, Medikamente mit <b>Ausschleichplan und Enddatum</b>, Sportpause, Arbeitsunfähigkeit und Kontrollen: nach etwa 1 Woche klinisch mit CRP, EKG und Echo; bei Myokarditis innerhalb von 6 Monaten zusätzlich Langzeit-EKG, Belastungstest, Echo und MRT. <b>Meldung:</b> Peri- und Myokarditis selbst sind nicht meldepflichtig. Der Verdacht auf eine ungewöhnliche Impfreaktion wird aber dem Gesundheitsamt gemeldet (§ 6 IfSG).</p>
-<p class="kt"><b>Merke:</b> Ohne Ausschleichplan und Sportverbot ist der Arztbrief unvollständig.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Perikardtamponade – lebensbedrohlich.</b> Der Druck im Herzbeutel wird höher als der Füllungsdruck des rechten Herzens. Befund: Blutdruck niedrig, Puls schnell, Halsvenen gestaut, Luftnot, Herztöne leise. Interpretation: Das Herz kann sich nicht füllen (obstruktiver Schock). Bestätigung: Echo am Bett mit Erguss, Einbruch von rechtem Vorhof und rechter Kammer in der Diastole, weiter unterer Hohlvene und pendelndem Herzen („Swinging Heart“). Reihenfolge der Maßnahmen:</p>
-<ol><li><b>Hilfe rufen:</b> Oberarzt, Kardiologie, Intensivteam; bei Trauma oder Dissektion sofort die Herzchirurgie. Reanimationsbereitschaft, Defibrillator am Bett.</li>
-<li><b>Oberkörper hoch</b>, Sauerstoff, Monitor, zwei große Zugänge, Blutgruppe und Gerinnung.</li>
-<li><b>Volumen</b> vorsichtig als Überbrückung, z. B. 250–500 ml Vollelektrolytlösung. Warum? Mehr Füllungsdruck hält das rechte Herz offen.</li>
-<li><b>Vermeiden:</b> Diuretika, Nitrate und, wenn möglich, Überdruckbeatmung. Alle drei senken den Rückstrom zum Herzen und können zum Kreislaufstillstand führen.</li>
-<li><b>Entlastung ohne Verzögerung:</b> Perikardpunktion unter Echo-Kontrolle. Bei Blutung nach Trauma, Aortendissektion oder eitrigem Erguss ist die Operation meist der richtige Weg.</li></ol>
-<p class="kt"><b>Merke:</b> Tamponade = Echo, Volumen, Punktion. Keine Diuretika, keine Nitrate.</p>
-<p><b>Perikardpunktion – so läuft sie ab</b> (macht ein erfahrener Kardiologe oder Intensivmediziner, Sie assistieren): Einwilligung, wenn die Zeit reicht; sonst mutmaßliche Einwilligung mit Dokumentation. Oberkörper etwa 30–45° hoch, EKG-Monitor, Hautdesinfektion, sterile Abdeckung, Lokalanästhesie. Das Echo zeigt die beste Einstichstelle. Klassisch liegt sie <b>zwischen Schwertfortsatz und linkem Rippenbogen, Richtung linke Schulter</b>, unter ständiger Aspiration. Kommt Flüssigkeit, wird ein Draht und darüber ein Katheter eingelegt und der Erguss langsam abgelassen. <b>Risiken:</b> Verletzung von Herzkammer, Kranzgefäß oder Leber, Pneumothorax, Rhythmusstörungen. <b>Danach:</b> Kontroll-Echo, Überwachung; Punktat ins Labor (Zellzahl, Eiweiß, LDH), in die Mikrobiologie (Kultur, Tuberkulose-PCR) und in die Zytologie (Tumorzellen).</p>
-<p class="kt"><b>Merke:</b> Einstich subxiphoidal Richtung linke Schulter, unter Echo und Monitor; Punktat immer in Labor, Mikrobiologie und Zytologie.</p>
-<p><b>Fulminante Myokarditis:</b> Zeichen sind kalte Haut, niedriger Blutdruck, Laktatanstieg, stark eingeschränkte Pumpfunktion. Vorgehen: Intensivstation, frühe Verlegung in ein Zentrum mit Kreislaufunterstützung (ECMO, Impella), Koronarangiographie und frühe Biopsie. Das lohnt sich, weil sich viele Herzen nach der kritischen Phase erholen. <b>Kammertachykardie ohne Puls oder Kammerflimmern:</b> Reanimation und Defibrillation.</p>
-<p><b>Spätfolgen:</b> Rückfall der Perikarditis (etwa 15–30 % ohne Colchicin); Pericarditis constrictiva (nach viraler Form sehr selten, nach Tuberkulose oder Bestrahlung häufiger): bei aktiver Entzündung zuerst entzündungshemmend behandeln, bei dauerhafter Starre Perikardektomie. Nach Myokarditis: dilatative Kardiomyopathie, Rhythmusstörungen, plötzlicher Herztod. Etwa 80 % heilen folgenlos aus; am wichtigsten für die Prognose ist die Pumpfunktion.</p>
-<p class="kt"><b>Merke:</b> Perikarditis kommt gern zurück, Myokarditis kann in Herzschwäche übergehen. Beide brauchen geplante Kontrollen.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie Ihre Antwort auf:</b> Definition in einem Satz → häufigste Ursache (viral) → Leitsymptom mit Lageabhängigkeit → Untersuchung (Reiben, Tamponadezeichen) → EKG, Troponin, CRP, Echo → Abgrenzung zum Infarkt → Therapie mit Dosis → Komplikation Tamponade. Sagen Sie früh: „Zuerst schließe ich einen Myokardinfarkt aus.“ Damit zeigen Sie, dass Sie nach Gefahr denken.</p>
-<p><b>Beliebte Nachfragen und kurze Antworten:</b></p>
-<ul><li>„Warum bessert sich der Schmerz im Vorbeugen?“ – Weil der Druck auf die entzündeten hinteren Perikardblätter nachlässt.</li>
-<li>„Warum verschwindet das Reiben?“ – Heilung oder zunehmender Erguss; deshalb Echo.</li>
-<li>„Warum keine Diuretika bei gestauten Halsvenen?“ – Bei Tamponade ist die Stauung nötig, um das Herz zu füllen.</li>
-<li>„Wie beweisen Sie eine Myokarditis?“ – Meist mit dem Kardio-MRT; Goldstandard bleibt die Biopsie, die aber nur bei besonderen Verläufen gemacht wird.</li>
-<li>„Patient mit Infarkt vor drei Wochen, jetzt Fieber und atemabhängiger Schmerz?“ – Dressler-Syndrom; hochdosierte ASS plus Colchicin.</li></ul>
-<p><b>Häufige Fehler:</b> Perikarditis sagen, ohne den Infarkt auszuschließen; Troponin vergessen; Kortison als erste Wahl nennen; Colchicin vergessen; Sportverbot vergessen; bei Tamponade auf das Röntgenbild warten.</p>
-<p class="kt"><b>Merke:</b> Drei Sätze für die Prüfung: Infarkt ausschließen. Troponin zeigt den Herzmuskel. Das Echo zeigt die Gefahr.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>IMPS</dt><dd>inflammatorisches myoperikardiales Syndrom</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>DCM</dt><dd>dilatative Kardiomyopathie</dd><dt>ECMO</dt><dd>extrakorporale Membranoxygenierung</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>ESC</dt><dd>Europäische Gesellschaft für Kardiologie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>IL-1</dt><dd>Interleukin-1</dd><dt>LGE</dt><dd>Late Gadolinium Enhancement</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>PR</dt><dd>Strecke zwischen P-Welle und QRS-Komplex (auch PQ)</dd><dt>RA</dt><dd>rheumatoide Arthritis</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SLE</dt><dd>systemischer Lupus erythematodes</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>VT</dt><dd>ventrikuläre Tachykardie</dd></dl>` }
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Ankunft:</b> Die Pflege misst Vitalwerte und schreibt das EKG. Sie sehen es sofort an und suchen zuerst den Infarkt.</li>
+<li><b>Erste halbe Stunde:</b> Zugang, Labor, Monitor, Anamnese, Untersuchung.</li>
+<li><b>Echo anfordern:</b> „Frage nach Perikarderguss, Tamponade, Pumpfunktion, Wandbewegungsstörung.“</li>
+<li><b>Aufnehmen oder nach Hause?</b> Siehe Tabelle.</li>
+<li><b>Oberarzt sofort</b> bei Hypotonie, gestauten Halsvenen, großem Erguss, unklaren ST-Hebungen, Kammertachykardie, AV-Block, Synkope oder schwacher Pumpfunktion.</li>
+<li><b>Anruf nach SBAR:</b> „58-jährige Patientin mit Lungenkarzinom, seit zwei Tagen Luftnot, Blutdruck 85 zu 60, Puls 125, Halsvenen gestaut. Verdacht auf Tamponade. Bitte sofort zum Echo kommen, ich bereite die Punktion vor.“</li>
+<li><b>Station:</b> Vitalzeichen alle 4–6 Stunden, täglich EKG, CRP- und Troponin-Kontrolle. Thromboseprophylaxe bei größerem Erguss mit dem Oberarzt besprechen, weil es hineinbluten kann.</li>
+<li><b>Aufklären:</b> „Der Beutel um Ihr Herz ist entzündet. Das heilt meist aus. Nehmen Sie die Tabletten bis zum Ende. Kein Sport, bis wir Sie kontrolliert haben. Bei Luftnot, Ohnmacht oder Herzrasen rufen Sie die 112.“</li>
+<li><b>Arztbrief:</b> Kriterien, Troponin, Echo, <b>Ausschleichplan mit Enddatum</b>, Sportpause. Kontrolle nach etwa 1 Woche. Myokarditis: innerhalb von 6 Monaten Langzeit-EKG, Belastungstest, Echo, MRT.</li></ol>
+<table><tr><th>Stationär, wenn eines zutrifft</th><th>Ambulant, wenn alles zutrifft</th></tr>
+<tr><td>Fieber &gt; 38 °C, schleichender Beginn, Erguss &gt; 20 mm oder Tamponade, keine Besserung nach 1 Woche NSAR, Troponin erhöht, Immunsuppression, Blutverdünner, Trauma, Verdacht auf Myokarditis</td><td>stabil, kein Risikomerkmal, Troponin normal, höchstens kleiner Erguss, Infarkt ausgeschlossen, Kontrolle nach etwa 1 Woche gesichert, Oberarzt einverstanden</td></tr></table>
+<p>Nicht meldepflichtig. Nur der Verdacht auf eine ungewöhnliche Impfreaktion geht ans Gesundheitsamt (§ 6 IfSG).</p>
+<p class="kt"><b>Merke:</b> EKG → Monitor → Troponin und CRP → Echo. Erst dann heißt es „Perikarditis“.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Perikardtamponade:</b> Das Herz kann sich nicht füllen (<b>obstruktiver Schock</b>). Das Echo zeigt Erguss, Einbruch von rechtem Vorhof und Kammer, weite Hohlvene, pendelndes Herz („Swinging Heart“).</p>
+<ol><li><b>Hilfe rufen:</b> Oberarzt, Kardiologie, Intensivteam, Defibrillator ans Bett. Bei Trauma oder Dissektion sofort Herzchirurgie.</li>
+<li><b>Oberkörper hoch</b>, Sauerstoff, Monitor (EKG, SpO₂), zwei große Zugänge, Blutgruppe, Gerinnung.</li>
+<li><b>Volumen</b> vorsichtig, z. B. 250–500 ml Vollelektrolytlösung. Es hält das rechte Herz offen.</li>
+<li><b>Verboten:</b> Diuretika und Nitrate, möglichst keine Überdruckbeatmung. Sie senken den Rückstrom zum Herzen.</li>
+<li><b>Perikardpunktion</b> unter Echo, ohne Verzögerung. Bei Trauma, Dissektion oder Eiter meist Operation.</li></ol>
+<ul><li><b>Punktion:</b> zwischen Schwertfortsatz und linkem Rippenbogen, Richtung linke Schulter, unter Aspiration. Risiken: Verletzung von Herz, Kranzgefäß, Leber, Pneumothorax.</li>
+<li><b>Punktat</b> in Labor (Zellzahl, Eiweiß, LDH), Mikrobiologie (Kultur, Tuberkulose-PCR), Zytologie.</li>
+<li><b>Fulminante Myokarditis:</b> kalte Haut, Hypotonie, Laktat hoch. Intensivstation, früh in ein Zentrum mit ECMO, Koronarangiographie, Biopsie.</li>
+<li><b>Kammerflimmern, pulslose Kammertachykardie:</b> Reanimation und Defibrillation.</li>
+<li><b>Spätfolgen:</b> Rückfall der Perikarditis (15–30 % ohne Colchicin), Pericarditis constrictiva, dilatative Kardiomyopathie. Etwa 80 % der Myokarditiden heilen folgenlos.</li></ul>
+<p class="kt"><b>Merke:</b> Tamponade = Echo, Volumen, Punktion. Keine Diuretika, keine Nitrate.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → meist viral → Schmerz mit Lageabhängigkeit → Reiben, Tamponadezeichen → EKG, Troponin, CRP, Echo → Infarkt ausschließen → Therapie mit Dosis → Tamponade.</p>
+<ul><li>„Warum verschwindet das Reiben?“ – Heilung oder mehr Erguss, deshalb Echo.</li>
+<li>„Wie beweisen Sie eine Myokarditis?“ – Meist mit dem MRT, Goldstandard ist die Biopsie.</li>
+<li>„Infarkt vor drei Wochen, jetzt Fieber und atemabhängiger Schmerz?“ – Dressler-Syndrom: ASS hochdosiert + Colchicin.</li></ul>
+<p><b>Häufige Fehler:</b> Infarkt nicht ausschließen, Troponin vergessen, Kortison zuerst geben, Colchicin oder Sportpause vergessen, bei Tamponade auf das Röntgenbild warten.</p>
+<p class="kt"><b>Merke:</b> Infarkt ausschließen. Troponin zeigt den Herzmuskel. Das Echo zeigt die Gefahr.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>IMPS</dt><dd>inflammatorisches myoperikardiales Syndrom</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>ECMO</dt><dd>extrakorporale Membranoxygenierung</dd><dt>ESC</dt><dd>Europäische Gesellschaft für Kardiologie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>IL-1</dt><dd>Interleukin-1</dd><dt>LGE</dt><dd>Late Gadolinium Enhancement</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>PR</dt><dd>Strecke zwischen P-Welle und QRS-Komplex (auch PQ)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SLE</dt><dd>systemischer Lupus erythematodes</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd></dl>` }
   ],
   summary: [
     { h: 'Perikarditis – Ursachen & Formen', points: [

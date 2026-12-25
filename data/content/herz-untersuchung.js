@@ -11,172 +11,161 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 65–66', 'Lernkarten S. 54–56', 'Lehrbuch KP Medizin S. 117, 337–338', '50 EKG-Fälle S. 29'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>körperliche Untersuchung von Herz und Gefäßen</b> braucht nur Augen, Hände, ein Stethoskop und eine Blutdruckmanschette. Sie dauert fünf bis zehn Minuten und ist trotzdem eine der wichtigsten ärztlichen Fähigkeiten: In der Notaufnahme entscheidet sie in Minuten, wie dringend ein Patient ist (Lungenödem, Herzbeuteltamponade, Aortendissektion, akuter Gefäßverschluss). Auf Station zeigt sie bei der täglichen Visite, ob eine Behandlung wirkt – sind die Beinödeme kleiner, die Halsvenen weniger gestaut? Und sie entscheidet, welche Geräte-Diagnostik überhaupt nötig ist: Ein neues Herzgeräusch führt zur Echokardiographie, ein fehlender Fußpuls zur Gefäßdiagnostik.</p>
-<p><b>Für die Prüfung:</b> In der Kenntnisprüfung sollen Sie oft eine Untersuchung vorführen oder beschreiben und den Befund in korrekter Fachsprache formulieren. Prüfer achten darauf, dass Sie in einer festen Reihenfolge vorgehen, jeden Schritt begründen und typische Befunde einer Erkrankung zuordnen können.</p>
-<p class="kt"><b>Merke:</b> Erst schauen, dann tasten, zuletzt hören – und jeden Befund laut und in Fachsprache benennen.</p>
-<p>Abgrenzung: Die einzelnen Klappenerkrankungen mit Diagnostik und Therapie stehen im Thema Herzklappenfehler, die Stauungszeichen im Detail im Thema Herzinsuffizienz, die Lungenuntersuchung im Thema Untersuchung der Lunge. Hier geht es um das Handwerk: Wie untersucht man, und was bedeutet ein Befund?</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Wo liegt das Herz unter der Brustwand?</b> Die rechte Kammer liegt vorne, direkt hinter dem Brustbein. Die linke Kammer liegt weiter hinten und links; ihre Spitze zeigt nach links unten. Deshalb tasten Sie den Herzspitzenstoß links im 5. Zwischenrippenraum (Interkostalraum, ICR) – er stammt von der linken Kammer. Eine Hebung direkt neben dem Brustbein (parasternal) kommt dagegen von einer vergrößerten rechten Kammer.</p>
-<p class="kt"><b>Merke:</b> Herzspitzenstoß = linke Kammer, parasternale Hebung = rechte Kammer.</p>
-<p><b>Der Herzzyklus in zwei Sätzen:</b> In der <b>Systole</b> zieht sich die Kammer zusammen: Die Segelklappen zwischen Vorhof und Kammer (Mitral- und Trikuspidalklappe, AV-Klappen) schließen – das ist der <b>1. Herzton</b> –, die Taschenklappen (Aorten- und Pulmonalklappe) öffnen sich, und das Blut wird ausgeworfen. In der <b>Diastole</b> erschlafft die Kammer: Die Taschenklappen schließen – <b>2. Herzton</b> –, die AV-Klappen öffnen sich, und die Kammer füllt sich, zuerst passiv (frühe Diastole), am Ende durch die Vorhofkontraktion. Die Systole ist kürzer als die Diastole. Steigt die Herzfrequenz, verkürzt sich vor allem die Diastole – dann klingen Systole und Diastole gleich lang, und man verwechselt sie leicht. Deshalb tastet man beim Abhören den Puls.</p>
-<table><tr><th>Phase</th><th>Taschenklappen (Aorta, Pulmonalis)</th><th>AV-Klappen (Mitralis, Trikuspidalis)</th><th>Geräusch entsteht, wenn …</th></tr>
-<tr><td>Systole (zwischen 1. und 2. Herzton)</td><td>offen – Blut strömt hindurch</td><td>geschlossen</td><td>… eine Taschenklappe zu eng ist (Stenose) oder eine AV-Klappe undicht ist (Insuffizienz); auch beim Ventrikelseptumdefekt</td></tr>
-<tr><td>Diastole (zwischen 2. und 1. Herzton)</td><td>geschlossen</td><td>offen – Blut strömt hindurch</td><td>… eine Taschenklappe undicht ist oder eine AV-Klappe zu eng ist</td></tr></table>
-<p class="kt"><b>Merke:</b> Systolikum = Taschenklappenstenose oder AV-Klappen-Insuffizienz; Diastolikum = Taschenklappeninsuffizienz oder AV-Klappen-Stenose. Wer den Herzzyklus versteht, muss diese Regel nicht auswendig lernen.</p>
-<p><b>Herzton oder Herzgeräusch?</b> Ein <b>Herzton</b> ist kurz, wie ein Klopfen: Klappen schließen, Wände spannen sich an. Der 1. und 2. Herzton sind bei jedem Menschen hörbar; ein 3. oder 4. Herzton ist bei Erwachsenen meist krankhaft. Ein <b>Herzgeräusch</b> dauert länger und rauscht. Es entsteht, wenn Blut nicht ruhig (laminar), sondern verwirbelt (turbulent) strömt: durch eine enge Öffnung, rückwärts durch eine undichte Klappe, durch ein Loch in der Scheidewand – oder einfach sehr schnell (Fieber, Anämie, Schwangerschaft, Schilddrüsenüberfunktion).</p>
-<p><b>Warum hört man ein Geräusch nicht genau über der Klappe?</b> Die Klappen liegen eng beieinander hinter dem Brustbein. Gehört wird dort, wohin der Blutstrom den Schall trägt: Das Aortengeräusch folgt dem Blut in die Aorta und weiter in die Halsschlagadern (Karotiden), das Rückstromgeräusch der Mitralis zieht in den linken Vorhof und ist bis in die linke Achselhöhle (Axilla) hörbar. Das nennt man <b>Fortleitung</b>.</p>
-<p class="kt"><b>Merke:</b> Auskultationsort und Fortleitung folgen dem Blutstrom, nicht der genauen anatomischen Lage der Klappe.</p>
-<p><b>Puls und Blutdruck:</b> Mit jeder Systole läuft eine Druckwelle durch die Arterien – das ist der tastbare Puls. Wie kräftig und wie schnell er ansteigt, hängt vom Schlagvolumen, von der Aortenklappe und von der Gefäßwand ab. Beim Blutdruckmessen hört man unterhalb der aufgepumpten Manschette die Korotkow-Geräusche: Das erste Klopfen beim Ablassen ist der systolische Wert, das Verschwinden der Geräusche der diastolische Wert.</p>
-<p class="kt"><b>Merke:</b> Pulsqualität verrät das Schlagvolumen und die Aortenklappe; der Blutdruck wird beim ersten Geräusch (systolisch) und beim Verschwinden (diastolisch) abgelesen.</p>` },
-    { h: '3. Indikation und Vorbereitung', html: `<p><b>Wann untersuchen Sie Herz und Gefäße?</b> Bei jeder stationären Aufnahme (Aufnahmestatus), bei jeder Visite gezielt (Stauung? Ödeme? Rhythmus?), bei jeder akuten Verschlechterung (Atemnot, Brustschmerz, Blutdruckabfall), vor Operationen, vor einer Punktion der Handgelenksarterie und nach einem Herzkatheter über die Leiste (Punktionsstelle). In der Notaufnahme bei Atemnot oder Brustschmerz untersuchen Sie zuerst gezielt nach dem ABCDE-Schema (→ Thema Notfall) und holen den vollständigen Status nach, wenn der Patient stabil ist.</p>
-<p><b>Vorbereitung – so gehen Sie konkret vor:</b></p>
-<ul><li>Händedesinfektion vor und nach dem Patientenkontakt (Hygieneregel, schützt Patient und Sie).</li>
-<li>Vorstellen und Einverständnis einholen, in einfacher Sprache: „Guten Tag, mein Name ist …, ich bin Assistenzarzt auf dieser Station. Ich möchte jetzt Ihr Herz und Ihre Gefäße untersuchen. Dafür bitte ich Sie, den Oberkörper frei zu machen. Ist das für Sie in Ordnung?“</li>
-<li>Intimsphäre wahren: Tür schließen, Vorhang oder Paravent; bei Patientinnen die Brust nur so lange wie nötig freilegen, auf Wunsch eine Pflegekraft dazuholen.</li>
-<li>Ruhe schaffen: Fernseher und Radio aus, Gespräche im Zimmer kurz unterbrechen – leise Geräusche gehen sonst unter.</li>
-<li>Lagerung: Oberkörper etwa 45° erhöht (dann lassen sich die Halsvenen beurteilen), für die Auskultation zusätzlich Sitzen und Linksseitenlage.</li>
-<li>Stethoskop anwärmen. Die <b>Membran</b> (flache Seite) fest aufsetzen: sie überträgt hohe Töne (1. und 2. Herzton, die meisten Geräusche). Den <b>Trichter</b> (Glocke) nur locker aufsetzen: er überträgt tiefe Töne (3. und 4. Herzton, rumpelndes Geräusch der Mitralstenose). Drückt man den Trichter fest auf, spannt sich die Haut wie eine Membran, und die tiefen Töne verschwinden.</li>
-<li>Nie durch die Kleidung auskultieren – Stoffreiben erzeugt Geräusche.</li></ul>
-<p class="kt"><b>Merke:</b> Händedesinfektion, Einverständnis, Intimsphäre, Ruhe, 45°-Lagerung – erst dann beginnt die eigentliche Untersuchung.</p>
-<p><b>Reihenfolge:</b> Inspektion → Palpation → (Perkussion) → Auskultation. Warum diese Reihenfolge? Was man sieht, lenkt das Tasten; was man getastet hat (z. B. ein Schwirren oder einen unregelmäßigen Puls), lenkt das Hören. Die Perkussion der Herzgröße wird heute kaum noch gemacht, weil Röntgen und Echokardiographie die Herzgröße viel genauer zeigen; in der Prüfung dürfen Sie das so sagen.</p>
-<p class="kt"><b>Merke:</b> Inspektion – Palpation – Auskultation; die Herzperkussion ist durch Bildgebung weitgehend ersetzt.</p>` },
-    { h: '4. Leitsymptome von Herz und Gefäßen', html: `<p>Die Untersuchung wird gezielter, wenn Sie wissen, warum der Patient gekommen ist. Die folgende Tabelle zeigt typische Beschwerden und worauf Sie bei der Untersuchung dann besonders achten.</p>
-<table><tr><th>Beschwerde</th><th>Woran denken?</th><th>Worauf bei der Untersuchung achten</th></tr>
-<tr><td>Atemnot bei Belastung, im Liegen (Orthopnoe) oder nachts</td><td>Linksherzinsuffizienz, Klappenfehler</td><td>basale Rasselgeräusche, 3. Herzton, verlagerter Herzspitzenstoß, Herzgeräusch</td></tr>
-<tr><td>Brustschmerz</td><td>akutes Koronarsyndrom (ACS), Aortendissektion, Perikarditis, Lungenembolie</td><td>Blutdruck an beiden Armen, Pulse seitengleich?, Perikardreiben, neues Geräusch (Aorteninsuffizienz bei Dissektion)</td></tr>
-<tr><td>Bewusstlosigkeit (Synkope) bei Belastung</td><td>Aortenstenose, hypertrophe obstruktive Kardiomyopathie (HOCM), Rhythmusstörung</td><td>Systolikum im 2. ICR rechts, Pulsqualität, Frequenz und Rhythmus</td></tr>
-<tr><td>Herzklopfen, Herzstolpern (Palpitationen)</td><td>Rhythmusstörung, z. B. Vorhofflimmern</td><td>Puls unregelmäßig?, Pulsdefizit, Schilddrüse</td></tr>
-<tr><td>Geschwollene Beine</td><td>beidseits: Rechtsherzinsuffizienz, Niere, Leber, Medikamente; einseitig: tiefe Venenthrombose (TVT)</td><td>Halsvenen, hepatojugulärer Reflux, Delle, Seitenvergleich, Umfang</td></tr>
-<tr><td>Wadenschmerz beim Gehen, der im Stehen vergeht (Claudicatio)</td><td>periphere arterielle Verschlusskrankheit (pAVK)</td><td>Fußpulse, Strömungsgeräusche, Knöchel-Arm-Index</td></tr>
-<tr><td>Plötzlich kaltes, blasses, schmerzendes Bein</td><td>akuter arterieller Verschluss (Embolie)</td><td>Pulse fehlen, Gefühl und Beweglichkeit – Notfall</td></tr>
-<tr><td>Fieber und neues Herzgeräusch</td><td>infektiöse Endokarditis</td><td>Hände (Splinter-Blutungen, Osler-Knötchen), Milz, neurologische Ausfälle</td></tr></table>
-<p class="kt"><b>Merke:</b> Das Leitsymptom bestimmt, worauf Sie besonders achten – die vollständige Untersuchung machen Sie trotzdem.</p>` },
-    { h: '5. Anamnese', html: `<p>Vor der Untersuchung fragen Sie gezielt nach. Sprechen Sie mit dem Patienten in Alltagssprache („Luftnot beim Treppensteigen“), in der Akte und bei der Fallvorstellung verwenden Sie die Fachsprache („Belastungsdyspnoe“).</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Warum die Antwort wichtig ist</th></tr>
-<tr><td>Atemnot</td><td>„Bekommen Sie schlecht Luft? Wie viele Stockwerke schaffen Sie ohne Pause? Können Sie flach liegen, oder brauchen Sie mehrere Kissen? Wachen Sie nachts mit Luftnot auf?“</td><td>Schweregrad (NYHA-Klasse), Orthopnoe und nächtliche Atemnot sprechen für Stauung</td></tr>
-<tr><td>Brustschmerz</td><td>„Wo genau tut es weh? Wie fühlt sich der Schmerz an – drückend, stechend, reißend? Strahlt er aus? Kommt er bei Belastung? Hängt er von der Atmung oder der Lage ab?“</td><td>drückend bei Belastung → Herzkranzgefäße; reißend in den Rücken → Dissektion; atem- oder lageabhängig → Perikard, Pleura</td></tr>
-<tr><td>Synkope, Schwindel</td><td>„Sind Sie umgefallen oder bewusstlos geworden? Was haben Sie gerade gemacht? Hatten Sie vorher Herzrasen?“</td><td>Synkope bei Belastung ist ein Alarmzeichen (Aortenstenose, Rhythmus)</td></tr>
-<tr><td>Herzrhythmus</td><td>„Spüren Sie Ihr Herz stolpern oder rasen? Regelmäßig oder unregelmäßig? Wie lange?“</td><td>Vorhofflimmern, Extrasystolen</td></tr>
-<tr><td>Ödeme, Gewicht</td><td>„Sind Ihre Beine dicker geworden? Beide oder nur eins? Haben Sie in letzter Zeit zugenommen, ohne mehr zu essen? Müssen Sie nachts oft Wasser lassen?“</td><td>beidseits + Gewichtszunahme → Herzinsuffizienz; einseitig → Thrombose</td></tr>
-<tr><td>Gehstrecke</td><td>„Bekommen Sie beim Gehen Schmerzen in den Waden? Nach wie vielen Metern? Hört es auf, wenn Sie stehen bleiben?“</td><td>Claudicatio, schmerzfreie Gehstrecke (pAVK)</td></tr>
-<tr><td>Vorgeschichte</td><td>„Ist bei Ihnen ein Herzfehler, ein Herzgeräusch oder eine Herzschwäche bekannt? Hatten Sie eine Herzoperation, einen Herzkatheter, einen Schrittmacher? Haben Sie einen Klappen- oder Schrittmacherausweis?“</td><td>bekannte Befunde einordnen; Narben und Klappenklicks erklären sich</td></tr>
-<tr><td>Risikofaktoren</td><td>„Haben Sie Bluthochdruck, Diabetes, erhöhte Blutfette? Rauchen Sie, und wie viel? Gibt es in der Familie Herzinfarkte vor dem 55. (Männer) bzw. 65. Lebensjahr (Frauen) oder plötzliche Todesfälle in jungen Jahren?“</td><td>Wahrscheinlichkeit von koronarer Herzkrankheit (KHK) und pAVK</td></tr>
-<tr><td>Medikamente</td><td>„Welche Medikamente nehmen Sie? Nehmen Sie Blutverdünner?“</td><td>Betablocker senken die Frequenz; Gerinnungshemmer wichtig vor Punktionen</td></tr></table>
-<p class="kt"><b>Merke:</b> Offen beginnen, dann gezielt nach Atemnot, Brustschmerz, Synkope, Rhythmus, Ödemen und Gehstrecke fragen – immer auch nach Vorbefunden und Ausweisen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>So gehen Sie Schritt für Schritt vor. Sagen Sie in der Prüfung laut, was Sie tun und warum.</p>
-<p><b>Schritt 1 – Allgemeiner Eindruck:</b> Allgemeinzustand (AZ: gut, reduziert, schlecht – „Geht es dem Patienten gut oder nicht?“), Ernährungszustand (EZ: adipös, normal, kachektisch), Atmung (Atemfrequenz, Sprechdyspnoe – kann er ganze Sätze sprechen?), Körperhaltung. Ein Patient, der aufrecht sitzt und sich mit den Armen auf den Oberschenkeln oder an der Bettkante abstützt (Kutschersitz), setzt seine Atemhilfsmuskulatur ein – Zeichen schwerer Atemnot.</p>
-<p><b>Schritt 2 – Haut und Schleimhäute:</b> Blässe (Anämie, Schock, Vorwärtsversagen). Eine <b>zentrale Zyanose</b> sieht man an Zunge und Lippen: das arterielle Blut ist zu wenig mit Sauerstoff beladen (meist wird sie erst bei einer Sättigung unter etwa 85 % sichtbar, bei Anämie noch später). Eine <b>periphere Zyanose</b> (Akrozyanose) betrifft nur Finger, Zehen, Nase, Ohren: das Blut fließt langsam, das Gewebe entzieht mehr Sauerstoff (Kälte, niedriges Herzzeitvolumen). Ein praktischer Test: Massiert man ein blaues Ohrläppchen warm, verschwindet die periphere Zyanose, die zentrale nicht. Außerdem: Xanthelasmen (gelbe Fettablagerungen an den Lidern, Hinweis auf Fettstoffwechselstörung), Gelbfärbung bei Stauungsleber.</p>
-<p class="kt"><b>Merke:</b> Blaue Zunge = zentrale Zyanose (Lunge oder Herzfehler); nur blaue Finger bei rosiger Zunge = periphere Zyanose (langsamer Fluss).</p>
-<p><b>Schritt 3 – Hände:</b> Trommelschlägelfinger und Uhrglasnägel (chronischer Sauerstoffmangel, Lungenerkrankungen, zyanotische Herzfehler, Endokarditis); Splinter-Blutungen, Osler-Knötchen (schmerzhaft) und Janeway-Läsionen (schmerzlos) bei Endokarditis; Nikotinspuren; Hautfarbe und Temperatur (kalte, feuchte Hände bei Schock). Die <b>Rekapillarisierungszeit</b>: Sie drücken 5 Sekunden auf ein Fingernagelbett und lassen los – normal wird es in weniger als 2 Sekunden wieder rosig; länger spricht für eine schlechte periphere Durchblutung (Schock, Volumenmangel).</p>
-<p><b>Schritt 4 – Hals:</b> Bei 45° Oberkörperhochlage und leicht nach links gedrehtem Kopf beurteilen Sie die rechte innere Halsvene. Messen Sie die Höhe der obersten sichtbaren Pulsation senkrecht über dem Brustbeinwinkel (Angulus sterni, wo der Handgriff des Brustbeins in den Körper übergeht): mehr als 3 cm gelten als erhöht und sprechen für einen erhöhten Druck im rechten Vorhof (zentraler Venendruck, ZVD) – bei Rechtsherzinsuffizienz, Überwässerung, Tamponade oder Lungenembolie. Venen- und Karotispuls unterscheiden Sie so: Der Venenpuls ist weich, doppelgipflig, nicht tastbar, lässt sich mit leichtem Fingerdruck unten am Hals wegdrücken und ändert sich mit Atmung und Lage; der Karotispuls ist kräftig, einfach und tastbar.</p>
-<p><b>Hepatojugulärer Reflux:</b> Sie drücken bei 45° Lagerung mit der flachen Hand fest und gleichmäßig auf den rechten Oberbauch (über der Leber) und beobachten die Halsvene. Beim Gesunden füllt sie sich nur kurz und wird nach wenigen Sekunden wieder flach. Bleibt sie über die Druckdauer (etwa 10–15 Sekunden; manche Lehrbücher drücken bis zu einer Minute) deutlich gefüllt, kann das rechte Herz das zusätzliche Blut nicht weiterpumpen – Zeichen der Rechtsherzinsuffizienz. Das <b>Kussmaul-Zeichen</b> ist ein Anstieg der Halsvenenfüllung beim Einatmen statt des normalen Absinkens; typisch für eine Pericarditis constrictiva oder einen Rechtsherzinfarkt.</p>
-<p class="kt"><b>Merke:</b> Halsvenen bei 45° beurteilen; mehr als 3 cm über dem Brustbeinwinkel und ein anhaltender hepatojugulärer Reflux bedeuten erhöhten Druck im rechten Herzen.</p>
-<p><b>Karotiden:</b> Immer nur eine Seite tasten, nie beide gleichzeitig – sonst kann die Hirndurchblutung abfallen, und der Druck auf den Karotissinus kann den Puls stark verlangsamen. Anschließend mit der Membran abhören: Ein Strömungsgeräusch spricht für eine Karotisstenose; ein Geräusch, das vom Herzen her lauter wird, ist eher ein fortgeleitetes Aortenstenose-Geräusch.</p>
-<p><b>Schritt 5 – Thorax ansehen:</b> Narben (mittig über dem Brustbein = Sternotomie nach Bypass- oder Klappenoperation; unter dem linken oder rechten Schlüsselbein = Schrittmacher oder implantierbarer Defibrillator, ICD), Brustkorbform (Trichterbrust, Fassthorax), sichtbare Pulsationen.</p>
-<p><b>Schritt 6 – Puls:</b> Tasten Sie die A. radialis mit Zeige- und Mittelfinger (nicht mit dem Daumen – der hat einen eigenen Puls), anfangs beide Seiten gleichzeitig (Seitendifferenz?). Zählen Sie bei regelmäßigem Puls 30 Sekunden und verdoppeln, bei unregelmäßigem Puls immer 60 Sekunden. Beurteilt werden Frequenz (normal 60–100/min), Rhythmus (regelmäßig, unregelmäßig, einzelne Extraschläge) und Qualität (kräftig oder schwach, schnell oder langsam ansteigend). Bei Vorhofflimmern hören Sie am Herzen mehr Schläge, als Sie am Handgelenk tasten: <b>Pulsdefizit</b> – manche Schläge kommen so früh, dass die Kammer kaum gefüllt ist.</p>
-<p class="kt"><b>Merke:</b> Unregelmäßiger Puls → 60 Sekunden zählen und gleichzeitig auskultieren (Pulsdefizit); danach ein 12-Kanal-EKG.</p>
-<p><b>Schritt 7 – Blutdruck</b> (nach ESH 2023 und ESC 2024): Patient sitzt 3–5 Minuten ruhig, Rücken angelehnt, Beine nicht übereinandergeschlagen, Arm entspannt auf Herzhöhe, nicht reden. Die Manschette muss zum Oberarmumfang passen – zu klein misst falsch hoch, zu groß falsch niedrig. Messen Sie bei der Erstuntersuchung an beiden Armen; danach am Arm mit dem höheren Wert. Üblich sind mehrere Messungen im Abstand von 1–2 Minuten. Eine Seitendifferenz über 10 mmHg wird wiederholt; bleibt sie bestehen (besonders über 15–20 mmHg), denken Sie an eine Engstelle der Schlüsselbeinarterie (Subclavia-Stenose) oder – bei Brustschmerz – an eine Aortendissektion. Bei Schwindel beim Aufstehen messen Sie zusätzlich nach 1 und 3 Minuten im Stehen (Orthostase-Test, → Thema Synkope).</p>
-<p class="kt"><b>Merke:</b> Passende Manschette, Ruhe, Arm auf Herzhöhe, beide Arme beim ersten Mal – sonst ist der Blutdruckwert nicht verwertbar.</p>
-<p><b>Schritt 8 – Präkordium tasten:</b> Legen Sie die flache Hand unter die linke Brust, dann tasten Sie mit zwei Fingerspitzen den <b>Herzspitzenstoß</b>: normal im 5. ICR links in der Medioklavikularlinie (MCL), etwa so groß wie eine Münze (bis 2 cm). Ist er nicht tastbar (Adipositas, Emphysem), hilft die Linksseitenlage – dann rückt er aber physiologisch etwas nach außen. Nach links und unten verlagert und verbreitert bedeutet eine vergrößerte linke Kammer (Dilatation, Volumenbelastung); kräftig hebend, aber an normaler Stelle spricht eher für eine verdickte Wand (Hypertrophie, Druckbelastung). Danach legen Sie den Handballen links neben das Brustbein: Eine <b>parasternale Hebung</b> zeigt eine belastete rechte Kammer. Ein tastbares Vibrieren (<b>Schwirren</b>) entspricht einem lauten Geräusch ab Grad 4/6.</p>
-<p class="kt"><b>Merke:</b> Spitzenstoß verlagert = Kammer erweitert; Spitzenstoß hebend = Wand verdickt; parasternal hebend = rechtes Herz belastet.</p>
-<p><b>Schritt 9 – Auskultation:</b> Sie hören alle fünf Punkte ab, zuerst mit der Membran: <b>Aortenklappe</b> 2. ICR rechts parasternal, <b>Pulmonalklappe</b> 2. ICR links parasternal, <b>Erb-Punkt</b> 3. ICR links parasternal, <b>Trikuspidalklappe</b> 4. ICR rechts parasternal (oft auch links unten am Brustbein), <b>Mitralklappe</b> 5. ICR links in der MCL über der Herzspitze. Die Eselsbrücke „Anton Pullmann trinkt Milch um 22:45“ gibt die Reihenfolge und die ICR (2–2–4–5); der Erb-Punkt liegt im 3. ICR. Viele beginnen am Erb-Punkt, weil man dort fast alle Klappen gemeinsam hört.</p>
-<ul><li>Während Sie hören, tasten Sie mit der anderen Hand den Radialis- oder Karotispuls: Der 1. Herzton fällt mit dem Pulsbeginn zusammen. So ordnen Sie Systole und Diastole sicher zu – besonders bei schneller Frequenz.</li>
-<li>An jedem Punkt nacheinander auf drei Dinge achten: erst den 1. und 2. Herzton (laut? leise? gespalten?), dann die Systole (Geräusch? Klick?), dann die Diastole (Geräusch? 3. oder 4. Herzton?).</li>
-<li>Geräusch gefunden? Dann Fortleitung prüfen: Karotiden (Aortenstenose) und linke Axilla (Mitralinsuffizienz).</li>
-<li>Lagemanöver: Linksseitenlage und Trichter an der Herzspitze für die Mitralstenose; Sitzen, vornübergebeugt, nach Ausatmung kurz Luft anhalten für die Aorteninsuffizienz am Erb-Punkt.</li>
-<li>Atmung: Geräusche des rechten Herzens werden beim Einatmen lauter, weil dann mehr Blut ins rechte Herz strömt.</li></ul>
-<p class="kt"><b>Merke:</b> Alle fünf Punkte, Puls dabei tasten, an jedem Punkt Töne – Systole – Diastole getrennt beurteilen, dann Fortleitung und Lagemanöver.</p>
-<p><b>Schritt 10 – Ergänzend:</b> Lunge auf Stauung abhören (feinblasige Rasselgeräusche basal, Erguss; → Thema Untersuchung der Lunge), Abdomen (vergrößerte Leber, Aszites), Beine: Mit dem Daumen 5–10 Sekunden auf das Schienbein und den Knöchel drücken – bleibt eine Delle, ist es ein eindrückbares Ödem. Bei bettlägerigen Patienten sammelt sich das Wasser am Kreuzbein und am Rücken, nicht an den Knöcheln – dort nachsehen! Immer im Seitenvergleich, bei einseitiger Schwellung Umfang messen.</p>
-<p class="kt"><b>Merke:</b> Ödeme beim liegenden Patienten am Kreuzbein suchen; einseitige Beinschwellung ist eine Thrombose, bis das Gegenteil bewiesen ist.</p>
-<p><b>Schritt 11 – Gefäßstatus:</b> Pulse seitenvergleichend tasten: A. carotis, A. radialis, A. femoralis (in der Leiste), A. poplitea (in der Kniekehle, Knie leicht gebeugt), A. tibialis posterior (hinter dem Innenknöchel), A. dorsalis pedis (Fußrücken). Mit der Membran über Karotiden, Bauchaorta, Nierenarterien (seitlich des Nabels) und Leisten auf Strömungsgeräusche hören. Haut der Beine: Farbe, Temperatur, Haarverlust, Wunden an den Zehen (pAVK) oder Krampfadern, braune Verfärbung und Geschwüre am Innenknöchel (chronisch venöse Insuffizienz). Das <b>Stemmer-Zeichen</b>: lässt sich die Haut über der 2. Zehe nicht als Falte abheben, spricht das für ein Lymphödem.</p>
-<p><b>Knöchel-Arm-Index (ABI):</b> Mit Manschette und Taschendoppler wird der systolische Druck an A. dorsalis pedis und A. tibialis posterior gemessen; der höhere Knöcheldruck jedes Beins wird durch den höheren Armdruck geteilt. Normal ist etwa 1,0–1,4; ≤ 0,9 beweist eine pAVK; über 1,4 sind die Arterien verkalkt und nicht zusammendrückbar (Mediasklerose, häufig bei Diabetes und Dialyse), der Wert ist dann nicht verwertbar (ESC 2024). Die <b>Ratschow-Lagerungsprobe</b> (Beine hochhalten und Füße kreisen lassen, dann herabhängen lassen) zeigt eine pAVK durch blasse Fußsohlen und verzögerte Rötung und Venenfüllung. Der <b>Allen-Test</b> vor einer Radialispunktion prüft, ob die A. ulnaris die Hand allein versorgen kann; seine Aussagekraft ist begrenzt, er gehört aber in vielen Kliniken weiter zum Ablauf.</p>
-<p class="kt"><b>Merke:</b> Pulse immer seitenvergleichend; ABI ≤ 0,9 = pAVK, über 1,4 = Mediasklerose, Wert nicht verwertbar.</p>` },
-    { h: '7. Befunde und ihre Bedeutung', html: `<p><b>Herztöne – was verändert sie?</b></p>
-<table><tr><th>Befund</th><th>Mechanismus</th><th>Typische Ursache</th></tr>
-<tr><td>Lauter 1. Herzton</td><td>Mitralklappe schlägt aus weit geöffneter Stellung zu</td><td>Mitralstenose, Tachykardie</td></tr>
-<tr><td>Leiser 2. Herzton</td><td>verkalkte Aortenklappe bewegt sich kaum</td><td>schwere Aortenstenose</td></tr>
-<tr><td>Physiologische Spaltung des 2. Herztons</td><td>beim Einatmen fließt mehr Blut ins rechte Herz, die Pulmonalklappe schließt etwas später</td><td>normal, v. a. bei jungen Menschen</td></tr>
-<tr><td>Weite Spaltung</td><td>Pulmonalklappe schließt deutlich verspätet</td><td>Rechtsschenkelblock, Pulmonalstenose</td></tr>
-<tr><td>Fixierte Spaltung (atemunabhängig)</td><td>Shunt gleicht die Atemschwankungen aus</td><td>Vorhofseptumdefekt (ASD)</td></tr>
-<tr><td>Paradoxe Spaltung (beim Ausatmen)</td><td>Aortenklappe schließt verspätet</td><td>Linksschenkelblock, schwere Aortenstenose</td></tr>
-<tr><td>3. Herzton (frühdiastolisch)</td><td>viel Blut strömt in eine schlaffe oder überfüllte Kammer</td><td>bei Jugendlichen normal; sonst Herzinsuffizienz, Volumenbelastung (Mitralinsuffizienz)</td></tr>
-<tr><td>4. Herzton (spätdiastolisch, vor dem 1. Ton)</td><td>Vorhof presst Blut gegen eine steife Kammer</td><td>Hypertrophie (Hypertonie, Aortenstenose), Ischämie; fehlt bei Vorhofflimmern</td></tr>
-<tr><td>Mitralöffnungston</td><td>versteifte Mitralklappe schnappt beim Öffnen auf</td><td>Mitralstenose</td></tr>
-<tr><td>Mesosystolischer Klick</td><td>Mitralsegel schlägt in den Vorhof durch</td><td>Mitralklappenprolaps</td></tr>
-<tr><td>Metallischer Klick</td><td>mechanische Klappenprothese</td><td>normal nach mechanischem Klappenersatz – fehlt er, ist die Prothese evtl. blockiert</td></tr></table>
-<p class="kt"><b>Merke:</b> 3. Herzton = Volumen, 4. Herzton = steife Kammer; „Galopp“ nennt man den Dreierrhythmus mit einem dieser Töne.</p>
-<p><b>Herzgeräusche beschreiben – sechs Merkmale:</b> (1) Zeitpunkt im Herzzyklus (systolisch, diastolisch, kontinuierlich), (2) Punctum maximum (wo am lautesten?), (3) Lautstärke nach Levine, (4) Form (Crescendo = lauter werdend, Decrescendo = leiser werdend, spindelförmig = an- und abschwellend, bandförmig = gleichbleibend), (5) Fortleitung, (6) Abhängigkeit von Lage und Atmung. Zusätzlich die Klangfarbe (rau, hauchend, rumpelnd).</p>
-<table><tr><th>Grad nach Levine</th><th>Bedeutung</th></tr>
-<tr><td>1/6</td><td>sehr leise, nur bei konzentriertem Hören</td></tr>
-<tr><td>2/6</td><td>leise, aber sofort hörbar</td></tr>
-<tr><td>3/6</td><td>mittellaut, kein Schwirren</td></tr>
-<tr><td>4/6</td><td>laut, mit tastbarem Schwirren</td></tr>
-<tr><td>5/6</td><td>sehr laut, mit Stethoskoprand gerade auf der Haut hörbar</td></tr>
-<tr><td>6/6</td><td>auch ohne Stethoskop-Hautkontakt hörbar</td></tr></table>
-<p class="kt"><b>Merke:</b> Die Lautstärke sagt nicht sicher, wie schwer ein Klappenfehler ist: Eine hochgradige Aortenstenose bei schwacher Pumpfunktion kann sogar leise sein – den Schweregrad bestimmt die Echokardiographie.</p>
-<p><b>Die vier Geräusche, die Sie sicher kennen müssen:</b></p>
-<ul><li><b>Aortenstenose:</b> raues, spindelförmiges Systolikum, Punctum maximum 2. ICR rechts, Fortleitung in die Karotiden; leiser 2. Herzton, Pulsus parvus et tardus.</li>
-<li><b>Mitralinsuffizienz:</b> bandförmiges Holosystolikum an der Herzspitze, Fortleitung in die linke Axilla; oft 3. Herzton.</li>
-<li><b>Aorteninsuffizienz:</b> hochfrequentes, hauchendes Decrescendo-Diastolikum direkt nach dem 2. Herzton, am besten am Erb-Punkt im Sitzen, vornübergebeugt, in Exspiration; große Blutdruckamplitude, Pulsus celer et altus.</li>
-<li><b>Mitralstenose:</b> Mitralöffnungston und tieffrequentes, rumpelndes Diastolikum an der Spitze, mit dem Trichter in Linksseitenlage; lauter 1. Herzton; häufig Vorhofflimmern.</li></ul>
-<p class="kt"><b>Merke:</b> Ein Diastolikum ist immer krankhaft und braucht eine Echokardiographie.</p>
-<p><b>Pulsqualitäten:</b></p>
-<table><tr><th>Puls</th><th>Was man tastet</th><th>Ursache und Mechanismus</th></tr>
-<tr><td>Pulsus parvus et tardus</td><td>klein, langsam ansteigend</td><td>Aortenstenose: Blut kommt nur verzögert durch die enge Klappe</td></tr>
-<tr><td>Pulsus celer et altus</td><td>schnellend, hoch, rasch zusammenfallend</td><td>Aorteninsuffizienz: großes Schlagvolumen, Rückfluss in der Diastole; auch bei Fieber, Hyperthyreose</td></tr>
-<tr><td>Pulsus paradoxus</td><td>Abfall des systolischen Drucks beim Einatmen um mehr als 10 mmHg</td><td>Perikardtamponade (auch schweres Asthma): der starre Herzbeutel lässt das rechte Herz nur auf Kosten des linken füllen</td></tr>
-<tr><td>Pulsus alternans</td><td>abwechselnd starker und schwacher Schlag bei regelmäßigem Rhythmus</td><td>schwer geschädigte linke Kammer</td></tr>
-<tr><td>Pulsus durus / mollis</td><td>hart, schwer wegzudrücken / weich</td><td>hoher bzw. niedriger Blutdruck</td></tr>
-<tr><td>Arrhythmischer Puls mit Pulsdefizit</td><td>völlig unregelmäßig, unterschiedlich kräftig</td><td>Vorhofflimmern</td></tr></table>
-<p class="kt"><b>Merke:</b> Parvus et tardus = Aortenstenose, celer et altus = Aorteninsuffizienz, paradoxus = Tamponade.</p>
-<p><b>Befund dokumentieren:</b> Normalbefund z. B.: „Herztöne rein und rhythmisch, normofrequent (72/min), keine pathologischen Geräusche, kein 3. oder 4. Herzton. RR 125/80 mmHg beidseits. Keine Halsvenenstauung, hepatojugulärer Reflux negativ. Pulse allseits gut tastbar, keine Strömungsgeräusche. Keine Ödeme.“ Pathologisch z. B.: „Rhythmische Herzaktion, 76/min, 3/6-Systolikum, spindelförmig, Punctum maximum 2. ICR rechts parasternal mit Fortleitung in beide Karotiden, 2. Herzton abgeschwächt.“</p>
-<p class="kt"><b>Merke:</b> Ein Befund wird so dokumentiert, dass ein Kollege ihn am nächsten Tag vergleichen kann – mit Ort, Lautstärke, Form und Fortleitung.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Viele Befunde klingen oder sehen ähnlich aus. Die Tabelle zeigt das jeweils unterscheidende Merkmal.</p>
-<table class="mix"><tr><th>Befund</th><th>Verwechslung</th><th>So unterscheiden Sie</th></tr>
-<tr><td>Aortenstenose (Systolikum 2. ICR rechts)</td><td>Aortensklerose</td><td>Sklerose: verdickte, aber gut öffnende Klappe – keine Fortleitung in die Karotiden, normaler 2. Herzton, normaler Puls; Stenose: Fortleitung, leiser 2. Ton, Pulsus parvus et tardus; sicher nur per Echo</td></tr>
-<tr><td>Aortenstenose</td><td>hypertrophe obstruktive Kardiomyopathie (HOCM)</td><td>HOCM: Geräusch eher links parasternal, wird beim Pressen (Valsalva) und im Stehen lauter, in der Hocke leiser; Aortenstenose wird beim Pressen eher leiser</td></tr>
-<tr><td>Mitralinsuffizienz (Holosystolikum Spitze)</td><td>Ventrikelseptumdefekt (VSD)</td><td>VSD: sehr raues, lautes Holosystolikum im 3.–4. ICR links parasternal, oft mit Schwirren, keine Fortleitung in die Axilla</td></tr>
-<tr><td>Krankhaftes Systolikum</td><td>funktionelles (akzidentelles) Systolikum</td><td>funktionell: leise (≤ 2/6), früh- bis mittsystolisch, keine Fortleitung, normaler 2. Herzton, keine Beschwerden; häufig bei Kindern, Schwangeren, Fieber, Anämie, Schilddrüsenüberfunktion</td></tr>
-<tr><td>Perikardreiben</td><td>Pleurareiben</td><td>Perikardreiben bleibt beim Luftanhalten bestehen (herzschlagabhängig), Pleurareiben verschwindet (atemabhängig)</td></tr>
-<tr><td>Halsvenenpuls</td><td>Karotispuls</td><td>Venenpuls: weich, doppelgipflig, nicht tastbar, wegdrückbar, atem- und lageabhängig; Karotispuls: tastbar, einfach, nicht wegdrückbar</td></tr>
-<tr><td>Zentrale Zyanose</td><td>periphere Zyanose</td><td>zentral: Zunge und Lippen blau, verschwindet nicht beim Erwärmen; peripher: nur Akren, Zunge rosig, bessert sich beim Erwärmen</td></tr>
-<tr><td>Kardiales Ödem</td><td>venöses Ödem, Lymphödem, Medikamente</td><td>kardial: beidseits, eindrückbar, Halsvenen gestaut; venös: Krampfadern, Hautverfärbung, oft einseitig betont; Lymphödem: derb, Stemmer-Zeichen positiv; Kalziumantagonisten: Knöchelödeme ohne Stauung</td></tr>
-<tr><td>Metallischer Klick</td><td>krankhafter Zusatzton</td><td>Narbe über dem Brustbein und Klappenausweis – Klick der mechanischen Prothese ist normal</td></tr></table>
-<p class="kt"><b>Merke:</b> Fortleitung, 2. Herzton und Pulsqualität unterscheiden die echte Aortenstenose von der harmlosen Sklerose; Luftanhalten trennt Perikard- von Pleurareiben.</p>` },
-    { h: '9. Erste Maßnahmen nach dem Befund', html: `<p>Ein Befund ist nur der Anfang. Denken Sie in einer festen Kette: Befund → Interpretation → Verdachtsdiagnose → Differenzialdiagnosen → Diagnostik → Therapie → Überwachung. Ein Beispiel: <i>Befund:</i> raues 3/6-Systolikum 2. ICR rechts mit Fortleitung in die Karotiden, leiser 2. Herzton. <i>Interpretation:</i> Hindernis an der Aortenklappe. <i>Verdachtsdiagnose:</i> Aortenstenose. <i>Differenzialdiagnosen:</i> Aortensklerose, HOCM. <i>Diagnostik:</i> Echokardiographie. <i>Weiteres:</i> Schweregrad und Beschwerden entscheiden über den Klappenersatz – kathetergestützt (TAVI) oder chirurgisch; darüber berät das Heart Team aus Kardiologie und Herzchirurgie (→ Thema Herzklappenfehler).</p>
-<p class="kt"><b>Merke:</b> Jeder auffällige Befund braucht eine Interpretation und eine konkrete nächste Untersuchung.</p>
-<table><tr><th>Untersuchung</th><th>Wann?</th><th>Was vorher beachten?</th><th>Was erwarten Sie?</th></tr>
-<tr><td>12-Kanal-EKG</td><td>unregelmäßiger Puls, Brustschmerz, Synkope, Herzgeräusch, bei jeder kardialen Aufnahme</td><td>nichts Besonderes; Elektroden richtig kleben</td><td>Rhythmus, Hypertrophiezeichen, Schenkelblock, Ischämie (→ Thema EKG)</td></tr>
-<tr><td>Transthorakale Echokardiographie (TTE)</td><td>jedes neue Geräusch, das nicht eindeutig funktionell ist; immer bei Diastolikum, bei Beschwerden oder Lautstärke ≥ 3/6; Verdacht auf Herzinsuffizienz</td><td>Anforderung mit klarer Frage, z. B. „Vitium? Pumpfunktion?“; keine Nüchternheit nötig</td><td>Klappenmorphologie, Gradienten, Pumpfunktion (EF), Wanddicke</td></tr>
-<tr><td>Transösophageale Echokardiographie (TEE)</td><td>Verdacht auf Endokarditis, Vorhofthrombus, Klappenprothesen</td><td>nüchtern, Aufklärung und schriftliche Einwilligung (meist mit Sedierung)</td><td>Vegetationen, Abszesse, Thromben</td></tr>
-<tr><td>Labor</td><td>Stauungszeichen, Brustschmerz, Fieber mit Geräusch</td><td>bei Fieber und Geräusch: 3 Blutkulturpaare vor dem ersten Antibiotikum</td><td>NT-proBNP (Herzinsuffizienz), Troponin (Herzmuskelschaden), Blutbild (Anämie), TSH, CRP</td></tr>
-<tr><td>Röntgen-Thorax</td><td>Atemnot, Stauungsverdacht</td><td>Schwangerschaft ausschließen</td><td>Herzgröße, Stauung, Erguss (→ Thema Röntgen-Thorax)</td></tr>
-<tr><td>Gefäßdiagnostik</td><td>fehlende Pulse, Strömungsgeräusch, ABI ≤ 0,9</td><td>bei akutem Verschluss nicht warten – sofort Gefäßchirurgie</td><td>Farbduplexsonographie: Ort und Grad der Stenose</td></tr></table>
-<p class="kt"><b>Merke:</b> Neues Geräusch + Fieber → erst Blutkulturen, dann Antibiotikum, dann Echo; neues Diastolikum → immer Echo.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Situation 1 – Stationäre Aufnahme:</b> Der Assistenzarzt erhebt bei jeder Aufnahme Anamnese und vollständigen Untersuchungsbefund und dokumentiert ihn im Aufnahmebogen des Krankenhausinformationssystems (KIS). Dieser Aufnahmestatus ist die Vergleichsgrundlage für alle späteren Befunde – und er ist ein Rechtsdokument: Was nicht dokumentiert ist, gilt im Streitfall als nicht gemacht. Typische Kurzformen in deutschen Akten: „HT rein, rhythmisch, normofrequent, keine path. Geräusche“, „Pulse allseits tastbar“, „keine Ödeme, keine Halsvenenstauung“. Sie fordern danach die nötige Diagnostik an (EKG schreibt meist die Pflege; die Echokardiographie wird bei der kardiologischen Funktionsabteilung im KIS angemeldet, mit Fragestellung).</p>
-<p class="kt"><b>Merke:</b> Der Aufnahmebefund ist Vergleichsbasis und Rechtsdokument – vollständig und eindeutig schreiben.</p>
-<p><b>Situation 2 – Visite:</b> Bei Patienten mit Herzinsuffizienz prüfen Sie täglich Gewicht (Pflegekurve), Halsvenen, Lungen-Rasselgeräusche und Ödeme und vergleichen mit dem Vortag. Bei der Oberarztvisite fassen Sie in zwei Sätzen zusammen: „Gewicht seit Aufnahme minus 3 kg, Ödeme nur noch am Knöchel, Lunge frei, Halsvenen nicht mehr gestaut.“</p>
-<p><b>Situation 3 – Die Pflege ruft:</b> „Frau S. in Zimmer 4 hat einen Puls von 140 und ist ganz unregelmäßig.“ Sie gehen selbst hin, messen Blutdruck, zählen den Puls 60 Sekunden, auskultieren gleichzeitig (Pulsdefizit?), fragen nach Beschwerden (Brustschmerz, Atemnot, Schwindel) und lassen sofort ein 12-Kanal-EKG schreiben. Bei Instabilität (Blutdruckabfall, Bewusstseinsstörung, Brustschmerz, Lungenödem) informieren Sie sofort den Oberarzt.</p>
-<p><b>Situation 4 – Vor einer Operation:</b> Hören Sie bei der präoperativen Untersuchung ein bisher unbekanntes Systolikum mit Fortleitung oder ein Diastolikum, wird vor einer planbaren (elektiven) Operation in der Regel eine Echokardiographie veranlasst, weil eine hochgradige Aortenstenose das Narkoserisiko stark erhöht. Sie besprechen das mit Ihrem Oberarzt und informieren die Anästhesie.</p>
-<p class="kt"><b>Merke:</b> Neues relevantes Herzgeräusch vor einer planbaren Operation → Echo vor der Narkose, Anästhesie informieren.</p>
-<p><b>Wann Sie den Oberarzt sofort informieren:</b> Zeichen einer Tamponade (niedriger Blutdruck, gestaute Halsvenen, leise Herztöne, Pulsus paradoxus), Blutdruckdifferenz mit Brustschmerz (Dissektion), neues Geräusch mit Fieber (Endokarditis), neues lautes Systolikum mit Lungenödem nach Herzinfarkt (Papillarmuskelabriss, Septumruptur), pulsloses kaltes Bein, Bewusstlosigkeit bei Belastung, instabile Rhythmusstörung – und immer, wenn Sie unsicher sind. Telefonisch nach dem SBAR-Schema (Situation, Hintergrund, Einschätzung, Empfehlung): „<i>Situation:</i> Ich rufe an wegen Herrn B., 79 Jahre, der heute beim Treppensteigen kollabiert ist. <i>Hintergrund:</i> bekannte Hypertonie, sonst keine Herzerkrankung bekannt. <i>Einschätzung:</i> Ich höre ein 3/6-Systolikum im 2. ICR rechts mit Fortleitung in die Karotiden und einen leisen 2. Herzton; ich vermute eine hochgradige Aortenstenose. <i>Empfehlung:</i> Ich möchte ihn an den Monitor nehmen und heute noch eine Echokardiographie anmelden. Sind Sie einverstanden?“</p>
-<p class="kt"><b>Merke:</b> Alarmbefund → sofort Oberarzt, strukturiert nach SBAR, mit einem konkreten Vorschlag.</p>
-<p><b>Dokumentation und Arztbrief:</b> Im Verlauf dokumentieren Sie Veränderungen mit Datum und Uhrzeit. Im Arztbrief steht der Untersuchungsbefund bei Aufnahme unter „Körperlicher Untersuchungsbefund“, die Echokardiographie unter „Befunde“; neue Befunde gehören in die Epikrise mit einer Empfehlung für den Hausarzt (z. B. „Echokardiographische Verlaufskontrolle in 6 Monaten“).</p>` },
-    { h: '11. Komplikationen, Notfälle und typische Fehler', html: `<p><b>Alarmbefunde, die sofort handeln lassen:</b></p>
-<table><tr><th>Befund</th><th>Verdacht</th><th>Sofort</th></tr>
-<tr><td>Niedriger Blutdruck + gestaute Halsvenen + leise Herztöne (Beck-Trias), Pulsus paradoxus</td><td>Herzbeuteltamponade</td><td>Oberarzt, Echo am Bett, Perikardpunktion vorbereiten</td></tr>
-<tr><td>Reißender Brust-/Rückenschmerz, Blutdruckdifferenz, fehlender Puls, neues Diastolikum</td><td>Aortendissektion</td><td>CT-Angiographie, keine Gerinnungshemmer, Blutdruck senken, Herzchirurgie</td></tr>
-<tr><td>Fieber + neues Herzgeräusch + Embolie-Zeichen</td><td>infektiöse Endokarditis</td><td>3 Blutkulturpaare, dann Antibiotikum, Echo (→ Thema Endokarditis)</td></tr>
-<tr><td>Neues lautes Systolikum + akutes Lungenödem nach Infarkt</td><td>Papillarmuskelabriss, Ventrikelseptumruptur</td><td>Intensivstation, Echo, Herzchirurgie</td></tr>
-<tr><td>Kaltes, blasses, pulsloses, schmerzendes Bein (6 P: pain, pallor, pulselessness, paresthesia, paralysis, prostration)</td><td>akuter arterieller Verschluss</td><td>Heparin-Bolus, Gefäßchirurgie sofort, Bein tief lagern und polstern</td></tr>
-<tr><td>Schwirren und Geräusch über der Leiste nach Herzkatheter, wachsende Schwellung</td><td>falsches Aneurysma (Aneurysma spurium), AV-Fistel</td><td>Duplexsonographie, Kardiologie informieren</td></tr>
-<tr><td>Einseitig geschwollenes, warmes Bein</td><td>tiefe Venenthrombose</td><td>Wells-Score, D-Dimere bzw. Kompressionssonographie (→ Thema TVT)</td></tr></table>
-<p class="kt"><b>Merke:</b> Tamponade, Dissektion, Endokarditis und akuter Gefäßverschluss werden oft zuerst am Untersuchungsbefund erkannt – dann zählen Minuten.</p>
-<p><b>Typische Fehler (auch in der Prüfung):</b> beide Karotiden gleichzeitig drücken; durch die Kleidung auskultieren; den Trichter fest aufdrücken; den Puls bei Vorhofflimmern nur 15 Sekunden zählen; Systole und Diastole ohne Pulskontrolle zuordnen; Blutdruck mit zu kleiner Manschette oder nur an einem Arm messen; den Venenpuls mit dem Karotispuls verwechseln; beim liegenden Patienten Ödeme nur an den Knöcheln suchen; den Klick einer mechanischen Klappe für krankhaft halten; aus der Lautstärke eines Geräuschs auf den Schweregrad schließen.</p>
-<p class="kt"><b>Merke:</b> Die meisten Fehler entstehen durch Eile – feste Reihenfolge, Puls dabei, Seitenvergleich.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p>Typische Aufträge: „Untersuchen Sie bitte das Herz.“ – „Wo auskultieren Sie die Mitralklappe?“ – „Was hören Sie bei einer Aortenstenose?“ – „Was ist ein Pulsdefizit?“ – „Wie prüfen Sie den hepatojugulären Reflux?“ – „Was ist der Erb-Punkt?“ – „Wann ist ein Diastolikum physiologisch?“ – „Wie messen Sie richtig Blutdruck?“</p>
-<p><b>So antworten Sie strukturiert:</b> Vorbereitung nennen (Händedesinfektion, Einverständnis, Lagerung), dann in fester Reihenfolge Inspektion – Palpation – Auskultation, dann ergänzende Untersuchungen (Lunge, Ödeme, Gefäße), zuletzt den Befund in Fachsprache. Bei einem pathologischen Befund: Interpretation, Verdachtsdiagnose, zwei Differenzialdiagnosen und die nächste Untersuchung (meist Echo) nennen.</p>
-<p class="kt"><b>Merke:</b> Prüfer wollen eine feste Reihenfolge, die Begründung jedes Schritts und einen korrekt formulierten Befund.</p>
-<p><b>Prüfungsfallen:</b> Mitralklappe = Herzspitze (5. ICR MCL), nicht parasternal; ein Diastolikum ist nie physiologisch; Pulsus paradoxus ist kein „paradoxer Puls“ beim Ausatmen, sondern ein Druckabfall beim Einatmen; der 4. Herzton fehlt bei Vorhofflimmern; ABI über 1,4 heißt nicht „gesund“, sondern „nicht messbar“.</p>` },
+    { h: '1. Einführung', html: `<p>Für die Untersuchung von Herz und Gefäßen brauchen Sie Augen, Hände, Stethoskop und Blutdruckmanschette. Sie dauert fünf bis zehn Minuten.</p>
+<ul><li><b>Notaufnahme:</b> Sie zeigt, wie dringend ein Patient ist.</li>
+<li><b>Visite:</b> Sie zeigt, ob die Behandlung wirkt.</li>
+<li><b>Diagnostik:</b> Ein neues Herzgeräusch führt zur Echokardiographie, ein fehlender Fußpuls zur Gefäßdiagnostik.</li></ul>
+<p class="kt"><b>Merke:</b> Erst schauen, dann tasten, zuletzt hören. Jeden Befund laut in Fachsprache benennen.</p>` },
+    { h: '2. Grundlagen', html: `<p>Die <b>rechte Kammer</b> liegt vorn hinter dem Brustbein. Die Spitze der <b>linken Kammer</b> zeigt nach links unten, dort tasten Sie den Herzspitzenstoß.</p>
+<table><tr><th>Phase</th><th>Beginn</th><th>Offen</th><th>Geräusch entsteht durch</th></tr>
+<tr><td><b>Systole</b></td><td>1. Herzton: Segelklappen (AV-Klappen: Mitralis, Trikuspidalis) schließen</td><td>Taschenklappen (Aorta, Pulmonalis)</td><td>Enge Taschenklappe oder undichte AV-Klappe</td></tr>
+<tr><td><b>Diastole</b></td><td>2. Herzton: Taschenklappen schließen</td><td>AV-Klappen</td><td>Undichte Taschenklappe oder enge AV-Klappe</td></tr></table>
+<ul><li><b>Herzton:</b> kurz, wie ein Klopfen. Ein 3. oder 4. Herzton ist bei Erwachsenen meist krankhaft.</li>
+<li><b>Herzgeräusch:</b> länger, rauschend. Das Blut wirbelt an einer Enge, einer undichten Klappe oder weil es sehr schnell fließt (Fieber, Anämie, Schwangerschaft).</li>
+<li><b>Fortleitung:</b> Der Blutstrom trägt den Schall weiter, z. B. in die Karotiden oder in die linke Achsel (Axilla).</li>
+<li><b>Korotkow-Geräusche:</b> Das erste Klopfen ist der systolische, das Verschwinden der diastolische Blutdruck.</li></ul>
+<p class="kt"><b>Merke:</b> Bei schnellem Puls klingen Systole und Diastole gleich lang. Tasten Sie deshalb beim Hören den Puls.</p>` },
+    { h: '3. Indikation und Vorbereitung', html: `<p><b>Wann?</b> Bei jeder Aufnahme, gezielt bei Visite und Verschlechterung, vor Operationen, vor und nach Gefäßpunktionen. Im Notfall zuerst nach <b>ABCDE</b>, der volle Status folgt später.</p>
+<ol><li><b>Hände desinfizieren</b>, vorher und nachher.</li>
+<li><b>Vorstellen und fragen:</b> „Ich möchte Ihr Herz und Ihre Gefäße untersuchen. Bitte machen Sie den Oberkörper frei. Ist das in Ordnung?“</li>
+<li><b>Intimsphäre:</b> Tür zu, Brust nur kurz freilegen, auf Wunsch Pflegekraft dazu.</li>
+<li><b>Ruhe:</b> Fernseher aus, sonst überhören Sie leise Geräusche.</li>
+<li><b>Lagern:</b> Oberkörper etwa 45° hoch, damit Sie die Halsvenen beurteilen können.</li>
+<li><b>Stethoskop:</b> nie durch die Kleidung hören, denn Stoff reibt.</li></ol>
+<table><tr><th>Teil</th><th>Aufsetzen</th><th>Hört</th></tr>
+<tr><td><b>Membran</b></td><td>Fest</td><td>Hohe Töne: 1. und 2. Herzton, die meisten Geräusche</td></tr>
+<tr><td><b>Trichter</b></td><td>Locker, sonst wirkt die Haut wie eine Membran</td><td>Tiefe Töne: 3. und 4. Herzton, Mitralstenose</td></tr></table>
+<p class="kt"><b>Merke:</b> Inspektion, Palpation, Auskultation. Die Herzperkussion ist durch Röntgen und Echo ersetzt.</p>` },
+    { h: '4. Leitsymptome von Herz und Gefäßen', html: `<table><tr><th>Beschwerde</th><th>Verdacht</th><th>Darauf achten</th></tr>
+<tr><td>Atemnot bei Belastung oder im Liegen</td><td>Linksherzinsuffizienz, Klappenfehler</td><td>Rasselgeräusche, 3. Herzton, Geräusch</td></tr>
+<tr><td>Brustschmerz</td><td>Akutes Koronarsyndrom (ACS), Dissektion, Perikarditis, Lungenembolie</td><td>Blutdruck an beiden Armen, Pulse, Reiben</td></tr>
+<tr><td>Synkope bei Belastung</td><td>Aortenstenose, HOCM, Rhythmusstörung</td><td>Systolikum 2. ICR rechts, Puls</td></tr>
+<tr><td>Herzstolpern</td><td>Vorhofflimmern</td><td>Pulsdefizit, Schilddrüse</td></tr>
+<tr><td>Beide Beine dick</td><td>Rechtsherzinsuffizienz, Niere, Leber, Medikamente</td><td>Halsvenen, Delle</td></tr>
+<tr><td>Ein Bein dick</td><td>Tiefe Venenthrombose (TVT)</td><td>Umfang im Seitenvergleich</td></tr>
+<tr><td>Wadenschmerz beim Gehen</td><td>pAVK</td><td>Fußpulse, Knöchel-Arm-Index</td></tr>
+<tr><td>Bein plötzlich kalt, blass</td><td>Akuter Arterienverschluss</td><td>Pulse, Gefühl, Bewegung: Notfall</td></tr>
+<tr><td>Fieber und neues Geräusch</td><td>Endokarditis</td><td>Hände, Milz, Nervenausfälle</td></tr></table>
+<p class="kt"><b>Merke:</b> Das Leitsymptom lenkt den Blick, die vollständige Untersuchung machen Sie trotzdem.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wie viele Stockwerke schaffen Sie ohne Pause? Können Sie flach liegen?“</td><td>NYHA-Klasse; Luftnot im Liegen spricht für Stauung</td></tr>
+<tr><td>„Wie fühlt sich der Schmerz an? Strahlt er aus? Kommt er bei Belastung?“</td><td>Drückend: Herzkranzgefäße (KHK). Reißend in den Rücken: Dissektion. Atemabhängig: Perikard, Pleura</td></tr>
+<tr><td>„Waren Sie bewusstlos? Was haben Sie gerade gemacht?“</td><td>Synkope bei Belastung ist ein Alarmzeichen</td></tr>
+<tr><td>„Stolpert oder rast Ihr Herz?“</td><td>Vorhofflimmern, Extrasystolen</td></tr>
+<tr><td>„Sind die Beine dicker? Beide? Haben Sie zugenommen?“</td><td>Beide: Herzinsuffizienz. Eines: Thrombose</td></tr>
+<tr><td>„Schmerzen die Waden beim Gehen? Nach wie vielen Metern?“</td><td>pAVK</td></tr>
+<tr><td>„Haben Sie einen Klappen- oder Schrittmacherausweis?“</td><td>Erklärt Narben und Klicks</td></tr>
+<tr><td>„Rauchen Sie? Bluthochdruck, Diabetes, Blutfette? Herzinfarkte in der Familie?“</td><td>Risiko für KHK und pAVK</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner?“</td><td>Wichtig vor Punktionen</td></tr></table>
+<p class="kt"><b>Merke:</b> Mit dem Patienten einfach sprechen, in der Akte Fachsprache schreiben.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Eindruck:</b> Allgemein- und Ernährungszustand (AZ, EZ), Atmung. Sitzt er abgestützt (<b>Kutschersitz</b>), hat er schwere Atemnot.</li>
+<li><b>Farbe:</b> Blaue Zunge bedeutet <b>zentrale Zyanose</b>: zu wenig Sauerstoff im Blut. Nur Finger blau, Zunge rosig: <b>periphere Zyanose</b>, das Blut fließt langsam.</li>
+<li><b>Hände:</b> Trommelschlägelfinger, Splinter-Blutungen, Osler-Knötchen (schmerzhaft), Janeway-Läsionen (schmerzlos).</li>
+<li><b>Rekapillarisierungszeit:</b> 5 Sekunden auf den Nagel drücken. Normal wird er in weniger als 2 Sekunden rosig, sonst Schock oder Volumenmangel.</li>
+<li><b>Halsvenen</b> bei 45°: Pulsation mehr als 3 cm über dem Brustbeinwinkel (<b>Angulus sterni</b>) heißt hoher Druck im rechten Vorhof (ZVD).</li>
+<li><b>Hepatojugulärer Reflux:</b> bei 45° etwa 10–15 Sekunden auf den rechten Oberbauch drücken. Bleibt die Vene gefüllt, ist das rechte Herz schwach.</li>
+<li><b>Kussmaul-Zeichen:</b> Halsvenen füllen sich beim Einatmen mehr. Typisch für Pericarditis constrictiva oder Rechtsherzinfarkt.</li>
+<li><b>Karotiden: nie beide gleichzeitig tasten</b>, sonst können Hirndurchblutung und Puls abfallen. Danach abhören: Strömungsgeräusch spricht für Karotisstenose.</li>
+<li><b>Thorax:</b> Narbe über dem Brustbein (Herzoperation) oder unter dem Schlüsselbein (Schrittmacher, ICD).</li>
+<li><b>Puls:</b> A. radialis mit Zeige- und Mittelfinger, nicht mit dem Daumen. Regelmäßig 30 Sekunden zählen, unregelmäßig 60. Normal 60–100/min.</li>
+<li><b>Pulsdefizit:</b> Bei Vorhofflimmern hören Sie mehr Schläge, als Sie tasten, weil manche Schläge kaum Blut auswerfen.</li></ol>
+<p><b>Blutdruck</b> (ESH 2023, ESC 2024):</p>
+<ul><li>3–5 Minuten ruhig sitzen, Rücken angelehnt, Beine nebeneinander, Arm auf Herzhöhe, nicht reden.</li>
+<li>Passende Manschette: Zu klein misst falsch hoch, zu groß falsch niedrig.</li>
+<li>Beim ersten Mal <b>beide Arme</b>. Bleibt der Unterschied über 15–20 mmHg: Subclavia-Stenose, bei Brustschmerz Aortendissektion.</li>
+<li>Schwindel beim Aufstehen: zusätzlich nach 1 und 3 Minuten im Stehen messen.</li></ul>
+<p><b>Präkordium tasten:</b></p>
+<table><tr><th>Befund</th><th>Bedeutung</th></tr>
+<tr><td>Herzspitzenstoß im 5. ICR links in der Medioklavikularlinie (MCL), bis 2 cm</td><td>Normal</td></tr>
+<tr><td>Nach links unten verlagert, verbreitert</td><td>Linke Kammer erweitert</td></tr>
+<tr><td>Hebend an normaler Stelle</td><td>Wand verdickt</td></tr>
+<tr><td>Hebung links neben dem Brustbein</td><td>Rechte Kammer belastet</td></tr>
+<tr><td>Schwirren</td><td>Geräusch ab Grad 4/6</td></tr></table>
+<p><b>Auskultation:</b> „Anton Pullmann trinkt Milch um 22:45“ (2–2–4–5):</p>
+<table><tr><th>Klappe</th><th>Ort</th></tr>
+<tr><td><b>Aorta</b></td><td>2. ICR rechts neben dem Brustbein</td></tr>
+<tr><td><b>Pulmonalis</b></td><td>2. ICR links</td></tr>
+<tr><td><b>Erb-Punkt</b> (fast alle Klappen)</td><td>3. ICR links</td></tr>
+<tr><td><b>Trikuspidalis</b></td><td>4. ICR rechts</td></tr>
+<tr><td><b>Mitralis</b></td><td>5. ICR links, MCL (Herzspitze)</td></tr></table>
+<ul><li><b>Puls tasten:</b> Der 1. Herzton fällt mit dem Pulsbeginn zusammen.</li>
+<li><b>An jedem Punkt:</b> erst Töne, dann Systole, dann Diastole. Danach Fortleitung in Karotiden und Axilla prüfen.</li>
+<li><b>Mitralstenose:</b> Linksseitenlage, Trichter.</li>
+<li><b>Aorteninsuffizienz:</b> sitzend, vorgebeugt, ausgeatmet, Erb-Punkt.</li>
+<li><b>Einatmen</b> macht Geräusche des rechten Herzens lauter, weil mehr Blut einströmt.</li></ul>
+<p><b>Lunge, Beine, Gefäße:</b></p>
+<ul><li>Lunge auf Rasselgeräusche abhören.</li>
+<li><b>Ödem:</b> 5–10 Sekunden auf das Schienbein drücken, bleibt eine Delle? Beim liegenden Patienten am Kreuzbein suchen.</li>
+<li><b>Pulse beidseits:</b> A. carotis, radialis, femoralis, poplitea, tibialis posterior, dorsalis pedis.</li>
+<li><b>Knöchel-Arm-Index (ABI):</b> höherer Knöcheldruck je Bein geteilt durch höheren Armdruck. Normal etwa 1,0–1,4; <b>≤ 0,9 beweist eine pAVK</b>; über 1,4 nicht verwertbar (Mediasklerose).</li>
+<li><b>Allen-Test</b> vor Radialispunktion: Versorgt die A. ulnaris die Hand allein? Aussagekraft begrenzt.</li></ul>
+<p class="kt"><b>Merke:</b> Ein einseitig dickes Bein ist eine Thrombose, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '7. Befunde und ihre Bedeutung', html: `<table><tr><th>Herzton</th><th>Warum?</th><th>Ursache</th></tr>
+<tr><td>Lauter 1. Ton</td><td>Mitralklappe schlägt weit offen zu</td><td>Mitralstenose, Tachykardie</td></tr>
+<tr><td>Leiser 2. Ton</td><td>Verkalkte Klappe bewegt sich kaum</td><td>Schwere Aortenstenose</td></tr>
+<tr><td>2. Ton gespalten beim Einatmen</td><td>Pulmonalklappe schließt später</td><td>Normal</td></tr>
+<tr><td>Fixiert gespalten</td><td>Shunt gleicht Atmung aus</td><td>Vorhofseptumdefekt (ASD)</td></tr>
+<tr><td>Paradox gespalten (Ausatmen)</td><td>Aortenklappe schließt spät</td><td>Linksschenkelblock, schwere Aortenstenose</td></tr>
+<tr><td>3. Ton</td><td>Viel Blut in schlaffer Kammer</td><td>Herzinsuffizienz; bei Jugendlichen normal</td></tr>
+<tr><td>4. Ton</td><td>Vorhof presst gegen steife Kammer</td><td>Hypertrophie, Ischämie; fehlt bei Vorhofflimmern</td></tr>
+<tr><td>Metallischer Klick</td><td>Mechanische Klappe</td><td>Normal; fehlt er, ist sie evtl. blockiert</td></tr></table>
+<p><b>Geräusch beschreiben:</b> Zeitpunkt, lautester Ort (Punctum maximum), Lautstärke, Form, Fortleitung, Abhängigkeit von Lage und Atmung.</p>
+<p><b>Lautstärke nach Levine:</b> 1/6 kaum hörbar, 2/6 leise, 3/6 mittellaut, 4/6 mit Schwirren, 5/6 mit Stethoskoprand, 6/6 ohne Hautkontakt hörbar. Sie zeigt <b>nicht</b> den Schweregrad, das kann nur das Echo.</p>
+<table><tr><th>Klappenfehler</th><th>Geräusch</th><th>Dazu</th></tr>
+<tr><td><b>Aortenstenose</b></td><td>Raues, spindelförmiges Systolikum, 2. ICR rechts, in die Karotiden</td><td>Leiser 2. Ton, Pulsus parvus et tardus (klein, langsam)</td></tr>
+<tr><td><b>Mitralinsuffizienz</b></td><td>Bandförmiges Holosystolikum, Herzspitze, in die linke Axilla</td><td>Oft 3. Ton</td></tr>
+<tr><td><b>Aorteninsuffizienz</b></td><td>Hauchendes Decrescendo-Diastolikum, Erb-Punkt</td><td>Große Blutdruckamplitude, Pulsus celer et altus (schnellend, hoch)</td></tr>
+<tr><td><b>Mitralstenose</b></td><td>Öffnungston, rumpelndes Diastolikum, Herzspitze</td><td>Lauter 1. Ton, oft Vorhofflimmern</td></tr></table>
+<ul><li><b>Pulsus paradoxus:</b> Beim Einatmen fällt der systolische Druck um mehr als 10 mmHg. Denken Sie an Perikardtamponade oder schweres Asthma.</li>
+<li><b>Pulsus alternans:</b> abwechselnd stark und schwach bei schwer geschädigter linker Kammer.</li>
+<li><b>Pulsus durus</b> (hart): hoher Blutdruck.</li></ul>
+<p class="kt"><b>Merke:</b> Ein Diastolikum ist immer krankhaft und braucht ein Echo.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Befund</th><th>Verwechslung</th><th>Unterschied</th></tr>
+<tr><td><b>Aortenstenose</b></td><td>Aortensklerose</td><td>Sklerose: keine Fortleitung, 2. Ton und Puls normal</td></tr>
+<tr><td><b>Aortenstenose</b></td><td>Hypertrophe obstruktive Kardiomyopathie (HOCM)</td><td>HOCM: beim Pressen (Valsalva) und Stehen lauter, in der Hocke leiser</td></tr>
+<tr><td><b>Mitralinsuffizienz</b></td><td>Ventrikelseptumdefekt (VSD)</td><td>VSD: 3.–4. ICR links, oft Schwirren, nicht in die Axilla</td></tr>
+<tr><td><b>Krankhaftes Systolikum</b></td><td>Funktionelles Systolikum</td><td>Leise (≤ 2/6), keine Fortleitung, keine Beschwerden</td></tr>
+<tr><td><b>Perikardreiben</b></td><td>Pleurareiben</td><td>Pleurareiben verschwindet beim Luftanhalten</td></tr>
+<tr><td><b>Halsvenenpuls</b></td><td>Karotispuls</td><td>Vene: weich, doppelgipflig, nicht tastbar, wegdrückbar</td></tr>
+<tr><td><b>Kardiales Ödem</b></td><td>Venöses Ödem, Lymphödem</td><td>Kardial: beidseits, Halsvenen gestaut. Lymphödem: Stemmer-Zeichen positiv</td></tr></table>
+<p class="kt"><b>Merke:</b> Fortleitung, leiser 2. Ton und schwacher Puls sprechen für eine echte Aortenstenose.</p>` },
+    { h: '9. Erste Maßnahmen nach dem Befund', html: `<table><tr><th>Untersuchung</th><th>Wann?</th><th>Beachten</th></tr>
+<tr><td><b>12-Kanal-EKG</b></td><td>Unregelmäßiger Puls, Brustschmerz, Synkope, Geräusch, kardiale Aufnahme</td><td>Zeigt Rhythmus, Ischämie, Schenkelblock</td></tr>
+<tr><td><b>Echo von außen (TTE)</b></td><td>Jedes neue, nicht eindeutig funktionelle Geräusch; immer bei Diastolikum, Beschwerden oder ≥ 3/6</td><td>Nüchternheit nicht nötig; klare Frage: „Vitium? Pumpfunktion?“</td></tr>
+<tr><td><b>Schluckecho (TEE)</b></td><td>Endokarditis, Vorhofthrombus, Klappenprothese</td><td>Nüchtern, schriftliche Einwilligung</td></tr>
+<tr><td><b>Labor</b></td><td>Stauung, Brustschmerz, Fieber</td><td>NT-proBNP, Troponin, Blutbild, TSH, CRP</td></tr>
+<tr><td><b>Röntgen-Thorax</b></td><td>Atemnot, Stauung</td><td>Schwangerschaft ausschließen</td></tr>
+<tr><td><b>Farbduplex</b></td><td>Pulse fehlen, ABI ≤ 0,9</td><td>Akuter Verschluss: nicht warten, sofort Gefäßchirurgie</td></tr></table>
+<p><b>Neues Geräusch und Fieber:</b> erst 3 Blutkulturpaare, dann Antibiotikum, dann Echo. Der Erreger bestimmt die Therapie.</p>
+<p><b>Beispiel Aortenstenose:</b> Das Echo zeigt Schweregrad und Pumpfunktion (EF). Über den Klappenersatz, per Katheter (<b>TAVI</b>) oder chirurgisch, berät das <b>Heart Team</b> aus Kardiologie und Herzchirurgie.</p>
+<p class="kt"><b>Merke:</b> Befund → Interpretation → Verdacht → Differenzialdiagnosen → nächste Untersuchung.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Aufnahme:</b> vollständigen Befund im Krankenhausinformationssystem (KIS) dokumentieren. Er ist Vergleichsbasis und Rechtsdokument.</li>
+<li><b>Normalbefund schreiben:</b> „HT rein, rhythmisch, keine pathologischen Geräusche. RR 125/80 mmHg beidseits. Pulse allseits tastbar. Keine Halsvenenstauung, keine Ödeme.“</li>
+<li><b>Diagnostik anfordern:</b> EKG schreibt meist die Pflege, das Echo melden Sie mit Fragestellung an.</li>
+<li><b>Visite bei Herzinsuffizienz:</b> täglich Gewicht, Halsvenen, Lunge, Ödeme mit dem Vortag vergleichen.</li>
+<li><b>Pflege meldet Puls 140, unregelmäßig:</b> selbst hingehen, Blutdruck, Puls 60 Sekunden, Beschwerden, sofort 12-Kanal-EKG. Instabil: sofort Oberarzt.</li>
+<li><b>Neues relevantes Geräusch vor geplanter Operation:</b> Echo und Anästhesie informieren, weil eine schwere Aortenstenose das Narkoserisiko erhöht.</li>
+<li><b>Oberarzt anrufen (SBAR):</b> „Herr B., 79 Jahre, beim Treppensteigen kollabiert. 3/6-Systolikum mit Fortleitung in die Karotiden. Ich vermute eine Aortenstenose. Monitor und Echo heute, einverstanden?“</li>
+<li><b>Dem Patienten einfach erklären:</b> „Ich höre ein Geräusch an Ihrem Herzen. Deshalb machen wir einen Ultraschall.“</li>
+<li><b>Arztbrief:</b> Aufnahmebefund, Echo-Befund und Empfehlung für den Hausarzt.</li></ol>
+<p class="kt"><b>Merke:</b> Alarmbefund: sofort Oberarzt, mit einem konkreten Vorschlag.</p>` },
+    { h: '11. Komplikationen, Notfälle und typische Fehler', html: `<table><tr><th>Befund</th><th>Verdacht</th><th>Sofort</th></tr>
+<tr><td>Niedriger Blutdruck, gestaute Halsvenen, leise Herztöne (Beck-Trias), Pulsus paradoxus</td><td><b>Tamponade</b></td><td>Oberarzt, Echo am Bett, Perikardpunktion vorbereiten</td></tr>
+<tr><td>Reißender Schmerz, Blutdruckdifferenz, neues Diastolikum</td><td><b>Aortendissektion</b></td><td>CT-Angiographie, <b>keine Gerinnungshemmer</b>, Blutdruck senken, Herzchirurgie</td></tr>
+<tr><td>Fieber, neues Geräusch, Embolie-Zeichen</td><td><b>Endokarditis</b></td><td>3 Blutkulturpaare, dann Antibiotikum, Echo</td></tr>
+<tr><td>Neues lautes Systolikum, Lungenödem nach Infarkt</td><td><b>Papillarmuskelabriss, Septumruptur</b></td><td>Intensivstation, Echo, Herzchirurgie</td></tr>
+<tr><td>Bein kalt, blass, pulslos, Gefühl und Kraft weg</td><td><b>Arterienverschluss</b></td><td>Heparin-Bolus, Gefäßchirurgie, Bein tief lagern und polstern</td></tr>
+<tr><td>Schwirren und Schwellung der Leiste nach Katheter</td><td><b>Aneurysma spurium</b>, AV-Fistel</td><td>Duplex, Kardiologie</td></tr>
+<tr><td>Ein Bein dick und warm</td><td><b>TVT</b></td><td>Wells-Score, D-Dimere oder Ultraschall</td></tr></table>
+<p><b>Typische Fehler:</b> beide Karotiden drücken, Trichter fest aufdrücken, Puls zu kurz zählen, nur einen Arm messen, Ödeme nur am Knöchel suchen.</p>
+<p class="kt"><b>Merke:</b> Die meisten Fehler entstehen durch Eile. Eine feste Reihenfolge schützt.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Hände, Einverständnis, 45° → Inspektion → Palpation → Auskultation → Lunge, Ödeme, Gefäße → Befund in Fachsprache → Verdacht, zwei Differenzialdiagnosen, nächste Untersuchung.</p>
+<ul><li>„Wo hören Sie die Mitralklappe?“ – 5. ICR links, MCL.</li>
+<li>„Ist ein Diastolikum normal?“ – Nie.</li>
+<li>„ABI über 1,4?“ – Nicht gesund, sondern nicht messbar.</li>
+<li>„Pulsus paradoxus?“ – Druckabfall beim <b>Einatmen</b>.</li></ul>
+<p><b>Musterbefund:</b> „3/6-Systolikum, spindelförmig, Punctum maximum 2. ICR rechts, Fortleitung in beide Karotiden, 2. Herzton abgeschwächt.“</p>
+<p class="kt"><b>Merke:</b> Prüfer wollen eine feste Reihenfolge, Begründungen und einen korrekten Befund.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>ABI</dt><dd>Ankle-Brachial-Index (Knöchel-Arm-Index)</dd><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>ASD</dt><dd>Vorhofseptumdefekt</dd><dt>AV</dt><dd>atrioventrikulär</dd><dt>AZ</dt><dd>Allgemeinzustand</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>ESH</dt><dd>European Society of Hypertension</dd><dt>EZ</dt><dd>Ernährungszustand</dd><dt>HOCM</dt><dd>hypertrophe obstruktive Kardiomyopathie</dd><dt>HT</dt><dd>Herzton</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>ICR</dt><dd>Interkostalraum</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>MCL</dt><dd>Medioklavikularlinie</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>NYHA</dt><dd>New York Heart Association</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>RR</dt><dd>Blutdruck nach Riva-Rocci</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TAVI</dt><dd>Transkatheter-Aortenklappenimplantation</dd><dt>TEE</dt><dd>transösophageale Echokardiographie</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TTE</dt><dd>transthorakale Echokardiographie</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd><dt>VSD</dt><dd>Ventrikelseptumdefekt</dd><dt>ZVD</dt><dd>zentraler Venendruck</dd></dl>` }
   ],
   summary: [

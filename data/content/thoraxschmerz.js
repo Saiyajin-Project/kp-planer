@@ -13,157 +13,150 @@ STUDY_CONTENT.add({
   ],
   sources: ['Lernkarten S. 362–363', '444 S. 26–30', '50 EKG-Fälle S. 148'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Thoraxschmerz</b> (Brustschmerz) ist kein Krankheitsbild, sondern ein <b>Leitsymptom</b>: ein Beschwerdebild, hinter dem sich sehr viele verschiedene Ursachen verbergen können – vom harmlosen verspannten Zwischenrippenmuskel bis zum Herzinfarkt, der in der nächsten Stunde tödlich enden kann. Brustschmerz ist einer der häufigsten Gründe, warum Erwachsene in die Zentrale Notaufnahme (ZNA) kommen oder den Rettungsdienst rufen. Nur ein kleiner Teil dieser Patienten hat am Ende eine lebensbedrohliche Erkrankung – aber genau diesen Teil dürfen Sie nicht übersehen.</p>
-<p class="kt"><b>Merke:</b> Thoraxschmerz ist ein Leitsymptom mit harmlosen und tödlichen Ursachen; Ihre erste Aufgabe ist, die tödlichen nicht zu übersehen.</p>
-<p><b>Die Denkregel:</b> Bei akutem Brustschmerz denken Sie nicht „Was ist am wahrscheinlichsten?“, sondern zuerst „Was ist am gefährlichsten?“. Zuerst werden die <b>„Big Five“</b> geprüft und ausgeschlossen: akutes Koronarsyndrom (ACS), Lungenembolie (LE), Aortendissektion, Spannungspneumothorax und Perikardtamponade. Dazu kommt als sechste gefährliche Ursache die Speiseröhrenruptur (Boerhaave-Syndrom). Erst wenn diese ausgeschlossen oder sehr unwahrscheinlich sind, suchen Sie nach den häufigen, harmloseren Ursachen wie Reflux, Bewegungsapparat oder Angst.</p>
-<p class="kt"><b>Merke:</b> „Gefährlich vor häufig“: erst die Big Five plus Ösophagusruptur ausschließen, dann an harmlose Ursachen denken.</p>
-<p><b>Das Vorgehen in drei Stufen</b> (siehe Abbildung): 1. Patienten stabilisieren und messen (ABCDE-Schema, Vitalzeichen, Monitor, Zugang). 2. Innerhalb von 10 Minuten ein 12-Kanal-EKG schreiben und befunden – zeigt es einen ST-Hebungsinfarkt (STEMI), geht der Patient sofort ins Herzkatheterlabor. 3. Ohne ST-Hebung die übrigen gefährlichen Ursachen gezielt mit Anamnese, Untersuchung, Labor und Bildgebung prüfen. In der Kenntnisprüfung wird genau dieser Ablauf abgefragt, meist mit dem Satz: „Ein Patient kommt mit Brustschmerzen in die Notaufnahme. Wie gehen Sie vor?“</p>
-<p class="kt"><b>Merke:</b> Stabilisieren → EKG in 10 Minuten → gefährliche Ursachen gezielt prüfen. Diese Reihenfolge ist auch die Struktur Ihrer Prüfungsantwort.</p>
-<p>Die einzelnen Krankheitsbilder haben in der App eigene Pakete (Akutes Koronarsyndrom, Lungenembolie, Aortendissektion, Pneumothorax, Perikarditis und Myokarditis, Refluxkrankheit). Dieses Paket lehrt das <b>Vorgehen beim Symptom</b>: wie Sie vom Schmerz zur Diagnose kommen.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Welche Organe können in der Brust schmerzen?</b> Im Brustkorb liegen Herz und Herzbeutel (Perikard), die Hauptschlagader (Aorta), Lunge und Rippenfell (Pleura), die Speiseröhre (Ösophagus) und die Brustwand mit Rippen, Muskeln, Nerven und Haut. Dazu strahlen Schmerzen aus dem Oberbauch (Magen, Gallenblase, Bauchspeicheldrüse) in die Brust aus. Jede dieser Strukturen ist eine mögliche Schmerzquelle – das erklärt die lange Liste der Differenzialdiagnosen.</p>
-<p class="kt"><b>Merke:</b> Gehen Sie die Organe der Brust von innen nach außen durch: Herz/Perikard, Aorta, Lunge/Pleura, Ösophagus, Brustwand – und denken Sie an den Oberbauch.</p>
-<p><b>Warum fühlt sich Herzschmerz anders an als Rippenfellschmerz?</b> Das liegt an zwei Arten der Schmerzleitung. <b>Viszeraler Schmerz</b> (Eingeweideschmerz) kommt aus inneren Organen wie Herz, Aorta oder Ösophagus. Diese Organe haben wenige Schmerzfasern, die auf mehreren Rückenmarkssegmenten ankommen. Deshalb ist der Schmerz dumpf, drückend, schlecht zu lokalisieren („irgendwo hinter dem Brustbein“) und wird oft in Hautgebiete übertragen, die zu denselben Segmenten gehören: linker Arm, Hals, Unterkiefer, Oberbauch (<b>übertragener Schmerz</b>). Typisch sind vegetative Begleitzeichen wie Schweiß, Übelkeit und Angst. <b>Somatischer Schmerz</b> kommt aus der Brustwand und dem äußeren Blatt des Rippenfells (Pleura parietalis) bzw. des Herzbeutels. Diese sind dicht mit Schmerzfasern versorgt. Der Schmerz ist hell, stechend, gut zu zeigen und hängt von Bewegung und Atmung ab, weil die Strukturen dabei gedehnt werden.</p>
-<p class="kt"><b>Merke:</b> Dumpf, drückend, ausstrahlend, mit Schweiß = eher viszeral (Herz, Aorta, Ösophagus). Stechend, atem- oder bewegungsabhängig, mit einem Finger zu zeigen = eher Pleura, Perikard oder Brustwand.</p>
-<p><b>Warum Ösophagus und Herz so leicht verwechselt werden:</b> Beide werden aus denselben Rückenmarkssegmenten versorgt, beide verursachen retrosternalen Druck, und ein Krampf der Speiseröhre (Ösophagusspasmus) bessert sich wie die Angina pectoris unter Nitroglycerin, weil Nitrate jede glatte Muskulatur entspannen. Ein Ansprechen auf Nitro beweist also keine Herzkrankheit.</p>
-<p class="kt"><b>Merke:</b> Nitro-Ansprechen ist kein Beweis für eine KHK – auch der Ösophagusspasmus bessert sich.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Um zu verstehen, warum die Big Five so gefährlich sind, hilft eine Frage: <b>Wie bringt die Erkrankung den Kreislauf zum Erliegen?</b></p>
-<table><tr><th>Ursache</th><th>Was passiert im Körper?</th><th>Warum lebensgefährlich?</th></tr>
-<tr><td>Akutes Koronarsyndrom</td><td>Ein atherosklerotischer Plaque in einer Herzkranzarterie reißt auf, ein Gerinnsel (Thrombus) verengt oder verschließt das Gefäß; der Herzmuskel dahinter bekommt keinen Sauerstoff.</td><td>Herzmuskel stirbt ab (Infarkt); Kammerflimmern, Pumpversagen (kardiogener Schock)</td></tr>
-<tr><td>Lungenembolie</td><td>Ein Gerinnsel, meist aus einer tiefen Beinvene (TVT), verlegt Lungenarterien.</td><td>Die rechte Herzkammer muss gegen einen hohen Widerstand pumpen, versagt akut; der linken Kammer fehlt dann Blut (obstruktiver Schock)</td></tr>
-<tr><td>Aortendissektion</td><td>Die Innenschicht der Aorta reißt ein, Blut wühlt sich in die Wand und bildet ein falsches Lumen.</td><td>Ruptur, Einblutung in den Herzbeutel, Verschluss abgehender Arterien (Herz, Gehirn, Darm, Nieren, Beine)</td></tr>
-<tr><td>Spannungspneumothorax</td><td>Luft gelangt über einen Ventilmechanismus in den Pleuraspalt und kann nicht mehr entweichen.</td><td>Der Druck verschiebt das Mediastinum, knickt die Hohlvenen ab, das Herz füllt sich nicht mehr (obstruktiver Schock)</td></tr>
-<tr><td>Perikardtamponade</td><td>Flüssigkeit oder Blut sammelt sich rasch im Herzbeutel.</td><td>Das Herz wird von außen zusammengedrückt und kann sich nicht mehr füllen (obstruktiver Schock)</td></tr>
-<tr><td>Ösophagusruptur</td><td>Die gesamte Speiseröhrenwand reißt, meist nach heftigem Erbrechen.</td><td>Mageninhalt und Keime gelangen ins Mediastinum: Mediastinitis, Sepsis</td></tr></table>
-<p>Drei der Big Five (Lungenembolie, Spannungspneumothorax, Tamponade) wirken über denselben Mechanismus: Der Blutstrom wird mechanisch blockiert, man spricht vom <b>obstruktiven Schock</b>. Ein gemeinsames Zeichen sind <b>gestaute Halsvenen</b> bei niedrigem Blutdruck, weil sich das Blut vor dem Hindernis staut. Beim Volumenmangel oder bei einer Sepsis sind die Halsvenen dagegen leer.</p>
-<p class="kt"><b>Merke:</b> Hypotonie + gestaute Halsvenen + Brustschmerz/Atemnot = obstruktiver Schock: an Lungenembolie, Spannungspneumothorax und Tamponade denken.</p>
-<p><b>Zeit ist Gewebe:</b> Beim Infarkt stirbt der Herzmuskel innerhalb weniger Stunden von innen nach außen ab; je früher das Gefäß eröffnet wird, desto mehr Muskel bleibt erhalten. Bei der Dissektion der Aorta ascendens sterben ohne Operation in den ersten 48 Stunden etwa 0,5 % der Patienten pro Stunde (ältere Bücher: 1–2 %). Deshalb gibt es feste Zeitziele (EKG in 10 Minuten, Herzkatheter beim STEMI innerhalb von 120 Minuten nach Diagnose).</p>
-<p class="kt"><b>Merke:</b> Bei ACS und Dissektion zählt jede Stunde – darum gibt es feste Zeitziele, die Sie kennen müssen.</p>` },
-    { h: '4. Klinik', html: `<p>Der <b>Schmerzcharakter</b> ist Ihr wichtigstes Werkzeug. Kein Merkmal ist für sich allein beweisend, aber die Kombination aus Beginn, Art, Ausstrahlung, Auslösern und Begleitsymptomen lenkt Sie fast immer in die richtige Richtung.</p>
-<table><tr><th>Typisches Muster</th><th>Denken Sie an</th><th>Warum so?</th></tr>
-<tr><td>Druck, Enge, „Elefant auf der Brust“, über Minuten zunehmend, Ausstrahlung linker Arm/Hals/Kiefer, Schweiß, Übelkeit; länger als 20 Minuten oder in Ruhe</td><td>ACS</td><td>viszeraler Ischämieschmerz mit übertragenem Schmerz</td></tr>
-<tr><td>Schlagartig maximal („wie ein Messer“), reißend, zwischen die Schulterblätter, wandernd</td><td>Aortendissektion</td><td>der Wandeinriss schreitet entlang der Aorta fort</td></tr>
-<tr><td>Plötzliche Atemnot, Herzrasen, stechender Schmerz beim Einatmen, evtl. Synkope, geschwollenes Bein</td><td>Lungenembolie</td><td>Rechtsherzbelastung; Infarktpneumonie reizt die Pleura</td></tr>
-<tr><td>Plötzlich einseitig stechend mit Atemnot, junger schlanker Raucher oder nach Trauma/Punktion</td><td>Pneumothorax</td><td>Luft im Pleuraspalt, Lunge fällt zusammen</td></tr>
-<tr><td>Stechend, atemabhängig, besser im Vorbeugen, schlechter im Liegen, nach Infekt</td><td>Perikarditis</td><td>Entzündete Herzbeutelblätter reiben aneinander; im Vorbeugen werden sie weniger gedehnt</td></tr>
-<tr><td>Nach heftigem Erbrechen, Schmerz hinter dem Brustbein, Knistern unter der Haut am Hals</td><td>Ösophagusruptur</td><td>Luft tritt ins Mediastinum und unter die Haut</td></tr>
-<tr><td>Brennend, nach dem Essen und im Liegen, saures Aufstoßen</td><td>Refluxkrankheit</td><td>Säure reizt die Speiseröhrenschleimhaut</td></tr>
-<tr><td>Punktuell, durch Druck oder Bewegung auslösbar</td><td>Bewegungsapparat</td><td>somatischer Schmerz der Brustwand</td></tr>
-<tr><td>Brennend, gürtelförmig entlang einer Rippe, einseitig, Bläschen evtl. erst Tage später</td><td>Herpes zoster</td><td>Entzündung eines Spinalnervs (Dermatom)</td></tr></table>
-<p class="kt"><b>Merke:</b> Beginn (schlagartig oder zunehmend), Art (drückend oder stechend) und Abhängigkeit (Belastung, Atmung, Lage, Druck) führen Sie zur Ursache.</p>
-<p><b>Atypische Präsentation – die große Falle:</b> Frauen, ältere Menschen, Diabetiker (wegen der diabetischen Nervenschädigung, Polyneuropathie), Patienten mit chronischer Nierenerkrankung und Herzoperierte haben beim Infarkt oft keinen typischen Druck, sondern nur Atemnot, Übelkeit, Oberbauchschmerz, Schwäche oder Verwirrtheit. Ein Hinterwandinfarkt zeigt sich häufig als Schmerz im Oberbauch (Epigastrium). Wer bei diesen Patienten nicht an das Herz denkt, schickt sie mit „Magenschmerzen“ nach Hause.</p>
-<p class="kt"><b>Merke:</b> Frauen, Ältere, Diabetiker und Nierenkranke haben oft „atypische“ Infarkte – Oberbauchschmerz oder Atemnot reichen als Grund für ein EKG.</p>` },
-    { h: '5. Anamnese', html: `<p>Bei einem instabilen Patienten stellen Sie nur die wichtigsten Fragen, während die Pflege schon misst und das EKG schreibt. Ist er stabil, gehen Sie strukturiert vor. Zwei Merkhilfen helfen: <b>OPQRST</b> für den Schmerz und <b>SAMPLER</b> für die Notfallanamnese.</p>
-<p><b>Wörtliche Fragen (patientengerecht):</b></p>
-<ul><li><b>Beginn (Onset):</b> „Wann genau haben die Schmerzen angefangen? Was haben Sie da gerade gemacht? Kam der Schmerz schlagartig, wie ein Schlag, oder hat er sich langsam gesteigert?“ – Schlagartig maximal spricht für Dissektion, Lungenembolie oder Pneumothorax; langsam zunehmend eher für ACS.</li>
-<li><b>Auslöser und Linderung (Provocation):</b> „Wird es schlimmer, wenn Sie tief einatmen, husten oder sich hinlegen? Wird es besser, wenn Sie sich nach vorne beugen? Kommt der Schmerz bei Anstrengung, zum Beispiel beim Treppensteigen, und geht in Ruhe weg? Tut es weh, wenn ich hier drücke?“</li>
-<li><b>Art (Quality):</b> „Können Sie den Schmerz beschreiben – ist er drückend, brennend, stechend oder reißend?“ – Lassen Sie den Patienten zeigen: Faust auf dem Brustbein (Levine-Zeichen) spricht für Ischämie, ein Finger auf einem Punkt eher für die Brustwand.</li>
-<li><b>Ausstrahlung (Radiation):</b> „Zieht der Schmerz irgendwohin, in den Arm, den Hals, den Kiefer, den Rücken oder den Bauch?“</li>
-<li><b>Stärke (Severity):</b> „Wie stark ist der Schmerz auf einer Skala von 0 bis 10?“</li>
-<li><b>Zeitverlauf (Time):</b> „Ist der Schmerz die ganze Zeit da oder kommt er in Wellen? Hatten Sie so etwas schon einmal?“</li>
-<li><b>Begleitsymptome:</b> „Haben Sie Luftnot? Mussten Sie schwitzen oder erbrechen? Waren Sie kurz bewusstlos? Haben Sie Herzrasen oder Herzstolpern? Hatten Sie in den letzten Wochen Fieber oder einen Infekt? Ist ein Bein geschwollen?“</li>
-<li><b>Risikofaktoren und Vorgeschichte:</b> „Haben Sie hohen Blutdruck, Zucker, erhöhte Blutfette? Rauchen Sie? Gab es in Ihrer Familie Herzinfarkte vor dem 60. Lebensjahr? Hatten Sie schon einmal eine Thrombose, eine Operation oder eine lange Reise in letzter Zeit? Nehmen Sie die Pille? Haben Sie Drogen genommen, zum Beispiel Kokain?“</li>
-<li><b>Medikamente und Allergien:</b> „Welche Medikamente nehmen Sie, auch Blutverdünner? Haben Sie in den letzten Tagen Potenzmittel genommen?“ (wichtig vor Nitrogabe) – „Sind Allergien bekannt, zum Beispiel gegen Kontrastmittel?“ (wichtig vor CT)</li></ul>
-<p class="kt"><b>Merke:</b> OPQRST für den Schmerz, SAMPLER für die Notfallanamnese – und immer nach Potenzmitteln (vor Nitro) und Kontrastmittelallergie (vor CT) fragen.</p>
-<p><b>Fachsprache und Patientensprache:</b> Im Arztbrief schreiben Sie „retrosternaler Druckschmerz mit Ausstrahlung in den linken Arm, belastungsunabhängig, seit 2 Stunden, begleitet von Diaphorese und Nausea“. Zum Patienten sagen Sie: „Sie haben seit zwei Stunden einen Druck hinter dem Brustbein, der in den linken Arm zieht, und Sie haben geschwitzt und Ihnen war übel – richtig?“ Das Zurückspiegeln zeigt dem Patienten, dass Sie zugehört haben, und vermeidet Missverständnisse.</p>
-<p class="kt"><b>Merke:</b> Mit dem Patienten in einfachen Worten sprechen, im Brief in Fachsprache dokumentieren; das Gehörte kurz zusammenfassen und bestätigen lassen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Die Untersuchung dauert bei Brustschmerz nur wenige Minuten, sucht aber gezielt nach Zeichen der gefährlichen Ursachen. Gehen Sie von außen nach innen und von oben nach unten vor:</p>
-<ul><li><b>Allgemeineindruck:</b> Wirkt der Patient krank, blass, kaltschweißig, unruhig, ängstlich? Sitzt er aufrecht, weil er im Liegen keine Luft bekommt (Orthopnoe)? Kaltschweißigkeit und Blässe sind Zeichen einer Kreislaufzentralisation und damit ein Alarmzeichen.</li>
-<li><b>Blutdruck an beiden Armen:</b> Eine Differenz von mehr als 20 mmHg (systolisch) und ein fehlender Puls an einem Arm oder einer Leiste (Pulsdefizit) sprechen für eine Aortendissektion, weil das falsche Lumen den Abgang einer Arterie einengt.</li>
-<li><b>Hals:</b> Gestaute Halsvenen (Patient mit 45° Oberkörperhochlage, rechte V. jugularis externa sichtbar gefüllt) bei niedrigem Blutdruck sprechen für einen obstruktiven Schock. Eine zur Gegenseite verschobene Trachea ist ein spätes Zeichen des Spannungspneumothorax. Knistern beim Tasten der Haut (Hautemphysem) zeigt Luft im Gewebe (Pneumothorax, Ösophagusruptur).</li>
-<li><b>Lunge:</b> Seitengleiche Atembewegung? Klopfschall (einseitig hypersonor = Pneumothorax, gedämpft = Erguss oder Infiltrat)? Atemgeräusch einseitig aufgehoben (Pneumothorax)? Feuchte Rasselgeräusche beidseits (Lungenstauung bei Herzversagen)? Pleurareiben (kratzend, atemabhängig)?</li>
-<li><b>Herz:</b> Rhythmus und Frequenz, leise Herztöne (Erguss, Tamponade), Perikardreiben (kratzend, oft im Vorbeugen am besten zu hören), neues Diastolikum über dem Erb-Punkt (Aorteninsuffizienz bei Dissektion), neues Systolikum (Papillarmuskelabriss oder Ventrikelseptumruptur nach Infarkt).</li>
-<li><b>Pulsus paradoxus:</b> Der systolische Blutdruck fällt beim Einatmen um mehr als 10 mmHg ab – Zeichen der Tamponade. Prüfen Sie ihn mit der Blutdruckmanschette, indem Sie den Druck langsam ablassen und auf die Atemphase achten.</li>
-<li><b>Brustwand:</b> Druckschmerz über Rippen, Rippenknorpeln oder Brustbein? Wenn Sie den Schmerz durch Druck genau auslösen, spricht das für eine Ursache in der Brustwand – schließt aber einen Infarkt nicht sicher aus. Hautausschlag entlang eines Dermatoms (Zoster)?</li>
-<li><b>Abdomen:</b> Druckschmerz im Oberbauch (Ulkus, Gallenblase mit Murphy-Zeichen, Pankreatitis mit „Gummibauch“)?</li>
-<li><b>Beine:</b> Einseitige Schwellung, Wadendruckschmerz (Zeichen einer TVT als Emboliequelle), Ödeme beidseits (Herzinsuffizienz), Pulse an beiden Leisten.</li>
-<li><b>Neurologie kurz:</b> Lähmung oder Sprachstörung bei Brustschmerz ist ein Warnzeichen für eine Dissektion, die die Halsschlagadern erfasst.</li></ul>
-<p class="kt"><b>Merke:</b> Beide Arme messen, Halsvenen ansehen, Lunge seitenvergleichend abhören, Herz auf Reiben und neue Geräusche prüfen, Thoraxwand drücken, Beine ansehen.</p>
-<p><b>Warum der Normalbefund wichtig ist:</b> Bei vielen Patienten mit ACS ist die Untersuchung völlig unauffällig. Eine normale Untersuchung beruhigt Sie also nicht – sie hilft vor allem, die anderen Big Five zu erkennen oder unwahrscheinlicher zu machen.</p>
-<p class="kt"><b>Merke:</b> Eine normale Untersuchung schließt ein ACS nicht aus; sie hilft vor allem bei Dissektion, Pneumothorax, Tamponade und Lungenembolie.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>12-Kanal-EKG – innerhalb von 10 Minuten nach Erstkontakt.</b> Meist schreibt die Pflegekraft bei der Triage das EKG und legt es Ihnen sofort vor; Sie befunden es und dokumentieren die Uhrzeit. Worauf Sie achten:</p>
-<ul><li><b>ST-Hebung</b> in mindestens zwei benachbarten Ableitungen, die zu einem Gefäßgebiet passen, meist mit spiegelbildlicher ST-Senkung gegenüber: STEMI → sofort Herzkatheter. Als STEMI-Äquivalent gelten u. a. ein neuer Linksschenkelblock (LSB) bei typischer Klinik und ST-Senkungen in V1–V3 (Hinweis auf einen Hinterwandinfarkt; dann zusätzlich V7–V9 ableiten).</li>
-<li><b>ST-Senkung oder T-Negativierung:</b> Ischämiezeichen beim Nicht-ST-Hebungs-ACS (NSTE-ACS).</li>
-<li><b>Konkave ST-Hebungen in fast allen Ableitungen mit PQ-Senkung</b> ohne spiegelbildliche Senkung: Perikarditis. Der Unterschied zum STEMI: Die Hebungen passen zu keinem einzelnen Gefäß.</li>
-<li><b>Sinustachykardie, neuer Rechtsschenkelblock, S<sub>I</sub>Q<sub>III</sub>-Typ</b> (tiefe S-Zacke in I, Q-Zacke in III), T-Negativierung in V1–V3: Rechtsherzbelastung, z. B. bei Lungenembolie. Diese Zeichen sind wenig empfindlich; ein normales EKG schließt die LE nicht aus.</li>
-<li><b>Niedrige Spannung (Niedervoltage) und wechselnde QRS-Höhe von Schlag zu Schlag (elektrischer Alternans):</b> großer Perikarderguss.</li>
-<li><b>Normales EKG:</b> schließt ein ACS nicht aus. Bei anhaltenden Beschwerden wird das EKG nach 15–30 Minuten wiederholt.</li></ul>
-<p class="kt"><b>Merke:</b> EKG in 10 Minuten; ST-Hebung im Gefäßgebiet mit Spiegelbild = STEMI, diffuse konkave Hebung mit PQ-Senkung = Perikarditis; ein normales EKG beweist nichts.</p>
-<p><b>Labor:</b> Hochsensitives Troponin (hs-Troponin) ist der Marker für Herzmuskelschaden. Nach ESC-Leitlinie 2023 wird es bei Aufnahme (0 h) und nach 1 Stunde (alternativ 2 Stunden) bestimmt: Sehr niedriger Wert und kein Anstieg → Infarkt ausgeschlossen (<b>Rule-out</b>); hoher Wert oder deutlicher Anstieg → Infarkt wahrscheinlich (<b>Rule-in</b>); dazwischen → Beobachtung mit weiterem Wert nach 3 Stunden und Echokardiographie. Die Grenzwerte hängen vom verwendeten Testsystem ab und stehen im Laborbefund bzw. in der hauseigenen Standardanweisung (SOP). Wichtig: Troponin steigt auch bei Lungenembolie, Myokarditis, Herzinsuffizienz, Sepsis und Niereninsuffizienz – ein erhöhtes Troponin ist nicht automatisch ein Infarkt; entscheidend ist der Verlauf (Anstieg/Abfall) zusammen mit Klinik und EKG. Bei STEMI warten Sie nie auf das Troponin.</p>
-<p>Dazu: Blutbild (Anämie verschlechtert Ischämie, Blutung vor Antikoagulation), Elektrolyte (Kalium für Rhythmusstörungen), Kreatinin (vor Kontrastmittel), Gerinnung (vor Antikoagulation/Lyse), CRP (Entzündung bei Perikarditis/Pneumonie), Lipase (Pankreatitis), Blutzucker. D-Dimere nur, wenn die klinische Wahrscheinlichkeit einer LE nicht hoch ist (siehe unten). Bei Atemnot oder niedriger Sättigung eine Blutgasanalyse (BGA).</p>
-<p class="kt"><b>Merke:</b> hs-Troponin 0/1 h trennt Rule-out, Rule-in und Beobachtung; erhöhtes Troponin ist nicht gleich Infarkt – der Verlauf und die Klinik entscheiden.</p>
-<p><b>Ultraschall am Bett (Point-of-Care-Sonographie):</b> Der Arzt in der Notaufnahme kann in wenigen Minuten sehen: Perikarderguss mit Kompression der rechten Kammer (Tamponade), stark erweiterte rechte Kammer (Rechtsherzbelastung bei LE), Wandbewegungsstörung (Infarkt), erweiterte Aortenwurzel oder Dissektionsmembran, fehlendes Lungengleiten (Pneumothorax). Eine ausführliche Echokardiographie durch die Kardiologie folgt bei Bedarf.</p>
-<p><b>Röntgen-Thorax:</b> Pneumothorax, Infiltrat, Erguss, Lungenstauung, Mediastinalverbreiterung (Hinweis auf Dissektion, aber nicht beweisend), freie Luft im Mediastinum. Beim Spannungspneumothorax wird nicht geröntgt, sondern sofort entlastet.</p>
-<p><b>CT-Angiographie:</b> Bei Verdacht auf Aortendissektion (CT-Angiographie der gesamten Aorta) oder Lungenembolie (CT-Pulmonalisangiographie). Vorher prüfen Sie: Kreatinin bzw. eGFR, Kontrastmittelallergie, Schilddrüsenüberfunktion (jodhaltiges Kontrastmittel), Metformin. Die Anforderung stellt der Stationsarzt mit klarer Fragestellung („Ausschluss Aortendissektion Typ A?“); bei instabilen Patienten begleitet ein Arzt den Transport mit Monitor. Wenn die Dissektion vermutet wird und der Patient zu instabil für das CT ist: transösophageale Echokardiographie (TEE), ggf. im OP.</p>
-<p class="kt"><b>Merke:</b> Ultraschall am Bett klärt in Minuten Erguss, Rechtsherzbelastung und Pneumothorax; CT-Angiographie klärt Dissektion und Lungenembolie – vorher Nierenwerte, Allergie und Schilddrüse prüfen.</p>
-<p><b>Scores helfen beim Entscheiden:</b></p>
-<ul><li><b>Wells-Score (oder Genfer Score) für die Lungenembolie:</b> Hohe Wahrscheinlichkeit → direkt CT-Pulmonalisangiographie. Niedrige oder mittlere Wahrscheinlichkeit → zuerst D-Dimere: negativ schließt die LE aus, positiv → CT. Ab 50 Jahren gilt der altersadaptierte Grenzwert (Alter × 10 µg/l).</li>
-<li><b>ADD-RS (Aortic Dissection Detection Risk Score):</b> Risikoerkrankung (z. B. Marfan-Syndrom, bekannte Aortenerkrankung), typischer Schmerz, typischer Befund (Pulsdefizit, RR-Differenz, neues Diastolikum, Schock). 0–1 Punkt plus negative D-Dimere macht eine Dissektion unwahrscheinlich; ab 2 Punkten direkt CT.</li>
-<li><b>HEART-Score</b> (History, EKG, Age, Risk factors, Troponin) in der Notaufnahme: niedriger Wert unterstützt die Entlassung nach Rule-out.</li>
-<li><b>Marburger Herz-Score</b> in der Hausarztpraxis: je ein Punkt für Mann ≥ 55 / Frau ≥ 65 Jahre, bekannte Gefäßerkrankung, belastungsabhängigen Schmerz, nicht durch Palpation auslösbaren Schmerz und die Vermutung des Patienten, es sei das Herz. Bis 2 Punkte ist eine KHK unwahrscheinlich.</li></ul>
-<p class="kt"><b>Merke:</b> D-Dimere nur bei nicht hoher Vortestwahrscheinlichkeit – negativ schließt aus, positiv beweist nichts.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Die folgende Tabelle stellt die wichtigen Ursachen nebeneinander. Achten Sie in jeder Zeile auf das <b>unterscheidende Merkmal</b> – genau danach fragt der Prüfer.</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Schmerz</th><th>Unterscheidender Befund</th><th>Entscheidende Untersuchung</th></tr>
-<tr><td>ACS</td><td>drückend, zunehmend, ausstrahlend, vegetativ</td><td>EKG-Veränderungen im Gefäßgebiet</td><td>EKG, hs-Troponin 0/1 h, Herzkatheter</td></tr>
-<tr><td>Aortendissektion</td><td>schlagartig, reißend, Rücken, wandernd</td><td>RR-Differenz, Pulsdefizit, neues Diastolikum, Neurologie</td><td>CT-Angiographie der Aorta (instabil: TEE)</td></tr>
-<tr><td>Lungenembolie</td><td>stechend, atemabhängig, mit plötzlicher Atemnot</td><td>Tachykardie, Hypoxämie, TVT-Zeichen, Risikofaktoren</td><td>Wells → D-Dimere oder CT-Pulmonalisangiographie; instabil: Echo</td></tr>
-<tr><td>Spannungspneumothorax</td><td>plötzlich, einseitig, schwere Atemnot</td><td>einseitig aufgehobenes Atemgeräusch, hypersonor, Halsvenenstauung, Schock</td><td>klinische Diagnose – sofort entlasten</td></tr>
-<tr><td>Perikardtamponade</td><td>oft Druck, Atemnot</td><td>Beck-Trias, Pulsus paradoxus</td><td>Echo → Perikardpunktion</td></tr>
-<tr><td>Perikarditis</td><td>stechend, atemabhängig, besser im Vorbeugen</td><td>Perikardreiben, junger Patient nach Infekt</td><td>EKG (diffuse ST-Hebung, PQ-Senkung), Echo, CRP</td></tr>
-<tr><td>Myokarditis</td><td>Druck, oft mit Herzstolpern und Schwäche nach Infekt</td><td>Troponin erhöht, Rhythmusstörungen, Herzinsuffizienz</td><td>Echo, Kardio-MRT, Koronarien zum Ausschluss</td></tr>
-<tr><td>Takotsubo-Kardiomyopathie</td><td>wie ACS, nach starkem Stress</td><td>v. a. ältere Frauen, EKG und Troponin wie Infarkt</td><td>Herzkatheter: Koronarien offen, apikale Ballonierung</td></tr>
-<tr><td>Ösophagusruptur (Boerhaave)</td><td>heftig, retrosternal nach Erbrechen</td><td>Hautemphysem, Fieber, Schock</td><td>CT mit wasserlöslichem Kontrastmittel</td></tr>
-<tr><td>Reflux / Ösophagusspasmus</td><td>brennend, postprandial, im Liegen</td><td>saures Aufstoßen, Nitro kann helfen (Spasmus)</td><td>Gastroskopie, PPI-Probetherapie</td></tr>
-<tr><td>Pneumonie / Pleuritis</td><td>stechend, atemabhängig</td><td>Fieber, Husten, Rasselgeräusche, Pleurareiben</td><td>Röntgen-Thorax, CRP</td></tr>
-<tr><td>Ulkus, Gallenkolik, Pankreatitis</td><td>Oberbauch mit Ausstrahlung</td><td>Druckschmerz Oberbauch, NSAR-Einnahme, Alkohol</td><td>Lipase, Sonographie, Gastroskopie</td></tr>
-<tr><td>Brustwand (Tietze, Rippenprellung)</td><td>punktuell, bewegungsabhängig</td><td>durch Druck genau auslösbar</td><td>klinisch, nach Ausschluss der Big Five</td></tr>
-<tr><td>Herpes zoster</td><td>brennend, einseitig, gürtelförmig</td><td>Bläschen im Dermatom (evtl. erst später)</td><td>klinisch</td></tr>
-<tr><td>Panikattacke / funktionelle Herzbeschwerden</td><td>wechselnd, oft linksthorakal „wo das Herz ist“</td><td>Hyperventilation, Kribbeln, Angst</td><td>Ausschlussdiagnose</td></tr></table>
-<p class="kt"><b>Merke:</b> Das Spiegelbild im EKG unterscheidet STEMI von Perikarditis; die RR-Differenz unterscheidet Dissektion von Infarkt; die Psyche ist immer die letzte Diagnose.</p>
-<p><b>Die gefährlichste Verwechslung:</b> Eine Aortendissektion kann in die rechte Herzkranzarterie einreißen und dann ein EKG wie beim Hinterwandinfarkt erzeugen. Wer dann ASS, Heparin oder gar eine Lyse gibt, kann eine tödliche Blutung auslösen. Deshalb messen Sie bei jedem Brustschmerz den Blutdruck an beiden Armen und fragen nach dem Schmerzbeginn.</p>
-<p class="kt"><b>Merke:</b> Vor jeder Antikoagulation bei Brustschmerz an die Dissektion denken – keine Lyse und keine Antikoagulation bei Dissektionsverdacht.</p>` },
-    { h: '9. Therapie', html: `<p>Die Therapie hat zwei Ebenen: <b>Erstmaßnahmen</b>, die für fast alle Patienten mit akutem Brustschmerz gelten, und die <b>ursachenspezifische Therapie</b>, sobald die Diagnose steht. Für die Prüfung gilt: Zuerst lebensrettende Maßnahmen, dann die Diagnose, dann die gezielte Behandlung.</p>
-<p><b>Erstmaßnahmen (für alle):</b> Oberkörper hoch lagern (außer im Schock), Monitor, venöser Zugang, Blutentnahme, Reanimationsbereitschaft (Defibrillator in Reichweite). <b>Sauerstoff</b> nur, wenn die Sättigung (SpO₂) unter 90 % liegt (ESC 2023) – unnötiger Sauerstoff bringt beim Infarkt keinen Nutzen. Beruhigen und erklären, was passiert.</p>
-<p class="kt"><b>Merke:</b> Sauerstoff nur bei SpO₂ unter 90 %; Defibrillator immer in Reichweite.</p>
-<p><b>Bei Verdacht auf ACS</b> (Details im Paket Akutes Koronarsyndrom):</p>
-<ul><li><b>Nitroglycerin</b> 0,4–0,8 mg sublingual (1–2 Hübe Spray), wiederholbar, wenn der systolische Blutdruck über 90 mmHg liegt. Kontraindikationen: Hypotonie, Einnahme von Phosphodiesterase-5-Hemmern (Sildenafil in den letzten 24 h, Tadalafil in den letzten 48 h), Rechtsherzinfarkt, schwere Aortenklappenstenose. Nebenwirkungen: Blutdruckabfall, Kopfschmerz, Reflextachykardie. Nach der Gabe Blutdruck kontrollieren.</li>
-<li><b>Acetylsalicylsäure (ASS)</b> 150–300 mg p. o. oder 75–250 mg i. v., wenn ein ACS wahrscheinlich und eine Dissektion unwahrscheinlich ist. Kontraindikationen: echte ASS-Allergie, aktive Blutung, Verdacht auf Dissektion.</li>
-<li><b>Heparin</b> (unfraktioniertes Heparin 70–100 IE/kg i. v. als Bolus) in der Regel erst bei gesicherter Diagnose und in Absprache mit der Kardiologie.</li>
-<li><b>Schmerzmittel:</b> Morphin 3–5 mg i. v., titriert bis zur Schmerzlinderung; Nebenwirkungen Atemdepression, Übelkeit (Antiemetikum bereithalten), Blutdruckabfall; verzögert die Wirkung oraler Plättchenhemmer.</li></ul>
-<p class="kt"><b>Merke:</b> Nitro nur bei RR syst. über 90 mmHg und ohne Potenzmittel; ASS erst, wenn die Dissektion unwahrscheinlich ist.</p>
-<p><b>Ursachenspezifisch (kurz, Einzelheiten in den jeweiligen Paketen):</b></p>
-<ul><li><b>STEMI:</b> primäre PCI innerhalb von 120 Minuten nach Diagnose; ist das nicht möglich, Fibrinolyse innerhalb von 10 Minuten nach Diagnose.</li>
-<li><b>Lungenembolie:</b> Hochrisiko (Schock) → systemische Lyse (z. B. Alteplase 100 mg über 2 Stunden) plus Heparin; sonst Antikoagulation, meist mit einem direkten oralen Antikoagulans (DOAK), initial ggf. niedermolekulares Heparin (NMH).</li>
-<li><b>Aortendissektion:</b> Schmerzmittel (Opioid) und Senkung von Herzfrequenz (Ziel unter 60/min) und Blutdruck (systolisch 100–120 mmHg) mit einem i. v. Betablocker (z. B. Esmolol oder Metoprolol), erst danach ggf. Vasodilatator; Typ Stanford A → sofortige Operation durch die Herzchirurgie; Typ B → konservativ, bei Komplikationen Stentgraft (TEVAR).</li>
-<li><b>Spannungspneumothorax:</b> sofortige Entlastung (Nadel oder Fingerthorakostomie), anschließend Thoraxdrainage (Bülau im 4./5. Interkostalraum, ICR).</li>
-<li><b>Perikardtamponade:</b> Perikardpunktion unter Ultraschallsicht; bis dahin Volumen geben, keine Diuretika und keine Nitrate (sie senken die ohnehin kritische Füllung).</li>
-<li><b>Akute Perikarditis:</b> Ibuprofen 600 mg 3 × täglich (oder ASS 750–1000 mg 3 × täglich) für 1–2 Wochen mit Magenschutz (PPI) plus Colchicin 0,5 mg 2 × täglich (unter 70 kg: 1 × täglich) für 3 Monate; körperliche Schonung, Sportpause. Colchicin: Durchfall als häufige Nebenwirkung, Dosisanpassung bei Niereninsuffizienz, Wechselwirkungen (z. B. Clarithromycin). Die ESC-Leitlinie 2025 bestätigt diese Basistherapie.</li>
-<li><b>Ösophagusruptur:</b> Nahrungskarenz, Breitspektrum-Antibiotika, Notfalloperation oder endoskopische Versorgung.</li>
-<li><b>Reflux:</b> Protonenpumpenhemmer (PPI), z. B. Pantoprazol 40 mg 1 × täglich vor dem Frühstück.</li></ul>
-<p class="kt"><b>Merke:</b> Jede der Big Five hat ihre eigene Sofortmaßnahme: Katheter, Lyse/Antikoagulation, Herzchirurgie, Entlastung, Punktion.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Ankunft und Triage:</b> Der Patient kommt zu Fuß, mit dem Rettungsdienst oder mit dem Notarzt. In der Zentralen Notaufnahme wird er sofort von einer Pflegekraft nach einem Triagesystem eingestuft, meist dem Manchester-Triage-System (MTS). Brustschmerz mit Verdacht auf Herzursache wird mindestens als „orange“ (sehr dringend, Arztkontakt innerhalb von 10 Minuten) eingestuft. Die Pflege schreibt das EKG, legt den Patienten an den Monitor und informiert Sie. Viele Kliniken haben eine <b>Chest Pain Unit</b> (CPU): eine von der Deutschen Gesellschaft für Kardiologie (DGK) zertifizierte Brustschmerzeinheit mit Monitorplätzen, festen Abläufen und einem Herzkatheterlabor, das rund um die Uhr erreichbar ist.</p>
-<p class="kt"><b>Merke:</b> Brustschmerz wird in der Triage mindestens orange eingestuft – Arzt und EKG-Befund innerhalb von 10 Minuten.</p>
-<p><b>Ihre ersten 10 Minuten als Assistenzarzt:</b> Sie sehen den Patienten, beurteilen ihn nach ABCDE, befunden das EKG und schreiben Uhrzeit und Befund auf den Ausdruck. Sie ordnen an: Blutentnahme (hs-Troponin, Blutbild, Elektrolyte, Kreatinin, Gerinnung, CRP, ggf. D-Dimere, Lipase), Zugang, Monitor. Eine typische Anordnung an die Pflege: „Bitte Monitor, Zugang, Troponin jetzt und in einer Stunde, Blutdruck an beiden Armen messen.“</p>
-<p><b>Wann Sie sofort den Oberarzt bzw. Kardiologen anrufen:</b> bei ST-Hebung oder STEMI-Äquivalent (Herzkatheter-Team alarmieren), bei Schock oder Hypotonie, bei Verdacht auf Dissektion, Tamponade oder Lungenembolie mit Rechtsherzbelastung, bei Rhythmusstörungen und wenn Sie unsicher sind. Am Telefon sprechen Sie strukturiert nach <b>SBAR</b> (Situation, Background, Assessment, Recommendation): „Hier ist Dr. X aus der Notaufnahme. Ich habe einen 58-jährigen Patienten mit seit 40 Minuten anhaltendem Druck hinter dem Brustbein. Im EKG sehe ich ST-Hebungen in II, III und aVF mit Senkungen in I und aVL. Der Blutdruck ist an beiden Armen gleich, 135/80 mmHg. Ich vermute einen Hinterwand-STEMI und bitte um Alarmierung des Katheterlabors.“</p>
-<p class="kt"><b>Merke:</b> Oberarzt sofort bei ST-Hebung, Schock, Verdacht auf Dissektion/Tamponade/schwere LE oder Unsicherheit – am Telefon nach SBAR.</p>
-<p><b>Dokumentation:</b> In der Notaufnahmeakte stehen: Uhrzeit des Erstkontakts und des EKG, EKG-Befund, Vitalzeichen (beide Arme), Anamnese, Untersuchung, Verdachtsdiagnose mit Differenzialdiagnosen, gegebene Medikamente mit Dosis und Uhrzeit, Laborwerte mit Uhrzeit (Troponin 0 h und 1 h), wer informiert wurde und was entschieden wurde. Vor dem Herzkatheter klärt der Kardiologe den Patienten auf; im Notfall reicht eine kurze mündliche Aufklärung, die dokumentiert wird.</p>
-<p><b>Wie es weitergeht:</b> STEMI → Katheterlabor, danach Intensiv- oder Überwachungsstation (IMC). NSTE-ACS mit Rule-in → Aufnahme auf die kardiologische Station bzw. CPU, Herzkatheter je nach Risiko innerhalb von 24 Stunden. Rule-out und unauffällige Diagnostik → Entlassung mit einem kurzen Arztbrief an den Hausarzt (Befunde, Ausschluss eines Infarkts, Empfehlung zur weiteren ambulanten Abklärung, z. B. Belastungsuntersuchung bei Verdacht auf chronische KHK) und dem klaren Hinweis an den Patienten: „Wenn die Schmerzen wiederkommen, stärker werden oder Sie Luftnot bekommen, rufen Sie sofort die 112.“</p>
-<p class="kt"><b>Merke:</b> Bei Entlassung nach Rule-out immer: Arztbrief mit Empfehlung zur ambulanten Abklärung und klare Warnhinweise mit „112“ für den Patienten.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Kreislaufstillstand:</b> Beim Infarkt ist Kammerflimmern die häufigste Todesursache in den ersten Stunden – deshalb Monitor und Defibrillator. Bei Kreislaufstillstand Reanimation nach ERC; die reversiblen Ursachen „4 H und HITS“ enthalten Thrombose (Koronarie, Lungenembolie), Spannungspneumothorax und Tamponade – drei der Big Five.</li>
-<li><b>Kardiogener Schock</b> nach großem Infarkt: Hypotonie, kalte Haut, Verwirrtheit, wenig Urin → Intensivstation, Herzkatheter, ggf. Katecholamine.</li>
-<li><b>Rechtsherzinfarkt</b> (bei Hinterwandinfarkt): Hypotonie, gestaute Halsvenen, klare Lunge. Keine Nitrate, keine Diuretika – der rechte Ventrikel braucht Volumen; rechtsseitige Ableitungen (V3R, V4R) schreiben.</li>
-<li><b>Lyse oder Antikoagulation bei übersehener Dissektion:</b> tödliche Blutung, Tamponade. Vorbeugung: Blutdruck an beiden Armen, Schmerzbeginn erfragen, bei Zweifel CT.</li>
-<li><b>Nitrogabe nach Potenzmittel:</b> schwerer, oft nicht beherrschbarer Blutdruckabfall.</li>
-<li><b>Kokain:</b> kann Koronarspasmen, Infarkt und Dissektion verursachen; Angst und Tachykardie werden mit Benzodiazepinen behandelt, Betablocker sind in der Akutphase zu vermeiden.</li>
-<li><b>Vorschnelle Entlassung:</b> Ein einzelnes negatives Troponin direkt nach Schmerzbeginn reicht nicht – der Verlauf ist entscheidend.</li></ul>
-<p class="kt"><b>Merke:</b> Rechtsherzinfarkt und Tamponade: keine Nitrate, keine Diuretika, sondern Volumen.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p>Thoraxschmerz ist eines der häufigsten Prüfungsthemen, weil Prüfer daran sehen, ob Sie strukturiert und sicher denken. Typische Fragen:</p>
-<ul><li>„Ein Patient kommt mit Brustschmerzen. Wie gehen Sie vor?“ – Antwort in der Reihenfolge ABCDE → EKG in 10 Minuten → Big Five gezielt → Labor/Bildgebung → Therapie.</li>
-<li>„Welche Differenzialdiagnosen kennen Sie?“ – zuerst die Big Five plus Ösophagusruptur, dann nach Organen: kardial, pulmonal, gastrointestinal, muskuloskelettal, psychisch.</li>
-<li>„Wie unterscheiden Sie Infarkt und Dissektion / Perikarditis?“ – Schmerzbeginn, RR-Differenz; Spiegelbild und Ausbreitung der ST-Hebung.</li>
-<li>„Was ist der 0/1-Stunden-Algorithmus?“ – hs-Troponin bei Aufnahme und nach 1 Stunde: Rule-out, Rule-in, Beobachtung.</li>
-<li>„Wann bestimmen Sie D-Dimere?“ – nur bei niedriger oder mittlerer Wahrscheinlichkeit einer LE.</li>
-<li>„Welche Medikamente geben Sie bei Verdacht auf ACS, und was müssen Sie vorher beachten?“ – Nitro (RR, Potenzmittel), ASS (Dissektion ausgeschlossen?), Sauerstoff nur bei SpO₂ unter 90 %.</li></ul>
-<p class="kt"><b>Merke:</b> In der Prüfung zuerst das Gefährliche nennen und den Ablauf in der richtigen Reihenfolge erzählen – das zeigt klinische Sicherheit.</p>` },
+    { h: '1. Einführung', html: `<p><b>Thoraxschmerz</b> ist ein <b>Leitsymptom</b>, keine Diagnose. Dahinter steckt oft ein harmloser Muskel, manchmal ein tödlicher Herzinfarkt.</p>
+<p>Fragen Sie deshalb zuerst: „Was ist am gefährlichsten?“ Prüfen Sie die <b>„Big Five“</b>:</p>
+<ul><li>akutes Koronarsyndrom (ACS)</li>
+<li>Lungenembolie (LE)</li>
+<li>Aortendissektion</li>
+<li>Spannungspneumothorax</li>
+<li>Perikardtamponade</li></ul>
+<p>Dazu kommt als sechste gefährliche Ursache die Ösophagusruptur (<b>Boerhaave</b>-Syndrom). Erst danach denken Sie an Reflux, Muskeln oder Angst.</p>
+<p class="kt"><b>Merke:</b> Stabilisieren → EKG in 10 Minuten → gefährliche Ursachen gezielt prüfen.</p>` },
+    { h: '2. Grundlagen', html: `<p>Gehen Sie die Organe von innen nach außen durch: Herz und Perikard, Aorta, Lunge und Pleura, Ösophagus, Brustwand. Auch der Oberbauch strahlt in die Brust aus.</p>
+<table><tr><th></th><th>Viszeraler Schmerz</th><th>Somatischer Schmerz</th></tr>
+<tr><td><b>Quelle</b></td><td>Herz, Aorta, Ösophagus</td><td>Brustwand, Pleura parietalis, Perikard</td></tr>
+<tr><td><b>Gefühl</b></td><td>Dumpf, drückend, schlecht lokalisierbar</td><td>Stechend, mit dem Finger zu zeigen</td></tr>
+<tr><td><b>Typisch</b></td><td>Ausstrahlung, Schweiß, Übelkeit</td><td>Abhängig von Atmung und Bewegung</td></tr>
+<tr><td><b>Warum?</b></td><td>Wenige Schmerzfasern, mehrere Rückenmarkssegmente</td><td>Viele Schmerzfasern, werden gedehnt</td></tr></table>
+<p><b>Ausstrahlung:</b> Herz und Haut von Arm, Hals und Kiefer nutzen dieselben Segmente. Das heißt <b>übertragener Schmerz</b>.</p>
+<p class="kt"><b>Merke:</b> Hilft Nitro, beweist das keine KHK. Auch ein Ösophagusspasmus bessert sich, weil Nitrate jede glatte Muskulatur entspannen.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Ursache</th><th>Was passiert?</th><th>Warum tödlich?</th></tr>
+<tr><td><b>ACS</b></td><td>Plaque reißt, Thrombus verengt oder verschließt die Koronararterie</td><td>Infarkt, Kammerflimmern, Pumpversagen</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Gerinnsel, meist aus einer Beinvene (TVT), verlegt Lungenarterien</td><td>Rechtes Herz versagt</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>Innenschicht reißt, Blut wühlt sich in die Wand</td><td>Ruptur, Tamponade, Arterienverschluss</td></tr>
+<tr><td><b>Spannungspneumothorax</b></td><td>Luft kommt in den Pleuraspalt, aber nicht hinaus</td><td>Druck knickt die Hohlvenen ab</td></tr>
+<tr><td><b>Perikardtamponade</b></td><td>Flüssigkeit oder Blut im Herzbeutel</td><td>Herz kann sich nicht füllen</td></tr>
+<tr><td><b>Ösophagusruptur</b></td><td>Wand reißt nach heftigem Erbrechen</td><td>Mediastinitis, Sepsis</td></tr></table>
+<ul><li>Lungenembolie, Spannungspneumothorax und Tamponade blockieren den Blutstrom. Sie führen zum <b>obstruktiven Schock</b> mit gestauten Halsvenen. Bei Volumenmangel oder Sepsis sind die Halsvenen leer.</li>
+<li><b>Zeit zählt:</b> Beim Infarkt stirbt der Muskel in wenigen Stunden. Bei Dissektion der Aorta ascendens sterben ohne Operation in den ersten 48 Stunden etwa 0,5 % pro Stunde.</li></ul>
+<p class="kt"><b>Merke:</b> Hypotonie + gestaute Halsvenen + Brustschmerz oder Atemnot = obstruktiver Schock.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Muster</th><th>Denken Sie an</th></tr>
+<tr><td>Druck, Enge, über Minuten zunehmend; Arm, Hals, Kiefer; Schweiß; über 20 Minuten oder in Ruhe</td><td><b>ACS</b></td></tr>
+<tr><td>Schlagartig maximal, reißend, zwischen den Schulterblättern, wandernd (<b>Vernichtungsschmerz</b>)</td><td><b>Aortendissektion</b></td></tr>
+<tr><td>Plötzliche Atemnot, Herzrasen, Stechen beim Einatmen, Synkope, dickes Bein</td><td><b>Lungenembolie</b></td></tr>
+<tr><td>Plötzlich einseitig stechend, Atemnot; schlanker junger Raucher, Trauma, Punktion</td><td><b>Pneumothorax</b></td></tr>
+<tr><td>Stechend, atemabhängig, besser im Vorbeugen, nach Infekt</td><td><b>Perikarditis</b></td></tr>
+<tr><td>Nach Erbrechen, Knistern unter der Haut am Hals</td><td><b>Ösophagusruptur</b></td></tr>
+<tr><td>Brennend, nach dem Essen, im Liegen</td><td>Reflux</td></tr>
+<tr><td>Punktuell, durch Druck auslösbar</td><td>Bewegungsapparat</td></tr>
+<tr><td>Brennend, gürtelförmig, einseitig, Bläschen evtl. später</td><td>Herpes zoster</td></tr></table>
+<p><b>Atypischer Infarkt:</b> Frauen, Ältere, Diabetiker, Nierenkranke und Herzoperierte haben oft nur Atemnot, Übelkeit, Oberbauchschmerz oder Verwirrtheit. Bei Diabetes sind die Nerven geschädigt.</p>
+<p class="kt"><b>Merke:</b> Oberbauchschmerz oder Atemnot reichen bei diesen Patienten als Grund für ein EKG.</p>` },
+    { h: '5. Anamnese', html: `<p>Schmerz nach <b>OPQRST</b>, Notfallanamnese nach <b>SAMPLER</b>. Instabil: nur das Wichtigste fragen, die Pflege misst schon.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wann begann der Schmerz? Schlagartig oder langsam?“</td><td>Schlagartig: Dissektion, LE, Pneumothorax. Zunehmend: ACS</td></tr>
+<tr><td>„Schlimmer beim Einatmen oder Liegen? Besser im Vorbeugen?“</td><td>Pleura, Perikarditis</td></tr>
+<tr><td>„Kommt er bei Anstrengung und geht in Ruhe weg?“</td><td>KHK</td></tr>
+<tr><td>„Ist er drückend, brennend, stechend oder reißend? Zeigen Sie bitte.“</td><td>Faust auf dem Brustbein (Levine-Zeichen): Ischämie. Ein Finger: Brustwand</td></tr>
+<tr><td>„Zieht er in Arm, Hals, Kiefer, Rücken oder Bauch?“</td><td>ACS, Dissektion</td></tr>
+<tr><td>„Wie stark ist er von 0 bis 10?“</td><td>Verlauf unter Therapie</td></tr>
+<tr><td>„Haben Sie Luftnot? Geschwitzt? Erbrochen? Waren Sie bewusstlos? Fieber oder Infekt? Ein dickes Bein?“</td><td>ACS, LE, Perikarditis</td></tr>
+<tr><td>„Hochdruck, Zucker, Blutfette, Rauchen? Infarkte in der Familie vor dem 60. Lebensjahr?“</td><td>KHK-Risiko</td></tr>
+<tr><td>„Thrombose, Operation, lange Reise, Pille?“</td><td>LE-Risiko</td></tr>
+<tr><td>„Haben Sie Kokain genommen?“</td><td>Koronarspasmus, Dissektion</td></tr>
+<tr><td>„Nehmen Sie Potenzmittel oder Blutverdünner?“</td><td><b>Vor Nitro</b> fragen; Blutungsrisiko</td></tr>
+<tr><td>„Allergie, z. B. gegen Kontrastmittel?“</td><td><b>Vor dem CT</b> fragen</td></tr></table>
+<p class="kt"><b>Merke:</b> Vor Nitro nach Potenzmitteln fragen, vor dem CT nach Kontrastmittelallergie.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Eindruck:</b> Blass, kaltschweißig, unruhig? Das sind Alarmzeichen.</li>
+<li><b>Blutdruck an beiden Armen, Pulse:</b> Über 20 mmHg Differenz oder ein fehlender Puls sprechen für eine Dissektion, weil das falsche Lumen Arterien einengt.</li>
+<li><b>Hals:</b> Venen bei 45° gestaut? Trachea verschoben? Hautknistern (<b>Hautemphysem</b>)?</li>
+<li><b>Lunge:</b> Einseitig hypersonor und kein Atemgeräusch: Pneumothorax. Rasselgeräusche beidseits: Stauung.</li>
+<li><b>Herz:</b> Leise Töne (Erguss), Reiben (Perikarditis), neues Diastolikum (Dissektion), neues Systolikum (Infarktkomplikation).</li>
+<li><b>Pulsus paradoxus:</b> Der systolische Druck fällt beim Einatmen um mehr als 10 mmHg. Das spricht für eine Tamponade.</li>
+<li><b>Brustwand und Haut:</b> Druckschmerz? Bläschen? Druckschmerz schließt einen Infarkt nicht aus.</li>
+<li><b>Bauch, Beine, Neurologie:</b> Oberbauchschmerz? TVT-Zeichen? Lähmung oder Sprachstörung bei Dissektion?</li></ol>
+<p class="kt"><b>Merke:</b> Eine normale Untersuchung schließt ein ACS nicht aus.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>1. 12-Kanal-EKG in 10 Minuten:</b></p>
+<table><tr><th>Befund</th><th>Bedeutung</th></tr>
+<tr><td>ST-Hebung in ≥ 2 benachbarten Ableitungen, meist mit Spiegelbild</td><td><b>STEMI</b>: sofort Herzkatheter</td></tr>
+<tr><td>Neuer Linksschenkelblock (LSB) mit typischer Klinik; ST-Senkung V1–V3</td><td>STEMI-Äquivalent; bei V1–V3 zusätzlich V7–V9 ableiten</td></tr>
+<tr><td>ST-Senkung, T-Negativierung</td><td>NSTE-ACS</td></tr>
+<tr><td>Fast überall konkave ST-Hebung, PQ-Senkung, kein Spiegelbild</td><td>Perikarditis</td></tr>
+<tr><td>Tachykardie, neuer Rechtsschenkelblock, S<sub>I</sub>Q<sub>III</sub>, T negativ V1–V3</td><td>Rechtsherzbelastung, z. B. LE</td></tr>
+<tr><td>Niedervoltage, QRS-Höhe wechselt (elektrischer Alternans)</td><td>Großer Perikarderguss</td></tr>
+<tr><td>Normal</td><td>Schließt ACS und LE nicht aus; bei Schmerz nach 15–30 Minuten wiederholen</td></tr></table>
+<p><b>2. hs-Troponin bei 0 und 1 Stunde</b> (alternativ 2), Grenzwerte nach Labor und SOP der Klinik:</p>
+<ul><li>Sehr niedrig, kein Anstieg: Infarkt ausgeschlossen (<b>Rule-out</b>).</li>
+<li>Hoch oder deutlicher Anstieg: Infarkt wahrscheinlich (<b>Rule-in</b>).</li>
+<li>Dazwischen: beobachten, Wert nach 3 Stunden, Echo.</li>
+<li>Auch LE, Myokarditis, Herzinsuffizienz, Sepsis und Nierenschwäche erhöhen Troponin. Der Verlauf zählt.</li></ul>
+<p><b>Weiteres Labor:</b> Blutbild und Gerinnung (vor Antikoagulation), Kreatinin (vor Kontrastmittel), Kalium (Rhythmus), CRP, Lipase, Blutzucker; bei Atemnot BGA.</p>
+<p><b>3. Bildgebung:</b></p>
+<ul><li><b>Point-of-Care-Sonographie:</b> Erguss, weite rechte Kammer, Wandbewegungsstörung, Dissektionsmembran, fehlendes Lungengleiten (Pneumothorax).</li>
+<li><b>Röntgen-Thorax:</b> Pneumothorax, Infiltrat, Erguss, Stauung, breites Mediastinum.</li>
+<li><b>CT-Angiographie:</b> Dissektion oder LE. Vorher eGFR, Allergie, Schilddrüsenüberfunktion, Metformin prüfen. Instabil bei Dissektionsverdacht: TEE.</li></ul>
+<table><tr><th>Score</th><th>Folge</th></tr>
+<tr><td><b>Wells-Score</b> (LE)</td><td>Hoch: direkt CT. Sonst D-Dimere: negativ schließt aus, positiv → CT. Ab 50 Jahren altersadaptiert: Alter × 10 µg/l</td></tr>
+<tr><td><b>ADD-RS</b> (Dissektion): Risikoerkrankung (z. B. Marfan), typischer Schmerz, typischer Befund</td><td>0–1 und D-Dimere negativ: unwahrscheinlich. Ab 2: CT</td></tr>
+<tr><td><b>HEART</b></td><td>Niedrig: stützt die Entlassung nach Rule-out</td></tr>
+<tr><td><b>Marburger Herz-Score</b> (Hausarzt), je 1 Punkt: Mann ≥ 55 oder Frau ≥ 65, Gefäßerkrankung, belastungsabhängig, durch Druck nicht auslösbar, Patient vermutet das Herz</td><td>Bis 2: KHK unwahrscheinlich</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei STEMI nie auf Troponin warten, beim Spannungspneumothorax nie auf das Röntgenbild.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Merkmal</th><th>Untersuchung</th></tr>
+<tr><td><b>ACS</b></td><td>Druck, EKG passt zum Gefäßgebiet</td><td>EKG, hs-Troponin, Herzkatheter</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>RR-Differenz, Pulsdefizit, neues Diastolikum</td><td>CT-Angiographie; instabil TEE</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Tachykardie, Hypoxämie, TVT-Zeichen</td><td>Wells → D-Dimere oder CT; instabil Echo</td></tr>
+<tr><td><b>Spannungspneumothorax</b></td><td>Kein Atemgeräusch, hypersonor, Halsvenen voll, Schock</td><td>Klinisch, sofort entlasten</td></tr>
+<tr><td><b>Perikardtamponade</b></td><td>Beck-Trias, Pulsus paradoxus</td><td>Echo</td></tr>
+<tr><td><b>Ösophagusruptur</b></td><td>Erbrechen, Hautemphysem, Fieber</td><td>CT mit wasserlöslichem Kontrastmittel</td></tr>
+<tr><td>Perikarditis</td><td>Reiben, besser im Vorbeugen</td><td>EKG, Echo, CRP</td></tr>
+<tr><td>Myokarditis</td><td>Infekt, Troponin ↑, Rhythmusstörung</td><td>Echo, Kardio-MRT</td></tr>
+<tr><td>Takotsubo</td><td>Stress, ältere Frau, wie Infarkt</td><td>Herzkatheter: Koronarien offen, apikale Ballonierung</td></tr>
+<tr><td>Reflux, Ösophagusspasmus</td><td>Brennend, saures Aufstoßen</td><td>Gastroskopie, PPI-Test</td></tr>
+<tr><td>Pneumonie, Pleuritis</td><td>Fieber, Husten, Pleurareiben</td><td>Röntgen, CRP</td></tr>
+<tr><td>Ulkus, Gallenkolik, Pankreatitis</td><td>Oberbauch, NSAR, Alkohol</td><td>Lipase, Sonographie, Gastroskopie</td></tr>
+<tr><td>Brustwand (Tietze-Syndrom, Prellung)</td><td>Durch Druck auslösbar</td><td>Klinisch, nach den Big Five</td></tr>
+<tr><td>Herpes zoster</td><td>Bläschen im Dermatom</td><td>Klinisch</td></tr>
+<tr><td>Panikattacke</td><td>Hyperventilation, Kribbeln, Angst</td><td>Ausschlussdiagnose</td></tr></table>
+<p><b>Gefährlichste Verwechslung:</b> Eine Dissektion kann die rechte Koronararterie erfassen und wie ein Hinterwandinfarkt aussehen. ASS, Heparin oder Lyse können dann tödlich bluten lassen.</p>
+<p class="kt"><b>Merke:</b> Bei Dissektionsverdacht keine Lyse und keine Antikoagulation.</p>` },
+    { h: '9. Therapie', html: `<p><b>Für alle:</b> Oberkörper hoch (nicht im Schock), Monitor, Zugang, Blutentnahme, Defibrillator bereit. Sauerstoff nur bei SpO₂ unter 90 %.</p>
+<table><tr><th>Bei ACS-Verdacht</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Nitroglycerin</b></td><td>0,4–0,8 mg sublingual (1–2 Hübe), wiederholbar</td><td>Nur bei RR syst. über 90 mmHg. Nicht nach Sildenafil (24 h) oder Tadalafil (48 h), bei Rechtsherzinfarkt, schwerer Aortenstenose. Danach Blutdruck kontrollieren; oft Kopfschmerz</td></tr>
+<tr><td><b>ASS</b></td><td>150–300 mg p.o. oder 75–250 mg i.v.</td><td>Nicht bei Dissektionsverdacht, aktiver Blutung, echter Allergie</td></tr>
+<tr><td><b>Heparin</b> (unfraktioniert)</td><td>70–100 IE/kg i.v. als Bolus</td><td>Meist erst bei gesicherter Diagnose, mit der Kardiologie</td></tr>
+<tr><td><b>Morphin</b></td><td>3–5 mg i.v., nach Schmerz titrieren</td><td>Atemdepression, Übelkeit, Blutdruckabfall; verzögert orale Plättchenhemmer</td></tr></table>
+<table><tr><th>Ursache</th><th>Behandlung</th></tr>
+<tr><td><b>STEMI</b></td><td>PCI innerhalb von 120 Minuten nach Diagnose; sonst Fibrinolyse innerhalb von 10 Minuten</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Schock: Lyse (Alteplase 100 mg über 2 Stunden) plus Heparin. Sonst DOAK, initial ggf. NMH</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>Opioid; <b>zuerst</b> Betablocker i.v. (Esmolol, Metoprolol): Puls unter 60/min, RR syst. 100–120 mmHg; danach ggf. Vasodilatator. <b>Stanford A:</b> sofort Operation. Typ B: konservativ, bei Komplikationen TEVAR</td></tr>
+<tr><td><b>Spannungspneumothorax</b></td><td>Sofort Nadel oder Fingerthorakostomie, dann Drainage (Bülau, 4./5. ICR)</td></tr>
+<tr><td><b>Tamponade</b></td><td>Perikardpunktion mit Ultraschall. Bis dahin Volumen; keine Diuretika, keine Nitrate</td></tr>
+<tr><td><b>Perikarditis</b></td><td>Ibuprofen 600 mg 3×/d (oder ASS 750–1000 mg 3×/d) 1–2 Wochen mit PPI. Dazu Colchicin 0,5 mg 2×/d (unter 70 kg 1×/d) 3 Monate; oft Durchfall, Dosis an die Niere anpassen, Vorsicht mit Clarithromycin. Sportpause</td></tr>
+<tr><td><b>Ösophagusruptur</b></td><td>Nüchtern, Breitspektrum-Antibiotika, Operation oder Endoskopie</td></tr>
+<tr><td><b>Reflux</b></td><td>Pantoprazol 40 mg 1×/d vor dem Frühstück</td></tr></table>
+<p class="kt"><b>Merke:</b> ASS erst, wenn eine Dissektion unwahrscheinlich ist.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage</b> in der ZNA, meist nach MTS: mindestens „orange“, Arztkontakt in 10 Minuten. Die Pflege schreibt das EKG. Manche Kliniken haben eine von der DGK zertifizierte Chest Pain Unit (CPU).</li>
+<li><b>Erste 10 Minuten:</b> ABCDE, EKG befunden, Uhrzeit notieren. „Bitte Monitor, Zugang, Troponin jetzt und in einer Stunde, Blutdruck an beiden Armen.“</li>
+<li><b>Oberarzt sofort anrufen</b> bei ST-Hebung, Schock, Verdacht auf Dissektion oder Tamponade, LE mit Rechtsherzbelastung, Rhythmusstörung oder Unsicherheit.</li>
+<li><b>SBAR:</b> „58-jähriger Patient, seit 40 Minuten Druck hinter dem Brustbein. ST-Hebungen in II, III, aVF, Senkungen in I und aVL. Blutdruck beidseits 135/80. Hinterwand-STEMI, bitte Katheterlabor alarmieren.“</li>
+<li><b>Aufklären:</b> Vor dem Herzkatheter klärt der Kardiologe auf, im Notfall kurz mündlich. Dokumentieren.</li>
+<li><b>Verlegen:</b> STEMI ins Katheterlabor, dann Intensivstation oder IMC. Rule-in: Kardiologie oder CPU, Katheter je nach Risiko innerhalb von 24 Stunden.</li>
+<li><b>Entlassen nach Rule-out:</b> Arztbrief, ambulante Abklärung. „Kommen die Schmerzen wieder oder bekommen Sie Luftnot, rufen Sie sofort die 112.“</li></ol>
+<p class="kt"><b>Merke:</b> Zeiten notieren: Erstkontakt, EKG, Troponin, jedes Medikament.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Wichtig</th></tr>
+<tr><td><b>Kreislaufstillstand</b></td><td>Beim Infarkt meist Kammerflimmern. Reanimation nach ERC, „4 H und HITS“ prüfen: Thrombose, Spannungspneumothorax und Tamponade gehören dazu</td></tr>
+<tr><td><b>Kardiogener Schock</b></td><td>Kalte Haut, verwirrt, wenig Urin: Intensivstation, Herzkatheter, ggf. Katecholamine</td></tr>
+<tr><td><b>Rechtsherzinfarkt</b> (bei Hinterwandinfarkt)</td><td>Hypotonie, volle Halsvenen, klare Lunge. V3R, V4R schreiben. Volumen, <b>keine Nitrate, keine Diuretika</b></td></tr>
+<tr><td><b>Lyse oder Antikoagulation bei übersehener Dissektion</b></td><td>Tödliche Blutung, Tamponade. Vorbeugen: beide Arme messen, Schmerzbeginn erfragen, bei Zweifel CT</td></tr><tr><td><b>Nitro nach Potenzmittel</b></td><td>Schwerer Blutdruckabfall</td></tr>
+<tr><td><b>Kokain</b></td><td>Benzodiazepine; Betablocker akut vermeiden</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein einzelnes negatives Troponin direkt nach Schmerzbeginn reicht nicht für die Entlassung.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> ABCDE → EKG in 10 Minuten → Big Five gezielt → Labor und Bildgebung → Therapie → Oberarzt.</p>
+<ul><li>„Welche Differenzialdiagnosen?“ – Zuerst Big Five und Ösophagusruptur, dann nach Organen.</li>
+<li>„Infarkt oder Dissektion?“ – Schmerzbeginn, RR-Differenz.</li>
+<li>„Infarkt oder Perikarditis?“ – Spiegelbild und Ausbreitung der ST-Hebung.</li>
+<li>„Wann D-Dimere?“ – Nur bei niedriger oder mittlerer Wahrscheinlichkeit einer LE.</li></ul>
+<p><b>Häufige Fehler:</b> Nitro ohne Frage nach Potenzmitteln, ASS trotz Dissektionsverdacht, Sauerstoff bei normaler Sättigung.</p>
+<p class="kt"><b>Merke:</b> Nennen Sie zuerst das Gefährliche, dann das Häufige.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACS</dt><dd>Akutes Koronarsyndrom</dd><dt>ADD-RS</dt><dd>Aortic Dissection Detection Risk Score</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CPU</dt><dd>Chest Pain Unit</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DGK</dt><dd>Deutsche Gesellschaft für Kardiologie</dd><dt>DOAK</dt><dd>Direkte orale Antikoagulanzien</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>hs-Troponin</dt><dd>hochsensitives Troponin</dd><dt>ICR</dt><dd>Interkostalraum</dd><dt>IMC</dt><dd>Intermediate Care (Überwachungsstation)</dd><dt>KHK</dt><dd>Koronare Herzkrankheit</dd><dt>LE</dt><dd>Lungenembolie</dd><dt>LSB</dt><dd>Linksschenkelblock</dd><dt>MTS</dt><dd>Manchester-Triage-System</dd><dt>NMH</dt><dd>Niedermolekulares Heparin</dd><dt>NSAR</dt><dd>Nichtsteroidale Antirheumatika</dd><dt>NSTE-ACS</dt><dd>Akutes Koronarsyndrom ohne ST-Hebung</dd><dt>PCI</dt><dd>Perkutane Koronarintervention</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SOP</dt><dd>Standardarbeitsanweisung</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>TEE</dt><dd>Transösophageale Echokardiographie</dd><dt>TEVAR</dt><dd>Thoracic Endovascular Aortic Repair</dd><dt>TVT</dt><dd>Tiefe Venenthrombose</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd></dl>` }
   ],
   summary: [

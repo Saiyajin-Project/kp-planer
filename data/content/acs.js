@@ -10,207 +10,156 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 77–84', 'Lernkarten S. 106–110', '444 S. 29–43 (EKG-Beispiele, handschriftliche Notizen)', 'Lehrbuch KP Medizin S. 21–22, 143–148', 'Last Minute Pharmakologie S. 82', '50 EKG-Fälle S. 66–67, 83–84, 91–92, 194–195', 'EKG-Kurs S. 77–91'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Das <b>akute Koronarsyndrom (ACS)</b> ist kein einzelnes Krankheitsbild, sondern eine <b>Arbeitsdiagnose</b> für den Notfall: Ein Patient hat Beschwerden, die zu einer plötzlichen Durchblutungsstörung des Herzmuskels passen. Am Krankenbett wissen Sie noch nicht, ob gerade Herzmuskel stirbt. Zwei Untersuchungen teilen das ACS ein: das Elektrokardiogramm (EKG) in den ersten Minuten und das Troponin (Eiweiß aus dem Herzmuskel) in der ersten Stunde.</p>
-<table><tr><th>Form</th><th>EKG</th><th>Troponin</th><th>Was im Gefäß passiert</th></tr>
-<tr><td><b>ST-Hebungsinfarkt (STEMI)</b></td><td>anhaltende ST-Hebung oder gleichwertiges Bild</td><td>steigt; Sie warten aber nicht darauf</td><td>Kranzgefäß meist ganz verschlossen</td></tr>
-<tr><td><b>Nicht-ST-Hebungsinfarkt (NSTEMI)</b></td><td>ST-Senkung, negatives T oder normal</td><td>steigt oder fällt deutlich</td><td>meist Restfluss, Muskel stirbt vor allem innen</td></tr>
-<tr><td><b>Instabile Angina pectoris</b></td><td>wie NSTEMI oder normal</td><td>kein bedeutsamer Anstieg</td><td>Durchblutung bedroht, noch kein nachweisbarer Zelltod</td></tr></table>
-<p>NSTEMI und instabile Angina pectoris heißen zusammen <b>NSTE-ACS</b> (ACS ohne ST-Hebung).</p>
-<p class="kt"><b>Merke:</b> Das EKG entscheidet über die Eile, das Troponin über den Namen. Beim STEMI wartet man nicht auf das Labor.</p>
-<p><b>Warum das wichtig ist:</b> Jede Minute Verschluss kostet Herzmuskel, und Herzmuskel wächst nicht nach („time is muscle“). Außerdem kann jederzeit Kammerflimmern auftreten. Deshalb arbeiten Sie hier anders als sonst: Diagnose, Behandlung und Organisation laufen gleichzeitig.</p>
-<p class="kt"><b>Merke:</b> Zwei Gefahren von der ersten Minute an: Muskelverlust und Kammerflimmern. Darum schnelles EKG und Defibrillator am Bett.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die Kranzgefäße:</b> Aus der Aorta entspringen eine rechte und eine linke Koronararterie. Die linke beginnt mit dem kurzen <b>Hauptstamm</b> und teilt sich in <b>RIVA</b> (Vorderwand) und <b>RCX</b> (Seitenwand). Die rechte Koronararterie (<b>RCA</b>) versorgt bei den meisten Menschen die Unterwand, die rechte Kammer und den AV-Knoten. Mit dieser Karte im Kopf verstehen Sie EKG und Komplikationen.</p>
-<table><tr><th>Region</th><th>Ableitungen mit ST-Hebung</th><th>Gefäß</th><th>Typische Gefahr</th></tr>
-<tr><td>Vorderwand</td><td>V1–V4, bei großem Infarkt bis V6, I, aVL</td><td>RIVA</td><td>Pumpversagen, Kammerflimmern, Thrombus in der Kammer</td></tr>
-<tr><td>Seitenwand</td><td>I, aVL, V5–V6</td><td>RCX oder Diagonalast</td><td>wird im EKG leicht übersehen</td></tr>
-<tr><td>Unterwand (inferior)</td><td>II, III, aVF</td><td>RCA, seltener RCX</td><td>Bradykardie, AV-Block, Beteiligung der rechten Kammer</td></tr>
-<tr><td>Hinterwand (posterior)</td><td>V7–V9 (≥ 0,5 mm); in V1–V3 spiegelbildlich ST-Senkung</td><td>RCX oder RCA</td><td>wird als „nur ST-Senkung“ verkannt</td></tr>
-<tr><td>Rechte Kammer</td><td>V3R, V4R</td><td>RCA nahe am Abgang</td><td>Blutdruckabfall, besonders nach Nitrat</td></tr></table>
-<p>Im Klinikalltag sagen viele „Hinterwandinfarkt“ und meinen den inferioren Infarkt (II, III, aVF). Sagen Sie in der Prüfung genau, welche Ableitungen betroffen sind.</p>
-<p class="kt"><b>Merke:</b> V1–V4 = RIVA = Pumpe in Gefahr. II, III, aVF = meist RCA = Rhythmus und rechte Kammer in Gefahr.</p>
-<p><b>Warum die Innenschicht zuerst stirbt:</b> Die großen Kranzgefäße liegen außen auf dem Herzen, ihre Äste ziehen nach innen. Die Innenschicht liegt am Ende der Leitung und steht unter dem höchsten Druck. Bei Mangel leidet sie zuerst (oft ST-Senkung). Ist das Gefäß ganz zu, breitet sich der Schaden durch die ganze Wand aus (transmural, ST-Hebung).</p>
-<p class="kt"><b>Merke:</b> ST-Senkung = eher Innenschicht. ST-Hebung = ganze Wanddicke, Gefäß sofort öffnen.</p>
-<p><b>Troponin:</b> Troponin T und I sind Bauteile der Muskelfaser im Herzen. Stirbt eine Herzmuskelzelle, gelangen sie ins Blut. Hochsensitive Tests (hs-Troponin) zeigen das schon nach etwa einer Stunde; der Wert bleibt ein bis zwei Wochen erhöht. Troponin beweist den <b>Schaden</b>, nicht seine <b>Ursache</b>.</p>
-<p class="kt"><b>Merke:</b> Erhöhtes Troponin allein ist kein Infarkt. Es braucht zusätzlich Zeichen einer Durchblutungsstörung.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Vom Plaque zum Verschluss:</b> Über Jahre lagert sich Fett in der Gefäßwand ab (→ Thema KHK). Ein weicher Plaque mit dünner Deckschicht kann plötzlich aufreißen. Das Blut trifft auf Material, das die Gerinnung startet: Blutplättchen haften an, verkleben, ein Gerinnsel wächst. Verschließt es das Gefäß, entsteht meist ein STEMI, bei Restfluss eher ein NSTEMI. Daraus folgt die Behandlung: Plättchen hemmen, Gerinnung hemmen, Gefäß öffnen. Überraschend, aber typisch: Oft reißt ein Plaque, der das Gefäß vorher nur wenig eingeengt hat. Deshalb hatten viele Patienten nie Angina pectoris.</p>
-<p class="kt"><b>Merke:</b> Riss → Plättchen → Gerinnsel → Verschluss. Jede Stufe hat ihr Medikament oder ihren Eingriff.</p>
-<p><b>Nicht jeder Infarkt ist ein Gerinnsel.</b> Die universelle Definition (2018) unterscheidet fünf Typen:</p>
-<table><tr><th>Typ</th><th>Ursache</th><th>Folge für Sie</th></tr>
-<tr><td>1</td><td>Plaque reißt, Gerinnsel im Kranzgefäß</td><td>klassische ACS-Behandlung</td></tr>
-<tr><td>2</td><td>Sauerstoffbedarf und Angebot passen nicht zusammen: schnelle Rhythmusstörung, Blutarmut, Schock, Gefäßkrampf (auch durch Kokain), Einriss der Kranzarterie</td><td>zuerst die Ursache behandeln, z. B. Blutung stoppen</td></tr>
-<tr><td>3</td><td>Herztod mit Infarktzeichen, bevor Blutwerte vorlagen</td><td>Diagnose im Nachhinein</td></tr>
-<tr><td>4</td><td>Folge eines Kathetereingriffs, z. B. Gerinnsel im Stent</td><td>nach Stent und Tabletteneinnahme fragen</td></tr>
-<tr><td>5</td><td>Folge einer Bypass-Operation</td><td>Herzchirurgie einbeziehen</td></tr></table>
-<p class="kt"><b>Merke:</b> Typ 1 = Gerinnsel, Typ 2 = Missverhältnis. Beim blutenden Patienten mit Troponinanstieg wäre starke Gerinnungshemmung gefährlich.</p>
-<p><b>Was danach passiert:</b> Der betroffene Muskel zieht sich schon nach Sekunden schlecht zusammen, nach etwa 20 Minuten beginnen Zellen abzusterben. In den ersten Tagen ist die Wand weich und kann reißen. Nach Wochen entsteht eine Narbe. Sie pumpt nicht mit, kann sich ausbeulen (Aneurysma) und Rhythmusstörungen auslösen.</p>
+    { h: '1. Einführung', html: `<p>Das <b>akute Koronarsyndrom (ACS)</b> ist eine <b>Arbeitsdiagnose</b>: Die Beschwerden passen zu einer plötzlichen Durchblutungsstörung des Herzmuskels. EKG und Troponin teilen es ein:</p>
+<table><tr><th>Form</th><th>EKG</th><th>Troponin</th><th>Gefäß</th></tr>
+<tr><td><b>STEMI</b></td><td>Anhaltende ST-Hebung oder gleichwertiges Bild</td><td>Steigt; nicht darauf warten</td><td>Meist ganz verschlossen</td></tr>
+<tr><td><b>NSTEMI</b></td><td>ST-Senkung, negatives T oder normal</td><td>Steigt oder fällt deutlich</td><td>Meist Restfluss</td></tr>
+<tr><td><b>Instabile Angina pectoris</b></td><td>Wie NSTEMI oder normal</td><td>Kein bedeutsamer Anstieg</td><td>Durchblutung bedroht</td></tr></table>
+<p>NSTEMI und instabile Angina heißen zusammen <b>NSTE-ACS</b>.</p>
+<p class="kt"><b>Merke:</b> Das EKG entscheidet über die Eile, das Troponin über den Namen.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Region</th><th>ST-Hebung in</th><th>Gefäß</th><th>Gefahr</th></tr>
+<tr><td>Vorderwand</td><td>V1–V4</td><td>RIVA</td><td>Pumpversagen, Kammerflimmern</td></tr>
+<tr><td>Seitenwand</td><td>I, aVL, V5–V6</td><td>RCX oder Diagonalast</td><td>Leicht übersehen</td></tr>
+<tr><td>Unterwand (inferior)</td><td>II, III, aVF</td><td>RCA, seltener RCX</td><td>Bradykardie, AV-Block</td></tr>
+<tr><td>Hinterwand (posterior)</td><td>V7–V9; in V1–V3 ST-<b>Senkung</b></td><td>RCX oder RCA</td><td>Als „nur ST-Senkung“ verkannt</td></tr>
+<tr><td>Rechte Kammer</td><td>V3R, V4R</td><td>RCA nahe am Abgang</td><td>Blutdruckabfall nach Nitrat</td></tr></table>
+<ul><li><b>Innenschicht:</b> Sie liegt am Ende der Gefäße und leidet zuerst (ST-Senkung). Ein voller Verschluss schädigt die ganze Wand (ST-Hebung).</li>
+<li><b>Troponin</b> kommt aus sterbenden Herzmuskelzellen. Hochsensitive Tests (hs-Troponin) zeigen es nach etwa einer Stunde.</li></ul>
+<p class="kt"><b>Merke:</b> Troponin beweist den Schaden, nicht die Ursache.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Meist reißt ein weicher Plaque mit dünner Deckschicht (→ KHK). Blutplättchen verkleben, ein Gerinnsel verschließt das Gefäß. Darum: Plättchen und Gerinnung hemmen, Gefäß öffnen.</p>
+<table><tr><th>Infarkttyp</th><th>Ursache</th><th>Folge</th></tr>
+<tr><td>1</td><td>Plaque reißt, Gerinnsel</td><td>Klassische ACS-Behandlung</td></tr>
+<tr><td>2</td><td>Zu wenig Sauerstoff für den Bedarf: Blutarmut, Schock, Tachykardie, Gefäßkrampf</td><td>Zuerst Ursache behandeln</td></tr>
+<tr><td>3 / 4 / 5</td><td>Plötzlicher Herztod / Kathetereingriff / Bypass-Operation</td><td>Nach Stent und Operation fragen</td></tr></table>
+<p><b>Zeitverlauf:</b> Nach etwa 20 Minuten sterben Zellen. In den ersten Tagen ist die Wand weich und kann reißen. Nach Wochen bleibt eine Narbe, die nicht pumpt.</p>
 <p class="kt"><b>Merke:</b> Stunden = Rhythmus, Tage = Riss, Wochen bis Jahre = Narbe, Herzschwäche, Aneurysma.</p>` },
-    { h: '4. Klinik', html: `<p><b>Das typische Bild:</b> Druck, Enge oder Brennen hinter dem Brustbein, länger als 20 Minuten, in Ruhe, oft mit Ausstrahlung. Viele Patienten legen die Faust auf die Brust. Dazu kommen Zeichen des erregten vegetativen Nervensystems.</p>
-<table><tr><th>Symptom</th><th>Warum es entsteht</th></tr>
-<tr><td>Druck hinter dem Brustbein, Ausstrahlung in Arme, Hals, Unterkiefer, Rücken, Oberbauch</td><td>Schmerzfasern des Herzens treffen im Rückenmark auf Nerven dieser Körperregionen</td></tr>
-<tr><td>Kaltschweiß, Blässe, Todesangst</td><td>starke Aktivierung des Sympathikus</td></tr>
-<tr><td>Übelkeit, Erbrechen, langsamer Puls</td><td>Reizung des Vagusnervs, vor allem bei inferiorem Infarkt</td></tr>
-<tr><td>Atemnot</td><td>linke Kammer pumpt schlechter, Blut staut sich in die Lunge</td></tr>
-<tr><td>Bewusstlosigkeit</td><td>Rhythmusstörung oder Blutdruckabfall</td></tr></table>
-<p class="kt"><b>Merke:</b> Mehr als 20 Minuten Druck in Ruhe mit Kaltschweiß = ACS, bis das Gegenteil bewiesen ist.</p>
-<p><b>Untypische Verläufe:</b> Ältere Menschen, Frauen, Patienten mit Diabetes oder Niereninsuffizienz haben häufiger nur Luftnot, Schwäche, Übelkeit oder Oberbauchschmerz. Bei Diabetes können Schmerznerven geschädigt sein: Der Infarkt bleibt „stumm“. Druck auf der Brust ist aber auch bei Frauen das häufigste Symptom. Schreiben Sie deshalb bei Oberbauchschmerz oder plötzlicher Schwäche in diesen Gruppen großzügig ein EKG.</p>
-<p class="kt"><b>Merke:</b> Diabetes + plötzliche Luftnot oder Oberbauchschmerz → EKG und Troponin, auch ohne Brustschmerz.</p>
-<p><b>Wann ist eine Angina instabil?</b> Wenn sie neu und schon bei geringer Belastung auftritt, wenn sie häufiger, stärker oder länger wird, oder wenn sie in Ruhe kommt. Stabile Angina ist dagegen vorhersehbar und endet nach wenigen Minuten Ruhe.</p>
-<p class="kt"><b>Merke:</b> Neu, zunehmend oder in Ruhe = instabil = ins Krankenhaus.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese darf das EKG nicht verzögern: Während Sie fragen, klebt die Pflege die Elektroden. Stellen Sie zuerst die Fragen, die eine Entscheidung ändern.</p>
-<table><tr><th>Ziel</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Wann genau hat der Schmerz angefangen? War er seitdem einmal ganz weg?“</td><td>Uhrzeit notieren; unter 12 Stunden ist die Wiedereröffnung beim STEMI immer angezeigt</td></tr>
-<tr><td>Charakter</td><td>„Wie fühlt es sich an: Druck, Brennen, Stechen? Strahlt es aus? Wird es beim Einatmen oder beim Drücken stärker?“</td><td>Druck spricht für das Herz; atem- oder druckabhängig eher dagegen, schließt es aber nicht aus</td></tr>
-<tr><td>Gefährliche Alternative</td><td>„War der Schmerz sofort maximal, reißend, zwischen den Schulterblättern?“</td><td>Aortendissektion: Gerinnungshemmung und Lyse wären lebensgefährlich</td></tr>
-<tr><td>Begleitzeichen</td><td>„Haben Sie Luftnot, Übelkeit, Schwitzen? Waren Sie bewusstlos?“</td><td>Schweregrad</td></tr>
-<tr><td>Vorgeschichte</td><td>„Hatten Sie schon einen Infarkt, einen Stent oder eine Bypass-Operation? Haben Sie ein altes EKG?“</td><td>Vergleichs-EKG; Gerinnsel im Stent</td></tr>
-<tr><td>Medikamente</td><td>„Nehmen Sie Blutverdünner? Haben Sie in letzter Zeit Tabletten weggelassen? Haben Sie in den letzten zwei Tagen ein Potenzmittel genommen?“</td><td>Blutungsrisiko; abgesetzter Plättchenhemmer; Nitrat verboten</td></tr>
-<tr><td>Blutungsrisiko</td><td>„Hatten Sie einen Schlaganfall, eine Hirnblutung, ein Magengeschwür, eine Operation oder einen Sturz auf den Kopf?“</td><td>Lyse möglich? Prasugrel möglich?</td></tr>
-<tr><td>Allergie, Niere</td><td>„Vertragen Sie Kontrastmittel und Aspirin? Ist die Niere krank?“</td><td>Vorbereitung auf den Herzkatheter</td></tr>
-<tr><td>Risikofaktoren</td><td>„Rauchen Sie? Haben Sie Bluthochdruck, Zucker, hohes Cholesterin? Gab es Infarkte in der Familie? Nehmen Sie Drogen, zum Beispiel Kokain?“</td><td>stützen den Verdacht; fehlende Risikofaktoren schließen nichts aus</td></tr></table>
-<p class="kt"><b>Merke:</b> Vier Fragen vor der ersten Spritze: Beginn? Reißender Rückenschmerz? Blutverdünner oder Blutung? Potenzmittel?</p>
-<p><b>Patientensprache:</b> statt „Wir machen eine Koronarangiographie mit PCI“ → „Ein Herzkranzgefäß ist wahrscheinlich verstopft. Wir gehen mit einem dünnen Schlauch über das Handgelenk zum Herzen, öffnen das Gefäß und setzen eine kleine Gefäßstütze ein.“ In die Akte schreiben Sie: „Seit 7:40 Uhr anhaltender retrosternaler Druck (8/10) mit Ausstrahlung in den linken Arm, Kaltschweißigkeit, keine Synkope.“</p>
-<p class="kt"><b>Merke:</b> Den Beginn als Uhrzeit dokumentieren, nicht als „seit heute Morgen“.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Sie untersuchen kurz und gezielt nach dem ABCDE-Schema. Beim unkomplizierten Infarkt ist der Befund oft normal. Die Untersuchung soll drei Fragen beantworten: Ist der Kreislauf stabil? Ist die Lunge gestaut? Spricht etwas für eine andere Ursache?</p>
-<table><tr><th>Was Sie tun</th><th>Befund</th><th>Bedeutung</th></tr>
-<tr><td>Haut ansehen und anfassen, Rekapillarzeit prüfen</td><td>blass, kalt, feucht; über 2 Sekunden</td><td>Stress oder beginnender Schock</td></tr>
-<tr><td>Blutdruck an <b>beiden</b> Armen, Pulse tasten</td><td>deutlicher Seitenunterschied (über 20 mmHg)</td><td>an Aortendissektion denken</td></tr>
-<tr><td>Halsvenen bei 45° ansehen</td><td>gestaut bei freier Lunge und niedrigem Druck</td><td>Infarkt der rechten Kammer, Tamponade, Lungenembolie</td></tr>
-<tr><td>Lunge abhören</td><td>feuchte Rasselgeräusche; einseitig fehlendes Atemgeräusch</td><td>Linksherzinsuffizienz; Pneumothorax</td></tr>
-<tr><td>Herz abhören</td><td>3. Herzton; neues Systolikum; Reiben</td><td>Pumpschwäche; Mitralinsuffizienz oder Septumriss; Perikarditis</td></tr>
-<tr><td>Bauch und Beine</td><td>Abwehrspannung; einseitige Schwellung</td><td>Bauchursache; Thrombose mit Lungenembolie</td></tr></table>
-<p class="kt"><b>Merke:</b> Normaler Untersuchungsbefund schließt einen Infarkt nicht aus.</p>
-<p><b>Killip-Klassen:</b> Sie ordnen den Infarkt am Bett nach der Herzschwäche. Je höher die Klasse, desto höher die Sterblichkeit.</p>
-<table><tr><th>Klasse</th><th>Befund</th></tr>
-<tr><td>I</td><td>keine Rasselgeräusche, kein 3. Herzton</td></tr>
-<tr><td>II</td><td>Rasselgeräusche in den unteren Lungenabschnitten, 3. Herzton oder gestaute Halsvenen</td></tr>
-<tr><td>III</td><td>Lungenödem: Rasselgeräusche über der ganzen Lunge</td></tr>
-<tr><td>IV</td><td>kardiogener Schock: systolisch unter 90 mmHg, kalte Haut, wenig Urin, verwirrt</td></tr></table>
-<p><b>Dokumentation:</b> „Pat. wach, kaltschweißig, RR re. 138/84, li. 135/80 mmHg, HF 96/min rhythmisch, SpO₂ 96 % Raumluft. Lunge frei, kein Geräusch, keine Ödeme. Killip I.“</p>
-<p class="kt"><b>Merke:</b> Nach einem Infarkt täglich abhören: Ein neues lautes Systolikum ist ein Alarmzeichen.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – 12-Kanal-EKG in höchstens 10 Minuten nach dem ersten Kontakt.</b> Die Pflege schreibt es, ein Arzt beurteilt es sofort und unterschreibt mit Uhrzeit. Bei inferiorem Infarkt lassen Sie zusätzlich die rechten Ableitungen V3R/V4R schreiben, bei ST-Senkung in V1–V3 die hinteren V7–V9. Ist das EKG unauffällig und hält der Schmerz an, wird es nach 15–30 Minuten wiederholt. Ein Vergleich mit einem alten EKG hilft, neue von alten Veränderungen zu trennen.</p>
-<p><b>So messen Sie eine ST-Hebung:</b> am J-Punkt, also dort, wo der QRS-Komplex endet. Nötig sind mindestens zwei benachbarte Ableitungen.</p>
-<table><tr><th>Ableitung</th><th>Grenzwert der ST-Hebung</th></tr>
-<tr><td>alle außer V2–V3</td><td>≥ 1 mm (0,1 mV)</td></tr>
-<tr><td>V2–V3, Männer unter 40 Jahren</td><td>≥ 2,5 mm</td></tr>
-<tr><td>V2–V3, Männer ab 40 Jahren</td><td>≥ 2 mm</td></tr>
-<tr><td>V2–V3, Frauen</td><td>≥ 1,5 mm</td></tr>
+    { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td>Druck hinter dem Brustbein, Ausstrahlung in Arme, Hals, Unterkiefer, Rücken, Oberbauch</td><td>Herz und Körperregionen teilen Nervenbahnen im Rückenmark</td></tr>
+<tr><td>Kaltschweiß, Blässe, Todesangst</td><td>Sympathikus</td></tr>
+<tr><td>Übelkeit, langsamer Puls</td><td>Vagusreiz, oft inferiorer Infarkt</td></tr>
+<tr><td>Atemnot</td><td>Blut staut sich in die Lunge</td></tr></table>
+<ul><li><b>Untypisch:</b> Ältere, Frauen und Patienten mit Diabetes oder Niereninsuffizienz haben öfter nur Luftnot, Schwäche oder Oberbauchschmerz. Dann großzügig EKG schreiben.</li>
+<li><b>Instabil</b> ist Angina, die neu ist, zunimmt oder in Ruhe kommt.</li></ul>
+<p class="kt"><b>Merke:</b> Über 20 Minuten Druck in Ruhe mit Kaltschweiß ist ein ACS, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wann genau hat der Schmerz angefangen?“</td><td>Uhrzeit notieren; unter 12 Stunden STEMI immer wiedereröffnen</td></tr>
+<tr><td>„Wie fühlt es sich an? Strahlt es aus? Stärker beim Einatmen?“</td><td>Druck spricht für das Herz</td></tr>
+<tr><td>„War der Schmerz sofort maximal, reißend, zwischen den Schulterblättern?“</td><td>Aortendissektion: Gerinnungshemmung und Lyse lebensgefährlich</td></tr>
+<tr><td>„Luftnot? Waren Sie bewusstlos?“</td><td>Schweregrad</td></tr>
+<tr><td>„Hatten Sie schon einen Infarkt, Stent oder Bypass? Tabletten weggelassen?“</td><td>Gerinnsel im Stent</td></tr>
+<tr><td>„Haben Sie in den letzten zwei Tagen ein Potenzmittel genommen?“</td><td>Nitrat verboten</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner? Schlaganfall, Hirnblutung, Magengeschwür, Operation?“</td><td>Lyse und Prasugrel möglich?</td></tr>
+<tr><td>„Vertragen Sie Kontrastmittel und Aspirin? Nierenkrank?“</td><td>Herzkatheter</td></tr>
+<tr><td>„Rauchen Sie? Bluthochdruck, Zucker, Cholesterin? Infarkte in der Familie? Kokain?“</td><td>Risikofaktoren</td></tr></table>
+<p class="kt"><b>Merke:</b> Vor der ersten Spritze fragen: Beginn? Reißender Rückenschmerz? Blutverdünner oder Blutung? Potenzmittel?</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>ABCDE, Haut:</b> blass, kalt, feucht, Rekapillarzeit über 2 Sekunden: beginnender Schock.</li>
+<li><b>Blutdruck an beiden Armen:</b> über 20 mmHg Unterschied lässt an eine Aortendissektion denken.</li>
+<li><b>Halsvenen:</b> gestaut bei freier Lunge: Infarkt der rechten Kammer, Tamponade, Lungenembolie.</li>
+<li><b>Lunge:</b> feuchte Rasselgeräusche bei Linksherzinsuffizienz.</li>
+<li><b>Herz:</b> neues Systolikum: Mitralinsuffizienz oder Septumriss. Reiben: Perikarditis.</li></ol>
+<table><tr><th>Killip</th><th>Befund</th></tr>
+<tr><td>I</td><td>Keine Rasselgeräusche, kein 3. Herzton</td></tr>
+<tr><td>II</td><td>Rasselgeräusche unten, 3. Herzton oder gestaute Halsvenen</td></tr>
+<tr><td>III</td><td>Lungenödem</td></tr>
+<tr><td>IV</td><td>Kardiogener Schock: systolisch unter 90 mmHg, kalte Haut, wenig Urin</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein normaler Untersuchungsbefund schließt einen Infarkt nicht aus.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – 12-Kanal-EKG in höchstens 10 Minuten.</b> Bei inferiorem Infarkt zusätzlich V3R/V4R, bei ST-Senkung in V1–V3 zusätzlich V7–V9. Unauffällig, aber weiter Schmerz: nach 15–30 Minuten wiederholen.</p>
+<p>ST-Hebung am J-Punkt (Ende des QRS) messen, in mindestens zwei benachbarten Ableitungen:</p>
+<table><tr><th>Ableitung</th><th>Grenzwert</th></tr>
+<tr><td>Alle außer V2–V3</td><td>≥ 1 mm</td></tr>
+<tr><td>V2–V3</td><td>Männer unter 40 Jahren ≥ 2,5 mm, ab 40 Jahren ≥ 2 mm; Frauen ≥ 1,5 mm</td></tr>
 <tr><td>V7–V9, V3R/V4R</td><td>≥ 0,5 mm (V3R/V4R bei Männern unter 30 Jahren ≥ 1 mm)</td></tr></table>
-<p>Suchen Sie danach die <b>spiegelbildliche ST-Senkung</b> auf der Gegenseite, zum Beispiel in I und aVL bei Hebung in II, III, aVF. Sie macht den Infarkt sehr wahrscheinlich. Bei der Perikarditis fehlt sie meist.</p>
-<p class="kt"><b>Merke:</b> Hebung in Nachbarn + Senkung gegenüber = STEMI. Diffuse Hebung ohne Senkung gegenüber = eher Perikarditis.</p>
-<p><b>Bilder, die Sie wie einen STEMI behandeln:</b> posteriorer Infarkt; Schenkelblock oder Schrittmacher-EKG mit anhaltenden typischen Beschwerden; ST-Hebung in aVR mit Senkung in vielen anderen Ableitungen, vor allem bei instabilem Kreislauf (Hauptstamm oder mehrere Gefäße). Beim Linksschenkelblock helfen die Sgarbossa-Kriterien in „Kurz &amp; knapp“.</p>
-<p class="kt"><b>Merke:</b> „Keine ST-Hebung“ heißt nicht „kein Verschluss“. Bei anhaltendem Schmerz Kardiologie anrufen.</p>
-<p><b>EKG-Stadien:</b> Erst wird das T hoch und spitz (Minuten), dann hebt sich ST (Minuten bis Stunden). Später sinkt ST, das R wird klein, es entsteht ein tiefes breites Q, und das T wird negativ (Stunden bis Tage). Als Narbe bleibt oft das Q. Ein hohes spitzes T gibt es auch bei zu hohem Kalium: Kaliumwert prüfen.</p>
-<p class="kt"><b>Merke:</b> Hohes T → ST-Hebung → Q und negatives T → Narben-Q.</p>
-<p><b>Schritt 2 – Labor:</b> hs-Troponin sofort und nach 1 Stunde (oder 2 Stunden), Blutbild (Anämie? Thrombozyten?), Elektrolyte, Kreatinin (Kontrastmittel, Dosierung), Gerinnung, Glukose, Lipide, CRP; NT-proBNP bei Luftnot. CK-MB braucht man für die Diagnose nicht mehr. Jeder Hersteller hat eigene Grenzwerte. Beispiel für hs-Troponin T:</p>
-<table><tr><th>Ergebnis (hs-Troponin T)</th><th>Deutung</th><th>Nächster Schritt</th></tr>
-<tr><td>0 h unter 5 ng/l und Schmerzbeginn vor mehr als 3 Stunden, oder 0 h unter 12 ng/l und Anstieg in 1 h unter 3 ng/l</td><td>Infarkt sehr unwahrscheinlich</td><td>andere Ursache suchen; Entlassung nur, wenn Klinik und EKG passen</td></tr>
-<tr><td>0 h ab 52 ng/l oder Änderung in 1 h ab 5 ng/l</td><td>Infarkt wahrscheinlich</td><td>Aufnahme, Katheter planen</td></tr>
-<tr><td>dazwischen</td><td>Beobachtungszone</td><td>dritte Messung nach 3 h, Echo</td></tr></table>
-<p class="kt"><b>Merke:</b> Hoher Wert oder schneller Anstieg = Infarkt wahrscheinlich. Stabil leicht erhöht = eher chronischer Schaden, z. B. Niere oder Herzschwäche.</p>
-<p><b>Schritt 3 – Echokardiographie am Bett:</b> Sie zeigt, ob ein Wandabschnitt schlecht arbeitet, wie gut die Pumpe ist und ob eine andere Ursache vorliegt (Perikarderguss, große rechte Kammer bei Lungenembolie, erweiterte Aorta). Beim klaren STEMI darf sie den Katheter nicht verzögern.</p>
-<p><b>Schritt 4 – Koronarangiographie:</b> Der Kardiologe spritzt Kontrastmittel in die Kranzgefäße, meist über die Arterie am Handgelenk (weniger Blutungen als über die Leiste). Er sieht den Verschluss und kann ihn gleich öffnen. Bei niedrigem Risiko und unklarem Befund ist ein Koronar-CT eine Alternative. Findet man keine Engstelle, obwohl ein Infarkt vorliegt (<b>MINOCA</b>), klärt ein Kardio-MRT, ob es eine Myokarditis, ein Takotsubo-Syndrom oder ein echter Infarkt war.</p>
-<p class="kt"><b>Merke:</b> EKG in 10 Minuten, Troponin 0/1 h, Echo ohne Zeitverlust, Katheter nach Risiko.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Vor der Gerinnungshemmung fragen Sie sich immer: Könnte es eine Aortendissektion sein? Sie kann sogar selbst einen Infarkt auslösen, wenn sie ein Kranzgefäß verlegt.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Schmerz und Klinik</th><th>Was den Unterschied macht</th></tr>
-<tr><td><b>ACS</b></td><td>Druck, zunehmend über Minuten, Kaltschweiß</td><td>umschriebene ST-Veränderung, Troponin-Dynamik, Wandbewegungsstörung</td></tr>
-<tr><td><b>Aortendissektion</b></td><td>schlagartig maximal, reißend, wandernd</td><td>Puls- und Blutdruckdifferenz, neurologische Ausfälle, breites Mediastinum → CT-Angiographie</td></tr>
-<tr><td><b>Lungenembolie</b></td><td>plötzliche Luftnot, atemabhängiger Schmerz</td><td>SpO₂ niedrig, Beinschwellung, Rechtsherzbelastung → CT-Angiographie</td></tr>
-<tr><td><b>Spannungspneumothorax</b></td><td>rasche schwere Luftnot, Schock</td><td>Atemgeräusch einseitig weg, hypersonorer Klopfschall → sofort entlasten</td></tr>
-<tr><td><b>Perikarditis</b></td><td>stechend, besser im Sitzen nach vorn</td><td>diffuse ST-Hebung, PR-Senkung, Reiben</td></tr>
-<tr><td><b>Myokarditis</b></td><td>jünger, Infekt davor</td><td>Troponin erhöht, Kranzgefäße frei, Ödem im MRT</td></tr>
-<tr><td><b>Takotsubo-Syndrom</b></td><td>wie Infarkt, oft Frau nach Stress</td><td>Herzspitze steht, keine passende Engstelle</td></tr>
-<tr><td><b>Ösophagusruptur</b></td><td>Schmerz nach heftigem Erbrechen</td><td>Hautemphysem, Luft im Mediastinum</td></tr>
-<tr><td><b>Refluxkrankheit</b></td><td>Brennen nach dem Essen, im Liegen</td><td>EKG und Troponin normal; erst nach Ausschluss des ACS annehmen</td></tr>
-<tr><td><b>Brustwandschmerz</b></td><td>bewegungsabhängig, Punkt tastbar</td><td>Ausschlussdiagnose bei normalem EKG und Troponin</td></tr></table>
-<p class="kt"><b>Merke:</b> Druck = Herz, Riss = Aorta, Luftnot = Lunge, lageabhängig = Perikard. Besserung nach Nitrospray beweist kein Herzproblem, denn auch die Speiseröhre entspannt sich.</p>
-<p><b>Denkkette:</b> <b>Befund:</b> 61-Jähriger, 50 Minuten Druck, ST-Hebung II, III, aVF, Senkung in I und aVL. <b>Interpretation:</b> Verschluss eines Gefäßes zur Unterwand. <b>Verdachtsdiagnose:</b> inferiorer STEMI. <b>Differenzialdiagnosen:</b> Dissektion mit Beteiligung der RCA, Perikarditis. <b>Diagnostik:</b> V4R, Blutdruck beidseits, kein Warten auf Troponin. <b>Therapie:</b> ASS, Heparin, sofort Katheter. <b>Überwachung:</b> Monitor, Defibrillator bereit, danach Intensivstation.</p>
-<p class="kt"><b>Merke:</b> Troponin steigt auch bei Lungenembolie, Myokarditis, Sepsis, Niereninsuffizienz und Dissektion.</p>` },
-    { h: '9. Therapie', html: `<p><b>Sofortmaßnahmen bei jedem ACS:</b></p>
-<ol><li><b>Monitor und Defibrillator:</b> Kammerflimmern ist früh am häufigsten und nur mit Strom zu beenden.</li>
-<li><b>Venöser Zugang</b> und Blutabnahme. Keine Spritzen in den Muskel (Blutungsgefahr).</li>
-<li><b>Oberkörper hoch</b> bei Luftnot; bei niedrigem Blutdruck flach.</li>
-<li><b>Hilfe rufen:</b> Oberarzt oder Kardiologie, Herzkatheterteam.</li></ol>
-<table><tr><th>Medikament</th><th>Dosis</th><th>Wann nicht, worauf achten</th></tr>
-<tr><td><b>ASS</b></td><td>150–300 mg zerkaut oder 75–250 mg i.v., danach 75–100 mg/d</td><td>nicht bei aktiver schwerer Blutung oder echter Allergie</td></tr>
-<tr><td><b>Unfraktioniertes Heparin</b></td><td>70–100 IE/kg als Bolus i.v. zur PCI</td><td>nicht bei Verdacht auf Dissektion, aktiver Blutung oder früherer heparininduzierter Thrombozytopenie (HIT); dann Bivalirudin</td></tr>
-<tr><td><b>Sauerstoff</b></td><td>nur bei SpO₂ unter 90 %, Ziel meist 94–98 %, bei chronischer CO₂-Erhöhung 88–92 %</td><td>bei normaler Sättigung kein Nutzen</td></tr>
-<tr><td><b>Nitrat</b></td><td>Glyceroltrinitrat 0,4 mg als Spray; i.v. 1–6 mg/h nach Blutdruck</td><td>nicht bei systolisch unter 90 mmHg, Infarkt der rechten Kammer, schwerer Aortenstenose, PDE-5-Hemmer (Sildenafil 24 h, Tadalafil 48 h); Kopfschmerz</td></tr>
-<tr><td><b>Morphin</b></td><td>2–5 mg langsam i.v., nach 5–10 Minuten wiederholen</td><td>nur bei starkem Schmerz; Atmung und Blutdruck überwachen; verlangsamt die Aufnahme der P2Y12-Hemmer; Antiemetikum bereithalten</td></tr>
-<tr><td><b>Betablocker</b></td><td>z. B. Metoprolol 2,5–5 mg langsam i.v. unter Monitor</td><td>nur bei stabilem Kreislauf mit Tachykardie oder Hypertonie; nicht bei Lungenstauung, Schock, Bradykardie, AV-Block, schwerem Asthma oder Kokain</td></tr></table>
-<p><span class="tag new">NEU</span> Das alte Merkwort „MONA“ (Morphin, Oxygen, Nitrat, ASS für jeden) gilt so nicht mehr. Nur ASS bekommt praktisch jeder Patient, die übrigen drei brauchen einen Grund.</p>
-<p class="kt"><b>Merke:</b> Für alle: Monitor, Zugang, ASS, Gerinnungshemmung. Nur bei Bedarf: Sauerstoff, Nitrat, Morphin, Betablocker.</p>
-<p><b>Der zweite Plättchenhemmer (P2Y12-Hemmer):</b> ASS blockiert nur einen Weg der Plättchenaktivierung. Ein frischer Stent braucht Schutz auf zwei Wegen, das nennt man duale Plättchenhemmung (DAPT).</p>
-<table><tr><th>Wirkstoff</th><th>Startdosis → täglich</th><th>Kontraindikation, Besonderheit</th></tr>
-<tr><td><b>Prasugrel</b></td><td>60 mg → 10 mg 1×/d (5 mg ab 75 Jahren oder unter 60 kg)</td><td>nie nach Schlaganfall oder TIA; bei geplanter PCI bevorzugt</td></tr>
-<tr><td><b>Ticagrelor</b></td><td>180 mg → 90 mg 2×/d</td><td>nicht nach Hirnblutung; kann Luftnot und Bradykardie auslösen; keine starken CYP3A4-Hemmer</td></tr>
-<tr><td><b>Clopidogrel</b></td><td>300–600 mg → 75 mg 1×/d</td><td>schwächer; Mittel der Wahl zusammen mit oraler Antikoagulation oder Lyse</td></tr></table>
-<p>Beim STEMI kann der P2Y12-Hemmer vor dem Katheter gegeben werden, spätestens bei der PCI. Beim NSTE-ACS mit früher Angiographie wartet man, bis die Kranzgefäße gesehen wurden: Vielleicht braucht der Patient eine Bypass-Operation oder hat gar keinen Infarkt.</p>
-<p class="kt"><b>Merke:</b> Prasugrel nie nach Schlaganfall oder TIA. Beim NSTE-ACS erst Katheter, dann zweiter Plättchenhemmer.</p>
-<p><b>STEMI – das Gefäß öffnen:</b> Beginn vor weniger als 12 Stunden → sofort öffnen. Ist die <b>PCI innerhalb von 120 Minuten</b> nach der EKG-Diagnose möglich, ist sie der bessere Weg. Im Haus mit Katheterlabor soll der Draht das Gefäß in weniger als 60 Minuten passieren, nach Verlegung in weniger als 90 Minuten. Zwischen 12 und 48 Stunden wird eine PCI meist noch erwogen; bei anhaltendem Schmerz, Schock oder gefährlichen Rhythmusstörungen erfolgt sie unabhängig von der Zeit. Weitere enge Gefäße werden ebenfalls behandelt, sofort oder innerhalb von 45 Tagen, bei Schock zunächst nur das verschlossene.</p>
-<p class="kt"><b>Merke:</b> Uhr startet mit der EKG-Diagnose: PCI in 120 Minuten erreichbar? Ja → PCI. Nein → Lyse in 10 Minuten.</p>
-<p><b>Lyse:</b> In Deutschland selten nötig, in der Prüfung aber beliebt. <b>Tenecteplase</b> als Einzelbolus nach Gewicht: unter 60 kg 30 mg, dann je 10 kg 5 mg mehr, ab 90 kg 50 mg; <b>ab 75 Jahren die halbe Dosis</b>. Dazu ASS, Clopidogrel (300 mg; ab 75 Jahren 75 mg) und Enoxaparin. Danach sofort in ein Zentrum verlegen. Nach 60–90 Minuten prüfen: Ist die ST-Hebung um mehr als die Hälfte zurückgegangen, folgt die Angiographie nach 2–24 Stunden; sonst sofort Rescue-PCI.</p>
+<ul><li><b>Spiegelbildliche ST-Senkung</b> gegenüber macht den Infarkt sehr wahrscheinlich. Bei Perikarditis fehlt sie meist.</li>
+<li><b>Wie STEMI behandeln:</b> posteriorer Infarkt; Schenkelblock oder Schrittmacher mit typischen Beschwerden; ST-Hebung in aVR mit Senkung in vielen Ableitungen, vor allem bei instabilem Kreislauf.</li>
+<li><b>Stadien:</b> hohes T → ST-Hebung → tiefes Q und negatives T → Narben-Q.</li></ul>
+<p><b>Schritt 2 – hs-Troponin</b> sofort und nach 1 (oder 2) Stunden. Jeder Hersteller hat eigene Grenzen. Beispiel hs-Troponin T:</p>
+<table><tr><th>Ergebnis</th><th>Deutung</th></tr>
+<tr><td>0 h unter 5 ng/l und Schmerzbeginn vor über 3 Stunden <b>oder</b> 0 h unter 12 ng/l und Anstieg in 1 h unter 3 ng/l</td><td>Infarkt sehr unwahrscheinlich</td></tr>
+<tr><td>0 h ab 52 ng/l oder Änderung in 1 h ab 5 ng/l</td><td>Infarkt wahrscheinlich: Aufnahme, Katheter</td></tr>
+<tr><td>Dazwischen</td><td>Dritte Messung nach 3 h, Echo</td></tr></table>
+<ul><li><b>Weiteres Labor:</b> Blutbild, Elektrolyte, Kreatinin, Gerinnung, Glukose, Lipide, CRP, bei Luftnot NT-proBNP. CK-MB ist nicht mehr nötig.</li>
+<li><b>Schritt 3 – Echo:</b> Wandbewegung, Pumpfunktion, andere Ursachen. Beim klaren STEMI darf es den Katheter nicht verzögern.</li>
+<li><b>Schritt 4 – Koronarangiographie</b>, meist über das Handgelenk, weil es dort weniger blutet. Bei niedrigem Risiko geht auch ein Koronar-CT.</li>
+<li><b>Infarkt ohne Engstelle (MINOCA):</b> Kardio-MRT.</li></ul>
+<p class="kt"><b>Merke:</b> „Keine ST-Hebung“ heißt nicht „kein Verschluss“: Bei anhaltendem Schmerz Kardiologie anrufen.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Klinik</th><th>Unterschied</th></tr>
+<tr><td><b>ACS</b></td><td>Druck, über Minuten zunehmend</td><td>Umschriebene ST-Veränderung, Troponin-Dynamik</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>Schlagartig maximal, reißend</td><td>Blutdruckdifferenz, breites Mediastinum → CT-Angiographie</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Plötzliche Luftnot</td><td>SpO₂ niedrig, Beinschwellung → CT-Angiographie</td></tr>
+<tr><td><b>Spannungspneumothorax</b></td><td>Schwere Luftnot, Schock</td><td>Atemgeräusch einseitig weg → sofort entlasten</td></tr>
+<tr><td><b>Perikarditis</b></td><td>Stechend, besser im Sitzen nach vorn</td><td>Diffuse ST-Hebung, PR-Senkung, Reiben</td></tr>
+<tr><td><b>Myokarditis</b></td><td>Jünger, Infekt davor</td><td>Kranzgefäße frei, Ödem im MRT</td></tr>
+<tr><td><b>Takotsubo-Syndrom</b></td><td>Oft Frau nach Stress</td><td>Keine passende Engstelle</td></tr>
+<tr><td><b>Ösophagusruptur</b></td><td>Nach heftigem Erbrechen</td><td>Hautemphysem</td></tr>
+<tr><td><b>Reflux, Brustwandschmerz</b></td><td>Brennen nach dem Essen; bewegungsabhängig</td><td>Erst nach Ausschluss des ACS</td></tr></table>
+<p>Troponin steigt auch bei Lungenembolie, Myokarditis, Sepsis, Niereninsuffizienz, Dissektion.</p>
+<p class="kt"><b>Merke:</b> Vor jeder Gerinnungshemmung fragen: Könnte es eine Aortendissektion sein?</p>` },
+    { h: '9. Therapie', html: `<p><b>Sofort bei jedem ACS:</b> Monitor und Defibrillator, Zugang, ASS, Heparin, Kardiologie rufen. Keine Spritze in den Muskel, weil es bluten kann.</p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>ASS</b></td><td>150–300 mg zerkaut oder 75–250 mg i.v., dann 75–100 mg/d</td><td>Nicht bei aktiver schwerer Blutung, echter Allergie</td></tr>
+<tr><td><b>Unfraktioniertes Heparin</b></td><td>70–100 IE/kg i.v. als Bolus zur PCI</td><td>Nicht bei Verdacht auf Dissektion, aktiver Blutung, früherer HIT (dann Bivalirudin)</td></tr>
+<tr><td><b>Sauerstoff</b></td><td>Nur bei SpO₂ unter 90 %, Ziel meist 94–98 %</td><td>Bei chronisch hohem CO₂ 88–92 %</td></tr>
+<tr><td><b>Nitrat</b></td><td>Glyceroltrinitrat 0,4 mg Spray; i.v. 1–6 mg/h</td><td>Nicht bei systolisch unter 90 mmHg, Infarkt der rechten Kammer, schwerer Aortenstenose, Sildenafil (24 h), Tadalafil (48 h)</td></tr>
+<tr><td><b>Morphin</b></td><td>2–5 mg langsam i.v., nach 5–10 Minuten wiederholen</td><td>Nur bei starkem Schmerz; Atmung überwachen; verzögert P2Y12-Hemmer</td></tr>
+<tr><td><b>Betablocker</b></td><td>Metoprolol 2,5–5 mg langsam i.v.</td><td>Nur stabil mit Tachykardie oder Hypertonie; nicht bei Lungenstauung, Schock, Bradykardie, AV-Block, schwerem Asthma, Kokain</td></tr></table>
+<p><span class="tag new">NEU</span> „MONA“ (Morphin, Sauerstoff, Nitrat, ASS für jeden) gilt nicht mehr: Nur ASS bekommt fast jeder.</p>
+<p><b>Zweiter Plättchenhemmer (P2Y12-Hemmer):</b> Mit ASS heißt das duale Plättchenhemmung (DAPT). Sie schützt den Stent.</p>
+<table><tr><th>Mittel</th><th>Start → täglich</th><th>Achtung</th></tr>
+<tr><td><b>Prasugrel</b></td><td>60 mg → 10 mg 1×/d (5 mg ab 75 Jahren oder unter 60 kg)</td><td><b>Nie nach Schlaganfall oder TIA</b>; bei PCI bevorzugt</td></tr>
+<tr><td><b>Ticagrelor</b></td><td>180 mg → 90 mg 2×/d</td><td>Nicht nach Hirnblutung, nicht mit starken CYP3A4-Hemmern; Luftnot, Bradykardie</td></tr>
+<tr><td><b>Clopidogrel</b></td><td>300–600 mg → 75 mg 1×/d</td><td>Bei oraler Antikoagulation oder Lyse</td></tr></table>
+<p><b>Wann?</b> STEMI: vor dem Katheter möglich, spätestens bei der PCI. NSTE-ACS mit früher Angiographie: erst danach, weil vielleicht eine Bypass-Operation nötig ist.</p>
+<p><b>STEMI, Beginn unter 12 Stunden: sofort öffnen</b></p>
+<ul><li><b>PCI</b>, wenn sie innerhalb von 120 Minuten nach der EKG-Diagnose möglich ist. Ziel im Haus unter 60 Minuten, nach Verlegung unter 90.</li>
+<li><b>Sonst Lyse</b> innerhalb von 10 Minuten, dann sofort in ein Zentrum verlegen.</li>
+<li><b>12–48 Stunden:</b> PCI meist erwägen. Bei anhaltendem Schmerz, Schock oder gefährlicher Rhythmusstörung immer.</li>
+<li><b>Tenecteplase</b> als Bolus: unter 60 kg 30 mg, je 10 kg 5 mg mehr, ab 90 kg 50 mg. <b>Ab 75 Jahren halbe Dosis.</b></li>
+<li><b>Dazu</b> ASS, Clopidogrel (300 mg; ab 75 Jahren 75 mg) und Enoxaparin.</li>
+<li><b>Nach 60–90 Minuten:</b> ST-Hebung mehr als halbiert: Angiographie nach 2–24 Stunden. Sonst sofort Rescue-PCI.</li></ul>
 <table><tr><th>Lyse verboten</th><th>Nur nach Abwägung</th></tr>
-<tr><td>Hirnblutung oder ungeklärter Schlaganfall jemals; Hirninfarkt in den letzten 6 Monaten; Hirntumor oder Gefäßfehlbildung im Kopf; Verdacht auf Dissektion; größere Operation, schweres Trauma oder Magen-Darm-Blutung im letzten Monat; Blutungsneigung; frische Punktion, die man nicht abdrücken kann (z. B. Leber, Lumbalpunktion)</td><td>Behandlung mit oralem Gerinnungshemmer; TIA in den letzten 6 Monaten; nicht einstellbarer Blutdruck (über 180/110 mmHg); Schwangerschaft; schwere Leberkrankheit; aktives Magengeschwür; Endokarditis; lange Reanimation</td></tr></table>
-<p class="kt"><b>Merke:</b> Vor jeder Lyse fragen: Kopf? Aorta? Blutung? Operation? Blutverdünner?</p>
-<p><b>NSTE-ACS – der Zeitpunkt richtet sich nach dem Risiko:</b></p>
-<table><tr><th>Risiko</th><th>Zeichen</th><th>Koronarangiographie</th></tr>
-<tr><td>sehr hoch</td><td>Schock, Schmerz trotz Medikamenten, Herzschwäche durch Ischämie, lebensbedrohliche Rhythmusstörung, mechanische Komplikation, wiederholt wechselnde ST-Strecke</td><td>sofort, unter 2 Stunden</td></tr>
-<tr><td>hoch</td><td>gesicherter NSTEMI, neue ST- oder T-Veränderung, GRACE-Score über 140</td><td>innerhalb von 24 Stunden erwägen</td></tr>
-<tr><td>nicht hoch</td><td>Troponin und EKG unauffällig, Klinik verdächtig</td><td>während des Aufenthalts oder nach Ischämietest bzw. Koronar-CT</td></tr></table>
-<p>Bis zum Katheter erhält der Patient ASS und einen Gerinnungshemmer: Heparin oder Enoxaparin, bei späterem Termin Fondaparinux 2,5 mg/d s.c.; dann braucht er während der PCI zusätzlich Heparin.</p>
-<p class="kt"><b>Merke:</b> NSTE-ACS und instabil = wie STEMI behandeln: sofort ins Katheterlabor.</p>
-<p><b>Dauertherapie nach dem Infarkt:</b></p>
-<table><tr><th>Baustein</th><th>Was</th><th>Warum, Kontrolle</th></tr>
-<tr><td>Plättchenhemmung</td><td>DAPT in der Regel 12 Monate, dann ASS allein; Protonenpumpenhemmer bei erhöhtem Risiko für Magenblutung</td><td>schützt den Stent; bei hohem Blutungsrisiko kürzer</td></tr>
-<tr><td>Vorhofflimmern</td><td>bis zu 1 Woche DOAK + ASS + Clopidogrel, dann DOAK + Clopidogrel bis 12 Monate, danach DOAK allein</td><td>kein Prasugrel oder Ticagrelor in der Dreifachtherapie</td></tr>
-<tr><td>Statin</td><td>Atorvastatin 40–80 mg oder Rosuvastatin 20–40 mg früh, Ziel LDL unter 55 mg/dl <b>und</b> mindestens halbiert</td><td>LDL nach 4–6 Wochen; dann Ezetimib 10 mg, danach PCSK9-Hemmer. Muskelschmerz → CK</td></tr>
-<tr><td>ACE-Hemmer</td><td>Ramipril, Beginn 1,25–2,5 mg</td><td>besonders bei EF ≤ 40 %, Diabetes, Hypertonie, Nierenkrankheit; Kalium und Kreatinin prüfen</td></tr>
-<tr><td>Betablocker</td><td>Bisoprolol, Beginn 1,25–2,5 mg</td><td>klar bei EF ≤ 40 %; bei normaler Pumpfunktion ist der Nutzen umstritten</td></tr>
-<tr><td>MRA, SGLT2-Hemmer</td><td>Eplerenon 25 mg; Empagliflozin 10 mg</td><td>bei EF ≤ 40 % mit Herzschwäche oder Diabetes bzw. bei Herzinsuffizienz</td></tr></table>
-<p class="kt"><b>Merke:</b> DAPT nie ohne Rücksprache mit der Kardiologie absetzen: Ein verschlossener Stent ist oft tödlich.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Einzelheiten unterscheiden sich von Haus zu Haus. Viele Kliniken haben eine <b>Chest Pain Unit</b>: einen Bereich mit Monitoren und festen Abläufen für Patienten mit Brustschmerz.</p>
-<p><b>Schritt 1 – vor der Klinik:</b> Der Patient ruft 112. Der Notarzt schreibt das EKG, gibt ASS und Heparin und meldet den STEMI telefonisch an. Dann wartet das Katheterteam schon, und der Patient wird an der Notaufnahme vorbei direkt ins Labor gebracht.</p>
-<p><b>Schritt 2 – Notaufnahme:</b> Die Pflege stuft Brustschmerz bei der Triage (Ersteinschätzung der Dringlichkeit) hoch ein. In den ersten zehn Minuten: Monitor, EKG, Zugang, Vitalwerte. Ihre Ansage: „Verdacht auf ACS. Bitte EKG jetzt, Defi ans Bett, Zugang, Labor mit Troponin null und eine Stunde. Ich schaue mir das EKG sofort an.“</p>
-<p class="kt"><b>Merke:</b> Das EKG wird nicht abgelegt, sondern sofort einem Arzt in die Hand gegeben und mit Uhrzeit unterschrieben.</p>
-<p><b>Schritt 3 – Anruf nach SBAR:</b> „<i>Situation:</i> Herr M., 61, seit 50 Minuten Brustschmerz, inferiorer STEMI. <i>Hintergrund:</i> Raucher, Hypertonie, keine Blutverdünner, kein Schlaganfall. <i>Einschätzung:</i> Blutdruck 105/70, Puls 52, Lunge frei, V4R ohne Hebung. <i>Empfehlung:</i> Bitte Katheteralarm. ASS und Heparin sind gegeben.“ Den Oberarzt rufen Sie bei jedem STEMI, bei Schmerz trotz Therapie, Schock, Rhythmusstörung und jedem unklaren EKG sofort an, auch nachts.</p>
-<p><b>Schritt 4 – Aufklärung:</b> Auch im Notfall erklären Sie kurz Ziel, Risiken (Blutung, Rhythmusstörung, Schlaganfall, Kontrastmittelreaktion, Tod) und Alternativen. Kann der Patient nicht einwilligen und duldet die Behandlung keinen Aufschub, dürfen Sie nach dem mutmaßlichen Willen handeln (§ 630d BGB). Den Grund dokumentieren Sie.</p>
-<p class="kt"><b>Merke:</b> Notfallaufklärung darf kurz sein, aber nicht fehlen, solange der Patient ansprechbar ist.</p>
-<p><b>Schritt 5 – nach der PCI:</b> mindestens 24 Stunden Rhythmusüberwachung auf Intensivstation oder Chest Pain Unit. Sie kontrollieren die Punktionsstelle (Nachblutung, Schwellung, Strömungsgeräusch, Puls und Gefühl der Hand), schreiben am nächsten Tag ein EKG, prüfen Blutbild und Kreatinin und melden das Echo an. Ohne Komplikation steht der Patient früh auf und kann oft nach 2–4 Tagen gehen.</p>
-<p><b>Schritt 6 – Visite:</b> „Herr M., Tag 1 nach inferiorem STEMI, ein Stent in der RCA über rechts radial. Schmerzfrei, Telemetrie unauffällig, Punktionsstelle reizlos, Hb stabil. Echo heute: EF 50 Prozent. Plan: Mobilisation, Ramipril beginnen, Reha anmelden.“</p>
-<p class="kt"><b>Merke:</b> Täglich vier Dinge: Schmerz, Rhythmus, Herzgeräusch und Lunge, Punktionsstelle.</p>
-<p><b>Schritt 7 – Entlassung:</b> Der Sozialdienst beantragt die <b>Anschlussrehabilitation</b> (etwa drei Wochen, Beginn meist innerhalb von 14 Tagen). In den Arztbrief gehören: Infarkttyp, behandeltes Gefäß, Stent, EF, <b>Enddatum der DAPT</b>, LDL-Ziel, Medikamente mit Zieldosis und Kontrolltermine. Der Patient bekommt den Stentausweis und genug Tabletten bis zum Hausarztbesuch. Sie besprechen Rauchstopp, Ernährung, Bewegung, Sexualität (keine Nitrate mit Potenzmitteln), Influenza-Impfung und was bei erneutem Schmerz zu tun ist: 112.</p>
-<p><b>Autofahren (privat):</b> Bei EF über 35 % und unkompliziertem Verlauf ist es nach der Entlassung in der Regel wieder möglich, sonst frühestens nach etwa vier Wochen. Berufskraftfahrer pausieren mindestens sechs Wochen und brauchen eine fachärztliche Beurteilung nach den Begutachtungsleitlinien.</p>
-<p class="kt"><b>Merke:</b> Im Arztbrief muss das Enddatum der DAPT stehen. Sonst wird sie zu früh oder nie beendet.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Kammerflimmern:</b> Der Patient wird plötzlich bewusstlos, der Monitor zeigt ein chaotisches Bild. Sofort Hilfe rufen, Herzdruckmassage und so schnell wie möglich defibrillieren (→ Thema Reanimation). Nach erfolgreicher Reanimation mit ST-Hebung geht es direkt in den Katheter.</p>
-<p class="kt"><b>Merke:</b> Bewusstlos nach Infarkt = zuerst an Kammerflimmern denken. Strom vor allem anderen.</p>
+<tr><td>Hirnblutung oder ungeklärter Schlaganfall jemals; Hirninfarkt in 6 Monaten; Hirntumor, Gefäßfehlbildung im Kopf; Verdacht auf Dissektion; große Operation, schweres Trauma, Magen-Darm-Blutung im letzten Monat; Blutungsneigung; nicht abdrückbare Punktion</td><td>Orale Antikoagulation; TIA in 6 Monaten; Blutdruck nicht einstellbar über 180/110 mmHg; Schwangerschaft; schwere Leberkrankheit; aktives Magengeschwür; Endokarditis; lange Reanimation</td></tr></table>
+<p><b>NSTE-ACS: Zeitpunkt nach Risiko</b></p>
+<table><tr><th>Risiko</th><th>Zeichen</th><th>Angiographie</th></tr>
+<tr><td>Sehr hoch</td><td>Schock, Schmerz trotz Therapie, Herzschwäche, lebensbedrohliche Rhythmusstörung, mechanische Komplikation, wechselnde ST-Strecke</td><td>Sofort, unter 2 Stunden</td></tr>
+<tr><td>Hoch</td><td>NSTEMI, neue ST-/T-Veränderung, GRACE über 140</td><td>Innerhalb von 24 Stunden erwägen</td></tr>
+<tr><td>Nicht hoch</td><td>EKG und Troponin unauffällig</td><td>Im Aufenthalt oder nach Ischämietest</td></tr></table>
+<p>Bis dahin ASS plus Heparin oder Enoxaparin; bei späterem Termin Fondaparinux 2,5 mg/d s.c., dann bei der PCI zusätzlich Heparin.</p>
+<table><tr><th>Dauertherapie</th><th>Was</th></tr>
+<tr><td>DAPT</td><td>In der Regel 12 Monate, dann ASS allein; Magenschutz bei Blutungsrisiko</td></tr>
+<tr><td>Mit Vorhofflimmern</td><td>Bis 1 Woche DOAK + ASS + Clopidogrel, dann DOAK + Clopidogrel bis 12 Monate, dann DOAK allein; dabei kein Prasugrel oder Ticagrelor</td></tr>
+<tr><td>Statin</td><td>Atorvastatin 40–80 mg; LDL unter 55 mg/dl <b>und</b> halbiert, sonst Ezetimib 10 mg, dann PCSK9-Hemmer. Muskelschmerz: CK</td></tr>
+<tr><td>ACE-Hemmer</td><td>Ramipril ab 1,25–2,5 mg; Kalium, Kreatinin prüfen</td></tr>
+<tr><td>Betablocker</td><td>Bisoprolol ab 1,25–2,5 mg, klar bei EF ≤ 40 %</td></tr>
+<tr><td>Eplerenon 25 mg</td><td>Bei EF ≤ 40 % mit Herzschwäche oder Diabetes</td></tr>
+<tr><td>Empagliflozin 10 mg</td><td>Bei Herzinsuffizienz</td></tr></table>
+<p class="kt"><b>Merke:</b> DAPT nie ohne Kardiologie absetzen, ein verschlossener Stent ist oft tödlich.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Rettungsdienst (112):</b> EKG, ASS, Heparin, STEMI telefonisch anmelden. Der Patient kommt direkt ins Katheterlabor.</li>
+<li><b>Notaufnahme oder Chest Pain Unit:</b> dringliche Triage, Monitor, EKG, Zugang, Defibrillator ans Bett. Ein Arzt beurteilt das EKG sofort und unterschreibt mit Uhrzeit.</li>
+<li><b>Oberarzt sofort</b> bei STEMI, Schmerz trotz Therapie, Schock, Rhythmusstörung oder unklarem EKG, auch nachts.</li>
+<li><b>SBAR:</b> „Herr M., 61, seit 50 Minuten Brustschmerz, inferiorer STEMI. Keine Blutverdünner. Blutdruck 105/70, Puls 52. ASS und Heparin gegeben. Bitte Katheteralarm.“</li>
+<li><b>Aufklären:</b> „Ein Herzkranzgefäß ist wahrscheinlich verstopft. Wir öffnen es mit einem dünnen Schlauch über das Handgelenk und setzen eine Gefäßstütze ein.“ Risiken nennen: Blutung, Rhythmusstörung, Schlaganfall, Kontrastmittelreaktion, Tod.</li>
+<li><b>Nicht einwilligungsfähig, kein Aufschub:</b> mutmaßlicher Wille (§ 630d BGB), dokumentieren.</li>
+<li><b>Nach der PCI:</b> mindestens 24 Stunden Monitor. Punktionsstelle, EKG, Blutbild, Kreatinin, Echo prüfen.</li>
+<li><b>Entlassung</b> oft nach 2–4 Tagen: Anschlussrehabilitation, Rauchstopp, Stentausweis. Bei erneutem Schmerz 112.</li></ol>
+<p class="kt"><b>Merke:</b> Im Arztbrief muss das Enddatum der DAPT stehen.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Kammerflimmern:</b> plötzlich bewusstlos. Hilfe rufen, Herzdruckmassage, so schnell wie möglich defibrillieren.</p>
 <table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td><b>Bradykardie, AV-Block</b></td><td>meist inferiorer Infarkt; Schwindel, niedriger Druck</td><td>Atropin 0,5 mg i.v., bis 3 mg; sonst externer Schrittmacher; Gefäß öffnen. Beim Vorderwandinfarkt ist ein AV-Block ein schlechtes Zeichen</td></tr>
-<tr><td><b>Lungenödem</b></td><td>schwere Luftnot, Rasseln, SpO₂ ↓</td><td>aufsetzen, Sauerstoff, Furosemid 20–40 mg i.v., Nitrat bei ausreichendem Druck, nicht-invasive Beatmung</td></tr>
-<tr><td><b>Kardiogener Schock</b></td><td>Druck unter 90 mmHg, kalte Haut, Laktat ↑</td><td>Intensivstation, sofort Katheter, Noradrenalin, ggf. Dobutamin; Echo zur Suche nach einem Riss</td></tr>
-<tr><td><b>Infarkt der rechten Kammer</b></td><td>niedriger Druck, volle Halsvenen, freie Lunge; V4R gehoben</td><td>vorsichtig Volumen (250–500 ml), kein Nitrat, kein Diuretikum, Gefäß öffnen</td></tr>
-<tr><td><b>Papillarmuskelabriss</b></td><td>Tag 2–7, plötzliches Lungenödem, Systolikum oft leise</td><td>Echo sofort, Herzchirurgie</td></tr>
-<tr><td><b>Riss der Kammerscheidewand</b></td><td>neues lautes Holosystolikum, Schock</td><td>Echo sofort, Herzteam, mechanische Kreislaufhilfe</td></tr>
-<tr><td><b>Riss der freien Wand</b></td><td>Kreislaufstillstand mit elektrischer Aktivität, Tamponade</td><td>Reanimation, Echo, Notoperation; meist tödlich</td></tr>
-<tr><td><b>Verschluss des Stents</b></td><td>erneuter Schmerz mit ST-Hebung, oft nach abgesetzten Tabletten</td><td>sofort erneuter Katheter</td></tr>
-<tr><td><b>Thrombus in der Kammer</b></td><td>nach großem Vorderwandinfarkt, im Echo; Schlaganfall</td><td>orale Antikoagulation 3–6 Monate, dann neue Bildgebung</td></tr>
-<tr><td><b>Perikarditis</b></td><td>erste Tage oder nach Wochen (Dressler-Syndrom): lageabhängiger Schmerz, Fieber, Erguss</td><td>hoch dosiertes ASS und Colchicin</td></tr>
-<tr><td><b>Aneurysma, Herzschwäche</b></td><td>ST-Hebung bleibt über Wochen; Luftnot</td><td>Herzinsuffizienztherapie; ICD prüfen, wenn EF nach 6–12 Wochen Therapie ≤ 35 %</td></tr></table>
-<p class="kt"><b>Merke:</b> Tag 2–7, plötzlich schlecht, neues Geräusch: sofort Echo, Oberarzt und Herzchirurgie.</p>
-<p><b>Blutung unter DAPT:</b> Drücken Sie die Punktionsstelle ab, kontrollieren Sie Kreislauf und Hb. Bei Rückenschmerz und Blutdruckabfall nach Leistenpunktion denken Sie an eine Blutung hinter das Bauchfell und veranlassen ein CT. Plättchenhemmer setzen Sie nicht allein ab, sondern nach Rücksprache.</p>
-<p class="kt"><b>Merke:</b> Blutdruckabfall nach dem Katheter: Blutung, Tamponade, Rhythmusstörung oder erneuter Verschluss?</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird geprüft:</b> Meist bekommen Sie einen Brustschmerzfall und ein EKG. Beschreiben Sie das EKG immer in derselben Reihenfolge: Rhythmus, Frequenz, Lagetyp, PQ, QRS, ST, T. Nennen Sie erst dann die Diagnose und das Gefäß. Sagen Sie danach laut, was Sie <b>gleichzeitig</b> tun: überwachen, behandeln, Katheter alarmieren.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Was ist ein ACS?“</td><td>Arbeitsdiagnose → STEMI, NSTEMI, instabile Angina → Einteilung durch EKG und Troponin</td></tr>
-<tr><td>„Was tun Sie beim STEMI?“</td><td>Monitor, EKG, Zugang, ASS, Heparin → Katheteralarm → PCI in 120 min, sonst Lyse</td></tr>
-<tr><td>„Wann darf man nicht lysieren?“</td><td>Kopf, Aorta, Blutung, Operation, Blutungsneigung</td></tr>
-<tr><td>„Welche Ursachen hat ein erhöhtes Troponin?“</td><td>Infarkt; andere Herzursachen; Lungenembolie; Niere; Sepsis</td></tr>
-<tr><td>„Welche Komplikationen kennen Sie?“</td><td>nach Zeit ordnen: Stunden, Tage, Wochen</td></tr>
-<tr><td>„Womit entlassen Sie den Patienten?“</td><td>DAPT, Statin, ACE-Hemmer, Betablocker nach EF, Reha, Rauchstopp</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst beschreiben, dann deuten, dann handeln. Die Zahlen 10, 60, 120 und 12 sollten sitzen: EKG in 10 min, PCI im Haus unter 60 min, Grenze 120 min, Beginn unter 12 h.</p>
-<p><b>Typische Fallen:</b> auf Troponin warten; Nitrat bei Infarkt der rechten Kammer oder nach Sildenafil; Sauerstoff bei normaler Sättigung; Prasugrel nach TIA; V7–V9 vergessen; DAPT vor einer Zahnbehandlung einfach absetzen; Heparin bei übersehener Dissektion.</p>
-<p><b>Aktiver Abruf:</b> Welche Ableitungen gehören zur RCA? Welche drei Fragen stellen Sie vor Nitrospray? Wann ist die Lyse besser als die PCI? Was bedeutet ein neues Systolikum am vierten Tag?</p>
-<p class="kt"><b>Merke:</b> Wer beim STEMI zuerst „Katheter alarmieren“ sagt und dann die Medikamente nennt, zeigt die richtige Priorität.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>DAPT</dt><dd>duale Plättchenhemmung</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>GRACE</dt><dd>Global Registry of Acute Coronary Events (Risikoscore)</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LDL</dt><dd>Low-Density-Lipoprotein</dd><dt>MINOCA</dt><dd>Myokardinfarkt ohne verschließende Kranzgefäßerkrankung</dd><dt>MRA</dt><dd>Mineralokortikoid-Rezeptor-Antagonist</dd><dt>NSTE-ACS</dt><dd>akutes Koronarsyndrom ohne ST-Hebung</dd><dt>NSTEMI</dt><dd>Nicht-ST-Hebungsinfarkt</dd><dt>PCI</dt><dd>perkutane Koronarintervention (Aufdehnung mit Stent)</dd><dt>RCA</dt><dd>rechte Koronararterie</dd><dt>RCX</dt><dd>Ramus circumflexus</dd><dt>RIVA</dt><dd>Ramus interventricularis anterior</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SpO₂</dt><dd>Sauerstoffsättigung (Pulsoxymetrie)</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>TIA</dt><dd>transitorische ischämische Attacke</dd></dl>` }
+<tr><td><b>Bradykardie, AV-Block</b></td><td>Oft inferiorer Infarkt</td><td>Atropin 0,5 mg i.v., bis 3 mg; sonst externer Schrittmacher</td></tr>
+<tr><td><b>Lungenödem</b></td><td>Schwere Luftnot, Rasseln</td><td>Aufsetzen, Sauerstoff, Furosemid 20–40 mg i.v., Nitrat bei ausreichendem Druck, nicht-invasive Beatmung</td></tr>
+<tr><td><b>Kardiogener Schock</b></td><td>Unter 90 mmHg, kalt, Laktat ↑</td><td>Sofort Katheter, Noradrenalin, ggf. Dobutamin, Echo</td></tr>
+<tr><td><b>Infarkt der rechten Kammer</b></td><td>Niedriger Druck, volle Halsvenen, freie Lunge</td><td>Vorsichtig Volumen (250–500 ml), <b>kein</b> Nitrat, <b>kein</b> Diuretikum</td></tr>
+<tr><td><b>Riss</b> von Papillarmuskel, Septum, freier Wand</td><td>Lungenödem, neues Systolikum, Schock, Tamponade</td><td>Echo sofort, Herzchirurgie</td></tr>
+<tr><td><b>Stentverschluss</b></td><td>Erneut Schmerz und ST-Hebung</td><td>Sofort Katheter</td></tr>
+<tr><td><b>Blutung nach Katheter</b></td><td>Blutdruckabfall, Rückenschmerz nach Leistenpunktion</td><td>Abdrücken, Hb, CT; DAPT nicht allein absetzen</td></tr>
+<tr><td><b>Kammerthrombus</b></td><td>Großer Vorderwandinfarkt</td><td>Orale Antikoagulation 3–6 Monate</td></tr>
+<tr><td><b>Perikarditis</b> (spät: Dressler-Syndrom)</td><td>Lageabhängiger Schmerz, Fieber</td><td>ASS hoch dosiert, Colchicin</td></tr>
+<tr><td><b>Herzschwäche</b></td><td>EF ≤ 35 % nach 6–12 Wochen Therapie</td><td>ICD prüfen</td></tr></table>
+<p class="kt"><b>Merke:</b> Tag 2–7, plötzlich schlecht, neues Geräusch: sofort Echo, Oberarzt und Herzchirurgie.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>EKG beschreiben:</b> Rhythmus, Frequenz, Lagetyp, PQ, QRS, ST, T, dann Diagnose.</p>
+<p><b>Antwortgerüst STEMI:</b> Monitor, EKG, Zugang → Dissektion bedenken → Katheteralarm → ASS, Heparin → PCI in 120 Minuten, sonst Lyse → Überwachung → DAPT, Statin, ACE-Hemmer, Betablocker nach EF, Reha.</p>
+<p><b>Häufige Fehler:</b> auf Troponin warten, Nitrat nach Sildenafil, Sauerstoff bei normaler Sättigung, Prasugrel nach TIA, V7–V9 vergessen.</p>
+<p class="kt"><b>Merke:</b> EKG in 10 Minuten, PCI im Haus unter 60, Grenze 120 Minuten, Beginn unter 12 Stunden.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>DAPT</dt><dd>duale Plättchenhemmung</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>GRACE</dt><dd>Global Registry of Acute Coronary Events (Risikoscore)</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LDL</dt><dd>Low-Density-Lipoprotein</dd><dt>MINOCA</dt><dd>Myokardinfarkt ohne verschließende Kranzgefäßerkrankung</dd><dt>NSTE-ACS</dt><dd>akutes Koronarsyndrom ohne ST-Hebung</dd><dt>NSTEMI</dt><dd>Nicht-ST-Hebungsinfarkt</dd><dt>PCI</dt><dd>perkutane Koronarintervention (Aufdehnung mit Stent)</dd><dt>RCA</dt><dd>rechte Koronararterie</dd><dt>RCX</dt><dd>Ramus circumflexus</dd><dt>RIVA</dt><dd>Ramus interventricularis anterior</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SpO₂</dt><dd>Sauerstoffsättigung (Pulsoxymetrie)</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>TIA</dt><dd>transitorische ischämische Attacke</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [

@@ -8,178 +8,153 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 121–122', 'Lernkarten S. 120–123', '444 S. 120–121', 'Lehrbuch KP Medizin S. 24, 154–155', 'Last Minute Pharmakologie S. 195'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Bei der <b>infektiösen Endokarditis</b> siedeln sich Erreger, meist Bakterien, auf der Innenhaut des Herzens (<b>Endokard</b>) an. Fast immer sitzen sie auf einer <b>Herzklappe</b> oder auf Fremdmaterial wie einer Klappenprothese oder Schrittmachersonde. Dort zerstören sie das Gewebe, streuen dauernd Bakterien ins Blut und schicken kleine Bröckel in den Körper. Es ist also zugleich eine Herzkrankheit, eine Blutstrominfektion und eine Emboliequelle.</p>
-<p class="kt"><b>Merke:</b> Endokarditis = Infektion der Herzklappe mit drei Folgen: Klappe kaputt, Bakterien im Blut, Embolien.</p>
-<p><b>Warum das Thema wichtig ist:</b> Die Krankheit ist selten, aber etwa jeder fünfte Patient stirbt im Krankenhaus. Sie wird oft spät erkannt, weil sie mit Fieber und Müdigkeit wie ein harmloser Infekt beginnt. Ein häufiger Fehler: Der Patient bekommt „auf Verdacht“ Antibiotikatabletten, das Fieber sinkt kurz, und die Blutkulturen bleiben danach negativ. Damit verliert man den Erreger und wertvolle Wochen.</p>
+    { h: '1. Einführung', html: `<p>Bei der <b>infektiösen Endokarditis</b> siedeln sich Erreger, meist Bakterien, auf der Innenhaut des Herzens (<b>Endokard</b>) an. Fast immer sitzen sie auf einer Herzklappe, einer Prothese oder einer Schrittmachersonde.</p>
+<p>Drei Folgen: Die Klappe wird zerstört, Bakterien streuen ins Blut, Bröckel verstopfen Gefäße. Etwa jeder fünfte Patient stirbt im Krankenhaus.</p>
+<p>Häufiger Fehler: Antibiotikatabletten „auf Verdacht“. Danach bleiben die Blutkulturen negativ, und der Erreger ist verloren.</p>
 <p class="kt"><b>Merke:</b> Fieber und neues Herzgeräusch: Endokarditis, bis das Gegenteil bewiesen ist. Zuerst Blutkulturen, dann Antibiotika.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Warum gerade die Klappen?</b> Herzklappen haben kaum eigene Blutgefäße. Abwehrzellen und Antibiotika kommen daher schlecht an die Bakterien heran. Am häufigsten sind Mitral- und Aortenklappe betroffen, denn links ist der Druck hoch und das Endokard wird mechanisch stark belastet. Rechts (Trikuspidalklappe) findet man die Infektion vor allem bei intravenösem Drogenkonsum, zentralen Kathetern und Schrittmachersonden: Dort kommen Keime aus den Venen zuerst an.</p>
-<p class="kt"><b>Merke:</b> Links = Druck und kranke Klappen. Rechts = Nadel, Katheter, Sonde.</p>
-<p><b>Wohin fliegen die Embolien?</b> Von der <b>linken</b> Herzseite in den großen Kreislauf: Gehirn, Milz, Niere, Darm, Beine, Haut. Von der <b>rechten</b> Seite in die Lunge: mehrere kleine Herde mit Husten und Brustschmerz.</p>
-<p><b>Nachbarschaft der Aortenklappe:</b> Direkt neben ihr läuft das Reizleitungssystem mit AV-Knoten und His-Bündel. Frisst sich die Infektion in das Gewebe neben der Klappe (Abszess), wird die Leitung unterbrochen: Die PQ-Zeit wird länger, dann folgt ein AV-Block.</p>
+    { h: '2. Grundlagen', html: `<ul><li><b>Warum Klappen?</b> Sie haben kaum Blutgefäße. Abwehrzellen und Antibiotika kommen schlecht hin.</li>
+<li><b>Links</b> (Mitral-, Aortenklappe) am häufigsten, weil der Druck hoch ist. Embolien fliegen in Gehirn, Milz, Niere, Darm, Beine.</li>
+<li><b>Rechts</b> (Trikuspidalklappe) bei i.v.-Drogen, Kathetern, Sonden. Embolien fliegen in die Lunge.</li>
+<li><b>Aortenklappe:</b> Direkt daneben läuft das Reizleitungssystem. Ein Abszess dort verlängert die PQ-Zeit, dann folgt ein AV-Block.</li></ul>
 <p class="kt"><b>Merke:</b> Endokarditis und neue PQ-Verlängerung = Abszess an der Aortenklappe, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Entstehung in vier Schritten:</b></p>
-<ol><li><b>Vorschaden:</b> Eine kranke Klappe, eine Prothese oder ein turbulenter Blutstrahl verletzt das Endokard.</li>
-<li><b>Steriles Gerinnsel:</b> Plättchen und Fibrin lagern sich auf der Wunde ab.</li>
-<li><b>Bakteriämie:</b> Keime gelangen kurz ins Blut, z. B. über Zahnfleisch, Venenkatheter, Haut, Darm oder Harnwege, und bleiben am Gerinnsel hängen.</li>
-<li><b>Vegetation:</b> Bakterien, Fibrin und Plättchen wachsen in Schichten. Innen sind die Bakterien vor der Abwehr geschützt.</li></ol>
-<p>Staphylococcus aureus braucht oft keinen Vorschaden: Er haftet auch an gesunden Klappen.</p>
-<p class="kt"><b>Merke:</b> Endokardschaden + Gerinnsel + Bakteriämie = Vegetation. Wegen der geschützten Lage braucht man hohe i.v.-Dosen über Wochen.</p>
-<table><tr><th>Erreger</th><th>Typische Situation</th><th>Verlauf und Besonderheit</th></tr>
-<tr><td><b>Staphylococcus aureus</b> (häufigster)</td><td>Haut, Katheter, Dialyse, i.v.-Drogen, Prothese</td><td>Akut: Klappe in Tagen zerstört, Sepsis, Embolien</td></tr>
-<tr><td><b>Viridans-Streptokokken</b></td><td>Mundflora, schlechte Zähne, Zahneingriff</td><td>Schleichend über Wochen</td></tr>
-<tr><td><b>Streptococcus gallolyticus</b> (früher bovis)</td><td>Darm</td><td>Koloskopie, weil oft Polypen oder ein Karzinom dahinterstecken</td></tr>
-<tr><td><b>Enterokokken</b></td><td>Ältere, Harnwege, Darm, Eingriffe dort</td><td>Mittelschnell; Cephalosporine allein wirken nicht</td></tr>
-<tr><td><b>Staphylococcus epidermidis</b> und andere koagulasenegative</td><td>Venenkatheter, frische Prothese</td><td>Bildet einen Schleimfilm (Biofilm) auf Kunststoff</td></tr>
-<tr><td><b>HACEK, Coxiella, Bartonellen, Pilze</b></td><td>Tierkontakt, Immunschwäche, lange Katheter</td><td>Blutkultur oft negativ; Serologie oder PCR; Pilze meist OP</td></tr></table>
-<p class="kt"><b>Merke:</b> Aureus = akut. Viridans = schleichend, Mund. Gallolyticus = Koloskopie. Enterokokken = Harnwege und Darm.</p>
-<p><b>Zwei Verlaufsformen:</b> <b>Endocarditis acuta</b> (hohes Fieber, rasche Herzschwäche, meist S. aureus) und <b>Endocarditis lenta</b> (Wochen mit leichtem Fieber, Nachtschweiß, Gewichtsverlust, meist Viridans-Streptokokken). Bei der langsamen Form hat das Immunsystem Zeit, viele Antikörper zu bilden. Antigen und Antikörper lagern sich als <b>Immunkomplexe</b> in kleinen Gefäßen und Nieren ab.</p>
-<p class="kt"><b>Merke:</b> Alle Zeichen außerhalb des Herzens entstehen durch Embolien oder durch Immunkomplexe.</p>` },
-    { h: '4. Klinik', html: `<p><b>Allgemein:</b> Fieber (bei etwa 9 von 10 Patienten), Schüttelfrost, Nachtschweiß, Schwäche, Gewichtsverlust, Gelenk- und Rückenschmerzen. Ältere und immungeschwächte Patienten haben manchmal kein Fieber. <b>Herz:</b> neues oder verändertes Geräusch. Meist wird die Klappe undicht (Insuffizienz): Luftnot, Lungenödem, Schock.</p>
-<p class="kt"><b>Merke:</b> Fieber über Wochen ohne Ursache: an Endokarditis denken, besonders bei Klappenfehler oder Prothese.</p>
-<table><tr><th>Zeichen</th><th>Aussehen</th><th>Mechanismus</th></tr>
-<tr><td><b>Splinter-Blutungen</b></td><td>Dunkle Längsstriche unter dem Nagel</td><td>Mikroembolien; nicht beweisend, auch nach Verletzung</td></tr>
-<tr><td><b>Janeway-Läsionen</b></td><td>Flache rote Flecken an Handfläche und Fußsohle, <b>schmerzlos</b></td><td>Septische Embolien</td></tr>
-<tr><td><b>Osler-Knötchen</b></td><td>Erhabene rötliche Knötchen an Finger- und Zehenkuppen, <b>schmerzhaft</b></td><td>Immunkomplexe</td></tr>
-<tr><td><b>Petechien</b></td><td>Punktförmige Blutungen, auch in der Bindehaut</td><td>Mikroembolien, Gefäßentzündung</td></tr>
-<tr><td><b>Roth-Flecken</b></td><td>Netzhautblutung mit hellem Zentrum</td><td>Immunkomplexe; Augenarzt schaut mit dem Augenspiegel</td></tr>
-<tr><td><b>Niere</b></td><td>Blut und Eiweiß im Urin, Kreatinin ↑</td><td>Glomerulonephritis (Immunkomplexe) oder Infarkt (Embolie)</td></tr>
-<tr><td><b>Milz</b></td><td>Vergrößert; Schmerz links oben bei Infarkt oder Abszess</td><td>Abwehrreaktion, Embolie</td></tr>
-<tr><td><b>Gehirn</b></td><td>Schlaganfall, Verwirrtheit, Kopfschmerz, Blutung</td><td>Embolie; infizierte Gefäßaussackung (mykotisches Aneurysma) kann platzen</td></tr></table>
-<p class="kt"><b>Merke:</b> <b>O</b>sler = <b>O</b>uch (schmerzhaft, Kuppe, immunologisch). Janeway = kein Schmerz (Handfläche, embolisch).</p>
-<p><b>Rechtsherz-Endokarditis:</b> Fieber, Husten, atemabhängiger Schmerz, Bluthusten und wandernde Lungenherde. Das Geräusch ist oft leise oder fehlt. Ohne Herzultraschall wird sie leicht als Pneumonie behandelt.</p>
-<p class="kt"><b>Merke:</b> i.v.-Drogenkonsum + „mehrere Pneumonien“ = Trikuspidalklappe schallen.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie suchen die Eintrittspforte, das gefährdete Herz und die Folgen im Körper.</p>
-<table><tr><th>Thema</th><th>Wörtliche Frage</th><th>Warum?</th></tr>
-<tr><td>Fieber</td><td>„Seit wann haben Sie Fieber? Wie hoch? Mit Schüttelfrost? Schwitzen Sie nachts?“</td><td>Tage: akut. Wochen: lenta</td></tr>
-<tr><td>Allgemein</td><td>„Haben Sie abgenommen? Sind Sie weniger belastbar?“</td><td>Auch Tumor und Tuberkulose möglich</td></tr>
-<tr><td>Herz</td><td>„Haben Sie einen Herzklappenfehler, eine künstliche Klappe oder einen Schrittmacher? Hatten Sie schon einmal eine Herzklappenentzündung?“</td><td>Größte Risikofaktoren; Klappenpass zeigen lassen</td></tr>
-<tr><td>Eintrittspforte</td><td>„Waren Sie in den letzten Monaten beim Zahnarzt? Gab es Operationen, eine Blasenspiegelung, einen Katheter, Wunden, Tattoos oder Piercings?“</td><td>Hinweis auf den Erreger</td></tr>
-<tr><td>Drogen</td><td>„Ich frage das alle Patienten, es bleibt unter uns: Spritzen Sie sich Drogen?“</td><td>S. aureus, rechtes Herz; HIV und Hepatitis testen</td></tr>
-<tr><td>Antibiotika – <b>wichtig</b></td><td>„Haben Sie in den letzten Wochen Antibiotika genommen? Welche, wie lange?“</td><td>Häufigster Grund für negative Blutkulturen; Labor informieren</td></tr>
-<tr><td>Embolien</td><td>„Hatten Sie Sehstörungen, Lähmungen, Sprachprobleme, starke Kopfschmerzen, Schmerzen in Flanke oder linkem Oberbauch?“</td><td>Gehirn, Niere, Milz</td></tr>
-<tr><td>Herzschwäche</td><td>„Bekommen Sie beim Liegen oder Gehen schlechter Luft?“</td><td>Klappe undicht: Dringlichkeit steigt</td></tr>
-<tr><td>Darm</td><td>„Wann war Ihre letzte Darmspiegelung? Blut im Stuhl?“</td><td>S. gallolyticus, Enterokokken</td></tr>
-<tr><td>Therapie</td><td>„Haben Sie eine Penicillinallergie? Was ist damals genau passiert? Nehmen Sie Blutverdünner?“</td><td>Wahl der Antibiotika; Risiko einer Hirnblutung</td></tr></table>
-<p class="kt"><b>Merke:</b> Klappe, Zähne, Katheter, Drogen, Antibiotika, Allergie. Diese sechs Fragen nie vergessen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>1. Vitalwerte:</b> Temperatur, Puls, Blutdruck, Atemfrequenz, SpO₂, Bewusstsein. Hohe Atemfrequenz, niedriger Blutdruck oder Verwirrtheit: an Sepsis oder akute Herzschwäche denken.</p>
-<p><b>2. Herz:</b> in ruhiger Umgebung alle fünf Punkte abhören, auch in Linksseitenlage (Mitralklappe) und vorgebeugt nach dem Ausatmen (Aortenklappe).</p>
-<table><tr><th>Klappe</th><th>Geräusch bei Insuffizienz</th></tr>
-<tr><td>Mitralklappe</td><td>Systolikum an der Herzspitze, Ausstrahlung in die Achsel</td></tr>
-<tr><td>Aortenklappe</td><td>Leises hauchendes Diastolikum am linken Sternalrand; große Blutdruckamplitude (bei akuter Form kann sie fehlen)</td></tr>
-<tr><td>Trikuspidalklappe</td><td>Systolikum am linken unteren Sternalrand, lauter beim Einatmen</td></tr></table>
-<p>Notieren Sie Lautstärke und Ort. Hören Sie <b>jeden Tag</b> wieder: Ein neues Geräusch zeigt fortschreitende Zerstörung.</p>
-<p class="kt"><b>Merke:</b> Ein unauffälliges Herz schließt die Endokarditis nicht aus. Tägliches Abhören ist Teil der Überwachung.</p>
-<p><b>3. Haut und Augen:</b> Handflächen, Fingerkuppen, Nägel, Fußsohlen, Zehen, untere Bindehaut; Einstichstellen, Katheter, Schrittmachertasche. <b>4. Mund:</b> kariöse Zähne, entzündetes Zahnfleisch. <b>5. Lunge und Kreislauf:</b> Rasselgeräusche, Halsvenen, Ödeme. <b>6. Bauch:</b> Milz tasten, Flanken abklopfen. <b>7. Nervensystem:</b> Gesicht, Sprache, Arme, Beine, Nackensteife. <b>8. Pulse</b> an allen Extremitäten (arterielle Embolie). <b>9. Wirbelsäule</b> abklopfen, weil S. aureus und Enterokokken oft auch eine Spondylodiszitis machen.</p>
-<p class="kt"><b>Merke:</b> Bei unklarem Fieber immer Hände, Füße, Augen und Zähne ansehen.</p>` },
-    { h: '7. Diagnostik', html: `<p>Die Diagnose steht auf zwei Säulen: <b>Erreger im Blut</b> und <b>Bild der Klappe</b>.</p>
-<p><b>Säule 1 – Blutkulturen, Schritt für Schritt:</b></p>
-<ol><li><b>Vor</b> der ersten Antibiotikagabe. Bei septischem Schock gehen Abnahme und Antibiotikum innerhalb weniger Minuten hintereinander.</li>
-<li>Haut gründlich desinfizieren und Einwirkzeit abwarten, sterile Handschuhe, Flaschenstopfen desinfizieren.</li>
-<li><b>Drei Paare</b> (je eine aerobe und eine anaerobe Flasche) aus <b>verschiedenen</b> peripheren Venen, im Abstand von etwa 30 Minuten. Etwa 10 ml pro Flasche. Nicht aus liegenden Kathetern.</li>
-<li>Beschriften mit Uhrzeit und Ort. Auf den Schein: „V. a. Endokarditis“, Prothese, bisherige Antibiotika. Rasch ins Labor, nicht in den Kühlschrank.</li></ol>
-<p>Warum muss man nicht auf den Fieberanstieg warten? Bei der Endokarditis sind <b>ständig</b> Bakterien im Blut. Warum drei Paare? Ein Hautkeim in einer Flasche ist oft Verunreinigung; derselbe Keim in mehreren ist echt. Nach 48–72 Stunden Therapie wiederholen Sie die Kulturen, um zu prüfen, ob sie negativ werden.</p>
-<p class="kt"><b>Merke:</b> Drei Paare, drei Venen, vor der Antibiose, fieberunabhängig. Positive Kulturen unter Therapie sind ein Alarmzeichen.</p>
+    { h: '3. Krankheitsverständnis', html: `<ol><li><b>Vorschaden:</b> Kranke Klappe oder Prothese verletzt das Endokard.</li>
+<li><b>Steriles Gerinnsel:</b> Plättchen und Fibrin lagern sich an.</li>
+<li><b>Bakteriämie:</b> Keime aus Mund, Haut, Darm, Harnwegen oder Katheter bleiben hängen.</li>
+<li><b>Vegetation:</b> Bakterien wachsen in Schichten, geschützt vor der Abwehr.</li></ol>
+<table><tr><th>Erreger</th><th>Situation</th><th>Besonderheit</th></tr>
+<tr><td><b>Staphylococcus aureus</b> (häufigster)</td><td>Haut, Katheter, Dialyse, i.v.-Drogen</td><td>Akut; befällt auch gesunde Klappen</td></tr>
+<tr><td><b>Viridans-Streptokokken</b></td><td>Mund, Zahneingriff</td><td>Schleichend</td></tr>
+<tr><td><b>Streptococcus gallolyticus</b></td><td>Darm</td><td>Koloskopie: Polypen, Karzinom?</td></tr>
+<tr><td><b>Enterokokken</b></td><td>Ältere, Harnwege, Darm</td><td>Cephalosporine allein wirken nicht</td></tr>
+<tr><td><b>Staphylococcus epidermidis</b></td><td>Katheter, frische Prothese</td><td>Biofilm auf Kunststoff</td></tr>
+<tr><td><b>HACEK, Coxiella, Bartonellen, Pilze</b></td><td>Tierkontakt, Immunschwäche</td><td>Blutkultur oft negativ</td></tr></table>
+<ul><li><b>Endocarditis acuta:</b> hohes Fieber, rasche Herzschwäche, meist S. aureus.</li>
+<li><b>Endocarditis lenta:</b> über Wochen leichtes Fieber, Nachtschweiß, Gewichtsverlust, meist Viridans-Streptokokken. <b>Immunkomplexe</b> lagern sich in Gefäßen und Nieren ab.</li></ul>
+<p class="kt"><b>Merke:</b> Endokardschaden + Gerinnsel + Bakteriämie = Vegetation. Zeichen außerhalb des Herzens entstehen durch Embolien oder Immunkomplexe.</p>` },
+    { h: '4. Klinik', html: `<p><b>Allgemein:</b> Fieber (etwa 9 von 10), Schüttelfrost, Nachtschweiß, Schwäche, Gewichtsverlust. Alte und Immungeschwächte haben manchmal kein Fieber.</p>
+<p><b>Herz:</b> neues Geräusch. Die Klappe wird meist undicht: Luftnot, Lungenödem, Schock.</p>
+<table><tr><th>Zeichen</th><th>Aussehen</th><th>Ursache</th></tr>
+<tr><td><b>Splinter-Blutungen</b></td><td>Dunkle Striche unter dem Nagel</td><td>Mikroembolien; nicht beweisend</td></tr>
+<tr><td><b>Janeway-Läsionen</b></td><td>Flache rote Flecken an Handfläche, Fußsohle; <b>schmerzlos</b></td><td>Septische Embolien</td></tr>
+<tr><td><b>Osler-Knötchen</b></td><td>Knötchen an Finger- und Zehenkuppen; <b>schmerzhaft</b></td><td>Immunkomplexe</td></tr>
+<tr><td><b>Petechien</b></td><td>Punktblutungen, auch in der Bindehaut</td><td>Mikroembolien</td></tr>
+<tr><td><b>Roth-Flecken</b></td><td>Netzhautblutung mit hellem Zentrum</td><td>Immunkomplexe</td></tr>
+<tr><td><b>Niere</b></td><td>Blut und Eiweiß im Urin</td><td>Glomerulonephritis, Infarkt</td></tr>
+<tr><td><b>Milz</b></td><td>Groß; Schmerz links oben</td><td>Infarkt, Abszess</td></tr>
+<tr><td><b>Gehirn</b></td><td>Schlaganfall, Verwirrtheit, Blutung</td><td>Embolie, mykotisches Aneurysma</td></tr></table>
+<p><b>Rechtsherz-Endokarditis:</b> Fieber, Husten, Bluthusten, wandernde Lungenherde. Das Geräusch fehlt oft, darum wird sie leicht als Pneumonie behandelt.</p>
+<p class="kt"><b>Merke:</b> <b>O</b>sler = <b>O</b>uch (schmerzhaft, Kuppe). Janeway = schmerzlos (Handfläche).</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann haben Sie Fieber? Schüttelfrost? Schwitzen Sie nachts? Abgenommen?“</td><td>Tage: akut. Wochen: lenta, Tumor, Tuberkulose</td></tr>
+<tr><td>„Haben Sie einen Klappenfehler, eine künstliche Klappe, einen Schrittmacher? Schon einmal eine Herzklappenentzündung?“</td><td>Größte Risikofaktoren; Klappenpass zeigen lassen</td></tr>
+<tr><td>„Waren Sie beim Zahnarzt? Operation, Blasenspiegelung, Katheter, Wunden, Tattoos?“</td><td>Eintrittspforte, Erreger</td></tr>
+<tr><td>„Ich frage das alle: Spritzen Sie sich Drogen?“</td><td>S. aureus, rechtes Herz; HIV und Hepatitis testen</td></tr>
+<tr><td>„<b>Haben Sie in den letzten Wochen Antibiotika genommen?</b>“</td><td>Häufigster Grund für negative Kulturen</td></tr>
+<tr><td>„Hatten Sie Sehstörungen, Lähmungen, Sprachprobleme, Flankenschmerzen?“</td><td>Embolien</td></tr>
+<tr><td>„Bekommen Sie beim Liegen oder Gehen schlechter Luft?“</td><td>Klappe undicht</td></tr>
+<tr><td>„Wann war die letzte Darmspiegelung?“</td><td>S. gallolyticus</td></tr>
+<tr><td>„Penicillinallergie? Was ist passiert? Blutverdünner?“</td><td>Antibiotikawahl; Hirnblutung</td></tr></table>
+<p class="kt"><b>Merke:</b> Sechs Fragen nie vergessen: Klappe, Zähne, Katheter, Drogen, Antibiotika, Allergie.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte</b> mit SpO₂: Schnelle Atmung, niedriger Blutdruck, Verwirrtheit: Sepsis oder akute Herzschwäche?</li>
+<li><b>Herz:</b> alle fünf Punkte, auch in Linksseitenlage (Mitralklappe) und vorgebeugt nach Ausatmen (Aortenklappe).</li>
+<li><b>Haut, Augen, Mund:</b> Handflächen, Fingerkuppen, Nägel, Füße, Bindehaut, Einstichstellen, Katheter, Zähne.</li>
+<li><b>Lunge, Bauch:</b> Rasselgeräusche, Ödeme; Milz tasten, Flanken klopfen.</li>
+<li><b>Nerven, Pulse:</b> Gesicht, Sprache, Arme, Beine; alle Pulse wegen Embolie.</li>
+<li><b>Wirbelsäule</b> abklopfen, weil S. aureus und Enterokokken oft eine Spondylodiszitis machen.</li></ol>
+<table><tr><th>Undichte Klappe</th><th>Geräusch</th></tr>
+<tr><td>Mitralklappe</td><td>Systolikum an der Herzspitze, zur Achsel</td></tr>
+<tr><td>Aortenklappe</td><td>Leises hauchendes Diastolikum am linken Sternalrand</td></tr>
+<tr><td>Trikuspidalklappe</td><td>Systolikum links unten am Sternum, lauter beim Einatmen</td></tr></table>
+<p class="kt"><b>Merke:</b> Jeden Tag abhören: Ein neues Geräusch zeigt fortschreitende Zerstörung. Ein stilles Herz schließt nichts aus.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Säule 1 – Blutkulturen:</b></p>
+<ol><li><b>Vor</b> dem ersten Antibiotikum. Bei septischem Schock beides innerhalb weniger Minuten.</li>
+<li>Haut desinfizieren, Einwirkzeit abwarten, sterile Handschuhe.</li>
+<li><b>Drei Paare</b> (aerob und anaerob) aus <b>verschiedenen</b> peripheren Venen, Abstand etwa 30 Minuten, etwa 10 ml pro Flasche. Nicht aus liegenden Kathetern.</li>
+<li>Auf den Schein: „V. a. Endokarditis“, Prothese, bisherige Antibiotika. Nicht in den Kühlschrank.</li></ol>
+<ul><li><b>Nicht auf Fieber warten</b>, weil ständig Bakterien im Blut sind.</li>
+<li><b>Drei Paare</b>, weil ein Hautkeim in nur einer Flasche oft Verunreinigung ist.</li>
+<li><b>Kontrolle</b> nach 48–72 Stunden Therapie: Werden die Kulturen negativ?</li></ul>
 <p><b>Säule 2 – Echokardiographie:</b></p>
 <table><tr><th></th><th>TTE (von außen)</th><th>TEE (durch die Speiseröhre)</th></tr>
-<tr><td>Wann?</td><td>Sofort bei jedem Verdacht</td><td>Bei negativem oder unklarem TTE mit weiter bestehendem Verdacht, bei Prothese oder Sonde, bei positivem TTE zur Suche nach Komplikationen – also fast immer</td></tr>
-<tr><td>Stärke</td><td>Schnell, ohne Risiko, zeigt Pumpfunktion</td><td>Zeigt kleine Vegetationen, Abszess, Perforation viel genauer</td></tr>
-<tr><td>Vorbereitung</td><td>Keine</td><td>6 h nüchtern, Aufklärung, Einwilligung, nach Schluckstörung fragen, Gerinnung prüfen; meist Sedierung mit Monitor</td></tr></table>
-<p>Ist die erste Untersuchung negativ und der Verdacht bleibt, wird sie nach <b>5–7 Tagen</b> wiederholt: Vegetationen brauchen Zeit zum Wachsen. Bei Staphylococcus aureus im Blut gehört ein Herzultraschall immer dazu.</p>
-<p class="kt"><b>Merke:</b> TTE für alle, TEE für fast alle, bei bleibendem Verdacht nach 5–7 Tagen noch einmal.</p>
-<p><b>Weitere Untersuchungen:</b></p>
-<ul><li><b>EKG bei Aufnahme und täglich:</b> PQ-Zeit messen und mit dem Vortag vergleichen.</li>
-<li><b>Labor:</b> Blutbild (Anämie, Leukozytose), CRP, PCT, Kreatinin, Leberwerte, Gerinnung, NT-proBNP, Rheumafaktor. <b>Urin:</b> Blut, Eiweiß, Erythrozytenzylinder.</li>
-<li><b>Kardio-CT:</b> Abszess, Pseudoaneurysma. <b>PET-CT:</b> Entzündung an Prothesen, wenn der Ultraschall unklar ist (in den ersten Monaten nach OP vorsichtig deuten).</li>
-<li><b>MRT oder CT des Kopfes</b> bei neurologischen Zeichen sofort, <b>CT von Thorax und Abdomen</b> zur Suche nach Embolien und Abszessen.</li>
-<li><b>Kultur negativ?</b> Nach Antibiotika fragen, Serologie für Coxiella und Bartonellen, PCR aus Blut oder Klappengewebe.</li></ul>
-<p class="kt"><b>Merke:</b> Das tägliche EKG ist der billigste Abszess-Test.</p>
-<p><b>Duke-Kriterien (Fassung ESC 2023):</b></p>
+<tr><td>Wann?</td><td>Sofort bei jedem Verdacht</td><td>Fast immer: TTE negativ oder unklar, Prothese, Sonde, Suche nach Komplikationen</td></tr>
+<tr><td>Stärke</td><td>Schnell, zeigt Pumpfunktion</td><td>Kleine Vegetationen, Abszess, Perforation</td></tr>
+<tr><td>Vorbereitung</td><td>Keine</td><td>6 h nüchtern, Einwilligung, Schluckstörung erfragen, Gerinnung</td></tr></table>
+<p>Negativ, aber Verdacht bleibt: nach <b>5–7 Tagen</b> wiederholen, weil Vegetationen Zeit zum Wachsen brauchen.</p>
+<ul><li><b>EKG täglich:</b> PQ-Zeit mit dem Vortag vergleichen.</li>
+<li><b>Labor:</b> Blutbild, CRP, PCT, Kreatinin, Leberwerte, Gerinnung, NT-proBNP, Rheumafaktor; Urin auf Blut und Eiweiß.</li>
+<li><b>Kardio-CT:</b> Abszess. <b>PET-CT:</b> Prothese bei unklarem Ultraschall.</li>
+<li><b>MRT oder CT des Kopfes</b> sofort bei neurologischen Zeichen.</li>
+<li><b>Kultur negativ:</b> Serologie (Coxiella, Bartonellen), PCR.</li></ul>
+<p><b>Duke-Kriterien (ESC 2023):</b></p>
 <table><tr><th>Hauptkriterien</th><th>Nebenkriterien</th></tr>
-<tr><td><b>1. Blutkultur:</b> typischer Erreger in 2 getrennten Kulturen (orale Streptokokken, S. gallolyticus, HACEK, S. aureus, E. faecalis), wiederholt positive Kulturen mit passendem Keim oder Coxiella-Nachweis</td><td>1. Gefährdetes Herz oder i.v.-Drogen<br>2. Fieber über 38 °C<br>3. Gefäßzeichen: Embolie, Infarkt, Hirnblutung, mykotisches Aneurysma, Janeway</td></tr>
-<tr><td><b>2. Bildgebung:</b> Vegetation, Abszess, Perforation, Fistel, neu gelockerte Prothese im Echo, CT oder PET-CT</td><td>4. Immunologische Zeichen: Osler, Roth, Glomerulonephritis, Rheumafaktor<br>5. Erregernachweis, der für ein Hauptkriterium nicht reicht</td></tr></table>
-<p><b>Gesichert:</b> 2 Haupt-, oder 1 Haupt- und 3 Neben-, oder 5 Nebenkriterien. <b>Möglich:</b> 1 Haupt- und 1–2 Neben-, oder 3–4 Nebenkriterien. „Möglich“ heißt: weiter suchen und meist behandeln.</p>
-<p class="kt"><b>Merke:</b> 2 – 1+3 – 5. Hauptkriterien: Blut und Bild.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Viele Krankheiten machen Fieber oder Auflagerungen an der Klappe. Die Tabelle zeigt, was den Unterschied macht.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th><th>Beweis oder nächster Schritt</th></tr>
-<tr><td><b>Infektiöse Endokarditis</b></td><td>Fieber, neues Geräusch, Embolien</td><td>Mehrere positive Blutkulturen, Vegetation</td></tr>
-<tr><td><b>Klappenthrombose</b> bei mechanischer Prothese</td><td>Zu niedriger INR, kein Fieber, Klappenklick leiser, plötzliche Herzschwäche</td><td>TEE; Heparin, Lyse oder OP</td></tr>
-<tr><td><b>Rheumatisches Fieber</b></td><td>1–4 Wochen nach Streptokokken-Angina, wandernde Gelenkentzündung, meist Kinder; steriler Immunprozess</td><td>Jones-Kriterien, Antistreptolysin-Titer</td></tr>
-<tr><td><b>Libman-Sacks-Endokarditis</b></td><td>Lupus oder Antiphospholipid-Syndrom, sterile Auflagerungen</td><td>Kulturen negativ, ANA, Antiphospholipid-Antikörper</td></tr>
-<tr><td><b>Marantische Endokarditis</b></td><td>Fortgeschrittener Tumor, Embolien, kein Fieber</td><td>Kulturen negativ; Tumor suchen</td></tr>
-<tr><td><b>Vorhofmyxom</b></td><td>Gestielter Tumor im linken Vorhof, Synkope, manchmal Fieber und Embolien</td><td>Echo; OP</td></tr>
-<tr><td><b>Sepsis anderer Ursache</b></td><td>Klarer Herd (Lunge, Harnwege, Galle)</td><td>Fokussuche; bei S. aureus trotzdem Echo</td></tr>
-<tr><td><b>Tuberkulose, Lymphom</b></td><td>Fieber, Nachtschweiß, Gewichtsverlust; Husten bzw. Lymphknoten</td><td>Röntgen, Sputum, Biopsie</td></tr>
-<tr><td><b>Riesenzellarteriitis, andere Vaskulitis</b></td><td>Über 50 Jahre, Kopf- und Kieferschmerz, hohe BSG</td><td>Gefäßultraschall, Biopsie; Kortison erst nach Blutkulturen, wenn Endokarditis möglich ist</td></tr></table>
-<p class="kt"><b>Merke:</b> Infektiös = Kulturen positiv. Rheumatisch, Libman-Sacks und marantisch = steril. Kein Fieber und niedriger INR = Klappenthrombose.</p>` },
-    { h: '9. Therapie', html: `<p><b>Prinzip:</b> Antibiotika, die Bakterien <b>abtöten</b> (bakterizid), in <b>hoher Dosis</b>, <b>intravenös</b> und <b>wochenlang</b>. Grund: In der Vegetation sind die Keime geschützt und teilen sich langsam. Bei stabilem Patienten zuerst alle Blutkulturen, dann beginnen. Bei Sepsis oder Herzversagen beginnen Sie sofort nach der Abnahme.</p>
-<p class="kt"><b>Merke:</b> Kultur zuerst, dann bakterizid, hoch dosiert, i.v., lange.</p>
-<p><b>Kalkulierte Therapie (Erreger noch unbekannt, ESC 2023, Erwachsene mit normaler Nierenfunktion):</b></p>
-<table><tr><th>Situation</th><th>Schema</th><th>Warum?</th></tr>
-<tr><td>Eigene Klappe, außerhalb der Klinik erworben, oder Prothese älter als 12 Monate</td><td><b>Ampicillin</b> 12 g/d i.v. in 4–6 Dosen <b>+ Ceftriaxon</b> 4 g/d in 2 Dosen<br><i>oder</i> Ampicillin 12 g/d <b>+ Flucloxacillin</b> 12 g/d in 4–6 Dosen <b>+ Gentamicin</b> 3 mg/kg/d in 1 Dosis</td><td>Ampicillin trifft Streptokokken und Enterokokken, Flucloxacillin Staphylokokken</td></tr>
-<tr><td>Prothese jünger als 12 Monate oder im Krankenhaus erworben</td><td><b>Vancomycin</b> 30 mg/kg/d in 2 Dosen (oder Daptomycin 10 mg/kg/d) <b>+ Gentamicin</b> 3 mg/kg/d <b>+ Rifampicin</b> 900–1200 mg/d in 2–3 Dosen</td><td>Resistente Hautkeime (MRSA, koagulasenegative Staphylokokken), Biofilm</td></tr>
-<tr><td>Schwere Penicillinallergie</td><td><b>Vancomycin</b> 30 mg/kg/d + Gentamicin; bei nur leichter Allergie Cefazolin 6 g/d + Gentamicin</td><td>Kein Betalaktam bei früherer Anaphylaxie</td></tr></table>
-<p class="kt"><b>Merke:</b> Eigene oder alte Klappe: Ampicillin-Kombination. Frische Prothese: Vancomycin, Gentamicin, Rifampicin.</p>
-<p><b>Gezielte Therapie nach Antibiogramm</b> (meist nach 1–3 Tagen):</p>
+<tr><td><b>Blutkultur:</b> typischer Erreger in 2 getrennten Kulturen, wiederholt positive Kulturen mit passendem Keim oder Coxiella-Nachweis</td><td>1. Gefährdetes Herz oder i.v.-Drogen<br>2. Fieber über 38 °C<br>3. Gefäßzeichen: Embolie, Hirnblutung, Janeway</td></tr>
+<tr><td><b>Bild:</b> Vegetation, Abszess, Perforation, Fistel, neu gelockerte Prothese</td><td>4. Immunzeichen: Osler, Roth, Glomerulonephritis, Rheumafaktor<br>5. Erregernachweis, der nicht für ein Hauptkriterium reicht</td></tr></table>
+<p><b>Gesichert:</b> 2 Haupt-, 1 Haupt- und 3 Neben- oder 5 Nebenkriterien. <b>Möglich:</b> 1 Haupt- und 1–2 Neben- oder 3–4 Nebenkriterien. Dann weiter suchen und meist behandeln.</p>
+<p class="kt"><b>Merke:</b> Drei Paare, drei Venen, vor der Antibiose. TTE für alle, TEE für fast alle.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Infektiöse Endokarditis</b></td><td>Fieber, neues Geräusch, Embolien</td><td>Blutkulturen, Echo</td></tr>
+<tr><td><b>Klappenthrombose</b></td><td>Mechanische Klappe, INR zu niedrig, kein Fieber, Klick leiser</td><td>TEE; Heparin, Lyse oder OP</td></tr>
+<tr><td><b>Rheumatisches Fieber</b></td><td>1–4 Wochen nach Angina, wandernde Gelenkentzündung, steril</td><td>Jones-Kriterien</td></tr>
+<tr><td><b>Libman-Sacks-Endokarditis</b></td><td>Lupus, Antiphospholipid-Syndrom; steril</td><td>ANA, Antikörper</td></tr>
+<tr><td><b>Marantische Endokarditis</b></td><td>Fortgeschrittener Tumor, Embolien, kein Fieber</td><td>Tumor suchen</td></tr>
+<tr><td><b>Vorhofmyxom</b></td><td>Tumor im linken Vorhof, Synkope</td><td>Echo; OP</td></tr>
+<tr><td><b>Sepsis anderer Ursache</b></td><td>Klarer Herd</td><td>Bei S. aureus trotzdem Echo</td></tr>
+<tr><td><b>Tuberkulose, Lymphom</b></td><td>Nachtschweiß; Husten, Lymphknoten</td><td>Röntgen, Sputum, Biopsie</td></tr>
+<tr><td><b>Riesenzellarteriitis</b></td><td>Über 50, Kopf- und Kieferschmerz, hohe BSG</td><td>Kortison erst nach Blutkulturen</td></tr></table>
+<p class="kt"><b>Merke:</b> Infektiös = Kulturen positiv. Rheumatisch, Libman-Sacks, marantisch = steril.</p>` },
+    { h: '9. Therapie', html: `<p>Antibiotika <b>bakterizid</b> (abtötend), hoch dosiert, i.v. und wochenlang, weil die Keime in der Vegetation geschützt sind und sich langsam teilen.</p>
+<p><b>Kalkuliert, Erreger unbekannt</b> (ESC 2023, normale Nierenfunktion):</p>
+<table><tr><th>Situation</th><th>Schema</th></tr>
+<tr><td>Eigene Klappe (ambulant) oder Prothese über 12 Monate</td><td><b>Ampicillin</b> 12 g/d i.v. in 4–6 Dosen <b>+ Ceftriaxon</b> 4 g/d in 2 Dosen<br><i>oder</i> Ampicillin 12 g/d + Flucloxacillin 12 g/d in 4–6 Dosen + Gentamicin 3 mg/kg/d in 1 Dosis</td></tr>
+<tr><td>Prothese unter 12 Monate oder im Krankenhaus erworben</td><td><b>Vancomycin</b> 30 mg/kg/d in 2 Dosen (oder Daptomycin 10 mg/kg/d) <b>+ Gentamicin</b> 3 mg/kg/d <b>+ Rifampicin</b> 900–1200 mg/d in 2–3 Dosen</td></tr>
+<tr><td>Penicillinallergie</td><td>Schwer: Vancomycin 30 mg/kg/d + Gentamicin. Leicht: Cefazolin 6 g/d + Gentamicin</td></tr></table>
+<p><b>Gezielt nach Antibiogramm:</b></p>
 <table><tr><th>Erreger</th><th>Mittel</th><th>Dauer</th></tr>
-<tr><td>Empfindliche orale Streptokokken</td><td>Penicillin G, Amoxicillin oder Ceftriaxon 2 g/d</td><td>4 Wochen; unkompliziert mit Gentamicin nur 2 Wochen; Prothese 6 Wochen</td></tr>
-<tr><td>Staphylokokken, Methicillin-empfindlich (MSSA)</td><td>Flucloxacillin 12 g/d oder Cefazolin 6 g/d; <b>kein</b> Gentamicin an der eigenen Klappe</td><td>4–6 Wochen</td></tr>
+<tr><td>Orale Streptokokken</td><td>Penicillin G, Amoxicillin oder Ceftriaxon 2 g/d</td><td>4 Wochen (unkompliziert mit Gentamicin 2); Prothese 6</td></tr>
+<tr><td>MSSA</td><td>Flucloxacillin 12 g/d oder Cefazolin 6 g/d; <b>kein</b> Gentamicin an eigener Klappe</td><td>4–6 Wochen</td></tr>
 <tr><td>MRSA</td><td>Vancomycin; alternativ Daptomycin hoch dosiert in Kombination</td><td>4–6 Wochen</td></tr>
-<tr><td>Staphylokokken an der Prothese</td><td>Zusätzlich Rifampicin (erst nach 3–5 Tagen wirksamer Therapie) und 2 Wochen Gentamicin</td><td>Mindestens 6 Wochen</td></tr>
-<tr><td>Enterococcus faecalis</td><td>Ampicillin 12 g/d + Ceftriaxon 4 g/d; alternativ Ampicillin + 2 Wochen Gentamicin</td><td>6 Wochen (eigene Klappe mit Gentamicin 4–6)</td></tr></table>
-<p>Warum Ceftriaxon bei Enterokokken, obwohl es allein nicht wirkt? Beide Mittel blockieren verschiedene Bindeproteine der Zellwand und verstärken sich. So spart man das nierenschädliche Gentamicin.</p>
-<p class="kt"><b>Merke:</b> Gezählt wird ab dem ersten Tag <i>wirksamer</i> Therapie: eigene Klappe 2–6, Prothese mindestens 6 Wochen.</p>
-<table><tr><th>Medikament</th><th>Nicht oder vorsichtig bei</th><th>Nebenwirkungen</th><th>Überwachung</th></tr>
-<tr><td>Ampicillin, Flucloxacillin</td><td>Penicillinallergie; Flucloxacillin bei früherer Leberschädigung dadurch</td><td>Ausschlag, Durchfall, Krämpfe bei Überdosis; Flucloxacillin: Gallestau</td><td>Leberwerte, Kreatinin, Kalium</td></tr>
-<tr><td>Gentamicin</td><td>Niereninsuffizienz, Hörschaden, Myasthenie</td><td>Nieren- und Innenohrschaden (oft bleibend)</td><td>Talspiegel &lt; 1 mg/l, Kreatinin, nach Hören und Schwindel fragen</td></tr>
-<tr><td>Vancomycin</td><td>Niereninsuffizienz (Dosis anpassen)</td><td>Nierenschaden; Hautrötung bei zu schneller Infusion (mindestens 60 min laufen lassen)</td><td>Spiegel, Kreatinin</td></tr>
-<tr><td>Rifampicin</td><td>Schwere Leberkrankheit</td><td>Leberschaden, orange Körperflüssigkeiten</td><td>Leberwerte; senkt Spiegel von DOAK, Phenprocoumon und Pille</td></tr>
-<tr><td>Daptomycin</td><td>Lungenherd als Pneumonie (wird vom Surfactant inaktiviert)</td><td>Muskelschaden</td><td>CK wöchentlich</td></tr></table>
-<p class="kt"><b>Merke:</b> Gentamicin und Vancomycin: Spiegel und Kreatinin. Flucloxacillin und Rifampicin: Leber. Daptomycin: CK.</p>
-<p><b>Umstellung auf Tabletten:</b> Nach mindestens 10 Tagen i.v. (nach OP mindestens 7 Tage) möglich, wenn der Patient stabil und fieberfrei ist, das CRP deutlich gefallen ist, das TEE keinen Abszess zeigt und das Endokarditis-Team zustimmt. Dann nimmt er zwei Antibiotika oral und kommt regelmäßig zur Kontrolle.</p>
-<p><b>Operation – drei Gründe:</b></p>
-<table><tr><th>Grund</th><th>Beispiel</th><th>Zeitpunkt</th></tr>
-<tr><td><b>Herzschwäche</b></td><td>Schwere Klappeninsuffizienz oder Fistel mit Lungenödem</td><td>Bei Schock Notfall (&lt; 24 h), sonst dringlich (3–5 Tage)</td></tr>
-<tr><td><b>Infektion nicht beherrscht</b></td><td>Abszess, Pseudoaneurysma, Fistel, neuer AV-Block, wachsende Vegetation, Kulturen trotz Therapie über eine Woche positiv, Pilze, resistente Keime</td><td>Dringlich</td></tr>
-<tr><td><b>Embolie verhindern</b></td><td>Vegetation ≥ 10 mm nach Embolie oder mit weiterem OP-Grund; ≥ 10 mm allein nur erwägen bei niedrigem OP-Risiko</td><td>Dringlich</td></tr></table>
-<p>Etwa die Hälfte der Patienten wird operiert: infiziertes Gewebe entfernen, Klappe reparieren oder ersetzen. Die Antibiotika laufen danach weiter.</p>
-<p class="kt"><b>Merke:</b> OP bei <b>H</b>erzschwäche, <b>I</b>nfektion außer Kontrolle, <b>E</b>mboliegefahr. Nicht das Ende der Antibiotika abwarten.</p>
-<p><b>Herd sanieren:</b> kranke Zähne, Katheter und Abszesse behandeln; bei infizierter Schrittmachersonde das gesamte System entfernen. <b>Blutverdünner:</b> Die Endokarditis allein ist kein Grund zur Antikoagulation. Eine bestehende Therapie bleibt nur bei klarem Grund (z. B. mechanische Klappe), oft als gut steuerbares Heparin; bei Hirnblutung wird pausiert.</p>
-<p class="kt"><b>Merke:</b> Vegetationen sind infizierte Gerinnsel. Heparin oder Lyse heilt sie nicht, sondern erhöht die Blutungsgefahr.</p>
-<p><b>Prophylaxe:</b> nur für <b>Hochrisikopatienten</b> und nur bei Zahneingriffen, die Zahnfleisch, Wurzelspitze oder Mundschleimhaut verletzen. Hochrisiko: Klappenprothese (auch TAVI) oder Reparatur mit Fremdmaterial, frühere Endokarditis, unbehandelter zyanotischer Herzfehler oder Korrektur mit Fremdmaterial, Herzunterstützungssystem (VAD). <b>Dosis:</b> Amoxicillin 2 g oral einmalig 30–60 Minuten vorher. Bei Allergie Cefalexin 2 g (nicht nach Anaphylaxie), Azithromycin oder Clarithromycin 500 mg, Doxycyclin 100 mg.</p>
-<p class="kt"><b>Merke:</b> Aortenstenose der eigenen Klappe, Mitralprolaps, Bypass, Schrittmacher und Magenspiegelung: keine Prophylaxe. Gute Zahnpflege: für alle.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Notaufnahme:</b> Die Pflege misst Vitalwerte und schreibt ein EKG. Bei Zeichen der Sepsis oder Luftnot gehen Sie sofort zum Patienten. Sie fragen nach Klappe, Antibiotika und Allergie und hören das Herz ab.</p>
-<p><b>Schritt 2 – Reihenfolge einhalten:</b> drei Blutkulturpaare → übriges Labor und Urin → TTE → Antibiotikum. Dem stabilen Patienten mit Wochen Fieber dürfen Sie die Antibiotika einige Stunden vorenthalten, bis alle Kulturen abgenommen sind. Dem septischen Patienten nicht.</p>
-<p class="kt"><b>Merke:</b> Stabil: Zeit für Kulturen und Echo. Septisch: Kulturen in Minuten, Antibiotikum innerhalb der ersten Stunde.</p>
-<p><b>Schritt 3 – Entscheidung</b> nach dem Muster Befund → Interpretation → Handlung: „Fieber, neues Diastolikum, Klappenfehler → Endokarditis möglich → Kulturen, TEE → Vegetation an der Aortenklappe und Enterokokken in 3 Kulturen → gesichert → Ampicillin und Ceftriaxon.“</p>
-<p><b>Schritt 4 – Oberarzt informieren:</b> bei jedem begründeten Verdacht am selben Tag. Sofort bei Herzschwäche, Schock, neuem AV-Block, neurologischem Ausfall oder S. aureus im Blut. Er beruft das <b>Endokarditis-Team</b> ein: Kardiologie, Herzchirurgie, Infektiologie oder Mikrobiologie, Bildgebung, je nach Fall Neurologie. Hat das Haus keine Herzchirurgie, wird bei Komplikationen früh in ein Zentrum verlegt.</p>
-<p>Übergabe nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung): „Ich habe einen 66-jährigen Patienten mit drei Wochen Fieber und neuem Diastolikum. Bekannt ist eine bikuspide Aortenklappe, vor fünf Wochen Blasenspiegelung. Die PQ-Zeit beträgt 240 Millisekunden, das alte EKG zeigt 160. Ich vermute eine Aortenklappenendokarditis mit Abszess. Drei Blutkulturpaare sind abgenommen. Ich möchte heute noch ein TEE und die Herzchirurgie informieren.“</p>
-<p class="kt"><b>Merke:</b> Endokarditis ist nie die Entscheidung eines Einzelnen. Früh telefonieren, früh verlegen.</p>
-<p><b>Schritt 5 – Anordnungen:</b> Monitorstation bei Aortenklappe, AV-Block, Herzschwäche oder großer Vegetation. Täglich: Herz abhören, neurologischer Kurzcheck, Haut, EKG, Temperaturkurve, Venenzugänge kontrollieren und wechseln. CRP, Blutbild, Kreatinin alle 2–3 Tage; Medikamentenspiegel. Zahnarzt- oder MKG-Konsil (Mund-, Kiefer- und Gesichtschirurgie), Koloskopie bei passendem Keim.</p>
-<p><b>Schritt 6 – Visite:</b> „Herr D., Tag 4 der Antibiotikatherapie bei Endokarditis durch Enterococcus faecalis, seit gestern fieberfrei, CRP von 142 auf 71 gefallen, Kontrollkulturen bisher negativ, PQ-Zeit unverändert, Kreatinin stabil.“</p>
-<p class="kt"><b>Merke:</b> In jeder Visite sagen: Tag der wirksamen Therapie, Fieber, CRP, Kulturen, PQ-Zeit, Nierenwerte.</p>
-<p><b>Schritt 7 – Gespräch mit dem Patienten:</b> „Auf einer Ihrer Herzklappen haben sich Bakterien festgesetzt. Tabletten allein erreichen sie dort am Anfang nicht gut genug. Deshalb bekommen Sie mehrere Wochen Antibiotika über die Vene. Vielleicht müssen wir die Klappe operieren. Sagen Sie sofort Bescheid bei Luftnot, starken Kopfschmerzen, Sehstörung, Schwäche in Arm oder Bein oder Schwindel.“</p>
-<p><b>Schritt 8 – Entlassung und Arztbrief:</b> Erreger mit Antibiogramm, Klappe und Größe der Vegetation, Beginn und geplantes Ende der Antibiotika, Echo am Ende der Therapie als Vergleich, OP-Bericht. Nachsorge mit Untersuchung, Labor und Echo in den ersten Monaten. Der Patient erhält den <b>Endokarditis-Ausweis</b>, denn ab jetzt braucht er lebenslang Prophylaxe bei Zahneingriffen. Regel für zu Hause: „Bei Fieber keine Antibiotika ohne vorherige Blutkultur.“</p>
-<p class="kt"><b>Merke:</b> Überstandene Endokarditis = Hochrisikopatient: Ausweis, Zahnarzt zweimal im Jahr, Blutkultur vor Antibiotika.</p>` },
+<tr><td>Staphylokokken an Prothese</td><td>Zusätzlich Rifampicin (erst nach 3–5 Tagen wirksamer Therapie) und 2 Wochen Gentamicin</td><td>≥ 6 Wochen</td></tr>
+<tr><td>Enterococcus faecalis</td><td>Ampicillin 12 g/d + Ceftriaxon 4 g/d (verstärken sich); alternativ Ampicillin + 2 Wochen Gentamicin</td><td>6 Wochen (eigene Klappe mit Gentamicin 4–6)</td></tr></table>
+<p>Gezählt wird ab dem ersten Tag <i>wirksamer</i> Therapie.</p>
+<table><tr><th>Mittel</th><th>Vorsicht</th><th>Überwachen</th></tr>
+<tr><td>Ampicillin, Flucloxacillin</td><td>Penicillinallergie; Flucloxacillin: Gallestau, nicht nach früherem Leberschaden dadurch</td><td>Leberwerte, Kreatinin, Kalium</td></tr>
+<tr><td>Gentamicin</td><td>Niereninsuffizienz, Hörschaden, Myasthenie</td><td>Talspiegel &lt; 1 mg/l, Kreatinin, Gehör</td></tr>
+<tr><td>Vancomycin</td><td>Niereninsuffizienz; mindestens 60 min infundieren</td><td>Spiegel, Kreatinin</td></tr>
+<tr><td>Rifampicin</td><td>Schwere Leberkrankheit; senkt DOAK, Phenprocoumon, Pille</td><td>Leberwerte</td></tr>
+<tr><td>Daptomycin</td><td>Nicht bei Pneumonie; Muskelschaden</td><td>CK wöchentlich</td></tr></table>
+<p><b>Tabletten</b> frühestens nach 10 Tagen i.v. (nach OP 7 Tage): stabil, fieberfrei, CRP deutlich gefallen, TEE ohne Abszess, Endokarditis-Team stimmt zu.</p>
+<table><tr><th>OP-Grund</th><th>Beispiel</th><th>Zeitpunkt</th></tr>
+<tr><td><b>Herzschwäche</b></td><td>Schwere Insuffizienz mit Lungenödem</td><td>Schock: &lt; 24 h, sonst 3–5 Tage</td></tr>
+<tr><td><b>Infektion nicht beherrscht</b></td><td>Abszess, Fistel, neuer AV-Block, Kulturen über eine Woche positiv, Pilze</td><td>Dringlich</td></tr>
+<tr><td><b>Embolie verhindern</b></td><td>Vegetation ≥ 10 mm nach Embolie oder mit weiterem OP-Grund; allein nur erwägen bei niedrigem OP-Risiko</td><td>Dringlich</td></tr></table>
+<ul><li><b>Herd sanieren:</b> Zähne, Katheter; infizierte Sonde: ganzes Schrittmachersystem entfernen.</li>
+<li><b>Keine Antikoagulation</b> wegen der Endokarditis allein: Sie heilt nicht und fördert Blutungen. Mechanische Klappe: weiterführen, oft als Heparin; bei Hirnblutung pausieren.</li></ul>
+<p><b>Prophylaxe</b> nur bei Hochrisiko <b>und</b> blutigen Zahneingriffen: Klappenprothese (auch TAVI), Reparatur mit Fremdmaterial, frühere Endokarditis, zyanotischer Herzfehler (unbehandelt oder mit Fremdmaterial korrigiert), VAD. <b>Nicht</b> bei Mitralprolaps, Bypass, Schrittmacher, Magenspiegelung.</p>
+<p><b>Amoxicillin 2 g</b> oral einmalig 30–60 Minuten vorher. Allergie: Cefalexin 2 g (nicht nach Anaphylaxie), Azithromycin oder Clarithromycin 500 mg, Doxycyclin 100 mg.</p>
+<p class="kt"><b>Merke:</b> OP bei Herzschwäche, unkontrollierter Infektion, Emboliegefahr. Nicht das Ende der Antibiotika abwarten.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme:</b> Vitalwerte, EKG, Herz abhören, nach Klappe, Antibiotika, Allergie fragen.</li>
+<li><b>Reihenfolge:</b> drei Blutkulturpaare → Labor, Urin → TTE → Antibiotikum. Stabil: einige Stunden Zeit. Septisch: Antibiotikum innerhalb der ersten Stunde.</li>
+<li><b>Oberarzt</b> am selben Tag; sofort bei Herzschwäche, Schock, AV-Block, neurologischem Ausfall oder S. aureus im Blut.</li>
+<li><b>Endokarditis-Team:</b> Kardiologie, Herzchirurgie, Infektiologie, Bildgebung. Ohne Herzchirurgie im Haus früh verlegen.</li>
+<li><b>SBAR:</b> „66-jähriger Patient, drei Wochen Fieber, neues Diastolikum, bikuspide Aortenklappe. PQ-Zeit 240, früher 160 Millisekunden. Verdacht auf Abszess. Kulturen sind abgenommen. Ich möchte heute ein TEE und die Herzchirurgie.“</li>
+<li><b>Täglich:</b> Herz, Nerven, Haut, EKG, Temperatur, Zugänge. CRP, Blutbild, Kreatinin alle 2–3 Tage.</li>
+<li><b>Konsile:</b> Zahnarzt oder MKG, Koloskopie bei passendem Keim.</li>
+<li><b>Aufklären:</b> „Bakterien sitzen auf Ihrer Herzklappe. Sie bekommen mehrere Wochen Antibiotika über die Vene. Vielleicht müssen wir operieren. Rufen Sie sofort bei Luftnot, starkem Kopfschmerz oder Schwäche.“</li>
+<li><b>Arztbrief:</b> Erreger, Klappe, Beginn und Ende der Antibiotika, Echo am Therapieende. <b>Endokarditis-Ausweis</b> mitgeben.</li></ol>
+<p class="kt"><b>Merke:</b> Nach Endokarditis lebenslang: Prophylaxe beim Zahnarzt und bei Fieber Blutkultur vor Antibiotika.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Herzinsuffizienz:</b> häufigste Komplikation und wichtigste Todesursache.</li>
-<li><b>Embolien</b> (bei etwa jedem dritten bis vierten Patienten): Gehirn, Milz, Niere, Extremitäten. Das Risiko ist in den ersten zwei Wochen am höchsten und sinkt rasch, sobald die Antibiotika wirken.</li>
-<li><b>Abszess, Fistel, AV-Block,</b> Nierenversagen (Immunkomplexe, Infarkt, Medikamente), Sepsis, Spondylodiszitis, Rückfall.</li></ul>
-<p class="kt"><b>Merke:</b> Wirksame Antibiotika sind der beste Schutz vor Embolien.</p>
-<p><b>Notfall 1 – plötzliche Luftnot, rosa Schaum, Blutdruck fällt:</b> akute Klappeninsuffizienz mit Lungenödem oder kardiogenem Schock. Oberkörper hoch, Sauerstoff oder Atemmaske, Furosemid i.v., Intensivstation, Echo am Bett, Herzchirurgie sofort. Betablocker sind bei akuter Aorteninsuffizienz gefährlich: Ein langsamer Puls verlängert die Diastole, und noch mehr Blut fließt zurück.</p>
-<p><b>Notfall 2 – Lähmung oder Sprachstörung:</b> Stroke-Alarm, CT oder MRT mit Gefäßdarstellung. <b>Keine systemische Lyse:</b> Der Embolus ist infiziert, die Blutungsgefahr hoch. Bei großem Gefäßverschluss kann eine Thrombektomie erwogen werden. Nach einem Schlaganfall ohne Blutung wird eine dringend nötige Herz-OP nicht unnötig verschoben; nach großer Hirnblutung wartet man meist etwa 4 Wochen, wenn der Kreislauf es erlaubt.</p>
-<p><b>Notfall 3 – neuer AV-Block:</b> Monitor, externe Stimulation bereitstellen, sofort TEE, Herzchirurgie.</p>
-<p><b>Notfall 4 – septischer Schock:</b> Volumen, Noradrenalin, Antibiotikum innerhalb einer Stunde, Herd suchen (Paket „Sepsis“).</p>
-<p class="kt"><b>Merke:</b> Schlaganfall mit Fieber und Herzgeräusch: keine Lyse, bevor an Endokarditis gedacht wurde.</p>
-<p><b>Prognose:</b> Die Sterblichkeit im Krankenhaus liegt bei 15–30 %. Schlecht sind S. aureus, Prothese, Herzschwäche, Schlaganfall, Abszess und verspätete Operation. Die reine Rechtsherz-Endokarditis verläuft meist günstiger.</p>
-<p class="kt"><b>Merke:</b> Früh erkennen, früh das Team rufen, früh operieren, wenn ein Grund besteht.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie Ihre Antwort auf:</b> Definition → Risiko und Eintrittspforte → Leitsymptom Fieber plus neues Geräusch → Zeichen an Haut und Augen → drei Blutkulturpaare vor Antibiose → TTE und TEE → Duke-Kriterien → kalkulierte, dann gezielte Therapie mit Dauer → drei OP-Gründe → Prophylaxe. Guter Eröffnungssatz: „Fieber und ein neues Herzgeräusch sind für mich eine Endokarditis, bis das Gegenteil bewiesen ist.“</p>
-<p><b>Beliebte Nachfragen und kurze Antworten:</b></p>
-<ul><li>„Müssen Sie mit der Blutkultur auf Fieber warten?“ – Nein, die Bakteriämie ist dauerhaft.</li>
-<li>„Die Kulturen sind negativ. Warum?“ – Meist vorherige Antibiotika; sonst Coxiella, Bartonellen, HACEK, Pilze oder sterile Endokarditis.</li>
-<li>„Patient mit Zahnextraktion und schmerzhaftem Knoten am Finger?“ – Osler-Knötchen, Endocarditis lenta durch Viridans-Streptokokken.</li>
-<li>„Warum schreiben Sie täglich ein EKG?“ – Um einen Abszess an der neuen PQ-Verlängerung zu erkennen.</li>
-<li>„Wer bekommt Prophylaxe?“ – Prothese, frühere Endokarditis, bestimmte angeborene Herzfehler, VAD; nur bei Zahneingriffen.</li>
-<li>„Warum so lange i.v.?“ – Schlechte Durchblutung der Klappe, geschützte und langsam wachsende Bakterien.</li></ul>
-<p><b>Häufige Fehler:</b> Antibiotikum vor der Blutkultur; nur eine Kultur; nach negativem TTE aufhören; Osler und Janeway vertauschen; Prophylaxe mit Clindamycin; Schlaganfall lysieren; Koloskopie bei S. gallolyticus vergessen.</p>
+<li><b>Embolien:</b> Risiko in den ersten zwei Wochen am höchsten; es sinkt rasch unter wirksamen Antibiotika.</li></ul>
+<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Lungenödem, Schock</b> (akute Insuffizienz)</td><td>Oberkörper hoch, Sauerstoff, Furosemid i.v., Intensivstation, Echo, Herzchirurgie. Bei Aorteninsuffizienz sind Betablocker gefährlich: Langsamer Puls lässt mehr Blut zurückfließen</td></tr>
+<tr><td><b>Schlaganfall</b></td><td>Stroke-Alarm, CT oder MRT mit Gefäßen. <b>Keine Lyse</b>, weil die Blutungsgefahr hoch ist; Thrombektomie erwägen</td></tr>
+<tr><td><b>Neuer AV-Block</b></td><td>Monitor, externe Stimulation bereit, sofort TEE, Herzchirurgie</td></tr>
+<tr><td><b>Septischer Schock</b></td><td>Volumen, Noradrenalin, Antibiotikum innerhalb einer Stunde</td></tr></table>
+<p>Ohne Hirnblutung eine nötige Herz-OP nicht verschieben. Nach großer Hirnblutung wartet man meist etwa 4 Wochen.</p>
+<p class="kt"><b>Merke:</b> Schlaganfall mit Fieber und Herzgeräusch: keine Lyse, bevor an Endokarditis gedacht wurde.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Risiko und Eintrittspforte → Fieber plus neues Geräusch → Hautzeichen → drei Blutkulturpaare → TTE, TEE → Duke → Antibiotika mit Dauer → OP-Gründe → Prophylaxe.</p>
+<ul><li>„Kulturen negativ?“ – Meist vorherige Antibiotika; sonst Coxiella, Bartonellen, HACEK, Pilze oder steril.</li>
+<li>„Warum täglich EKG?“ – Eine neue PQ-Verlängerung zeigt den Abszess.</li></ul>
+<p><b>Häufige Fehler:</b> Antibiotikum vor Blutkultur, nach negativem TTE aufhören, Osler und Janeway vertauschen, Prophylaxe mit Clindamycin, Koloskopie vergessen.</p>
 <p class="kt"><b>Merke:</b> Blutkultur → Echo → Duke → Antibiotika → Team → OP-Frage → Prophylaxe.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ANA</dt><dd>antinukleäre Antikörper</dd><dt>BSG</dt><dd>Blutsenkungsgeschwindigkeit</dd><dt>CK</dt><dd>Kreatinkinase</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>HACEK</dt><dd>Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella</dd><dt>MRSA</dt><dd>Methicillin-resistenter Staphylococcus aureus</dd><dt>MSSA</dt><dd>Methicillin-sensibler Staphylococcus aureus</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>PCT</dt><dd>Procalcitonin</dd><dt>PET-CT</dt><dd>Positronen-Emissions-Tomographie mit CT</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TAVI</dt><dd>Transkatheter-Aortenklappenimplantation</dd><dt>TEE</dt><dd>transösophageale Echokardiographie</dd><dt>TTE</dt><dd>transthorakale Echokardiographie</dd><dt>VAD</dt><dd>Ventricular Assist Device (Herzunterstützungssystem)</dd></dl>` }
   ],

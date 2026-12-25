@@ -10,199 +10,165 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 359–363', 'Lernkarten S. 329–332', '444 S. 380–382 (Differenzialdiagnose akuter Bauchschmerz)', 'Innere Medizin in Frage und Antwort S. 26–27', 'Lehrbuch KP Medizin S. 40, 186–187', 'Last Minute Pharmakologie S. 97'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>Colitis ulcerosa</b> ist eine chronische Entzündung der Dickdarmschleimhaut, die in Schüben verläuft. Der Name beschreibt sie: „Colitis“ heißt Dickdarmentzündung, „ulcerosa“ heißt mit Geschwüren. Sie beginnt praktisch immer im <b>Enddarm (Rektum)</b> und steigt von dort <b>ohne Lücke</b> nach oben. Zusammen mit dem Morbus Crohn gehört sie zu den chronisch-entzündlichen Darmerkrankungen (CED). Am häufigsten beginnt sie zwischen 20 und 35 Jahren, ein kleinerer Gipfel liegt nach dem 60. Lebensjahr. Frauen und Männer erkranken etwa gleich oft.</p>
-<p class="kt"><b>Merke:</b> Colitis ulcerosa = nur Dickdarm, immer ab Rektum, lückenlos nach oben, nur oberflächliche Schichten.</p>
-<p><b>Warum das Thema für Sie wichtig ist:</b> Die meisten Patienten werden ambulant behandelt. Gefährlich ist der <b>schwere Schub</b>: Er kann innerhalb weniger Tage zu Megakolon, Durchbruch und Tod führen. Als Stationsarzt müssen Sie drei Fragen sicher beantworten: <b>Wie schwer ist der Schub?</b> <b>Ist es vielleicht eine Infektion?</b> <b>Wirkt das Kortison nach drei Tagen – oder brauchen wir einen anderen Plan?</b></p>
-<p class="kt"><b>Merke:</b> Der schwere Schub ist ein Notfall mit festem Zeitplan: Tag 1 Kortison, etwa Tag 3 entscheiden.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Anatomie des Dickdarms</b> von unten nach oben: Rektum (Enddarm) → Sigma → Colon descendens (links) → linke Flexur → Querkolon → rechte Flexur → Colon ascendens → Zökum. Danach folgt das terminale Ileum. Diese Reihenfolge müssen Sie kennen, weil die Colitis genau diesen Weg nimmt und weil davon abhängt, welches Medikament den Ort erreicht.</p>
-<p><b>Aufgabe des Dickdarms:</b> Er entzieht dem Stuhl Wasser und Salz und speichert ihn. Das Rektum meldet, dass es voll ist. Ist es entzündet, meldet es auch bei wenig Inhalt „voll“ und kann sich nicht dehnen. Der Patient muss dann sofort und oft vergeblich zur Toilette (<b>imperativer Stuhldrang</b> und <b>Tenesmen</b>, schmerzhafter Stuhldrang). Nährstoffe nimmt dagegen der Dünndarm auf. Weil er gesund bleibt, sind Colitis-Patienten meist normal ernährt.</p>
-<p class="kt"><b>Merke:</b> Entzündetes Rektum = ständiger, schmerzhafter Drang. Gesunder Dünndarm = meist normaler Ernährungszustand.</p>
-<p><b>Schleimhaut unter dem Mikroskop:</b> Die Dickdarmschleimhaut besteht aus dicht stehenden Drüsenschläuchen, den <b>Krypten</b>. Sammeln sich dort weiße Blutkörperchen, spricht man von Kryptitis, bei Eiter in der Drüse von einem <b>Kryptenabszess</b>. Nach langer Entzündung stehen die Krypten ungeordnet: Diese Architekturstörung zeigt dem Pathologen, dass die Krankheit chronisch ist und keine kurze Infektion.</p>
-<p class="kt"><b>Merke:</b> Kryptenabszess = Eiter in der Drüse. Gestörte Kryptenarchitektur = chronisch, spricht gegen eine frische Infektion.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Entstehung:</b> Die genaue Ursache ist unbekannt. Bei erblicher Veranlagung ist die Schleimhautbarriere gestört, die Darmbakterien sind verändert, und das Immunsystem reagiert dauerhaft zu stark. Die Entzündung bleibt in <b>Mukosa und Submukosa</b>. Dort liegen viele kleine Gefäße; deshalb blutet die Colitis, macht aber kaum Fisteln.</p>
-<p><b>Einflüsse:</b> Schmerzmittel vom Typ NSAR (z. B. Ibuprofen) und Darminfektionen können Schübe auslösen. Rauchen und eine frühe Entfernung des Wurmfortsatzes gehen statistisch mit weniger Colitis einher. Nach einem Rauchstopp kann sogar ein Schub kommen. Trotzdem raten Sie <b>nie</b> zum Rauchen, denn Herzinfarkt, Krebs und Gefäßschäden wiegen viel schwerer.</p>
-<p class="kt"><b>Merke:</b> Oberflächliche Entzündung → Blut und Schleim. Tiefe Entzündung (Crohn) → Fisteln und Engstellen.</p>
-<p><b>Ausdehnung nach der Montreal-Klassifikation:</b> Sie bestimmt die Form des Medikaments und das spätere Krebsrisiko.</p>
-<table><tr><th>Stufe</th><th>Befallen</th><th>Was örtlich dorthin gelangt</th></tr>
-<tr><td><b>E1</b> Proktitis</td><td>nur Rektum</td><td>Zäpfchen</td></tr>
-<tr><td><b>E2</b> Linksseitenkolitis</td><td>bis höchstens zur linken Flexur</td><td>Schaum (etwa bis zum Sigma) oder Einlauf (bis etwa zur linken Flexur)</td></tr>
-<tr><td><b>E3</b> ausgedehnte Kolitis, Pankolitis</td><td>über die linke Flexur hinaus bis zum ganzen Dickdarm</td><td>Tabletten nötig, dazu Einlauf</td></tr></table>
-<p>Bei Pankolitis ist manchmal auch das letzte Stück Dünndarm leicht entzündet, wohl durch zurücklaufenden Darminhalt. Das heißt <b>Backwash-Ileitis</b> und ist kein Crohn.</p>
-<p class="kt"><b>Merke:</b> E1 Zäpfchen, E2 Einlauf plus Tablette, E3 Tablette plus Einlauf.</p>
-<p><b>Verlauf:</b> Am häufigsten ist der Wechsel von Schub und Ruhe (chronisch-rezidivierend). Seltener ist die Entzündung nie ganz weg (chronisch-kontinuierlich). Der <b>akut-fulminante</b> Verlauf beginnt plötzlich mit massivem blutigem Durchfall, Fieber und Kreislaufschwäche. <b>Remission</b> bedeutet: kein Durchfall, kein Blut, keine Beschwerden; dazu möglichst eine abgeheilte Schleimhaut in der Spiegelung.</p>
-<p class="kt"><b>Merke:</b> Ziel ist nicht nur „kein Durchfall“, sondern auch abgeheilte Schleimhaut – das senkt Rückfälle und Krebsrisiko.</p>` },
-    { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Warum sie entsteht</th></tr>
-<tr><td><b>Blutig-schleimiger Durchfall</b>, oft viele kleine Portionen, auch nachts</td><td>Geschwüre bluten, die Schleimhaut bildet Schleim und nimmt kein Wasser auf</td></tr>
-<tr><td>Stuhldrang, Tenesmen</td><td>entzündetes Rektum</td></tr>
-<tr><td>Krämpfe im <b>linken</b> Unterbauch, vor allem vor dem Stuhlgang</td><td>Dort liegen Sigma und Colon descendens; nach der Entleerung lässt der Schmerz nach</td></tr>
-<tr><td>Müdigkeit, Blässe, Luftnot</td><td>Blutverlust und Eisenmangel</td></tr>
-<tr><td>Fieber, Herzrasen, Gewichtsverlust</td><td>schwere Entzündung, die den ganzen Körper betrifft</td></tr>
-<tr><td>Bei reiner Proktitis: Blut <b>auf</b> dem Stuhl, sogar Verstopfung</td><td>Nur das Rektum ist krank, darüber staut sich normaler Stuhl</td></tr></table>
-<p class="kt"><b>Merke:</b> Blut + Schleim + Drang über Wochen = an Colitis ulcerosa denken. Bei Proktitis kann Durchfall ganz fehlen und wird leicht mit Hämorrhoiden verwechselt.</p>
-<p><b>Beschwerden außerhalb des Darms:</b></p>
-<table><tr><th>Organ</th><th>Befund</th><th>Läuft mit dem Darm?</th></tr>
-<tr><td>Gallenwege</td><td><b>primär sklerosierende Cholangitis (PSC)</b>: oft lange stumm, alkalische Phosphatase (AP) und Gamma-GT hoch, später Juckreiz und Gelbsucht</td><td>nein; bleibt auch nach Entfernung des Dickdarms</td></tr>
-<tr><td>Gelenke</td><td>Schwellung großer Gelenke</td><td>meist ja</td></tr>
-<tr><td>Wirbelsäule</td><td>Spondylitis ankylosans, Sakroiliitis (oft HLA-B27 positiv)</td><td>nein</td></tr>
-<tr><td>Haut</td><td>Erythema nodosum / Pyoderma gangraenosum</td><td>meist ja / nicht zuverlässig</td></tr>
-<tr><td>Auge</td><td>Episkleritis / Uveitis (Schmerz, Sehstörung: sofort Augenarzt)</td><td>ja / nein</td></tr>
-<tr><td>Gefäße</td><td>Beinvenenthrombose, Lungenembolie</td><td>ja, im schweren Schub am häufigsten</td></tr></table>
-<p>In einer Quelle steht, die Beschwerden außerhalb des Darms seien immer unabhängig von der Darmaktivität. Das stimmt nur für einen Teil (Tabelle).</p>
-<p class="kt"><b>Merke:</b> Colitis + hohe AP = an PSC denken. PSC und Colitis zusammen bedeuten hohes Krebsrisiko in Darm und Gallenwegen.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie wollen drei Dinge wissen: Ist es entzündlich? Wie schwer ist es? Gibt es eine andere Erklärung, vor allem eine Infektion? Die Zahl der <b>blutigen</b> Stühle in 24 Stunden brauchen Sie genau, denn sie entscheidet über den Schweregrad.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Stuhl</td><td>„Wie oft waren Sie in den letzten 24 Stunden auf der Toilette? Bei wie vielen Malen war Blut dabei? Müssen Sie nachts aufstehen?“</td><td>≥ 6 blutige Stühle → möglicherweise schwerer Schub</td></tr>
-<tr><td>Blut</td><td>„Ist das Blut hellrot oder dunkel? Liegt es auf dem Stuhl oder ist es vermischt? Ist Schleim dabei?“</td><td>aufgelagert → Rektum oder Hämorrhoiden; vermischt mit Schleim → Kolitis</td></tr>
-<tr><td>Drang</td><td>„Schaffen Sie es rechtzeitig zur Toilette? Haben Sie Drang, obwohl nichts kommt?“</td><td>Rektumbefall; belastet Beruf und Alltag stark</td></tr>
-<tr><td>Beginn</td><td>„Seit wann? Hatten Sie das schon einmal?“</td><td>über vier Wochen oder in Schüben → CED</td></tr>
-<tr><td>Allgemein</td><td>„Hatten Sie Fieber, Herzklopfen, Schwindel beim Aufstehen? Haben Sie abgenommen?“</td><td>Zeichen der Schwere</td></tr>
-<tr><td>Infektion</td><td>„Haben Sie in den letzten drei Monaten Antibiotika genommen? Waren Sie auf Reisen? Ist jemand in Ihrer Umgebung krank? Haben Sie rohes Fleisch gegessen?“</td><td>C. difficile, Amöben, Campylobacter, EHEC</td></tr>
-<tr><td>Auslöser</td><td>„Welche Schmerzmittel nehmen Sie? Haben Sie kürzlich mit dem Rauchen aufgehört? Haben Sie Ihre Medikamente abgesetzt?“</td><td>NSAR, Rauchstopp, vergessenes Mesalazin</td></tr>
-<tr><td>Organe</td><td>„Haben Sie Juckreiz, Gelenk- oder Rückenschmerzen, rote Augen, ein geschwollenes Bein?“</td><td>PSC, Arthritis, Uveitis, Thrombose</td></tr>
-<tr><td>Vorsorge</td><td>„Seit wann ist die Krankheit bekannt? Wann war die letzte Darmspiegelung? Gibt es Darmkrebs in der Familie?“</td><td>Beginn der Krebsüberwachung</td></tr></table>
-<p>Sprechen Sie Scham offen an: „Viele Patienten planen ihren Tag nach der nächsten Toilette. Wie ist das bei Ihnen?“</p>
-<p class="kt"><b>Merke:</b> Immer fragen: Zahl der blutigen Stühle in 24 Stunden, nachts, Fieber, Antibiotika, NSAR.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Bei leichter Colitis ist die Untersuchung oft unauffällig. Bei schwerer Colitis suchen Sie gezielt nach Gefahr.</p>
-<table><tr><th>Schritt</th><th>Was Sie tun</th><th>Was der Befund bedeutet</th></tr>
-<tr><td>Vitalwerte</td><td>Puls, Blutdruck, Temperatur, Atemfrequenz</td><td>Puls über 90/min und Temperatur über 37,8 °C sind Kriterien des schweren Schubs</td></tr>
-<tr><td>Inspektion</td><td>Schleimhäute, Augen, Haut, Bauchform, beide Beine</td><td>Blässe, trockene Zunge; geblähter Bauch = Warnzeichen; einseitig dickes Bein = Thrombose</td></tr>
-<tr><td>Auskultation</td><td>vor dem Tasten eine Minute hören</td><td>lebhaft = Durchfall; <b>leise oder still</b> = drohendes Megakolon</td></tr>
-<tr><td>Palpation</td><td>sanft, rechts beginnen, Schmerz links zuletzt</td><td>Druckschmerz im Verlauf des Dickdarms; Abwehrspannung = Perforation oder Bauchfellentzündung</td></tr>
-<tr><td>Bauchumfang</td><td>Maßband auf Nabelhöhe, Stelle markieren</td><td>Zunahme von Tag zu Tag = Megakolon</td></tr>
-<tr><td>Digital-rektale Untersuchung (DRU)</td><td>nach Erklärung und Einwilligung</td><td>Blut und Schleim am Handschuh, Schmerz; Fisteln sprechen eher für Crohn</td></tr></table>
-<p><b>Vorsicht:</b> Kortison und starke Schmerzmittel dämpfen Schmerz und Fieber. Ein weicher Bauch unter Prednisolon schließt eine Perforation nicht aus. Achten Sie deshalb auf Puls, Bauchumfang und CRP.</p>
-<p class="kt"><b>Merke:</b> Weniger Durchfall bei dickerem, stillem Bauch ist <b>keine</b> Besserung, sondern Verdacht auf Megakolon.</p>` },
-    { h: '7. Diagnostik', html: `<p>Auch hier gibt es keinen einzelnen beweisenden Test. Die Diagnose entsteht aus typischem Verlauf, <b>negativer Erregersuche</b>, Spiegelung und Gewebe.</p>
-<table><tr><th>Test</th><th>Warum</th><th>Was Sie erwarten und daraus machen</th></tr>
-<tr><td>Blutbild</td><td>Blutverlust, Entzündung</td><td>Hämoglobin (Hb) ↓, Leukozyten und Thrombozyten ↑</td></tr>
-<tr><td>C-reaktives Protein (CRP), Blutsenkung (BSG)</td><td>Schweregrad, Verlauf</td><td>bei Proktitis oft normal; steigendes CRP unter Kortison = schlecht</td></tr>
-<tr><td>Kalium, Magnesium, Kreatinin</td><td>Durchfall verliert Salze</td><td>niedriges Kalium lähmt den Darm und fördert ein Megakolon → ausgleichen</td></tr>
-<tr><td>Albumin</td><td>Eiweißverlust</td><td>niedrig = schwerer Verlauf</td></tr>
-<tr><td>AP, Gamma-GT, Bilirubin</td><td>PSC</td><td>erhöht → Ultraschall und Magnetresonanz-Cholangiopankreatikographie (MRCP)</td></tr>
-<tr><td>Ferritin, Transferrinsättigung</td><td>Eisenmangel</td><td>niedrig → Eisen, im Schub i. v.</td></tr>
-<tr><td>Stuhl: Bakterien, C. difficile, nach Reisen Amöben</td><td>Infektion kann genauso aussehen</td><td>bei <b>jedem</b> Schub, nicht nur beim ersten</td></tr>
-<tr><td>Calprotectin im Stuhl</td><td>Maß für die Entzündung im Darm</td><td>zeigt Verlauf ohne Spiegelung; unterscheidet nicht zwischen Infektion und CED</td></tr></table>
-<p>p-ANCA ist bei etwa 60–70 % positiv, kommt aber auch beim Crohn vor. Der Test gehört nicht zur Routine; er kann im Einzelfall helfen, wenn die Unterscheidung schwierig bleibt.</p>
-<p class="kt"><b>Merke:</b> Kein Schub ohne Test auf C. difficile. Kalium im schweren Schub täglich kontrollieren.</p>
-<p><b>Ileokoloskopie mit Stufenbiopsien</b> (Proben aus Ileum, allen Dickdarmabschnitten und Rektum):</p>
-<ul><li><b>Akut:</b> Rötung, Schwellung, die normalen feinen Gefäße sind nicht mehr zu sehen, Blutung schon bei Berührung, flache Geschwüre mit Fibrin.</li>
-<li><b>Chronisch:</b> Pseudopolypen (stehen gebliebene Schleimhautinseln) und Verlust der Falten (Haustren): „Fahrradschlauch“.</li>
-<li><b>Muster:</b> lückenlos ab dem Rektum. Nach örtlicher Therapie kann das Rektum besser aussehen; das täuscht einen Crohn vor.</li>
-<li><b>Histologie:</b> Kryptitis, Kryptenabszesse, gestörte Kryptenarchitektur, nur Mukosa und Submukosa, keine Granulome.</li></ul>
-<p>Bei der Erstdiagnose spiegelt man das terminale Ileum mit, um einen Crohn nicht zu übersehen. <b>Im schweren Schub</b> gilt eine andere Regel: nur eine kurze, vorsichtige Spiegelung von Rektum und Sigma ohne Abführmittel und mit wenig Luft, am besten in den ersten 24 Stunden. Eine komplette Koloskopie könnte die Wand zerreißen. Die Biopsie dient auch der Suche nach dem Zytomegalievirus (CMV).</p>
-<p class="kt"><b>Merke:</b> Normaler Fall: komplette Ileokoloskopie mit Stufenbiopsien. Schwerer Schub: nur Sigmoidoskopie.</p>
-<p><b>Bildgebung:</b> Der Ultraschall zeigt verdickte Dickdarmwand und Ausdehnung und eignet sich gut zur Verlaufskontrolle. Eine <b>Abdomenübersicht</b> (einfaches Röntgenbild) machen Sie bei jedem schweren Schub. Gefragt wird: Ist das Querkolon weiter als 6 cm? Gibt es freie Luft? Bei Verdacht auf Perforation oder Megakolon folgt ein CT. Der Doppelkontrast-Einlauf ist Prüfungsgeschichte (Fahrradschlauch, Kragenknopfulzera) und im schweren Schub gefährlich.</p>
-<p class="kt"><b>Merke:</b> Schwerer Schub → Röntgen-Abdomenübersicht am ersten Tag: über 6 cm oder freie Luft = Chirurgie sofort.</p>
-<p><b>Schweregrad nach Truelove und Witts</b> – das wichtigste Schema dieses Themas:</p>
-<table><tr><th></th><th>Leicht</th><th>Mittelschwer</th><th>Schwer</th><th>Fulminant</th></tr>
-<tr><td>Blutige Stühle pro Tag</td><td>unter 4</td><td>4 bis 5</td><td><b>6 oder mehr</b></td><td>über 10, ständige Blutung</td></tr>
-<tr><td>Körper</td><td>kein Fieber, Puls normal</td><td>höchstens gering verändert</td><td>dazu <b>mindestens eines</b>: Temperatur &gt; 37,8 °C, Puls &gt; 90/min, Hb &lt; 10,5 g/dl, BSG &gt; 30 mm/h</td><td>septisches Bild, geblähter Bauch</td></tr>
-<tr><td>Ort</td><td>ambulant</td><td>meist ambulant</td><td><b>stationär</b></td><td>Intensivstation, Chirurgie</td></tr></table>
-<p>Der <b>Mayo-Score</b> (0–12 Punkte) zählt Stuhlfrequenz, Blutung, Spiegelungsbild und ärztliches Urteil. Er steht oft im Koloskopiebefund.</p>
-<p class="kt"><b>Merke:</b> Sechs blutige Stühle plus ein Zeichen (Fieber, Puls, Hb, BSG) = schwer = stationär.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Die ausführliche Gegenüberstellung mit dem Morbus Crohn finden Sie im Thema „Morbus Crohn“, Abschnitt 8. Hier der Kern und die übrigen Ursachen von blutigem Durchfall:</p>
-<table class="mix"><tr><th>Krankheit</th><th>Typische Lage und Hinweise</th><th>Unterscheidender Befund</th></tr>
-<tr><td><b>Colitis ulcerosa</b></td><td>jung, Wochen bis Jahre, Blut und Schleim, Drang</td><td>lückenlos ab Rektum, Kryptenabszesse, keine Granulome</td></tr>
-<tr><td><b>Morbus Crohn</b></td><td>rechter Unterbauch, meist kein Blut, Fisteln, Gewichtsverlust</td><td>herdförmig, ganze Wand, Granulome, Ileum betroffen</td></tr>
-<tr><td><b>Infektiöse Kolitis</b> (Campylobacter, Salmonellen, Shigellen, EHEC)</td><td>Beginn in Tagen, Fieber, Mitkranke</td><td>Erreger im Stuhl, normale Kryptenarchitektur. EHEC: kaum Fieber, an hämolytisch-urämisches Syndrom denken</td></tr>
-<tr><td><b>C.-difficile-Infektion</b></td><td>nach Antibiotika, meist wässrig; kann auch eine Colitis überlagern</td><td>Toxin im Stuhl</td></tr>
-<tr><td><b>Amöbenkolitis</b></td><td>Tropenreise, blutig-schleimig</td><td>Stuhl-PCR; Kortison wäre gefährlich</td></tr>
-<tr><td><b>Ischämische Kolitis</b></td><td>älter, Gefäßkrankheit, plötzlich Schmerz links, dann Blut</td><td>linke Flexur betroffen, <b>Rektum frei</b></td></tr>
-<tr><td><b>Mikroskopische Kolitis</b></td><td>ältere Frauen, wässrig, <b>kein Blut</b></td><td>Spiegelung normal, nur Biopsie auffällig</td></tr>
-<tr><td><b>Divertikulitis</b></td><td>links unten, Fieber, oft Verstopfung</td><td>Ultraschall oder CT</td></tr>
-<tr><td><b>Strahlenkolitis</b></td><td>Bestrahlung im Becken, auch vor Jahren</td><td>Vorgeschichte, erweiterte Gefäße</td></tr>
-<tr><td><b>Darmkrebs</b></td><td>über 50, wechselnder Stuhlgang, Gewichtsverlust</td><td>Tumor, Biopsie</td></tr>
-<tr><td><b>Hämorrhoiden</b></td><td>hellrotes Blut am Papier, kein Durchfall</td><td>Proktoskopie; trotzdem Darmkrebs ausschließen</td></tr></table>
-<p class="kt"><b>Merke:</b> Rektum entzündet und lückenlos → Colitis. Rektum frei → Crohn oder Ischämie. Kein Blut → mikroskopische Kolitis oder Reizdarm.</p>` },
-    { h: '9. Therapie', html: `<p>Zwei Fragen bestimmen die Therapie: <b>Wie weit reicht die Entzündung?</b> (Form des Medikaments) und <b>Wie schwer ist der Schub?</b> (Stärke des Medikaments). Man steigt stufenweise auf.</p>
-<p><b>Stufe 1 – leichter bis mäßiger Schub: Mesalazin (5-Aminosalicylsäure, 5-ASA).</b> Es wirkt örtlich an der Schleimhaut. Weil es schon im Dünndarm aufgenommen würde, sind Tabletten so gebaut, dass sie es erst im Dickdarm freisetzen. Der Patient darf sie nicht zerkauen.</p>
-<table><tr><th>Ausdehnung</th><th>Therapie</th><th>Warum</th></tr>
-<tr><td>Proktitis</td><td>Mesalazin-<b>Zäpfchen</b> 1 g 1 × täglich abends</td><td>höchste Konzentration genau am Ort, kaum Nebenwirkungen</td></tr>
-<tr><td>Linksseitenkolitis</td><td>Einlauf oder Schaum mindestens 1 g/Tag <b>plus</b> Tabletten mindestens 3 g/Tag</td><td>Die Kombination wirkt besser als eines allein</td></tr>
-<tr><td>Ausgedehnte Kolitis</td><td>Tabletten mindestens 3 g/Tag <b>plus</b> Einlauf</td><td>Tabletten für oben, Einlauf für das stark betroffene Rektum</td></tr></table>
-<p>Die europäische ECCO-Leitlinie (2026) nennt für Tabletten mindestens 2 g/Tag, in Deutschland sind mindestens 3 g/Tag im Schub üblich. <b>Nebenwirkungen:</b> Kopfschmerz, Übelkeit, selten Pankreatitis und <b>Nierenentzündung</b> – deshalb Kreatinin vor Beginn und regelmäßig danach. <b>Nicht geben</b> bei Allergie gegen Salicylate und bei schwerer Nieren- oder Leberschwäche. Wird der Durchfall unter Mesalazin schlimmer, kann das Mittel selbst schuld sein.</p>
-<p class="kt"><b>Merke:</b> Mesalazin ist die Basis: örtlich und oral zusammen ist am besten. Kreatinin kontrollieren.</p>
-<p><b>Stufe 2 – Mesalazin reicht nicht:</b> Kortison örtlich (z. B. Budesonid-Schaum) oder <b>Budesonid-MMX 9 mg</b> morgens für bis zu 8 Wochen. Diese Tablette löst sich über den ganzen Dickdarm auf und belastet den Körper wenig.</p>
-<p><b>Stufe 3 – mittelschwer bis schwer, ambulant möglich:</b> <b>Prednisolon</b> 40–60 mg/Tag bzw. 1 mg/kg KG morgens. Danach ausschleichen, z. B. wöchentlich 10 mg weniger, ab 20 mg wöchentlich 5 mg weniger. Kortison ist nie Dauertherapie (Osteoporose, Diabetes, Infektionen, Grauer Star).</p>
-<p class="kt"><b>Merke:</b> Mesalazin → Budesonid-MMX oder örtliches Kortison → Prednisolon. Kortison immer mit Ausschleichplan verordnen.</p>
-<p><b>Stufe 4 – Kortison wirkt nicht oder geht nicht weg:</b> Alle folgenden Mittel sind für die mittelschwere bis schwere Colitis zugelassen. Vorher Tuberkulose, Hepatitis B und Impfstatus prüfen (Begründung im Thema „Morbus Crohn“, Abschnitt 9).</p>
-<table><tr><th>Gruppe</th><th>Beispiel mit Dosis</th><th>Beachten</th></tr>
-<tr><td>Anti-TNF</td><td>Infliximab 5 mg/kg i. v. Woche 0, 2, 6, dann alle 8 Wochen; Adalimumab 160 mg, 80 mg, dann 40 mg s. c. alle 2 Wochen; Golimumab</td><td>Tuberkulose, Hepatitis B, Herzinsuffizienz</td></tr>
-<tr><td>Integrin-Antikörper</td><td>Vedolizumab 300 mg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>wirkt im Darm, wenig Infektionen; ECCO bevorzugt ihn vor Adalimumab</td></tr>
-<tr><td>IL-12/23, IL-23</td><td>Ustekinumab etwa 6 mg/kg i. v., dann 90 mg s. c. alle 8–12 Wochen; Mirikizumab, Risankizumab, Guselkumab</td><td>gute Verträglichkeit</td></tr>
-<tr><td>JAK-Hemmer (Tabletten)</td><td>Upadacitinib 45 mg/Tag für 8 Wochen, dann 15–30 mg; Tofacitinib 2 × 10 mg für 8 Wochen, dann 2 × 5 mg; Filgotinib 200 mg/Tag</td><td>schnell; Thrombose, Herzinfarkt, Gürtelrose, Krebs: ab 65 Jahren, bei Rauchern und Herz-Kreislauf-Risiko nur ohne Alternative; nicht in der Schwangerschaft</td></tr>
-<tr><td>S1P-Modulatoren (Tabletten)</td><td>Ozanimod (langsam auf 0,92 mg steigern), Etrasimod 2 mg/Tag</td><td>vorher EKG (langsamer Puls, AV-Block), Augenkontrolle (Makulaödem) je nach Risiko, Varizellen-Schutz prüfen</td></tr>
-<tr><td>Thiopurine</td><td>Azathioprin 2–2,5 mg/kg/Tag</td><td>nur zur Erhaltung, nicht im Schub; TPMT, Blutbild, Leber; nicht mit Allopurinol</td></tr></table>
-<p>Beginnt eine solche Therapie, kann Mesalazin in Tablettenform laut ECCO (2026) meist beendet werden.</p>
-<p class="kt"><b>Merke:</b> Die Auswahl erfolgt nach Begleiterkrankungen, Tempo und Wunsch des Patienten. JAK-Hemmer: an Thrombose und Herz denken. S1P: vorher EKG.</p>
-<p><b>Der schwere Schub im Krankenhaus – Zeitplan:</b></p>
-<table><tr><th>Zeit</th><th>Maßnahme</th><th>Warum</th></tr>
-<tr><td>Stunde 0–6</td><td>Vitalwerte, Labor, Stuhl auf Erreger und C. difficile, Abdomenübersicht, Volumen, Kalium ersetzen</td><td>Gefahr erkennen, Infektion suchen</td></tr>
-<tr><td>Tag 1</td><td><b>Methylprednisolon 60 mg/Tag i. v.</b> (etwa 0,8–1 mg/kg), alternativ Prednisolon 1 mg/kg i. v. oder Hydrocortison 100 mg 4 × täglich</td><td>erste Wahl; nicht auf die Stuhlkultur warten. Höhere Dosen bringen nichts</td></tr>
-<tr><td>Tag 1</td><td><b>Thromboseprophylaxe</b>, z. B. Enoxaparin 40 mg s. c. täglich, <b>trotz</b> blutiger Stühle</td><td>Gerinnselrisiko ist hoch, die Blutung nimmt dadurch kaum zu; Ausnahme: kreislaufwirksame Blutung</td></tr>
-<tr><td>Tag 1</td><td>Absetzen: <b>Loperamid, Opioide, Butylscopolamin, NSAR</b></td><td>lähmen den Darm → Megakolon; NSAR verschlimmern</td></tr>
-<tr><td>Tag 1</td><td>Tuberkulose- und Hepatitis-B-Test, Magnesium, Cholesterin; Chirurgie informieren; Sigmoidoskopie mit Biopsie (CMV)</td><td>Damit an Tag 3 kein Test fehlt</td></tr>
-<tr><td><b>Tag 3</b></td><td>Wirkung beurteilen: <b>über 8 Stühle/Tag oder 3–8 Stühle mit CRP über 45 mg/l</b> = schlechte Aussicht (etwa 85 % Operation in alten Daten)</td><td>zu langes Warten erhöht die Sterblichkeit</td></tr>
-<tr><td>Tag 3–5</td><td><b>Rettungstherapie:</b> Infliximab 5 mg/kg i. v. <b>oder</b> Ciclosporin 2 mg/kg/Tag i. v. (Spiegel, Nierenwerte, Blutdruck)</td><td>beide gleich wirksam</td></tr>
-<tr><td>etwa 7 Tage danach</td><td>keine Besserung → <b>Kolektomie</b>; bei Perforation, Megakolon ohne Besserung oder schwerer Blutung sofort</td><td>Operation rettet Leben und ist kein Versagen</td></tr></table>
-<p>Essen darf der Patient, wenn kein Megakolon und keine Operation droht; Fasten heilt die Colitis nicht. <b>Antibiotika</b> nur bei Verdacht auf Infektion, Megakolon oder Perforation. Mesalazin-Tabletten zusätzlich zu Kortison i. v. bringen laut ECCO (2026) keinen Vorteil. Ciclosporin meidet man bei Nierenschwäche, schlecht eingestelltem Blutdruck, sehr niedrigem Cholesterin oder Magnesium (Krampfanfälle).</p>
-<p class="kt"><b>Merke:</b> Tag 1: Kortison i. v., Heparin, keine Darmbremser, Chirurgie anrufen. Tag 3: Stühle und CRP → bei fehlender Wirkung Infliximab oder Ciclosporin, sonst Operation.</p>
-<p><b>Remission erhalten:</b></p>
-<ul><li>Nach leichtem bis mäßigem Schub: <b>Mesalazin</b> weiter, bei Proktitis als Zäpfchen, sonst oral (ECCO: mindestens 2 g/Tag), in der Regel mindestens zwei Jahre, bei ausgedehntem Befall meist dauerhaft.</li>
-<li>Bei Unverträglichkeit: das Bakterienpräparat <b>E. coli Nissle</b>.</li>
-<li>Bei häufigen Schüben oder Steroidabhängigkeit: Biologikum, Tablette aus Stufe 4 oder Azathioprin.</li>
-<li>Nach einem schweren Schub: nicht nur Mesalazin oder nur Azathioprin. ECCO (2026) bevorzugt Infliximab plus Azathioprin. <span class="tag new">NEU</span></li></ul>
-<p class="kt"><b>Merke:</b> Wer die Ruhephase mit einem Biologikum erreicht, behält es bei. Nach schwerem Schub genügt Mesalazin allein nicht.</p>
-<p><b>Operation:</b> Weil nur der Dickdarm krank ist, beseitigt seine Entfernung die Darmkrankheit. Die PSC und die Entzündung der Wirbelsäule bleiben aber.</p>
-<table><tr><th>Lage</th><th>Verfahren</th></tr>
-<tr><td>geplant</td><td><b>Restaurative Proktokolektomie</b>: Dickdarm und Rektum heraus, aus Dünndarm wird ein Beutel (Pouch) geformt und mit dem After verbunden (ileoanale Pouch-Anastomose, IPAA). Oft schützt für einige Wochen ein vorübergehender künstlicher Ausgang (Ileostoma) die Naht</td></tr>
-<tr><td>Notfall</td><td><b>Subtotale Kolektomie</b> mit endständigem Ileostoma; das Rektum bleibt zunächst, der Pouch folgt nach Monaten. Warum? Eine große Beckenoperation wäre beim schwer Kranken unter Kortison zu riskant</td></tr>
-<tr><td>schwacher Schließmuskel oder Wunsch</td><td>Proktokolektomie mit dauerhaftem Ileostoma (selten Kock-Pouch)</td></tr></table>
-<p>Aufklären müssen Sie über: etwa vier bis acht Stühle am Tag, nächtliches Schmieren, Pouchitis, Nahtundichtigkeit, Störung der Sexualfunktion und verminderte Fruchtbarkeit bei Frauen. <b>Pouchitis</b> (Entzündung des Beutels) macht wieder Durchfall und Drang; Behandlung z. B. mit Ciprofloxacin 500 mg 2 × täglich für zwei Wochen.</p>
-<p class="kt"><b>Merke:</b> Geplant → Pouch. Notfall → subtotale Kolektomie mit Ileostoma. „Geheilt“ ist der Darm, nicht die PSC.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Ambulant oder stationär?</b> Leichte und die meisten mittelschweren Schübe behandelt der Gastroenterologe in der Praxis. In die Klinik gehören: schwerer Schub nach Truelove und Witts, Versagen von Prednisolon-Tabletten, geblähter Bauch, starke Blutung, unklare Diagnose mit schwerem Krankheitsgefühl.</p>
-<p><b>Schritt 1 – Notaufnahme:</b> Vitalwerte, venöser Zugang, Blutentnahme mit Blutgruppe, Stuhlproben, Röntgen-Abdomenübersicht. Bis eine Infektion ausgeschlossen ist, Einzelzimmer mit eigener Toilette. Notieren Sie: „8 blutige Stühle/24 h, Puls 108, Temperatur 38,4 °C, Hb 9,8: schwerer Schub nach Truelove-Witts.“ So versteht jeder die Dringlichkeit.</p>
-<p><b>Schritt 2 – Oberarzt sofort informieren:</b> „Herr M., 26, Colitis ulcerosa seit zwei Jahren, schwerer Schub. Acht blutige Stühle, Fieber, Puls 108, Hb 9,8, CRP 88. Bauch weich, Querkolon 4,5 cm, keine freie Luft. C. difficile läuft. Ich möchte jetzt mit Methylprednisolon 60 mg i. v. und Enoxaparin beginnen und die Viszeralchirurgie informieren.“</p>
-<p class="kt"><b>Merke:</b> Jeder schwere Schub wird noch am Aufnahmetag mit Oberarzt und Chirurgie besprochen.</p>
-<p><b>Schritt 3 – Täglich auf Station:</b> Die Pflege führt ein <b>Stuhlprotokoll</b> (Uhrzeit, Menge, Blut) und misst mehrmals täglich Vitalwerte. Sie untersuchen zweimal am Tag den Bauch, messen den Umfang und prüfen Blutbild, CRP, Kalium und Kreatinin. Bei Verschlechterung wiederholen Sie das Röntgenbild. Sprechen Sie am ersten Tag offen über den Plan: „Wir geben Ihnen Kortison über die Vene. Nach drei Tagen sehen wir gemeinsam, ob es wirkt. Wenn nicht, gibt es ein zweites Medikament oder eine Operation. Damit Sie nicht überrascht werden, kommt auch die Chirurgin schon vorbei.“</p>
-<p><b>Schritt 4 – Die Visite am dritten Tag:</b> Stühle zählen, CRP ansehen, Entscheidung aufschreiben. Gut angesprochen → Umstellung auf Prednisolon-Tabletten, Erhaltungstherapie planen. Nicht angesprochen → Rettungstherapie noch am selben Tag. Über Infliximab, Ciclosporin und die mögliche Operation klären Sie bzw. die Chirurgie auf und dokumentieren das.</p>
-<p class="kt"><b>Merke:</b> Stuhlprotokoll, Bauchumfang und CRP entscheiden am dritten Tag – nicht das Gefühl.</p>
-<p><b>Schritt 5 – Entlassung und Arztbrief:</b> Diagnose mit Ausdehnung (E1–E3), Schweregrad, Histologie, Kortisonplan mit Datum, Erhaltungstherapie mit nächstem Termin, Impfungen, Laborkontrollen. Beispiel: „Schwerer Schub einer Colitis ulcerosa (Montreal E3), steroidrefraktär, Remission unter Infliximab. Nächste Infusion am [Datum]. Prednisolon laut Plan ausschleichen. Kontrolle von Blutbild, Leberwerten, Kreatinin und CRP in einer Woche. NSAR bitte vermeiden. Überwachungskoloskopie ab [Jahr].“</p>
-<p>Dem Patienten sagen Sie: „Nehmen Sie die Medikamente auch dann, wenn es Ihnen gut geht – sie verhindern den nächsten Schub. Nehmen Sie bei Durchfall kein Loperamid ohne Rücksprache. Kommen Sie sofort bei Fieber, dickem Bauch oder viel Blut.“</p>
-<p class="kt"><b>Merke:</b> Im Brief: Ausdehnung, Schweregrad, Kortisonplan, Erhaltung, Datum der Überwachungskoloskopie.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Toxisches Megakolon</b> – die gefürchtetste akute Komplikation. Die Entzündung greift ausnahmsweise tiefer und lähmt die Muskelschicht. Der Dickdarm wird weit, seine Wand dünn, Bakterien treten über. Definition: <b>Querkolon über 6 cm plus schweres Krankheitsbild</b> (Fieber, schneller Puls, niedriger Blutdruck, Verwirrtheit). Auslöser sind Loperamid, Opioide, Anticholinergika, niedriges Kalium und eine Koloskopie im schweren Schub.</p>
-<p><b>Vorgehen der Reihe nach:</b></p>
-<ol><li>ABCDE-Schema, Monitor, zwei venöse Zugänge, Volumen, Kalium und Magnesium ausgleichen.</li>
+    { h: '1. Einführung', html: `<p>Die <b>Colitis ulcerosa</b> ist eine chronische Entzündung der Dickdarmschleimhaut, die in Schüben verläuft. Sie beginnt im <b>Enddarm (Rektum)</b> und steigt <b>ohne Lücke</b> nach oben.</p>
+<p>Mit dem Morbus Crohn gehört sie zu den <b>chronisch-entzündlichen Darmerkrankungen (CED)</b>. Sie beginnt meist zwischen 20 und 35 Jahren, seltener nach dem 60. Lebensjahr.</p>
+<p>Gefährlich ist der <b>schwere Schub</b>: In wenigen Tagen drohen Megakolon, Darmdurchbruch und Tod.</p>
+<p class="kt"><b>Merke:</b> Drei Fragen: Wie schwer ist der Schub? Ist es eine Infektion? Wirkt das Kortison am dritten Tag?</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Weg der Entzündung:</b> Rektum → Sigma → Colon descendens → linke Flexur → Querkolon → rechte Flexur → Colon ascendens → Zökum.</li>
+<li><b>Dickdarm:</b> entzieht dem Stuhl Wasser und Salz.</li>
+<li><b>Rektum:</b> meldet „voll“. Entzündet meldet es das auch bei wenig Inhalt: <b>imperativer Stuhldrang</b> und <b>Tenesmen</b> (schmerzhafter Drang).</li>
+<li><b>Dünndarm:</b> nimmt Nährstoffe auf und bleibt gesund. Daher sind die Patienten meist normal ernährt.</li>
+<li><b>Krypten:</b> Drüsenschläuche der Schleimhaut. Eiter darin heißt <b>Kryptenabszess</b>.</li></ul>
+<p class="kt"><b>Merke:</b> Gestörte Kryptenarchitektur heißt chronisch und spricht gegen eine frische Infektion.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Ursache:</b> unbekannt. Veranlagung, gestörte Schleimhautbarriere und veränderte Darmbakterien reizen das Immunsystem dauerhaft.</li>
+<li><b>Tiefe:</b> nur <b>Mukosa und Submukosa</b>. Dort liegen viele kleine Gefäße, deshalb Blut, aber kaum Fisteln.</li>
+<li><b>Auslöser:</b> NSAR wie Ibuprofen, Darminfektionen, Rauchstopp. Trotzdem nie zum Rauchen raten: Herzinfarkt, Krebs.</li></ul>
+<p>Die <b>Montreal-Klassifikation</b> beschreibt die Ausdehnung. Sie bestimmt Arzneiform und Krebsrisiko:</p>
+<table><tr><th>Stufe</th><th>Befallen</th><th>Was dorthin gelangt</th></tr>
+<tr><td><b>E1</b> Proktitis</td><td>Nur Rektum</td><td>Zäpfchen</td></tr>
+<tr><td><b>E2</b> Linksseitenkolitis</td><td>Höchstens bis zur linken Flexur</td><td>Schaum oder Einlauf, plus Tablette</td></tr>
+<tr><td><b>E3</b> Ausgedehnte Kolitis</td><td>Über die linke Flexur hinaus, bis Pankolitis</td><td>Tablette plus Einlauf</td></tr></table>
+<ul><li><b>Backwash-Ileitis:</b> leichte Entzündung im letzten Dünndarmstück bei Pankolitis. Das ist kein Crohn.</li>
+<li><b>Verlauf:</b> meist Schub und Ruhe im Wechsel, seltener dauernd aktiv oder <b>akut-fulminant</b>.</li>
+<li><b>Remission:</b> kein Durchfall, kein Blut, möglichst abgeheilte Schleimhaut. Das senkt Rückfälle und Krebsrisiko.</li></ul>
+<p class="kt"><b>Merke:</b> Oberflächliche Entzündung = Blut und Schleim. Tiefe Entzündung (Crohn) = Fisteln und Engstellen.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Warum?</th></tr>
+<tr><td><b>Blutig-schleimiger Durchfall</b>, auch nachts</td><td>Geschwüre bluten, Wasser wird nicht aufgenommen</td></tr>
+<tr><td>Stuhldrang, Tenesmen</td><td>Entzündetes Rektum</td></tr>
+<tr><td>Krämpfe im <b>linken</b> Unterbauch vor dem Stuhlgang</td><td>Dort liegen Sigma und Colon descendens</td></tr>
+<tr><td>Müdigkeit, Blässe</td><td>Blutverlust, Eisenmangel</td></tr>
+<tr><td>Fieber, Herzrasen, Gewichtsverlust</td><td>Schwere Entzündung</td></tr>
+<tr><td>Proktitis: Blut <b>auf</b> dem Stuhl, sogar Verstopfung</td><td>Darüber staut sich normaler Stuhl</td></tr></table>
+<table><tr><th>Außerhalb des Darms</th><th>Läuft mit dem Darm?</th></tr>
+<tr><td><b>Primär sklerosierende Cholangitis (PSC):</b> AP und Gamma-GT hoch, später Juckreiz, Gelbsucht</td><td>Nein, bleibt auch nach Kolektomie</td></tr>
+<tr><td>Große Gelenke; Erythema nodosum; Episkleritis</td><td>Meist ja</td></tr>
+<tr><td>Spondylitis ankylosans (oft HLA-B27 positiv); Uveitis: sofort Augenarzt</td><td>Nein</td></tr>
+<tr><td>Pyoderma gangraenosum</td><td>Nicht zuverlässig</td></tr>
+<tr><td>Beinvenenthrombose, Lungenembolie</td><td>Ja, vor allem im schweren Schub</td></tr></table>
+<p class="kt"><b>Merke:</b> Colitis plus hohe AP: an PSC denken. Zusammen bedeuten sie hohes Krebsrisiko in Darm und Gallenwegen.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wie oft waren Sie in den letzten 24 Stunden auf der Toilette? Wie oft mit Blut? Auch nachts?“</td><td>≥ 6 blutige Stühle: vielleicht schwerer Schub</td></tr>
+<tr><td>„Liegt das Blut auf dem Stuhl oder ist es vermischt? Schleim?“</td><td>Aufgelagert: Rektum, Hämorrhoiden. Vermischt: Kolitis</td></tr>
+<tr><td>„Haben Sie Drang, obwohl nichts kommt?“</td><td>Rektum befallen</td></tr>
+<tr><td>„Seit wann? Hatten Sie das schon einmal?“</td><td>Über vier Wochen oder Schübe: CED</td></tr>
+<tr><td>„Fieber, Herzklopfen, Schwindel? Abgenommen?“</td><td>Schweregrad</td></tr>
+<tr><td>„Antibiotika in den letzten drei Monaten? Reisen? Kranke in der Umgebung?“</td><td>C. difficile, Amöben, Campylobacter, EHEC</td></tr>
+<tr><td>„Welche Schmerzmittel? Rauchen beendet? Medikamente abgesetzt?“</td><td>Auslöser</td></tr>
+<tr><td>„Juckreiz, Gelenkschmerzen, rote Augen, dickes Bein?“</td><td>PSC, Arthritis, Uveitis, Thrombose</td></tr>
+<tr><td>„Wann war die letzte Darmspiegelung? Darmkrebs in der Familie?“</td><td>Krebsüberwachung</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer fragen: blutige Stühle in 24 Stunden, nachts, Fieber, Antibiotika, NSAR.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Puls über 90/min und Temperatur über 37,8 °C sprechen für einen schweren Schub.</li>
+<li><b>Ansehen:</b> Blässe, trockene Zunge, geblähter Bauch, einseitig dickes Bein.</li>
+<li><b>Abhören:</b> lebhaft = Durchfall, <b>leise oder still</b> = drohendes Megakolon.</li>
+<li><b>Tasten:</b> rechts beginnen, Schmerz links zuletzt. Abwehrspannung spricht für Perforation oder Bauchfellentzündung.</li>
+<li><b>Bauchumfang</b> auf Nabelhöhe messen, Stelle markieren.</li>
+<li><b>Digital-rektale Untersuchung (DRU)</b> nach Einwilligung: Blut, Schleim? Fisteln sprechen eher für Crohn.</li></ol>
+<p><b>Falle:</b> Kortison und starke Schmerzmittel dämpfen Schmerz und Fieber. Ein weicher Bauch schließt dann eine Perforation nicht aus.</p>
+<p class="kt"><b>Merke:</b> Weniger Durchfall bei dickerem, stillem Bauch ist keine Besserung, sondern Verdacht auf Megakolon.</p>` },
+    { h: '7. Diagnostik', html: `<p>Kein einzelner Test beweist die Colitis. Es zählen Verlauf, <b>negative Erregersuche</b>, Spiegelung und Gewebe.</p>
+<table><tr><th>Test</th><th>Bedeutung</th></tr>
+<tr><td>Stuhl: Bakterien, C. difficile, nach Reisen Amöben</td><td>Bei <b>jedem</b> Schub, denn Infektionen sehen gleich aus</td></tr>
+<tr><td>Blutbild, CRP, BSG</td><td>Hb ↓, Leukozyten und Thrombozyten ↑. Steigendes CRP unter Kortison ist schlecht</td></tr>
+<tr><td>Kalium, Magnesium, Kreatinin</td><td>Niedriges Kalium lähmt den Darm: ausgleichen, im schweren Schub täglich prüfen</td></tr>
+<tr><td>Albumin</td><td>Niedrig: schwerer Verlauf</td></tr>
+<tr><td>AP, Gamma-GT, Bilirubin</td><td>Erhöht: Ultraschall und MRCP (PSC?)</td></tr>
+<tr><td>Ferritin</td><td>Niedrig: Eisen, im Schub i. v.</td></tr>
+<tr><td>Calprotectin im Stuhl</td><td>Zeigt Entzündung, unterscheidet aber nicht Infektion und CED</td></tr></table>
+<p><b>Ileokoloskopie mit Stufenbiopsien</b> sichert die Diagnose:</p>
+<ul><li><b>Akut:</b> gerötet, blutet bei Berührung, flache Geschwüre, lückenlos ab dem Rektum.</li>
+<li><b>Chronisch:</b> Pseudopolypen, Haustren verschwunden („Fahrradschlauch“).</li>
+<li><b>Histologie:</b> Kryptenabszesse, gestörte Krypten, keine Granulome.</li></ul>
+<p><b>Im schweren Schub nur kurze Sigmoidoskopie</b>, ohne Abführmittel, mit wenig Luft, möglichst in den ersten 24 Stunden. Eine komplette Koloskopie könnte die Wand zerreißen. Biopsie auch auf Zytomegalievirus (CMV).</p>
+<p><b>Bildgebung:</b> Ultraschall für den Verlauf. Im schweren Schub <b>Röntgen-Abdomenübersicht</b>: Querkolon über 6 cm oder freie Luft? Dann CT und Chirurgie. Kragenknopfulzera: alter Befund im Kontrasteinlauf.</p>
+<p><b>Schweregrad nach Truelove und Witts:</b></p>
+<table><tr><th>Grad</th><th>Blutige Stühle/Tag</th><th>Körper</th><th>Ort</th></tr>
+<tr><td>Leicht</td><td>Unter 4</td><td>Kein Fieber, Puls normal</td><td>Ambulant</td></tr>
+<tr><td>Mittelschwer</td><td>4 bis 5</td><td>Höchstens gering verändert</td><td>Meist ambulant</td></tr>
+<tr><td><b>Schwer</b></td><td><b>6 oder mehr</b></td><td><b>Mindestens eines:</b> Temperatur &gt; 37,8 °C, Puls &gt; 90/min, Hb &lt; 10,5 g/dl, BSG &gt; 30 mm/h</td><td><b>Stationär</b></td></tr>
+<tr><td>Fulminant</td><td>Über 10, ständige Blutung</td><td>Septisch, geblähter Bauch</td><td>Intensivstation, Chirurgie</td></tr></table>
+<p class="kt"><b>Merke:</b> Sechs blutige Stühle plus ein Zeichen = schwerer Schub = stationär.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Hinweise</th><th>Entscheidend</th></tr>
+<tr><td><b>Colitis ulcerosa</b></td><td>Jung, Blut, Schleim, Drang</td><td>Lückenlos ab Rektum, keine Granulome</td></tr>
+<tr><td><b>Morbus Crohn</b></td><td>Schmerz rechts, meist kein Blut, Fisteln</td><td>Herdförmig, ganze Wand, Granulome, Ileum</td></tr>
+<tr><td><b>Infektiöse Kolitis</b></td><td>Beginn in Tagen, Fieber, Mitkranke</td><td>Erreger im Stuhl. EHEC: hämolytisch-urämisches Syndrom möglich</td></tr>
+<tr><td><b>C.-difficile-Infektion</b></td><td>Nach Antibiotika, meist wässrig</td><td>Toxin im Stuhl</td></tr>
+<tr><td><b>Amöbenkolitis</b></td><td>Tropenreise</td><td>Stuhl-PCR; Kortison wäre gefährlich</td></tr>
+<tr><td><b>Ischämische Kolitis</b></td><td>Älter, plötzlich Schmerz links, dann Blut</td><td>Linke Flexur, <b>Rektum frei</b></td></tr>
+<tr><td><b>Mikroskopische Kolitis</b></td><td>Ältere Frauen, wässrig, kein Blut</td><td>Nur Biopsie auffällig</td></tr>
+<tr><td><b>Divertikulitis</b></td><td>Links unten, Fieber</td><td>Ultraschall oder CT</td></tr>
+<tr><td><b>Darmkrebs</b></td><td>Über 50, Gewichtsverlust</td><td>Tumor, Biopsie</td></tr>
+<tr><td><b>Hämorrhoiden</b></td><td>Hellrotes Blut am Papier</td><td>Proktoskopie; Darmkrebs trotzdem ausschließen</td></tr></table>
+<p class="kt"><b>Merke:</b> Rektum entzündet und lückenlos: Colitis. Rektum frei: Crohn oder Ischämie.</p>` },
+    { h: '9. Therapie', html: `<p>Die Ausdehnung bestimmt die Arzneiform, die Schwere bestimmt die Stärke.</p>
+<table><tr><th>Stufe</th><th>Therapie</th></tr>
+<tr><td><b>1.</b> Proktitis</td><td>Mesalazin-Zäpfchen 1 g 1× täglich abends</td></tr>
+<tr><td><b>1.</b> Linksseitenkolitis</td><td>Mesalazin-Einlauf oder Schaum mindestens 1 g/Tag <b>plus</b> Tabletten mindestens 3 g/Tag</td></tr>
+<tr><td><b>1.</b> Ausgedehnte Kolitis</td><td>Tabletten mindestens 3 g/Tag <b>plus</b> Einlauf</td></tr>
+<tr><td><b>2.</b> Mesalazin reicht nicht</td><td>Budesonid-Schaum oder Budesonid-MMX 9 mg morgens, bis 8 Wochen</td></tr>
+<tr><td><b>3.</b> Mittelschwer bis schwer</td><td>Prednisolon 40–60 mg/Tag (1 mg/kg KG) morgens. Wöchentlich 10 mg weniger, ab 20 mg wöchentlich 5 mg weniger</td></tr>
+<tr><td><b>4.</b> Kortison wirkt nicht oder ist nicht absetzbar</td><td>Tabelle unten; vorher Tuberkulose, Hepatitis B, Impfungen prüfen</td></tr></table>
+<p><b>Mesalazin (5-ASA):</b> nicht bei Salicylat-Allergie, schwerer Nieren- oder Leberschwäche. Kreatinin vorher und regelmäßig prüfen, weil es selten die Nieren entzündet. Tabletten nicht zerkauen.</p>
+<table><tr><th>Stufe 4</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Infliximab</b> (Anti-TNF)</td><td>5 mg/kg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>Tuberkulose, Hepatitis B, Herzinsuffizienz</td></tr>
+<tr><td><b>Adalimumab</b> (Anti-TNF)</td><td>160 mg, 80 mg, dann 40 mg s. c. alle 2 Wochen</td><td>Wie Infliximab</td></tr>
+<tr><td><b>Vedolizumab</b></td><td>300 mg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>Wirkt im Darm, wenig Infektionen</td></tr>
+<tr><td><b>Ustekinumab</b> (IL-12/23)</td><td>Etwa 6 mg/kg i. v., dann 90 mg s. c. alle 8–12 Wochen</td><td>Gut verträglich</td></tr>
+<tr><td><b>Upadacitinib</b> (JAK-Hemmer)</td><td>45 mg/Tag für 8 Wochen, dann 15–30 mg</td><td>Thrombose, Herzinfarkt, Krebs: ab 65, bei Rauchern und Herzrisiko nur ohne Alternative; nicht in der Schwangerschaft</td></tr>
+<tr><td><b>Ozanimod</b> (S1P)</td><td>Langsam auf 0,92 mg steigern</td><td>Vorher EKG (AV-Block); Makulaödem, Varizellen-Schutz</td></tr>
+<tr><td><b>Azathioprin</b></td><td>2–2,5 mg/kg/Tag</td><td>Nur Erhaltung; TPMT, Blutbild, Leber; nicht mit Allopurinol</td></tr></table>
+<p><b>Schwerer Schub – Zeitplan:</b></p>
+<table><tr><th>Zeit</th><th>Maßnahme</th></tr>
+<tr><td>Stunde 0–6</td><td>Vitalwerte, Labor, Stuhlproben, Abdomenübersicht, Volumen, Kalium ersetzen</td></tr>
+<tr><td><b>Tag 1</b></td><td><b>Methylprednisolon 60 mg/Tag i. v.</b> oder Prednisolon 1 mg/kg i. v. oder Hydrocortison 100 mg 4× täglich; nicht auf die Stuhlkultur warten</td></tr>
+<tr><td><b>Tag 1</b></td><td><b>Enoxaparin 40 mg s. c.</b> täglich, trotz blutiger Stühle, weil das Thromboserisiko hoch ist. Ausnahme: kreislaufwirksame Blutung</td></tr>
+<tr><td><b>Tag 1</b></td><td>Loperamid, Opioide, Butylscopolamin, NSAR <b>absetzen</b> (Megakolon-Gefahr)</td></tr>
+<tr><td><b>Tag 1</b></td><td>Chirurgie informieren, Sigmoidoskopie, Tests auf Tuberkulose und Hepatitis B, Magnesium, Cholesterin</td></tr>
+<tr><td><b>Tag 3</b></td><td>Über 8 Stühle/Tag <b>oder</b> 3–8 Stühle mit CRP über 45 mg/l: Kortison versagt wahrscheinlich</td></tr>
+<tr><td><b>Tag 3–5</b></td><td><b>Infliximab</b> 5 mg/kg i. v. <b>oder Ciclosporin</b> 2 mg/kg/Tag i. v. (Spiegel, Nierenwerte, Blutdruck prüfen)</td></tr>
+<tr><td>Etwa 7 Tage danach</td><td>Keine Besserung: <b>Kolektomie</b></td></tr></table>
+<ul><li><b>Ciclosporin meiden</b> bei Nierenschwäche, schlecht eingestelltem Blutdruck, sehr niedrigem Cholesterin oder Magnesium (Krampfanfälle).</li>
+<li><b>Antibiotika</b> nur bei Verdacht auf Infektion, Megakolon oder Perforation.</li>
+<li><b>Essen</b> ist erlaubt, wenn weder Megakolon noch Operation droht.</li></ul>
+<p><b>Remission erhalten:</b> Mesalazin mindestens zwei Jahre, bei Unverträglichkeit E. coli Nissle. Bei häufigen Schüben Biologikum oder Azathioprin. Nach schwerem Schub reicht Mesalazin allein nicht; hier bevorzugt ECCO (2026) Infliximab plus Azathioprin <span class="tag new">NEU</span>.</p>
+<table><tr><th>Operation</th><th>Verfahren</th></tr>
+<tr><td>Geplant</td><td><b>Restaurative Proktokolektomie</b> mit Dünndarmbeutel am After (Pouch, IPAA)</td></tr>
+<tr><td>Notfall</td><td><b>Subtotale Kolektomie</b> mit Ileostoma, Pouch erst nach Monaten</td></tr>
+<tr><td>Schließmuskel schwach</td><td>Dauerhaftes Ileostoma, selten Kock-Pouch</td></tr></table>
+<p><b>Aufklären über:</b> vier bis acht Stühle täglich, Schmieren, Nahtundichtigkeit, Störung von Sexualfunktion und Fruchtbarkeit, <b>Pouchitis</b> (Ciprofloxacin 500 mg 2× täglich, zwei Wochen).</p>
+<p class="kt"><b>Merke:</b> Tag 1: Kortison i. v., Heparin, keine Darmbremser, Chirurgie. Tag 3: Stühle und CRP entscheiden.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Stationär:</b> schwerer Schub, Prednisolon-Tabletten versagen, geblähter Bauch, starke Blutung.</p>
+<ol><li><b>Notaufnahme:</b> Vitalwerte, Zugang, Labor mit Blutgruppe, Stuhlproben, Röntgen. Einzelzimmer mit eigener Toilette, bis eine Infektion ausgeschlossen ist.</li>
+<li><b>Oberarzt sofort anrufen:</b> „Herr M., 26, schwerer Schub: acht blutige Stühle, Puls 108, Hb 9,8, CRP 88. Bauch weich, Querkolon 4,5 cm. Methylprednisolon 60 mg und Enoxaparin einverstanden?“</li>
+<li><b>Aufklären:</b> „Sie bekommen Kortison über die Vene. Nach drei Tagen sehen wir, ob es wirkt. Wenn nicht, gibt es ein zweites Medikament oder eine Operation.“</li>
+<li><b>Täglich:</b> Stuhlprotokoll der Pflege, zweimal Bauch und Umfang prüfen, Blutbild, CRP, Kalium, Kreatinin.</li>
+<li><b>Tag 3:</b> Entscheidung aufschreiben. Wirkt es, auf Prednisolon-Tabletten umstellen. Wirkt es nicht, Rettungstherapie noch am selben Tag.</li>
+<li><b>Arztbrief:</b> Ausdehnung (E1–E3), Schweregrad, Kortisonplan mit Datum, Erhaltung, nächste Infusion, Laborkontrollen, Überwachungskoloskopie.</li>
+<li><b>Entlassung:</b> „Nehmen Sie die Medikamente auch, wenn es Ihnen gut geht. Kein Loperamid ohne Rücksprache. Kommen Sie sofort bei Fieber, dickem Bauch oder viel Blut.“</li></ol>
+<p class="kt"><b>Merke:</b> Jeden schweren Schub am Aufnahmetag mit Oberarzt und Chirurgie besprechen.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Toxisches Megakolon:</b> Die Entzündung lähmt die Muskelschicht. <b>Querkolon über 6 cm plus schweres Krankheitsbild</b> (Fieber, schneller Puls, niedriger Blutdruck, Verwirrtheit). Auslöser: Loperamid, Opioide, niedriges Kalium, Koloskopie.</p>
+<ol><li>ABCDE, Monitor, zwei Zugänge, Volumen, Kalium und Magnesium.</li>
 <li>Oberarzt, Intensivstation und Viszeralchirurgie <b>gleichzeitig</b> rufen.</li>
-<li>Nichts essen und trinken, Magensonde bei Erbrechen, alle Darmbremser stoppen.</li>
+<li>Nüchtern lassen, Magensonde bei Erbrechen, Darmbremser stoppen.</li>
 <li>Blutkulturen, Laktat, Blutgruppe; Röntgen oder CT; C. difficile ausschließen.</li>
-<li>Kortison i. v. weiter oder beginnen, dazu Breitbandantibiotikum mit Wirkung gegen Darmbakterien.</li>
-<li>Bauch alle paar Stunden, Bild alle 12–24 Stunden. Keine Besserung in 24–72 Stunden → Kolektomie; <b>Perforation, Schock oder Blutung → sofort</b>.</li></ol>
-<p class="kt"><b>Merke:</b> Megakolon = weiter Darm + kranker Patient. Chirurgie von Anfang an dabei, höchstens 72 Stunden konservativ.</p>
-<table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td>Perforation</td><td>plötzlicher Schmerz, harter Bauch, freie Luft; unter Kortison oft nur schneller Puls</td><td>Notoperation, Antibiotika, Volumen</td></tr>
-<tr><td>Schwere Blutung</td><td>Hb-Abfall, Kreislauf instabil</td><td>Volumen, Erythrozytenkonzentrate, Heparin pausieren, bei Fortdauer Kolektomie</td></tr>
-<tr><td>Thrombose, Lungenembolie</td><td>dickes Bein, Atemnot</td><td>Ultraschall oder CT-Angiographie, therapeutische Antikoagulation nach Rücksprache</td></tr>
-<tr><td>CMV-Kolitis</td><td>Kortison wirkt nicht</td><td>Biopsie; Ganciclovir i. v. nach Rücksprache, Immunsuppression senken</td></tr>
-<tr><td>Eisenmangelanämie</td><td>Hb und Ferritin ↓</td><td>Eisen, im Schub i. v.</td></tr>
-<tr><td>Osteoporose</td><td>viel Kortison</td><td>Vitamin D, Knochendichtemessung</td></tr></table>
-<p class="kt"><b>Merke:</b> Kortison wirkt nicht? Drei Dinge prüfen: C. difficile, CMV, Megakolon.</p>
-<p><b>Darmkrebs – die wichtigste Spätfolge:</b> Jahrelange Entzündung zwingt die Schleimhaut zur ständigen Erneuerung, dabei entstehen Zellfehler (Dysplasie), später Krebs. Das Risiko steigt mit <b>Dauer, Ausdehnung, Entzündungsaktivität und PSC</b> sowie bei Darmkrebs in der Familie. Die Krebsvorstufen sind oft flach und schwer zu sehen.</p>
-<ul><li><b>Beginn der Überwachung:</b> 8 Jahre nach den ersten Beschwerden, wenn mehr als das Rektum betroffen ist. Bei <b>PSC ab Diagnose jährlich</b>.</li>
-<li><b>Abstand:</b> je nach Risiko jährlich (hoch), alle 2–3 Jahre (mittel) oder alle 4 Jahre (niedrig).</li>
-<li><b>Technik:</b> in der Ruhephase, saubere Darmreinigung, hochauflösend, am besten mit Farbstoff (Chromoendoskopie), gezielte Biopsien.</li>
-<li><b>Bei Befund:</b> Eine gut abgrenzbare Vorstufe wird endoskopisch entfernt. Nicht entfernbare Dysplasie oder Krebs → Proktokolektomie nach Zweitbefund durch einen zweiten Pathologen und Besprechung in der Tumorkonferenz.</li></ul>
-<p>Die reine Proktitis braucht keine besondere Überwachung, nur die normale Darmkrebsvorsorge.</p>
-<p class="kt"><b>Merke:</b> Überwachung ab dem 8. Jahr alle 1–4 Jahre, mit PSC sofort und jährlich, bei reiner Proktitis nicht.</p>
-<p><b>Prognose:</b> Bei Proktitis und Linksseitenkolitis ist die Lebenserwartung normal, bei guter Behandlung meist auch bei Pankolitis.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> Fallbeispiel mit blutigem Durchfall bei einem jungen Menschen, Vergleich mit Morbus Crohn, oder „Zwei lebensgefährliche Komplikationen?“ (toxisches Megakolon und Kolonkarzinom).</p>
-<p><b>Gerüst für die mündliche Antwort:</b></p>
-<ol><li>Definition: chronisch, Rektum, lückenlos, Mukosa und Submukosa.</li><li>Leitsymptom: blutig-schleimiger Durchfall mit Tenesmen.</li><li>Schweregrad nach Truelove und Witts nennen.</li><li>Infektion ausschließen, Labor, Ileokoloskopie mit Stufenbiopsien (im schweren Schub nur Sigmoidoskopie).</li><li>Therapie nach Ausdehnung und Schwere: Mesalazin → Kortison → Biologikum, JAK- oder S1P-Mittel → Operation.</li><li>Megakolon, Krebsüberwachung, PSC.</li></ol>
-<p class="kt"><b>Merke:</b> Wer Ausdehnung und Schweregrad nennt, bevor er die Therapie nennt, zeigt klinisches Denken.</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>„Der Patient hat zehn Durchfälle. Loperamid?“ → Nein, Gefahr des Megakolons.</li><li>„Er blutet doch – trotzdem Heparin?“ → Ja, in prophylaktischer Dosis, solange der Kreislauf stabil ist.</li><li>„Koloskopie im schweren Schub?“ → Nur Sigmoidoskopie.</li><li>„Azathioprin im steroidrefraktären schweren Schub?“ → Nein, es braucht Monate. Infliximab oder Ciclosporin.</li><li>„AP erhöht, Bilirubin normal?“ → PSC, MRCP anmelden.</li><li>„Rauchen schützt – empfehlen Sie es?“ → Nie.</li></ul>
-<p>Patientengerechte Erklärung zum Üben: „Die Schleimhaut in Ihrem Dickdarm ist entzündet und blutet deshalb. Die Entzündung beginnt am Enddarm und kann nach oben wandern. Wir behandeln sie mit einem Mittel, das direkt an der Schleimhaut wirkt. Ein Zäpfchen klingt vielleicht unangenehm, aber es bringt das Medikament genau dorthin, wo es gebraucht wird.“</p>
-<p class="kt"><b>Merke:</b> Erklären Sie dem Patienten, <b>warum</b> ein Zäpfchen besser wirkt – sonst nimmt er es nicht.</p>` },
+<li>Kortison i. v. und Breitbandantibiotikum.</li>
+<li>Bauch alle paar Stunden, Bild alle 12–24 Stunden. Keine Besserung in 24–72 Stunden: Kolektomie. <b>Perforation, Schock, Blutung: sofort.</b></li></ol>
+<table><tr><th>Komplikation</th><th>Handeln</th></tr>
+<tr><td><b>Perforation:</b> harter Bauch, freie Luft; unter Kortison oft nur schneller Puls</td><td>Notoperation, Antibiotika, Volumen</td></tr>
+<tr><td><b>Schwere Blutung</b></td><td>Volumen, Erythrozytenkonzentrate, Heparin pausieren, notfalls Kolektomie</td></tr>
+<tr><td><b>Thrombose, Lungenembolie</b></td><td>Ultraschall oder CT-Angiographie, Antikoagulation nach Rücksprache</td></tr>
+<tr><td><b>CMV-Kolitis:</b> Kortison wirkt nicht</td><td>Biopsie; Ganciclovir i. v. nach Rücksprache</td></tr></table>
+<p><b>Darmkrebs:</b> Risiko steigt mit Dauer, Ausdehnung, Entzündung und PSC.</p>
+<ul><li><b>Überwachung</b> ab 8 Jahren nach den ersten Beschwerden, je nach Risiko alle 1–4 Jahre. Bei PSC ab Diagnose jährlich.</li>
+<li><b>Reine Proktitis:</b> nur normale Darmkrebsvorsorge.</li>
+<li><b>Abgrenzbare Vorstufe:</b> endoskopisch entfernen. Nicht entfernbare Dysplasie oder Krebs: Proktokolektomie nach Zweitbefund.</li></ul>
+<p class="kt"><b>Merke:</b> Kortison wirkt nicht? C. difficile, CMV und Megakolon prüfen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → blutig-schleimiger Durchfall mit Tenesmen → Schweregrad (Truelove und Witts) → Infektion ausschließen → Ileokoloskopie → Therapie nach Ausdehnung und Schwere → Operation → Megakolon, Krebs, PSC.</p>
+<ul><li>„Zehn Durchfälle: Loperamid?“ – Nein, Megakolon-Gefahr.</li>
+<li>„Er blutet: trotzdem Heparin?“ – Ja, prophylaktisch, solange der Kreislauf stabil ist.</li>
+<li>„Azathioprin im schweren Schub?“ – Nein, es braucht Monate.</li>
+<li>„Rauchen schützt: empfehlen?“ – Nie.</li></ul>
+<p><b>Dem Patienten erklären:</b> „Ihre Dickdarmschleimhaut ist entzündet und blutet. Ein Zäpfchen bringt das Medikament genau dorthin.“</p>
+<p class="kt"><b>Merke:</b> Erst Ausdehnung und Schweregrad nennen, dann die Therapie.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>5-ASA</dt><dd>5-Aminosalicylsäure (Mesalazin)</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>BSG</dt><dd>Blutkörperchensenkungsgeschwindigkeit</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CMV</dt><dd>Zytomegalievirus</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>ECCO</dt><dd>Europäische Fachgesellschaft für Crohn und Colitis</dd><dt>EHEC</dt><dd>enterohämorrhagische Escherichia coli</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IL</dt><dd>Interleukin</dd><dt>IPAA</dt><dd>ileoanale Pouch-Anastomose</dd><dt>JAK</dt><dd>Januskinase</dd><dt>KG</dt><dd>Körpergewicht</dd><dt>MMX</dt><dd>Tablettenform mit Freisetzung im ganzen Dickdarm</dd><dt>MRCP</dt><dd>Magnetresonanz-Cholangiopankreatikographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>PSC</dt><dd>primär sklerosierende Cholangitis</dd><dt>S1P</dt><dd>Sphingosin-1-Phosphat</dd><dt>TNF</dt><dd>Tumornekrosefaktor</dd><dt>TPMT</dt><dd>Thiopurin-Methyltransferase</dd></dl>` }
   ],
   summary: [

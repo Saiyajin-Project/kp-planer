@@ -13,233 +13,169 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 140–144', 'Lernkarten S. 171–173', '444 S. 359–367, 401 (Aszitespunktion)', 'Innere Medizin in Frage und Antwort S. 35–38', 'Lehrbuch KP Medizin S. 43–44, 191–196, 341'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>Leberzirrhose</b> ist das Endstadium vieler chronischer Leberkrankheiten. Über Jahre wird gesundes Lebergewebe durch Narben ersetzt. Dazwischen wachsen Knoten aus neuen Leberzellen (<b>Regeneratknoten</b>), die keinen richtigen Anschluss an Blut und Galle haben. Zwei Folgen erklären fast alle Beschwerden: Die Leber <b>arbeitet zu wenig</b>, und das Blut der Pfortader <b>kommt nicht mehr gut hindurch</b> (<b>portale Hypertension</b>).</p>
-<p class="kt"><b>Merke:</b> Zirrhose = Narben + Knoten. Folge 1: Leistung fällt aus. Folge 2: Druck in der Pfortader steigt.</p>
-<p><b>Zwei Stadien, die Sie sofort unterscheiden müssen:</b> Im <b>kompensierten</b> Stadium schafft die Leber ihre Aufgaben noch, der Patient hat oft jahrelang kaum Beschwerden. <b>Dekompensiert</b> ist die Zirrhose, sobald Aszites, Varizenblutung, hepatische Enzephalopathie oder deutlicher Ikterus auftreten. Ab dann sinkt die mittlere Lebenserwartung von über zehn Jahren auf wenige Jahre.</p>
-<p><b>Warum das Thema wichtig ist:</b> Zirrhosepatienten liegen auf jeder internistischen Station, und ihre Verschlechterung hat fast immer einen <b>behandelbaren Auslöser</b>. Ihre Aufgabe als Anfänger ist es, ihn zu suchen – vor allem eine Infektion des Bauchwassers und eine Blutung. Bei Männern kommt die Zirrhose etwa doppelt so häufig vor wie bei Frauen.</p>
-<p class="kt"><b>Merke:</b> Jede plötzliche Verschlechterung bei Zirrhose hat einen Auslöser: Infektion, Blutung, Medikament, Alkohol, Verstopfung.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Was eine gesunde Leber tut – und was fehlt, wenn sie ausfällt:</b></p>
-<table><tr><th>Aufgabe</th><th>Ausfall</th><th>Folge beim Patienten</th></tr>
-<tr><td><b>Eiweiße bilden</b>: Albumin, Gerinnungsfaktoren, Transportproteine</td><td>Albumin ↓, INR ↑</td><td>Ödeme, Aszites, blaue Flecken</td></tr>
-<tr><td><b>Entgiften</b>: Ammoniak → Harnstoff</td><td>Ammoniak ↑</td><td>Verwirrtheit (Enzephalopathie)</td></tr>
-<tr><td><b>Bilirubin und Galle ausscheiden</b></td><td>Bilirubin ↑, Gallensäuren ↑</td><td>Ikterus, Juckreiz, Mangel an fettlöslichen Vitaminen</td></tr>
-<tr><td><b>Hormone abbauen</b></td><td>Östrogen ↑, Aldosteron ↑</td><td>Brustwachstum beim Mann, Spider naevi, Salz wird zurückgehalten</td></tr>
-<tr><td><b>Zucker speichern und neu bilden</b></td><td>wenig Glykogen</td><td>Unterzuckerung bei Fasten, Infekt oder Alkohol; daneben oft Insulinresistenz</td></tr>
-<tr><td><b>Medikamente abbauen</b></td><td>Wirkstoffe häufen sich an</td><td>Überdosierung, besonders von Beruhigungsmitteln</td></tr></table>
-<p class="kt"><b>Merke:</b> Albumin, INR und Bilirubin messen die Leistung der Leber. Transaminasen messen nur den Zellschaden und können bei Zirrhose fast normal sein.</p>
-<p><b>Der besondere Blutkreislauf:</b> Die <b>Pfortader</b> sammelt das Blut aus Magen, Darm, Pankreas und Milz und bringt es zur Leber. Erst danach fließt es über die Lebervenen in die untere Hohlvene. Normal sind in der Pfortader 3–6 mmHg. Gemessen wird in der Praxis der <b>Lebervenendruckgradient</b> (Unterschied zwischen Pfortader- und Lebervenendruck), normal bis 5 mmHg. <b>Ab 10 mmHg</b> ist die portale Hypertension klinisch bedeutsam, <b>ab 12 mmHg</b> können Varizen platzen.</p>
-<p class="kt"><b>Merke:</b> Lebervenendruckgradient: normal ≤ 5, bedeutsam ab 10, Blutungsgefahr ab 12 mmHg.</p>
-<p><b>Umgehungswege:</b> Ist die Leber eng, sucht das Blut Umwege: über die Venen der <b>Speiseröhre und des Magens</b> (Varizen), des <b>Nabels</b> (<b>Caput medusae</b>) und des <b>Rektums</b>. Die gestaute Milz wird groß und hält Blutzellen zurück (<b>Hypersplenismus</b>) – die Thrombozyten fallen. Außerdem läuft Darmblut an der Leber vorbei, Ammoniak erreicht ungefiltert das Gehirn.</p>
-<p class="kt"><b>Merke:</b> Niedrige Thrombozyten bei Leberkrankheit sind oft der erste Laborhinweis auf portale Hypertension.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Wie die Narbe entsteht:</b> Ein Schaden (Alkohol, Virus, Fett) entzündet die Leber über Jahre. Bestimmte Zellen in der Leber (Sternzellen) reagieren wie bei einer Wunde und bilden Bindegewebe. Hört der Schaden früh auf, kann sich Fibrose zurückbilden. Beim Vollbild gilt der Umbau als nicht mehr umkehrbar – aber auch dann bessert das Weglassen der Ursache die Prognose deutlich.</p>
-<table><tr><th>Ursache</th><th>Hinweis</th><th>Test</th></tr>
-<tr><td><b>Alkohol</b> (in Deutschland häufigste)</td><td>Risiko steigt ab etwa 40 g/Tag bei Männern und 20 g/Tag bei Frauen; ein halber Liter Bier enthält etwa 20 g</td><td>AST &gt; ALT, γ-GT ↑, MCV ↑, CDT</td></tr>
-<tr><td><b>Fettleber durch Stoffwechsel</b> (MASLD, früher NAFLD)</td><td>Adipositas, Diabetes</td><td>Sonographie, Glukose, Lipide</td></tr>
-<tr><td><b>Chronische Hepatitis B, C, D</b></td><td>Herkunft, Spritzen, Transfusion vor 1992</td><td>HBsAg, Anti-HCV</td></tr>
-<tr><td>Hämochromatose</td><td>Diabetes, dunkle Haut, Gelenkschmerz</td><td>Transferrinsättigung, Ferritin, HFE-Gen</td></tr>
-<tr><td>Morbus Wilson</td><td>jung, Zittern, psychische Auffälligkeiten</td><td>Coeruloplasmin ↓, Kupfer im Urin ↑</td></tr>
-<tr><td>Autoimmunhepatitis, PBC, PSC</td><td>andere Autoimmunkrankheiten; Colitis ulcerosa bei PSC</td><td>Autoantikörper (ANA, SMA, LKM, AMA), IgG; MRCP</td></tr>
-<tr><td>α1-Antitrypsin-Mangel</td><td>Lungenemphysem in jungen Jahren</td><td>α1-Antitrypsin im Serum</td></tr>
-<tr><td>Blutrückstau</td><td>Rechtsherzschwäche („Cirrhose cardiaque“), Budd-Chiari-Syndrom</td><td>Echokardiographie, Doppler der Lebervenen</td></tr>
-<tr><td>Medikamente</td><td>Methotrexat, Amiodaron</td><td>Medikamentenliste</td></tr></table>
-<p>Findet man trotz Suche nichts, heißt die Zirrhose <b>kryptogen</b>.</p>
-<p class="kt"><b>Merke:</b> Drei häufige Ursachen: Alkohol, Fettleber, Virushepatitis. Bei Jungen immer an Wilson und Autoimmunhepatitis denken.</p>
-<p><b>Portale Hypertension kann auch ohne Zirrhose entstehen:</b> <b>vor</b> der Leber (Pfortaderthrombose, Milzvenenthrombose), <b>in</b> der Leber (Zirrhose; weltweit auch <b>Schistosomiasis</b>, die Bilharziose, bei der Wurmeier die kleinen Pfortaderäste verstopfen), <b>hinter</b> der Leber (Budd-Chiari-Syndrom, Rechtsherzschwäche, eingeengter Herzbeutel). Bei der Schistosomiasis blutet der Patient aus Varizen, obwohl INR und Albumin noch normal sind: Die Leberzellen sind gesund, nur der Zufluss ist eng.</p>
-<p class="kt"><b>Merke:</b> Varizen + normale Lebersynthese → an Pfortaderthrombose oder Schistosomiasis denken.</p>
-<p><b>Warum entsteht Aszites?</b> Diese Kette ist eine klassische Prüfungsfrage:</p>
-<ol><li>Der hohe Pfortaderdruck presst Flüssigkeit aus Leber- und Darmgefäßen.</li>
-<li>Der gestaute Darm setzt gefäßerweiternde Stoffe frei. Das Blut versackt im Bauch (splanchnische Vasodilatation), in den Arterien fehlt Füllung.</li>
-<li>Die Niere misst „zu wenig Volumen“ und aktiviert das <b>Renin-Angiotensin-Aldosteron-System</b> (RAAS): Natrium und Wasser werden zurückgehalten.</li>
-<li>Albumin fehlt, deshalb wird die Flüssigkeit schlechter im Gefäß gehalten.</li></ol>
-<p>Hier liegt auch der Grund für die Therapie: <b>Spironolacton</b> blockiert das Aldosteron. Geht die Kette weiter, verengen sich die Nierengefäße so stark, dass die Niere versagt – das <b>hepatorenale Syndrom</b> (HRS).</p>
-<p class="kt"><b>Merke:</b> Viel Wasser im Körper, aber zu wenig in den Arterien: Darum hält die Niere Salz zurück, und darum schaden zu viele Diuretika.</p>` },
-    { h: '4. Klinik', html: `<p>Zu Beginn sind die Zeichen unspezifisch: Müdigkeit, weniger Leistung, Völlegefühl, Druck im Oberbauch. Schmerzen sind selten, denn das Lebergewebe selbst hat keine Schmerzfasern; nur die Kapsel tut weh, wenn sie gedehnt wird. Später zeigen sich die Folgen in vier Gruppen:</p>
-<table><tr><th>Gruppe</th><th>Zeichen</th><th>Warum</th></tr>
-<tr><td><b>Leberhautzeichen</b></td><td>Spider naevi (Gesicht, Oberkörper), Palmarerythem, Lacklippen und Lackzunge, Weißnägel, dünne Haut, Dupuytren-Kontraktur, Kratzspuren</td><td>Hormone und gefäßerweiternde Stoffe; Vitaminmangel; Gallensäuren</td></tr>
-<tr><td><b>Hormonstörung</b></td><td>Mann: Gynäkomastie, Bauchglatze, kleine Hoden, Potenzstörung. Frau: Ausbleiben der Regel (Amenorrhö)</td><td>Östrogen wird langsamer abgebaut. Gynäkomastie auch durch Spironolacton</td></tr>
-<tr><td><b>Synthesestörung</b></td><td>Hämatome, Nasenbluten, Beinödeme, Muskelschwund</td><td>Gerinnungsfaktoren und Albumin fehlen</td></tr>
-<tr><td><b>Portale Hypertension</b></td><td>große Milz, Aszites, Caput medusae, Bluterbrechen</td><td>Rückstau und Umgehungswege</td></tr></table>
-<p class="kt"><b>Merke:</b> Von oben nach unten aufzählen: Augen, Lippen, Zunge, Haut, Brust, Bauch, Hände, Beine, Bewusstsein – so vergessen Sie nichts.</p>
-<p><b>Zeichen der Dekompensation:</b> Bauch wird dick, Hose passt nicht mehr, Gewicht steigt bei dünnen Armen und Beinen; schwarzer Stuhl oder Bluterbrechen; Tag-Nacht-Rhythmus kehrt sich um, Verlangsamung, Verwirrtheit; gelbe Augen; wenig Urin.</p>
-<p><b>Hepatische Enzephalopathie (HE) nach West-Haven:</b></p>
+    { h: '1. Einführung', html: `<p>Bei der <b>Leberzirrhose</b> ersetzen Narben und Knoten (<b>Regeneratknoten</b>) das gesunde Lebergewebe. Die Leber <b>arbeitet zu wenig</b>, und das Blut der Pfortader staut sich (<b>portale Hypertension</b>).</p>
+<ul><li><b>Kompensiert:</b> kaum Beschwerden, oft jahrelang.</li>
+<li><b>Dekompensiert:</b> Aszites, Varizenblutung, hepatische Enzephalopathie oder deutlicher Ikterus. Die Lebenserwartung sinkt von über zehn auf wenige Jahre.</li></ul>
+<p class="kt"><b>Merke:</b> Jede plötzliche Verschlechterung hat einen Auslöser: Infektion, Blutung, Medikament, Alkohol, Verstopfung.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Aufgabe der Leber</th><th>Folge beim Ausfall</th></tr>
+<tr><td><b>Eiweiße bilden</b></td><td>Albumin ↓, INR ↑: Ödeme, blaue Flecken</td></tr>
+<tr><td><b>Ammoniak entgiften</b></td><td>Verwirrtheit</td></tr>
+<tr><td><b>Bilirubin ausscheiden</b></td><td>Ikterus, Juckreiz</td></tr>
+<tr><td><b>Hormone abbauen</b></td><td>Östrogen ↑: Spider naevi, Gynäkomastie</td></tr>
+<tr><td><b>Zucker speichern</b></td><td>Unterzuckerung</td></tr>
+<tr><td><b>Medikamente abbauen</b></td><td>Überdosierung, besonders Beruhigungsmittel</td></tr></table>
+<ul><li><b>Pfortader:</b> bringt Blut aus Magen, Darm, Pankreas und Milz zur Leber.</li>
+<li><b>Lebervenendruckgradient:</b> normal ≤ 5, bedeutsam ab 10, Varizenblutung möglich ab 12 mmHg.</li>
+<li><b>Umgehungswege:</b> Varizen in Speiseröhre und Magen, am Nabel <b>Caput medusae</b>, am Rektum. Ammoniak erreicht so ungefiltert das Gehirn.</li>
+<li><b>Hypersplenismus:</b> Die gestaute Milz hält Blutzellen zurück, die Thrombozyten fallen.</li></ul>
+<p class="kt"><b>Merke:</b> Albumin, INR und Bilirubin messen die Leistung; Transaminasen nur den Zellschaden, sie können fast normal sein.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Ursache</th><th>Hinweis, Test</th></tr>
+<tr><td><b>Alkohol</b> (häufigste)</td><td>Ab etwa 40 g/Tag (Männer), 20 g/Tag (Frauen); AST &gt; ALT, γ-GT, MCV, CDT ↑</td></tr>
+<tr><td><b>Fettleber</b> (MASLD)</td><td>Adipositas, Diabetes; Sonographie, Lipide</td></tr>
+<tr><td><b>Hepatitis B, C, D</b></td><td>Spritzen, Transfusion; HBsAg, Anti-HCV</td></tr>
+<tr><td>Hämochromatose</td><td>Diabetes, dunkle Haut; Transferrinsättigung, Ferritin, HFE-Gen</td></tr>
+<tr><td>Morbus Wilson</td><td>Jung, Zittern; Coeruloplasmin ↓, Kupfer im Urin ↑</td></tr>
+<tr><td>Autoimmunhepatitis, PBC, PSC</td><td>Autoantikörper, IgG; MRCP</td></tr>
+<tr><td>α1-Antitrypsin-Mangel</td><td>Frühes Lungenemphysem</td></tr>
+<tr><td>Rückstau, Medikamente</td><td>Rechtsherzschwäche, Budd-Chiari-Syndrom; Methotrexat, Amiodaron</td></tr></table>
+<p><b>Ohne Zirrhose:</b> Varizen bei normalem INR und Albumin sprechen für Pfortaderthrombose oder <b>Schistosomiasis</b> (Wurmeier verstopfen Pfortaderäste).</p>
+<p><b>Warum entsteht Aszites?</b></p>
+<ol><li>Hoher Pfortaderdruck presst Flüssigkeit aus den Gefäßen.</li>
+<li>Darmgefäße erweitern sich, das Blut versackt im Bauch, den Arterien fehlt Füllung.</li>
+<li>Die Niere aktiviert das RAAS und hält Natrium und Wasser zurück. <b>Spironolacton</b> blockiert das Aldosteron.</li>
+<li>Albumin fehlt, es hält sonst Flüssigkeit im Gefäß.</li></ol>
+<p>Später verengen sich die Nierengefäße, die Niere versagt: <b>hepatorenales Syndrom</b> (HRS).</p>
+<p class="kt"><b>Merke:</b> Viel Wasser im Körper, zu wenig in den Arterien: Darum schaden zu viele Diuretika.</p>` },
+    { h: '4. Klinik', html: `<p>Beginn unspezifisch: Müdigkeit, Völlegefühl, Druck im Oberbauch.</p>
+<table><tr><th>Gruppe</th><th>Zeichen</th></tr>
+<tr><td><b>Leberhautzeichen</b></td><td>Spider naevi, Palmarerythem, Lacklippen, Lackzunge, Weißnägel, Dupuytren, Kratzspuren</td></tr>
+<tr><td><b>Hormone</b></td><td>Gynäkomastie, Bauchglatze, kleine Hoden; Amenorrhö</td></tr>
+<tr><td><b>Synthese</b></td><td>Hämatome, Nasenbluten, Beinödeme, Muskelschwund</td></tr>
+<tr><td><b>Portale Hypertension</b></td><td>Große Milz, Aszites, Caput medusae, Bluterbrechen</td></tr></table>
+<p><b>Hepatische Enzephalopathie (HE), West-Haven:</b></p>
 <table><tr><th>Grad</th><th>Was Sie sehen</th></tr>
-<tr><td>I</td><td>Schlafstörung, verlangsamt, unkonzentriert, gereizt oder euphorisch; Angehörige merken es zuerst</td></tr>
-<tr><td>II</td><td>lethargisch, <b>zeitlich desorientiert</b>, unpassendes Verhalten, <b>Asterixis</b> (Flattertremor)</td></tr>
-<tr><td>III</td><td>somnolent, aber weckbar, örtlich verwirrt</td></tr>
-<tr><td>IV</td><td>Koma, Asterixis fehlt dann oft</td></tr></table>
+<tr><td>I</td><td>Schlafstörung, verlangsamt, gereizt</td></tr>
+<tr><td>II</td><td>Lethargisch, <b>zeitlich desorientiert</b>, <b>Asterixis</b> (Flattertremor)</td></tr>
+<tr><td>III</td><td>Somnolent, weckbar, örtlich verwirrt</td></tr>
+<tr><td>IV</td><td>Koma, Asterixis fehlt oft</td></tr></table>
 <p class="kt"><b>Merke:</b> Grad II = Datum falsch + Flattertremor. Ab Grad III ist der Atemweg in Gefahr.</p>` },
-    { h: '5. Anamnese', html: `<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Bauch</td><td>„Seit wann wird der Bauch dicker? Wie viel wiegen Sie jetzt, wie viel vor einem Monat? Bekommen Sie schlechter Luft, wenn Sie liegen?“</td><td>Tempo und Menge des Aszites</td></tr>
-<tr><td><b>Infektion</b></td><td>„Haben Sie Fieber, Schüttelfrost, Bauchschmerzen oder Durchfall?“</td><td>infiziertes Bauchwasser – oft fast ohne Beschwerden</td></tr>
-<tr><td><b>Blutung</b></td><td>„Haben Sie Blut erbrochen? Ist der Stuhl schwarz wie Teer?“</td><td>Varizen; Blut löst Enzephalopathie aus</td></tr>
-<tr><td><b>Gehirn</b></td><td>„Schlafen Sie tags und liegen nachts wach?“ An Angehörige: „Ist er langsamer oder anders als sonst? Schreibt er anders?“</td><td>frühe Enzephalopathie; immer Fremdanamnese</td></tr>
-<tr><td>Stuhlgang</td><td>„Wie oft haben Sie Stuhlgang? Nehmen Sie den Lactulosesirup regelmäßig?“</td><td>Verstopfung als Auslöser</td></tr>
-<tr><td><b>Medikamente</b></td><td>„Welche Tabletten nehmen Sie? Auch Ibuprofen, Diclofenac, Schlafmittel? Wurden die Wassertabletten erhöht?“</td><td>NSAR, Beruhigungsmittel, Diuretika</td></tr>
-<tr><td><b>Alkohol</b></td><td>„Viele Menschen trinken Alkohol. Wie ist das bei Ihnen? Was und wie viel an einem normalen Tag? Wann zuletzt? Hatten Sie schon einmal Zittern oder Krämpfe beim Aufhören?“</td><td>Ursache; Gefahr des Entzugs</td></tr>
-<tr><td>Andere Ursachen</td><td>„Hatten Sie eine Hepatitis? Transfusionen, Drogen mit Spritzen, Tätowierungen? Diabetes? Gibt es Leberkrankheiten in der Familie? Haben Sie in Ägypten oder anderen warmen Ländern in Süßwasser gebadet?“</td><td>Virus, Fettleber, Erbkrankheit, Schistosomiasis</td></tr></table>
-<p class="kt"><b>Merke:</b> Auslöser-Fragen: Fieber? Schwarzer Stuhl? Schmerz- oder Schlafmittel? Verstopfung? Alkohol, und wann zuletzt?</p>
-<p><b>Ohne Vorwurf nach Alkohol fragen:</b> Fragen Sie nach Menge und Sorte und rechnen Sie um: Milliliter × Prozent (als Dezimalzahl) × 0,8 = Gramm. Eine Flasche Wein (750 ml, 12 %) enthält etwa 72 g. Schreiben Sie „Alkoholkonsum etwa 80 g/Tag seit 15 Jahren, letzter Konsum gestern Abend“ und nicht „Alkoholiker“. <b>Patientensprache:</b> „Aszites“ → „Bauchwasser“; „Ösophagusvarizen“ → „Krampfadern in der Speiseröhre“; „Zirrhose“ → „stark vernarbte Leber“.</p>
-<p class="kt"><b>Merke:</b> Letzter Alkoholkonsum mit Uhrzeit notieren – der Entzug beginnt oft nach 6–24 Stunden, das Delir meist nach 2–3 Tagen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Bewusstsein und Asterixis:</b> Datum, Ort, Grund des Kommens erfragen. „Strecken Sie die Arme aus, klappen Sie die Hände hoch und spreizen Sie die Finger, als wollten Sie ein Auto anhalten.“ 30 Sekunden warten: Fallen die Hände kurz nach unten, ist der Test positiv. Süßlich-fauliger Mundgeruch heißt Foetor hepaticus. Einfache Verlaufskontrolle: täglich denselben Satz schreiben lassen.</li>
-<li><b>Haut und Augen:</b> Ikterus, Spider naevi (drückt man auf die Mitte, blassen die Äste ab), rote Handflächen, Hämatome.</li>
-<li><b>Bauch ansehen:</b> vorgewölbt, ausladende Flanken, Nabelbruch, Caput medusae.</li>
-<li><b>Leber:</b> anfangs vergrößert, derb, höckerig; später klein und nicht mehr tastbar (Schrumpfleber).</li>
-<li><b>Milz:</b> in rechter Seitenlage mit gebeugten Knien tasten. Eine gesunde Milz ist nicht tastbar.</li>
-<li><b>Aszites:</b> In Rückenlage vom Nabel zur Flanke klopfen, Grenze zur Dämpfung merken; Patient auf die Seite drehen, erneut klopfen. Wandert die Grenze, ist das freie Flüssigkeit. <b>Undulation</b>: an eine Flanke tippen, die Welle an der anderen spüren; eine Hilfsperson legt die Handkante auf die Mittellinie. Klinisch erkennt man meist erst 1–1,5 Liter, im Ultraschall schon 50–100 ml.</li>
-<li><b>Druckschmerz oder Abwehrspannung?</b> Beides verdächtig auf eine Peritonitis, fehlt aber beim infizierten Aszites oft.</li>
-<li><b>Lunge, Beine, Rektum:</b> abgeschwächte Atmung rechts unten (Erguss), Ödeme, Teerstuhl.</li></ol>
-<p class="kt"><b>Merke:</b> Bei jedem Zirrhosepatienten täglich: Bewusstsein, Asterixis, Gewicht, Bauch, Stuhl.</p>
-<p><b>Dokumentation:</b> „Verlangsamt, zeitlich nicht orientiert, Asterixis positiv (HE Grad II). Skleren ikterisch, Spider naevi am Dekolleté, Palmarerythem. Abdomen gespannt, verschiebliche Flankendämpfung beidseits, diffuser leichter Druckschmerz, keine Abwehrspannung. Milz 2 cm unter dem Rippenbogen. Beinödeme bis Knie. Gewicht 84 kg, Bauchumfang 112 cm. Kein Teerstuhl.“</p>
-<p class="kt"><b>Merke:</b> Gewicht und Bauchumfang bei Aufnahme messen – ohne Ausgangswert kann niemand die Therapie beurteilen.</p>` },
-    { h: '7. Diagnostik', html: `<p>Sie beantworten vier Fragen: Ist es eine Zirrhose? Wie schwer? Welche Ursache? Welche Komplikation jetzt?</p>
-<p><b>Frage 1 – Ist es eine Zirrhose?</b></p>
-<table><tr><th>Untersuchung</th><th>Typischer Befund</th><th>Bedeutung</th></tr>
-<tr><td>Labor: Synthese</td><td>INR ↑/Quick ↓, Albumin ↓, Cholinesterase ↓</td><td>Leistung der Leber</td></tr>
-<tr><td>Labor: Blutbild</td><td>Thrombozyten ↓, später alle Zellreihen; Anämie (Blutung, Folsäure, Vitamin B12)</td><td>Hypersplenismus</td></tr>
-<tr><td>Labor: Zellen und Galle</td><td>AST, ALT, GLDH, AP, γ-GT, Bilirubin unterschiedlich erhöht</td><td>Aktivität und Ursache</td></tr>
-<tr><td>Eiweißelektrophorese</td><td>Albumin ↓, γ-Globuline ↑</td><td>chronische Leberkrankheit</td></tr>
-<tr><td><b>Sonographie mit Doppler</b></td><td>höckeriger Rand, ungleichmäßiges Gewebe, Milz groß, Aszites, Pfortader &gt; 13 mm, langsamer oder umgekehrter Fluss</td><td>erste Bildgebung; zeigt auch Pfortaderthrombose und Tumor</td></tr>
-<tr><td><b>Elastographie</b></td><td>≥ 25 kPa: klinisch bedeutsame portale Hypertension</td><td>misst schmerzfrei die Steifigkeit; nüchtern messen</td></tr>
-<tr><td>Leberbiopsie</td><td>Fibrose, Regeneratknoten</td><td>nur, wenn die Ursache unklar ist und das Ergebnis die Therapie ändert</td></tr></table>
-<p class="kt"><b>Merke:</b> Klinik + Labor + Sonographie genügen meist. Biopsie nur mit Konsequenz.</p>
-<p><b>Frage 2 – Wie schwer?</b> Der <b>Child-Pugh</b>-Score wird am Bett berechnet:</p>
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann wird der Bauch dicker? Wie viel haben Sie zugenommen?“</td><td>Tempo des Aszites</td></tr>
+<tr><td>„Haben Sie Fieber, Schüttelfrost, Bauchschmerzen?“</td><td>Infiziertes Bauchwasser</td></tr>
+<tr><td>„Haben Sie Blut erbrochen? Ist der Stuhl schwarz wie Teer?“</td><td>Varizen; Blut löst Enzephalopathie aus</td></tr>
+<tr><td>An Angehörige: „Ist er langsamer oder anders als sonst?“</td><td>Frühe Enzephalopathie</td></tr>
+<tr><td>„Wie oft haben Sie Stuhlgang?“</td><td>Verstopfung als Auslöser</td></tr>
+<tr><td>„Nehmen Sie Ibuprofen, Schlafmittel, mehr Wassertabletten?“</td><td>Auslöser</td></tr>
+<tr><td>„Was und wie viel Alkohol trinken Sie? Wann zuletzt? Zittern oder Krämpfe beim Aufhören?“</td><td>Ursache, Entzug</td></tr>
+<tr><td>„Hepatitis, Transfusionen, Drogen, Diabetes? Leberkrankheit in der Familie? In warmen Ländern in Süßwasser gebadet?“</td><td>Andere Ursachen</td></tr></table>
+<p><b>Gramm Alkohol</b> = Milliliter × Prozent (dezimal) × 0,8. Eine Flasche Wein (750 ml, 12 %) enthält etwa 72 g.</p>
+<p class="kt"><b>Merke:</b> Letzten Alkohol mit Uhrzeit notieren: Entzug oft nach 6–24 Stunden, Delir nach 2–3 Tagen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Bewusstsein:</b> Datum, Ort, Grund erfragen. Geruch süßlich-faul: Foetor hepaticus.</li>
+<li><b>Asterixis:</b> „Arme ausstrecken, Hände hochklappen, Finger spreizen.“ 30 Sekunden warten; fallen die Hände kurz, ist der Test positiv.</li>
+<li><b>Haut, Augen:</b> Ikterus, Spider naevi, rote Handflächen, Hämatome.</li>
+<li><b>Leber und Milz:</b> Leber erst groß und höckerig, später klein. Milz in rechter Seitenlage tasten; gesund ist sie nicht tastbar.</li>
+<li><b>Aszites:</b> vom Nabel zur Flanke klopfen, Patient drehen, erneut klopfen. Die Dämpfung wandert. Klinisch erkennbar erst ab 1–1,5 Liter, im Ultraschall ab 50–100 ml.</li>
+<li><b>Druckschmerz, Abwehrspannung:</b> verdächtig auf Peritonitis, fehlen aber oft.</li>
+<li><b>Lunge, Beine, Rektum:</b> Erguss rechts, Ödeme, Teerstuhl.</li></ol>
+<p class="kt"><b>Merke:</b> Täglich prüfen: Bewusstsein, Asterixis, Gewicht, Bauch, Stuhl.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>1. Zirrhose?</b> Klinik, Labor und Sonographie genügen meist.</p>
+<ul><li><b>Labor:</b> INR ↑, Albumin ↓, Cholinesterase ↓, Thrombozyten ↓, γ-Globuline ↑; AST, ALT, GLDH, AP, γ-GT, Bilirubin wechselnd.</li>
+<li><b>Sonographie mit Doppler:</b> höckeriger Rand, große Milz, Aszites, Pfortader &gt; 13 mm, langsamer Fluss.</li>
+<li><b>Elastographie:</b> ≥ 25 kPa = bedeutsame portale Hypertension.</li>
+<li><b>Biopsie</b> nur, wenn sie die Therapie ändert.</li></ul>
+<p><b>2. Wie schwer?</b> Child-Pugh:</p>
 <table><tr><th></th><th>1 Punkt</th><th>2 Punkte</th><th>3 Punkte</th></tr>
 <tr><td>Bilirubin (mg/dl)</td><td>&lt; 2</td><td>2–3</td><td>&gt; 3</td></tr>
 <tr><td>Albumin (g/dl)</td><td>&gt; 3,5</td><td>2,8–3,5</td><td>&lt; 2,8</td></tr>
-<tr><td>INR (oder Quick)</td><td>&lt; 1,7 (&gt; 70 %)</td><td>1,7–2,3 (40–70 %)</td><td>&gt; 2,3 (&lt; 40 %)</td></tr>
+<tr><td>INR</td><td>&lt; 1,7</td><td>1,7–2,3</td><td>&gt; 2,3</td></tr>
 <tr><td>Aszites</td><td>keiner</td><td>leicht</td><td>mäßig bis viel</td></tr>
 <tr><td>Enzephalopathie</td><td>keine</td><td>Grad I–II</td><td>Grad III–IV</td></tr></table>
-<p><b>A</b> 5–6, <b>B</b> 7–9, <b>C</b> 10–15 Punkte. Das Überleben nach einem Jahr liegt ungefähr bei 100, 80 und 35–45 %. Der <b>MELD-Score</b> rechnet mit Bilirubin, INR und Kreatinin (oft auch Natrium). Er schätzt das Sterberisiko der nächsten drei Monate und bestimmt den Platz auf der Transplantationsliste. Ab etwa 15 Punkten nützt eine Transplantation in der Regel mehr, als sie schadet.</p>
-<p class="kt"><b>Merke:</b> Child-Pugh = drei Laborwerte (Bilirubin, Albumin, INR) und zwei Befunde am Bett (Aszites, Enzephalopathie). MELD = Bilirubin, INR, Kreatinin.</p>
-<p><b>Frage 3 – Ursache:</b> Die Tests stehen in der Ursachentabelle im Abschnitt 3. Auch beim Alkoholkranken einmal Hepatitis B und C testen – zwei Ursachen zusammen sind häufig.</p>
-<p><b>Frage 4 – Komplikation: die Aszitespunktion.</b> Punktiert wird <b>bei jedem neuen Aszites, bei jeder ungeplanten Aufnahme und bei jeder Verschlechterung</b> (Fieber, Schmerz, Verwirrtheit, Nierenwerte ↑, Blutung). Warum so großzügig? Eine <b>spontan bakterielle Peritonitis</b> (SBP) macht oft kaum Beschwerden, ist aber lebensgefährlich.</p>
-<ol><li><b>Vorbereitung:</b> Aufklärung und Einwilligung, Blase entleeren lassen, Gerinnung und Blutverdünner kennen. Eine erhöhte INR oder niedrige Thrombozyten korrigiert man in der Regel <b>nicht</b>; Ausnahme ist z. B. eine Verbrauchskoagulopathie (DIC).</li>
-<li><b>Lagerung und Ort:</b> Rückenlage, Oberkörper leicht erhöht, etwas zur Punktionsseite gedreht. Mit dem Ultraschall eine Stelle ohne Darm und Gefäße suchen, meist <b>linker Unterbauch</b>, äußeres Drittel der Linie zwischen Nabel und vorderem Darmbeinstachel. So bleiben Sie seitlich der epigastrischen Gefäße.</li>
-<li><b>Steril arbeiten:</b> Hautdesinfektion, sterile Handschuhe, Lochtuch, Lokalanästhesie mit Lidocain 1 % bis zum Peritoneum, dabei immer wieder ansaugen.</li>
-<li><b>Punktion:</b> Haut leicht verschieben oder schräg stechen, damit Haut- und Bauchfellloch nicht übereinander liegen und nichts nachläuft. Unter Ansaugen vorgehen, bis Aszites kommt, Stahlkanüle zurückziehen, Plastikkanüle vorschieben.</li>
-<li><b>Proben:</b> Zellzahl mit Differenzierung (EDTA-Röhrchen), Eiweiß und Albumin, <b>Aszites direkt am Bett in Blutkulturflaschen</b>; bei Verdacht Zytologie, Tuberkulose, Lipase, Glukose, LDH. Am selben Tag Serumalbumin abnehmen.</li>
-<li><b>Danach:</b> Verband, Vitalwerte, Einstich kontrollieren. Dokumentieren: Ort, Menge, Aussehen, Proben, Komplikationen.</li></ol>
-<p class="kt"><b>Merke:</b> Zellzahl ist das wichtigste Ergebnis und kommt am selben Tag. Nicht auf die Kultur warten.</p>
+<p><b>A</b> 5–6, <b>B</b> 7–9, <b>C</b> 10–15 Punkte. <b>MELD</b> (Bilirubin, INR, Kreatinin) schätzt das Sterberisiko für drei Monate und bestimmt den Platz auf der Transplantationsliste.</p>
+<p><b>3. Ursache?</b> Tests siehe Abschnitt 3. Auch bei Alkohol Hepatitis B und C testen.</p>
+<p><b>4. Komplikation? Aszites punktieren:</b> bei neuem Aszites, jeder ungeplanten Aufnahme, jeder Verschlechterung. Denn die <b>spontan bakterielle Peritonitis</b> (SBP) macht oft kaum Beschwerden.</p>
+<ol><li>Aufklären, Blase leeren. INR und Thrombozyten in der Regel <b>nicht</b> korrigieren (Ausnahme z. B. DIC).</li>
+<li>Rückenlage; mit Ultraschall eine Stelle ohne Darm und Gefäße suchen, meist <b>linker Unterbauch</b> außen.</li>
+<li>Steril arbeiten, Lidocain 1 % bis zum Peritoneum.</li>
+<li>Haut verschieben, damit nichts nachläuft; unter Ansaugen vorgehen.</li>
+<li>Zellzahl (EDTA), Eiweiß, Albumin, <b>Blutkulturflaschen am Bett</b>; Serumalbumin am selben Tag. Je nach Verdacht Zytologie, Glukose, LDH.</li></ol>
 <table><tr><th>Ergebnis</th><th>Bedeutung</th></tr>
-<tr><td><b>≥ 250 neutrophile Granulozyten/µl</b></td><td>SBP → sofort behandeln, auch wenn die Kultur leer bleibt</td></tr>
-<tr><td><b>Serum-Aszites-Albumin-Gradient (SAAG) ≥ 1,1 g/dl</b></td><td>portale Hypertension: Zirrhose, Rechtsherzschwäche, Budd-Chiari-Syndrom</td></tr>
-<tr><td>SAAG &lt; 1,1 g/dl</td><td>Peritonealkarzinose, Tuberkulose, Pankreatitis, nephrotisches Syndrom</td></tr>
-<tr><td>SAAG ≥ 1,1 und Eiweiß &gt; 2,5 g/dl</td><td>eher Herz als Zirrhose</td></tr>
-<tr><td>Eiweiß &lt; 1,5 g/dl</td><td>wenig Abwehrstoffe → hohes SBP-Risiko</td></tr>
-<tr><td>mehrere Keime, Glukose &lt; 50 mg/dl, LDH hoch</td><td><b>sekundäre</b> Peritonitis (Loch im Darm) → CT, Chirurgie</td></tr>
-<tr><td>blutig / milchig</td><td>Tumor, Gefäßverletzung / Lymphe (chylös), z. B. Lymphom</td></tr></table>
-<p>Früher teilte man in Transsudat (Eiweiß unter 2,5–3 g/dl) und Exsudat ein. Der SAAG trennt genauer, deshalb nennen Sie ihn zuerst. Rechnen Sie: Serumalbumin minus Aszitesalbumin, zum Beispiel 2,6 − 0,7 = 1,9 g/dl → portal.</p>
-<p class="kt"><b>Merke:</b> SAAG hoch = hoher Druck. SAAG niedrig = krankes Bauchfell oder Eiweißverlust.</p>
-<p><b>Varizen suchen:</b> Bei Diagnose der Zirrhose wird eine Magenspiegelung (ÖGD) gemacht. Darauf darf man verzichten, wenn die Elastographie <b>unter 20 kPa und die Thrombozyten über 150.000/µl</b> liegen. Varizen beschreibt man nach Größe, in Deutschland oft nach Paquet: Grad I verstreicht bei Luftgabe, Grad II ragt in die Lichtung, Grad III reicht bis zur Mitte, Grad IV füllt sie aus. Rote Flecken zeigen eine dünne, blutungsgefährdete Wand.</p>
-<p><b>Krebs-Früherkennung:</b> alle <b>6 Monate</b> Sonographie, möglichst mit Alpha-Fetoprotein (AFP), denn Leberzellkrebs (HCC) wächst lange unbemerkt (→ Thema Leberzelltumoren).</p>
-<p><b>Ammoniak:</b> nur bei unklarer Bewusstseinsstörung messen, gekühlt und schnell ins Labor. Ein <b>normaler</b> Wert spricht gegen eine Enzephalopathie. Ein hoher Wert beweist sie nicht. Die Diagnose bleibt klinisch.</p>
-<p class="kt"><b>Merke:</b> ÖGD entbehrlich bei &lt; 20 kPa und &gt; 150.000 Thrombozyten/µl. HCC-Suche alle 6 Monate, ein Leben lang.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Zuerst: Warum hat der Patient Aszites? Danach: Warum ist er verwirrt oder warum versagt die Niere? Nicht alles ist „die Leber“.</p>
-<table class="mix"><tr><th>Bild</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Aszites bei Zirrhose</td><td>Leberhautzeichen, SAAG ≥ 1,1, Eiweiß niedrig</td></tr>
-<tr><td>Aszites bei Rechtsherzschwäche</td><td><b>gestaute Halsvenen</b>, SAAG ≥ 1,1, Eiweiß &gt; 2,5 g/dl, NT-proBNP hoch</td></tr>
-<tr><td>Budd-Chiari-Syndrom</td><td>rasch Bauchschmerz, große Leber, Aszites; Doppler: Lebervenen ohne Fluss; Thromboseneigung</td></tr>
-<tr><td>Peritonealkarzinose</td><td>SAAG &lt; 1,1, Tumorzellen, Gewichtsverlust</td></tr>
-<tr><td>Tuberkulöse Peritonitis</td><td>SAAG &lt; 1,1, viele Lymphozyten, Fieber, Nachtschweiß</td></tr>
-<tr><td>Nephrotisches Syndrom</td><td>SAAG &lt; 1,1, viel Eiweiß im Urin, Lidödeme</td></tr>
-<tr><td>Spontan bakterielle Peritonitis</td><td>ein Keim, keine Quelle, Bauch oft weich</td></tr>
-<tr><td>Sekundäre Peritonitis</td><td>mehrere Keime, harter Bauch, freie Luft im CT</td></tr>
-<tr><td>Hepatische Enzephalopathie</td><td>Zirrhose, Asterixis, Auslöser; bessert sich unter Lactulose</td></tr>
-<tr><td>Subduralhämatom</td><td>Sturz, <b>eine Körperseite schwächer</b>, Pupillen ungleich → CT des Kopfes</td></tr>
-<tr><td>Alkoholentzug</td><td><b>unruhig, schwitzt, feines Zittern</b>, Puls schnell, Halluzinationen</td></tr>
-<tr><td>Wernicke-Enzephalopathie</td><td>Augenmuskellähmung oder Nystagmus, Gangunsicherheit, Verwirrtheit → Thiamin i. v.</td></tr>
-<tr><td>Unterzuckerung</td><td>Glukose sofort messen, rasche Besserung nach Glukose</td></tr>
-<tr><td>Hepatorenales Syndrom</td><td>Urin ohne Eiweiß und Blut, Nieren im Ultraschall normal, kein Ansprechen auf Volumen</td></tr>
-<tr><td>Akute Tubulusnekrose</td><td>nach Schock oder Nierengift, Zylinder im Urin, Natrium im Urin hoch</td></tr></table>
-<p class="kt"><b>Merke:</b> Verwirrter Zirrhosepatient: Glukose sofort, dann Blutung und Infektion suchen; bei Sturz oder Seitenzeichen CT des Kopfes.</p>
-<p><b>Enzephalopathie oder Entzug?</b> Diese Verwechslung ist gefährlich, weil die Behandlung entgegengesetzt ist: Benzodiazepine helfen beim Entzug und verschlimmern die Enzephalopathie. Verlangsamt mit grobem Flattern spricht für die Leber, übererregt mit feinem Zittern für den Entzug. Beides kann zusammen auftreten – dann Oberarzt und Überwachung.</p>
-<p class="kt"><b>Merke:</b> Langsam + grobes Flattern = Leber. Unruhig + Schwitzen + feines Zittern = Entzug.</p>` },
-    { h: '9. Therapie', html: `<p><b>Basis für jeden Patienten:</b></p>
-<ul><li><b>Ursache behandeln:</b> kein Alkohol, antivirale Mittel bei Hepatitis B und C, Aderlass bei Hämochromatose, Gewicht und Zucker bei Fettleber, Immunsuppression bei Autoimmunhepatitis.</li>
-<li><b>Ernährung:</b> 30–35 kcal/kg und <b>1,2–1,5 g Eiweiß/kg</b> am Tag, dazu eine <b>Spätmahlzeit</b>. Warum? Die Leber speichert kaum Zucker, nachts baut der Körper sonst Muskeln ab. Muskeln entgiften aber Ammoniak.</li>
-<li><b>Vitamine:</b> Thiamin (B1) bei Alkohol, Folsäure und B12 bei Mangel, Vitamin D und Kalzium.</li>
-<li><b>Impfungen:</b> Hepatitis A und B, Influenza, Pneumokokken, COVID-19 nach STIKO.</li></ul>
+<tr><td><b>≥ 250 Neutrophile/µl</b></td><td>SBP: sofort behandeln, auch bei leerer Kultur</td></tr>
+<tr><td><b>SAAG ≥ 1,1 g/dl</b> (Serum- minus Aszitesalbumin)</td><td>Portale Hypertension; bei Eiweiß &gt; 2,5 g/dl eher Herz</td></tr>
+<tr><td>SAAG &lt; 1,1 g/dl</td><td>Karzinose, Tuberkulose, Pankreatitis, nephrotisch</td></tr>
+<tr><td>Eiweiß &lt; 1,5 g/dl</td><td>Hohes SBP-Risiko</td></tr>
+<tr><td>Mehrere Keime, Glukose &lt; 50 mg/dl, LDH hoch</td><td><b>sekundäre</b> Peritonitis: CT, Chirurgie</td></tr></table>
+<ul><li><b>ÖGD</b> auf Varizen bei Diagnose. Entbehrlich bei &lt; 20 kPa <b>und</b> Thrombozyten &gt; 150.000/µl.</li>
+<li><b>Krebsvorsorge:</b> alle 6 Monate Sonographie, möglichst mit AFP.</li>
+<li><b>Ammoniak:</b> Ein normaler Wert spricht gegen Enzephalopathie, ein hoher beweist sie nicht.</li></ul>
+<p class="kt"><b>Merke:</b> Nicht auf die Kultur warten, die Zellzahl entscheidet am selben Tag.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Bild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td><b>Aszites bei Zirrhose</b></td><td>Leberhautzeichen, SAAG ≥ 1,1, Eiweiß niedrig</td></tr>
+<tr><td><b>Rechtsherzschwäche</b></td><td>Gestaute Halsvenen, Eiweiß &gt; 2,5 g/dl, NT-proBNP hoch</td></tr>
+<tr><td><b>Budd-Chiari</b></td><td>Rasch Schmerz, große Leber; Lebervenen ohne Fluss</td></tr>
+<tr><td><b>Peritonealkarzinose</b></td><td>SAAG &lt; 1,1, Tumorzellen</td></tr>
+<tr><td><b>Tuberkulose</b></td><td>SAAG &lt; 1,1, Lymphozyten, Nachtschweiß</td></tr>
+<tr><td><b>Hepatische Enzephalopathie</b></td><td><b>Langsam</b>, grobes Flattern, Auslöser</td></tr>
+<tr><td><b>Alkoholentzug</b></td><td><b>Unruhig</b>, schwitzt, feines Zittern, Puls schnell</td></tr>
+<tr><td><b>Subduralhämatom</b></td><td>Sturz, eine Seite schwächer: CT des Kopfes</td></tr>
+<tr><td><b>Wernicke</b></td><td>Augenmuskellähmung, Gangunsicherheit: Thiamin i. v.</td></tr>
+<tr><td><b>Unterzuckerung</b></td><td>Glukose sofort messen</td></tr>
+<tr><td><b>Hepatorenales Syndrom</b></td><td>Urin ohne Eiweiß und Blut, Volumen hilft nicht</td></tr>
+<tr><td><b>Tubulusnekrose</b></td><td>Nach Schock oder Nierengift, Zylinder im Urin</td></tr></table>
+<p class="kt"><b>Merke:</b> Benzodiazepine helfen beim Entzug, verschlimmern aber die Enzephalopathie.</p>` },
+    { h: '9. Therapie', html: `<p><b>Basis:</b> Ursache behandeln, kein Alkohol, Thiamin bei Alkohol, Impfungen nach STIKO (Hepatitis A und B, Influenza, Pneumokokken, COVID-19). Täglich 30–35 kcal/kg und <b>1,2–1,5 g Eiweiß/kg</b> mit <b>Spätmahlzeit</b>, weil Muskeln Ammoniak entgiften.</p>
 <table><tr><th>Medikament</th><th>Bei Zirrhose</th></tr>
-<tr><td><b>NSAR</b> (Ibuprofen, Diclofenac)</td><td><b>verboten</b>: Nierenversagen, Blutung, Diuretika wirken schlechter</td></tr>
-<tr><td>Paracetamol</td><td>bis etwa 2 g/Tag vertretbar, besser als NSAR</td></tr>
-<tr><td>Opioide</td><td>vorsichtig, kleine Dosis, immer mit Abführmittel: Verstopfung und Sedierung lösen Enzephalopathie aus</td></tr>
-<tr><td>Benzodiazepine, Schlafmittel</td><td>meiden</td></tr>
-<tr><td>ACE-Hemmer, Sartane</td><td>bei Aszites absetzen: Nierendurchblutung fällt</td></tr>
-<tr><td>Aminoglykoside</td><td>meiden (nierenschädlich)</td></tr>
-<tr><td>Protonenpumpenhemmer</td><td>nur mit klarem Grund: erhöhen das Risiko für SBP und Enzephalopathie</td></tr></table>
-<p class="kt"><b>Merke:</b> Keine NSAR, keine Schlafmittel, keine Eiweißdiät. Das sind die drei häufigsten Fehler.</p>
-<p><b>Aszites – Schritt für Schritt:</b></p>
-<ol><li><b>Salz</b> auf etwa 5 g/Tag begrenzen: nicht nachsalzen, keine Fertiggerichte, wenig Brot und Wurst. Strenger ist nicht besser, weil der Patient sonst zu wenig isst. Trinkmenge nur bei <b>Natrium unter 125 mmol/l</b> einschränken.</li>
-<li><b>Spironolacton</b> 100 mg morgens, alle 3–7 Tage steigern bis höchstens 400 mg/Tag. Es wirkt erst nach einigen Tagen. Nebenwirkungen: Kalium ↑, Brustschmerz und Gynäkomastie.</li>
-<li><b>Furosemid</b> dazu, wenn das nicht reicht oder Kalium steigt: 40 mg, höchstens 160 mg/Tag. Nebenwirkungen: Kalium und Natrium ↓, Volumenmangel.</li>
-<li><b>Ziel:</b> höchstens <b>0,5 kg/Tag</b> abnehmen, mit Beinödemen höchstens 1 kg/Tag. Aszites kehrt nur langsam ins Blut zurück.</li>
-<li><b>Kontrolle:</b> täglich wiegen; Natrium, Kalium, Kreatinin anfangs alle 2–3 Tage.</li></ol>
-<p><b>Diuretika stoppen bei:</b> Natrium &lt; 125 mmol/l, Kreatininanstieg, neuer oder schlechterer Enzephalopathie, starken Muskelkrämpfen; Spironolacton bei Kalium &gt; 6 mmol/l, Furosemid bei Kalium &lt; 3 mmol/l.</p>
-<p class="kt"><b>Merke:</b> Spironolacton zuerst, weil Aldosteron das Problem ist. Maximal 0,5 kg/Tag ohne Beinödeme.</p>
-<p><b>Praller Aszites:</b> <b>Großvolumige Parazentese</b> – alles in einer Sitzung ablassen, unter Kontrolle von Puls und Blutdruck. Ab mehr als 5 Litern <b>6–8 g Albumin je entferntem Liter</b> i. v. Beispiel: 8 Liter → 48–64 g, das sind etwa drei Flaschen zu 100 ml Albumin 20 % (je 20 g). Warum? Ohne Albumin strömt Flüssigkeit nach, die Arterien leeren sich, nach Tagen versagt die Niere. Danach Diuretika weiter, sonst läuft der Bauch wieder voll.</p>
-<p><b>Refraktärer Aszites</b> (trotz höchster verträglicher Dosis): früh <b>TIPS</b> prüfen, sonst wiederholt punktieren; Transplantation besprechen.</p>
-<p class="kt"><b>Merke:</b> Über 5 Liter → 6–8 g Albumin je Liter. Nie „nur 500 ml am Tag“.</p>
-<p><b>Spontan bakterielle Peritonitis:</b> sofort nach der Punktion, noch am selben Tag:</p>
-<ul><li><b>Ceftriaxon</b> 2 g i. v. 1×/Tag oder <b>Cefotaxim</b> 2 g i. v. 2–3×/Tag, meist 5–7 Tage. Im Krankenhaus erworben, nach kürzlicher Antibiotikagabe oder bei Sepsis: breiter, z. B. Piperacillin/Tazobactam oder Meropenem nach Hausstandard.</li>
-<li><b>Albumin 1,5 g/kg am Tag 1 und 1 g/kg am Tag 3</b> – senkt Nierenversagen und Sterblichkeit.</li>
-<li><b>Kontrollpunktion nach 48 Stunden:</b> Die Neutrophilen sollen um mindestens 25 % gefallen sein. Wenn nicht: Antibiotikum ändern, sekundäre Peritonitis suchen.</li>
-<li><b>Danach Sekundärprophylaxe</b>, z. B. Ciprofloxacin 500 mg/Tag. Die Leitlinie nennt Norfloxacin 400 mg/Tag, das in Deutschland kaum noch erhältlich ist. Nutzen gegen Resistenzen und Nebenwirkungen (Sehnen, QT-Zeit, Verwirrtheit) abwägen.</li></ul>
-<p class="kt"><b>Merke:</b> SBP: Antibiotikum + Albumin (1,5 g/kg Tag 1, 1 g/kg Tag 3) + Kontrollpunktion nach 48 h + Prophylaxe.</p>
-<p><b>Portaldruck senken:</b> <b>Carvedilol</b> beginnen mit 6,25 mg/Tag, nach einigen Tagen 12,5 mg/Tag; alternativ Propranolol 2 × 20–40 mg/Tag, nach Puls und Blutdruck steigern. Empfohlen ab klinisch bedeutsamer portaler Hypertension – nicht erst bei großen Varizen –, weil es auch Aszites vorbeugt. Nicht bei Asthma, höhergradigem AV-Block oder ausgeprägter Bradykardie. Bei systolischem Druck unter 90 mmHg oder akutem Nierenversagen reduzieren oder pausieren. Wer keinen Betablocker verträgt und mittelgroße oder große Varizen hat, bekommt <b>Gummibandligaturen</b>.</p>
-<p class="kt"><b>Merke:</b> Carvedilol schützt vor der ersten Blutung und vor Aszites. Systolisch unter 90 mmHg → pausieren.</p>
-<p><b>Akute Varizenblutung</b> (ausführlich → Thema GI-Blutung): Stabilisieren, Transfusion erst ab Hb &lt; 7 g/dl (Ziel 7–9), dann <b>vor</b> der Spiegelung <b>Terlipressin</b> (2 mg Bolus, danach 4 mg/24 h als Infusion oder 1–2 mg alle 4–6 h, bis zu 5 Tage) und <b>Ceftriaxon</b> 1 g/Tag. <b>Ligatur innerhalb von 12 Stunden</b>, Magenfundus: Cyanoacrylat-Kleber. Blutet es weiter: <span class="tag new">NEU</span> <b>Metallstent</b> in der Speiseröhre als Brücke zum TIPS; Ballonsonden nur noch in Einzelfällen. <b>Kein gefrorenes Frischplasma</b> zur Korrektur der INR: Das Volumen hebt den Pfortaderdruck, und die INR zeigt bei Zirrhose das Blutungsrisiko nicht zuverlässig. Danach Betablocker <b>plus</b> wiederholte Ligatur.</p>
-<p class="kt"><b>Merke:</b> Varizenblutung: Terlipressin + Ceftriaxon → Ligatur in 12 h → Metallstent → TIPS. Kein Frischplasma.</p>
-<p><b>Enzephalopathie:</b></p>
-<ol><li><b>Auslöser suchen und behandeln</b> – das allein bessert die meisten Patienten: Blutung, Infektion (Punktion!), Verstopfung, Kalium oder Natrium niedrig, zu viele Diuretika, Beruhigungsmittel, neuer TIPS.</li>
-<li><b>Lactulose</b> 20–30 ml 2–4×/Tag, Ziel <b>2–3 weiche Stühle am Tag</b>. Sie säuert den Darm an, Ammoniak bleibt als Ammonium im Stuhl. Wer nicht sicher schluckt, bekommt sie als Einlauf oder über eine Sonde. Zu viel macht Durchfall, Austrocknung und <b>wieder</b> Enzephalopathie.</li>
-<li><b>Rifaximin</b> 550 mg 2×/Tag zusätzlich, wenn es unter Lactulose zu einem Rückfall kommt.</li>
-<li><b>L-Ornithin-L-Aspartat</b> i. v. kann ergänzt werden.</li>
-<li><b>Ab Grad III</b> Überwachungs- oder Intensivstation, Aspiration verhindern, Intubation rechtzeitig besprechen.</li></ol>
-<p class="kt"><b>Merke:</b> Erst der Auslöser, dann Lactulose bis 2–3 weiche Stühle, Rifaximin gegen den Rückfall, Eiweiß normal.</p>
-<p><b>Nierenversagen und hepatorenales Syndrom:</b> Steigt das Kreatinin um ≥ 0,3 mg/dl in 48 Stunden oder um ≥ 50 %, dann:</p>
-<ol><li>Diuretika, Betablocker (bei niedrigem Druck), NSAR und andere Nierengifte stoppen.</li>
-<li>Infektion suchen (Aszites, Urin, Röntgen-Thorax), Urinstatus und Nierensonographie (Harnstau?).</li>
-<li>Volumen ersetzen, klassisch <b>Albumin 1 g/kg/Tag über 2 Tage</b> (höchstens 100 g/Tag). Vorsicht: Lungenödem.</li>
-<li>Bessert es sich nicht und fehlen Schock, Eiweiß und Blut im Urin → <b>HRS-AKI</b>: <b>Terlipressin</b> 2 mg/24 h als Dauerinfusion (oder 0,5–1 mg alle 4–6 h), bei fehlendem Abfall des Kreatinins bis 12 mg/24 h steigern, <b>plus Albumin 20–40 g/Tag</b>.</li></ol>
-<p><span class="tag new">NEU</span> Ein internationaler Konsens von 2024 verlangt die starren 48 Stunden Albumin nicht mehr: Wer ausreichend Volumen hat, soll früher Terlipressin bekommen. Die deutsche Leitlinie von 2018 nennt noch zwei Tage. <b>Terlipressin-Gefahren:</b> Durchblutungsstörungen (Herz, Darm, Finger), Atemversagen, Sepsis. Nicht bei Sauerstoffmangel oder akutem Koronarsyndrom; bei Kreatinin ab 5 mg/dl oder Versagen mehrerer Organe nur, wenn der Nutzen klar überwiegt. Vorher EKG, dabei Sättigung und Haut überwachen. Heilen kann nur die <b>Lebertransplantation</b>.</p>
-<p class="kt"><b>Merke:</b> Kreatinin steigt → Diuretika weg, Infektion suchen, Albumin geben; kein Erfolg → Terlipressin + Albumin.</p>
-<p><b>TIPS</b> (transjugulärer intrahepatischer portosystemischer Shunt): Die Radiologie schiebt über die Halsvene einen Stent durch die Leber und verbindet Pfortader und Lebervene. Der Druck fällt sofort. <b>Dafür:</b> refraktärer Aszites, nicht stillbare oder wiederkehrende Varizenblutung; vorbeugend innerhalb von 72 Stunden nach Blutung bei Child C 10–13 oder Child B über 7 Punkten mit aktiver Blutung. <b>Dagegen:</b> Herzinsuffizienz, schwere pulmonale Hypertonie, wiederkehrende Enzephalopathie, sehr schlechte Leberfunktion (Child C über 13), unbehandelte Infektion. <b>Preis:</b> Bei etwa einem Drittel tritt eine Enzephalopathie auf, weil das Darmblut an der Leber vorbeifließt. Vorher immer Echokardiographie.</p>
-<p><b>Lebertransplantation:</b> früh daran denken – bei der ersten Dekompensation oder ab MELD etwa 15 ein Zentrum kontaktieren. Bei alkoholischer Zirrhose verlangt die Richtlinie der Bundesärztekammer in der Regel 6 Monate Abstinenz; Ausnahmen entscheidet das Zentrum.</p>
-<p class="kt"><b>Merke:</b> TIPS senkt den Druck, kostet Entgiftung. Bei erster Dekompensation an Transplantation denken.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Notaufnahme (erste Stunde):</b> Vitalwerte, Bewusstsein, <b>Blutzucker sofort</b>. Bluterbrechen, Schock oder Schläfrigkeit → Überwachungsraum und Oberarzt. Sonst sagen Sie: „Bitte Zugang, Blutbild, Gerinnung, Leberwerte, Albumin, Kreatinin, Elektrolyte, CRP, Laktat, zwei Paar Blutkulturen, Urinstatus. Bitte wiegen. Ich brauche den Ultraschall und ein Punktionsset.“</p>
-<p><b>Schritt 2 – Punktion innerhalb weniger Stunden:</b> Aufklärung: „Sie haben Wasser im Bauch. Ich möchte mit einer dünnen Nadel eine Probe nehmen, um zu sehen, ob es entzündet ist. Sie bekommen eine örtliche Betäubung. Selten gibt es einen Bluterguss, eine Infektion, eine Verletzung des Darms, oder es läuft etwas nach.“ Bei Verwirrtheit prüfen Sie die Einwilligungsfähigkeit. Fehlt sie, entscheiden Bevollmächtigte oder Betreuer; ist im Notfall niemand erreichbar, gilt der mutmaßliche Wille (§ 630d BGB). Das Labor rufen Sie an: „Aszites, Zellzahl bitte eilig, Rückruf unter …“</p>
-<p class="kt"><b>Merke:</b> Zirrhose + ungeplante Aufnahme + Aszites = Punktion am Aufnahmetag, vor dem Antibiotikum, aber ohne es zu verzögern.</p>
-<p><b>Schritt 3 – Oberarzt anrufen</b> bei Blutung, SBP, Enzephalopathie ab Grad II, Kreatininanstieg, Natrium &lt; 125 mmol/l oder Fieber: „Herr M., 56, bekannte Zirrhose, neu verwirrt, Asterixis. Aszites 480 Neutrophile, Kreatinin von 0,9 auf 1,6. Ich habe Ceftriaxon und Albumin angeordnet und die Diuretika gestoppt. Ich bitte um Ihre Einschätzung: Überwachungsstation?“</p>
-<p><b>Schritt 4 – Anordnungen auf Station:</b> „Täglich wiegen, morgens nüchtern nach dem Wasserlassen. Ein- und Ausfuhr bilanzieren. Vitalwerte 4-stündlich, Bewusstsein jede Schicht. Lactulose 20 ml 3×/Tag, Ziel 2–3 weiche Stühle, bei mehr als 4 Stühlen halbieren. Salzarme, eiweißreiche Kost, Spätmahlzeit um 22 Uhr. Keine NSAR, keine Schlafmittel. Arzt rufen bei Temperatur über 38 °C, systolisch unter 90 mmHg, schwarzem Stuhl, Verwirrtheit oder Urin unter 500 ml/Tag.“ Bei letztem Alkohol vor wenigen Tagen zusätzlich Entzugsbeobachtung und Thiamin (→ Thema Alkoholdelir).</p>
-<p class="kt"><b>Merke:</b> Gewicht, Bilanz, Stuhlzahl, Bewusstsein – mit Rufgrenzen anordnen.</p>
-<p><b>Schritt 5 – Visite:</b> „Herr M., Tag 3 bei SBP. Wach und orientiert, kein Asterixis mehr, fieberfrei, drei weiche Stühle. Neutrophile in der Kontrollpunktion von 480 auf 90 gefallen, Kreatinin 1,1. Heute zweite Albumingabe. Ceftriaxon bis Tag 7, danach Prophylaxe. Wenn die Niere stabil bleibt, beginnen wir wieder mit Spironolacton 50 mg.“ <b>Konsile:</b> Gastroenterologie, Radiologie (TIPS), Ernährungsberatung, Suchtberatung, Sozialdienst; Kontakt zum Transplantationszentrum.</p>
-<p><b>Schritt 6 – Patient und Angehörige schulen:</b> „Wiegen Sie sich jeden Morgen und schreiben Sie es auf. Mehr als zwei Kilo in einer Woche: bitte anrufen. Schwarzer Stuhl, Bluterbrechen, Fieber oder Verwirrtheit: sofort 112. Kein Ibuprofen, auch nicht aus der Apotheke.“ Bei manifester Enzephalopathie darf der Patient nicht Auto fahren; Aufklärung dokumentieren.</p>
-<p><b>Schritt 7 – Entlassung und Arztbrief:</b> Ursache, Child-Pugh und MELD, Komplikation mit Auslöser, Aszitesbefund, Entlassungsgewicht als neues Zielgewicht, Kreatinin und Elektrolyte, Medikamente mit Zielen (Stuhlzahl, Blutdruck), Kontrolle der Laborwerte nach einer Woche, Termin für Sonographie alle 6 Monate, Varizenstatus, Impfungen, Transplantation besprochen?</p>
-<p class="kt"><b>Merke:</b> Arztbrief: Child/MELD, Auslöser, Entlassungsgewicht, Laborkontrolle nach 1 Woche, HCC-Sonographie, Varizen, verbotene Medikamente.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Woran Sie sie erkennen</th><th>Was Sie tun</th></tr>
-<tr><td><b>Varizenblutung</b></td><td>schwallartiges Bluterbrechen, Teerstuhl, Schock</td><td>Oberarzt, Volumen, Terlipressin, Ceftriaxon, Ligatur; bei Eintrübung vorher intubieren</td></tr>
-<tr><td><b>SBP</b></td><td>Verschlechterung ohne klaren Grund; Fieber und Schmerz können fehlen</td><td>Punktion, Antibiotikum, Albumin</td></tr>
-<tr><td><b>HE Grad III–IV</b></td><td>somnolent bis komatös</td><td>Seitenlage, Glukose, Intensivstation, Auslöser, Lactulose-Einlauf, CT des Kopfes bei Zweifel</td></tr>
-<tr><td><b>HRS-AKI</b></td><td>Kreatinin ↑, wenig Urin trotz Volumen</td><td>Terlipressin + Albumin, Transplantationszentrum</td></tr>
-<tr><td><b>Akut-auf-chronisches Leberversagen</b></td><td>rasch mehrere Organe betroffen: Leber, Niere, Gehirn, Kreislauf, Lunge</td><td>Intensivstation, Auslöser behandeln, früh Transplantation prüfen; sehr hohe Sterblichkeit</td></tr>
-<tr><td>Pfortaderthrombose</td><td>oft zufällig im Doppler; Bauchschmerz, neuer Aszites</td><td>Varizen prüfen, Antikoagulation meist mindestens 6 Monate nach Rücksprache; Tumor ausschließen</td></tr>
-<tr><td>Hepatischer Hydrothorax</td><td>Luftnot, Erguss meist rechts</td><td>Diuretika, Entlastungspunktion, TIPS; keine Dauerdrainage</td></tr>
-<tr><td>Hepatopulmonales Syndrom</td><td>Luftnot <b>im Sitzen schlimmer</b> (Platypnoe), Sauerstoff niedrig</td><td>Kontrast-Echokardiographie, Sauerstoff, Transplantation</td></tr>
-<tr><td>Portopulmonale Hypertonie</td><td>Belastungsluftnot, Rechtsherzzeichen</td><td>Echokardiographie, Rechtsherzkatheter, Spezialzentrum</td></tr>
-<tr><td>HCC</td><td>AFP ↑, neue Raumforderung, plötzliche Dekompensation</td><td>MRT oder CT mit Kontrastmittel, Tumorboard</td></tr></table>
-<p class="kt"><b>Merke:</b> Plötzlich schlechter und kein Auslöser gefunden? An Pfortaderthrombose und HCC denken.</p>
-<p><b>Zwei Fallen auf Station:</b> Eine <b>eingeklemmte Nabelhernie</b> bei Aszites kann platzen – schmerzhafter, roter Nabel ist ein chirurgischer Notfall. Und das <b>Natrium</b> darf bei chronischer Hyponatriämie nur langsam steigen (nicht mehr als etwa 8 mmol/l in 24 Stunden), sonst droht ein Schaden im Hirnstamm (→ Thema Elektrolyte).</p>
-<p class="kt"><b>Merke:</b> Eine Komplikation zieht die nächste nach: Blutung → Infektion → Nierenversagen → Enzephalopathie. Früh unterbrechen.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> „Die Leberzirrhose ist der narbige Umbau der Leber mit Funktionsverlust und portaler Hypertension.“ Danach:</p>
-<ol><li><b>Ursachen:</b> Alkohol, Fettleber, Virushepatitis; dann die seltenen.</li>
-<li><b>Klinik von Kopf bis Fuß.</b></li>
-<li><b>Diagnostik:</b> Synthesewerte, Thrombozyten, Sonographie, Elastographie; Child-Pugh und MELD.</li>
-<li><b>Komplikationen:</b> Aszites und SBP, Varizenblutung, Enzephalopathie, HRS, HCC.</li>
-<li><b>Therapie:</b> Ursache, Allgemeines, jede Komplikation, Transplantation.</li></ol>
-<p><b>Beliebte Nachfragen:</b> „Warum Spironolacton und nicht zuerst Furosemid?“ – Aldosteron ist erhöht. „Wann punktieren Sie?“ – neuer Aszites, jede Aufnahme, jede Verschlechterung. „Ab wann SBP?“ – ab 250 Neutrophilen pro Mikroliter. „Warum Albumin?“ – hält Volumen in den Gefäßen und schützt die Niere. „Warum keine Eiweißdiät?“ – Muskeln entgiften Ammoniak. „Hauptnebenwirkung des TIPS?“ – Enzephalopathie. „Welche Schmerzmittel?“ – Paracetamol bis 2 g/Tag, keine NSAR.</p>
-<p><b>Typische Fehler:</b> die Punktion vergessen; Frischplasma vor der Punktion oder bei Varizenblutung geben; Benzodiazepine bei Enzephalopathie; Diuretika bei steigendem Kreatinin weitergeben; AST und ALT verwechseln – <b>AST = GOT, ALT = GPT</b>; Child-Pugh ohne die fünf Kriterien nennen.</p>
-<p class="kt"><b>Merke:</b> Der Satz, der Prüfer überzeugt: „Bei jeder Verschlechterung eines Zirrhosepatienten punktiere ich den Aszites und suche den Auslöser.“</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AFP</dt><dd>Alpha-Fetoprotein</dd><dt>AKI</dt><dd>acute kidney injury, akute Nierenschädigung</dd><dt>ALT / AST</dt><dd>Alanin- / Aspartat-Aminotransferase (GPT / GOT)</dd><dt>AMA / ANA / SMA / LKM</dt><dd>antimitochondriale / antinukleäre Antikörper / Antikörper gegen glatte Muskulatur / gegen Leber-Nieren-Mikrosomen</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>CDT</dt><dd>Carbohydrate-Deficient Transferrin</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DIC</dt><dd>disseminierte intravasale Gerinnung</dd><dt>EDTA</dt><dd>Gerinnungshemmer im Blutbildröhrchen</dd><dt>GLDH</dt><dd>Glutamatdehydrogenase</dd><dt>γ-GT</dt><dd>Gamma-Glutamyltransferase</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>HCC</dt><dd>hepatozelluläres Karzinom</dd><dt>HE</dt><dd>hepatische Enzephalopathie</dd><dt>HRS</dt><dd>hepatorenales Syndrom</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>MASLD / NAFLD</dt><dd>metabolische Dysfunktion-assoziierte steatotische / nichtalkoholische Fettlebererkrankung</dd><dt>MCV</dt><dd>mittleres Erythrozytenvolumen</dd><dt>MELD</dt><dd>Model for End-Stage Liver Disease</dd><dt>MRCP</dt><dd>Magnetresonanz-Cholangiopankreatikographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>Herzschwäche-Laborwert</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>PBC / PSC</dt><dd>primär biliäre / primär sklerosierende Cholangitis</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SAAG</dt><dd>Serum-Aszites-Albumin-Gradient</dd><dt>SBP</dt><dd>spontan bakterielle Peritonitis</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TIPS</dt><dd>transjugulärer intrahepatischer portosystemischer Shunt</dd></dl>` }
+<tr><td><b>NSAR</b></td><td><b>Verboten:</b> Nierenversagen, Blutung</td></tr>
+<tr><td>Paracetamol</td><td>Bis etwa 2 g/Tag</td></tr>
+<tr><td>Opioide</td><td>Kleine Dosis, mit Abführmittel</td></tr>
+<tr><td>Benzodiazepine, Schlafmittel, Aminoglykoside</td><td>Meiden</td></tr>
+<tr><td>ACE-Hemmer, Sartane</td><td>Bei Aszites absetzen</td></tr>
+<tr><td>Protonenpumpenhemmer</td><td>Nur mit klarem Grund (SBP-Risiko)</td></tr></table>
+<p><b>Aszites:</b></p>
+<ol><li><b>Salz</b> etwa 5 g/Tag. Trinkmenge nur bei Natrium &lt; 125 mmol/l begrenzen.</li>
+<li><b>Spironolacton</b> 100 mg morgens, alle 3–7 Tage steigern, höchstens 400 mg/Tag. Kalium steigt.</li>
+<li><b>Furosemid</b> dazu, wenn nötig: 40 mg, höchstens 160 mg/Tag. Kalium und Natrium fallen.</li>
+<li><b>Ziel:</b> höchstens 0,5 kg/Tag abnehmen, mit Beinödemen 1 kg/Tag. Täglich wiegen, Elektrolyte und Kreatinin alle 2–3 Tage.</li>
+<li><b>Stopp</b> bei Natrium &lt; 125 mmol/l, Kreatininanstieg, Enzephalopathie, starken Muskelkrämpfen; Spironolacton bei Kalium &gt; 6, Furosemid bei Kalium &lt; 3 mmol/l.</li>
+<li><b>Praller Aszites:</b> alles in einer Sitzung ablassen. Über 5 Liter: <b>6–8 g Albumin je entferntem Liter</b>, sonst versagt die Niere.</li>
+<li><b>Refraktärer Aszites:</b> früh TIPS prüfen, sonst wiederholt punktieren.</li></ol>
+<table><tr><th>Komplikation</th><th>Behandlung</th></tr>
+<tr><td><b>SBP</b></td><td>Sofort <b>Ceftriaxon</b> 2 g i. v. 1×/Tag (oder Cefotaxim 2 g 2–3×/Tag), 5–7 Tage; im Krankenhaus erworben oder Sepsis: breiter, z. B. Piperacillin/Tazobactam. <b>Albumin</b> 1,5 g/kg Tag 1, 1 g/kg Tag 3. Kontrollpunktion nach 48 h: Neutrophile mindestens 25 % gefallen? Sonst Antibiotikum wechseln, sekundäre Peritonitis suchen. Danach Prophylaxe, z. B. Ciprofloxacin 500 mg/Tag (QT-Zeit beachten)</td></tr>
+<tr><td><b>Varizenblutung</b></td><td>Transfusion ab Hb &lt; 7 g/dl (Ziel 7–9). <b>Vor</b> der Spiegelung Terlipressin 2 mg Bolus, dann 4 mg/24 h oder 1–2 mg alle 4–6 h (bis 5 Tage), und Ceftriaxon 1 g/Tag. Ligatur in 12 h, Magenfundus: Kleber. Blutet es weiter: <span class="tag new">NEU</span> Metallstent, TIPS. <b>Kein Frischplasma</b>, das Volumen hebt den Pfortaderdruck</td></tr>
+<tr><td><b>Enzephalopathie</b></td><td>Auslöser behandeln. <b>Lactulose</b> 20–30 ml 2–4×/Tag, Ziel 2–3 weiche Stühle; bei Schluckstörung Einlauf oder Sonde. Bei Rückfall Rifaximin 550 mg 2×/Tag. Ab Grad III Intensivstation</td></tr>
+<tr><td><b>Kreatininanstieg</b> (≥ 0,3 mg/dl in 48 h oder ≥ 50 %)</td><td>Diuretika und Nierengifte stoppen, Infektion suchen, Nieren schallen. Albumin 1 g/kg/Tag über 2 Tage (max. 100 g/Tag; Lungenödem!)</td></tr>
+<tr><td><b>HRS-AKI</b> (keine Besserung, kein Schock, Urin ohne Eiweiß und Blut)</td><td>Terlipressin 2 mg/24 h, steigern bis 12 mg/24 h, <b>plus</b> Albumin 20–40 g/Tag. Nicht bei Sauerstoffmangel oder akutem Koronarsyndrom; ab Kreatinin 5 mg/dl nur bei klarem Nutzen. Vorher EKG, Sättigung überwachen (Atemversagen). <span class="tag new">NEU</span> 2024: bei genug Volumen früher beginnen</td></tr></table>
+<ul><li><b>Blutung vorbeugen:</b> Carvedilol 6,25 mg/Tag, dann 12,5 mg/Tag, oder Propranolol 2 × 20–40 mg/Tag. Nicht bei Asthma, höhergradigem AV-Block, Bradykardie. Unter 90 mmHg systolisch oder bei Nierenversagen reduzieren oder pausieren.</li>
+<li><b>Betablocker nicht möglich</b> und größere Varizen: Ligaturen. Nach einer Blutung beides.</li>
+<li><b>TIPS:</b> Stent zwischen Pfortader und Lebervene. Nicht bei Herzinsuffizienz, schwerer pulmonaler Hypertonie, wiederkehrender Enzephalopathie, Child C über 13, Infektion. Bei etwa einem Drittel folgt eine Enzephalopathie.</li>
+<li><b>Vorbeugender TIPS</b> innerhalb von 72 Stunden nach Blutung: Child C 10–13 oder Child B über 7 mit aktiver Blutung.</li>
+<li><b>Lebertransplantation:</b> Zentrum bei erster Dekompensation oder MELD ab etwa 15 kontaktieren.</li></ul>
+<p class="kt"><b>Merke:</b> Keine NSAR, keine Schlafmittel, keine Eiweißdiät.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme:</b> Vitalwerte, Bewusstsein, <b>Blutzucker sofort</b>, Zugang, Labor mit Gerinnung, CRP, Laktat, zwei Paar Blutkulturen, Urinstatus, Gewicht, Ultraschall.</li>
+<li><b>Aufklären:</b> „Sie haben Wasser im Bauch. Ich nehme mit einer dünnen Nadel eine Probe, ob es entzündet ist. Selten gibt es einen Bluterguss, eine Infektion oder eine Darmverletzung.“</li>
+<li><b>Verwirrt?</b> Einwilligungsfähigkeit prüfen. Sonst entscheiden Bevollmächtigte oder Betreuer, im Notfall der mutmaßliche Wille (§ 630d BGB).</li>
+<li><b>Punktieren</b> am Aufnahmetag, vor dem Antibiotikum, ohne es zu verzögern.</li>
+<li><b>Oberarzt anrufen</b> bei Blutung, SBP, Enzephalopathie ab Grad II, Kreatininanstieg, Natrium &lt; 125 mmol/l, Fieber: „Herr M., 56, Zirrhose, neu verwirrt, 480 Neutrophile. Ceftriaxon und Albumin laufen. Überwachungsstation?“</li>
+<li><b>Station:</b> täglich wiegen, Bilanz, Stuhlzahl, Bewusstsein. Rufgrenzen: über 38 °C, systolisch unter 90 mmHg, schwarzer Stuhl, Verwirrtheit, Urin unter 500 ml/Tag.</li>
+<li><b>Schulen:</b> „Mehr als zwei Kilo pro Woche: anrufen. Schwarzer Stuhl, Bluterbrechen, Fieber, Verwirrtheit: 112. Kein Ibuprofen.“ Bei Enzephalopathie nicht Auto fahren.</li>
+<li><b>Arztbrief:</b> Child-Pugh, MELD, Auslöser, Entlassungsgewicht, Labor nach einer Woche, Sonographie alle 6 Monate, Varizen, Transplantation.</li></ol>
+<p class="kt"><b>Merke:</b> Zirrhose + Aszites + ungeplante Aufnahme = Punktion am selben Tag.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Bluterbrechen, Schock</b></td><td>Oberarzt, Volumen, Terlipressin, Ceftriaxon, Ligatur; bei Eintrübung vorher intubieren</td></tr>
+<tr><td><b>HE Grad III–IV</b></td><td>Seitenlage, Glukose, Intensivstation, Auslöser, Lactulose-Einlauf, im Zweifel CT</td></tr>
+<tr><td><b>Mehrere Organe versagen</b></td><td>Intensivstation, Auslöser, Transplantation prüfen</td></tr>
+<tr><td><b>Schmerzhafter, roter Nabel</b></td><td>Eingeklemmte Hernie: Chirurgie</td></tr></table>
+<ul><li><b>Pfortaderthrombose:</b> Schmerz, neuer Aszites; meist mindestens 6 Monate Antikoagulation nach Rücksprache.</li>
+<li><b>Hydrothorax:</b> Erguss meist rechts; keine Dauerdrainage.</li>
+<li><b>Hepatopulmonales Syndrom:</b> Luftnot im Sitzen schlimmer.</li>
+<li><b>HCC:</b> AFP ↑, Raumforderung; MRT oder CT.</li>
+<li><b>Chronische Hyponatriämie:</b> höchstens etwa 8 mmol/l in 24 h anheben, sonst Hirnstammschaden.</li></ul>
+<p class="kt"><b>Merke:</b> Schlechter ohne Auslöser? An Pfortaderthrombose und HCC denken.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → Ursachen → Klinik von Kopf bis Fuß → Synthesewerte, Sonographie, Child-Pugh, MELD → Komplikationen → Ursache behandeln, jede Komplikation, Transplantation.</p>
+<ul><li>„Warum zuerst Spironolacton?“ – Aldosteron ist erhöht.</li>
+<li>„Warum Albumin?“ – Es hält Volumen in den Gefäßen und schützt die Niere.</li></ul>
+<p><b>Häufige Fehler:</b> Punktion vergessen, Frischplasma geben, Diuretika bei steigendem Kreatinin, AST (GOT) und ALT (GPT) verwechseln.</p>
+<p class="kt"><b>Merke:</b> „Bei jeder Verschlechterung punktiere ich den Aszites und suche den Auslöser.“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AFP</dt><dd>Alpha-Fetoprotein</dd><dt>AKI</dt><dd>acute kidney injury, akute Nierenschädigung</dd><dt>ALT / AST</dt><dd>Alanin- / Aspartat-Aminotransferase (GPT / GOT)</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>CDT</dt><dd>Carbohydrate-Deficient Transferrin</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DIC</dt><dd>disseminierte intravasale Gerinnung</dd><dt>EDTA</dt><dd>Gerinnungshemmer im Blutbildröhrchen</dd><dt>GLDH</dt><dd>Glutamatdehydrogenase</dd><dt>γ-GT</dt><dd>Gamma-Glutamyltransferase</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>HCC</dt><dd>hepatozelluläres Karzinom</dd><dt>HE</dt><dd>hepatische Enzephalopathie</dd><dt>HRS</dt><dd>hepatorenales Syndrom</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>MASLD</dt><dd>metabolische Dysfunktion-assoziierte steatotische Lebererkrankung</dd><dt>MCV</dt><dd>mittleres Erythrozytenvolumen</dd><dt>MELD</dt><dd>Model for End-Stage Liver Disease</dd><dt>MRCP</dt><dd>Magnetresonanz-Cholangiopankreatikographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>Herzschwäche-Laborwert</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>PBC / PSC</dt><dd>primär biliäre / primär sklerosierende Cholangitis</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SAAG</dt><dd>Serum-Aszites-Albumin-Gradient</dd><dt>SBP</dt><dd>spontan bakterielle Peritonitis</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TIPS</dt><dd>transjugulärer intrahepatischer portosystemischer Shunt</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Ätiologie', points: [

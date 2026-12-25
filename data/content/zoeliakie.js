@@ -11,194 +11,168 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 134–135', 'Lehrbuch KP Medizin S. 39, 185'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>Zöliakie</b> (glutensensitive Enteropathie, früher auch „einheimische Sprue“) ist eine chronische Entzündung des Dünndarms. Auslöser ist <b>Gluten</b>, das Klebereiweiß aus Weizen, Roggen, Gerste und Dinkel. Bei Menschen mit einer bestimmten erblichen Veranlagung richtet sich das Immunsystem gegen Bruchstücke des Glutens <b>und</b> gegen ein körpereigenes Enzym. Dabei gehen die Darmzotten zugrunde, und der Körper nimmt Nährstoffe schlecht auf (Malabsorption). Die Zöliakie ist also keine klassische Allergie und keine einfache „Unverträglichkeit“, sondern eine Krankheit mit Merkmalen einer Autoimmunerkrankung.</p>
-<p class="kt"><b>Merke:</b> Zöliakie = Gluten + erbliche Veranlagung → Immunreaktion → Zottenverlust im Dünndarm → Nährstoffmangel.</p>
-<p><b>Warum das Thema wichtig ist:</b> In Europa ist etwa 1 von 100 Menschen betroffen, in Deutschland sind mindestens 0,3 % gesichert erkrankt. Die meisten wissen nichts davon, denn nur eine Minderheit hat das klassische Bild mit Durchfall und Gewichtsverlust. Die Leitlinie nennt die Zöliakie deshalb das „Chamäleon der Gastroenterologie“. Oft ist eine unklare Eisenmangelanämie das einzige Zeichen. Sie kann in jedem Lebensalter beginnen, und Frauen sind häufiger betroffen.</p>
-<p>Drei Fehler kommen in Klinik und Prüfung immer wieder vor: Man <b>denkt nicht daran</b>, man vergisst das <b>Gesamt-IgA</b>, oder man lässt den Patienten <b>vor</b> den Tests glutenfrei essen.</p>
-<p class="kt"><b>Merke:</b> Unklarer Eisenmangel beim jungen Erwachsenen → an Zöliakie denken. Erst testen, dann Diät.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Aufbau der Dünndarmschleimhaut:</b> Der Dünndarm besteht aus Zwölffingerdarm (Duodenum), Leerdarm (Jejunum) und Krummdarm (Ileum). Seine Oberfläche ist dreifach vergrößert: durch ringförmige <b>Kerckring-Falten</b>, durch fingerförmige <b>Zotten</b> und durch winzige Mikrovilli (Bürstensaum) auf jeder Zelle. Zwischen den Zotten liegen die <b>Krypten</b>. Dort entstehen neue Zellen, die in wenigen Tagen zur Zottenspitze wandern. Im Bürstensaum sitzen Enzyme wie die Laktase, die Milchzucker spaltet.</p>
-<p class="kt"><b>Merke:</b> Zotten nehmen auf, Krypten bilden nach. Ohne Zotten fehlt Aufnahmefläche, ohne Bürstensaum fehlt Laktase.</p>
-<p><b>Wo welcher Stoff aufgenommen wird, erklärt die Mängel.</b> Die Zöliakie beginnt im Duodenum und nimmt nach unten hin meist ab:</p>
-<table><tr><th>Stoff</th><th>Aufnahmeort</th><th>Folge bei Zöliakie</th></tr>
-<tr><td>Eisen, Kalzium</td><td>Duodenum, oberes Jejunum</td><td>früh betroffen: Eisenmangelanämie, Knochenschwund</td></tr>
-<tr><td>Folsäure</td><td>oberes Jejunum</td><td>makrozytäre (großzellige) Anämie, wichtig vor einer Schwangerschaft</td></tr>
-<tr><td>Fett und die Vitamine A, D, E, K</td><td>Jejunum</td><td>Fettstuhl; Nachtblindheit (A), weiche Knochen (D), blaue Flecken (K)</td></tr>
-<tr><td>Eiweiß, Zucker</td><td>Jejunum</td><td>Muskelschwund, Ödeme durch Eiweißmangel, Gewichtsverlust</td></tr>
-<tr><td>Vitamin B12</td><td>terminales Ileum</td><td>seltener als der Eisenmangel; Nervenstörung möglich</td></tr></table>
-<p class="kt"><b>Merke:</b> Eisen wird genau dort aufgenommen, wo die Zöliakie am stärksten ist – deshalb ist der Eisenmangel so häufig.</p>
-<p><b>Was ist Gluten?</b> Ein Eiweißgemisch, das Teig elastisch macht. Der krank machende Anteil im Weizen heißt <b>Gliadin</b>. Er enthält viel Prolin und Glutamin; unsere Verdauungsenzyme können ihn nicht vollständig zerlegen, sodass längere Bruchstücke übrig bleiben.</p>
-<p><b>Was ist HLA?</b> Die humanen Leukozytenantigene (HLA) sind Präsentierteller auf Immunzellen: Sie zeigen den T-Zellen Eiweißbruchstücke. Nur die Varianten <b>HLA-DQ2</b> (über 90 % der Patienten) und <b>HLA-DQ8</b> (fast alle übrigen) können Gliadinbruchstücke gut festhalten. Etwa 30–40 % der Bevölkerung tragen eines dieser Merkmale, aber nur wenige werden krank.</p>
-<p class="kt"><b>Merke:</b> HLA-DQ2/DQ8 ist notwendig, aber nicht ausreichend: Ohne das Merkmal praktisch keine Zöliakie, mit dem Merkmal meistens auch keine.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Vom Brötchen zum Zottenverlust in fünf Schritten:</b></p>
-<ol><li>Unvollständig verdaute Gliadinstücke gelangen durch die Deckschicht in die Schleimhaut.</li>
-<li>Das Enzym <b>Gewebetransglutaminase (tTG)</b> verändert sie chemisch (Deamidierung). Danach passen sie noch besser auf HLA-DQ2/DQ8.</li>
-<li>T-Helferzellen erkennen das Stück und schütten Botenstoffe wie Interferon-γ aus. Die Entzündung beginnt.</li>
-<li>B-Zellen bilden Antikörper gegen Gliadin <b>und</b> gegen die tTG selbst. Das ist der Autoimmunanteil, und genau diese Antikörper messen wir im Blut.</li>
-<li>Lymphozyten in der Deckschicht (<b>intraepitheliale Lymphozyten</b>) töten Darmzellen ab. Die Krypten vermehren ihre Zellen, um den Verlust auszugleichen (Kryptenhyperplasie), kommen aber nicht nach: Die Zotten werden flach (<b>Zottenatrophie</b>).</li></ol>
-<p>Fällt das Gluten weg, fehlt der Auslöser. Entzündung und Antikörper gehen zurück, und die Zotten wachsen nach. Darum ist die Diät eine echte Behandlung der Ursache und nicht nur Linderung.</p>
-<p class="kt"><b>Merke:</b> Gliadin → tTG verändert es → HLA-DQ2/DQ8 zeigt es → T-Zellen entzünden → Zotten verschwinden. Ohne Gluten läuft alles rückwärts.</p>
-<p><b>Formen, die Sie im Befund lesen werden:</b></p>
-<table><tr><th>Form</th><th>Beschwerden</th><th>Antikörper</th><th>Dünndarmbiopsie</th></tr>
-<tr><td>klassisch</td><td>Malabsorption: Durchfall, Gewichtsverlust, Gedeihstörung</td><td>positiv</td><td>verändert</td></tr>
-<tr><td>symptomatisch</td><td>untypisch, z. B. Müdigkeit, Bauchschmerz, Anämie</td><td>positiv</td><td>verändert</td></tr>
-<tr><td>subklinisch</td><td>keine; meist beim Testen von Verwandten entdeckt</td><td>positiv</td><td>verändert</td></tr>
-<tr><td>potenziell</td><td>mit oder ohne</td><td>positiv</td><td><b>unauffällig</b>; Kontrolle alle 6–12 Monate</td></tr>
-<tr><td>refraktär</td><td>Malabsorption trotz mindestens 12 Monaten strenger Diät</td><td>unter Diät meist negativ</td><td>weiter Zottenatrophie</td></tr></table>
-<p><b>Wer häufiger erkrankt</b> (diesen Menschen soll man einen Test anbieten): Verwandte 1. Grades, Diabetes mellitus Typ 1, Autoimmunthyreoiditis, Autoimmunhepatitis, selektiver IgA-Mangel, Trisomie 21 und Turner-Syndrom. Der Grund ist vor allem die gemeinsame genetische Veranlagung.</p>
-<p class="kt"><b>Merke:</b> Bei Typ-1-Diabetes, Hashimoto-Thyreoiditis, Trisomie 21 und erstgradigen Verwandten aktiv nach Zöliakie suchen.</p>` },
-    { h: '4. Klinik', html: `<p>Jedes Symptom lässt sich aus zwei Vorgängen ableiten: Es wird <b>zu wenig aufgenommen</b>, und die <b>Immunreaktion</b> wirkt auch außerhalb des Darms.</p>
-<table><tr><th>Symptom oder Befund</th><th>Warum es entsteht</th></tr>
-<tr><td>Durchfall, geblähter Bauch, Winde</td><td>Nicht aufgenommene Nährstoffe ziehen Wasser in den Darm; Bakterien im Dickdarm vergären sie zu Gas.</td></tr>
-<tr><td>Fettstuhl (Steatorrhö): glänzend, massig, übel riechend</td><td>Fett wird nicht aufgenommen.</td></tr>
-<tr><td>Beschwerden nach Milch</td><td>Mit dem Bürstensaum geht Laktase verloren (sekundäre Laktoseintoleranz, meist vorübergehend).</td></tr>
-<tr><td>Gewichtsverlust, Muskelschwund</td><td>Energie und Eiweiß fehlen, dazu Appetitlosigkeit.</td></tr>
-<tr><td>Beinödeme</td><td>Eiweißmangel: Der onkotische Druck im Blut sinkt.</td></tr>
-<tr><td>Müdigkeit, Blässe, Luftnot bei Belastung</td><td>Anämie durch Mangel an Eisen, Folsäure, seltener Vitamin B12.</td></tr>
-<tr><td>Knochenschmerzen, Brüche; bei Kindern Rachitis</td><td>Kalzium und Vitamin D fehlen; Osteomalazie, Osteoporose.</td></tr>
-<tr><td>Blaue Flecken</td><td>Ohne Vitamin K bildet die Leber zu wenig Gerinnungsfaktoren (Quick-Wert erniedrigt).</td></tr>
-<tr><td>Kribbeln, Gangunsicherheit (Ataxie), Depression, Konzentrationsstörung</td><td>Vitaminmangel und Immunreaktion am Nervensystem.</td></tr>
-<tr><td>Erhöhte Leberwerte</td><td>Leichte Begleitentzündung der Leber; bessert sich meist unter Diät.</td></tr>
-<tr><td>Ausbleibende Regel, unerfüllter Kinderwunsch, Fehlgeburten</td><td>Mangelernährung und Entzündung; der Zusammenhang ist nicht in allen Studien gleich deutlich.</td></tr>
-<tr><td>Aphthen, Zahnschmelzdefekte</td><td>Mangel und Immunreaktion, Schmelzschäden während der Zahnbildung.</td></tr></table>
-<p class="kt"><b>Merke:</b> Klassisch ist die Malabsorption, häufiger sind stille Zeichen: Eisenmangel, Müdigkeit, Leberwerte, Osteoporose.</p>
-<p><b>Kinder</b> fallen nach Einführung von Getreidebrei auf: Gedeihstörung, vorgewölbter Bauch bei dünnen Armen und Beinen, Durchfall und Missmut („schlecht gelauntes Kind“). Später können Kleinwuchs und eine verspätete Pubertät das einzige Zeichen sein.</p>
-<p><b>Haut:</b> Die <b>Dermatitis herpetiformis Duhring</b> zeigt stark juckende, gruppierte Bläschen an Ellenbogen, Knien und Gesäß. Oft sieht man nur Kratzspuren, weil die Bläschen aufgekratzt sind. Fast alle Betroffenen haben eine Zöliakie, auch wenn sie keine Darmbeschwerden bemerken.</p>
-<p>Vorsicht vor dem Bild vom „immer dünnen“ Patienten: Bei der Diagnose sind laut Leitlinie 28 % übergewichtig und 11 % adipös. Auch Verstopfung ist möglich.</p>
-<p class="kt"><b>Merke:</b> Übergewicht oder Verstopfung schließen eine Zöliakie nicht aus. Juckende Bläschen an den Streckseiten = an Duhring denken.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese klärt vier Punkte: Liegt eine Malabsorption vor? Gibt es Alarmzeichen für etwas anderes? Gehört der Patient zu einer Risikogruppe? Und: <b>Isst er zurzeit Gluten?</b></p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn und Verlauf</td><td>„Seit wann haben Sie die Beschwerden? Kommen und gehen sie, oder werden sie stetig schlimmer?“</td><td>Monate bis Jahre sprechen für eine chronische Ursache; wenige Tage für eine Infektion</td></tr>
-<tr><td>Stuhl</td><td>„Wie oft haben Sie Stuhlgang? Ist er flüssig, glänzend, schwer wegzuspülen? War Blut dabei? Müssen Sie nachts auf die Toilette?“</td><td>glänzend und massig → Fettstuhl; Blut → passt nicht zur Zöliakie, an chronisch-entzündliche Darmerkrankung (CED) oder Tumor denken</td></tr>
-<tr><td>Gewicht, Appetit</td><td>„Haben Sie ungewollt abgenommen? Wie viel in welcher Zeit?“</td><td>Ausmaß der Malabsorption; Tumor bedenken</td></tr>
-<tr><td>Essen</td><td>„Was essen Sie an einem normalen Tag? Essen Sie Brot, Nudeln, Gebäck? <b>Haben Sie schon einmal glutenfrei gegessen – seit wann?</b>“</td><td>unter glutenfreier Kost sind Blut- und Gewebetests falsch negativ</td></tr>
-<tr><td>Auslöser</td><td>„Bemerken Sie Beschwerden nach Milch, Obst oder Brot? Wie schnell danach?“</td><td>Minuten bis 2 Stunden, mit Quaddeln oder Atemnot → Weizenallergie</td></tr>
-<tr><td>Mangelzeichen</td><td>„Sind Sie schneller erschöpft? Bekommen Sie leicht blaue Flecken? Kribbeln die Füße? Hatten Sie Knochenbrüche?“</td><td>Eisen, Vitamin K, Vitamin B12, Knochen</td></tr>
-<tr><td>Haut, Mund</td><td>„Haben Sie einen juckenden Ausschlag? Offene Stellen im Mund?“</td><td>Duhring, Aphthen</td></tr>
-<tr><td>Frauen</td><td>„Wie stark und wie regelmäßig ist Ihre Periode? Besteht ein Kinderwunsch?“</td><td>andere Ursache des Eisenmangels; Folsäure rechtzeitig auffüllen</td></tr>
-<tr><td>Vorerkrankungen, Familie</td><td>„Haben Sie Diabetes oder eine Schilddrüsenerkrankung? Hat jemand in der Familie Zöliakie?“</td><td>Risikogruppe</td></tr>
-<tr><td>Medikamente</td><td>„Welche Tabletten nehmen Sie, auch gegen Bluthochdruck oder Schmerzen?“</td><td>Olmesartan kann eine Zöliakie nachahmen; Schmerzmittel (NSAR) schädigen den Darm; steigender Bedarf an Schilddrüsenhormon weist auf schlechte Aufnahme</td></tr>
-<tr><td>Reise</td><td>„Waren Sie vor Beginn der Beschwerden im Ausland?“</td><td>Lambliasis, tropische Sprue</td></tr></table>
-<p class="kt"><b>Merke:</b> Die wichtigste Frage vor jedem Test: „Essen Sie zurzeit Brot, Nudeln und Gebäck?“ Die Antwort wird dokumentiert.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Steatorrhö“ → „fettiger, glänzender Stuhl“; „Malabsorption“ → „Der Darm nimmt Nährstoffe nicht richtig auf“; „Zottenatrophie“ → „Die kleinen Fältchen der Darmschleimhaut sind abgeflacht“. Im Aufnahmebogen steht dann: „Seit 8 Monaten rezidivierende breiige Diarrhöen, 3–4/Tag, kein Blut, Gewichtsverlust 5 kg. Kostform glutenhaltig.“</p>
-<p class="kt"><b>Merke:</b> „Kostform glutenhaltig: ja/nein, seit …“ gehört in jede Zöliakie-Anforderung und jeden Arztbrief.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Kein Untersuchungsbefund beweist eine Zöliakie. Die Untersuchung sucht <b>Mangelfolgen</b> und Hinweise auf <b>andere Ursachen</b>. Oft ist sie völlig unauffällig.</p>
-<table><tr><th>Schritt</th><th>So geht es</th><th>Befund und Bedeutung</th></tr>
-<tr><td>Allgemeinzustand</td><td>Größe und Gewicht messen, Body-Mass-Index (BMI) berechnen, mit alten Werten vergleichen; Blutdruck, Puls, Temperatur</td><td>Untergewicht, Gewichtssturz; Fieber passt nicht zur unkomplizierten Zöliakie</td></tr>
-<tr><td>Schleimhäute</td><td>Bindehaut am Unterlid ansehen, Mund mit Lampe</td><td>blasse Bindehaut → Anämie; Aphthen, glatte rote Zunge, eingerissene Mundwinkel → Eisen-/Vitaminmangel; Zahnschmelzdefekte</td></tr>
-<tr><td>Haut</td><td>Ellenbogen, Knie, Gesäß, Kopfhaut gezielt ansehen</td><td>gruppierte Bläschen, Kratzspuren → Duhring; Hämatome → Vitamin-K-Mangel</td></tr>
-<tr><td>Bauch</td><td>Patient liegt flach, Beine leicht angewinkelt: ansehen → abhören → abklopfen → abtasten</td><td>gebläht, lebhafte Darmgeräusche, meist weich; Resistenz oder starker Druckschmerz → Crohn, Tumor, Lymphom suchen</td></tr>
-<tr><td>Lymphknoten, Milz</td><td>Hals, Achsel, Leiste tasten; Milz in Rechtsseitenlage</td><td>vergrößert → Lymphom?</td></tr>
-<tr><td>Beine, Muskeln</td><td>Daumen 10 Sekunden auf das Schienbein drücken; Muskelumfang vergleichen</td><td>bleibende Delle → Eiweißmangelödem; Muskelschwund</td></tr>
-<tr><td>Nerven</td><td>Stimmgabel am Knöchel, Reflexe, Gang auf einer Linie</td><td>gestörtes Vibrationsempfinden, Ataxie → Vitamin B12-Mangel oder Beteiligung des Nervensystems</td></tr>
-<tr><td>Schilddrüse</td><td>von hinten tasten, schlucken lassen</td><td>Struma → Autoimmunthyreoiditis mitprüfen</td></tr>
-<tr><td>Rektal</td><td>nach Erklärung und Einverständnis</td><td>Blut am Handschuh spricht für eine andere Ursache</td></tr></table>
-<p>Bei Kindern tragen Sie Größe und Gewicht in die <b>Perzentilenkurve</b> ein (Wachstumskurve im gelben Vorsorgeheft). Ein Knick nach unten ist wichtiger als ein einzelner Wert.</p>
-<p><b>Dokumentation bei Normalbefund:</b> „Abdomen weich, leicht gebläht, kein Druckschmerz, keine Resistenz, Darmgeräusche lebhaft. Konjunktiven blass. Keine Ödeme, keine Lymphknotenvergrößerung, Haut ohne Effloreszenzen.“</p>
-<p class="kt"><b>Merke:</b> Gesucht werden Mangelzeichen (Blässe, Hämatome, Ödeme), Hautbläschen und Alarmzeichen. Ein Normalbefund schließt nichts aus.</p>` },
-    { h: '7. Diagnostik', html: `<p>Die Diagnose beim Erwachsenen steht auf zwei Säulen: <b>Antikörper im Blut</b> und <b>Gewebeprobe aus dem Duodenum</b>. Beides ist nur unter glutenhaltiger Kost zuverlässig.</p>
-<p><b>Schritt 0 – Glutenzufuhr prüfen.</b> Der Patient soll bis zum Ende der Diagnostik normal essen, also täglich Brot, Backwaren oder Nudeln. Hat er schon eine glutenfreie Diät begonnen, sind die Tests oft falsch negativ. Dann ist eine <b>Glutenbelastung</b> nötig: laut deutscher Leitlinie täglich etwa 10 g Gluten, möglichst 3 Monate lang (eine Scheibe Weizenbrot von 40 g enthält rund 2,5 g). Die europäische Leitlinie (2025) hält mindestens 3 g pro Tag über 6 Wochen für einen vertretbaren Kompromiss. Vorher kann man HLA-DQ2/DQ8 bestimmen: Fehlen beide, erspart das die Belastung.</p>
-<p class="kt"><b>Merke:</b> Kein Zöliakie-Test ohne Gluten auf dem Teller. Vor einer Glutenbelastung HLA prüfen.</p>
-<p><b>Schritt 1 – Serologie.</b> Der Haus- oder Stationsarzt nimmt ein Serumröhrchen ab; der Patient muss nicht nüchtern sein. Angefordert werden immer <b>zwei</b> Werte zusammen: <b>tTG-IgA</b> (Transglutaminase-Antikörper) und <b>Gesamt-IgA</b>. Warum? Wer kein IgA bildet, kann auch kein tTG-IgA haben; ein IgA-Mangel liegt bei etwa 2–4 % der Zöliakie-Patienten vor.</p>
+    { h: '1. Einführung', html: `<p>Die <b>Zöliakie</b> ist eine chronische Entzündung des Dünndarms. Auslöser ist <b>Gluten</b>, das Klebereiweiß aus Weizen, Roggen, Gerste und Dinkel. Bei erblicher Veranlagung greift das Immunsystem Gluten <b>und</b> ein eigenes Enzym an.</p>
+<p>Die Darmzotten gehen zugrunde, Nährstoffe werden schlecht aufgenommen (Malabsorption). Das ist keine Allergie.</p>
+<p>In Europa ist etwa 1 von 100 Menschen betroffen, die meisten unerkannt. Oft ist ein Eisenmangel das einzige Zeichen, daher „Chamäleon der Gastroenterologie“.</p>
+<p class="kt"><b>Merke:</b> Unklarer Eisenmangel beim jungen Erwachsenen: an Zöliakie denken. Erst testen, dann Diät.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Zotten</b> vergrößern die Oberfläche und nehmen Nährstoffe auf.</li>
+<li><b>Krypten</b> liegen dazwischen und bilden neue Zellen nach.</li>
+<li><b>Bürstensaum:</b> Hier sitzen Enzyme wie die Laktase, die Milchzucker spaltet.</li></ul>
+<p>Die Zöliakie beginnt im Duodenum und nimmt nach unten meist ab. Das erklärt den Mangel:</p>
+<table><tr><th>Stoff</th><th>Ort</th><th>Folge</th></tr>
+<tr><td><b>Eisen, Kalzium</b></td><td>Duodenum, oberes Jejunum</td><td>Früh: Eisenmangelanämie, Knochenschwund</td></tr>
+<tr><td><b>Folsäure</b></td><td>Oberes Jejunum</td><td>Makrozytäre Anämie</td></tr>
+<tr><td><b>Fett, Vitamine A, D, E, K</b></td><td>Jejunum</td><td>Fettstuhl; Nachtblindheit (A), weiche Knochen (D), blaue Flecken (K)</td></tr>
+<tr><td><b>Eiweiß, Zucker</b></td><td>Jejunum</td><td>Muskelschwund, Ödeme, Gewichtsverlust</td></tr>
+<tr><td><b>Vitamin B12</b></td><td>Terminales Ileum</td><td>Seltener; Nervenstörung</td></tr></table>
+<ul><li><b>Gliadin</b> ist der krank machende Anteil im Weizen. Unsere Enzyme zerlegen ihn nicht vollständig.</li>
+<li><b>HLA</b> sind Präsentierteller auf Immunzellen. Nur <b>HLA-DQ2</b> (über 90 % der Patienten) und <b>HLA-DQ8</b> halten Gliadin gut fest.</li></ul>
+<p class="kt"><b>Merke:</b> 30–40 % der Menschen tragen HLA-DQ2/DQ8, wenige erkranken. Ohne das Merkmal gibt es praktisch keine Zöliakie.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ol><li>Gliadinstücke gelangen in die Schleimhaut.</li>
+<li>Die <b>Gewebetransglutaminase (tTG)</b> verändert sie (Deamidierung). Jetzt passen sie besser auf HLA-DQ2/DQ8.</li>
+<li>T-Helferzellen erkennen sie und starten die Entzündung.</li>
+<li>B-Zellen bilden Antikörper gegen Gliadin <b>und</b> tTG. Diese messen wir im Blut.</li>
+<li><b>Intraepitheliale Lymphozyten</b> töten Darmzellen. Die Krypten wachsen (Kryptenhyperplasie), die Zotten werden flach (<b>Zottenatrophie</b>).</li></ol>
+<p>Ohne Gluten fehlt der Auslöser, und die Zotten wachsen nach. Die Diät behandelt also die Ursache.</p>
+<table><tr><th>Form</th><th>Beschwerden</th><th>Befund</th></tr>
+<tr><td><b>Klassisch</b></td><td>Durchfall, Gewichtsverlust, Gedeihstörung</td><td>Antikörper positiv, Biopsie verändert</td></tr>
+<tr><td><b>Symptomatisch</b></td><td>Untypisch: Müdigkeit, Bauchschmerz, Anämie</td><td>Wie klassisch</td></tr>
+<tr><td><b>Subklinisch</b></td><td>Keine</td><td>Wie klassisch</td></tr>
+<tr><td><b>Potenziell</b></td><td>Mit oder ohne</td><td>Antikörper positiv, Biopsie <b>unauffällig</b>; Kontrolle alle 6–12 Monate</td></tr>
+<tr><td><b>Refraktär</b></td><td>Malabsorption trotz ≥ 12 Monaten strenger Diät</td><td>Zottenatrophie bleibt</td></tr></table>
+<p><b>Risikogruppen, denen man einen Test anbietet:</b> Verwandte 1. Grades, Typ-1-Diabetes, Autoimmunthyreoiditis, Autoimmunhepatitis, selektiver IgA-Mangel, Trisomie 21, Turner-Syndrom.</p>
+<p class="kt"><b>Merke:</b> Gliadin → tTG → HLA-DQ2/DQ8 → T-Zellen → Zottenverlust. Ohne Gluten läuft alles rückwärts.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td>Durchfall, geblähter Bauch</td><td>Nährstoffe ziehen Wasser in den Darm, Bakterien bilden Gas</td></tr>
+<tr><td>Fettstuhl (Steatorrhö): glänzend, massig</td><td>Fett wird nicht aufgenommen</td></tr>
+<tr><td>Beschwerden nach Milch</td><td>Laktase fehlt, meist vorübergehend</td></tr>
+<tr><td>Gewichtsverlust, Beinödeme</td><td>Energie und Eiweiß fehlen</td></tr>
+<tr><td>Müdigkeit, Blässe</td><td>Anämie: Eisen, Folsäure, seltener Vitamin B12</td></tr>
+<tr><td>Knochenschmerzen, Brüche</td><td>Kalzium und Vitamin D fehlen</td></tr>
+<tr><td>Blaue Flecken</td><td>Vitamin K fehlt, Quick-Wert niedrig</td></tr>
+<tr><td>Kribbeln, Ataxie, Depression</td><td>Vitaminmangel, Immunreaktion am Nervensystem</td></tr>
+<tr><td>Hohe Leberwerte</td><td>Leichte Begleitentzündung</td></tr>
+<tr><td>Ausbleibende Regel, Fehlgeburten</td><td>Mangel und Entzündung</td></tr>
+<tr><td>Aphthen, Zahnschmelzdefekte</td><td>Mangel und Immunreaktion</td></tr></table>
+<ul><li><b>Kinder:</b> nach Einführung von Getreidebrei Gedeihstörung, dicker Bauch, dünne Arme und Beine, Missmut. Später oft nur Kleinwuchs.</li>
+<li><b>Dermatitis herpetiformis Duhring:</b> stark juckende, gruppierte Bläschen an Ellenbogen, Knien, Gesäß. Fast alle Betroffenen haben eine Zöliakie.</li></ul>
+<p class="kt"><b>Merke:</b> Übergewicht oder Verstopfung schließen eine Zöliakie nicht aus.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann haben Sie die Beschwerden?“</td><td>Monate: chronisch. Tage: Infektion</td></tr>
+<tr><td>„Ist der Stuhl glänzend, schwer wegzuspülen? War Blut dabei?“</td><td>Fettstuhl. Blut passt nicht: CED, Tumor</td></tr>
+<tr><td>„Haben Sie ungewollt abgenommen? Wie viel?“</td><td>Malabsorption, Tumor</td></tr>
+<tr><td>„Essen Sie zurzeit Brot, Nudeln, Gebäck? <b>Haben Sie schon glutenfrei gegessen, seit wann?</b>“</td><td>Ohne Gluten sind die Tests oft falsch negativ</td></tr>
+<tr><td>„Wie schnell kommen Beschwerden nach Brot oder Milch?“</td><td>Minuten bis 2 Stunden mit Quaddeln: Weizenallergie</td></tr>
+<tr><td>„Sind Sie erschöpft? Blaue Flecken? Kribbeln? Knochenbrüche?“</td><td>Mangelzeichen</td></tr>
+<tr><td>„Juckender Ausschlag? Offene Stellen im Mund?“</td><td>Duhring, Aphthen</td></tr>
+<tr><td>„Wie stark ist Ihre Periode? Kinderwunsch?“</td><td>Andere Eisenmangel-Ursache; Folsäure auffüllen</td></tr>
+<tr><td>„Diabetes, Schilddrüse? Zöliakie in der Familie?“</td><td>Risikogruppe</td></tr>
+<tr><td>„Welche Tabletten nehmen Sie?“</td><td>Olmesartan ahmt Zöliakie nach; NSAR schädigen den Darm</td></tr>
+<tr><td>„Waren Sie vorher im Ausland?“</td><td>Lambliasis, tropische Sprue</td></tr></table>
+<p class="kt"><b>Merke:</b> „Kostform glutenhaltig: ja/nein, seit …“ gehört in jede Anforderung und jeden Arztbrief.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Gesucht werden Mangelfolgen und andere Ursachen.</p>
+<ol><li><b>Größe, Gewicht, BMI, Vitalwerte:</b> Fieber passt nicht zur unkomplizierten Zöliakie.</li>
+<li><b>Schleimhäute:</b> blasse Bindehaut = Anämie; Aphthen, glatte Zunge, eingerissene Mundwinkel = Mangel.</li>
+<li><b>Haut:</b> Ellenbogen, Knie, Gesäß ansehen. Bläschen = Duhring, Hämatome = Vitamin-K-Mangel.</li>
+<li><b>Bauch:</b> ansehen → abhören → abklopfen → abtasten. Meist gebläht und weich. Resistenz: Crohn, Tumor, Lymphom suchen.</li>
+<li><b>Lymphknoten, Milz:</b> Vergrößerung lässt an ein Lymphom denken.</li>
+<li><b>Beine:</b> 10 Sekunden drücken; eine Delle zeigt ein Eiweißmangelödem.</li>
+<li><b>Nerven:</b> Stimmgabel, Reflexe, Gang. Störungen sprechen für Vitamin B12-Mangel.</li>
+<li><b>Schilddrüse:</b> Struma = Autoimmunthyreoiditis mitprüfen.</li>
+<li><b>Rektal</b> nach Einverständnis: Blut spricht für eine andere Ursache.</li></ol>
+<p><b>Kinder:</b> Größe und Gewicht in die Perzentilenkurve eintragen. Ein Knick nach unten zählt mehr als ein einzelner Wert.</p>
+<p class="kt"><b>Merke:</b> Ein Normalbefund schließt nichts aus.</p>` },
+    { h: '7. Diagnostik', html: `<p>Zwei Säulen beim Erwachsenen: <b>Antikörper</b> und <b>Biopsie aus dem Duodenum</b>, beide nur unter glutenhaltiger Kost zuverlässig.</p>
+<p><b>Schritt 0 – Isst der Patient Gluten?</b> Wenn nicht: zuerst HLA-DQ2/DQ8 bestimmen. Fehlen beide, ist die Zöliakie praktisch ausgeschlossen. Sonst <b>Glutenbelastung</b>: etwa 10 g täglich, möglichst 3 Monate (Europa 2025: mindestens 3 g über 6 Wochen).</p>
+<p><b>Schritt 1 – Serologie:</b> immer <b>tTG-IgA plus Gesamt-IgA</b>. Wer kein IgA bildet (2–4 % der Zöliakie-Patienten), hat auch kein tTG-IgA.</p>
 <table><tr><th>Ergebnis</th><th>Bedeutung</th><th>Nächster Schritt</th></tr>
-<tr><td>tTG-IgA positiv</td><td>Zöliakie wahrscheinlich</td><td>Gastroenterologie: Magenspiegelung mit Duodenalbiopsien; Diät noch <b>nicht</b> beginnen</td></tr>
-<tr><td>tTG-IgA negativ, Gesamt-IgA normal, glutenhaltige Kost</td><td>Zöliakie unwahrscheinlich</td><td>andere Ursache suchen; bei weiter starkem Verdacht trotzdem biopsieren</td></tr>
-<tr><td>tTG-IgA negativ, Gesamt-IgA erniedrigt</td><td>nicht verwertbar</td><td>IgG-Tests: tTG-IgG oder Antikörper gegen deamidierte Gliadinpeptide (DGP-IgG); sind sie positiv, immer Biopsie</td></tr>
-<tr><td>tTG-IgA negativ, schon glutenfrei</td><td>nicht verwertbar</td><td>HLA-Typisierung, ggf. Glutenbelastung</td></tr></table>
-<p>Der Endomysium-Antikörper (EmA-IgA) ist sehr spezifisch und dient der Bestätigung. Nicht geeignet sind Antikörper gegen unverändertes Gliadin, Stuhl- oder Speicheltests und Zonulin.</p>
-<p class="kt"><b>Merke:</b> Suchtest = tTG-IgA <b>plus</b> Gesamt-IgA. Fehlt IgA, auf IgG-Tests ausweichen.</p>
-<p><b>Schritt 2 – Magenspiegelung (Ösophagogastroduodenoskopie, ÖGD) mit Biopsien.</b> Der Gastroenterologe schiebt eine Kamera durch den Mund bis in das Duodenum. <b>Vorher:</b> aufklären und unterschreiben lassen (Blutung, Durchstoßung, Verschlucken, Nebenwirkung der Schlafspritze), 6 Stunden nichts essen, klare Flüssigkeit bis 2 Stunden vorher, Gerinnungshemmer und Allergien erfragen, bei Malabsorption den Quick-Wert prüfen (Vitamin-K-Mangel!). Nach einer Sedierung darf der Patient 24 Stunden nicht Auto fahren und braucht eine Begleitung.</p>
-<p>Zu sehen sind abgeflachte oder gekerbte Kerckring-Falten („scalloping“) und ein Mosaikmuster. Die Schleimhaut kann auch normal aussehen. Weil der Schaden fleckförmig verteilt ist, entnimmt man <b>mindestens 6 Biopsien</b>: je zwei aus dem mittleren und dem distalen Duodenum und zwei aus dem Bulbus (Anfangsteil). Auf dem Begleitschein für die Pathologie stehen Fragestellung, tTG-Wert und Kostform.</p>
-<table><tr><th>Marsh-Oberhuber</th><th>Was der Pathologe sieht</th><th>Einordnung</th></tr>
-<tr><td>0</td><td>normal</td><td>spricht unter glutenhaltiger Kost gegen eine aktive Zöliakie</td></tr>
-<tr><td>1</td><td>mehr als 25 intraepitheliale Lymphozyten pro 100 Deckzellen</td><td>unspezifisch, auch bei Helicobacter oder NSAR</td></tr>
-<tr><td>2</td><td>zusätzlich verlängerte Krypten</td><td>mit positiven Antikörpern beweisend</td></tr>
-<tr><td>3a / 3b / 3c</td><td>Zotten teilweise / fast vollständig / vollständig abgeflacht</td><td>mit positiven Antikörpern beweisend</td></tr></table>
-<p class="kt"><b>Merke:</b> Positive Antikörper + Marsh 2 oder 3 = gesicherte Zöliakie. Immer biopsieren, auch bei normalem Bild, mindestens 6 Proben.</p>
-<p><b>Geht es ohne Biopsie?</b></p>
-<ul><li><b>Unter 18 Jahren:</b> Ja, als Angebot nach Beratung durch die Kindergastroenterologie, wenn das tTG-IgA mindestens das 10-Fache des Grenzwerts erreicht <b>und</b> EmA-IgA in einer zweiten Blutprobe positiv ist.</li>
-<li><b>Erwachsene, deutsche Leitlinie 2021:</b> Nur wenn eine Spiegelung nicht möglich ist (z. B. schwere Gerinnungsstörung), unter denselben Laborbedingungen.</li>
-<li><b>Erwachsene, europäische Leitlinie 2025:</b> <span class="tag new">NEU</span> Unter 45 Jahren bedingt möglich bei mindestens 10-fachem tTG-IgA, bestätigt in einer zweiten Blutprobe; entscheiden soll der Gastroenterologe gemeinsam mit dem Patienten.</li></ul>
-<p class="kt"><b>Merke:</b> Für die Prüfung in Deutschland: Erwachsene = Serologie <b>plus</b> Biopsie; der Verzicht ist eine begründete Ausnahme.</p>
-<p><b>HLA-DQ2/DQ8</b> ist ein Ausschlusstest, kein Suchtest. Er hilft, wenn Antikörper und Biopsie nicht zusammenpassen oder der Patient schon glutenfrei lebt.</p>
-<p><b>Schritt 3 – Folgen erfassen, wenn die Diagnose steht:</b> Blutbild, Ferritin, Folsäure, Vitamin B12, 25-OH-Vitamin D, Kalzium, ggf. Parathormon, Leberwerte, alkalische Phosphatase und TSH. Die <b>Knochendichte</b> (DXA) misst man ab 50 Jahren bei allen, bei Risikofaktoren sofort, sonst kann man sie 1 bis 1,5 Jahre nach der Diagnose anbieten.</p>
-<p class="kt"><b>Merke:</b> Nach der Diagnose: Eisen, Folsäure, B12, Vitamin D, Leberwerte, TSH – und an den Knochen denken.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Zwei Situationen sind zu trennen: ähnliche <b>Beschwerden</b> und eine ähnliche <b>Histologie</b> (Zottenatrophie ohne Zöliakie).</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th><th>Nachweis</th></tr>
-<tr><td><b>Zöliakie</b></td><td>Beschwerden über Monate, Eisenmangel, Autoimmunkrankheiten</td><td>tTG-IgA positiv, Marsh 2–3</td></tr>
-<tr><td>Reizdarmsyndrom</td><td>kein Gewichtsverlust, keine Anämie, nachts Ruhe</td><td>alle Tests normal; Zöliakie vorher ausschließen</td></tr>
-<tr><td>Nicht-Zöliakie-Glutensensitivität (Weizensensitivität)</td><td>Beschwerden Stunden bis Tage nach Weizen, keine Mangelzeichen</td><td>Antikörper und Zotten normal; Ausschlussdiagnose</td></tr>
-<tr><td>Weizenallergie</td><td>Minuten bis 2 Stunden: Quaddeln, Atemnot, Erbrechen</td><td>IgE gegen Weizen, Hauttest</td></tr>
-<tr><td>Laktoseintoleranz</td><td>Blähungen und Durchfall nur nach Milch</td><td>H₂-Atemtest; kann Folge der Zöliakie sein</td></tr>
-<tr><td>Morbus Crohn</td><td>Schmerz im rechten Unterbauch, Fieber, Fisteln, CRP hoch</td><td>Calprotectin hoch, Ileokoloskopie</td></tr>
-<tr><td>Chronische Pankreatitis mit Verdauungsschwäche</td><td>Fettstuhl, gürtelförmiger Schmerz, Alkohol</td><td>Elastase im Stuhl niedrig</td></tr>
-<tr><td>Lambliasis</td><td>Reise, Trinkwasser, Blähungen</td><td>Antigen im Stuhl</td></tr>
-<tr><td>Morbus Whipple</td><td>Mann mittleren Alters, Gelenkschmerzen, Fieber, Lymphknoten</td><td>PAS-positive Makrophagen in der Biopsie</td></tr>
-<tr><td>Schaden durch Olmesartan</td><td>schwerer Durchfall unter dem Blutdrucksenker</td><td>Antikörper negativ, Besserung nach Absetzen</td></tr>
-<tr><td>CVID (Antikörpermangel)</td><td>häufige Atemwegsinfekte</td><td>IgG, IgA (IgM) niedrig</td></tr>
-<tr><td>Tropische Sprue</td><td>langer Tropenaufenthalt</td><td>Antikörper negativ, Besserung unter Antibiotikum</td></tr></table>
-<p>Gewichtsverlust, Fieber, Nachtschweiß, Blut im Stuhl oder ein Beginn nach dem 50. Lebensjahr verlangen zusätzlich eine Suche nach Tumor und CED, meist mit Koloskopie.</p>
-<p class="kt"><b>Merke:</b> Zottenatrophie allein ist keine Zöliakie. Sind die Antikörper negativ, an Medikamente, Giardia, Whipple und CVID denken.</p>` },
-    { h: '9. Therapie', html: `<p><b>1. Lebenslange, streng glutenfreie Diät (GFD).</b> Sie ist die einzige gesicherte Behandlung. Warum so streng? Schon kleine Mengen halten die Entzündung in Gang; als verträglich gelten für die meisten weniger als 10 mg Gluten am Tag, das sind etwa zehn Brotkrümel. Auch wer keine Beschwerden hat, braucht die Diät, weil Mangel, Knochenschwund und Lymphomrisiko sonst bleiben.</p>
+<tr><td>tTG-IgA positiv</td><td>Wahrscheinlich</td><td>ÖGD mit Biopsien; Diät noch <b>nicht</b> beginnen</td></tr>
+<tr><td>tTG-IgA negativ, Gesamt-IgA normal, mit Gluten</td><td>Unwahrscheinlich</td><td>Andere Ursache; bei starkem Verdacht trotzdem Biopsie</td></tr>
+<tr><td>tTG-IgA negativ, Gesamt-IgA niedrig</td><td>Nicht verwertbar</td><td>tTG-IgG oder DGP-IgG; wenn positiv, immer Biopsie</td></tr>
+<tr><td>tTG-IgA negativ, schon glutenfrei</td><td>Nicht verwertbar</td><td>HLA, ggf. Glutenbelastung</td></tr></table>
+<p>EmA-IgA ist sehr spezifisch und dient der Bestätigung. Ungeeignet: Antikörper gegen unverändertes Gliadin, Stuhl- und Speicheltests, Zonulin.</p>
+<p><b>Schritt 2 – Magenspiegelung (ÖGD):</b></p>
+<ul><li><b>Vorher:</b> Aufklärung mit Unterschrift, 6 Stunden nichts essen, klare Flüssigkeit bis 2 Stunden vorher, Gerinnungshemmer erfragen, Quick-Wert prüfen (Vitamin-K-Mangel).</li>
+<li><b>Nach Sedierung</b> 24 Stunden nicht Auto fahren, Begleitung nötig.</li>
+<li><b>Mindestens 6 Biopsien</b>, weil der Schaden fleckförmig ist: je zwei aus mittlerem und distalem Duodenum, zwei aus dem Bulbus. Auch bei normalem Bild biopsieren.</li></ul>
+<table><tr><th>Marsh</th><th>Pathologe sieht</th><th>Einordnung</th></tr>
+<tr><td><b>0</b></td><td>Normal</td><td>Spricht unter Gluten gegen aktive Zöliakie</td></tr>
+<tr><td><b>1</b></td><td>&gt; 25 intraepitheliale Lymphozyten pro 100 Deckzellen</td><td>Unspezifisch (Helicobacter, NSAR)</td></tr>
+<tr><td><b>2</b></td><td>Dazu lange Krypten</td><td>Mit Antikörpern beweisend</td></tr>
+<tr><td><b>3a/3b/3c</b></td><td>Zotten teilweise / fast ganz / ganz flach</td><td>Mit Antikörpern beweisend</td></tr></table>
+<p><b>Ohne Biopsie?</b></p>
+<ul><li><b>Unter 18 Jahren</b> möglich: tTG-IgA mindestens 10-fach über dem Grenzwert <b>und</b> EmA-IgA in zweiter Blutprobe positiv.</li>
+<li><b>Erwachsene, Deutschland 2021:</b> nur wenn eine Spiegelung nicht möglich ist, unter denselben Laborbedingungen.</li>
+<li><b>Europa 2025</b> <span class="tag new">NEU</span>: unter 45 Jahren bedingt möglich bei mindestens 10-fachem tTG-IgA, in zweiter Probe bestätigt.</li></ul>
+<p><b>Schritt 3 – Folgen erfassen:</b> Blutbild, Ferritin, Folsäure, Vitamin B12, 25-OH-Vitamin D, Kalzium, Leberwerte, TSH. Knochendichte (DXA) ab 50 Jahren bei allen, bei Risikofaktoren sofort.</p>
+<p class="kt"><b>Merke:</b> Positive Antikörper + Marsh 2 oder 3 = gesichert. HLA schließt nur aus.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Merkmal</th><th>Nachweis</th></tr>
+<tr><td><b>Zöliakie</b></td><td>Monate, Eisenmangel, Autoimmunkrankheiten</td><td>tTG-IgA, Marsh 2–3</td></tr>
+<tr><td><b>Reizdarmsyndrom</b></td><td>Kein Gewichtsverlust, nachts Ruhe</td><td>Alle Tests normal</td></tr>
+<tr><td><b>Weizensensitivität</b></td><td>Stunden bis Tage nach Weizen, kein Mangel</td><td>Ausschlussdiagnose</td></tr>
+<tr><td><b>Weizenallergie</b></td><td>Minuten bis 2 Stunden: Quaddeln, Atemnot</td><td>IgE, Hauttest</td></tr>
+<tr><td><b>Laktoseintoleranz</b></td><td>Nur nach Milch</td><td>H₂-Atemtest; auch Folge der Zöliakie</td></tr>
+<tr><td><b>Morbus Crohn</b></td><td>Schmerz rechter Unterbauch, Fisteln, CRP hoch</td><td>Calprotectin, Ileokoloskopie</td></tr>
+<tr><td><b>Chronische Pankreatitis</b></td><td>Fettstuhl, Gürtelschmerz, Alkohol</td><td>Elastase im Stuhl niedrig</td></tr>
+<tr><td><b>Lambliasis</b></td><td>Reise, Trinkwasser</td><td>Antigen im Stuhl</td></tr>
+<tr><td><b>Morbus Whipple</b></td><td>Gelenkschmerz, Fieber, Lymphknoten</td><td>PAS-positive Makrophagen</td></tr>
+<tr><td><b>Olmesartan-Schaden</b></td><td>Schwerer Durchfall</td><td>Antikörper negativ, besser nach Absetzen</td></tr>
+<tr><td><b>CVID</b></td><td>Häufige Atemwegsinfekte</td><td>IgG, IgA (IgM) niedrig</td></tr>
+<tr><td><b>Tropische Sprue</b></td><td>Langer Tropenaufenthalt</td><td>Besser unter Antibiotikum</td></tr></table>
+<p>Gewichtsverlust, Fieber, Nachtschweiß, Blut im Stuhl oder Beginn nach dem 50. Lebensjahr: zusätzlich Tumor und CED suchen, meist mit Koloskopie.</p>
+<p class="kt"><b>Merke:</b> Zottenatrophie allein ist keine Zöliakie.</p>` },
+    { h: '9. Therapie', html: `<p><b>1. Glutenfreie Diät (GFD)</b>, lebenslang und streng, auch ohne Beschwerden. Schon kleine Mengen halten die Entzündung in Gang; meist verträglich sind unter 10 mg Gluten am Tag.</p>
 <table><tr><th>Verboten</th><th>Erlaubt</th><th>Vorsicht</th></tr>
-<tr><td>Weizen, Roggen, Gerste, Dinkel, Grünkern, Emmer, Einkorn, Kamut, Triticale; also Brot, Nudeln, Gebäck, Bier</td><td>Reis, Mais, Hirse, Buchweizen, Quinoa, Amarant, Kartoffeln, Hülsenfrüchte; Fleisch, Fisch, Eier, Milch, Obst, Gemüse ohne Zusätze</td><td>Soßen, Suppen, Wurst, Panade, Fertiggerichte; gemeinsamer Toaster oder dasselbe Nudelwasser</td></tr></table>
-<p>„Glutenfrei“ darf ein Produkt heißen, das höchstens 20 mg Gluten pro kg enthält; das Symbol ist die durchgestrichene Ähre. Glutenfrei gekennzeichneter <b>Hafer</b> ist möglich, wenn der Patient beschwerdefrei ist, frühestens etwa 6 Monate nach der Diagnose; normaler Hafer ist mit Weizen verunreinigt. Eine <b>laktosearme</b> Kost ist nur bei Beschwerden nach Milch nötig, meist für einige Wochen.</p>
-<p class="kt"><b>Merke:</b> Glutenfreie Diät: lebenslang, streng, auch ohne Beschwerden. Glutenfrei = höchstens 20 mg/kg.</p>
-<p><b>2. Ernährungsberatung</b> durch eine qualifizierte Fachkraft gehört immer dazu, nicht nur ein Merkblatt. Sie erklärt Etiketten, Küche und Restaurant und achtet auf Ballaststoffe, Eisen und B-Vitamine, die in glutenfreien Produkten oft fehlen. Hilfreich ist auch die Deutsche Zöliakie-Gesellschaft als Selbsthilfeorganisation.</p>
-<p><b>3. Mängel ausgleichen</b>, bis die Zotten wieder arbeiten:</p>
-<table><tr><th>Mangel</th><th>Behandlung</th><th>Achten auf</th></tr>
-<tr><td>Eisen</td><td>50–100 mg Eisen oral einmal täglich oder jeden zweiten Tag, nüchtern</td><td>wirkt bei flachen Zotten schlecht; dann Eisen i. v. (Überwachung wegen allergischer Reaktion). Nebenwirkung: schwarzer Stuhl, Verstopfung, Übelkeit</td></tr>
-<tr><td>Folsäure</td><td>5 mg/Tag oral</td><td><b>vorher</b> Vitamin-B12-Mangel ausschließen oder mitbehandeln, sonst schreitet die Nervenschädigung fort</td></tr>
-<tr><td>Vitamin B12</td><td>bei Nervenzeichen oder schwerem Mangel als Injektion</td><td>Kalium in den ersten Tagen kontrollieren</td></tr>
-<tr><td>Vitamin D, Kalzium</td><td>Vitamin D meist 800–1000 IE/Tag, Kalzium möglichst über die Nahrung (etwa 1000 mg/Tag)</td><td>nicht bei hohem Kalzium; Spiegel kontrollieren; Eisen und Kalzium zeitversetzt nehmen</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst B12 prüfen, dann Folsäure geben. Wirkt Eisen als Tablette nicht, liegt es an der Schleimhaut – intravenös geben.</p>
-<p><b>4. Impfungen:</b> nach den Empfehlungen der Ständigen Impfkommission (STIKO). Zusätzlich empfiehlt die S2k-Leitlinie eine <b>Pneumokokkenimpfung</b>, weil die Milz bei Zöliakie zu schwach arbeiten kann (Hyposplenismus). Die Hepatitis-B-Impfung schlägt schlechter an; bei beruflichem Risiko den Titer prüfen.</p>
-<p><b>5. Dermatitis herpetiformis:</b> glutenfreie Diät. Weil die Haut erst nach vielen Monaten reagiert, gibt der Hautarzt zusätzlich <b>Dapson</b>, Beginn mit 25–50 mg/Tag oral, danach meist 0,5–1 mg/kg/Tag. Der Juckreiz lässt oft in wenigen Tagen nach. <b>Vorher</b> G6PD (Glukose-6-Phosphat-Dehydrogenase) bestimmen: Bei Mangel droht eine schwere Hämolyse, dann ist Dapson kontraindiziert. Überwacht werden Blutbild, Leber- und Nierenwerte sowie Methämoglobin (blaue Lippen, Luftnot).</p>
-<p class="kt"><b>Merke:</b> Dapson behandelt nur die Haut, nicht den Darm. Vorher G6PD, danach Blutbild und Methämoglobin.</p>
-<p><b>6. Verlaufskontrolle:</b></p>
-<table><tr><th>Zeitpunkt</th><th>Was</th><th>Erwartung</th></tr>
-<tr><td>nach etwa 6 Monaten</td><td>Beschwerden, Gewicht, Gespräch über die Diät, tTG-IgA, vorher erniedrigte Werte</td><td>Beschwerden oft schon nach Wochen besser; tTG-IgA fällt</td></tr>
-<tr><td>danach alle 6 Monate</td><td>tTG-IgA</td><td>bis es normal ist; bei sehr hohem Ausgangswert dauert das 2–3 Jahre</td></tr>
-<tr><td>dann jährlich, bei sehr stabilem Verlauf alle 2 Jahre</td><td>wie oben</td><td>stabil normal</td></tr></table>
-<p>Eine Kontroll-Spiegelung ist bei Beschwerdefreiheit und normalen Antikörpern nicht routinemäßig nötig. Sie ist nötig, wenn Beschwerden oder Antikörper trotz Diät bleiben oder zurückkehren.</p>
-<p class="kt"><b>Merke:</b> tTG-IgA ist der Diät-Kontrolleur: nach 6 Monaten, dann halbjährlich bis normal, danach jährlich.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Die Zöliakie wird fast immer <b>ambulant</b> abgeklärt. Ins Krankenhaus kommen Patienten wegen starker Anämie, Gewichtsverlust, Austrocknung oder Komplikationen.</p>
-<p><b>Schritt 1 – Hausarzt:</b> nimmt Blut ab (Blutbild, Ferritin, tTG-IgA, Gesamt-IgA) und überweist zum Gastroenterologen. Auf der Überweisung steht: „V. a. Zöliakie, tTG-IgA 86 U/ml (Norm unter 10), Gesamt-IgA normal, Kost glutenhaltig. Bitte ÖGD mit Duodenalbiopsien.“ Er sagt dem Patienten ausdrücklich: „Bitte essen Sie bis zur Magenspiegelung ganz normal weiter, auch Brot und Nudeln.“</p>
-<p class="kt"><b>Merke:</b> Die Diät beginnt am Tag nach vollständiger Diagnostik, nicht am Tag des positiven Bluttests.</p>
-<p><b>Schritt 2 – auf Station oder in der Ambulanz:</b> Sie erheben Anamnese und Befund, legen einen Venenzugang, ordnen Labor an und melden die ÖGD an. Sie prüfen: Aufklärungsbogen unterschrieben? Nüchtern? Gerinnung und Medikamente? Begleitung für den Heimweg? Bei Anordnung der Krankenhauskost gehört „<b>glutenhaltige</b> Kost bis nach der ÖGD, danach glutenfrei“ in die Kurve; die Pflege gibt es an die Küche weiter.</p>
-<p><b>Schritt 3 – Oberarzt informieren</b>, wenn: Hämoglobin unter 8 g/dl oder Luftnot, Kreislaufprobleme, Kalium unter 3,0 mmol/l, Gewichtsverlust über 10 %, Blut im Stuhl, Fieber, starke Bauchschmerzen oder wenn Antikörper und Biopsie nicht zusammenpassen. Beispiel: „Frau K., 24, Eisenmangelanämie mit Hb 7,9, Gewichtsverlust 6 Kilo, kein Blutungshinweis, kreislaufstabil. Ich vermute eine Zöliakie; tTG ist abgenommen. Ich möchte Eisen intravenös geben und die Magenspiegelung mit tiefen Biopsien für morgen anmelden.“</p>
-<p class="kt"><b>Merke:</b> Übergabe: Wer, was, Vermutung, Stabilität, Vorschlag – in vier Sätzen.</p>
-<p><b>Schritt 4 – Befundgespräch:</b> Das Pathologie-Ergebnis dauert meist einige Tage. Das Gespräch führt ein Arzt mit Erfahrung, nicht der Anrufbeantworter. Inhalt: Was ist das? Was darf ich essen? Was wird kontrolliert? Wer in der Familie soll sich testen lassen?</p>
-<p><b>Schritt 5 – Organisatorisches:</b> Für den Zuschuss der Krankenkasse zur Ernährungsberatung stellen Sie eine ärztliche Notwendigkeitsbescheinigung aus. Glutenfreie Lebensmittel zahlt die gesetzliche Kasse nicht. Auf Antrag beim Versorgungsamt ist ein Grad der Behinderung (meist 20) möglich; Menschen mit Grundsicherung oder Sozialhilfe können einen Mehrbedarf beantragen. Eine Meldepflicht besteht nicht.</p>
-<p><b>Schritt 6 – Arztbrief:</b> Er muss die <b>Grundlage der Diagnose</b> enthalten, denn unter Diät lässt sie sich später nicht mehr nachprüfen. Beispiel: „Zöliakie, Erstdiagnose, gesichert durch tTG-IgA 86 U/ml und Duodenalhistologie Marsh 3b unter glutenhaltiger Kost. Glutenfreie Diät begonnen, Ernährungsberatung veranlasst. Wir bitten um Kontrolle von tTG-IgA, Blutbild und Ferritin in 6 Monaten, Pneumokokkenimpfung und serologische Testung der Verwandten ersten Grades.“</p>
-<p class="kt"><b>Merke:</b> In den Brief: Antikörperwert, Marsh-Grad, Kostform, Kontrolltermin, Impfung, Familie.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Diät hilft nicht – was nun?</b> Diese Situation ist eine beliebte Prüfungsfrage. Gehen Sie in fester Reihenfolge vor:</p>
-<ol><li><b>Diätfehler suchen</b> (häufigste Ursache): Ernährungsfachkraft, Ernährungstagebuch, tTG-IgA. Unbewusste Quellen sind Soßen, Gewürze, der gemeinsame Toaster, Kantinenessen.</li>
-<li><b>Diagnose prüfen:</b> Waren Antikörper und Biopsie damals wirklich positiv?</li>
-<li><b>Zweiterkrankung suchen:</b> Laktoseintoleranz, mikroskopische Kolitis, exokrine Pankreasinsuffizienz, bakterielle Fehlbesiedlung des Dünndarms, Reizdarmsyndrom.</li>
-<li><b>Erneute ÖGD mit Biopsien.</b> Bleibt die Zottenatrophie trotz mindestens 12 Monaten strenger Diät bestehen, liegt eine <b>refraktäre Zöliakie</b> vor.</li></ol>
-<p class="kt"><b>Merke:</b> Kein Ansprechen: erst Diätfehler, dann Diagnose, dann Zweitkrankheit, zuletzt refraktäre Zöliakie.</p>
-<table><tr><th>Komplikation</th><th>Woran Sie sie erkennen</th><th>Was Sie tun</th></tr>
-<tr><td>Refraktäre Zöliakie Typ I (normale Lymphozyten)</td><td>Malabsorption, Zottenatrophie trotz Diät</td><td>Zentrum; Spezialnahrung, Budesonid, ggf. Immunsuppressiva wie Azathioprin oder Ciclosporin</td></tr>
-<tr><td>Refraktäre Zöliakie Typ II (entartete Lymphozyten)</td><td>schwerer Gewichtsverlust, Fieber, Nachtschweiß</td><td>gilt als Lymphomvorstufe; Zentrum, Budesonid, ggf. Chemotherapie. <b>Kein</b> Azathioprin (Lymphomgefahr)</td></tr>
-<tr><td>Ulzerative Jejunitis</td><td>Bauchschmerz, Blutung, Engstellen</td><td>Kapsel- und Dünndarmspiegelung, MRT; Perforation bedenken</td></tr>
-<tr><td>Enteropathie-assoziiertes T-Zell-Lymphom (EATL)</td><td>erneuter Gewichtsverlust, Fieber, Schmerzen, LDH hoch, Ileus oder Perforation</td><td>Bildgebung, Histologie, Hämatoonkologie und Chirurgie</td></tr>
-<tr><td>Adenokarzinom des Dünndarms</td><td>Blutung, Ileus</td><td>Bildgebung, Operation</td></tr>
-<tr><td>Osteoporose</td><td>Bruch nach kleinem Sturz</td><td>DXA, Vitamin D, leitliniengerechte Osteoporosetherapie</td></tr>
-<tr><td>Hyposplenismus</td><td>schwere Infektion mit Pneumokokken</td><td>impfen; bei hohem Fieber früh Antibiotikum</td></tr></table>
-<p>Die Dosis von Budesonid bei refraktärer Zöliakie legt das Zentrum fest; die S2k-Leitlinie nennt keine feste Dosis.</p>
-<p class="kt"><b>Merke:</b> Zöliakie war stabil und der Patient verliert plötzlich wieder Gewicht oder fiebert → an EATL denken.</p>
-<p><b>Notfall Zöliakie-Krise:</b> selten, meist kleine Kinder oder bisher unerkannte Fälle. Massiver Durchfall führt zu Austrocknung, niedrigem Kalium, Übersäuerung, Blutungsneigung und Schock. <b>Vorgehen:</b> ABCDE-Schema, Venenzugang, balancierte Vollelektrolytlösung, Kalium und andere Elektrolyte unter Monitor ausgleichen, Vitamin K bei Gerinnungsstörung, Oberarzt und Intensivstation informieren. Blut für tTG-IgA abnehmen und dann glutenfrei ernähren. Bei schwerem Verlauf gibt der Spezialist vorübergehend Glukokortikoide.</p>
-<p>Vorsicht beim Ernähren stark unterernährter Patienten: Zu schnelle Kalorienzufuhr verschiebt Phosphat, Kalium und Magnesium in die Zellen (<b>Refeeding-Syndrom</b>) und kann Herzrhythmusstörungen auslösen. Deshalb langsam beginnen, Thiamin geben und Elektrolyte täglich messen.</p>
-<p class="kt"><b>Merke:</b> Zöliakie-Krise = Volumen, Kalium, Gerinnung, Intensivstation. Danach langsam ernähren (Refeeding).</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird das Thema geprüft:</b> als Fall einer jungen Frau mit Eisenmangel, als 17-Jährige mit Durchfall und Gewichtsverlust oder als Differenzialdiagnose bei Reizdarm und Morbus Crohn. Nennen Sie Gluten, Autoantikörper und Biopsie früh.</p>
-<p><b>Gerüst für die Antwort:</b></p>
-<ol><li>Befund: chronischer Durchfall, Eisenmangel, Gewichtsverlust.</li><li>Interpretation: Malabsorption im oberen Dünndarm.</li><li>Verdacht: Zöliakie; Differenzialdiagnosen Crohn, Reizdarm, Laktoseintoleranz, Lambliasis.</li><li>Diagnostik: unter glutenhaltiger Kost tTG-IgA und Gesamt-IgA, dann ÖGD mit mindestens 6 Biopsien.</li><li>Therapie: lebenslang glutenfrei, Beratung, Mängel ausgleichen.</li><li>Überwachung: tTG-IgA nach 6 Monaten, Knochendichte, Impfung, Familie testen.</li></ol>
-<p class="kt"><b>Merke:</b> Gluten essen → Antikörper → Biopsie → Diät → Kontrolle. Diese Reihenfolge nie vertauschen.</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>„Der Patient isst seit drei Monaten glutenfrei, tTG ist negativ.“ → Nicht verwertbar; HLA, ggf. Glutenbelastung.</li><li>„tTG-IgA ist negativ, also keine Zöliakie?“ → Nur bei normalem Gesamt-IgA und glutenhaltiger Kost.</li><li>„HLA-DQ2 ist positiv – Zöliakie?“ → Nein, das haben 30–40 % der Menschen.</li><li>„Die Schleimhaut sah normal aus.“ → Trotzdem biopsieren.</li><li>„Ist es eine Allergie?“ → Nein, keine IgE-Reaktion, sondern eine T-Zell-Reaktion mit Autoantikörpern.</li><li>„Darf er am Wochenende ein Brötchen essen?“ → Nein.</li></ul>
-<p class="kt"><b>Merke:</b> Drei Sätze für die Note: Gesamt-IgA mitbestimmen, unter Gluten testen, HLA schließt nur aus.</p>
-<p><b>So klären Sie auf:</b> „Sie haben eine Zöliakie. Ihr Immunsystem reagiert auf Gluten, einen Eiweißstoff im Getreide, und schädigt dabei die Schleimhaut Ihres Dünndarms. Deshalb fehlt Ihnen Eisen. Die gute Nachricht: Wenn Sie Gluten dauerhaft weglassen, erholt sich der Darm, und Sie brauchen meist keine Medikamente. Das ist am Anfang eine Umstellung; eine Ernährungsberaterin hilft Ihnen dabei. Bitte lassen Sie auch Ihre Eltern, Geschwister und Kinder testen.“</p>
-<p class="kt"><b>Merke:</b> Aufklärung = Ursache, Folge, Diät für immer, Hilfe, Kontrolle, Familie.</p>` },
+<tr><td>Weizen, Roggen, Gerste, Dinkel, Grünkern; Brot, Nudeln, Gebäck, Bier</td><td>Reis, Mais, Hirse, Buchweizen, Kartoffeln, Hülsenfrüchte, Fleisch, Fisch, Eier, Milch, Obst, Gemüse</td><td>Soßen, Wurst, Panade, Fertiggerichte, gemeinsamer Toaster</td></tr></table>
+<ul><li><b>„Glutenfrei“</b> heißt höchstens 20 mg Gluten pro kg; Symbol: durchgestrichene Ähre.</li>
+<li><b>Hafer:</b> nur glutenfrei gekennzeichnet, bei Beschwerdefreiheit, frühestens etwa 6 Monate nach der Diagnose.</li>
+<li><b>Laktosearm</b> nur bei Beschwerden nach Milch, meist für Wochen.</li></ul>
+<p><b>2. Ernährungsberatung</b> durch eine Fachkraft gehört immer dazu.</p>
+<p><b>3. Mängel ausgleichen:</b></p>
+<table><tr><th>Mangel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Eisen</b></td><td>50–100 mg oral 1×/d oder jeden zweiten Tag, nüchtern</td><td>Wirkt bei flachen Zotten schlecht: dann i.v. unter Überwachung (Allergie)</td></tr>
+<tr><td><b>Folsäure</b></td><td>5 mg/Tag oral</td><td><b>Vorher</b> Vitamin-B12-Mangel ausschließen oder mitbehandeln, sonst schreitet der Nervenschaden fort</td></tr>
+<tr><td><b>Vitamin B12</b></td><td>Bei Nervenzeichen oder schwerem Mangel als Injektion</td><td>Kalium in den ersten Tagen kontrollieren</td></tr>
+<tr><td><b>Vitamin D, Kalzium</b></td><td>Vitamin D meist 800–1000 IE/Tag, Kalzium etwa 1000 mg/Tag möglichst über die Nahrung</td><td>Nicht bei hohem Kalzium; Eisen zeitversetzt nehmen</td></tr></table>
+<p><b>4. Impfungen</b> nach STIKO, zusätzlich <b>Pneumokokken</b>, weil die Milz zu schwach arbeiten kann (Hyposplenismus).</p>
+<p><b>5. Dermatitis herpetiformis:</b> Diät plus <b>Dapson</b>, weil die Haut erst nach Monaten reagiert. Beginn 25–50 mg/Tag oral, dann meist 0,5–1 mg/kg/Tag. <b>Vorher G6PD bestimmen:</b> Bei Mangel kontraindiziert (Hämolyse). Blutbild, Leber, Niere, Methämoglobin überwachen.</p>
+<p><b>6. Verlauf:</b> tTG-IgA nach etwa 6 Monaten, dann alle 6 Monate bis normal (bei hohem Ausgangswert 2–3 Jahre), danach jährlich. Neue Spiegelung nur, wenn Beschwerden oder Antikörper bleiben oder zurückkehren.</p>
+<p class="kt"><b>Merke:</b> Erst B12 prüfen, dann Folsäure geben. tTG-IgA kontrolliert die Diät.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Hausarzt:</b> Blutbild, Ferritin, tTG-IgA, Gesamt-IgA. Überweisung: „V. a. Zöliakie, tTG-IgA 86 U/ml (Norm unter 10), Kost glutenhaltig. Bitte ÖGD mit Duodenalbiopsien.“</li>
+<li><b>Patient:</b> „Bitte essen Sie bis zur Magenspiegelung normal weiter, auch Brot und Nudeln.“</li>
+<li><b>Station:</b> Labor, Zugang, ÖGD anmelden. In die Kurve: „<b>glutenhaltige</b> Kost bis nach der ÖGD, danach glutenfrei“.</li>
+<li><b>Oberarzt anrufen</b> bei Hämoglobin &lt; 8 g/dl, Luftnot, instabilem Kreislauf, Kalium &lt; 3,0 mmol/l, Gewichtsverlust &gt; 10 %, Blut im Stuhl, Fieber, starken Bauchschmerzen oder widersprüchlichen Befunden.</li>
+<li><b>Übergabe:</b> „Frau K., 24, Hb 7,9, minus 6 Kilo, stabil, keine Blutung. Verdacht Zöliakie, tTG abgenommen. Ich möchte Eisen intravenös geben und die Spiegelung für morgen anmelden.“</li>
+<li><b>Aufklären:</b> „Ihr Immunsystem reagiert auf Gluten im Getreide und schädigt den Dünndarm. Lassen Sie Gluten dauerhaft weg, dann erholt er sich. Bitte lassen Sie auch Eltern, Geschwister und Kinder testen.“</li>
+<li><b>Bescheinigung:</b> Für den Kassenzuschuss zur Ernährungsberatung braucht es eine ärztliche Notwendigkeitsbescheinigung.</li>
+<li><b>Arztbrief:</b> Antikörperwert, Marsh-Grad, Kostform, Kontrolle in 6 Monaten, Impfung, Familie. Unter Diät lässt sich die Diagnose später nicht mehr nachprüfen.</li></ol>
+<p class="kt"><b>Merke:</b> Die Diät beginnt nach vollständiger Diagnostik, nicht am Tag des positiven Bluttests.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Die Diät hilft nicht?</b> Feste Reihenfolge:</p>
+<ol><li><b>Diätfehler</b> (am häufigsten): Ernährungstagebuch, tTG-IgA, versteckte Quellen.</li>
+<li><b>Diagnose prüfen:</b> Waren Antikörper und Biopsie wirklich positiv?</li>
+<li><b>Zweitkrankheit:</b> Laktoseintoleranz, mikroskopische Kolitis, Pankreasinsuffizienz, bakterielle Fehlbesiedlung, Reizdarm.</li>
+<li><b>Neue ÖGD:</b> Zottenatrophie trotz ≥ 12 Monaten strenger Diät = <b>refraktäre Zöliakie</b>.</li></ol>
+<table><tr><th>Komplikation</th><th>Erkennen</th><th>Tun</th></tr>
+<tr><td><b>Refraktär Typ I</b> (normale Lymphozyten)</td><td>Malabsorption trotz Diät</td><td>Zentrum, Budesonid, ggf. Azathioprin</td></tr>
+<tr><td><b>Refraktär Typ II</b> (entartete Lymphozyten)</td><td>Schwerer Gewichtsverlust, Fieber, Nachtschweiß</td><td>Lymphomvorstufe: Zentrum, Budesonid. <b>Kein</b> Azathioprin</td></tr>
+<tr><td><b>Ulzerative Jejunitis</b></td><td>Schmerz, Blutung, Engstellen</td><td>Kapselendoskopie, MRT</td></tr>
+<tr><td><b>T-Zell-Lymphom (EATL)</b></td><td>Erneut Gewichtsverlust, Fieber, LDH hoch, Ileus, Perforation</td><td>Bildgebung, Histologie, Hämatoonkologie, Chirurgie</td></tr>
+<tr><td><b>Osteoporose</b></td><td>Bruch nach kleinem Sturz</td><td>DXA, Vitamin D, Osteoporosetherapie</td></tr>
+<tr><td><b>Hyposplenismus</b></td><td>Schwere Pneumokokken-Infektion</td><td>Impfen, bei hohem Fieber früh Antibiotikum</td></tr></table>
+<p><b>Notfall Zöliakie-Krise</b> (selten, meist kleine Kinder): massiver Durchfall mit Austrocknung, niedrigem Kalium, Übersäuerung, Blutungsneigung, Schock.</p>
+<ol><li>ABCDE, Venenzugang, Oberarzt und Intensivstation.</li>
+<li>Balancierte Vollelektrolytlösung; Kalium unter Monitor ausgleichen.</li>
+<li>Vitamin K bei Gerinnungsstörung.</li>
+<li>Blut für tTG-IgA abnehmen, dann glutenfrei ernähren.</li>
+<li>Bei schwerem Verlauf gibt der Spezialist Glukokortikoide.</li></ol>
+<p><b>Refeeding-Syndrom:</b> Zu schnelle Ernährung verschiebt Phosphat, Kalium und Magnesium in die Zellen, es drohen Rhythmusstörungen. Deshalb langsam beginnen, Thiamin geben, Elektrolyte täglich messen.</p>
+<p class="kt"><b>Merke:</b> Bisher stabil, plötzlich wieder Gewichtsverlust oder Fieber: an EATL denken.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Malabsorption erkennen → Zöliakie, abgrenzen gegen Crohn, Reizdarm, Laktoseintoleranz, Lambliasis → unter Gluten tTG-IgA und Gesamt-IgA → ÖGD mit ≥ 6 Biopsien → Diät, Beratung, Mängel → tTG-IgA nach 6 Monaten, Familie testen.</p>
+<ul><li>„tTG-IgA negativ, also keine Zöliakie?“ – Nur bei normalem Gesamt-IgA und glutenhaltiger Kost.</li>
+<li>„HLA-DQ2 positiv?“ – Beweist nichts.</li>
+<li>„Eine Allergie?“ – Nein, eine T-Zell-Reaktion mit Autoantikörpern.</li>
+</ul>
+<p class="kt"><b>Merke:</b> Gluten essen → Antikörper → Biopsie → Diät → Kontrolle. Nie vertauschen.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>BMI</dt><dd>Body-Mass-Index</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CVID</dt><dd>variables Immundefektsyndrom (common variable immunodeficiency)</dd><dt>DGP</dt><dd>deamidierte Gliadinpeptide</dd><dt>DXA</dt><dd>Knochendichtemessung (Dual-Röntgen-Absorptiometrie)</dd><dt>EATL</dt><dd>Enteropathie-assoziiertes T-Zell-Lymphom</dd><dt>EmA</dt><dd>Endomysium-Antikörper</dd><dt>G6PD</dt><dd>Glukose-6-Phosphat-Dehydrogenase</dd><dt>GFD</dt><dd>glutenfreie Diät</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>HLA</dt><dd>humane Leukozytenantigene</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>IgA, IgE, IgG, IgM</dt><dd>Immunglobuline der Klassen A, E, G, M</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie (Magenspiegelung)</dd><dt>PAS</dt><dd>Perjodsäure-Schiff-Färbung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>tTG</dt><dd>Gewebetransglutaminase</dd></dl>` }
   ],
   summary: [

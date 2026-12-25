@@ -10,181 +10,160 @@ STUDY_CONTENT.add({
   ],
   sources: ['Lernkarten S. 173–174', '444 S. 347–348 (inkl. Notizen zu Dosierungen und toxischem Megakolon)', 'Innere Medizin in Frage und Antwort S. 24', 'Last Minute Pharmakologie S. 188'],
   lecture: [
-{ h: '1. Einführung', html: `<p><b>Clostridioides difficile</b> (früher Clostridium difficile) ist ein Darmbakterium, das Gifte (Toxine) bildet und den Dickdarm entzündet. Die Krankheit heißt <b>Clostridioides-difficile-Infektion (CDI)</b>. Sie reicht von leichtem Durchfall bis zur lebensbedrohlichen <b>pseudomembranösen Kolitis</b>, bei der gelbliche Beläge auf der Dickdarmschleimhaut liegen. Der wichtigste Auslöser ist eine Behandlung mit Antibiotika: Wir Ärzte verursachen die Krankheit also oft mit.</p>
-<p class="kt"><b>Merke:</b> CDI = Dickdarmentzündung durch Toxine von C. difficile, meist nach Antibiotika. Die pseudomembranöse Kolitis ist die schwere Form.</p>
-<p><b>Warum das Thema wichtig ist:</b> C. difficile ist der häufigste Erreger von Durchfällen, die im Krankenhaus entstehen. Sie werden dem Bild auf jeder Station begegnen: Ein alter Patient bekommt wegen einer Lungenentzündung ein Antibiotikum, und nach einigen Tagen meldet die Pflege stinkenden, wässrigen Durchfall. Dann müssen Sie fünf Dinge wissen: <b>isolieren, richtig testen, Schweregrad bestimmen, das passende Mittel oral geben, den chirurgischen Notfall erkennen.</b></p>
+    { h: '1. Einführung', html: `<p><b>Clostridioides difficile</b> ist ein Darmbakterium, dessen Gifte (Toxine) den Dickdarm entzünden. Die Krankheit heißt <b>Clostridioides-difficile-Infektion (CDI)</b>. Die schwere Form mit gelblichen Belägen ist die <b>pseudomembranöse Kolitis</b>.</p>
+<p>Meist lösen Antibiotika sie aus. C. difficile ist der häufigste Erreger von Durchfällen, die im Krankenhaus entstehen.</p>
 <p class="kt"><b>Merke:</b> Durchfall unter oder nach Antibiotika ist eine CDI, bis das Gegenteil gezeigt ist.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die gesunde Darmflora schützt.</b> Im Dickdarm leben Billionen Bakterien (Mikrobiom). Sie besetzen den Platz, verbrauchen die Nährstoffe und wandeln Gallensäuren in eine Form um, die C. difficile am Wachsen hindert. Viele Menschen, besonders Säuglinge und Krankenhauspatienten, tragen den Keim in kleiner Zahl, ohne krank zu sein. Das nennt man Besiedlung (Kolonisation).</p>
-<p class="kt"><b>Merke:</b> Die normale Darmflora hält C. difficile in Schach. Besiedelt heißt nicht krank.</p>
-<p><b>Der Erreger hat zwei Gesichter:</b> C. difficile ist ein grampositives Stäbchen, das nur ohne Sauerstoff wächst (obligat anaerob). Außerhalb des Darms überlebt es als <b>Spore</b>, eine Dauerform mit dicker Hülle. Aus dieser Eigenschaft folgt fast alles, was in der Prüfung gefragt wird:</p>
-<table><tr><th>Eigenschaft der Spore</th><th>Folge für die Praxis</th></tr>
-<tr><td>unempfindlich gegen Alkohol</td><td>Händedesinfektion allein genügt nicht, zusätzlich Hände waschen</td></tr>
-<tr><td>überlebt Monate auf Flächen</td><td>sporozide (sporenabtötende) Flächendesinfektion</td></tr>
-<tr><td>übersteht die Magensäure</td><td>Ansteckung durch Verschlucken (fäkal-oral)</td></tr>
-<tr><td>unempfindlich gegen Antibiotika</td><td>nach der Therapie keimen Sporen neu aus → Rezidiv</td></tr></table>
-<p class="kt"><b>Merke:</b> Die Spore erklärt Händewaschen, sporozide Desinfektion und Rückfälle.</p>
-<p><b>Die Toxine machen krank, nicht das Bakterium allein.</b> <b>Toxin A</b> (Enterotoxin) führt zum Austritt von Flüssigkeit, <b>Toxin B</b> (Zytotoxin) zerstört Schleimhautzellen. Beide zerstören das innere Gerüst der Zellen; die dichten Verbindungen zwischen den Zellen reißen auf. Stämme ohne Toxin machen keine CDI. Manche Stämme, z. B. Ribotyp 027, bilden mehr Toxin und zusätzlich ein drittes (binäres Toxin) und verlaufen oft schwerer.</p>
-<p class="kt"><b>Merke:</b> Ohne Toxin keine Krankheit – darum muss der Test das Toxin zeigen, nicht nur das Bakterium.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>So entsteht die Krankheit, Schritt für Schritt:</b></p>
-<ol><li>Der Patient nimmt Sporen auf, meist über Hände von Personal oder über Flächen, oder er trägt sie bereits.</li>
-<li>Ein Antibiotikum tötet die schützenden Darmbakterien. C. difficile ist gegen viele Antibiotika unempfindlich.</li>
-<li>Die Sporen keimen aus, der Keim vermehrt sich und bildet Toxine.</li>
-<li>Zellen der Dickdarmschleimhaut sterben, Leukozyten wandern ein, Flüssigkeit und Eiweiß treten in den Darm.</li>
-<li>Aus Fibrin, Leukozyten und abgestorbenen Zellen entstehen die <b>Pseudomembranen</b>.</li></ol>
-<p class="kt"><b>Merke:</b> Antibiotikum → Flora zerstört → Keim wächst → Toxin A und B → Schleimhautschaden → Durchfall und Pseudomembranen.</p>
-<p><b>Risikofaktoren und ihr Grund:</b></p>
-<table><tr><th>Risikofaktor</th><th>Warum</th></tr>
-<tr><td>Antibiotika, besonders Clindamycin, Fluorchinolone, Cephalosporine der 3. Generation, Amoxicillin/Clavulansäure</td><td>breite Wirkung auf die Darmflora; grundsätzlich kann <b>jedes</b> Antibiotikum auslösen, auch noch Wochen nach dem Ende</td></tr>
-<tr><td>Alter über 65 Jahre</td><td>schwächere Abwehr, weniger stabile Darmflora</td></tr>
-<tr><td>Krankenhaus oder Pflegeheim</td><td>viele Sporen in der Umgebung, viele Antibiotika</td></tr>
-<tr><td>Protonenpumpenhemmer (PPI)</td><td>weniger Magensäure, veränderte Darmflora</td></tr>
-<tr><td>Immunsuppression, schwere Krankheit, chronisch-entzündliche Darmerkrankung (CED)</td><td>weniger schützende Antikörper gegen die Toxine, vorgeschädigter Darm</td></tr>
-<tr><td>frühere CDI</td><td>Sporen bleiben, Flora noch gestört</td></tr></table>
-<p><b>Rezidiv:</b> Kehren die Beschwerden nach anfänglicher Besserung innerhalb von etwa acht Wochen zurück, spricht man von einem Rückfall. Nach der ersten Erkrankung betrifft das etwa jeden fünften Patienten, nach jedem Rückfall wird der nächste wahrscheinlicher.</p>
-<p class="kt"><b>Merke:</b> Alter, Antibiotikum, Krankenhaus und PPI sind die klassische Kombination. Jeder Fünfte erleidet ein Rezidiv.</p>
-<p><b>Wie es gefährlich wird:</b> Greift die Entzündung auf die Muskelschicht über, erschlafft der Dickdarm und weitet sich (toxisches Megakolon). Der Stuhl bleibt liegen, der Durchfall <b>hört auf</b>, während es dem Patienten schlechter geht. Die überdehnte Wand lässt Bakterien durch (Sepsis) und kann reißen (Perforation).</p>
+    { h: '2. Grundlagen', html: `<ul><li><b>Darmflora (Mikrobiom) schützt:</b> Gesunde Bakterien nehmen C. difficile Platz und Nährstoffe.</li>
+<li><b>Besiedelt heißt nicht krank:</b> Viele Menschen tragen den Keim ohne Beschwerden, besonders Säuglinge und Krankenhauspatienten.</li>
+<li><b>Toxin A</b> lässt Flüssigkeit austreten, <b>Toxin B</b> zerstört Schleimhautzellen. Stämme ohne Toxin machen keine CDI.</li>
+<li><b>Ribotyp 027</b> bildet mehr Toxin und verläuft oft schwerer.</li></ul>
+<p>Der Keim wächst nur ohne Sauerstoff (anaerob). Außerhalb des Darms überlebt er als <b>Spore</b> mit dicker Hülle:</p>
+<table><tr><th>Die Spore …</th><th>Folge</th></tr>
+<tr><td>ist unempfindlich gegen Alkohol</td><td>Hände desinfizieren <b>und</b> waschen</td></tr>
+<tr><td>überlebt Monate auf Flächen</td><td>Sporozide Flächendesinfektion</td></tr>
+<tr><td>übersteht die Magensäure</td><td>Ansteckung durch Verschlucken</td></tr>
+<tr><td>ist unempfindlich gegen Antibiotika</td><td>Keimt später neu aus: Rezidiv</td></tr></table>
+<p class="kt"><b>Merke:</b> Das Toxin macht krank, darum muss der Test das Toxin zeigen, nicht nur das Bakterium.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ol><li>Der Patient nimmt Sporen auf, meist über Hände oder Flächen, oder trägt sie bereits.</li>
+<li>Ein Antibiotikum tötet die schützende Flora.</li>
+<li>Die Sporen keimen aus und bilden Toxine.</li>
+<li>Schleimhautzellen sterben, Flüssigkeit und Eiweiß treten in den Darm.</li>
+<li>Aus Fibrin, Leukozyten und toten Zellen entstehen <b>Pseudomembranen</b>.</li></ol>
+<table><tr><th>Risikofaktor</th><th>Warum?</th></tr>
+<tr><td>Antibiotika, besonders Clindamycin, Fluorchinolone, Cephalosporine der 3. Generation, Amoxicillin/Clavulansäure</td><td>Zerstören die Flora; möglich bei <b>jedem</b> Antibiotikum</td></tr>
+<tr><td>Alter über 65 Jahre</td><td>Schwächere Abwehr</td></tr>
+<tr><td>Krankenhaus, Pflegeheim</td><td>Viele Sporen, viele Antibiotika</td></tr>
+<tr><td>Protonenpumpenhemmer (PPI)</td><td>Weniger Magensäure, veränderte Flora</td></tr>
+<tr><td>Immunsuppression, chronisch-entzündliche Darmerkrankung (CED)</td><td>Weniger Antikörper, vorgeschädigter Darm</td></tr>
+<tr><td>Frühere CDI</td><td>Sporen bleiben</td></tr></table>
+<ul><li><b>Rezidiv:</b> Beschwerden kehren innerhalb von etwa acht Wochen zurück. Das betrifft etwa jeden fünften Patienten.</li>
+<li><b>Toxisches Megakolon:</b> Die Entzündung lähmt den Darmmuskel. Der Darm weitet sich, Bakterien treten durch die Wand (Sepsis), sie kann reißen (Perforation).</li></ul>
 <p class="kt"><b>Merke:</b> Weniger Durchfall bei schlechterem Patienten ist kein Erfolg, sondern Verdacht auf Ileus oder Megakolon.</p>` },
-    { h: '4. Klinik', html: `<p>Typisch ist der Beginn <b>2–10 Tage nach Start</b> eines Antibiotikums; möglich ist er bis etwa drei Monate nach dem Ende.</p>
-<table><tr><th>Symptom</th><th>Warum es entsteht</th></tr>
-<tr><td>wässriger, faulig riechender Durchfall, mindestens 3 ×/Tag</td><td>geschädigte Schleimhaut verliert Flüssigkeit; Blut ist eher selten, weil die Wand nicht tief geschwürig ist</td></tr>
-<tr><td>krampfartige Unterbauchschmerzen</td><td>entzündeter Dickdarm zieht sich zusammen</td></tr>
-<tr><td>Fieber, hohe Leukozyten</td><td>Toxine locken neutrophile Granulozyten an; Werte über 20 G/l kommen vor</td></tr>
-<tr><td>Schwäche, Schwindel, wenig Urin</td><td>Volumenmangel, prärenales Nierenversagen</td></tr>
-<tr><td>Wassereinlagerungen (Ödeme)</td><td>Eiweißverlust über den Darm senkt das Albumin</td></tr></table>
-<p class="kt"><b>Merke:</b> Faulig-wässriger Durchfall + Unterbauchkrämpfe + Fieber + Leukozytose nach Antibiotikum = CDI.</p>
-<p><b>Schweregrade nach S2k-Leitlinie:</b></p>
-<table><tr><th>Grad</th><th>Kriterium</th><th>Bedeutung</th></tr>
-<tr><td>nicht schwer</td><td>keines der folgenden Zeichen</td><td>Therapie auf Normalstation oder ambulant</td></tr>
-<tr><td><b>schwer</b> (mindestens 1)</td><td>Fieber &gt; 38,5 °C; Leukozyten &gt; 15 G/l; Kreatinin um mehr als 50 % über dem Ausgangswert</td><td>stationär, engmaschig kontrollieren</td></tr>
-<tr><td><b>kompliziert/fulminant</b> (mindestens 1)</td><td>systolischer Blutdruck &lt; 100 mmHg, septischer Schock, Laktat ≥ 2,2 mmol/l, Ileus, toxisches Megakolon, Perforation</td><td>Intensivstation, sofort Chirurgie</td></tr></table>
-<p>Alter über 65 und schwere Begleiterkrankungen sagen einen schweren Verlauf voraus, auch wenn die Werte am ersten Tag noch gut aussehen.</p>
-<p class="kt"><b>Merke:</b> Schwer = 38,5 / 15 / 50: Fieber über 38,5 °C, Leukozyten über 15 G/l, Kreatinin plus 50 %. Schock, Ileus, Megakolon oder hohes Laktat = kompliziert.</p>` },
-    { h: '5. Anamnese', html: `<p>Bei Durchfall nach Antibiotika fragen Sie gezielt nach Auslöser, Schwere und Rückfall. Vieles steht in der Patientenakte: Sehen Sie in der <b>Kurve</b> nach (Blatt oder Bildschirm mit Vitalwerten und Medikamenten), welche Antibiotika seit wann laufen.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Durchfall</td><td>„Seit wann haben Sie Durchfall? Wie oft am Tag? Wie sieht er aus, wie riecht er? War Blut dabei?“</td><td>≥ 3 ungeformte Stühle/Tag → Test sinnvoll; viel Blut → andere Kolitis</td></tr>
-<tr><td>Antibiotika</td><td>„Haben Sie in den letzten drei Monaten Antibiotika genommen, auch vom Zahnarzt oder für die Blase? Welche und wie lange?“</td><td>wichtigster Hinweis; Clindamycin kommt oft vom Zahnarzt</td></tr>
-<tr><td>Kontakt</td><td>„Waren Sie im Krankenhaus oder in einem Pflegeheim? Hat jemand in Ihrer Nähe Durchfall?“</td><td>Ansteckungsort; bei mehreren Kranken auch Norovirus</td></tr>
-<tr><td>Rückfall</td><td>„Hatten Sie das schon einmal? Wann? Womit wurden Sie behandelt?“</td><td>bestimmt das Medikament</td></tr>
-<tr><td>Schwere</td><td>„Haben Sie Fieber? Starke Bauchschmerzen? Ist der Bauch dicker geworden? Gehen noch Winde ab?“</td><td>dicker Bauch, keine Winde → Ileus, Megakolon</td></tr>
-<tr><td>Flüssigkeit</td><td>„Wie viel trinken Sie? Wann waren Sie zuletzt Wasser lassen?“</td><td>Exsikkose, Nierenversagen</td></tr>
-<tr><td>Medikamente</td><td>„Nehmen Sie einen Magenschutz? Mittel gegen Durchfall? Starke Schmerzmittel? Abführmittel?“</td><td>PPI prüfen; Loperamid und Opioide begünstigen das Megakolon; Abführmittel erklären manchen Durchfall</td></tr>
-<tr><td>Vorerkrankungen</td><td>„Haben Sie eine chronische Darmentzündung? Ist Ihr Immunsystem geschwächt?“</td><td>Schub oder CDI? Häufig beides</td></tr></table>
-<p class="kt"><b>Merke:</b> Antibiotika in den letzten <b>drei Monaten</b> erfragen, nicht nur die aktuellen – und immer nach früheren Episoden.</p>
-<p><b>Patientensprache:</b> „Durch das Antibiotikum sind auch nützliche Darmbakterien verloren gegangen. Dadurch konnte sich ein anderer Keim vermehren, der ein Gift bildet und Ihren Darm entzündet.“ In der Akte: „Seit 2 Tagen 8 wässrige, übelriechende Stühle/Tag, kein Blut, krampfartige Unterbauchschmerzen; Tag 6 Ceftriaxon bei Pneumonie; keine frühere CDI.“</p>
-<p class="kt"><b>Merke:</b> Den Antibiotikatag mitschreiben („Tag 6 Ceftriaxon“) – er zeigt jedem Leser den Zusammenhang.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Vor dem Betreten des Zimmers: Schutzkittel und Handschuhe. Danach beantworten Sie zwei Fragen: Wie stabil ist der Kreislauf? Ist der Bauch noch harmlos?</p>
-<table><tr><th>Untersuchen</th><th>So wird es gemacht</th><th>Befund und Bedeutung</th></tr>
-<tr><td>Vitalwerte, Bewusstsein</td><td>Blutdruck, Puls, Atemfrequenz, Temperatur, Sättigung; Orientierung prüfen</td><td>Hypotonie, Tachykardie, Verwirrtheit → Sepsis oder Volumenmangel</td></tr>
-<tr><td>Flüssigkeit</td><td>Zunge, Hautfalte am Brustbein, Urinmenge</td><td>trocken, stehende Falte → Exsikkose</td></tr>
-<tr><td>Bauch ansehen</td><td>flach liegend, von der Seite; Umfang am Nabel messen</td><td>vorgewölbter Bauch → Ileus, Megakolon. Der Umfang macht den Verlauf messbar.</td></tr>
-<tr><td>Bauch abhören</td><td>alle vier Quadranten, vor dem Tasten</td><td>lebhaft → unkomplizierter Durchfall; spärlich oder fehlend → paralytischer Ileus</td></tr>
-<tr><td>Bauch abklopfen</td><td>Finger-auf-Finger</td><td>trommelartig (tympanitisch) → viel Luft im Darm</td></tr>
-<tr><td>Bauch abtasten</td><td>entfernt vom Schmerz beginnen, Gesicht beobachten</td><td>diffuser Druckschmerz passt; Abwehrspannung, Loslassschmerz → Bauchfellentzündung, Perforation</td></tr>
-<tr><td>Rektal</td><td>nach Erklärung und Einverständnis</td><td>Stuhlfarbe, Blut, Kotballen als Ursache einer paradoxen Diarrhö</td></tr></table>
-<p>Untersuchen Sie bei schwerer CDI den Bauch <b>mindestens zweimal täglich</b>, am besten durch dieselbe Person. Kortison und hohes Alter können Fieber und Abwehrspannung verdecken.</p>
-<p class="kt"><b>Merke:</b> Aufgetriebener, stiller Bauch bei weniger Durchfall = Alarm. Sofort Bildgebung, Oberarzt und Chirurgie.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Wen testen?</b> Patienten mit mindestens drei ungeformten Stühlen in 24 Stunden (Bristol 6–7) ohne andere klare Erklärung, vor allem nach Antibiotika, sowie jeden neuen Durchfall im Krankenhaus. Ausnahme: Bei Verdacht auf Ileus fehlt der Durchfall; dann testet man vorhandenen Stuhl oder einen Rektalabstrich nach Rücksprache mit dem Labor. <b>Nicht testen:</b> geformten Stuhl, Beschwerdefreie und zur Erfolgskontrolle. Der Grund: Viele Menschen sind nur besiedelt, und ein positiver Befund würde zu einer unnötigen Therapie führen.</p>
-<p class="kt"><b>Merke:</b> Nur ungeformten Stuhl bei Beschwerden testen, nie zur Kontrolle nach der Therapie.</p>
-<p><b>Praktisch:</b> Sie ordnen den Test an, die Pflege füllt frischen Stuhl in ein Röhrchen. Es soll am selben Tag ins Labor, sonst kühl lagern, denn das Toxin zerfällt bei Raumtemperatur und der Test wird falsch negativ. Auf der Anforderung stehen Antibiotikum, Beginn und Schwere. Das Ergebnis kommt meist am gleichen oder nächsten Tag.</p>
-<p><b>Warum zwei Stufen?</b> Kein einzelner Test ist gleichzeitig empfindlich und beweisend:</p>
+    { h: '4. Klinik', html: `<p>Beginn meist <b>2–10 Tage nach Start</b> des Antibiotikums, möglich bis etwa drei Monate nach dem Ende.</p>
+<table><tr><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td>Wässriger, faulig riechender Durchfall, mindestens 3 ×/Tag, selten blutig</td><td>Geschädigte Schleimhaut verliert Flüssigkeit</td></tr>
+<tr><td>Krämpfe im Unterbauch</td><td>Entzündeter Dickdarm zieht sich zusammen</td></tr>
+<tr><td>Fieber, hohe Leukozyten</td><td>Toxine locken Granulozyten an</td></tr>
+<tr><td>Schwindel, wenig Urin</td><td>Volumenmangel</td></tr>
+<tr><td>Ödeme</td><td>Eiweißverlust, Albumin niedrig</td></tr></table>
+<p><b>Schweregrade (S2k-Leitlinie):</b></p>
+<table><tr><th>Grad</th><th>Kriterium</th><th>Ort</th></tr>
+<tr><td>Nicht schwer</td><td>Keines der folgenden Zeichen</td><td>Normalstation oder ambulant</td></tr>
+<tr><td><b>Schwer</b> (mindestens 1)</td><td>Fieber &gt; 38,5 °C; Leukozyten &gt; 15 G/l; Kreatinin über 50 % höher als vorher</td><td>Stationär</td></tr>
+<tr><td><b>Kompliziert/fulminant</b> (mindestens 1)</td><td>Systolisch &lt; 100 mmHg, septischer Schock, Laktat ≥ 2,2 mmol/l, Ileus, Megakolon, Perforation</td><td>Intensivstation, sofort Chirurgie</td></tr></table>
+<p>Alter über 65 und schwere Begleiterkrankungen sagen einen schweren Verlauf voraus.</p>
+<p class="kt"><b>Merke:</b> Schwer = 38,5 / 15 / 50: Fieber, Leukozyten, Kreatinin.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann haben Sie Durchfall? Wie oft am Tag? War Blut dabei?“</td><td>Ab 3 ungeformten Stühlen testen; viel Blut: andere Kolitis</td></tr>
+<tr><td>„Haben Sie in den letzten drei Monaten Antibiotika genommen, auch vom Zahnarzt?“</td><td>Wichtigster Hinweis</td></tr>
+<tr><td>„Waren Sie im Krankenhaus oder Pflegeheim? Hat jemand in Ihrer Nähe Durchfall?“</td><td>Ansteckungsort; Norovirus</td></tr>
+<tr><td>„Hatten Sie das schon einmal? Womit wurden Sie behandelt?“</td><td>Rezidiv: bestimmt das Medikament</td></tr>
+<tr><td>„Ist der Bauch dicker geworden? Gehen noch Winde ab? Fieber?“</td><td>Ileus, Megakolon</td></tr>
+<tr><td>„Wie viel trinken Sie? Wann waren Sie zuletzt Wasser lassen?“</td><td>Austrocknung, Nierenversagen</td></tr>
+<tr><td>„Nehmen Sie Magenschutz, Mittel gegen Durchfall, starke Schmerzmittel, Abführmittel?“</td><td>PPI; Loperamid und Opioide begünstigen das Megakolon</td></tr>
+<tr><td>„Haben Sie eine chronische Darmentzündung? Ist Ihr Immunsystem geschwächt?“</td><td>Schub oder CDI? Häufig beides</td></tr></table>
+<p>In der <b>Kurve</b> nachsehen, welches Antibiotikum seit wann läuft. In die Akte: „Tag 6 Ceftriaxon“.</p>
+<p class="kt"><b>Merke:</b> Nach Antibiotika der letzten drei Monate fragen, nicht nur nach den aktuellen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Vor dem Zimmer: Schutzkittel und Handschuhe anziehen.</p>
+<ol><li><b>Vitalwerte, Bewusstsein:</b> Hypotonie, Tachykardie, Verwirrtheit: Sepsis oder Volumenmangel.</li>
+<li><b>Flüssigkeit:</b> trockene Zunge, stehende Hautfalte: Austrocknung.</li>
+<li><b>Bauch ansehen:</b> vorgewölbt? Umfang am Nabel messen, weil man so den Verlauf sieht.</li>
+<li><b>Abhören, vor dem Tasten:</b> lebhaft bei einfachem Durchfall, spärlich oder fehlend bei paralytischem Ileus.</li>
+<li><b>Abklopfen:</b> trommelartig (tympanitisch): viel Luft im Darm.</li>
+<li><b>Abtasten:</b> Druckschmerz passt zur CDI. Abwehrspannung oder Loslassschmerz: Bauchfellentzündung.</li>
+<li><b>Rektal</b> (mit Einverständnis): Blut, Kotballen.</li></ol>
+<p>Bei schwerer CDI den Bauch <b>mindestens zweimal täglich</b> untersuchen. Kortison und hohes Alter können Fieber und Abwehrspannung verdecken.</p>
+<p class="kt"><b>Merke:</b> Aufgetriebener, stiller Bauch bei weniger Durchfall: sofort Bildgebung, Oberarzt und Chirurgie.</p>` },
+    { h: '7. Diagnostik', html: `<ul><li><b>Testen:</b> mindestens drei ungeformte Stühle in 24 Stunden ohne andere klare Ursache, und jeden neuen Durchfall im Krankenhaus.</li>
+<li><b>Nicht testen:</b> geformten Stuhl, Beschwerdefreie, zur Erfolgskontrolle. Man fände oft nur eine Besiedlung.</li>
+<li><b>Verdacht auf Ileus:</b> Rektalabstrich nach Rücksprache mit dem Labor.</li>
+<li><b>Probe:</b> frischer Stuhl, am selben Tag ins Labor, sonst kühlen. Bei Raumtemperatur zerfällt das Toxin.</li></ul>
+<p><b>Zwei Stufen</b>, weil kein Test allein empfindlich und beweisend ist:</p>
 <table><tr><th>Stufe</th><th>Test</th><th>Stärke</th><th>Schwäche</th></tr>
-<tr><td>1. Suchtest</td><td>GDH-Antigen (Enzym aller Stämme) oder PCR auf die Toxingene</td><td>übersieht fast nichts; negativ = CDI unwahrscheinlich</td><td>auch bei bloßer Besiedlung positiv</td></tr>
-<tr><td>2. Bestätigung</td><td>Toxin A/B im Stuhl (EIA, Enzymimmunoassay)</td><td>zeigt aktive Giftbildung</td><td>übersieht einen Teil der Fälle</td></tr></table>
-<p><b>So deuten Sie das Ergebnis:</b></p>
-<table><tr><th>Suchtest</th><th>Toxin</th><th>Deutung</th><th>Handeln</th></tr>
-<tr><td>negativ</td><td>–</td><td>CDI sehr unwahrscheinlich</td><td>andere Ursache suchen</td></tr>
-<tr><td>positiv</td><td>positiv</td><td>CDI</td><td>behandeln</td></tr>
-<tr><td>positiv</td><td>negativ</td><td>Besiedlung oder zu wenig messbares Toxin</td><td>klinisch entscheiden: bei GDH-Suchtest die PCR ergänzen; passen Beschwerden und Leukozyten und fehlt eine andere Ursache, trotzdem behandeln</td></tr></table>
-<p class="kt"><b>Merke:</b> Stufe 1 sucht den Keim (GDH/PCR), Stufe 2 beweist das Toxin. Suchtest positiv, Toxin negativ → Patient beurteilen, nicht nur den Zettel.</p>
-<p><b>Labor zur Schweregradbestimmung:</b> <b>Blutbild</b> (Leukozyten), <b>Kreatinin</b> (mit altem Wert vergleichen), <b>Elektrolyte</b> (Kalium geht verloren; niedriges Kalium lähmt den Darm zusätzlich), <b>Albumin</b> (niedrig bei schwerem Verlauf), <b>CRP</b> und bei krankem Patienten <b>Laktat</b> über eine Blutgasanalyse. Blutkulturen bei Fieber mit Verdacht auf Sepsis.</p>
-<p><b>Bildgebung</b> bei geblähtem Bauch, starken Schmerzen, Schock oder fehlender Besserung: Die <b>CT des Abdomens</b> zeigt verdickte Dickdarmwand, Erweiterung, freie Flüssigkeit und freie Luft bei Perforation. Vor Kontrastmittel Kreatinin und Allergie prüfen; im Notfall geht die Untersuchung vor. Die Röntgenübersicht zeigt einen erweiterten Dickdarm (Querkolon ab etwa 6 cm), ist aber ungenauer. Sonographie am Bett zeigt Wandverdickung und freie Flüssigkeit.</p>
-<p><b>Koloskopie</b> nur ausnahmsweise, z. B. bei unklarer Diagnose oder Verdacht auf CED: Die entzündete Wand kann durch Luft und Gerät reißen. Typisch sind gelblich-weiße, fest haftende Beläge. Fehlen sie, schließt das eine CDI nicht aus.</p>
-<p class="kt"><b>Merke:</b> Leukozyten, Kreatinin, Albumin und Laktat bestimmen den Schweregrad. CT bei Verdacht auf Komplikation, Koloskopie nur im Ausnahmefall.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Nicht jeder Durchfall unter Antibiotika ist eine CDI. Am häufigsten reizt das Antibiotikum nur den Darm.</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th><th>Nachweis / Folge</th></tr>
-<tr><td><b>CDI</b></td><td>Antibiotikum, faulig-wässriger Stuhl, Krämpfe, Leukozytose, hält nach Absetzen oft an</td><td>Suchtest + Toxin; Fidaxomicin oder Vancomycin oral</td></tr>
-<tr><td>einfache Antibiotika-assoziierte Diarrhö</td><td>leicht, kein Fieber, Leukozyten normal, endet bald nach dem Absetzen</td><td>CDI-Test negativ; keine Therapie</td></tr>
-<tr><td>Norovirus</td><td>schlagartig mit <b>Erbrechen</b>, mehrere Kranke, nach 1–3 Tagen vorbei</td><td>PCR aus dem Stuhl; Flüssigkeit</td></tr>
-<tr><td>Campylobacter, Salmonellen, Shigellen</td><td>außerhalb des Krankenhauses erworben, Lebensmittel, öfter Blut</td><td>Stuhlkultur</td></tr>
-<tr><td>Schub einer Colitis ulcerosa / Morbus Crohn</td><td>blutig-schleimig, Wochen, bekannte CED; die CDI kann den Schub auslösen</td><td>bei <b>jedem</b> Schub auf C. difficile testen; Koloskopie</td></tr>
-<tr><td>Ischämische Kolitis</td><td>Gefäßkranker, plötzlicher Schmerz links, dann hellrotes Blut</td><td>CT-Angiographie, Koloskopie</td></tr>
-<tr><td>Divertikulitis</td><td>fester Schmerz im linken Unterbauch, oft Verstopfung</td><td>Sonographie, CT</td></tr>
-<tr><td>Mechanischer Ileus</td><td>hochgestellte, klingende Darmgeräusche, Erbrechen, Voroperation</td><td>CT; Chirurgie</td></tr>
-<tr><td>Medikamente, Sondenkost</td><td>zeitlicher Zusammenhang: Abführmittel, Metformin, Magnesium, neue Sondennahrung</td><td>Kurve lesen, umstellen</td></tr></table>
-<p class="kt"><b>Merke:</b> Erbrechen im Vordergrund und viele Kranke → Norovirus. Antibiotikum, Krämpfe und hohe Leukozyten → C. difficile.</p>` },
-    { h: '9. Therapie', html: `<p><b>Schritt 1 – Grundmaßnahmen bei jedem Patienten:</b></p>
-<ul><li><b>Auslösendes Antibiotikum absetzen</b>, wenn die Grundkrankheit es erlaubt. Ist es noch nötig, auf ein Mittel mit geringerem Risiko und kurzer Dauer umstellen, möglichst nach Rücksprache mit dem ABS-Team (Antibiotic Stewardship).</li>
-<li><b>Flüssigkeit und Elektrolyte</b> ersetzen, besonders Kalium.</li>
-<li><b>Keine Darmbremser:</b> kein Loperamid, Opioide so weit wie möglich vermeiden. Das Toxin bliebe im Darm, das Megakolon droht.</li>
-<li><b>PPI prüfen:</b> Ohne klaren Grund absetzen.</li>
-<li>Diuretika, ACE-Hemmer und andere nierenbelastende Mittel bei Exsikkose pausieren.</li></ul>
-<p class="kt"><b>Merke:</b> Auslöser stoppen, Volumen geben, keine Darmbremser, PPI hinterfragen.</p>
-<p><b>Schritt 2 – gezieltes Antibiotikum.</b> Bei leichtem Verlauf ohne Risikofaktoren darf man nach Absetzen des Auslösers unter enger Kontrolle zunächst abwarten. Alle anderen werden behandelt. Bei schwerem Verlauf und hohem Verdacht beginnen Sie direkt nach der Stuhlprobe, ohne auf das Ergebnis zu warten.</p>
-<table><tr><th>Situation</th><th>Therapie</th><th>Warum</th></tr>
-<tr><td><b>Erste Episode</b></td><td><b>Fidaxomicin</b> 200 mg 2 ×/Tag oral, 10 Tage <b>oder Vancomycin</b> 125 mg 4 ×/Tag oral, 10 Tage</td><td>beide heilen gleich gut; nach Fidaxomicin gibt es weniger Rückfälle, weil es die Darmflora schont. Bei erhöhtem Rezidivrisiko (z. B. über 65 Jahre, weiter nötige Antibiotika) Fidaxomicin</td></tr>
-<tr><td>Ausweichmittel, nur nicht schwer</td><td>Metronidazol 400 mg (Leitlinie DGVS) bzw. 500 mg (ESCMID) 3 ×/Tag oral, 10 Tage</td><td>schlechter wirksam; nur ohne Risikofaktoren oder wenn die anderen fehlen</td></tr>
-<tr><td><b>Erstes Rezidiv</b></td><td>nach Vancomycin oder Metronidazol: Fidaxomicin. Nach Fidaxomicin: Vancomycin, ggf. ausschleichend/gepulst, oder erneut Fidaxomicin</td><td>Sporen, die später auskeimen, werden erfasst</td></tr>
-<tr><td><b>Mehrere Rezidive</b></td><td>erst Standardtherapie, danach fäkaler Mikrobiomtransfer (FMT)</td><td>stellt die schützende Flora wieder her</td></tr>
-<tr><td><b>Fulminant, Schlucken/Sonde möglich</b></td><td>Vancomycin (oder Fidaxomicin) über Magen- oder Darmsonde; häufig hochdosiert Vancomycin 500 mg 4 ×/Tag</td><td>der Wirkstoff muss das Darminnere erreichen</td></tr>
-<tr><td><b>Ileus</b></td><td>zusätzlich Vancomycin als Einlauf oder über Kolonsonde <b>plus</b> Metronidazol 500 mg 3 ×/Tag i. v.; Alternative Tigecyclin 100 mg, dann 50 mg 2 ×/Tag i. v.</td><td>bei Darmlähmung kommt Geschlucktes nicht an; Metronidazol gelangt über Blut und Darmwand ins Lumen</td></tr></table>
-<p><b>Was die Leitlinien unterschiedlich sehen:</b> Für die hohe Vancomycin-Dosis und die Kombination mit Metronidazol i. v. gibt es nur kleine Studien und Fallserien. In der Praxis und in Prüfungen wird die Kombination bei fulminanter CDI erwartet; die S2k-Leitlinie empfiehlt Metronidazol oder Tigecyclin i. v. vor allem dann, wenn der Darm nicht direkt erreicht wird.</p>
-<p class="kt"><b>Merke:</b> Fidaxomicin 2 × 200 mg oder Vancomycin 4 × 125 mg oral, 10 Tage. Vancomycin i. v. hilft nicht; Metronidazol i. v. nur bei Ileus/fulminant.</p>
-<p><b>Warum Vancomycin oral?</b> Der Wirkstoff wird im Darm kaum aufgenommen. Das ist hier ein Vorteil: Er bleibt genau dort, wo der Keim sitzt. Intravenös gegeben erreicht er das Darminnere nicht.</p>
-<table><tr><th>Mittel</th><th>Achten auf</th></tr>
-<tr><td>Fidaxomicin</td><td>Übelkeit, Verstopfung; Vorsicht bei Makrolid-Allergie; nicht mit starken P-Glykoprotein-Hemmern (z. B. Ciclosporin, Clarithromycin, Verapamil, Amiodaron) kombinieren; teuer, aber kein Grund gegen den Einsatz bei Risiko</td></tr>
-<tr><td>Vancomycin oral</td><td>meist gut verträglich, kaum Aufnahme ins Blut; bei schwerer Kolitis plus Nierenversagen und hoher Dosis Blutspiegel erwägen (Niere, Gehör)</td></tr>
-<tr><td>Metronidazol</td><td>kein Alkohol (Unverträglichkeit), Metallgeschmack, Nervenschäden bei langer Gabe, verstärkt Phenprocoumon (INR kontrollieren)</td></tr></table>
-<p class="kt"><b>Merke:</b> Orales Vancomycin bleibt im Darm – deshalb wirkt es und macht wenig Nebenwirkungen.</p>
-<p><b>Fäkaler Mikrobiomtransfer:</b> Aufbereiteter Stuhl eines gründlich untersuchten gesunden Spenders wird per Koloskopie, Sonde oder Kapsel übertragen. In Deutschland gilt das Material rechtlich als Arzneimittel; das Verfahren ist spezialisierten Zentren vorbehalten und braucht eine ausführliche Aufklärung. Der Antikörper <b>Bezlotoxumab</b> gegen Toxin B, den ältere Texte zur Rezidivvorbeugung nennen, ist in Deutschland nicht mehr verfügbar.</p>
-<p><b>Operation:</b> bei Perforation, toxischem Megakolon, akutem Abdomen oder Verschlechterung trotz Therapie. Entfernt wird fast der ganze Dickdarm, der Dünndarm endet als künstlicher Ausgang (subtotale Kolektomie mit Ileostoma). Früh und bei noch erhaltener Darmwand ist eine Loop-Ileostomie mit Spülung des Dickdarms eine schonendere Möglichkeit. Zu lange zu warten ist der häufigste Fehler: Operiert werden sollte, bevor das Laktat deutlich steigt.</p>
-<p class="kt"><b>Merke:</b> Bei komplizierter CDI den Chirurgen <b>am selben Tag</b> holen, nicht erst nach der Perforation.</p>
-<p><b>Überwachung:</b> Stuhlfrequenz (Strichliste), Temperatur, Bauchbefund und Umfang, Bilanz, Leukozyten, Kreatinin, Kalium. Eine Besserung erwarten Sie nach etwa 3–5 Tagen. Bleibt sie aus: Diagnose, Einnahme, Ileus und Komplikationen prüfen.</p>
-<p class="kt"><b>Merke:</b> Erfolg misst man am Patienten (Stühle, Fieber, Leukozyten), nicht am Stuhltest.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft es auf einer Normalstation, vom Anruf der Pflege bis zum Arztbrief.</p>
-<p><b>Schritt 1 – Anruf der Pflege:</b> „Herr M. hat seit gestern sechs flüssige Stühle.“ Fragen Sie nach Blutdruck, Puls, Temperatur und Allgemeinzustand und ordnen Sie sofort <b>Kontaktisolierung</b> an: Einzelzimmer mit eigener Toilette, Hinweis an der Tür, Kittel und Handschuhe. Der Verdacht reicht. Dann gehen Sie selbst hin; eine Anordnung am Telefon ersetzt die Untersuchung nicht.</p>
-<p><b>Schritt 2 – Untersuchen, testen, bewerten:</b> Kreislauf, Bauch, Kurve; Stuhlprobe auf C. difficile und Norovirus; Blutbild, Kreatinin, Elektrolyte, Albumin, CRP. Schweregrad aufschreiben. Er entscheidet über Ort und Therapie.</p>
-<p><b>Schritt 3 – Antibiotikum neu prüfen:</b> Stellen Sie vier Fragen: Braucht der Patient es noch? Reicht die bisherige Dauer? Geht ein schmaleres Mittel? Wer hat es angesetzt? Beispiel: „Die Pneumonie ist nach sechs Tagen klinisch geheilt, Ceftriaxon wird beendet.“ Bei Unsicherheit Oberarzt oder ABS-Team fragen.</p>
-<p class="kt"><b>Merke:</b> Isolieren → untersuchen → testen → Schweregrad → Auslöser stoppen → oral behandeln.</p>
-<p><b>Schritt 4 – Hygiene:</b></p>
-<table><tr><th>Maßnahme</th><th>Warum</th></tr>
-<tr><td>Einzelzimmer mit eigener Toilette, bis mindestens 48 h nach dem letzten Durchfall</td><td>Durchfall verteilt Sporen</td></tr>
-<tr><td>Schutzkittel und Handschuhe bei jedem Kontakt</td><td>Sporen haften an Händen und Kleidung</td></tr>
-<tr><td>Handschuhe ausziehen → Hände <b>desinfizieren</b> → Hände mit Seife <b>waschen</b></td><td>Alkohol tötet Bakterien und viele Viren, Waschen spült die Sporen ab</td></tr>
-<tr><td>sporozide Flächendesinfektion täglich und nach Entlassung</td><td>sonst steckt sich der nächste Patient im selben Zimmer an</td></tr>
-<tr><td>eigenes Stethoskop, Fieberthermometer, Blutdruckmanschette</td><td>keine Übertragung über Geräte</td></tr></table>
-<p>Erklären Sie Patient und Besuch die Regeln: „Bitte waschen Sie sich beim Verlassen des Zimmers gründlich die Hände mit Seife. Für gesunde Besucher ist die Gefahr gering.“</p>
-<p class="kt"><b>Merke:</b> Bei C. difficile: desinfizieren <b>und</b> waschen. Isolierung bis 48 Stunden nach dem letzten Durchfall.</p>
-<p><b>Schritt 5 – Oberarzt informieren</b> bei schwerer CDI, geblähtem Bauch, Hypotonie, Laktat ab 2,2 mmol/l, ausbleibender Besserung oder Rezidiv. Beispiel: „Herr M., 78, gesicherte CDI nach Ceftriaxon. Leukozyten jetzt 28, Blutdruck 95/50, Bauch gebläht, kaum Darmgeräusche, Laktat 3,1. Ich halte das für fulminant. CT ist angemeldet, die Chirurgie kommt. Ich möchte ihn auf die Intensivstation verlegen.“</p>
-<p><b>Schritt 6 – Meldung nach § 6 Infektionsschutzgesetz (IfSG):</b> Die gewöhnliche CDI meldet der Arzt <b>nicht</b>. Namentlich, spätestens nach 24 Stunden, gemeldet wird der <b>klinisch schwere Verlauf</b> im Sinne des Gesetzes:</p>
-<ul><li>Aufnahme in eine medizinische Einrichtung zur Behandlung einer <b>ambulant erworbenen</b> CDI,</li><li>Verlegung auf die <b>Intensivstation</b> wegen der CDI oder ihrer Komplikationen,</li><li><b>Operation</b> (z. B. Kolektomie) wegen Megakolon, Perforation oder nicht beherrschbarer Kolitis,</li><li><b>Tod</b> innerhalb von 30 Tagen nach der Feststellung, wenn die CDI Ursache war oder beigetragen hat.</li></ul>
-<p>Vorsicht, zwei Bedeutungen von „schwer“: Leukozyten über 15 G/l machen die CDI <b>medizinisch</b> schwer, aber noch nicht meldepflichtig. Zwei oder mehr im Krankenhaus erworbene Fälle mit vermutetem Zusammenhang sind als Ausbruch zu melden (§ 6 Abs. 3).</p>
-<p class="kt"><b>Merke:</b> Melden bei: ambulant erworben und aufgenommen, Intensivstation, Operation, Tod in 30 Tagen, Ausbruch.</p>
-<p><b>Schritt 7 – Entlassung und Arztbrief:</b> Entlassen wird, wer stabil ist, isst, trinkt und dessen Durchfall abklingt. In den Brief gehören: Diagnose mit Schweregrad und Auslöser, Medikament mit <b>Enddatum</b>, abgesetzte Mittel (Antibiotikum, PPI), Laborkontrolle und Warnhinweise. Beispiel: „Clostridioides-difficile-Infektion, schwere Erstepisode, nach Ceftriaxon. Fidaxomicin 200 mg 1-0-1 bis einschließlich [Datum]. Wir bitten um strenge Indikationsstellung künftiger Antibiotikatherapien. Eine Stuhlkontrolle bei Beschwerdefreiheit ist nicht erforderlich.“ Klären Sie <b>vor</b> der Entlassung, dass die Apotheke das teure Medikament vorrätig hat, sonst entsteht eine Lücke. Ein Heim muss vorher informiert werden.</p>
-<p>Dem Patienten sagen Sie: „Nehmen Sie die Tabletten bis zum Ende. Kommt der Durchfall in den nächsten zwei Monaten zurück, melden Sie sich sofort. Sagen Sie bei jeder neuen Antibiotikaverordnung, dass Sie diese Darminfektion hatten.“</p>
-<p class="kt"><b>Merke:</b> Im Brief: Auslöser, Enddatum, abgesetzte Medikamente, Rückfallwarnung für acht Wochen.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Toxisches Megakolon:</b> akute, lebensbedrohliche Erweiterung des Dickdarms (Querkolon ab etwa 6 cm) <b>mit</b> schwerem Krankheitsbild: Fieber, Tachykardie, Hypotonie, Verwirrtheit, geblähter Bauch, kaum Darmgeräusche. Weitere Ursachen sind vor allem Colitis ulcerosa, seltener Morbus Crohn und andere Darminfektionen.</p>
-<p><b>Vorgehen in dieser Reihenfolge:</b></p>
-<ol><li>ABCDE-Schema, Monitor, Sauerstoff bei Bedarf, zwei Venenzugänge.</li><li>Volumen, bei Schock Noradrenalin; Blutkulturen, Laktat, Gerinnung, Blutgruppe.</li><li>Oberarzt, Intensivstation und Viszeralchirurgie <b>gleichzeitig</b> informieren.</li><li>CT Abdomen: Weite des Darms, freie Luft?</li><li>Nichts essen, Magensonde zur Entlastung; Opioide, Loperamid und Butylscopolamin stoppen.</li><li>Vancomycin über Sonde und als Einlauf plus Metronidazol i. v.; bei Sepsis oder Perforation zusätzlich ein breites Antibiotikum gegen Darmbakterien.</li><li>Bildgebung und Bauchbefund alle 12–24 Stunden; keine Besserung in 24–72 Stunden → Operation, bei Perforation sofort.</li></ol>
-<p>In 444 steht als Maßnahme eine koloskopisch gelegte Entlastungssonde. Sie ist eine Einzelfallentscheidung erfahrener Untersucher, weil die Spiegelung selbst den Darm verletzen kann.</p>
-<p class="kt"><b>Merke:</b> Megakolon = weiter Darm <b>und</b> kranker Patient. Intensivstation und Chirurgie sofort, Koloskopie möglichst vermeiden.</p>
+<tr><td>1. Suchtest</td><td>GDH-Antigen oder PCR auf Toxingene</td><td>Übersieht fast nichts</td><td>Auch bei Besiedlung positiv</td></tr>
+<tr><td>2. Bestätigung</td><td>Toxin A/B im Stuhl (EIA)</td><td>Zeigt aktive Giftbildung</td><td>Übersieht einen Teil</td></tr></table>
+<table><tr><th>Suchtest</th><th>Toxin</th><th>Handeln</th></tr>
+<tr><td>Negativ</td><td>–</td><td>CDI sehr unwahrscheinlich, andere Ursache suchen</td></tr>
+<tr><td>Positiv</td><td>Positiv</td><td>CDI behandeln</td></tr>
+<tr><td>Positiv</td><td>Negativ</td><td>Klinisch entscheiden. Nach GDH die PCR ergänzen. Passen Beschwerden und Leukozyten ohne andere Ursache: trotzdem behandeln</td></tr></table>
+<ul><li><b>Labor:</b> Leukozyten, Kreatinin (mit altem Wert vergleichen), Kalium, Albumin, CRP. Bei krankem Patienten Laktat, bei Sepsisverdacht Blutkulturen.</li>
+<li><b>CT Abdomen</b> bei geblähtem Bauch, starken Schmerzen, Schock oder fehlender Besserung: dicke Wand, weiter Darm, freie Luft.</li>
+<li><b>Koloskopie</b> nur ausnahmsweise, weil die entzündete Wand reißen kann. Fehlende Beläge schließen eine CDI nicht aus.</li></ul>
+<p class="kt"><b>Merke:</b> Suchtest positiv, Toxin negativ: den Patienten beurteilen, nicht nur den Zettel.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>CDI</b></td><td>Antibiotikum, faulig-wässrig, Krämpfe, Leukozytose</td><td>Suchtest + Toxin</td></tr>
+<tr><td><b>Einfacher Antibiotika-Durchfall</b> (am häufigsten)</td><td>Leicht, kein Fieber, Leukozyten normal, endet nach dem Absetzen</td><td>CDI-Test negativ; keine Therapie</td></tr>
+<tr><td><b>Norovirus</b></td><td>Schlagartig <b>Erbrechen</b>, mehrere Kranke, 1–3 Tage</td><td>PCR im Stuhl; Flüssigkeit</td></tr>
+<tr><td><b>Campylobacter, Salmonellen, Shigellen</b></td><td>Lebensmittel, öfter Blut</td><td>Stuhlkultur</td></tr>
+<tr><td><b>CED-Schub</b></td><td>Blutig-schleimig, seit Wochen</td><td>Bei <b>jedem</b> Schub auf C. difficile testen</td></tr>
+<tr><td><b>Ischämische Kolitis</b></td><td>Gefäßkranker, plötzlicher Schmerz links, dann hellrotes Blut</td><td>CT-Angiographie, Koloskopie</td></tr>
+<tr><td><b>Divertikulitis</b></td><td>Schmerz im linken Unterbauch, oft Verstopfung</td><td>Sonographie, CT</td></tr>
+<tr><td><b>Mechanischer Ileus</b></td><td>Klingende Darmgeräusche, Erbrechen, Voroperation</td><td>CT, Chirurgie</td></tr>
+<tr><td><b>Medikamente, Sondenkost</b></td><td>Abführmittel, Metformin, Magnesium</td><td>Kurve lesen, umstellen</td></tr></table>
+<p class="kt"><b>Merke:</b> Erbrechen und viele Kranke: Norovirus. Antibiotikum, Krämpfe, hohe Leukozyten: C. difficile.</p>` },
+    { h: '9. Therapie', html: `<p><b>Schritt 1 – bei jedem Patienten:</b></p>
+<ul><li><b>Auslösendes Antibiotikum absetzen</b>. Ist es noch nötig: Mittel mit geringerem Risiko, kurz, mit dem ABS-Team (Antibiotic Stewardship) besprechen.</li>
+<li><b>Flüssigkeit und Kalium</b> ersetzen.</li>
+<li><b>Kein Loperamid</b>, Opioide möglichst vermeiden: Das Toxin bliebe im Darm, ein Megakolon droht.</li>
+<li><b>PPI</b> ohne klaren Grund absetzen.</li>
+<li><b>Diuretika und ACE-Hemmer</b> bei Austrocknung pausieren.</li></ul>
+<p><b>Schritt 2 – gezieltes Antibiotikum.</b> Bei leichtem Verlauf ohne Risikofaktoren darf man unter enger Kontrolle abwarten. Bei schwerem Verlauf und hohem Verdacht direkt nach der Stuhlprobe beginnen.</p>
+<table><tr><th>Situation</th><th>Therapie</th><th>Warum?</th></tr>
+<tr><td><b>Erste Episode</b></td><td><b>Fidaxomicin</b> 200 mg 2 ×/Tag oral <b>oder Vancomycin</b> 125 mg 4 ×/Tag oral, je 10 Tage</td><td>Heilen gleich gut. Bei Rezidivrisiko (z. B. über 65 Jahre) Fidaxomicin, weil es die Flora schont</td></tr>
+<tr><td>Ausweichmittel, <b>nur nicht schwer</b></td><td>Metronidazol 400 mg (DGVS) bzw. 500 mg (ESCMID) 3 ×/Tag oral, 10 Tage</td><td>Schlechter wirksam</td></tr>
+<tr><td><b>Erstes Rezidiv</b></td><td>Nach Vancomycin oder Metronidazol: Fidaxomicin. Nach Fidaxomicin: Vancomycin, ggf. ausschleichend/gepulst, oder erneut Fidaxomicin</td><td>Erfasst später keimende Sporen</td></tr>
+<tr><td><b>Mehrere Rezidive</b></td><td>Standardtherapie, dann fäkaler Mikrobiomtransfer (FMT) im Zentrum</td><td>Stellt die Flora wieder her</td></tr>
+<tr><td><b>Fulminant</b></td><td>Vancomycin (oder Fidaxomicin) oral oder über Sonde; häufig Vancomycin 500 mg 4 ×/Tag</td><td>Muss das Darminnere erreichen</td></tr>
+<tr><td><b>Ileus</b></td><td>Zusätzlich Vancomycin als Einlauf oder über Kolonsonde <b>plus</b> Metronidazol 500 mg 3 ×/Tag i. v.; Alternative Tigecyclin 100 mg, dann 50 mg 2 ×/Tag i. v.</td><td>Geschlucktes kommt nicht an</td></tr></table>
+<p>Für hoch dosiertes Vancomycin und die Kombination mit Metronidazol i. v. gibt es nur kleine Studien. In Praxis und Prüfung wird sie bei fulminanter CDI erwartet.</p>
+<table><tr><th>Mittel</th><th>Achtung</th></tr>
+<tr><td>Fidaxomicin</td><td>Makrolid-Allergie; nicht mit starken P-Glykoprotein-Hemmern (Ciclosporin, Clarithromycin, Verapamil, Amiodaron)</td></tr>
+<tr><td>Vancomycin oral</td><td>Wird kaum aufgenommen; bei Nierenversagen und hoher Dosis Blutspiegel erwägen</td></tr>
+<tr><td>Metronidazol</td><td>Kein Alkohol; verstärkt Phenprocoumon (INR kontrollieren); Nervenschäden bei langer Gabe</td></tr></table>
+<ul><li><b>Bezlotoxumab</b> (Antikörper gegen Toxin B) ist in Deutschland nicht mehr verfügbar.</li>
+<li><b>Operation</b> bei Perforation, toxischem Megakolon, akutem Abdomen oder Verschlechterung trotz Therapie: subtotale Kolektomie mit Ileostoma. Früh ist auch eine Loop-Ileostomie mit Dickdarmspülung möglich.</li>
+<li><b>Kontrolle:</b> Stuhlfrequenz, Temperatur, Bauch, Leukozyten, Kreatinin, Kalium. Besserung nach etwa 3–5 Tagen, sonst Diagnose, Einnahme und Ileus prüfen.</li></ul>
+<p class="kt"><b>Merke:</b> Vancomycin wirkt nur oral oder rektal, weil es i. v. das Darminnere nicht erreicht.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Anruf der Pflege:</b> nach Vitalwerten fragen, sofort <b>Kontaktisolierung</b> anordnen. Der Verdacht reicht. Dann selbst hingehen.</li>
+<li><b>Untersuchen, testen,</b> Schweregrad aufschreiben.</li>
+<li><b>Antibiotikum prüfen:</b> Noch nötig? Dauer erreicht? Schmaleres Mittel?</li>
+<li><b>Oberarzt anrufen</b> bei schwerer CDI, geblähtem Bauch, Hypotonie, Laktat ab 2,2 mmol/l, fehlender Besserung, Rezidiv.</li>
+<li><b>Am Telefon:</b> „Herr M., 78, CDI nach Ceftriaxon. Leukozyten 28, Blutdruck 95/50, Bauch gebläht, Laktat 3,1. Ich halte das für fulminant. CT ist angemeldet, die Chirurgie kommt.“</li>
+<li><b>Aufklären:</b> „Nach dem Antibiotikum hat sich ein Keim vermehrt, der Ihren Darm entzündet. Sie bekommen zehn Tage ein Mittel, das im Darm wirkt. Sagen Sie sofort, wenn der Bauch dicker wird.“</li>
+<li><b>Entlassen,</b> wenn stabil und der Durchfall abklingt. Vorher klären, dass die Apotheke das Medikament hat. Heim informieren.</li>
+<li><b>Arztbrief:</b> Schweregrad, Auslöser, Medikament mit <b>Enddatum</b>, abgesetzte Mittel, Rückfallwarnung für acht Wochen.</li></ol>
+<table><tr><th>Hygiene</th><th>Warum?</th></tr>
+<tr><td>Einzelzimmer, eigene Toilette, bis mindestens 48 h nach dem letzten Durchfall</td><td>Durchfall verteilt Sporen</td></tr>
+<tr><td>Kittel und Handschuhe, eigenes Stethoskop</td><td>Sporen haften</td></tr>
+<tr><td>Handschuhe aus → Hände <b>desinfizieren</b> → mit Seife <b>waschen</b></td><td>Waschen spült Sporen ab</td></tr>
+<tr><td>Sporozide Flächendesinfektion täglich und nach Entlassung</td><td>Schützt den nächsten Patienten</td></tr></table>
+<p><b>Meldung nach § 6 IfSG</b>, namentlich, spätestens nach 24 Stunden, <b>nur</b> bei:</p>
+<ul><li>Aufnahme zur Behandlung einer <b>ambulant erworbenen</b> CDI,</li>
+<li>Verlegung auf die <b>Intensivstation</b> wegen der CDI,</li>
+<li><b>Operation</b> wegen Megakolon, Perforation oder nicht beherrschbarer Kolitis,</li>
+<li><b>Tod</b> innerhalb von 30 Tagen, wenn die CDI Ursache war oder beitrug.</li></ul>
+<p>Zwei oder mehr zusammenhängende Krankenhausfälle sind als Ausbruch zu melden.</p>
+<p class="kt"><b>Merke:</b> Leukozyten über 15 G/l heißen medizinisch schwer, aber noch nicht meldepflichtig.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Toxisches Megakolon:</b> weiter Dickdarm (Querkolon ab etwa 6 cm) <b>und</b> schwer kranker Patient. Vorgehen:</p>
+<ol><li>ABCDE, Monitor, Sauerstoff bei Bedarf, zwei Venenzugänge.</li>
+<li>Volumen, bei Schock Noradrenalin; Blutkulturen, Laktat, Gerinnung, Blutgruppe.</li>
+<li>Oberarzt, Intensivstation und Viszeralchirurgie <b>gleichzeitig</b> informieren.</li>
+<li>CT Abdomen: Darmweite, freie Luft?</li>
+<li>Nichts essen, Magensonde. Opioide, Loperamid und Butylscopolamin stoppen.</li>
+<li>Vancomycin über Sonde und als Einlauf plus Metronidazol i. v.; bei Sepsis oder Perforation zusätzlich breites Antibiotikum.</li>
+<li>Kontrolle alle 12–24 Stunden. Keine Besserung in 24–72 Stunden: Operation, bei Perforation sofort.</li></ol>
 <table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td>Perforation mit Bauchfellentzündung</td><td>plötzlich stärkster Schmerz, brettharter Bauch, freie Luft</td><td>Notoperation, breite Antibiose</td></tr>
-<tr><td>Paralytischer Ileus</td><td>stiller Bauch, kein Stuhl, Erbrechen</td><td>Sonde, Kalium ausgleichen, Vancomycin rektal, Metronidazol i. v.</td></tr>
-<tr><td>Sepsis</td><td>Hypotonie, schnelle Atmung, Verwirrtheit, Laktat hoch</td><td>Volumen, Kulturen, Antibiose in der ersten Stunde, Intensivstation</td></tr>
-<tr><td>Akutes Nierenversagen</td><td>Kreatinin steigt, wenig Urin</td><td>Volumen, Dosis aller Medikamente prüfen</td></tr>
-<tr><td>Eiweißverlust</td><td>Albumin niedrig, Ödeme</td><td>Ernährung verbessern, Grundkrankheit behandeln</td></tr>
-<tr><td>Rezidiv</td><td>neuer Durchfall innerhalb von 8 Wochen</td><td>erneut testen, Fidaxomicin, bei mehreren FMT</td></tr></table>
-<p>Nicht jeder Durchfall danach ist ein Rückfall: Nach einer Darminfektion bleibt der Darm oft wochenlang empfindlich (postinfektiöser Reizdarm). Hinweis auf ein echtes Rezidiv sind wieder wässrige, häufige Stühle mit Leukozytose und Toxinnachweis.</p>
-<p class="kt"><b>Merke:</b> Drei gefährliche Zeichen: stiller geblähter Bauch, Hypotonie, steigendes Laktat.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> meist als Wendung im Fall („Ihr Patient mit Pneumonie bekommt am sechsten Tag Durchfall …“) oder als Frage zu Antibiotika-Nebenwirkungen und Hygiene. Punkte gibt es für Isolierung, zweistufigen Test, orales Mittel und den Blick auf Megakolon.</p>
-<p><b>Gerüst für die Antwort:</b></p>
-<ol><li>Verdacht begründen: Antibiotikum, Alter, Krankenhaus.</li><li>Sofort Kontaktisolierung.</li><li>Kreislauf und Bauch untersuchen.</li><li>Stuhl zweistufig testen, Labor für den Schweregrad.</li><li>Auslöser und PPI absetzen, Volumen, keine Darmbremser.</li><li>Fidaxomicin oder Vancomycin oral, 10 Tage.</li><li>Komplikationen, Chirurgie, Meldung nennen.</li></ol>
-<p class="kt"><b>Merke:</b> Verdacht → Isolierung → Untersuchung → Test → Auslöser weg → oral behandeln → Komplikation im Blick.</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>„Sie geben Vancomycin i. v.?“ → Nein, oral; i. v. erreicht es das Darminnere nicht.</li><li>„Metronidazol ist doch Mittel der Wahl?“ → Früher ja, heute nur Ausweichmittel; i. v. zusätzlich bei Ileus.</li><li>„PCR positiv – also CDI?“ → Nur mit Beschwerden und möglichst Toxinnachweis, sonst Besiedlung.</li><li>„Der Durchfall hat aufgehört, dem Patienten geht es schlechter.“ → Ileus oder Megakolon.</li><li>„Wann machen Sie den Kontrolltest?“ → Gar nicht.</li><li>„Händedesinfektion genügt?“ → Nein, zusätzlich waschen.</li></ul>
-<p class="kt"><b>Merke:</b> Oral statt i. v., Toxin statt nur PCR, waschen zusätzlich zum Desinfizieren, kein Kontrolltest.</p>
-<p><b>So klären Sie auf:</b> „Sie haben eine Darmentzündung durch ein Bakterium, das sich nach dem Antibiotikum vermehrt hat. Wir beenden das alte Antibiotikum und geben Ihnen zehn Tage lang ein Mittel, das nur im Darm wirkt. Weil die Keime ansteckend sind, bleiben Sie in einem eigenen Zimmer. Sagen Sie uns bitte sofort, wenn der Bauch dicker wird oder die Schmerzen stärker werden.“</p>
-<p class="kt"><b>Merke:</b> Aufklärung = Ursache, Behandlung, Isolierung, Warnzeichen – in vier einfachen Sätzen.</p>` },
+<tr><td><b>Perforation</b></td><td>Stärkster Schmerz, brettharter Bauch, freie Luft</td><td>Notoperation, breite Antibiose</td></tr>
+<tr><td><b>Paralytischer Ileus</b></td><td>Stiller Bauch, kein Stuhl</td><td>Sonde, Kalium, Vancomycin rektal, Metronidazol i. v.</td></tr>
+<tr><td><b>Sepsis</b></td><td>Hypotonie, Verwirrtheit, Laktat hoch</td><td>Volumen, Kulturen, Antibiose in der ersten Stunde</td></tr>
+<tr><td><b>Akutes Nierenversagen</b></td><td>Kreatinin steigt</td><td>Volumen, Dosen prüfen</td></tr>
+<tr><td><b>Rezidiv</b></td><td>Neuer Durchfall innerhalb von 8 Wochen</td><td>Erneut testen; auch postinfektiöser Reizdarm möglich</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei komplizierter CDI den Chirurgen am selben Tag holen, nicht erst nach der Perforation.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Verdacht begründen → Kontaktisolierung → Kreislauf und Bauch → Stuhl zweistufig testen, Schweregrad → Auslöser und PPI absetzen, Volumen → Fidaxomicin oder Vancomycin oral, 10 Tage → Komplikationen, Chirurgie, Meldung.</p>
+<ul><li>„Metronidazol ist Mittel der Wahl?“ – Nein, nur Ausweichmittel; i. v. zusätzlich bei Ileus.</li>
+<li>„PCR positiv, also CDI?“ – Nur mit Beschwerden und möglichst Toxinnachweis.</li>
+<li>„Wann Kontrolltest?“ – Gar nicht.</li></ul>
+<p class="kt"><b>Merke:</b> Oral statt i. v., Toxin statt nur PCR, waschen zusätzlich zum Desinfizieren.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>ABS</dt><dd>Antibiotic Stewardship (Programm für den richtigen Antibiotikaeinsatz)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>CDI</dt><dd>Clostridioides-difficile-Infektion</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DGVS</dt><dd>Deutsche Gesellschaft für Gastroenterologie, Verdauungs- und Stoffwechselkrankheiten</dd><dt>EIA</dt><dd>Enzymimmunoassay</dd><dt>ESCMID</dt><dd>Europäische Gesellschaft für klinische Mikrobiologie und Infektionskrankheiten</dd><dt>FMT</dt><dd>fäkaler Mikrobiomtransfer (Stuhltransplantation)</dd><dt>GDH</dt><dd>Glutamatdehydrogenase</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd></dl>` }
   ],
   summary: [

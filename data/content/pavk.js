@@ -10,233 +10,170 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 112–116', 'Lernkarten S. 355–361', '444 S. 7–17', 'Lehrbuch KP Medizin S. 25–26, 156–160, 345'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Bei der <b>peripheren arteriellen Verschlusskrankheit (pAVK)</b> sind Arterien der Beine (in etwa 90 % der Fälle) oder der Arme verengt (Stenose) oder ganz verschlossen (Okklusion). Dahinter kommt zu wenig sauerstoffreiches Blut an. Etwa 3–10 % der Bevölkerung sind betroffen, bei den über 70-Jährigen 15–20 %; viele wissen nichts davon.</p>
-<p>Warum ist das wichtig? Erstens droht im späten Stadium der Verlust des Beins. Zweitens – und das wird oft unterschätzt – ist die pAVK ein <b>Zeiger für kranke Arterien im ganzen Körper</b>. Diese Patienten sterben seltener am Bein als an Herzinfarkt und Schlaganfall: Das Infarktrisiko ist etwa dreifach, das Schlaganfallrisiko etwa vierfach erhöht; innerhalb von 5 Jahren stirbt ungefähr jeder vierte bis fünfte Patient. Jede Therapie hat deshalb <b>zwei Ziele</b>: Bein und Gehstrecke erhalten, Herz und Gehirn schützen.</p>
-<p>Davon zu trennen ist der <b>akute Extremitätenarterienverschluss</b> (akute Extremitätenischämie): Eine Arterie verschließt sich innerhalb von Minuten bis Tagen. Das ist ein Notfall, bei dem Stunden über das Bein entscheiden. Beide Krankheiten gehören zusammen, weil sich eine alte Engstelle plötzlich ganz verschließen kann.</p>
-<p class="kt"><b>Merke:</b> pAVK = chronische Durchblutungsstörung und Warnzeichen für Herzinfarkt und Schlaganfall. Akuter Verschluss = Notfall, es zählen Stunden.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die Straßenkarte des Beins:</b> Bauchaorta → Aortengabel (Bifurkation) → A. iliaca communis → A. iliaca externa → unter dem Leistenband <b>A. femoralis communis</b>. Diese teilt sich in der Leiste (<b>Femoralisgabel</b>) in den tiefen Ast (A. profunda femoris, versorgt den Oberschenkel und ist der wichtigste Umgehungsweg) und den oberflächlichen Ast (A. femoralis superficialis). Der oberflächliche Ast wird in der Kniekehle zur <b>A. poplitea</b> und teilt sich im Unterschenkel in drei Arterien: A. tibialis anterior (endet als <b>A. dorsalis pedis</b> auf dem Fußrücken), <b>A. tibialis posterior</b> (hinter dem Innenknöchel) und A. fibularis.</p>
-<p class="kt"><b>Merke:</b> Vier Taststellen: Leiste, Kniekehle, Fußrücken, hinter dem Innenknöchel. Der letzte tastbare Puls zeigt, wo die Engstelle beginnt.</p>
-<p><b>Warum macht eine Enge erst beim Gehen Beschwerden?</b> In Ruhe braucht ein Muskel wenig Blut. Beim Gehen steigt der Bedarf auf ein Vielfaches. Eine Arterie, die etwa um die Hälfte ihres Durchmessers verengt ist, reicht in Ruhe noch aus, kann die Durchblutung aber nicht mehr steigern. Der Muskel arbeitet ohne genug Sauerstoff, es entstehen saure Stoffwechselprodukte – das schmerzt. Bleibt der Patient stehen, sinkt der Bedarf und der Schmerz verschwindet nach wenigen Minuten.</p>
-<p><b>Kollateralen</b> sind Umgehungsgefäße. Sie wachsen langsam über Monate, wenn eine Arterie allmählich enger wird; Gehen fördert ihr Wachstum. Darum kann ein chronischer Verschluss kaum Beschwerden machen, während derselbe Verschluss bei einem Embolus innerhalb von Minuten das Bein gefährdet: Es sind keine Umgehungswege da.</p>
-<p class="kt"><b>Merke:</b> Chronisch = Zeit für Kollateralen. Akut-embolisch = keine Kollateralen = schweres Bild.</p>
-<p><b>Drei Wörter, die oft verwechselt werden:</b> <b>Arteriosklerose</b> ist der Oberbegriff für verhärtete Arterien. <b>Atherosklerose</b> bedeutet Fett- und Bindegewebsablagerungen (Plaques) in der Innenschicht und engt das Gefäß ein. <b>Mediasklerose</b> (Mönckeberg) ist eine Verkalkung der Mittelschicht, typisch bei Diabetes und Niereninsuffizienz: Sie engt nicht unbedingt ein, macht das Gefäß aber so starr, dass eine Blutdruckmanschette es nicht mehr zudrücken kann.</p>
-<p class="kt"><b>Merke:</b> Mediasklerose → Arterie nicht zusammendrückbar → Knöcheldruck falsch hoch. Das ist die wichtigste Messfalle bei Diabetikern.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Entstehung der chronischen pAVK:</b> In etwa 95 % der Fälle steckt Atherosklerose dahinter. Rauchen, hoher Blutzucker, hoher Blutdruck und LDL-Cholesterin schädigen die Gefäßinnenhaut (Endothel). LDL dringt in die Wand ein, Fresszellen nehmen es auf, eine Entzündung entsteht, und es bildet sich ein Plaque aus Fett, Bindegewebe und Kalk. Reißt der Plaque ein, lagern sich Blutplättchen an, und das Gefäß kann sich plötzlich durch ein Gerinnsel verschließen.</p>
-<p><b>Risikofaktoren:</b> Rauchen (am stärksten), Diabetes mellitus, arterielle Hypertonie, Dyslipidämie, Alter, chronische Nierenkrankheit. Raucher erkranken eher im <b>Becken und Oberschenkel</b>, Diabetiker eher am <b>Unterschenkel</b>.</p>
-<p><b>Seltene Ursachen – daran denken, wenn der Patient jung ist oder keine Risikofaktoren hat:</b></p>
-<ul><li><b>Thrombangiitis obliterans</b>: Entzündung kleiner Arterien und Venen bei jungen starken Rauchern; kalte, schmerzende Finger und Zehen, wiederkehrende Entzündung oberflächlicher Venen. Entscheidend ist der vollständige Rauchstopp.</li>
-<li><b>Fibromuskuläre Dysplasie</b>: Bindegewebs- und Muskelwucherung der Gefäßwand, meist bei Frauen und meist an Nieren- und Halsarterien; in der Angiographie perlschnurartig. An der Nierenarterie führt sie zu Bluthochdruck und wird mit Ballondilatation behandelt.</li>
-<li>andere Vaskulitis (z. B. Takayasu-Arteriitis), Aneurysma oder Einklemmung (Entrapment) der A. poplitea, Verletzung, Bestrahlung.</li></ul>
-<p class="kt"><b>Merke:</b> Raucher → Becken/Oberschenkel, Diabetiker → Unterschenkel. Junger Raucher mit Schmerzen an Fingern oder Zehen → Thrombangiitis obliterans.</p>
-<p><b>Einteilung nach Ort (Etagen):</b> Der Schmerz sitzt immer <b>unterhalb</b> der Engstelle, meist eine Etage tiefer.</p>
-<table><tr><th>Typ</th><th>Engstelle</th><th>Schmerz</th><th>Puls fehlt ab</th></tr>
-<tr><td><b>Beckentyp</b> (ca. 35 %)</td><td>Aorta, Aa. iliacae</td><td>Gesäß, Hüfte, Oberschenkel</td><td>Leiste</td></tr>
-<tr><td><b>Oberschenkeltyp</b> (ca. 50 %, häufigster)</td><td>A. femoralis, A. poplitea</td><td>Wade</td><td>Kniekehle</td></tr>
-<tr><td><b>Unterschenkeltyp</b> (ca. 15 %)</td><td>unterhalb der A. poplitea</td><td>Fußsohle, Fuß</td><td>Fußpulse</td></tr>
-<tr><td><b>Mehretagentyp</b></td><td>mehrere Abschnitte</td><td>gemischt, meist schwerer</td><td>je nach höchster Engstelle</td></tr>
-<tr><td><b>Arm</b> (ca. 10 % aller Fälle)</td><td>A. subclavia/axillaris oder Fingerarterien</td><td>Arm bei Arbeit über Kopf, Finger</td><td>A. radialis</td></tr></table>
-<p>Das <b>Leriche-Syndrom</b> ist die Sonderform mit Verschluss an der Aortengabel. Die chronische Form zeigt drei Zeichen: Schmerzen in beiden Gesäßhälften und Oberschenkeln beim Gehen, fehlende Leistenpulse beidseits, Erektionsstörung. Die akute Form, meist durch einen großen Embolus, ist lebensbedrohlich: beide Beine kalt, gelähmt, Schock.</p>
-<p class="kt"><b>Merke:</b> Wadenschmerz = Oberschenkelarterie, Gesäßschmerz = Beckenarterie. Leriche = beidseitiger Gesäßschmerz + keine Leistenpulse + Erektionsstörung.</p>
-<p><b>Entstehung des akuten Verschlusses – zwei Wege, die Sie am Bett unterscheiden sollen:</b></p>
-<table><tr><th></th><th>Embolie (ca. 70–80 %)</th><th>Thrombose vor Ort (ca. 20–30 %)</th></tr>
-<tr><td>Quelle</td><td>Gerinnsel aus dem Herzen (Vorhofflimmern, Infarkt, Herzwandaneurysma, Klappenfehler, Endokarditis) oder aus einem Aorten- bzw. Poplitea-Aneurysma</td><td>eingerissener Plaque bei pAVK, verschlossener Stent oder Bypass, dickes Blut (Polyglobulie, Thrombozytose), Dissektion</td></tr>
-<tr><td>Beginn</td><td>schlagartig</td><td>über Stunden bis Tage</td></tr>
-<tr><td>Vorgeschichte</td><td>Herzkrankheit, vorher keine Gehbeschwerden</td><td>bekannte Claudicatio</td></tr>
-<tr><td>Anderes Bein</td><td>Pulse gut tastbar</td><td>Pulse ebenfalls schwach</td></tr>
-<tr><td>Verlauf</td><td>meist schwer, keine Kollateralen</td><td>oft milder, Kollateralen vorhanden</td></tr></table>
-<p>Selten kommt ein Gerinnsel aus einer Bein<b>vene</b>: Durch eine offene Verbindung zwischen den Vorhöfen (persistierendes Foramen ovale) gelangt es auf die arterielle Seite, besonders wenn der Druck im rechten Herzen steigt (Lungenembolie, Pressen). Das heißt <b>paradoxe Embolie</b>; man weist sie mit TEE oder Kontrastmittel-Doppler nach.</p>
-<p class="kt"><b>Merke:</b> Plötzlich + Vorhofflimmern + anderes Bein gesund = Embolie. Allmählich + bekannte pAVK = Thrombose.</p>` },
-    { h: '4. Klinik', html: `<p><b>Leitsymptom Claudicatio intermittens</b> („Schaufensterkrankheit“, weil die Patienten scheinbar vor jedem Schaufenster stehen bleiben): krampfartiger Muskelschmerz, der immer nach einer ähnlichen Gehstrecke kommt, bergauf früher, und im <b>Stehen</b> nach wenigen Minuten vergeht. Viele Patienten haben keine Beschwerden, weil sie sich wegen Herz-, Lungen- oder Gelenkkrankheiten kaum bewegen – die Krankheit ist dann nur verdeckt.</p>
-<p><b>Ruheschmerz</b> bedeutet: Die Durchblutung reicht nicht einmal mehr in Ruhe. Typisch sind Schmerzen in Zehen und Vorfuß nachts im Liegen, weil die Schwerkraft fehlt. Der Patient lässt das Bein aus dem Bett hängen oder schläft im Sessel. Der nächste Schritt ist der Gewebeuntergang: schlecht heilende Wunde, trockene schwarze Nekrose oder feuchte, infizierte Gangrän.</p>
-<table><tr><th>Stadium nach Fontaine</th><th>Beschwerden</th><th>Heutige Gruppe</th></tr>
+    { h: '1. Einführung', html: `<p>Bei der <b>peripheren arteriellen Verschlusskrankheit (pAVK)</b> sind Arterien der Beine (etwa 90 %) oder Arme verengt (Stenose) oder verschlossen (Okklusion).</p>
+<p>Die Patienten sterben eher an Herzinfarkt und Schlaganfall als am Bein, weil alle Arterien krank sind.</p>
+<p><b>Akuter Extremitätenarterienverschluss:</b> Verschluss in Minuten bis Tagen.</p>
+<p class="kt"><b>Merke:</b> pAVK = chronisch und Warnzeichen für Infarkt und Schlaganfall. Akut = Notfall.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Etagen:</b> Aorta → A. iliaca (Becken) → A. femoralis (Leiste, Oberschenkel) → A. poplitea (Kniekehle) → drei Unterschenkelarterien.</li>
+<li><b>Fußpulse:</b> A. dorsalis pedis (Fußrücken) und A. tibialis posterior (hinter dem Innenknöchel).</li>
+<li><b>Schmerz erst beim Gehen:</b> Der Muskel braucht dann viel mehr Blut, die enge Arterie kann nicht mehr liefern.</li>
+<li><b>Kollateralen</b> sind Umgehungsgefäße. Sie wachsen über Monate, Gehen fördert sie. Bei Embolie fehlen sie: schweres Bild.</li>
+<li><b>Mediasklerose:</b> Kalk macht die Arterie starr, sie lässt sich nicht zudrücken. Typisch bei Diabetes und Niereninsuffizienz.</li></ul>
+<p class="kt"><b>Merke:</b> Mediasklerose macht den Knöcheldruck falsch hoch.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Chronisch:</b> In etwa 95 % engt Atherosklerose (Plaques) das Gefäß ein. Risiken: Rauchen (am stärksten), Diabetes, Hypertonie, hohes LDL, Alter, Nierenkrankheit.</p>
+<table><tr><th>Typ</th><th>Schmerz</th><th>Puls fehlt ab</th></tr>
+<tr><td><b>Beckentyp</b> (ca. 35 %), eher Raucher</td><td>Gesäß, Hüfte, Oberschenkel</td><td>Leiste</td></tr>
+<tr><td><b>Oberschenkeltyp</b> (ca. 50 %), eher Raucher</td><td>Wade</td><td>Kniekehle</td></tr>
+<tr><td><b>Unterschenkeltyp</b> (ca. 15 %), eher Diabetiker</td><td>Fuß, Fußsohle</td><td>Fußpulse</td></tr></table>
+<p><b>Leriche-Syndrom:</b> Verschluss der Aortengabel. Gesäßschmerz beidseits beim Gehen, keine Leistenpulse, Erektionsstörung.</p>
+<p><b>Selten (jung, keine Risikofaktoren):</b> <b>Thrombangiitis obliterans</b> (starke Raucher, Finger und Zehen, Rauchstopp entscheidet), <b>Fibromuskuläre Dysplasie</b> (meist Frauen, Nieren- und Halsarterien).</p>
+<table><tr><th>Akuter Verschluss</th><th>Embolie (ca. 70–80 %)</th><th>Thrombose (ca. 20–30 %)</th></tr>
+<tr><td>Quelle</td><td>Herz (Vorhofflimmern, Infarkt, Klappen), Aneurysma</td><td>eingerissener Plaque, Stent- oder Bypassverschluss</td></tr>
+<tr><td>Beginn</td><td>schlagartig</td><td>Stunden bis Tage</td></tr>
+<tr><td>Vorgeschichte</td><td>herzkrank</td><td>Claudicatio</td></tr>
+<tr><td>Anderes Bein</td><td>Pulse gut</td><td>Pulse auch schwach</td></tr></table>
+<p>Selten: <b>paradoxe Embolie</b> (Venengerinnsel durch offenes Foramen ovale).</p>
+<p class="kt"><b>Merke:</b> Der Schmerz sitzt unterhalb der Engstelle: Wade = Oberschenkelarterie, Gesäß = Beckenarterie.</p>` },
+    { h: '4. Klinik', html: `<p><b>Claudicatio intermittens</b> („Schaufensterkrankheit“): krampfartiger Muskelschmerz nach ähnlicher Gehstrecke, im <b>Stehen</b> nach Minuten weg.</p>
+<p><b>Ruheschmerz:</b> nachts in Zehen und Vorfuß, weil im Liegen die Schwerkraft fehlt. Der Patient lässt das Bein aus dem Bett hängen.</p>
+<table><tr><th>Fontaine</th><th>Beschwerden</th><th>Gruppe</th></tr>
 <tr><td><b>I</b></td><td>keine</td><td>asymptomatisch</td></tr>
-<tr><td><b>IIa</b></td><td>Schmerz beim Gehen, schmerzfreie Strecke über 200 m</td><td rowspan="2">Claudicatio (belastungsabhängig)</td></tr>
-<tr><td><b>IIb</b></td><td>schmerzfreie Strecke unter 200 m</td></tr>
-<tr><td><b>III</b></td><td>Ruheschmerz</td><td rowspan="2">chronische extremitätenbedrohende Ischämie (CLTI)</td></tr>
-<tr><td><b>IV</b></td><td>Nekrose, Gangrän, Ulkus</td></tr></table>
-<p>Der Begriff <b>CLTI</b> ersetzt das ältere „kritische Ischämie“ <span class="tag new">NEU</span>: Ruheschmerz seit mehr als 2 Wochen oder eine nicht heilende Wunde bei nachgewiesener Minderdurchblutung. Für Wunden beschreibt die <b>WIfI</b>-Klassifikation drei Dinge: Wunde, Ischämie, Fußinfektion. In internationalen Texten steht statt Fontaine oft die Einteilung nach Rutherford.</p>
-<p class="kt"><b>Merke:</b> Die Grenze liegt zwischen II und III: Bis II geht es um Lebensqualität, ab III um das Bein.</p>
-<p>Eine Wunde trotz geringer Verengung (z. B. nach falscher Fußpflege) heilt anders als eine Wunde durch schwere Durchblutungsstörung. Prüfen Sie bei jeder Fußwunde deshalb beides: Durchblutung <b>und</b> Gefühl.</p>
-<p><b>Akuter Verschluss – die 6 P nach Pratt:</b></p>
-<table><tr><th>P</th><th>Deutsch</th><th>Warum</th></tr>
-<tr><td><b>Pain</b></td><td>plötzlicher starker Schmerz</td><td>Sauerstoffmangel in Muskel und Nerv</td></tr>
-<tr><td><b>Paleness</b></td><td>Blässe, später marmoriert-bläulich</td><td>kein Blut in der Haut; bleibende, nicht wegdrückbare Flecken sprechen für Gewebeuntergang</td></tr>
-<tr><td><b>Pulselessness</b></td><td>kein Puls unterhalb des Verschlusses</td><td>Arterie zu</td></tr>
-<tr><td><b>Paresthesia</b></td><td>Kribbeln, Taubheit</td><td>Nerven sind am empfindlichsten – <b>frühestes Warnzeichen</b></td></tr>
-<tr><td><b>Paralysis</b></td><td>Schwäche, Lähmung</td><td>motorische Nerven und Muskeln sterben ab</td></tr>
-<tr><td><b>Prostration</b></td><td>Erschöpfung, Schock</td><td>großes Gebiet betroffen, giftige Stoffwechselprodukte</td></tr></table>
-<p>Wie lange hält Gewebe ohne Blut durch (Ischämietoleranz)? Nerven etwa 2–4 Stunden, Muskeln etwa 6–8 Stunden, Haut etwa 12 Stunden. Die Haut kann also noch gut aussehen, während der Muskel schon verloren ist.</p>
-<p class="kt"><b>Merke:</b> Gefühl und Kraft entscheiden über die Eile, nicht die Hautfarbe. Taubheit = dringend, Schwäche = sofort.</p>` },
-    { h: '5. Anamnese', html: `<p>Zwei Fragen stehen am Anfang: <b>Chronisch oder akut?</b> Und wenn chronisch: <b>Ist das Bein bedroht?</b> Bei plötzlichem Schmerz fragen Sie nur das Nötigste und handeln parallel.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Seit wann haben Sie die Schmerzen? Kamen sie plötzlich, von einer Minute auf die andere, oder langsam über Monate?“</td><td>plötzlich → akuter Verschluss, Notfall; Uhrzeit notieren</td></tr>
-<tr><td>Gehstrecke</td><td>„Wie weit können Sie auf ebener Strecke gehen, bis es weh tut? Müssen Sie dann stehen bleiben? Ist es weniger geworden?“</td><td>über oder unter 200 m → Stadium IIa/IIb; rasche Verschlechterung → bald abklären</td></tr>
-<tr><td>Ort</td><td>„Zeigen Sie mir bitte, wo es weh tut: Gesäß, Oberschenkel, Wade oder Fuß?“</td><td>verrät die Etage</td></tr>
-<tr><td>Besserung</td><td>„Reicht es, wenn Sie stehen bleiben, oder müssen Sie sich hinsetzen oder nach vorn beugen?“</td><td>Stehen genügt → pAVK; Sitzen/Vorbeugen nötig → enger Wirbelkanal</td></tr>
-<tr><td>Ruheschmerz</td><td>„Wachen Sie nachts vor Schmerzen im Fuß auf? Hilft es, das Bein aus dem Bett hängen zu lassen?“</td><td>ja → Stadium III, dringlich</td></tr>
-<tr><td>Wunden</td><td>„Haben Sie offene Stellen oder schwarze Flecken an den Füßen? Seit wann?“</td><td>ja → Stadium IV</td></tr>
-<tr><td>Gefühl, Kraft</td><td>„Spüren Sie Ihre Zehen? Können Sie den Fuß bewegen?“</td><td>beim akuten Verschluss: Dringlichkeit; chronisch: Polyneuropathie</td></tr>
-<tr><td>Risikofaktoren</td><td>„Rauchen Sie? Wie viele am Tag, seit wie vielen Jahren? Haben Sie Zucker, hohen Blutdruck, hohe Blutfette?“</td><td>Packungsjahre berechnen</td></tr>
-<tr><td>Herz und Gehirn</td><td>„Hatten Sie einen Herzinfarkt oder Schlaganfall? Haben Sie Brustschmerzen beim Gehen? Kennen Sie Herzstolpern oder Vorhofflimmern?“</td><td>Mitbefall anderer Gefäße; Emboliequelle</td></tr>
-<tr><td>Eingriffe, Medikamente</td><td>„Hatten Sie schon einen Stent oder Bypass am Bein? Nehmen Sie Blutverdünner – regelmäßig? Haben Sie etwas abgesetzt?“</td><td>Stentverschluss; vergessene Antikoagulation; Lyse möglich?</td></tr>
-<tr><td>Sexualität (taktvoll)</td><td>„Durchblutungsstörungen können auch die Potenz beeinflussen. Haben Sie da Veränderungen bemerkt?“</td><td>Leriche-Syndrom</td></tr></table>
-<p class="kt"><b>Merke:</b> Fünf Kernfragen: plötzlich oder langsam, Gehstrecke, Besserung im Stehen, nachts Schmerzen, Wunden.</p>
-<p><b>Patientensprache und Fachsprache:</b> „Durchblutungsstörung der Beine“ statt pAVK, „Engstelle“ statt Stenose, „Pulsadern“ oder „Schlagadern“ statt Arterien. Dokumentation: „Seit ca. 8 Monaten belastungsabhängige krampfartige Schmerzen der rechten Wade nach etwa 150 m, Besserung im Stehen nach 2–3 Minuten. Kein Ruheschmerz, keine Läsionen. Nikotin 40 Packungsjahre.“</p>
-<p class="kt"><b>Merke:</b> Gehstrecke immer in Metern aufschreiben – nur so ist der Verlauf unter Therapie vergleichbar.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Beide Beine müssen frei sein: Hose, Socken und Verbände ab, auch zwischen die Zehen und auf die Ferse schauen. Immer rechts mit links vergleichen.</p>
-<table><tr><th>Schritt</th><th>So wird es gemacht</th><th>Bedeutung</th></tr>
-<tr><td><b>Inspektion</b></td><td>Farbe, Behaarung, Nägel, Wunden, Muskelumfang</td><td>blass, haarlos, dicke Nägel, dünne Wade → chronische Minderdurchblutung; Rötung beim Herabhängen kann eine schwere Ischämie verdecken</td></tr>
-<tr><td><b>Temperatur, Rekapillarisierung</b></td><td>mit dem Handrücken von oben nach unten; Zehenkuppe kurz drücken und loslassen</td><td>Temperatursprung; Farbe kehrt normal in etwa 2 Sekunden zurück</td></tr>
-<tr><td><b>Pulse</b></td><td>mit 2–3 Fingerkuppen, nicht mit dem Daumen (Eigenpuls). <b>A. femoralis:</b> Leiste, Mitte zwischen vorderem Darmbeinstachel und Schambein. <b>A. poplitea:</b> Knie leicht gebeugt, beide Hände umfassen das Knie, tief in die Kehle drücken. <b>A. dorsalis pedis:</b> Fußrücken, seitlich der Großzehenstrecksehne. <b>A. tibialis posterior:</b> hinter dem Innenknöchel.</td><td>letzter tastbarer Puls = Höhe des Verschlusses. Ein sehr kräftiger, breiter Kniekehlenpuls → Poplitea-Aneurysma?</td></tr>
-<tr><td><b>Auskultation</b></td><td>Stethoskop ohne Druck auf Bauchaorta, Leiste, Oberschenkelinnenseite; auch A. carotis</td><td>systolisches Strömungsgeräusch → Enge</td></tr>
-<tr><td><b>Sensibilität, Motorik</b></td><td>Berührung an Zehen, Stimmgabel; Zehen und Fuß heben und senken gegen Widerstand</td><td>Polyneuropathie; beim akuten Verschluss Schweregrad</td></tr>
-<tr><td><b>Herz und Bauch</b></td><td>Puls und Herztöne, tiefe Tastung des Bauchs</td><td>unregelmäßig → Vorhofflimmern; pulsierender Tumor → Aneurysma</td></tr></table>
-<p class="kt"><b>Merke:</b> Ansehen, Fühlen, Tasten, Abhören, Gefühl und Kraft – immer beidseits. Einzeln ist kein Befund sicher genug; das Tasten der Pulse allein reicht nicht.</p>
-<p><b>Ratschow-Lagerungsprobe Schritt für Schritt:</b> (1) Der Patient liegt und hält beide Beine senkrecht hoch. (2) Er bewegt die Füße etwa 2 Minuten lang auf und ab oder bis Schmerzen kommen. Bei pAVK wird die kranke Fußsohle blass. (3) Er setzt sich zügig auf und lässt die Beine hängen. Normal wird der Fuß nach etwa 5 Sekunden (höchstens 10) rosig, und die Fußrückenvenen füllen sich nach 15–20 Sekunden. Bei pAVK dauert beides deutlich länger, danach wird der Fuß auffällig rot. <b>Nicht</b> durchführen bei Ruheschmerz oder Wunden (Stadium III/IV): Das Hochhalten nimmt dem Fuß das letzte Blut.</p>
-<p>Am <b>Arm</b> entspricht dem die Faustschlussprobe (Arme hoch, Fäuste wiederholt schließen, Handfläche wird blass) und der Allen-Test: A. radialis und A. ulnaris abdrücken, eine freigeben und die Rötung der Hand beobachten. Der Blutdruck an beiden Armen gehört dazu; ein Unterschied ab etwa 15 mmHg weist auf eine Subklaviastenose hin.</p>
-<p class="kt"><b>Merke:</b> Ratschow: Abblassen beim Hochhalten, späte Rötung und Venenfüllung beim Herabhängen. Verboten im Stadium III und IV.</p>
-<p><b>Dokumentation:</b> „Pulsstatus: A. femoralis bds. kräftig; A. poplitea, A. dorsalis pedis und A. tibialis posterior re. nicht tastbar, li. tastbar. Strömungsgeräusch re. Oberschenkel medial. Haut re. Unterschenkel kühl, keine Läsionen. Sensibilität und Motorik intakt.“</p>
-<p class="kt"><b>Merke:</b> Dieser Pulsstatus gehört in jeden Aufnahmebefund – ohne Ausgangswert erkennt später niemand einen neuen Verschluss.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Knöchel-Arm-Index (ABI) ist der erste Test</b> – einfach, schmerzlos, in 10–15 Minuten von einer medizinischen Fachkraft oder Ihnen selbst gemacht:</p>
-<ol><li>Der Patient liegt etwa 10 Minuten ruhig (sonst ist der Druck falsch).</li>
-<li>Manschette am Oberarm; statt mit dem Stethoskop hören Sie die Arterie mit einer Dopplersonde. Aufpumpen, bis das Signal verschwindet, langsam ablassen: Der Druck beim ersten Wiederkehren ist der systolische Wert. An beiden Armen messen.</li>
-<li>Manschette knapp über dem Knöchel; dasselbe an A. dorsalis pedis und A. tibialis posterior, an beiden Beinen.</li>
-<li>Rechnen, für jedes Bein getrennt: <b>Knöcheldruck geteilt durch Armdruck</b>.</li></ol>
-<p>Welcher Knöchelwert zählt? Die deutsche S3-Leitlinie nimmt den <b>niedrigeren</b> (findet mehr Kranke), die ESC den höheren (sagt mehr über die gesamte Durchblutung). Am Arm nehmen Lernkarten und 444 den Mittelwert, bei einem Unterschied ab 10 mmHg den höheren; viele Leitlinien nehmen immer den höheren. Für die Prüfung: Methode nennen und dabei bleiben. <b>Beispiel:</b> Arm 140 mmHg, Knöchel rechts 98 und 105 mmHg → 98 ÷ 140 = 0,7.</p>
+<tr><td><b>IIa</b></td><td>schmerzfreie Strecke über 200 m</td><td>Claudicatio</td></tr>
+<tr><td><b>IIb</b></td><td>schmerzfreie Strecke unter 200 m</td><td>Claudicatio</td></tr>
+<tr><td><b>III</b></td><td>Ruheschmerz</td><td>CLTI</td></tr>
+<tr><td><b>IV</b></td><td>Nekrose, Gangrän, Ulkus</td><td>CLTI</td></tr></table>
+<p><b>CLTI</b> <span class="tag new">NEU</span> = chronische extremitätenbedrohende Ischämie: Ruheschmerz über 2 Wochen oder nicht heilende Wunde bei nachgewiesener Minderdurchblutung. Wundeinteilung: <b>WIfI</b>.</p>
+<p><b>Akuter Verschluss – 6 P nach Pratt:</b></p>
+<table><tr><th>P</th><th>Zeichen</th></tr>
+<tr><td><b>Pain</b></td><td>plötzlicher starker Schmerz</td></tr>
+<tr><td><b>Paleness</b></td><td>Blässe, später marmoriert</td></tr>
+<tr><td><b>Pulselessness</b></td><td>kein Puls</td></tr>
+<tr><td><b>Paresthesia</b></td><td>Taubheit: frühestes Warnzeichen, weil Nerven zuerst leiden</td></tr>
+<tr><td><b>Paralysis</b></td><td>Schwäche, Lähmung</td></tr>
+<tr><td><b>Prostration</b></td><td>Erschöpfung, Schock</td></tr></table>
+<p><b>Ohne Blut überleben:</b> Nerven 2–4 Stunden, Muskeln 6–8, Haut 12.</p>
+<p class="kt"><b>Merke:</b> Bis Stadium II geht es um Lebensqualität, ab III um das Bein. Akut gilt: Taubheit = dringend, Schwäche = sofort.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Kamen die Schmerzen plötzlich oder langsam über Monate?“</td><td>Plötzlich: akuter Verschluss, Uhrzeit notieren</td></tr>
+<tr><td>„Wie weit können Sie gehen, bis es weh tut?“</td><td>Grenze 200 m; rasch schlechter: bald abklären</td></tr>
+<tr><td>„Reicht Stehenbleiben, oder müssen Sie sich setzen oder vorbeugen?“</td><td>Stehen: pAVK. Sitzen: enger Wirbelkanal</td></tr>
+<tr><td>„Wachen Sie nachts vor Schmerzen im Fuß auf?“</td><td>Stadium III</td></tr>
+<tr><td>„Offene oder schwarze Stellen am Fuß?“</td><td>Stadium IV</td></tr>
+<tr><td>„Spüren Sie Ihre Zehen? Können Sie den Fuß bewegen?“</td><td>Akut: Dringlichkeit</td></tr>
+<tr><td>„Rauchen Sie? Haben Sie Zucker, hohen Blutdruck, hohe Blutfette?“</td><td>Risikofaktoren</td></tr>
+<tr><td>„Hatten Sie Herzinfarkt, Schlaganfall, Herzstolpern?“</td><td>Emboliequelle</td></tr>
+<tr><td>„Stent oder Bypass am Bein? Blutverdünner abgesetzt?“</td><td>Stentverschluss; Lyse möglich?</td></tr>
+<tr><td>„Hat sich die Potenz verändert?“</td><td>Leriche-Syndrom</td></tr></table>
+<p class="kt"><b>Merke:</b> Gehstrecke immer in Metern aufschreiben, nur so ist der Verlauf vergleichbar.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Beide Beine frei machen, vergleichen:</b> blass, haarlos, dicke Nägel, dünne Wade, Wunden.</li>
+<li><b>Temperatur</b> mit dem Handrücken. <b>Rekapillarisierung:</b> Zehe drücken, Farbe kehrt normal in etwa 2 Sekunden zurück.</li>
+<li><b>Pulse</b> mit 2–3 Fingerkuppen, nicht mit dem Daumen (Eigenpuls): Leiste, Kniekehle bei leicht gebeugtem Knie, Fußrücken, hinter dem Innenknöchel.</li>
+<li><b>Abhören:</b> Aorta, Leiste, Oberschenkel, A. carotis. Systolisches Geräusch = Enge.</li>
+<li><b>Gefühl, Kraft, Herz, Bauch:</b> Vorhofflimmern? Aneurysma?</li></ol>
+<p><b>Ratschow-Lagerungsprobe:</b></p>
+<ol><li>Im Liegen beide Beine senkrecht hochhalten und die Füße etwa 2 Minuten bewegen. Die kranke Fußsohle wird blass.</li>
+<li>Aufsetzen, Beine hängen lassen. Normal: rosig nach etwa 5 Sekunden (höchstens 10), Venen gefüllt nach 15–20 Sekunden. Bei pAVK dauert beides länger.</li></ol>
+<p><b>Arm:</b> Faustschlussprobe (Hand wird blass), Allen-Test (A. radialis und A. ulnaris), Blutdruck beidseits (Unterschied ab etwa 15 mmHg: Subklaviastenose).</p>
+<p class="kt"><b>Merke:</b> Letzter tastbarer Puls = Höhe des Verschlusses. Ratschow ist im Stadium III/IV verboten, weil Hochhalten das letzte Blut nimmt.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Knöchel-Arm-Index (ABI):</b> 10 Minuten liegen. Mit Manschette und Dopplersonde den systolischen Druck an beiden Armen und beiden Fußarterien messen.</p>
+<p>Knöcheldruck geteilt durch Armdruck, z. B. 98 ÷ 140 = 0,7. Die S3-Leitlinie nimmt den <b>niedrigeren</b> Knöchelwert, die ESC den höheren.</p>
 <table><tr><th>ABI</th><th>Bedeutung</th><th>Nächster Schritt</th></tr>
-<tr><td>über 0,9 bis 1,3</td><td>normal</td><td>bei typischen Beschwerden trotzdem: Messung nach Belastung</td></tr>
-<tr><td>0,75–0,9</td><td>leichte pAVK</td><td>Duplexsonographie, Risikofaktoren behandeln</td></tr>
-<tr><td>0,5–0,75</td><td>mittelschwere pAVK</td><td>ebenso</td></tr>
-<tr><td>unter 0,5</td><td>schwere pAVK</td><td>rasch zur Gefäßmedizin; Knöcheldruck unter 50 mmHg = Bein bedroht</td></tr>
-<tr><td>über 1,3 (ESC: über 1,4)</td><td>nicht verwertbar: Mediasklerose</td><td>Zehendruck/Zehen-Arm-Index (krank ab etwa 0,7 und darunter), Dopplerkurve, Oszillographie</td></tr></table>
-<p class="kt"><b>Merke:</b> ABI ≤ 0,9 = pAVK, unter 0,5 = schwer, über 1,3 = nicht verwertbar → Zehendruck messen.</p>
-<p><b>Danach Schritt für Schritt – jede Untersuchung beantwortet eine eigene Frage:</b></p>
-<table><tr><th>Untersuchung</th><th>Frage</th><th>Praktisch</th></tr>
-<tr><td><b>Laufbandtest</b></td><td>Wie weit kann er wirklich gehen? Fällt der ABI nach Belastung?</td><td>feste Geschwindigkeit und Steigung; nicht bei CLTI, instabiler Angina, schwerer Herzschwäche</td></tr>
-<tr><td><b>Farbkodierte Duplexsonographie</b></td><td>Wo ist die Engstelle, wie stark, wie lang?</td><td>Bildgebung der <b>ersten Wahl</b>; keine Strahlen, kein Kontrastmittel; Angiologie oder Gefäßchirurgie</td></tr>
-<tr><td><b>CT- oder MR-Angiographie</b></td><td>Wie sieht der ganze Gefäßbaum aus?</td><td>nur wenn ein Eingriff geplant oder der Ultraschall unklar ist. CT: Nierenwerte, Schilddrüse, Allergie, Metformin prüfen. MR: Schrittmacher, Gadolinium bei schwerer Niereninsuffizienz</td></tr>
-<tr><td><b>Digitale Subtraktionsangiographie (DSA)</b></td><td>Wo genau wird behandelt?</td><td>Goldstandard, aber invasiv über einen Katheter in der Leiste; daher nur, wenn man in derselben Sitzung behandeln will</td></tr>
-<tr><td><b>Pulsoszillographie</b></td><td>Kommt die Pulswelle an?</td><td>hilfreich bei Mediasklerose; bei pAVK flache Kurve ohne die kleine zweite Zacke (Dikrotie)</td></tr></table>
-<p class="kt"><b>Merke:</b> Reihenfolge: Anamnese und Pulse → ABI → Duplex → CT-/MR-Angiographie nur vor Eingriff → DSA nur mit Eingriff.</p>
-<p><b>Labor und Suche nach Mitbefall:</b> Blutbild (Anämie verschlechtert die Sauerstoffversorgung, Polyglobulie fördert Gerinnsel), Kreatinin, Kalium, Glukose, HbA1c, Lipidprofil. Dazu EKG und Fragen nach Angina, je nach Befund Duplex der Halsschlagadern und Ultraschall der Bauchaorta. Warum? Die Behandlung von Herz und Halsschlagader kann wichtiger sein als die des Beins.</p>
-<p class="kt"><b>Merke:</b> Wer eine pAVK findet, sucht nach KHK, Karotisstenose und Bauchaortenaneurysma.</p>
-<p><b>Diagnostik beim akuten Verschluss:</b> Die Diagnose ist <b>klinisch</b>. Mit einem Taschendoppler prüfen Sie Arterie und Vene am Fuß, dann stufen Sie ein:</p>
-<table><tr><th>Rutherford (akut)</th><th>Gefühl</th><th>Kraft</th><th>Doppler</th><th>Handeln</th></tr>
-<tr><td><b>I</b> nicht bedroht</td><td>normal</td><td>normal</td><td>Arterie und Vene hörbar</td><td>Heparin, Bildgebung, geplante Behandlung</td></tr>
-<tr><td><b>IIa</b> gering bedroht</td><td>nur Zehen vermindert</td><td>normal</td><td>Arterie oft nicht, Vene hörbar</td><td>dringlich; Zeit für CT-Angiographie oder Duplex</td></tr>
-<tr><td><b>IIb</b> unmittelbar bedroht</td><td>mehr als Zehen, Ruheschmerz</td><td>leichte bis mäßige Schwäche</td><td>nur Vene hörbar</td><td><b>sofort</b> eröffnen, möglichst innerhalb von 6 Stunden; Bildgebung darf nicht aufhalten</td></tr>
-<tr><td><b>III</b> irreversibel</td><td>kein Gefühl</td><td>gelähmt, Muskel starr</td><td>beide stumm</td><td>Amputation; Eröffnen würde den Körper vergiften</td></tr></table>
-<p>Zusätzlich: EKG (Vorhofflimmern?), Labor mit Kalium, Kreatinin, CK, Laktat, Gerinnung, Blutgruppe. Die Quelle der Embolie sucht man erst <b>nach</b> der Rettung des Beins: Rhythmusüberwachung, Echokardiographie (TTE, ggf. TEE), Bildgebung von Aorta und A. poplitea.</p>
-<p class="kt"><b>Merke:</b> Gefühl + Kraft + Doppler = Rutherford = Dringlichkeit. IIb wartet nicht auf Bilder.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Beinschmerz beim Gehen hat viele Ursachen. Entscheidend sind drei Fragen: Was löst ihn aus? Was bessert ihn? Sind die Pulse da?</p>
-<table class="mix"><tr><th>Krankheit</th><th>Auslöser und Besserung</th><th>Pulse und Haut</th><th>Beweis</th></tr>
-<tr><td><b>pAVK</b></td><td>nach fester Gehstrecke; besser im <b>Stehen</b> nach Minuten</td><td>Pulse fehlen, Haut kühl, blass</td><td>ABI, Duplex</td></tr>
-<tr><td><b>Claudicatio spinalis</b> (enger Wirbelkanal)</td><td>Gehen und langes Stehen, vor allem bergab; besser im <b>Sitzen oder Vorbeugen</b>, Radfahren geht gut</td><td>Pulse normal, oft Rückenschmerz, beide Beine</td><td>MRT der Lendenwirbelsäule</td></tr>
-<tr><td><b>Claudicatio venosa</b></td><td>Spannungsschmerz beim Gehen; besser beim <b>Hochlagern</b></td><td>Pulse da, Schwellung, frühere Thrombose</td><td>Venenduplex</td></tr>
-<tr><td><b>Tiefe Venenthrombose</b></td><td>dauerhaft, über Tage</td><td>Bein <b>warm, geschwollen, bläulich</b>, Pulse da</td><td>Kompressionssonographie</td></tr>
-<tr><td><b>Polyneuropathie</b></td><td>nicht vom Gehen abhängig, brennend, nachts, strumpfförmig</td><td>Pulse meist da, Fuß warm, Gefühl vermindert</td><td>Stimmgabel, Monofilament</td></tr>
-<tr><td><b>Hüft- oder Kniearthrose</b></td><td>Anlaufschmerz, Gelenk</td><td>Pulse normal, Beweglichkeit eingeschränkt</td><td>Untersuchung, Röntgen</td></tr>
-<tr><td><b>Bandscheibenvorfall</b></td><td>einschießend, beim Husten stärker</td><td>Pulse normal, Lasègue positiv, Dermatom</td><td>Klinik, MRT</td></tr>
-<tr><td><b>Baker-Zyste</b></td><td>Druck in der Kniekehle</td><td>Pulse normal, Schwellung tastbar</td><td>Sonographie</td></tr>
-<tr><td><b>Thrombangiitis obliterans</b></td><td>junger Raucher, Finger und Zehen, Ruheschmerz</td><td>Knöchelarterien betroffen, große Arterien frei</td><td>Angiographie (korkenzieherartige Umgehungsgefäße)</td></tr></table>
-<p class="kt"><b>Merke:</b> Stehen hilft = Arterie. Sitzen hilft = Wirbelsäule. Hochlagern hilft = Vene.</p>
-<p><b>Die offene Stelle am Fuß oder Unterschenkel – drei Typen:</b></p>
-<table><tr><th></th><th>Arteriell (pAVK)</th><th>Venös</th><th>Neuropathisch (Diabetes)</th></tr>
-<tr><td>Ort</td><td>Zehen, Ferse, Außenknöchel</td><td>Innenknöchel</td><td>Fußsohle unter Druckpunkten (Malum perforans)</td></tr>
-<tr><td>Aussehen</td><td>wie ausgestanzt, trocken, schwarz oder blass</td><td>flach, nässend, Haut braun verfärbt</td><td>rund, dicker Hornhautrand</td></tr>
-<tr><td>Schmerz</td><td>stark</td><td>mäßig</td><td>kaum</td></tr>
-<tr><td>Pulse</td><td>fehlen</td><td>tastbar</td><td>oft tastbar</td></tr>
-<tr><td>Basis der Therapie</td><td>Blut hinbringen (Revaskularisation)</td><td>Kompression</td><td>Druck wegnehmen</td></tr></table>
-<p>Mischformen sind häufig. Deshalb gilt: <b>Vor jeder Kompression ABI messen</b>. Bei schwerer pAVK (ABI unter 0,5 oder Knöcheldruck unter etwa 60 mmHg) kann ein Kompressionsverband das Bein zerstören; auch die üblichen Thrombosestrümpfe sind dann verboten.</p>
-<p class="kt"><b>Merke:</b> Arteriell = außen und „aua“, venös = innen und nass, neuropathisch = unten und schmerzlos. Erst ABI, dann Kompression.</p>
-<p><b>Beim akuten Beinschmerz</b> trennen Sie zuerst: kalt, blass, pulslos = Arterie; warm, dick, bläulich = Vene. Ausnahme ist die <b>Phlegmasia coerulea dolens</b>: Alle Venen sind verschlossen, das Bein ist massiv geschwollen und blau, und die Schwellung drückt am Ende auch die Arterien zu – ebenfalls ein Notfall (→ Thema Beinvenenthrombose). Auch eine Aortendissektion kann mit einem kalten Bein beginnen; fragen Sie nach Brust- und Rückenschmerz.</p>
-<p class="kt"><b>Merke:</b> Kalt und blass = Arterie. Warm und dick = Vene. Kaltes Bein + Brustschmerz = Aortendissektion ausschließen.</p>` },
-    { h: '9. Therapie', html: `<p><b>A. Basis für alle Stadien – schützt Herz, Gehirn und Bein:</b></p>
+<tr><td>über 0,9 bis 1,3</td><td>normal</td><td>bei typischen Beschwerden nach Belastung messen</td></tr>
+<tr><td>0,75–0,9</td><td>leichte pAVK</td><td>Duplex, Risikofaktoren behandeln</td></tr>
+<tr><td>0,5–0,75</td><td>mittelschwer</td><td>ebenso</td></tr>
+<tr><td>unter 0,5</td><td>schwer</td><td>rasch zur Gefäßmedizin; Knöcheldruck unter 50 mmHg = Bein bedroht</td></tr>
+<tr><td>über 1,3 (ESC: über 1,4)</td><td>nicht verwertbar: Mediasklerose</td><td>Zehen-Arm-Index (krank ab etwa 0,7 und darunter), Pulsoszillographie</td></tr></table>
+<p><b>Schritt 2 – weitere Tests:</b></p>
+<ul><li><b>Farbduplex:</b> erste Wahl.</li>
+<li><b>Laufbandtest:</b> nicht bei CLTI, instabiler Angina, schwerer Herzschwäche.</li>
+<li><b>CT- oder MR-Angiographie:</b> nur vor Eingriff oder bei unklarem Ultraschall. Vor CT Niere, Schilddrüse, Allergie, Metformin prüfen; vor MR Schrittmacher und Niere.</li>
+<li><b>DSA:</b> Goldstandard, aber invasiv. Nur mit Behandlung in derselben Sitzung.</li>
+<li><b>Mitbefall suchen</b> (KHK, Karotis, Bauchaorta): Labor mit HbA1c und Lipiden, EKG, je nach Befund Ultraschall.</li></ul>
+<p><b>Akuter Verschluss:</b> Die Diagnose ist <b>klinisch</b>. Stadien nach Rutherford:</p>
+<table><tr><th>Stadium</th><th>Gefühl</th><th>Kraft</th><th>Doppler</th><th>Handeln</th></tr>
+<tr><td><b>I</b></td><td>normal</td><td>normal</td><td>Arterie und Vene hörbar</td><td>Heparin, Bildgebung, geplante Behandlung</td></tr>
+<tr><td><b>IIa</b></td><td>nur Zehen vermindert</td><td>normal</td><td>Arterie oft nicht, Vene hörbar</td><td>dringlich, Zeit für CT-Angiographie oder Duplex</td></tr>
+<tr><td><b>IIb</b></td><td>mehr als Zehen, Ruheschmerz</td><td>Schwäche</td><td>nur Vene hörbar</td><td><b>sofort</b> eröffnen, möglichst innerhalb von 6 Stunden</td></tr>
+<tr><td><b>III</b></td><td>keines</td><td>gelähmt, Muskel starr</td><td>beide stumm</td><td>Amputation, Eröffnen vergiftet den Körper</td></tr></table>
+<p>Dazu EKG, Kalium, Kreatinin, CK, Laktat, Gerinnung, Blutgruppe. Emboliequelle (TTE, ggf. TEE) erst <b>nach</b> der Rettung des Beins suchen.</p>
+<p class="kt"><b>Merke:</b> ABI ≤ 0,9 = pAVK, über 1,3 = nicht verwertbar. Rutherford IIb wartet nicht auf Bilder.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Auslöser und Besserung</th><th>Pulse und Haut</th><th>Beweis</th></tr>
+<tr><td><b>pAVK</b></td><td>Gehstrecke; besser im <b>Stehen</b></td><td>Pulse fehlen, kühl, blass</td><td>ABI, Duplex</td></tr>
+<tr><td><b>Claudicatio spinalis</b></td><td>Gehen, langes Stehen; besser im <b>Sitzen, Vorbeugen</b></td><td>Pulse normal</td><td>MRT der Lendenwirbelsäule</td></tr>
+<tr><td><b>Claudicatio venosa</b></td><td>Spannung beim Gehen; besser beim <b>Hochlagern</b></td><td>Pulse da, Schwellung</td><td>Venenduplex</td></tr>
+<tr><td><b>Tiefe Venenthrombose</b></td><td>dauerhaft, über Tage</td><td>warm, dick, bläulich</td><td>Kompressionssonographie</td></tr>
+<tr><td><b>Polyneuropathie</b></td><td>brennend, nachts, strumpfförmig</td><td>Fuß warm, Gefühl vermindert</td><td>Stimmgabel, Monofilament</td></tr>
+<tr><td><b>Arthrose</b></td><td>Anlaufschmerz</td><td>Pulse normal</td><td>Röntgen</td></tr>
+<tr><td><b>Bandscheibenvorfall</b></td><td>einschießend</td><td>Lasègue positiv</td><td>MRT</td></tr>
+<tr><td><b>Baker-Zyste</b></td><td>Druck in der Kniekehle</td><td>Schwellung</td><td>Sonographie</td></tr>
+<tr><td><b>Phlegmasia coerulea dolens</b></td><td>alle Venen verschlossen</td><td>massiv dick, blau</td><td>Notfall</td></tr></table>
+<table><tr><th>Wunde</th><th>Arteriell</th><th>Venös</th><th>Neuropathisch</th></tr>
+<tr><td>Ort</td><td>Zehen, Ferse, Außenknöchel</td><td>Innenknöchel</td><td>Fußsohle (Malum perforans)</td></tr>
+<tr><td>Bild</td><td>ausgestanzt, trocken, schmerzt stark</td><td>flach, nässend</td><td>Hornhautrand, kaum Schmerz</td></tr>
+<tr><td>Therapie</td><td>Revaskularisation</td><td>Kompression</td><td>Druck wegnehmen</td></tr></table>
+<p><b>Vor jeder Kompression ABI messen.</b> Verboten (auch Thrombosestrümpfe) bei ABI unter 0,5 oder Knöcheldruck unter etwa 60 mmHg.</p>
+<p class="kt"><b>Merke:</b> Stehen hilft = Arterie, Sitzen = Wirbelsäule, Hochlagern = Vene. Kaltes Bein + Brustschmerz = Aortendissektion ausschließen.</p>` },
+    { h: '9. Therapie', html: `<p><b>A. Basis für alle</b></p>
 <table><tr><th>Maßnahme</th><th>Konkret</th><th>Beachten</th></tr>
-<tr><td><b>Rauchstopp</b></td><td>bei jedem Kontakt ansprechen, Kurs und Nikotinersatz oder Vareniclin anbieten</td><td>wirksamste Einzelmaßnahme; Weiterrauchen vervielfacht Bypassverschluss und Amputation</td></tr>
-<tr><td><b>Statin</b></td><td>z. B. <b>Atorvastatin 40–80 mg</b> 1×/Tag; reicht es nicht, + <b>Ezetimib 10 mg</b>, dann PCSK9-Hemmer. Ziel LDL &lt; 55 mg/dl und mindestens halbiert</td><td>Muskelschmerz → CK bestimmen; Leberwerte; nicht in der Schwangerschaft. Kontrolle nach 4–6 Wochen</td></tr>
-<tr><td><b>Blutdruck</b></td><td>bevorzugt ACE-Hemmer (z. B. Ramipril) oder Sartan; Ziel systolisch <b>120–129 mmHg</b>, wenn verträglich <span class="tag new">NEU</span></td><td>bei Gebrechlichen, sehr Alten oder Schwindel im Stehen: unter 140/90. Betablocker sind bei pAVK <b>erlaubt</b>, wenn das Herz sie braucht</td></tr>
-<tr><td><b>Diabetes</b></td><td>HbA1c meist unter 7 %, individuell; SGLT2-Hemmer oder GLP-1-Agonist wegen des Herzschutzes</td><td>SGLT2-Hemmer bei aktiver Fußwunde nur nach Rücksprache</td></tr>
-<tr><td><b>Fußpflege</b></td><td>täglich ansehen, eincremen, weite Schuhe, medizinische Fußpflege; keine Wärmflasche, nicht barfuß</td><td>eine kleine Wunde kann der Beginn der Amputation sein</td></tr></table>
-<p class="kt"><b>Merke:</b> Rauchstopp + Statin + Blutdruck + Diabetes – ab Stadium I. LDL unter 55 mg/dl.</p>
-<p><b>B. Plättchenhemmung – ab Stadium II:</b> <b>ASS 100 mg</b> <i>oder</i> <b>Clopidogrel 75 mg</b> 1×/Tag. Sie verhindert, dass sich auf einem eingerissenen Plaque ein Gerinnsel bildet. Kontraindikationen: aktive Blutung, floriges Magengeschwür, bei ASS auch ASS-Asthma. Im <b>Stadium I</b> ohne andere Gefäßkrankheit wird sie nicht routinemäßig gegeben, weil der Nutzen die Blutungen nicht aufwiegt.</p>
-<ul><li>Hohes Gefäßrisiko und niedriges Blutungsrisiko, auch nach Revaskularisation: <b>ASS 100 mg + Rivaroxaban 2×2,5 mg</b> erwägen. Nicht bei früherer Hirnblutung, aktiver Blutung oder starker Leberkrankheit mit Gerinnungsstörung.</li>
-<li>Braucht der Patient ohnehin eine <b>volle Antikoagulation</b> (z. B. Vorhofflimmern), bekommt er in der Regel nur diese, keinen zusätzlichen Plättchenhemmer wegen der pAVK.</li>
-<li>Dauerhaft zwei Plättchenhemmer: nein – nur kurz nach einem Stent.</li></ul>
-<p class="kt"><b>Merke:</b> Symptomatisch → ASS oder Clopidogrel. Asymptomatisch → nicht routinemäßig. Vorhofflimmern → Antikoagulans allein.</p>
-<p><b>C. Stadium II – Gehtraining ist die wichtigste Behandlung der Beschwerden:</b> mindestens 3-mal pro Woche, 30–60 Minuten, mindestens 3 Monate, am besten angeleitet (Gefäßsportgruppe). So erklären Sie es: „Gehen Sie, bis der Schmerz deutlich wird. Bleiben Sie stehen, bis er weg ist, dann gehen Sie weiter. Der Schmerz schadet dem Bein nicht – das Training lässt neue Umgehungsgefäße wachsen.“ Wer nicht gehen kann, trainiert mit Radfahren oder Armkurbel.</p>
-<p>Medikamente für die Gehstrecke sind <b>zweite Wahl</b>: laut S3-Leitlinie nur bei einer Strecke unter 200 m, wenn Training nicht oder kaum möglich ist. <b>Naftidrofuryl</b> 3×200 mg (Nebenwirkung Magen-Darm) oder <b>Cilostazol</b> 2×100 mg (Kopfschmerz, Durchfall, Herzklopfen; <b>kontraindiziert bei Herzinsuffizienz</b>, instabiler Angina, Infarkt oder Koronareingriff in den letzten 6 Monaten, Kreatinin-Clearance bis 25 ml/min, stärkerer Leberstörung). Ohne Besserung nach 3 Monaten absetzen.</p>
-<p><b>Revaskularisation im Stadium II</b> nur, wenn der Patient trotz Training und Medikamenten im Alltag stark eingeschränkt ist. Sie wird nie gemacht, „damit es nicht schlimmer wird“: Ein Eingriff verhindert das Fortschreiten nicht und hat eigene Risiken.</p>
-<p class="kt"><b>Merke:</b> Stadium II: erst 3 Monate Gehtraining und Basistherapie, dann bei Leidensdruck Eingriff.</p>
-<p><b>D. Stadium III und IV (CLTI) – das Bein retten:</b> Revaskularisation <b>so rasch wie möglich</b>, geplant im Gefäßteam aus Angiologie, Gefäßchirurgie und Radiologie. Dazu Schmerztherapie, Druckentlastung, fachgerechte Wundbehandlung, bei Infektion Antibiotika nach Abstrich aus der Tiefe. <b>Kein Gehtraining</b>: Der Fuß hat schon in Ruhe zu wenig Sauerstoff. Trockene Nekrosen erst nach der Revaskularisation abtragen, sonst heilt die Wunde nicht. Feuchte Gangrän mit Sepsis dagegen sofort chirurgisch behandeln.</p>
-<p>Prostanoide (z. B. Alprostadil i.v. über 2–4 Wochen) kommen nur infrage, wenn keine Revaskularisation möglich ist; Kontraindikationen sind vor allem schwere Herzinsuffizienz und ein frischer Infarkt.</p>
-<table><tr><th>Verfahren</th><th>Wie</th><th>Wann bevorzugt</th></tr>
-<tr><td><b>PTA</b> (Ballonaufdehnung) ± Stent</td><td>örtliche Betäubung, Punktion der Leiste, Draht durch die Engstelle, Ballon aufblasen; am Oberschenkel oft medikamentenbeschichtet</td><td>kurze Engstellen, hohes Operationsrisiko; <b>meist erste Wahl</b></td></tr>
-<tr><td><b>Thrombendarteriektomie (TEA)</b></td><td>Arterie öffnen, Plaque ausschälen, mit einem Flicken (Patch) verschließen</td><td>Femoralisgabel (Stent würde in der Leiste geknickt)</td></tr>
-<tr><td><b>Bypass</b></td><td>Umleitung, am besten mit der eigenen V. saphena magna, sonst Kunststoff. Anatomisch (femoropopliteal, aortobifemoral) oder außerhalb des normalen Wegs (Crossover femorofemoral, axillofemoral)</td><td>lange Verschlüsse, gelenküberschreitend, gute Vene, vertretbares Risiko</td></tr>
-<tr><td><b>Amputation</b></td><td>so sparsam wie möglich</td><td>letzte Möglichkeit: Bein nicht zu retten, unbeherrschbare Infektion oder Schmerzen</td></tr></table>
-<p>Nach dem Eingriff: Statin und Plättchenhemmer weiter; nach einem Stent meist 1–3 Monate zwei Plättchenhemmer (ASS + Clopidogrel), danach einer. Kontrollen mit Pulsstatus, ABI und Duplex, z. B. nach 3, 6 und 12 Monaten, dann jährlich.</p>
-<p class="kt"><b>Merke:</b> Kurz → Ballon/Stent. Leistengabel → TEA. Lang → Venenbypass. Bei CLTI rasch, ohne Gehtraining.</p>
-<p><b>E. Akuter Verschluss – die ersten Minuten, bevor der Gefäßchirurg kommt:</b></p>
-<ol><li><b>Heparin 5000 IE i.v.</b> als Bolus, danach Perfusor (aPTT etwa auf das 1,5- bis 2,5-Fache). Warum? Es löst das Gerinnsel nicht auf, verhindert aber, dass es weiterwächst und die Umgehungsgefäße verstopft. Vorher fragen: aktive Blutung, frühere heparininduzierte Thrombozytopenie (HIT; dann Argatroban), Zeichen einer Aortendissektion?</li>
-<li><b>Schmerz:</b> Morphin 2–5 mg i.v., wiederholen nach Wirkung. <b>Keine Spritze in den Muskel</b> – wegen Heparin und möglicher Lyse droht eine Einblutung.</li>
-<li><b>Bein tief lagern</b> (Schwerkraft hilft) und locker in <b>Watte</b> packen: schützt vor Auskühlung und Druck. Keine Wärmflasche (Verbrennung bei fehlendem Gefühl), kein Hochlagern, keine Kompression.</li>
-<li><b>Nüchtern lassen</b>, Zugang, Volumen, Labor, Blutgruppe; <b>Gefäßchirurgie sofort</b>.</li></ol>
-<p class="kt"><b>Merke:</b> Heparin, Morphin, tief lagern, Watte, Gefäßchirurg. Verboten: Wärme, Hochlagern, Kompression, i.m.-Spritze.</p>
-<p><b>Wiedereröffnung:</b></p>
-<ul><li><b>Embolie:</b> chirurgische <b>Embolektomie mit dem Fogarty-Katheter</b>. Über einen kleinen Schnitt in der Leiste wird ein dünner Katheter mit schlaffem Ballon durch das Gerinnsel geschoben, der Ballon gefüllt und zurückgezogen – er bringt das Gerinnsel mit.</li>
-<li><b>Thrombose bei pAVK:</b> Katheter-Verfahren (Absaugen; <b>lokale Lyse</b> mit Alteplase über einen Katheter im Gerinnsel über Stunden) und Behandlung der Engstelle darunter mit PTA/Stent, TEA oder Bypass. Die Lyse braucht Zeit und passt daher vor allem zu Stadium I–IIa.</li>
-<li><b>Kontraindikationen der Lyse:</b> aktive Blutung, frischer Schlaganfall oder frühere Hirnblutung, Hirntumor, frische große Operation oder Verletzung.</li>
-<li><b>Stadium III:</b> Amputation, um das Leben zu retten.</li></ul>
-<p>Danach wird die Ursache behandelt: bei Vorhofflimmern dauerhaft orale Antikoagulation (→ Thema Vorhofflimmern); Poplitea-Aneurysma operieren, wenn es Beschwerden macht oder über etwa 2 cm misst (Venenersatz mit Ausschaltung).</p>
-<p class="kt"><b>Merke:</b> Embolie → Fogarty. Thrombose → Katheter oder Bypass und Engstelle beseitigen. Danach Quelle suchen und behandeln.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Weg 1 – chronische pAVK (Praxis → Gefäßmedizin → Eingriff):</b></p>
-<ul><li><b>Hausarzt:</b> Beschwerden, Pulsstatus, ABI, Labor, Basistherapie. Überweisung an Angiologie oder Gefäßchirurgie, wenn die Diagnose unklar ist oder das Training nicht reicht. Bei Ruheschmerz oder Wunde: Vorstellung innerhalb weniger Tage, nicht „nächster freier Termin“.</li>
-<li><b>Gehtraining:</b> Der Arzt verordnet Rehabilitationssport, der Patient trainiert in einer Gefäßsportgruppe. Gibt es keine in der Nähe, bekommt er einen Trainingsplan mit Tagebuch oder Schrittzähler.</li>
-<li><b>Stationär zur PTA – was Sie als Stationsarzt vorbereiten:</b> Anamnese, Pulsstatus beidseits (Ausgangswert!), Kreatinin, Schilddrüsenwert, Blutbild, Gerinnung, Allergien; Metformin je nach Nierenfunktion pausieren; Antikoagulation mit dem Operateur absprechen. Die <b>Aufklärung</b> über den Eingriff macht ein Arzt, der ihn beherrscht, mündlich und rechtzeitig, normalerweise spätestens am Vortag (§ 630e BGB): Blutung und falsches Aneurysma in der Leiste, Gefäßverletzung, Verschleppung von Gerinnseln, Nierenschaden, Allergie, erneute Verengung, Notoperation, selten Amputation.</li>
-<li><b>Nach der PTA:</b> Druckverband, Bettruhe nach Hausstandard (oft 4–6 Stunden, bei Verschlusssystem kürzer). Sie oder die Pflege kontrollieren Leiste, Fußpulse, Gefühl und Blutdruck engmaschig. Blutdruckabfall und Flankenschmerz → an eine Blutung hinter das Bauchfell (retroperitoneal) denken.</li></ul>
-<p class="kt"><b>Merke:</b> Vor und nach jedem Gefäßeingriff Pulse tasten und aufschreiben. Neuer Pulsverlust = sofort melden.</p>
-<p><b>Visite bei CLTI:</b> „Frau K., 74 Jahre, pAVK Stadium IV links mit Zehennekrose, zweiter Tag nach PTA der Oberschenkelarterie. Fußpulse jetzt tastbar, ABI von 0,4 auf 0,8 gestiegen. Wunde trocken, kein Fieber. ASS und Clopidogrel für drei Monate geplant, Atorvastatin 80 mg. Heute Wundkonsil und Schuhversorgung.“</p>
-<p>Droht beim diabetischen Fuß eine Amputation, haben gesetzlich Versicherte Anspruch auf eine <b>Zweitmeinung</b>; der Arzt muss darauf hinweisen. Beteiligt sind außerdem Wundmanagement, Diabetologie, Podologie, Orthopädietechnik, Physiotherapie und Sozialdienst.</p>
-<p class="kt"><b>Merke:</b> CLTI ist Teamarbeit. Vor einer Amputation immer fragen: Wurde die Revaskularisation geprüft?</p>
-<p><b>Weg 2 – akuter Verschluss (Notaufnahme):</b></p>
-<ol><li><b>Triage:</b> kaltes, schmerzendes Bein = orange (Arzt innerhalb von 10 Minuten), bei Schock rot.</li>
-<li><b>Sie</b> prüfen in 3 Minuten die 6 P, Doppler und das andere Bein, legen Rutherford fest und notieren die Uhrzeit des Beginns.</li>
-<li><b>Anordnung an die Pflege:</b> „Bitte EKG, zwei Zugänge, Labor mit Kalium, CK, Laktat, Gerinnung und Blutgruppe. Heparin 5000 Einheiten i.v. jetzt, danach Perfusor. Bein tief lagern und in Watte packen, nichts essen und trinken.“</li>
-<li><b>Anruf</b> bei Oberarzt und Gefäßchirurgie nach SBAR: „Ich habe eine 72-jährige Patientin mit akutem Verschluss am linken Bein seit zweieinhalb Stunden. Vorhofflimmern ohne Antikoagulation. Leistenpuls links tastbar, darunter keine Pulse, Vorfuß taub, Fußhebung schwach, also Rutherford IIb. Das rechte Bein ist warm. Heparin ist gegeben. Ich bitte um sofortige Übernahme in den OP.“</li>
-<li><b>Kein Gefäßchirurg im Haus?</b> Sofortige Verlegung als Notfall mit laufendem Heparin; die CT-Angiographie darf die Abfahrt bei IIb nicht verzögern.</li>
-<li><b>Aufklärung</b> kurz: „In Ihrer Beinschlagader steckt ein Blutgerinnsel. Ohne Operation verlieren Sie wahrscheinlich das Bein. Wir ziehen das Gerinnsel über einen kleinen Schnitt in der Leiste heraus.“ Erwähnt werden müssen auch Blutung, erneuter Verschluss, Öffnung der Muskelhüllen und die mögliche Amputation.</li>
-<li><b>Nach der Operation:</b> Überwachungsstation; stündlich Pulse, Wadenspannung, Gefühl, Kraft; Kalium, CK, Kreatinin alle paar Stunden; Urinmenge.</li></ol>
-<p class="kt"><b>Merke:</b> Uhrzeit, 6 P, Rutherford, Heparin, Gefäßchirurgie – das alles in der ersten Viertelstunde.</p>
-<p><b>Arztbrief – das muss drinstehen:</b> Stadium nach Fontaine bzw. Rutherford mit Seite und Etage, ABI vor und nach dem Eingriff, Art des Eingriffs, <b>antithrombotische Therapie mit Enddatum</b> („Clopidogrel 75 mg bis …, danach ASS 100 mg dauerhaft“), LDL-Ziel, Rauchstopp, Gehtraining, Wundversorgung, Kontrolltermin mit Duplex.</p>
-<p class="kt"><b>Merke:</b> Ein Arztbrief ohne Enddatum der doppelten Plättchenhemmung führt zu Blutungen oder zu Stentverschlüssen.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Reperfusionssyndrom (Postischämie- oder Tourniquet-Syndrom):</b> Es droht, wenn ein Bein nach langer Ischämie (vor allem über 6 Stunden) wieder durchblutet wird. Aus den geschädigten Muskelzellen strömen Kalium, Säure und Myoglobin in den Körper, und das Gewebe schwillt an.</p>
+<tr><td><b>Rauchstopp</b></td><td>Kurs, Nikotinersatz oder Vareniclin</td><td>wirksamste Einzelmaßnahme</td></tr>
+<tr><td><b>Statin</b></td><td>Atorvastatin 40–80 mg 1×/d, dann + Ezetimib 10 mg, dann PCSK9-Hemmer</td><td>LDL &lt; 55 mg/dl und mindestens halbiert; nicht in der Schwangerschaft</td></tr>
+<tr><td><b>Blutdruck</b></td><td>ACE-Hemmer oder Sartan, systolisch 120–129 mmHg <span class="tag new">NEU</span></td><td>Gebrechliche, sehr Alte, Schwindel im Stehen: unter 140/90. Betablocker erlaubt</td></tr>
+<tr><td><b>Diabetes</b></td><td>HbA1c meist unter 7 %; SGLT2-Hemmer oder GLP-1-Agonist</td><td>SGLT2-Hemmer bei aktiver Fußwunde nur nach Rücksprache</td></tr>
+<tr><td><b>Fußpflege</b></td><td>täglich ansehen</td><td>keine Wärmflasche, nicht barfuß</td></tr></table>
+<p><b>B. Ab Stadium II: ein Plättchenhemmer</b>, ASS 100 mg <i>oder</i> Clopidogrel 75 mg 1×/d. Nicht bei aktiver Blutung, floridem Magengeschwür; ASS nicht bei ASS-Asthma. Im Stadium I nicht routinemäßig, weil der Nutzen die Blutungen nicht aufwiegt.</p>
+<ul><li><b>Hohes Gefäß-, niedriges Blutungsrisiko:</b> ASS 100 mg + Rivaroxaban 2×2,5 mg erwägen. Nicht nach Hirnblutung, bei aktiver Blutung, starker Leberkrankheit mit Gerinnungsstörung.</li>
+<li><b>Vorhofflimmern:</b> in der Regel nur das Antikoagulans.</li></ul>
+<p><b>C. Stadium II: Gehtraining</b>, mindestens 3-mal pro Woche, 30–60 Minuten, mindestens 3 Monate. Bis zum deutlichen Schmerz gehen, stehen bleiben, weitergehen.</p>
+<ul><li><b>Zweite Wahl</b> bei Strecke unter 200 m, wenn Training kaum möglich ist: Naftidrofuryl 3×200 mg oder Cilostazol 2×100 mg. Ohne Besserung nach 3 Monaten absetzen.</li>
+<li><b>Cilostazol verboten</b> bei Herzinsuffizienz, instabiler Angina, Infarkt oder Koronareingriff in den letzten 6 Monaten, Kreatinin-Clearance bis 25 ml/min, stärkerer Leberstörung.</li>
+<li><b>Eingriff</b> nur, wenn der Alltag trotzdem stark eingeschränkt ist.</li></ul>
+<p><b>D. Stadium III/IV (CLTI): rasch revaskularisieren</b>, geplant im Gefäßteam. <b>Kein Gehtraining</b>, weil schon in Ruhe Sauerstoff fehlt.</p>
+<ul><li>Dazu Schmerztherapie, Wundbehandlung, bei Infektion Antibiotika.</li>
+<li>Trockene Nekrosen erst nach der Revaskularisation abtragen. Feuchte Gangrän mit Sepsis sofort operieren.</li>
+<li>Alprostadil i.v. nur, wenn keine Revaskularisation möglich ist. Nicht bei schwerer Herzinsuffizienz oder frischem Infarkt.</li></ul>
+<table><tr><th>Verfahren</th><th>Wann?</th></tr>
+<tr><td><b>PTA</b> (Ballon) ± Stent</td><td>kurze Engstelle, hohes Operationsrisiko; meist erste Wahl</td></tr>
+<tr><td><b>TEA</b> (Plaque ausschälen)</td><td>Femoralisgabel</td></tr>
+<tr><td><b>Bypass</b>, am besten eigene Vene</td><td>lange Verschlüsse</td></tr>
+<tr><td><b>Amputation</b></td><td>letzte Möglichkeit</td></tr></table>
+<p>Nach einem Stent meist 1–3 Monate ASS + Clopidogrel, danach nur eines.</p>
+<p><b>E. Akuter Verschluss – sofort:</b></p>
+<ol><li><b>Heparin 5000 IE i.v.</b>, dann Perfusor (aPTT 1,5- bis 2,5-fach): Das Gerinnsel wächst nicht weiter. Vorher prüfen: aktive Blutung, frühere HIT (dann Argatroban), Aortendissektion?</li>
+<li><b>Morphin 2–5 mg i.v.</b> nach Wirkung. Keine i.m.-Spritze, weil Einblutung droht.</li>
+<li><b>Bein tief lagern</b>, locker in Watte packen. Keine Wärme, kein Hochlagern, keine Kompression.</li>
+<li><b>Nüchtern lassen</b>, Zugang, Volumen, Labor, <b>Gefäßchirurgie sofort</b>.</li></ol>
+<ul><li><b>Embolie:</b> Embolektomie mit dem Fogarty-Katheter.</li>
+<li><b>Thrombose:</b> Absaugen oder lokale Lyse mit Alteplase (vor allem Stadium I–IIa, sie braucht Zeit), dann Engstelle beseitigen.</li>
+<li><b>Keine Lyse</b> bei aktiver Blutung, frischem Schlaganfall, früherer Hirnblutung, Hirntumor, frischer großer Operation oder Verletzung.</li>
+<li><b>Danach</b> bei Vorhofflimmern dauerhaft antikoagulieren.</li></ul>
+<p class="kt"><b>Merke:</b> Stadium II: erst Gehtraining. CLTI: rasch eröffnen. Akut: Heparin und Gefäßchirurg.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Chronische pAVK:</b></p>
+<ul><li><b>Hausarzt:</b> Pulse, ABI, Basistherapie, Verordnung Rehabilitationssport. Ruheschmerz oder Wunde: Gefäßmedizin innerhalb weniger Tage.</li>
+<li><b>Vor PTA:</b> Pulsstatus beidseits, Kreatinin, Schilddrüsenwert, Blutbild, Gerinnung, Allergien; Metformin je nach Nierenfunktion pausieren.</li>
+<li><b>Aufklärung</b> normalerweise spätestens am Vortag (§ 630e BGB): Blutung, Gefäßverletzung, Nierenschaden, Allergie, erneute Enge, Notoperation, selten Amputation.</li>
+<li><b>Nach PTA:</b> Leiste, Pulse, Gefühl, Blutdruck kontrollieren. Blutdruckabfall und Flankenschmerz: Blutung retroperitoneal?</li>
+<li><b>Vor Amputation</b> beim diabetischen Fuß: Recht auf Zweitmeinung nennen.</li></ul>
+<p><b>Akuter Verschluss in der Notaufnahme:</b></p>
+<ol><li><b>Triage</b> orange (Arzt innerhalb von 10 Minuten), bei Schock rot.</li>
+<li><b>6 P, Doppler, anderes Bein, Rutherford, Uhrzeit</b> des Beginns; EKG, zwei Zugänge, Labor, Heparin.</li>
+<li><b>Oberarzt und Gefäßchirurgie anrufen</b> (SBAR): „72-jährige Patientin, linkes Bein seit zweieinhalb Stunden kalt, Vorfuß taub, Fußhebung schwach, Rutherford IIb. Heparin ist gegeben. Bitte sofort in den OP.“</li>
+<li><b>Kein Gefäßchirurg im Haus:</b> sofort mit laufendem Heparin verlegen, bei IIb nicht auf das CT warten.</li>
+<li><b>Aufklären:</b> „In Ihrer Beinschlagader steckt ein Blutgerinnsel. Wir ziehen es über einen kleinen Schnitt heraus. Ohne Operation verlieren Sie wahrscheinlich das Bein.“ Risiken nennen, auch Amputation.</li>
+<li><b>Danach</b> stündlich Pulse, Wade, Gefühl, Kraft; alle paar Stunden Kalium, CK, Kreatinin; Urinmenge.</li></ol>
+<p><b>Arztbrief:</b> Stadium, Seite, Etage, ABI vorher und nachher, Eingriff, Plättchenhemmer <b>mit Enddatum</b>, LDL-Ziel, Gehtraining, Kontrolltermin.</p>
+<p class="kt"><b>Merke:</b> Vor und nach jedem Gefäßeingriff Pulse dokumentieren. Neuer Pulsverlust: sofort melden.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Reperfusionssyndrom:</b> Nach langer Ischämie (vor allem über 6 Stunden) strömen bei der Eröffnung Kalium, Säure und Myoglobin in den Körper.</p>
 <table><tr><th>Folge</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td><b>Hyperkaliämie, Azidose</b></td><td>Kalium, BGA; EKG: spitze hohe T-Wellen, breite QRS-Komplexe</td><td>bei EKG-Veränderung Kalzium i.v., Insulin mit Glukose, ggf. Dialyse</td></tr>
-<tr><td><b>Myoglobinurie → akutes Nierenversagen</b> („Crush-Niere“)</td><td>rotbrauner Urin, CK sehr hoch, wenig Urin</td><td>reichlich Volumen, Bilanz, nierenschädliche Mittel vermeiden, ggf. Dialyse</td></tr>
-<tr><td><b>Kompartmentsyndrom</b></td><td>pralle, harte Wade, Schmerz stärker als erwartet und bei <b>passiver Dehnung</b> der Zehen, Taubheit. Die Pulse können noch tastbar sein!</td><td>sofortige <b>Fasziotomie</b> (Spaltung der Muskelhüllen); bei langer Ischämie oft schon vorbeugend während der Operation</td></tr>
-<tr><td><b>Schock, Gerinnungsstörung, Multiorganversagen</b></td><td>Blutdruckabfall, Blutungen</td><td>Intensivstation, notfalls Amputation</td></tr></table>
-<p class="kt"><b>Merke:</b> Nach Wiedereröffnung: Kalium, CK, Urin, Wade. Zunehmender Schmerz trotz tastbarer Pulse = Kompartmentsyndrom → Fasziotomie.</p>
-<p><b>Weitere Komplikationen der pAVK:</b></p>
-<ul><li><b>Akut auf chronisch:</b> plötzlich verkürzte Gehstrecke oder neuer Ruheschmerz → Verschluss am Plaque, Stent oder Bypass, am selben Tag abklären.</li>
-<li><b>Infizierte Wunde:</b> Rötung, Eiter, Fieber; Knochen freiliegend → Osteomyelitis. Antibiotika wirken schlecht, solange kein Blut ankommt.</li>
-<li><b>Blaue Zehe</b> („Blue toe“) bei tastbaren Pulsen: kleine Embolien aus Aorta oder Poplitea-Aneurysma → Quelle suchen.</li>
-<li><b>Nach Eingriffen:</b> Blutung, falsches Aneurysma der Leiste (pulsierende Schwellung), Protheseninfektion, erneute Verengung.</li>
-<li><b>Herzinfarkt und Schlaganfall:</b> die häufigste Todesursache.</li></ul>
-<p class="kt"><b>Merke:</b> Jede plötzliche Verschlechterung einer pAVK ist bis zum Beweis des Gegenteils ein akuter Verschluss.</p>
-<p><b>Prognose des akuten Verschlusses:</b> Gut, wenn das Bein in den ersten Stunden eröffnet wird; nach mehr als 6 Stunden kompletter Ischämie steigen Amputationen und Todesfälle deutlich.</p>
-<p class="kt"><b>Merke:</b> Zeit ist Muskel: erst Heparin, dann telefonieren, dann Bilder.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p>Geprüft wird in zwei Formen: am Patienten („Untersuchen Sie bitte den Gefäßstatus“) und als Fallgespräch – chronischer Wadenschmerz oder plötzlich kaltes Bein. Üben Sie die vier Taststellen, den ABI und die Ratschow-Probe so, dass Sie sie beim Vormachen erklären können.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Welche Stadien kennen Sie?“</td><td>Fontaine I–IV mit 200-m-Grenze; III/IV = CLTI → Revaskularisation</td></tr>
-<tr><td>„Wie messen Sie den ABI?“</td><td>10 Minuten liegen, Doppler, Knöchel ÷ Arm, je Bein; ≤ 0,9 krank; über 1,3 Mediasklerose → Zehendruck</td></tr>
-<tr><td>„Wie behandeln Sie stadiengerecht?“</td><td>I: Risikofaktoren + Statin. II: zusätzlich Gehtraining + Plättchenhemmer, Eingriff bei Leidensdruck. III/IV: Revaskularisation, Wunde, kein Gehtraining</td></tr>
-<tr><td>„Kaltes Bein – was tun Sie?“</td><td>6 P, Rutherford, Heparin 5000 IE, Morphin, tief lagern, Watte, Gefäßchirurgie</td></tr>
-<tr><td>„Embolie oder Thrombose?“</td><td>Beginn, Vorhofflimmern, anderes Bein, frühere Claudicatio</td></tr>
-<tr><td>„Welche Gefahr besteht nach der Eröffnung?“</td><td>Kalium, Azidose, Myoglobin, Niere, Kompartmentsyndrom</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst sagen, ob es akut oder chronisch ist – davon hängt alles Weitere ab.</p>
-<p><b>Typische Fehler:</b> Gehtraining im Stadium III/IV empfehlen; einen ABI von 1,5 „sehr gut“ nennen; das kalte Bein hochlagern oder wärmen; vor dem Heparin auf das CT warten; die Emboliequelle vergessen; nur über das Bein reden und Herz und Gehirn nicht erwähnen; Kompressionsstrümpfe ohne Pulsstatus anordnen; Rauchstopp erst am Ende nennen.</p>
-<p class="kt"><b>Merke:</b> Schließen Sie jede pAVK-Antwort mit dem Satz: „Außerdem kläre ich Koronarien und Halsschlagadern ab, weil das Infarkt- und Schlaganfallrisiko erhöht ist.“</p>` },
+<tr><td><b>Hyperkaliämie, Azidose</b></td><td>BGA; EKG: spitze T-Wellen, breite QRS-Komplexe</td><td>Kalzium i.v., Insulin mit Glukose, ggf. Dialyse</td></tr>
+<tr><td><b>Akutes Nierenversagen</b></td><td>rotbrauner, wenig Urin, CK sehr hoch</td><td>viel Volumen, Bilanz, ggf. Dialyse</td></tr>
+<tr><td><b>Kompartmentsyndrom</b></td><td>harte Wade, Schmerz bei passiver Dehnung; Pulse oft noch tastbar</td><td>sofort Fasziotomie</td></tr></table>
+<ul><li><b>Gehstrecke plötzlich kürzer:</b> am selben Tag abklären.</li>
+<li><b>Freier Knochen in der Wunde:</b> Osteomyelitis.</li></ul>
+<p class="kt"><b>Merke:</b> Zunehmender Schmerz nach der Eröffnung: Kompartmentsyndrom, auch bei tastbaren Pulsen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> akut oder chronisch? → Gehstrecke → Pulse → Fontaine → ABI → Duplex → Basistherapie → Gehtraining oder Revaskularisation → Herz und Halsschlagadern.</p>
+<p><b>Akut:</b> 6 P, Rutherford, Heparin, Morphin, tief lagern, Watte, Gefäßchirurgie.</p>
+<p><b>Häufige Fehler:</b> Gehtraining bei III/IV, kaltes Bein hochlagern oder wärmen, vor Heparin auf das CT warten.</p>
+<p class="kt"><b>Merke:</b> Erst sagen, ob es akut oder chronisch ist, davon hängt alles Weitere ab.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABI</dt><dd>Knöchel-Arm-Index (ankle-brachial index)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>aPTT</dt><dd>aktivierte partielle Thromboplastinzeit (Gerinnungstest)</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>CK</dt><dd>Kreatinkinase (Muskelenzym)</dd><dt>CLTI</dt><dd>chronische extremitätenbedrohende Ischämie (chronic limb-threatening ischaemia)</dd><dt>CT, MR(T)</dt><dd>Computertomographie, Magnetresonanz(tomographie)</dd><dt>DSA</dt><dd>digitale Subtraktionsangiographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>GLP-1</dt><dd>Glucagon-like Peptide 1</dd><dt>HbA1c</dt><dd>glykiertes Hämoglobin (Langzeitblutzucker)</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LDL</dt><dd>Low-Density-Lipoprotein</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>PCSK9</dt><dd>Proprotein-Konvertase Subtilisin/Kexin Typ 9</dd><dt>PTA</dt><dd>perkutane transluminale Angioplastie</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SGLT2</dt><dd>Natrium-Glukose-Kotransporter 2</dd><dt>TEA</dt><dd>Thrombendarteriektomie</dd><dt>TEE, TTE</dt><dd>transösophageale, transthorakale Echokardiographie</dd><dt>WIfI</dt><dd>Wound, Ischemia, foot Infection</dd></dl>` }
   ],
   summary: [

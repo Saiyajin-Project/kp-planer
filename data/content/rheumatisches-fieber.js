@@ -12,152 +12,152 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 123', 'Innere Medizin in Frage und Antwort S. 122'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Das <b>akute rheumatische Fieber (ARF)</b> ist eine Entzündung von Herz, Gelenken, Gehirn und Haut, die etwa zwei bis drei Wochen nach einer Halsentzündung durch Streptokokken auftritt. Die Bakterien selbst sind dann meist gar nicht mehr da. Krank macht die <b>Abwehrreaktion</b>: Das Immunsystem verwechselt eigenes Gewebe mit dem Keim. Man nennt das eine <b>nicht-eitrige Zweiterkrankung</b>.</p>
-<p>Der Name führt leicht in die Irre: „Rheumatisch“ heißt hier nicht rheumatoide Arthritis. Beim rheumatischen Fieber heilen die Gelenke aus, das Herz kann dagegen bleibende Klappenschäden behalten. Den dauerhaften Klappenschaden nennt man <b>rheumatische Herzerkrankung</b>.</p>
-<p class="kt"><b>Merke:</b> Rheumatisches Fieber = Autoimmunreaktion nach Streptokokken-Halsentzündung; die Gelenke heilen, das Herz entscheidet über die Prognose.</p>
-<p><b>Wer erkrankt?</b> Vor allem Kinder und Jugendliche, meist ab dem 4. Lebensjahr mit einem Gipfel um das 10. Lebensjahr. In Deutschland ist die Krankheit sehr selten (für 2019 und 2020 je etwa 0,05 Fälle pro 100.000 Kinder und Jahr). Weltweit rechnet man aber mit mehreren Hunderttausend neuen Fällen pro Jahr, vor allem dort, wo Familien eng zusammenleben und Antibiotika schwer zu bekommen sind. Auch in Europa gibt es Regionen mit höherer Häufigkeit, etwa in Norditalien.</p>
-<p><b>Warum müssen Sie es trotzdem können?</b> Erstens sehen Sie in deutschen Kliniken Erwachsene aus Ländern mit hoher Häufigkeit, die jetzt eine Mitralstenose haben. Zweitens wird ein seltener akuter Fall leicht übersehen, und ohne Vorbeugung droht ein zweiter Schub mit weiterem Herzschaden. Drittens fragen Prüfer gern nach den Jones-Kriterien.</p>
-<p class="kt"><b>Merke:</b> In Deutschland selten, weltweit wichtig: bei Mitralstenose, Migration und wandernden Gelenkschmerzen nach Halsentzündung daran denken.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Der Erreger:</b> β-hämolysierende Streptokokken der Gruppe A (GAS), lateinisch <i>Streptococcus pyogenes</i>. „β-hämolysierend“ bedeutet: Auf einer Blutplatte im Labor lösen sie die roten Blutkörperchen vollständig auf. „Gruppe A“ ist die Einteilung nach einem Zucker der Zellwand (Lancefield). Der Keim verursacht Tonsillitis (Mandelentzündung), Scharlach, Erysipel und Impetigo.</p>
-<p>Auf ihrer Oberfläche tragen die Bakterien das <b>M-Protein</b>. Es schützt sie vor Fresszellen, und genau dagegen bildet der Mensch Antikörper.</p>
-<p class="kt"><b>Merke:</b> Erreger ist <i>Streptococcus pyogenes</i>; das M-Protein ist das entscheidende Oberflächeneiweiß.</p>
-<p><b>Zwei Folgekrankheiten, zwei Mechanismen:</b> Nach Streptokokken der Gruppe A gibt es zwei klassische Folgekrankheiten. Beim rheumatischen Fieber greifen Antikörper und T-Zellen ähnliches körpereigenes Gewebe an; es folgt fast immer auf eine <b>Racheninfektion</b>. Bei der <b>Poststreptokokken-Glomerulonephritis</b> lagern sich Immunkomplexe in der Niere ab; sie folgt auf Rachen- <b>oder</b> Hautinfektionen.</p>
-<p><b>Aufbau des Herzens:</b> Von innen nach außen liegen Endokard (Innenhaut, bildet auch die Klappen), Myokard (Muskel) und Perikard (Herzbeutel). Das rheumatische Fieber kann alle drei Schichten entzünden; dann spricht man von einer Pankarditis.</p>
-<p class="kt"><b>Merke:</b> Rachen → Herz und Gelenke (rheumatisches Fieber) oder Niere; Haut → vor allem Niere (Glomerulonephritis).</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Schritt 1 – Infektion:</b> Streptokokken der Gruppe A entzünden den Rachen. <b>Schritt 2 – Abwehr:</b> Der Körper bildet Antikörper gegen das M-Protein. Das braucht Zeit, deshalb ist der Patient in den nächsten zwei bis drei Wochen oft beschwerdefrei. <b>Schritt 3 – Verwechslung:</b> Teile des M-Proteins ähneln Eiweißen in Herzmuskel, Klappen, Gelenkinnenhaut und Basalganglien. Dieses Phänomen heißt molekulares Mimikry („Nachahmung“). <b>Schritt 4 – Entzündung:</b> Antikörper und T-Zellen greifen das eigene Gewebe an.</p>
-<p>Daraus folgt, warum der Rachenabstrich beim Ausbruch oft schon negativ ist, die Antikörper im Blut aber hoch sind. Und es erklärt, warum eine rechtzeitige Penicillintherapie der Halsentzündung schützt: Weniger Antigen bedeutet weniger Antikörper. Nur ein kleiner Teil der Infizierten (weltweit unter 3 %) erkrankt überhaupt; eine erbliche Veranlagung spielt mit.</p>
-<p class="kt"><b>Merke:</b> Pause von 2–3 Wochen = Zeit der Antikörperbildung; danach trifft die Immunantwort Herz, Gelenke, Gehirn und Haut.</p>
-<p><b>Was passiert an der Klappe?</b> Akut schwellen die Klappensegel an, kleine Fibrinauflagerungen entstehen am Rand, und die Klappe schließt nicht mehr dicht: Es entsteht eine <b>Insuffizienz</b>. Über Jahre vernarben die Segel, ihre Ränder verkleben, die Sehnenfäden verkürzen sich: Jetzt öffnet die Klappe nicht mehr weit genug, es entsteht eine <b>Stenose</b>. Betroffen ist vor allem die Mitralklappe, seltener die Aortenklappe. Im Herzmuskel findet der Pathologe die typischen <b>Aschoff-Knötchen</b> (kleine Entzündungsherde).</p>
-<p class="kt"><b>Merke:</b> Akut undicht (Mitralinsuffizienz), nach Jahrzehnten eng (Mitralstenose).</p>
-<p><b>Warum ist jeder neue Schub gefährlich?</b> Das Immunsystem hat sich das Ziel gemerkt. Jede neue Streptokokkeninfektion kann die Reaktion wieder starten, und jeder Schub hinterlässt mehr Narben. Deshalb ist die jahrelange Penicillin-Vorbeugung der wichtigste Teil der Behandlung.</p>
-<p class="kt"><b>Merke:</b> Nicht der erste Schub allein, sondern Rezidive zerstören die Klappen – darum Sekundärprophylaxe.</p>` },
-    { h: '4. Klinik', html: `<p>Typisch ist ein zweigipfliger Verlauf: erst Halsschmerzen mit Fieber, dann einige gute Tage oder Wochen, dann <b>erneut Fieber</b> mit Müdigkeit und Gelenkschmerzen. Die Tabelle zeigt, welches Organ wie oft betroffen ist und warum die Beschwerden entstehen.</p>
-<table><tr><th>Organ (Häufigkeit)</th><th>Was der Patient hat</th><th>Warum</th></tr>
-<tr><td>Herz (50–70 %)</td><td>oft nichts; sonst Herzklopfen, Atemnot bei Belastung, Brustschmerz</td><td>undichte Klappe, geschwächter Muskel oder entzündeter Herzbeutel</td></tr>
-<tr><td>Gelenke (35–66 %)</td><td>heiße, geschwollene, sehr schmerzhafte Knie, Sprunggelenke, Ellenbogen, Handgelenke; springt innerhalb von Tagen weiter</td><td>Entzündung der Gelenkinnenhaut, die ohne Zerstörung abheilt</td></tr>
-<tr><td>Gehirn (10–30 %)</td><td>Chorea minor: zuckende, ausfahrende Bewegungen, Grimassen, verwaschene Schrift, Weinerlichkeit; Wochen bis Monate später</td><td>Antikörper stören die Basalganglien, die Bewegungen bremsen</td></tr>
-<tr><td>Haut (unter 10 %)</td><td>Erythema marginatum: flüchtige, nicht juckende Ringe an Rumpf und Oberarmen oder Oberschenkeln, nie im Gesicht; schmerzlose Knötchen über Knochen und Sehnen</td><td>Entzündung kleiner Gefäße und des Bindegewebes</td></tr></table>
-<p class="kt"><b>Merke:</b> Fünf Zeichen: Karditis, wandernde Polyarthritis, Chorea, Erythema marginatum, subkutane Knötchen.</p>
-<p><b>Die stille Karditis:</b> Viele Patienten merken von der Herzentzündung nichts, und auch das Stethoskop schweigt manchmal. Man nennt das <b>subklinische Karditis</b>. Sie ist nur in der Echokardiographie sichtbar. Darum bekommt jeder Verdachtsfall ein Echo, auch wenn „nur“ die Gelenke wehtun.</p>
-<p><b>Die Arthritis</b> verschwindet auch ohne Therapie nach spätestens etwa vier Wochen. Unter entzündungshemmenden Schmerzmitteln bessert sie sich oft schon in ein bis zwei Tagen. Bessert sich gar nichts, zweifeln Sie an der Diagnose.</p>
-<p class="kt"><b>Merke:</b> Schmerzhafte Gelenke lenken ab – die gefährliche Karditis ist oft still, deshalb immer Echo.</p>` },
-    { h: '5. Anamnese', html: `<p>Der Patient kommt wegen Fieber und Gelenkschmerzen. Die Halsentzündung erwähnt er meist nicht, weil sie für ihn vorbei ist. Sie müssen danach fragen. Bei Kindern sprechen Sie mit den Eltern <b>und</b> dem Kind.</p>
-<table><tr><th>Thema</th><th>Wörtliche Frage</th><th>Wichtige Antwort</th></tr>
-<tr><td>Vorinfekt</td><td>„Hatten Sie in den letzten Wochen Halsschmerzen, Scharlach oder eine eitrige Hautentzündung? Wann genau? Haben Sie Antibiotika bekommen und bis zum Ende genommen?“</td><td>Halsentzündung vor 2–3 Wochen, unbehandelt</td></tr>
-<tr><td>Gelenke</td><td>„Welches Gelenk tat zuerst weh? Ist es jetzt besser, und tut dafür ein anderes weh? War es dick und heiß?“</td><td>springt von Gelenk zu Gelenk → wandernde Arthritis</td></tr>
-<tr><td>Herz</td><td>„Bekommen Sie schlechter Luft als sonst? Spüren Sie Herzrasen? Tut es beim Hinlegen in der Brust weh?“</td><td>Atemnot = Hinweis auf Herzinsuffizienz, sofort handeln</td></tr>
-<tr><td>Bewegungen</td><td>„Fallen Ihnen Dinge aus der Hand? Hat sich die Schrift verändert? Sagt jemand, Sie seien zappelig?“</td><td>Chorea; oft als „ungeschickt“ oder „nervös“ verkannt</td></tr>
-<tr><td>Haut</td><td>„Haben Sie Ringe oder Flecken auf der Haut gesehen, die schnell wieder weg waren?“</td><td>Erythema marginatum (Handyfoto zeigen lassen)</td></tr>
-<tr><td>Vorgeschichte</td><td>„Hatten Sie so etwas schon einmal? Wo sind Sie aufgewachsen? Ist ein Herzfehler bekannt?“</td><td>früherer Schub → Rezidiv; Hochrisikoregion</td></tr>
-<tr><td>Umfeld</td><td>„Hat jemand in der Familie, Schule oder Kita Halsschmerzen oder Scharlach?“</td><td>Kontaktpersonen abstreichen</td></tr>
-<tr><td>Allergie</td><td>„Vertragen Sie Penicillin? Was ist bei der Allergie genau passiert?“</td><td>entscheidet über Therapie und Vorbeugung für Jahre</td></tr></table>
-<p class="kt"><b>Merke:</b> Aktiv nach Halsschmerzen vor 2–3 Wochen, wechselnden Gelenken, Atemnot, Ungeschicklichkeit und Penicillinallergie fragen.</p>
-<p><b>Fragen, die gegen das rheumatische Fieber sprechen können:</b> „Hatten Sie einen Zeckenstich?“ (Lyme-Arthritis), „Durchfall oder Brennen beim Wasserlassen vor den Gelenkschmerzen?“ (reaktive Arthritis), „Sind die Gelenke morgens lange steif, schon seit Wochen?“ (juvenile oder rheumatoide Arthritis), „Blaue Flecken, Blässe, Knochenschmerzen in der Nacht?“ (Leukämie).</p>
-<p class="kt"><b>Merke:</b> Jede Frage nach Zecke, Durchfall, Morgensteifigkeit und blauen Flecken prüft eine Differenzialdiagnose.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Vitalwerte zuerst:</b> Temperatur, Puls, Blutdruck, Atemfrequenz und Sauerstoffsättigung. Ein Puls, der auch im Schlaf oder nach Fiebersenkung schnell bleibt, spricht für eine Karditis.</p>
-<p><b>Herz – der wichtigste Teil:</b> Hören Sie in Ruhe an allen vier Klappenpunkten, dazu in Linksseitenlage (Mitralklappe) und im Sitzen nach vorn gebeugt in Ausatmung (Aortenklappe, Perikardreiben).</p>
-<table><tr><th>Befund</th><th>Bedeutung</th></tr>
-<tr><td>neues Systolikum an der Herzspitze, zieht in die Axilla</td><td>akute Mitralinsuffizienz</td></tr>
-<tr><td>leises hauchendes Diastolikum am linken Sternumrand</td><td>Aorteninsuffizienz</td></tr>
-<tr><td>schabendes Geräusch, lauter im Sitzen vorgebeugt</td><td>Perikardreiben → Perikarditis</td></tr>
-<tr><td>3. Herzton, feuchte Rasselgeräusche, gestaute Halsvenen, Ödeme</td><td>Herzinsuffizienz → Oberarzt sofort</td></tr></table>
-<p class="kt"><b>Merke:</b> Ein neues Herzgeräusch nach einer Halsentzündung ist eine Karditis, bis das Echo das Gegenteil zeigt.</p>
-<p><b>Gelenke:</b> Prüfen Sie jedes Gelenk einzeln auf Schwellung, Überwärmung, Rötung, Druckschmerz und Beweglichkeit. Unterscheiden Sie: <b>Arthritis</b> = Schmerz <b>mit</b> Schwellung oder Erguss oder Bewegungseinschränkung; <b>Arthralgie</b> = nur Schmerz. Dieser Unterschied ist entscheidend, weil Arthritis ein Hauptkriterium und Arthralgie nur ein Nebenkriterium ist. Tragen Sie Zahl und Namen der Gelenke in ein Gelenkschema ein und wiederholen Sie das täglich; so sehen Sie das Wandern.</p>
-<p><b>Haut:</b> Den ganzen Rumpf ausgezogen ansehen (die Ringe werden bei Wärme deutlicher), Streckseiten von Ellenbogen, Knien und Handrücken nach Knötchen abtasten. <b>Rachen:</b> Mandeln, Beläge, Halslymphknoten.</p>
-<p><b>Chorea prüfen:</b> „Drücken Sie meine Finger gleichmäßig fest.“ Der Druck schwankt wie beim Melken (Melkzeichen). „Strecken Sie die Zunge heraus und halten Sie sie dort.“ Sie zuckt zurück (Chamäleonzunge). Eine Schriftprobe hilft für den Verlauf.</p>
-<p class="kt"><b>Merke:</b> Arthritis = Schwellung, Arthralgie = nur Schmerz; Zahl und Lage der Gelenke täglich dokumentieren.</p>` },
-    { h: '7. Diagnostik', html: `<p>Es gibt keinen einzelnen Test, der die Krankheit beweist. Sie beantworten drei Fragen: <b>1.</b> Gab es eine Streptokokkeninfektion? <b>2.</b> Welche Haupt- und Nebenkriterien liegen vor? <b>3.</b> Wie stark ist das Herz betroffen?</p>
-<table><tr><th>Untersuchung</th><th>Wozu, was vorher beachten</th><th>Erwartetes Ergebnis</th></tr>
-<tr><td>Rachenabstrich (Schnelltest und Kultur)</td><td><b>vor</b> dem ersten Antibiotikum, beide Mandeln und Rachenhinterwand, Zunge nicht berühren</td><td>oft schon negativ; positiv kann auch nur gesunde Besiedlung bedeuten</td></tr>
-<tr><td>Antistreptolysin-O-Titer (ASL)</td><td>Serum; nach 2–4 Wochen wiederholen</td><td>hoch oder steigend; Gipfel nach 3–6 Wochen</td></tr>
-<tr><td>Anti-DNase-B</td><td>ergänzend, auch nach Hautinfektion erhöht</td><td>Gipfel nach 6–8 Wochen, bleibt länger hoch</td></tr>
-<tr><td>BSG und CRP</td><td>Nebenkriterium und Verlauf</td><td>BSG ≥ 60 mm/h, CRP ≥ 3 mg/dl</td></tr>
-<tr><td>Blutbild mit Differenzialblutbild</td><td>Leukämie und Sepsis nicht übersehen</td><td>Leukozyten leicht erhöht</td></tr>
-<tr><td>Kreatinin, Urinstatus</td><td>Glomerulonephritis ausschließen; Ausgangswert vor NSAR</td><td>unauffällig</td></tr>
-<tr><td>Troponin, NT-proBNP</td><td>Schädigung und Überlastung des Herzens</td><td>bei Karditis oft erhöht</td></tr>
-<tr><td>Blutkulturen (mindestens 2–3 Paare)</td><td>bei Fieber und Herzgeräusch <b>vor</b> dem Antibiotikum: Endokarditis?</td><td>negativ</td></tr></table>
-<p class="kt"><b>Merke:</b> Abstrich und Blutkulturen vor dem Antibiotikum; ein hoher oder steigender ASL-Titer belegt die vorausgegangene Infektion.</p>
-<p><b>EKG am selben Tag:</b> Suchen Sie eine <b>verlängerte PQ-Zeit</b> (beim Erwachsenen über 200 ms, bei Kindern altersabhängig). Sie zeigt, dass die Leitung vom Vorhof zur Kammer durch die Entzündung gebremst ist (AV-Block I°). ST-Hebungen in vielen Ableitungen sprechen für eine Perikarditis.</p>
-<p><b>Echokardiographie bei jedem Verdacht, möglichst am ersten oder zweiten Tag:</b> Der Assistenzarzt meldet sie an, die Kardiologie (bei Kindern die Kinderkardiologie) führt sie durch. Sie zeigt undichte Klappen, Perikarderguss und Pumpfunktion. Eine kleine Undichtigkeit ist bei Gesunden häufig; als krankhaft gilt eine Mitralinsuffizienz erst, wenn sie in zwei Ebenen sichtbar ist, der Rückstrom länger als 2 cm und schneller als 3 m/s ist und die ganze Systole dauert. Bei der Aortenklappe genügt eine Länge über 1 cm, dafür über die ganze Diastole.</p>
-<p class="kt"><b>Merke:</b> EKG und Echo gehören zu jedem Verdacht; ein krankhafter Echo-Befund zählt als Karditis und damit als Hauptkriterium.</p>
-<p><b>Die Jones-Kriterien</b> (Fassung 2015, für Deutschland als Niedrigrisikogebiet):</p>
+    { h: '1. Einführung', html: `<p>Das <b>akute rheumatische Fieber (ARF)</b> entzündet Herz, Gelenke, Gehirn und Haut. Es beginnt etwa 2–3 Wochen nach einer Halsentzündung durch Streptokokken.</p>
+<p>Krank macht die <b>Abwehrreaktion</b>, nicht der Keim selbst: Das Immunsystem verwechselt eigenes Gewebe mit den Bakterien. Mit rheumatoider Arthritis hat das nichts zu tun.</p>
+<p>In Deutschland ist es sehr selten, weltweit häufig. Meist erkranken Kinder um das 10. Lebensjahr. In der Klinik sehen Sie vor allem Erwachsene aus Risikoländern mit späterer Mitralstenose.</p>
+<p class="kt"><b>Merke:</b> Die Gelenke heilen, das Herz entscheidet über die Prognose.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Erreger:</b> β-hämolysierende Streptokokken der Gruppe A (<i>Streptococcus pyogenes</i>). Sie verursachen auch Scharlach und Erysipel.</li>
+<li><b>M-Protein:</b> Eiweiß auf der Bakterienoberfläche. Dagegen bildet der Mensch Antikörper.</li>
+<li><b>Herzschichten:</b> Endokard (mit Klappen), Myokard, Perikard. Sind alle drei entzündet, heißt das Pankarditis.</li></ul>
+<table><tr><th>Folgekrankheit</th><th>Nach</th><th>Mechanismus</th></tr>
+<tr><td><b>Rheumatisches Fieber</b></td><td>Fast immer Racheninfektion</td><td>Antikörper und T-Zellen greifen ähnliches Gewebe an</td></tr>
+<tr><td><b>Poststreptokokken-Glomerulonephritis</b></td><td>Rachen- oder Hautinfektion</td><td>Immunkomplexe lagern sich in der Niere ab</td></tr></table>
+<p class="kt"><b>Merke:</b> Rachen: Herz, Gelenke oder Niere. Haut: vor allem Niere.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ol><li><b>Infektion:</b> Streptokokken entzünden den Rachen.</li>
+<li><b>Pause von 2–3 Wochen:</b> Der Körper bildet Antikörper. Der Patient ist oft beschwerdefrei.</li>
+<li><b>Verwechslung:</b> Das M-Protein ähnelt Eiweißen in Herz, Gelenkinnenhaut und Basalganglien (molekulares Mimikry).</li>
+<li><b>Entzündung:</b> Das Immunsystem greift eigenes Gewebe an. Im Herzmuskel entstehen <b>Aschoff-Knötchen</b>.</li></ol>
+<p><b>Das erklärt zwei Dinge:</b></p>
+<ul><li>Der Rachenabstrich ist oft schon negativ, die Antikörper sind aber hoch.</li>
+<li>Frühes Penicillin schützt, weil weniger Antigen weniger Antikörper auslöst.</li></ul>
+<table><tr><th>Klappe</th><th>Was passiert?</th><th>Folge</th></tr>
+<tr><td><b>Akut</b></td><td>Segel schwellen, schließen nicht dicht</td><td>Insuffizienz, meist der Mitralklappe</td></tr>
+<tr><td><b>Nach Jahren</b></td><td>Segel vernarben und verkleben</td><td>Stenose</td></tr></table>
+<p>Jede neue Streptokokkeninfektion kann einen Schub auslösen. Jeder Schub hinterlässt mehr Narben.</p>
+<p class="kt"><b>Merke:</b> Vor allem Rezidive zerstören die Klappen, darum jahrelang Penicillin zur Vorbeugung.</p>` },
+    { h: '4. Klinik', html: `<p>Typisch sind zwei Gipfel: Halsschmerzen mit Fieber, gute Tage oder Wochen, dann <b>erneut Fieber</b> mit Gelenkschmerzen.</p>
+<table><tr><th>Organ</th><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td><b>Herz</b> (50–70 %)</td><td>Oft nichts; sonst Herzklopfen, Atemnot, Brustschmerz</td><td>Klappe undicht, Muskel oder Herzbeutel entzündet</td></tr>
+<tr><td><b>Gelenke</b> (35–66 %)</td><td>Große Gelenke heiß, dick, sehr schmerzhaft; Entzündung <b>wandert</b> in Tagen</td><td>Gelenkinnenhaut entzündet, heilt ohne Zerstörung</td></tr>
+<tr><td><b>Gehirn</b> (10–30 %)</td><td><b>Chorea minor:</b> zuckende Bewegungen, Grimassen, schlechte Schrift; Wochen bis Monate später</td><td>Basalganglien bremsen Bewegungen nicht mehr</td></tr>
+<tr><td><b>Haut</b> (unter 10 %)</td><td><b>Erythema marginatum:</b> flüchtige Ringe am Rumpf, kein Juckreiz, nie im Gesicht. <b>Subkutane Knötchen:</b> schmerzlos, über Knochen und Sehnen</td><td>Kleine Gefäße und Bindegewebe entzündet</td></tr></table>
+<ul><li><b>Subklinische Karditis:</b> Der Patient spürt nichts, auch das Stethoskop schweigt. Nur das Echo zeigt sie.</li>
+<li><b>Arthritis:</b> klingt spätestens nach etwa vier Wochen ab, unter NSAR oft in 1–2 Tagen. Bessert sich nichts, Diagnose anzweifeln.</li></ul>
+<p class="kt"><b>Merke:</b> Die Gelenke schmerzen, aber die gefährliche Karditis ist oft still: immer Echo.</p>` },
+    { h: '5. Anamnese', html: `<p>Die Halsentzündung erwähnt der Patient meist nicht, weil sie vorbei ist. Fragen Sie aktiv:</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Hatten Sie in den letzten Wochen Halsschmerzen oder Scharlach? Haben Sie Antibiotika bis zum Ende genommen?“</td><td>Vorinfekt vor 2–3 Wochen, unbehandelt</td></tr>
+<tr><td>„Welches Gelenk tat zuerst weh? Tut jetzt ein anderes weh? War es dick und heiß?“</td><td>Wandernde Arthritis</td></tr>
+<tr><td>„Bekommen Sie schlechter Luft? Spüren Sie Herzrasen?“</td><td>Herzinsuffizienz: sofort handeln</td></tr>
+<tr><td>„Fallen Ihnen Dinge aus der Hand? Hat sich die Schrift verändert?“</td><td>Chorea, oft als „nervös“ verkannt</td></tr>
+<tr><td>„Hatten Sie Ringe auf der Haut, die schnell weg waren?“</td><td>Erythema marginatum; Handyfoto zeigen lassen</td></tr>
+<tr><td>„Hatten Sie so etwas schon einmal? Wo sind Sie aufgewachsen?“</td><td>Rezidiv, Hochrisikoregion</td></tr>
+<tr><td>„Hat jemand in der Familie Halsschmerzen?“</td><td>Kontaktpersonen abstreichen</td></tr>
+<tr><td>„Vertragen Sie Penicillin? Was ist genau passiert?“</td><td>Therapie und Vorbeugung für Jahre</td></tr>
+<tr><td>„Hatten Sie einen Zeckenstich? Durchfall? Morgens lange steife Gelenke? Blaue Flecken?“</td><td>Lyme-, reaktive, rheumatoide Arthritis, Leukämie</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer nach Halsschmerzen, wandernden Gelenken, Atemnot, Ungeschicklichkeit und Penicillinallergie fragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Vitalwerte zuerst.</b> Ein Puls, der auch im Schlaf schnell bleibt, spricht für Karditis. Dann das Herz, auch in Linksseitenlage und sitzend vorgebeugt:</p>
+<table><tr><th>Herzbefund</th><th>Bedeutung</th></tr>
+<tr><td>Neues Systolikum an der Herzspitze, zieht in die Axilla</td><td>Akute Mitralinsuffizienz</td></tr>
+<tr><td>Leises Diastolikum am linken Sternumrand</td><td>Aorteninsuffizienz</td></tr>
+<tr><td>Schabendes Geräusch, vorgebeugt lauter</td><td>Perikarditis</td></tr>
+<tr><td>3. Herzton, feuchte Rasselgeräusche, gestaute Halsvenen</td><td>Herzinsuffizienz: Oberarzt sofort</td></tr></table>
+<ul><li><b>Gelenke:</b> jedes einzeln auf Schwellung, Wärme, Rötung, Beweglichkeit prüfen. Täglich im Gelenkschema notieren, so sehen Sie das Wandern.</li>
+<li><b>Haut:</b> ganzen Rumpf ansehen, Streckseiten nach Knötchen abtasten.</li>
+<li><b>Rachen:</b> Mandeln, Beläge, Lymphknoten.</li>
+<li><b>Chorea:</b> Der Händedruck schwankt (<b>Melkzeichen</b>). Die herausgestreckte Zunge zuckt zurück (<b>Chamäleonzunge</b>).</li></ul>
+<p class="kt"><b>Merke:</b> Arthritis = Schwellung, Erguss oder weniger Beweglichkeit (Hauptkriterium); Arthralgie = nur Schmerz (Nebenkriterium).</p>` },
+    { h: '7. Diagnostik', html: `<p>Kein einzelner Test beweist die Krankheit. Drei Fragen: Streptokokken nachgewiesen? Welche Kriterien? Wie krank ist das Herz?</p>
+<table><tr><th>Untersuchung</th><th>Zweck und Ergebnis</th></tr>
+<tr><td><b>Rachenabstrich</b></td><td><b>Vor</b> dem Antibiotikum; oft schon negativ. Positiv kann auch Besiedlung sein</td></tr>
+<tr><td><b>Antistreptolysin-O-Titer (ASL)</b></td><td>Hoch oder steigend, Gipfel nach 3–6 Wochen; nach 2–4 Wochen wiederholen</td></tr>
+<tr><td><b>Anti-DNase-B</b></td><td>Auch nach Hautinfektion hoch, Gipfel nach 6–8 Wochen</td></tr>
+<tr><td><b>BSG, CRP</b></td><td>Nebenkriterium und Verlauf</td></tr>
+<tr><td><b>Blutbild</b></td><td>Leukämie nicht übersehen</td></tr>
+<tr><td><b>Kreatinin, Urin</b></td><td>Glomerulonephritis? Ausgangswert vor NSAR</td></tr>
+<tr><td><b>Troponin, NT-proBNP</b></td><td>Bei Karditis oft erhöht</td></tr>
+<tr><td><b>Blutkulturen</b>, 2–3 Paare</td><td>Bei Fieber und Herzgeräusch <b>vor</b> dem Antibiotikum: Endokarditis?</td></tr>
+<tr><td><b>EKG</b> am selben Tag</td><td>PQ-Zeit über 200 ms (Kinder altersabhängig) = AV-Block I°; ST-Hebungen in vielen Ableitungen = Perikarditis</td></tr>
+<tr><td><b>Echo</b>, Tag 1–2, bei <b>jedem</b> Verdacht</td><td>Undichte Klappen, Perikarderguss, Pumpfunktion</td></tr></table>
+<p><b>Echo-Grenzen:</b> Kleine Undichtigkeiten sind oft normal. Krankhaft ist die Mitralinsuffizienz bei Rückstrom über 2 cm und 3 m/s, in zwei Ebenen, ganze Systole. Aortenklappe: über 1 cm, ganze Diastole.</p>
+<p><b>Jones-Kriterien 2015</b> (Niedrigrisikogebiet, z. B. Deutschland):</p>
 <table><tr><th>Hauptkriterien</th><th>Nebenkriterien</th></tr>
 <tr><td>Karditis (gehört oder nur im Echo)</td><td>Fieber ≥ 38,5 °C</td></tr>
-<tr><td>Polyarthritis</td><td>Polyarthralgie (nicht zählen, wenn Arthritis schon gezählt ist)</td></tr>
+<tr><td>Polyarthritis</td><td>Polyarthralgie</td></tr>
 <tr><td>Chorea minor</td><td>BSG ≥ 60 mm/h und/oder CRP ≥ 3 mg/dl</td></tr>
-<tr><td>Erythema marginatum</td><td>verlängerte PQ-Zeit (nicht zählen, wenn Karditis schon gezählt ist)</td></tr>
-<tr><td>subkutane Knötchen</td><td>–</td></tr></table>
-<p>Voraussetzung ist der Nachweis der Streptokokkeninfektion. Dann gilt: <b>2 Hauptkriterien</b> oder <b>1 Haupt- und 2 Nebenkriterien</b>. Beim Rezidiv reichen auch 3 Nebenkriterien. Eine Chorea ohne andere Ursache genügt allein, denn sie kommt so spät, dass der Titer oft schon wieder normal ist. Auch eine Karditis mit klarem Bezug zur Streptokokkeninfektion genügt nach der deutschen Leitlinie allein.</p>
-<p>In Hochrisikogebieten gelten lockerere Grenzen (Fieber ab 38 °C, BSG ab 30 mm/h, auch eine Monarthritis oder Polyarthralgie als Hauptkriterium). Der Grund: Wo die Krankheit häufig ist, wäre es schlimmer, einen Fall zu übersehen.</p>
-<p class="kt"><b>Merke:</b> Streptokokkennachweis + 2 Haupt- oder 1 Haupt- + 2 Nebenkriterien; denselben Befund nie doppelt zählen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Fieber mit Gelenkschwellung hat viele Ursachen. Die gefährlichste zuerst: Eine <b>einzelne</b> heiße, stark schmerzhafte Schwellung ist eine septische Arthritis, bis die Gelenkpunktion das Gegenteil zeigt, denn Eiter zerstört den Knorpel in Tagen.</p>
-<table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th><th>Test, der entscheidet</th></tr>
-<tr><td><b>Rheumatisches Fieber</b></td><td>2–3 Wochen nach Halsentzündung, wandert, spricht rasch auf NSAR an, Herz oft beteiligt</td><td>Jones-Kriterien, ASL, Echo</td></tr>
-<tr><td><b>Poststreptokokken-reaktive Arthritis (PSRA)</b></td><td>schon nach 3–14 Tagen, bleibt im selben Gelenk, dauert etwa 2 Monate, auch kleine Gelenke und Wirbelsäule, spricht schlechter auf NSAR an</td><td>Jones-Kriterien nicht erfüllt; Echo zur Kontrolle nach 1 Jahr</td></tr>
-<tr><td><b>Septische Arthritis</b></td><td>meist ein Gelenk, jede Bewegung extrem schmerzhaft, Patient schwer krank</td><td>Gelenkpunktion mit Zellzahl, Gram-Färbung, Kultur</td></tr>
-<tr><td><b>Reaktive Arthritis</b></td><td>nach Darm- oder Harnwegsinfekt, Bindehaut- oder Harnröhrenentzündung</td><td>Erregernachweis, HLA-B27 (stützt nur)</td></tr>
-<tr><td><b>Lyme-Arthritis</b></td><td>meist ein Knie, dicker Erguss, wenig Schmerz, Wochen bis Monate nach Zeckenstich</td><td>Borrelien-Serologie</td></tr>
-<tr><td><b>Juvenile idiopathische Arthritis</b></td><td>länger als 6 Wochen, Morgensteifigkeit, nicht wandernd</td><td>Ausschluss anderer Ursachen, ANA, Augenarzt</td></tr>
-<tr><td><b>Infektiöse Endokarditis</b></td><td>Fieber und neues Geräusch <b>ohne</b> freie Pause nach Halsentzündung, Embolien, Hautzeichen an Fingern und Zehen</td><td>Blutkulturen, Echo</td></tr>
+<tr><td>Erythema marginatum</td><td>Verlängerte PQ-Zeit</td></tr>
+<tr><td>Subkutane Knötchen</td><td>–</td></tr></table>
+<ul><li><b>Diagnose:</b> Streptokokkennachweis plus <b>2 Hauptkriterien</b> oder <b>1 Haupt- und 2 Nebenkriterien</b>. Beim Rezidiv genügen auch 3 Nebenkriterien.</li>
+<li><b>Nicht doppelt zählen:</b> Arthralgie nicht neben Arthritis, PQ-Zeit nicht neben Karditis.</li>
+<li><b>Chorea</b> ohne andere Ursache genügt allein, weil der Titer dann oft schon normal ist.</li>
+<li><b>Karditis</b> mit klarem Streptokokkenbezug genügt laut deutscher Leitlinie ebenfalls allein.</li>
+<li><b>Hochrisikogebiet:</b> Fieber ab 38 °C, BSG ab 30 mm/h; auch Monarthritis oder Polyarthralgie ist Hauptkriterium.</li></ul>
+<p class="kt"><b>Merke:</b> Abstrich und Blutkulturen vor dem Antibiotikum, EKG und Echo bei jedem Verdacht.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Rheumatisches Fieber</b></td><td>2–3 Wochen nach Halsentzündung, wandert, NSAR helfen rasch</td><td>Jones-Kriterien, ASL, Echo</td></tr>
+<tr><td><b>Poststreptokokken-reaktive Arthritis (PSRA)</b></td><td>Nach 3–14 Tagen, wandert nicht, etwa 2 Monate, NSAR helfen schlechter</td><td>Jones nicht erfüllt; Echo nach 1 Jahr</td></tr>
+<tr><td><b>Septische Arthritis</b></td><td>Meist <b>ein</b> Gelenk, jede Bewegung extrem schmerzhaft</td><td><b>Sofort punktieren</b>, Eiter zerstört Knorpel in Tagen</td></tr>
+<tr><td><b>Reaktive Arthritis</b></td><td>Nach Darm- oder Harnwegsinfekt</td><td>Erregernachweis, HLA-B27 (stützt nur)</td></tr>
+<tr><td><b>Lyme-Arthritis</b></td><td>Meist ein Knie, dicker Erguss, wenig Schmerz</td><td>Borrelien-Serologie</td></tr>
+<tr><td><b>Juvenile idiopathische Arthritis</b></td><td>Über 6 Wochen, Morgensteifigkeit</td><td>ANA, Augenarzt</td></tr>
+<tr><td><b>Infektiöse Endokarditis</b></td><td>Fieber, neues Geräusch <b>ohne</b> freie Pause, Embolien</td><td>Blutkulturen, Echo</td></tr>
 <tr><td><b>Akute Leukämie</b></td><td>Blässe, blaue Flecken, nächtliche Knochenschmerzen</td><td>Differenzialblutbild, Knochenmark</td></tr>
-<tr><td><b>Systemischer Lupus erythematodes (SLE)</b></td><td>junge Frau, Schmetterlingserythem, Niere; kann ebenfalls Chorea machen</td><td>ANA, Anti-dsDNA, Urin</td></tr></table>
-<p class="kt"><b>Merke:</b> Wandert und Herzgeräusch → rheumatisches Fieber; bleibt und dauert → PSRA; ein einzelnes heißes Gelenk → zuerst punktieren.</p>
-<p><b>Chorea hat eigene Differenzialdiagnosen:</b> Morbus Wilson (Kupferspeicherung, bei jungen Menschen immer Coeruloplasmin bestimmen), Lupus und Antiphospholipid-Syndrom, Morbus Huntington (Familienanamnese), Vergiftungen, Enzephalitis und Tic-Störungen.</p>
-<p class="kt"><b>Merke:</b> Chorea beim jungen Menschen: an Streptokokken, Wilson und Lupus denken.</p>` },
-    { h: '9. Therapie', html: `<p>Die Behandlung hat vier Ziele: Keim beseitigen, Entzündung dämpfen, Herz schützen, neue Schübe verhindern.</p>
-<p><b>1. Streptokokken beseitigen – sofort nach den Abstrichen:</b> Warten Sie nicht auf das Ergebnis. Auch wenn der Hals nicht mehr schmerzt, können Restkeime die Immunreaktion weiter antreiben.</p>
-<table><tr><th>Mittel</th><th>Dosis</th><th>Beachten</th></tr>
-<tr><td>Penicillin V (1. Wahl)</td><td>Kinder 50.000–100.000 IE/kg/Tag in 3 Gaben, höchstens 3 × 1,2 Mio. IE; Erwachsene 3 × 1,2 Mio. IE; 10 Tage</td><td>kontraindiziert bei Penicillinallergie; Durchfall, Exanthem, selten Anaphylaxie</td></tr>
-<tr><td>Alternative bei Penicillinallergie</td><td>Clarithromycin 15 mg/kg/Tag in 2 Gaben, höchstens 2 × 250 mg, 5 Tage; oder ein orales Cephalosporin</td><td>Makrolid: QT-Zeit und Wechselwirkungen prüfen; kein Cephalosporin nach Anaphylaxie auf Penicillin ohne allergologische Klärung</td></tr></table>
-<p class="kt"><b>Merke:</b> Penicillin V über 10 Tage, direkt nach dem Abstrich beginnen.</p>
-<p><b>2. Gelenke behandeln:</b> Nichtsteroidale Antirheumatika (NSAR), am besten belegt ist <b>Naproxen</b> 10–15 mg/kg/Tag in 2 Gaben, bis die Arthritis abgeklungen ist (Erwachsene z. B. 2 × 500 mg). Alternativ Ibuprofen 20–40 mg/kg/Tag in 3–4 Gaben. Nicht geben bei Magengeschwür, schwerer Nieren- oder Herzinsuffizienz, im letzten Schwangerschaftsdrittel. Kontrollieren Sie Kreatinin und Blutdruck, fragen Sie nach Magenschmerzen und schwarzem Stuhl.</p>
-<p><span class="tag new">NEU</span> Die früher übliche <b>hochdosierte Acetylsalicylsäure (ASS)</b> empfiehlt die deutsche Leitlinie 2024 nicht mehr: Der Nutzen bei Karditis ist nicht belegt, die Nebenwirkungen sind stark. Bei Kindern mit Virusinfekt droht außerdem ein Reye-Syndrom (Leber- und Hirnschaden).</p>
-<p><b>Praktischer Fallstrick:</b> Ist die Diagnose noch offen, geben Sie anfangs besser Paracetamol, denn ein NSAR kann das typische Wandern in einem Tag auslöschen. Dokumentieren Sie zuerst den Gelenkstatus.</p>
-<p class="kt"><b>Merke:</b> Arthritis: Naproxen statt hochdosierter ASS; erst Gelenke dokumentieren, dann entzündungshemmend behandeln.</p>
-<p><b>3. Karditis behandeln:</b> Eine leichte Karditis wird überwacht und körperlich geschont. Bei <b>schwerer Karditis</b> (schwache Pumpfunktion, Herzinsuffizienz, höhergradiger AV-Block) gibt man Prednisolon 2 mg/kg/Tag, höchstens 80 mg, in 2–3 Gaben. Frühestens nach zwei Wochen wird langsam reduziert, überlappend mit einem NSAR. Überwachen Sie Blutzucker, Blutdruck, Kalium und Infektzeichen; ein Magenschutz ist bei der Kombination mit NSAR nötig. Wichtig zu wissen: Weder Steroide noch NSAR verhindern den späteren Klappenschaden, sie helfen nur über die akute Phase.</p>
-<p>Eine Herzinsuffizienz behandeln Sie zusätzlich (Diuretikum, bei Bedarf weitere Mittel). Eine Klappenoperation verschiebt man möglichst, bis die Entzündung abgeklungen ist, denn das entzündete Gewebe hält Nähte schlecht. Wenn möglich, wird die Klappe rekonstruiert und nicht ersetzt.</p>
-<p class="kt"><b>Merke:</b> Prednisolon nur bei schwerer Karditis; vor Klappenschäden schützt nur das Verhindern neuer Schübe.</p>
-<p><b>4. Chorea:</b> ruhige, reizarme Umgebung, Schutz vor Verletzung, Aufklärung, dass sie meist von selbst vergeht. Bei starker Beeinträchtigung entscheidet die (Kinder-)Neurologie über Valproat, Carbamazepin, ein Neuroleptikum oder Glukokortikoide. Valproat ist bei Mädchen und Frauen im gebärfähigen Alter wegen schwerer Fehlbildungen zu vermeiden.</p>
-<p><b>5. Sekundärprophylaxe – beginnt direkt nach der Eradikation:</b></p>
+<tr><td><b>Systemischer Lupus erythematodes (SLE)</b></td><td>Schmetterlingserythem, Niere, auch Chorea</td><td>ANA, Anti-dsDNA, Urin</td></tr>
+<tr><td><b>Morbus Wilson</b></td><td>Chorea bei jungen Menschen</td><td>Coeruloplasmin</td></tr></table>
+<p class="kt"><b>Merke:</b> Wandert mit Herzgeräusch: rheumatisches Fieber. Ein einzelnes heißes Gelenk: zuerst punktieren.</p>` },
+    { h: '9. Therapie', html: `<p><b>1. Streptokokken beseitigen</b> – direkt nach dem Abstrich, auch ohne Halsschmerz, weil Restkeime die Reaktion antreiben:</p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Penicillin V</b></td><td>Erwachsene 3 × 1,2 Mio. IE; Kinder 50.000–100.000 IE/kg/d in 3 Gaben (höchstens 3 × 1,2 Mio. IE); <b>10 Tage</b></td><td>Nicht bei Penicillinallergie</td></tr>
+<tr><td><b>Clarithromycin</b> bei Allergie</td><td>15 mg/kg/d in 2 Gaben, höchstens 2 × 250 mg; 5 Tage</td><td>QT-Zeit und Wechselwirkungen prüfen</td></tr>
+<tr><td><b>Orales Cephalosporin</b></td><td>Alternative bei Allergie</td><td>Nicht nach Anaphylaxie auf Penicillin ohne allergologische Klärung</td></tr></table>
+<p><b>2. Entzündung behandeln:</b></p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Naproxen</b> bei Arthritis</td><td>10–15 mg/kg/d in 2 Gaben, Erwachsene z. B. 2 × 500 mg</td><td rowspan="2">Nicht bei Magengeschwür, schwerer Nieren- oder Herzinsuffizienz, im letzten Schwangerschaftsdrittel</td></tr>
+<tr><td><b>Ibuprofen</b> (Alternative)</td><td>20–40 mg/kg/d in 3–4 Gaben</td></tr>
+<tr><td><b>Prednisolon</b> nur bei <b>schwerer</b> Karditis</td><td>2 mg/kg/d, höchstens 80 mg, in 2–3 Gaben; frühestens nach 2 Wochen langsam senken, überlappend mit NSAR</td><td>Blutzucker, Blutdruck, Kalium, Infekte; Magenschutz mit NSAR</td></tr></table>
+<ul><li><b>Schwere Karditis</b> heißt: schwache Pumpfunktion, Herzinsuffizienz oder höhergradiger AV-Block. Leichte Karditis: überwachen und schonen.</li>
+<li><b>Diagnose offen?</b> Zuerst Paracetamol, weil ein NSAR das typische Wandern auslöschen kann.</li>
+<li><b>Hochdosierte ASS</b> <span class="tag new">NEU</span> empfiehlt die Leitlinie 2024 nicht mehr: Nutzen nicht belegt, viele Nebenwirkungen, Reye-Syndrom bei Kindern.</li>
+<li>Weder Steroide noch NSAR verhindern den Klappenschaden.</li>
+<li><b>Klappenoperation</b> möglichst erst nach Abklingen, weil Nähte in entzündetem Gewebe schlecht halten.</li>
+<li><b>Chorea:</b> Ruhe, Schutz vor Verletzung, meist vergeht sie von selbst. Stark ausgeprägt: Neurologie. Valproat bei Mädchen und Frauen im gebärfähigen Alter vermeiden.</li></ul>
+<p><b>3. Sekundärprophylaxe</b> – beginnt direkt danach:</p>
 <table><tr><th>Mittel</th><th>Dosis</th></tr>
-<tr><td>Benzathin-Benzylpenicillin i.m. (am wirksamsten)</td><td>1,2 Mio. IE, unter 27 kg 600.000 IE; alle 4 Wochen, nach einem Rezidiv alle 3 Wochen</td></tr>
-<tr><td>Penicillin V oral (in Deutschland möglich, wenn die Einnahme sicher ist)</td><td>2 × 200.000 IE täglich</td></tr>
-<tr><td>Erythromycin bei Penicillinallergie</td><td>2 × 250 mg täglich</td></tr></table>
-<table><tr><th>Herzbefund</th><th>Dauer (es gilt der längere Zeitraum)</th></tr>
-<tr><td>keine Karditis</td><td>5 Jahre oder bis zum 21. Lebensjahr</td></tr>
+<tr><td><b>Benzathin-Benzylpenicillin</b> i.m. (am wirksamsten)</td><td>1,2 Mio. IE, unter 27 kg 600.000 IE; alle 4 Wochen, nach Rezidiv alle 3 Wochen</td></tr>
+<tr><td><b>Penicillin V</b> oral, wenn die Einnahme sicher ist</td><td>2 × 200.000 IE täglich</td></tr>
+<tr><td><b>Erythromycin</b> bei Allergie</td><td>2 × 250 mg täglich</td></tr></table>
+<table><tr><th>Herzbefund</th><th>Dauer (der längere Zeitraum gilt)</th></tr>
+<tr><td>Keine Karditis</td><td>5 Jahre oder bis zum 21. Lebensjahr</td></tr>
 <tr><td>Karditis, Klappen wieder gesund</td><td>10 Jahre oder bis zum 21. Lebensjahr</td></tr>
-<tr><td>bleibender Klappenschaden</td><td>10 Jahre oder bis zum 40. Lebensjahr, manchmal lebenslang</td></tr></table>
-<p><b>Rechenbeispiel:</b> Eine 18-Jährige mit ausgeheilter Karditis braucht Schutz bis 28 (10 Jahre sind länger als „bis 21“). Bleibt ein Klappenschaden, dann bis 40.</p>
-<p class="kt"><b>Merke:</b> 5 – 10 – 10 Jahre und 21 – 21 – 40 Jahre; immer den längeren Zeitraum nehmen.</p>
-<p><b>Die Spritze richtig geben:</b> tief in den Gesäßmuskel (ventrogluteal), langsam, vorher ansaugen. <b>Niemals intravenös</b>: Die Kristalle können Gefäße verschließen und zum Kreislaufstillstand führen. Danach etwa 30 Minuten beobachten (Anaphylaxie), Notfallausrüstung bereit. Bei Einnahme eines Gerinnungshemmers droht ein Muskelhämatom; dann oral vorbeugen.</p>
-<p class="kt"><b>Merke:</b> Depot-Penicillin nur intramuskulär, nie intravenös; danach 30 Minuten beobachten.</p>
-<p><b>Primärprophylaxe:</b> Wird eine Streptokokken-Tonsillitis rechtzeitig mit Penicillin behandelt, sinkt das Risiko. In Deutschland ist das Grundrisiko aber so klein, dass nicht jede Halsentzündung ein Antibiotikum braucht. Die DEGAM-Leitlinie 2020 entscheidet nach Punktewerten und empfiehlt, wenn behandelt wird, Penicillin V über 5–7 Tage. Großzügiger behandelt man Menschen mit früherem rheumatischem Fieber, mit solchen Fällen in der Familie oder aus Hochrisikogebieten.</p>
-<p class="kt"><b>Merke:</b> Nicht jede Angina braucht Penicillin, aber jeder mit früherem rheumatischem Fieber wird konsequent behandelt.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Notaufnahme (erste Stunde):</b> Die Pflege macht die Triage (Einteilung nach Dringlichkeit) und misst die Vitalwerte. Kinder kommen in die Kinderklinik, Erwachsene in die Innere Medizin. Sie erheben Anamnese und Gelenkstatus, hören das Herz ab, schreiben ein EKG und nehmen Blut ab. Rachenabstrich und Blutkulturen vor dem Antibiotikum.</p>
-<p><b>Schritt 2 – Oberarzt anrufen:</b> sofort bei Atemnot, neuem Herzgeräusch, AV-Block, Verdacht auf septische Arthritis oder niedrigem Blutdruck. Beispiel: „Ich habe eine 18-jährige Patientin mit Fieber und springender Gelenkentzündung drei Wochen nach einer Halsentzündung. Neu ist ein 2/6-Systolikum an der Herzspitze, die PQ-Zeit ist 220 Millisekunden. Kreislauf stabil. Ich vermute ein rheumatisches Fieber und bitte um Echo heute und Aufnahme mit Monitor.“</p>
-<p class="kt"><b>Merke:</b> Abstrich, Kulturen, EKG, Labor, dann Penicillin; Oberarzt bei jedem Hinweis auf Herzbeteiligung.</p>
-<p><b>Schritt 3 – Station:</b> Aufnahme zur Diagnostik und Überwachung, bei Karditis am Monitor. Täglich: Temperatur, Puls, Gelenkschema, Herzauskultation, Gewicht. Jeden zweiten Tag CRP, EKG-Kontrolle bei langer PQ-Zeit. Strenge Bettruhe über Wochen ist nicht mehr üblich; geschont wird nach Beschwerden, bei Karditis bis die Entzündung abgeklungen ist.</p>
-<p><b>Schritt 4 – Konsile:</b> Kardiologie (Echo, Verlauf), bei Kindern Kinderkardiologie und Kinderrheumatologie, Neurologie bei Chorea, Orthopädie bei Verdacht auf eitriges Gelenk, HNO bei wiederholten Mandelentzündungen.</p>
-<p><b>Schritt 5 – Umfeld:</b> Personen im Haushalt lässt man abstreichen und behandelt sie bei Nachweis von Gruppe-A-Streptokokken. Das rheumatische Fieber selbst ist nicht ansteckend. Bei Streptokokken-Angina oder Scharlach gilt § 34 Infektionsschutzgesetz (IfSG): kein Besuch von Schule oder Kita; unter wirksamem Antibiotikum ist die Rückkehr nach 24 Stunden möglich, wenn es dem Kind gut geht.</p>
-<p class="kt"><b>Merke:</b> Täglich Gelenke und Herz dokumentieren; Haushalt abstreichen; die Krankheit selbst steckt nicht an.</p>
-<p><b>Schritt 6 – Aufklärung über die Vorbeugung:</b> Hier entscheidet sich der Erfolg, denn der Patient fühlt sich gesund und soll trotzdem jahrelang Penicillin nehmen. So können Sie es sagen: „Ihr Abwehrsystem hat sich nach der Halsentzündung geirrt und Ihr Herz mit angegriffen. Bei der nächsten Halsentzündung kann das wieder passieren, und dann kann die Herzklappe dauerhaft kaputtgehen. Die Spritze einmal im Monat hält die Bakterien fern. Bitte lassen Sie keinen Termin aus, auch wenn es Ihnen gut geht.“</p>
-<p><b>Schritt 7 – Entlassung:</b> In den Arztbrief gehören die erfüllten Jones-Kriterien einzeln, der Echo-Befund mit Messwerten, Mittel, Dosis, Abstand und <b>genaues Enddatum</b> der Prophylaxe, der nächste Spritzentermin und wer sie gibt (Hausarzt). Kontroll-Echo nach einigen Wochen, dann je nach Befund mindestens jährlich. Der Patient bekommt einen schriftlichen Plan mit allen Spritzenterminen.</p>
-<p class="kt"><b>Merke:</b> Im Arztbrief stehen Kriterien, Echo, Prophylaxe mit Enddatum und der nächste Spritzentermin.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Akute Herzinsuffizienz:</b> Atemnot im Liegen, feuchte Rasselgeräusche, Sättigung unter 90 %. Vorgehen: Oberkörper hoch, Sauerstoff, Monitor, Zugang, Furosemid 20–40 mg i.v. (Erwachsene), Oberarzt und Intensivstation informieren, Notfall-Echo. Ursache ist meist eine akute schwere Mitralinsuffizienz, selten ein gerissener Sehnenfaden – dann früh die Herzchirurgie anrufen.</p>
-<p><b>Höhergradiger AV-Block:</b> Schwindel, Synkope, sehr langsamer Puls. Monitor, Atropin 0,5 mg i.v. als erster Versuch, transkutaner Schrittmacher bereit. <b>Perikardtamponade:</b> niedriger Blutdruck, gestaute Halsvenen, leise Herztöne → sofort Echo und Entlastung durch Punktion.</p>
-<p class="kt"><b>Merke:</b> Atemnot, Synkope oder niedriger Blutdruck bei rheumatischem Fieber = kardialer Notfall mit Echo und Oberarzt sofort.</p>
-<p><b>Spätfolgen nach Jahren bis Jahrzehnten:</b> Mitralstenose mit Belastungsdyspnoe, Vorhofflimmern (VHF) und Schlaganfall. Bei mittel- bis hochgradiger rheumatischer Mitralstenose und Vorhofflimmern gibt man einen Vitamin-K-Antagonisten (VKA, INR 2–3), kein DOAK, denn unter Rivaroxaban gab es in einer großen Studie bei rheumatischer Herzerkrankung mehr Todesfälle und Schlaganfälle. Eine enge, wenig verkalkte Klappe lässt sich mit dem Ballonkatheter sprengen (Ballonvalvuloplastie); sonst wird operiert (Einzelheiten → Thema Herzklappenerkrankungen).</p>
-<p><b>Schwangerschaft:</b> Blutvolumen und Herzfrequenz steigen; eine bisher stille Mitralstenose kann zum Lungenödem führen. Frauen mit Kinderwunsch deshalb vorher kardiologisch untersuchen.</p>
-<p class="kt"><b>Merke:</b> Rheumatische Mitralstenose + Vorhofflimmern = Vitamin-K-Antagonist, kein DOAK.</p>
-<p><b>Zwei Prophylaxen nicht verwechseln:</b> Die <b>Sekundärprophylaxe</b> verhindert neue Streptokokken-Halsentzündungen und läuft jahrelang. Die <b>Endokarditisprophylaxe</b> ist eine Einzeldosis vor bestimmten Zahneingriffen. Sie brauchen nur Patienten mit Klappenprothese oder Fremdmaterial, nach durchgemachter Endokarditis oder mit bestimmten angeborenen Herzfehlern – ein rheumatischer Klappenschaden allein genügt nicht. Ist sie nötig und nimmt der Patient schon dauerhaft Penicillin, wählt man eine andere Antibiotikagruppe, weil die Mundkeime gegen Penicillin unempfindlicher geworden sein können.</p>
-<p class="kt"><b>Merke:</b> Sekundärprophylaxe = jahrelang gegen Streptokokken; Endokarditisprophylaxe = Einzeldosis beim Zahnarzt nur für Hochrisikopatienten.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie die Antwort auf:</b> 1. Definition in einem Satz (Autoimmunreaktion 2–3 Wochen nach Streptokokken-Pharyngitis). 2. Die fünf Hauptkriterien. 3. Nachweis: Abstrich, ASL, Anti-DNase-B, BSG und CRP, EKG, Echo. 4. Therapie: Penicillin, NSAR, Prednisolon bei schwerer Karditis. 5. Sekundärprophylaxe mit Dauer. 6. Spätfolge Mitralstenose.</p>
-<p><b>Gedankengang am Beispiel:</b> Befund: Fieber, gestern Knie, heute Sprunggelenk, neues Systolikum → Interpretation: wandernde Arthritis plus Klappenbeteiligung → Verdacht: rheumatisches Fieber → Differenzialdiagnosen: septische Arthritis, Endokarditis, PSRA → Diagnostik: Kulturen, Abstrich, ASL, EKG, Echo → Therapie: Penicillin, Naproxen → Überwachung: Herzauskultation, PQ-Zeit, Echo, jahrelange Prophylaxe.</p>
-<p class="kt"><b>Merke:</b> Immer mit dem Herzen enden: Echo jetzt, Penicillin über Jahre, Mitralstenose als Spätfolge.</p>
-<p><b>Typische Prüfungsfallen:</b> Erythema nodosum als Jones-Kriterium nennen (falsch, es ist das Erythema marginatum); Arthritis und Arthralgie doppelt zählen; rheumatisches Fieber mit rheumatoider Arthritis verwechseln; hochdosierte ASS als heutigen Standard nennen; das Echo weglassen, weil kein Geräusch zu hören ist; Endokarditisprophylaxe für jede rheumatische Klappe fordern; den Streptokokkennachweis vergessen.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Karditis“ → „Entzündung am Herzen“; „Mitralinsuffizienz“ → „eine Herzklappe schließt nicht ganz dicht“; „Sekundärprophylaxe“ → „Penicillin zur Vorbeugung, damit es nicht wiederkommt“.</p>
-<p class="kt"><b>Merke:</b> Marginatum zählt, nodosum nicht; Merkspruch: Das rheumatische Fieber leckt die Gelenke und beißt das Herz.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ANA</dt><dd>antinukleäre Antikörper</dd><dt>ARF</dt><dd>akutes rheumatisches Fieber</dd><dt>ASL</dt><dd>Antistreptolysin-O-Titer</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>AV-Block</dt><dd>atrioventrikulärer Block (verzögerte Leitung vom Vorhof zur Kammer)</dd><dt>BSG</dt><dd>Blutkörperchensenkungsgeschwindigkeit</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>DEGAM</dt><dd>Deutsche Gesellschaft für Allgemeinmedizin und Familienmedizin</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>GAS</dt><dd>Streptokokken der Gruppe A</dd><dt>HLA-B27</dt><dd>humanes Leukozytenantigen B27</dd><dt>HNO</dt><dd>Hals-Nasen-Ohren-Heilkunde</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro B-Typ natriuretisches Peptid</dd><dt>PSRA</dt><dd>Poststreptokokken-reaktive Arthritis</dd><dt>SLE</dt><dd>systemischer Lupus erythematodes</dd><dt>VHF</dt><dd>Vorhofflimmern</dd><dt>VKA</dt><dd>Vitamin-K-Antagonist</dd></dl>` }
+<tr><td>Bleibender Klappenschaden</td><td>10 Jahre oder bis zum 40. Lebensjahr, manchmal lebenslang</td></tr></table>
+<p><b>Spritze:</b> tief in den Gesäßmuskel (ventrogluteal), vorher ansaugen. <b>Nie intravenös</b>, es droht Kreislaufstillstand. Etwa 30 Minuten beobachten. Unter Gerinnungshemmern oral vorbeugen.</p>
+<p><b>Primärprophylaxe:</b> Nicht jede Halsentzündung braucht ein Antibiotikum. Wenn doch: Penicillin V über 5–7 Tage. Großzügig behandeln bei früherem rheumatischem Fieber, Fällen in der Familie, Hochrisikogebiet.</p>
+<p class="kt"><b>Merke:</b> Penicillin 10 Tage, Naproxen für die Gelenke, Prednisolon nur bei schwerer Karditis, dann Vorbeugung über Jahre.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme:</b> Triage, Vitalwerte, Gelenkstatus, Herz abhören, EKG, Labor. Abstrich und Blutkulturen, <b>dann</b> Penicillin.</li>
+<li><b>Oberarzt sofort anrufen</b> bei Atemnot, neuem Herzgeräusch, AV-Block, Verdacht auf septische Arthritis oder niedrigem Blutdruck.</li>
+<li><b>Beispiel:</b> „18-Jährige, Fieber und springende Arthritis drei Wochen nach Halsentzündung. Neues Systolikum, PQ-Zeit 220 ms, stabil. Ich bitte um Echo heute und Monitor.“</li>
+<li><b>Station:</b> täglich Temperatur, Puls, Gelenke, Herz, Gewicht; jeden zweiten Tag CRP. Schonen nach Beschwerden, keine wochenlange Bettruhe.</li>
+<li><b>Konsile:</b> Kardiologie; je nach Fall Kinderkardiologie, Neurologie, Orthopädie, HNO.</li>
+<li><b>Umfeld:</b> Haushalt abstreichen, bei Nachweis behandeln. Das rheumatische Fieber selbst steckt nicht an.</li>
+<li><b>Schule und Kita</b> (§ 34 IfSG): bei Streptokokken-Angina oder Scharlach erst nach 24 Stunden wirksamem Antibiotikum.</li>
+<li><b>Aufklären:</b> „Ihr Abwehrsystem hat das Herz mit angegriffen. Bei der nächsten Halsentzündung kann die Herzklappe kaputtgehen. Die Spritze einmal im Monat schützt Sie. Lassen Sie keinen Termin aus.“</li>
+<li><b>Arztbrief:</b> Jones-Kriterien einzeln, Echo, Mittel, Dosis, <b>Enddatum der Prophylaxe</b>, nächster Spritzentermin beim Hausarzt.</li>
+<li><b>Kontrolle:</b> Echo nach einigen Wochen, dann mindestens jährlich.</li></ol>
+<p class="kt"><b>Merke:</b> Der Patient fühlt sich gesund; ohne gute Aufklärung bricht er die Vorbeugung ab.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Akute Herzinsuffizienz:</b> Atemnot im Liegen, Sättigung unter 90 %</td><td>Oberkörper hoch, Sauerstoff, Monitor, Zugang, Furosemid 20–40 mg i.v. (Erwachsene), Oberarzt, Intensivstation, Echo. Sehnenfaden gerissen: Herzchirurgie</td></tr>
+<tr><td><b>Höhergradiger AV-Block:</b> Synkope, langsamer Puls</td><td>Monitor, Atropin 0,5 mg i.v., Schrittmacher bereit</td></tr>
+<tr><td><b>Perikardtamponade:</b> Hypotonie, gestaute Halsvenen, leise Töne</td><td>Sofort Echo, Punktion</td></tr></table>
+<ul><li><b>Spätfolge Mitralstenose:</b> Belastungsdyspnoe, Vorhofflimmern, Schlaganfall. Enge, wenig verkalkte Klappe: Ballonvalvuloplastie, sonst Operation.</li>
+<li><b>Schwangerschaft:</b> Eine stille Mitralstenose kann zum Lungenödem führen. Vorher kardiologisch untersuchen.</li>
+<li><b>Endokarditisprophylaxe</b> ist etwas anderes: Einzeldosis vor bestimmten Zahneingriffen, nur bei Klappenprothese, früherer Endokarditis oder bestimmten angeborenen Herzfehlern. Ein rheumatischer Klappenschaden allein genügt nicht.</li></ul>
+<p class="kt"><b>Merke:</b> Mittel- bis hochgradige rheumatische Mitralstenose + Vorhofflimmern = Vitamin-K-Antagonist (VKA, INR 2–3), kein DOAK, weil es unter Rivaroxaban mehr Todesfälle gab.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → fünf Hauptkriterien → Streptokokkennachweis, BSG, CRP, EKG, Echo → Penicillin, Naproxen, Prednisolon bei schwerer Karditis → Sekundärprophylaxe mit Dauer → Spätfolge Mitralstenose.</p>
+<ul><li>„Warum Echo ohne Herzgeräusch?“ – Die Karditis ist oft still und zählt als Hauptkriterium.</li>
+<li>„Wie lange Penicillin mit 18 Jahren nach ausgeheilter Karditis?“ – Bis 28, denn 10 Jahre sind länger als „bis 21“.</li></ul>
+<p><b>Häufige Fehler:</b> Erythema nodosum statt marginatum nennen, Arthritis und Arthralgie doppelt zählen, hochdosierte ASS als Standard, Streptokokkennachweis vergessen.</p>
+<p class="kt"><b>Merke:</b> Das rheumatische Fieber leckt die Gelenke und beißt das Herz.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ANA</dt><dd>antinukleäre Antikörper</dd><dt>ARF</dt><dd>akutes rheumatisches Fieber</dd><dt>ASL</dt><dd>Antistreptolysin-O-Titer</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>AV-Block</dt><dd>atrioventrikulärer Block (verzögerte Leitung vom Vorhof zur Kammer)</dd><dt>BSG</dt><dd>Blutkörperchensenkungsgeschwindigkeit</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>HLA-B27</dt><dd>humanes Leukozytenantigen B27</dd><dt>HNO</dt><dd>Hals-Nasen-Ohren-Heilkunde</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro B-Typ natriuretisches Peptid</dd><dt>PSRA</dt><dd>Poststreptokokken-reaktive Arthritis</dd><dt>SLE</dt><dd>systemischer Lupus erythematodes</dd><dt>VKA</dt><dd>Vitamin-K-Antagonist</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Pathogenese', points: [

@@ -15,180 +15,152 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 137–139 (identisch S. 403–405)', '444 S. 289–302 (inkl. G6PD-Mangel, Hämolysezeichen, Hyperbilirubinämie-Syndrome)', 'Innere Medizin in Frage und Antwort S. 38', 'Lehrbuch KP Medizin S. 43, 191–193'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Ikterus</b> (Gelbsucht) ist die Gelbfärbung von Augen, Schleimhäuten und Haut, weil sich <b>Bilirubin</b> im Gewebe ablagert. Bilirubin ist der gelbe Farbstoff, der beim Abbau alter roter Blutkörperchen entsteht. Ikterus ist <b>keine Krankheit, sondern ein Leitsymptom</b>: Er sagt nur, dass zu viel Farbstoff im Blut ist – die Ursache müssen Sie finden. Zuerst wird das Augenweiß gelb (<b>Sklerenikterus</b>, ab etwa 2 mg/dl Gesamtbilirubin; normal ist bis etwa 1,1 mg/dl), später die Haut (Hautikterus, ab etwa 3 mg/dl).</p>
-<p class="kt"><b>Merke:</b> Ikterus ist ein Symptom, keine Diagnose. Augen gelb ab etwa 2 mg/dl, Haut ab etwa 3 mg/dl.</p>
-<p><b>Cholestase</b> (Gallestau) ist etwas anderes: Galle wird schlecht gebildet oder fließt nicht ab. Beides kommt oft zusammen vor, muss es aber nicht. Beim Blutzerfall gibt es Ikterus ohne Cholestase. Am Anfang einer Cholestase gibt es Gallestau ohne Ikterus – dann sind nur Laborwerte erhöht, oder der Patient juckt sich.</p>
-<p><b>Warum das Thema wichtig ist:</b> Hinter gelben Augen kann eine harmlose Erbvariante stecken, aber auch eine eitrige Gallengangsentzündung, ein Leberversagen oder ein Pankreaskarzinom. Als Berufsanfänger müssen Sie zwei Dinge können: <b>gefährliche Fälle sofort erkennen</b> und den Rest <b>mit einer festen Reihenfolge</b> klären.</p>
-<p class="kt"><b>Merke:</b> Erste Frage bei Gelbsucht: Ist es gefährlich? Fieber, Verwirrtheit, Schock oder Blutungsneigung → sofort handeln.</p>` },
-    { h: '2. Grundlagen', html: `<p>Wer den Weg des Bilirubins kennt, kann jeden Befund ableiten. Er hat fünf Stationen:</p>
-<ol><li><b>Milz, Knochenmark, Leber (Makrophagen):</b> Rote Blutkörperchen leben etwa 120 Tage. Aus ihrem Häm entsteht <b>indirektes (unkonjugiertes) Bilirubin</b>. Es ist fettlöslich und in Wasser nicht löslich.</li>
-<li><b>Blut:</b> Es reist an <b>Albumin</b> gebunden. Dieses große Paket passt nicht durch den Nierenfilter – es kommt also nie in den Urin.</li>
-<li><b>Leberzelle:</b> Das Enzym <b>UDP-Glucuronyltransferase</b> hängt Glucuronsäure an (Konjugation). Jetzt heißt es <b>direktes (konjugiertes) Bilirubin</b> und ist wasserlöslich.</li>
-<li><b>Gallenwege:</b> Das direkte Bilirubin fließt mit der Galle über den Hauptgallengang (Ductus hepatocholedochus, DHC) und die Papille in das Duodenum.</li>
-<li><b>Darm:</b> Bakterien machen daraus Urobilinogen, dann <b>Sterkobilin</b>: Der Stuhl wird braun. Ein Teil des Urobilinogens wird aufgenommen und geht zurück zur Leber oder in den Urin.</li></ol>
-<p class="kt"><b>Merke:</b> Indirekt = vor der Leber, an Albumin gebunden, nie im Urin. Direkt = nach der Leber, wasserlöslich, kann in den Urin.</p>
-<p><b>Drei Regeln für das Krankenbett:</b> 1. <b>Dunkler Urin</b> heißt: direktes Bilirubin ist im Blut. 2. <b>Heller Stuhl</b> heißt: Es kommt keine Galle im Darm an. 3. <b>Juckreiz</b> heißt: Gallensäuren stauen sich zurück. Alle drei zusammen bedeuten Cholestase.</p>
-<p><b>Was die Galle sonst noch tut:</b> Gallensäuren lösen Fett im Darm. Fehlen sie, bleibt Fett im Stuhl (<b>Steatorrhö</b>: hell, glänzend, übelriechend), und die fettlöslichen Vitamine A, D, E und K werden nicht aufgenommen. Ohne Vitamin K kann die Leber die Gerinnungsfaktoren II, VII, IX und X nicht fertigstellen – die INR steigt.</p>
+    { h: '1. Einführung', html: `<p><b>Ikterus</b> (Gelbsucht) ist die Gelbfärbung von Augen und Haut durch <b>Bilirubin</b>, den Farbstoff aus abgebauten roten Blutkörperchen. Normal sind bis etwa 1,1 mg/dl.</p>
+<ul><li><b>Sklerenikterus:</b> Das Augenweiß wird ab etwa 2 mg/dl gelb, die Haut ab etwa 3 mg/dl.</li>
+<li><b>Cholestase</b> (Gallestau): Galle wird schlecht gebildet oder fließt nicht ab. Auch ohne Ikterus möglich.</li></ul>
+<p class="kt"><b>Merke:</b> Ikterus ist ein Symptom, keine Diagnose. Fieber, Verwirrtheit, Schock oder Blutungsneigung: sofort handeln.</p>` },
+    { h: '2. Grundlagen', html: `<p>Der Weg des Bilirubins erklärt jeden Befund:</p>
+<ol><li><b>Milz, Knochenmark, Leber:</b> Aus Häm entsteht <b>indirektes (unkonjugiertes) Bilirubin</b>. Es ist fettlöslich.</li>
+<li><b>Blut:</b> Es hängt an <b>Albumin</b> und passt nicht durch den Nierenfilter.</li>
+<li><b>Leberzelle:</b> Die <b>UDP-Glucuronyltransferase</b> macht daraus wasserlösliches <b>direktes (konjugiertes) Bilirubin</b>.</li>
+<li><b>Gallenwege:</b> Es fließt über den Hauptgallengang (Ductus hepatocholedochus, DHC) ins Duodenum.</li>
+<li><b>Darm:</b> Bakterien bilden Urobilinogen und <b>Sterkobilin</b>, das den Stuhl braun färbt.</li></ol>
+<table><tr><th>Zeichen</th><th>Bedeutung</th></tr>
+<tr><td>Dunkler Urin</td><td>Direktes Bilirubin ist im Blut</td></tr>
+<tr><td>Heller Stuhl</td><td>Keine Galle im Darm</td></tr>
+<tr><td>Juckreiz</td><td>Gallensäuren stauen sich</td></tr></table>
+<p><b>Fehlt Galle im Darm</b>, bleibt Fett im Stuhl (<b>Steatorrhö</b>). Die Vitamine A, D, E und K werden nicht aufgenommen.</p>
 <p class="kt"><b>Merke:</b> Keine Galle im Darm → Vitamin-K-Mangel → INR hoch → Blutungsgefahr, auch bei gesunder Leberzelle.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Die Ursachen ordnet man nach dem <b>Ort der Störung</b>: vor der Leber, in der Leber, hinter der Leber.</p>
-<table><tr><th></th><th>Prähepatisch</th><th>Intrahepatisch</th><th>Posthepatisch</th></tr>
-<tr><td>Was ist gestört?</td><td>zu viel Bilirubin entsteht</td><td>Leberzelle oder kleine Gallengänge sind krank</td><td>großer Gallengang ist verschlossen</td></tr>
-<tr><td>Bild dafür</td><td>zu viel Müll für eine gesunde Müllabfuhr</td><td>die Müllabfuhr ist krank</td><td>die Straße ist gesperrt</td></tr>
-<tr><td>Bilirubin</td><td>indirekt ↑</td><td>indirekt und direkt ↑</td><td>vor allem direkt ↑</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer in dieser Reihenfolge antworten: prä-, intra-, posthepatisch.</p>
-<p><b>Prähepatisch – die Leber kommt nicht nach:</b></p>
-<ul><li><b>Hämolyse</b> (vorzeitiger Zerfall roter Blutkörperchen): Kugelzellanämie (Sphärozytose), Glukose-6-Phosphat-Dehydrogenase-Mangel (G6PD-Mangel), Autoantikörper, Zerreißen in kleinen Gefäßen (mikroangiopathisch), Malaria, falsche Transfusion.</li>
-<li><b>Ineffektive Erythropoese:</b> Vorstufen sterben schon im Knochenmark, z. B. Thalassämie, Vitamin-B12-Mangel.</li>
-<li><b>Große Blutergüsse</b>, deren Hämoglobin abgebaut wird, etwa nach einem Sturz.</li></ul>
-<p><b>G6PD-Mangel</b> verdient einen Satz mehr, weil er im Mittelmeerraum, in Afrika und im Nahen Osten häufig ist: Das Enzym liefert den roten Zellen NADPH, ihren Schutz gegen Sauerstoffradikale. Fehlt es, zerfallen sie nach Favabohnen (Saubohnen), Infekten oder Medikamenten (Primaquin, Dapson, Rasburicase, Nitrofurantoin, Cotrimoxazol; Vorsicht auch bei Metamizol und hochdosierter Acetylsalicylsäure). Die Vererbung ist X-chromosomal, deshalb erkranken meist Männer. Im Ausstrich sieht man Heinz-Innenkörper. In der akuten Krise kann der Enzymtest <b>falsch normal</b> sein, weil die jungen Zellen noch genug Enzym haben – nach etwa drei Monaten wiederholen.</p>
-<p class="kt"><b>Merke:</b> Gelbe Augen und dunkler Urin 1–3 Tage nach Bohnen, Infekt oder neuem Medikament → an G6PD-Mangel denken.</p>
-<p><b>Intrahepatisch – drei Gruppen:</b></p>
-<table><tr><th>Gruppe</th><th>Beispiele</th><th>Mechanismus</th></tr>
-<tr><td><b>Leberzelle geschädigt</b></td><td>Virushepatitis A–E, Alkohol, Medikamente (Paracetamol in Überdosis, Amoxicillin/Clavulansäure, Isoniazid, Methotrexat, Valproinsäure), Pilzgift, Autoimmunhepatitis (AIH), Zirrhose, Stauungsleber bei Rechtsherzschwäche</td><td>Die Zelle nimmt weniger auf, konjugiert weniger und lässt fertiges Bilirubin ins Blut zurück</td></tr>
-<tr><td><b>Gallefluss in der Leber gestört</b></td><td>primär biliäre Cholangitis (PBC), primär sklerosierende Cholangitis (PSC), Schwangerschaftscholestase, Sepsis, lange parenterale Ernährung, Tumoren und Metastasen, Steine in der Leber</td><td>Kleine Gallengänge sind entzündet, verengt oder verlegt</td></tr>
-<tr><td><b>Enzym oder Transporter angeboren gestört</b></td><td>indirekt ↑: Gilbert-Meulengracht, Crigler-Najjar; direkt ↑: Dubin-Johnson, Rotor</td><td>Die Konjugation oder die Ausscheidung ist schwach, die Leberzelle sonst gesund</td></tr></table>
-<p><b>Morbus Gilbert-Meulengracht</b> ist die häufigste Erbvariante (etwa 5 % der Menschen). Das Enzym arbeitet nur mit etwa einem Drittel seiner Kraft. Das reicht im Alltag, aber nicht beim Fasten, bei Infekten, Stress oder Alkohol. Dann steigt das indirekte Bilirubin leicht an, meist unter 5 mg/dl. Alle anderen Leberwerte und das Blutbild sind normal. Der Befund ist harmlos und braucht keine Behandlung. <b>Crigler-Najjar</b> ist dagegen sehr selten und schwer.</p>
-<p class="kt"><b>Merke:</b> Nur indirektes Bilirubin leicht erhöht, sonst alles normal, nach Fasten → Gilbert-Meulengracht, harmlos.</p>
-<p><b>Posthepatisch (Verschlussikterus):</b> Am häufigsten sitzt ein <b>Stein</b> im Gallengang (Choledocholithiasis). Am gefährlichsten sind <b>Tumoren</b>: Pankreaskopf, Gallengang (an der Gabel der Lebergallengänge heißt er Klatskin-Tumor), Papille, Gallenblase. Seltener: Narben nach Operation, chronische Pankreatitis, PSC, Zysten des Gallengangs, Spulwürmer und das <b>Mirizzi-Syndrom</b> (ein Stein im Gallenblasenhals drückt von außen auf den Gang).</p>
-<p>Warum steigen dabei AP und γ-GT? Die gestaute Galle regt die Zellen der Gallengänge an, diese Enzyme vermehrt zu bilden. Warum steigt später auch die INR? Weil ohne Galle kein Vitamin K aufgenommen wird. Und nach Wochen leidet auch die Leberzelle: Aus dem Rückstau kann eine <b>biliäre Zirrhose</b> werden.</p>
-<p class="kt"><b>Merke:</b> Verschluss mit Schmerz → eher Stein. Verschluss ohne Schmerz → eher Tumor.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th></th><th>Prähepatisch</th><th>Intrahepatisch</th><th>Posthepatisch</th></tr>
+<tr><td>Störung</td><td>Zu viel Bilirubin entsteht</td><td>Leberzelle oder kleine Gallengänge krank</td><td>Großer Gallengang verschlossen</td></tr>
+<tr><td>Bilirubin</td><td>indirekt ↑</td><td>indirekt und direkt ↑</td><td>vor allem direkt ↑</td></tr>
+<tr><td>Beispiele</td><td>Hämolyse, ineffektive Erythropoese (Thalassämie, Vitamin-B12-Mangel), große Blutergüsse</td><td>Virushepatitis, Alkohol, Medikamente, Autoimmunhepatitis (AIH), Zirrhose, Stauungsleber, PBC, PSC, Sepsis</td><td>Stein (am häufigsten), Tumor (am gefährlichsten), Narben, <b>Mirizzi-Syndrom</b> (Gallenblasenstein drückt auf den Gang)</td></tr></table>
+<ul><li><b>G6PD-Mangel:</b> Roten Zellen fehlt NADPH, ihr Schutz vor Sauerstoffradikalen. Hämolyse 1–3 Tage nach Favabohnen, Infekt oder Medikament (z. B. Primaquin, Dapson, Cotrimoxazol).</li>
+<li><b>Enzymtest bei G6PD-Mangel</b> kann in der Krise <b>falsch normal</b> sein: nach etwa drei Monaten wiederholen.</li>
+<li><b>Gilbert-Meulengracht</b> (etwa 5 %): schwaches Enzym. Beim Fasten oder Infekt steigt nur das indirekte Bilirubin, meist unter 5 mg/dl. Harmlos, nur aufklären.</li>
+<li><b>Typische Medikamente:</b> Paracetamol in Überdosis, Amoxicillin/Clavulansäure, Isoniazid.</li>
+<li><b>AP und γ-GT steigen bei Stau</b>, weil gestaute Galle ihre Bildung anregt. Nach Wochen droht eine biliäre Zirrhose.</li></ul>
+<p class="kt"><b>Merke:</b> Verschluss mit Schmerz: eher Stein. Verschluss ohne Schmerz: eher Tumor.</p>` },
     { h: '4. Klinik', html: `<table><tr><th></th><th>Prähepatisch</th><th>Intrahepatisch</th><th>Posthepatisch</th></tr>
-<tr><td>Urin</td><td>nicht bierbraun (Bilirubin fehlt); rötlich-braun bei freiem Hämoglobin</td><td>dunkel</td><td>sehr dunkel, bierbraun</td></tr>
-<tr><td>Stuhl</td><td>normal bis dunkel</td><td>normal bis hell</td><td>hell, lehmfarben (acholisch)</td></tr>
-<tr><td>Juckreiz (Pruritus)</td><td>nein</td><td>möglich, stark bei PBC</td><td>typisch</td></tr>
-<tr><td>Weitere Zeichen</td><td>Blässe, Luftnot bei Belastung, große Milz</td><td>Müdigkeit, Übelkeit, Druck rechts oben, Leberhautzeichen</td><td>Kolik (Stein) oder Gewichtsverlust (Tumor), Fettstuhl</td></tr></table>
-<p><b>Warum juckt es?</b> Gallensäuren und andere Stoffe, die mit der Galle ausgeschieden werden sollten, reizen Nerven in der Haut. Der Juckreiz ist oft abends an Handflächen und Fußsohlen am stärksten. Ein Ausschlag fehlt, man sieht nur Kratzspuren.</p>
-<p class="kt"><b>Merke:</b> Dunkler Urin + heller Stuhl + Juckreiz = Cholestase. Normal gefärbter Urin spricht für eine prähepatische Ursache oder Gilbert.</p>
-<p><b>Drei Bilder, die Sie sofort erkennen müssen:</b></p>
-<ul><li><b>Charcot-Trias:</b> Fieber (oft Schüttelfrost), Schmerz im rechten Oberbauch, Ikterus → <b>akute Cholangitis</b>. Bei vielen Patienten ist die Trias unvollständig. Kommen Schock und Verwirrtheit dazu (<b>Reynolds-Pentade</b>), besteht Lebensgefahr.</li>
-<li><b>Courvoisier-Zeichen:</b> schmerzlose, prall tastbare Gallenblase plus Ikterus → eher Tumor. Ein Tumor verschließt den Gang langsam, und eine gesunde, dehnbare Gallenblase füllt sich. Bei Steinen ist sie durch frühere Entzündungen meist narbig und klein.</li>
-<li><b>Ikterus + Verwirrtheit + hohe INR</b> ohne bekannte Leberkrankheit → <b>akutes Leberversagen</b>.</li></ul>
-<p class="kt"><b>Merke:</b> Fieber + Schmerz + gelb = Cholangitis. Schmerzlos + tastbare Gallenblase = Tumor. Verwirrt + INR hoch = Leberversagen.</p>` },
-    { h: '5. Anamnese', html: `<p>Viele Patienten bemerken die Gelbfärbung nicht selbst, sondern Angehörige. Fragen Sie zuerst nach Farbe und Zeit, dann gezielt nach den drei Ursachengruppen.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Seit wann sind die Augen gelb? Kam es plötzlich oder langsam? Hatten Sie das schon einmal?“</td><td>Stunden bis Tage: Stein, Hepatitis, Hämolyse. Wochen: Tumor, PBC. Immer wieder: Gilbert</td></tr>
-<tr><td><b>Farben</b></td><td>„Welche Farbe hat Ihr Urin – eher wie Wasser, Apfelsaft oder dunkles Bier? Ist der Stuhl heller geworden, etwa wie Lehm?“</td><td>Cholestase ja oder nein</td></tr>
-<tr><td>Juckreiz</td><td>„Juckt die Haut? Auch an Händen und Füßen? Stört es den Schlaf?“</td><td>Cholestase; PBC</td></tr>
-<tr><td><b>Schmerz</b></td><td>„Haben Sie Schmerzen im rechten Oberbauch? Kommen sie in Wellen, auch nach fettem Essen? Strahlen sie in die Schulter oder den Rücken?“</td><td>Kolik: Stein. Dumpfer Schmerz in den Rücken: Pankreas. Kein Schmerz: Tumorverdacht</td></tr>
-<tr><td><b>Fieber</b></td><td>„Hatten Sie Fieber oder Schüttelfrost?“</td><td>Cholangitis → Notfall</td></tr>
-<tr><td>Tumorzeichen</td><td>„Haben Sie ungewollt abgenommen? Haben Sie neu Zucker bekommen? Schwimmt der Stuhl oder glänzt er fettig?“</td><td>Pankreaskarzinom</td></tr>
-<tr><td><b>Medikamente</b></td><td>„Welche Mittel haben Sie in den letzten drei Monaten genommen – auch Antibiotika, Schmerzmittel, pflanzliche Mittel, Tees, Muskelaufbaupräparate? Wie viel Paracetamol?“</td><td>Medikamentenschaden kann Wochen <b>nach</b> dem Absetzen beginnen (typisch: Amoxicillin/Clavulansäure)</td></tr>
-<tr><td>Alkohol</td><td>„Wie viel Alkohol trinken Sie an einem normalen Tag? Was genau?“</td><td>Alkoholhepatitis, Zirrhose</td></tr>
-<tr><td>Ansteckung</td><td>„Waren Sie im Ausland? Haben Sie Muscheln oder rohes Schweinefleisch gegessen? Gab es Transfusionen, Tätowierungen, Drogen mit Spritzen? Ungeschützten Sex mit neuen Partnern?“</td><td>Hepatitis A und E (Essen, Wasser), B und C (Blut, Sex); Malaria</td></tr>
-<tr><td>Familie, Vorgeschichte</td><td>„Hat jemand in der Familie Blutarmut, Leberkrankheiten oder oft gelbe Augen? Wurde die Gallenblase entfernt? Besteht eine Darmentzündung? Könnten Sie schwanger sein?“</td><td>Hämolyse, Gilbert; Narbe oder Reststein; Colitis ulcerosa → PSC; Schwangerschaft</td></tr></table>
-<p class="kt"><b>Merke:</b> Fünf Pflichtfragen: Urin- und Stuhlfarbe, Schmerz, Fieber, Gewicht, Medikamente der letzten drei Monate.</p>
-<p>Intime Fragen kündigen Sie an: „Ich stelle Ihnen jetzt einige persönliche Fragen. Ich frage das alle Patienten mit gelben Augen, weil manche Leberentzündungen so übertragen werden.“ <b>Patientensprache:</b> „Ikterus“ → „Gelbsucht“; „Cholestase“ → „Gallenstau“; „acholischer Stuhl“ → „heller, lehmfarbener Stuhl“. In der Akte: „Seit 3 Wochen schmerzloser Ikterus, dunkler Urin, acholischer Stuhl, Pruritus; Gewichtsverlust 6 kg in 2 Monaten; kein Fieber.“</p>
-<p class="kt"><b>Merke:</b> „Nehmen Sie Medikamente?“ reicht nicht. Nach Antibiotika der letzten Wochen, Paracetamol und Kräutermitteln einzeln fragen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst der Gesamteindruck und die Vitalwerte:</b> Temperatur, Puls, Blutdruck, Atemfrequenz, Bewusstsein. Fieber plus Tachykardie plus Ikterus ist bis zum Beweis des Gegenteils eine Sepsis aus den Gallenwegen.</p>
-<ol><li><b>Augen bei Tageslicht:</b> Lassen Sie den Patienten nach unten schauen und ziehen Sie das Oberlid sanft hoch. Kunstlicht verdeckt einen leichten Ikterus. Sind die Skleren <b>weiß</b>, aber Handflächen und Nasenfalten gelb-orange, ist es ein <b>Pseudoikterus</b> durch Karotin (viele Karotten).</li>
-<li><b>Haut:</b> Kratzspuren (Cholestase), Spider naevi und Palmarerythem (Zirrhose), Blässe (Hämolyse), blaue Flecken (INR hoch), Einstichstellen, gelbe Fettknötchen am Lid (Xanthelasmen, lange Cholestase).</li>
-<li><b>Bewusstsein:</b> Datum und Ort erfragen. Lassen Sie die Arme ausstrecken und die Hände hochklappen: Grobes Flattern (<b>Asterixis</b>) zeigt eine Hirnfunktionsstörung durch die Leber.</li>
-<li><b>Leber:</b> Hand flach unter den rechten Rippenbogen, „Bitte tief einatmen“. Weich und druckempfindlich → Hepatitis oder Stauung; hart und höckerig → Zirrhose oder Metastasen.</li>
-<li><b>Gallenblase:</b> tief unter dem rechten Rippenbogen tasten. Stoppt der Patient vor Schmerz die Einatmung, ist das <b>Murphy-Zeichen</b> positiv (Cholezystitis). Eine pralle, schmerzlose Kugel ist das Courvoisier-Zeichen.</li>
-<li><b>Milz und Aszites:</b> große Milz bei Hämolyse oder Pfortaderhochdruck; Flankendämpfung, die beim Drehen wandert, bei Aszites.</li>
-<li><b>Lymphknoten</b> über dem linken Schlüsselbein (Virchow-Knoten: Tumor im Bauch) und <b>Halsvenen, Beinödeme</b> (Rechtsherzschwäche als Ursache der Stauungsleber).</li>
-<li><b>Rektale Untersuchung:</b> Stuhlfarbe selbst sehen; Teerstuhl nicht übersehen.</li></ol>
-<p class="kt"><b>Merke:</b> Skleren bei Tageslicht, Kratzspuren, Leberzeichen, Gallenblase, Milz, Bewusstsein. Weiße Skleren = kein echter Ikterus.</p>
-<p><b>Dokumentation:</b> „Wach, voll orientiert, kein Asterixis. Skleren- und Hautikterus, Kratzspuren an den Unterarmen. Keine Leberhautzeichen. Abdomen weich, Gallenblase prall und indolent 3 cm unter dem Rippenbogen tastbar, Murphy negativ. Leber glatt, Milz nicht tastbar, kein Aszites. T 36,8 °C, RR 135/80 mmHg, Puls 76/min.“</p>
-<p class="kt"><b>Merke:</b> Auch das Fehlende dokumentieren: kein Fieber, kein Asterixis, keine Leberhautzeichen.</p>` },
-    { h: '7. Diagnostik', html: `<p>Zwei Untersuchungen beantworten fast alles: das <b>Labor</b> (Welches Bilirubin? Welches Muster?) und die <b>Sonographie</b> (Sind die Gallenwege weit?). Beides ordnen Sie noch am Aufnahmetag an.</p>
-<p><b>Schritt 1 – Welches Bilirubin?</b> Das Labor misst gesamtes und direktes Bilirubin, die Differenz ist das indirekte. Sind über 80 % indirekt, liegt die Störung vor der Leber oder bei der Konjugation. Ist etwa die Hälfte oder mehr direkt, sind Leberzelle oder Gallenwege betroffen. Schneller Hinweis: <b>Bilirubin im Urinstreifen positiv</b> → direktes Bilirubin ist im Blut.</p>
+<tr><td>Urin</td><td>Nicht bierbraun; rötlich-braun bei freiem Hämoglobin</td><td>Dunkel</td><td>Bierbraun</td></tr>
+<tr><td>Stuhl</td><td>Normal bis dunkel</td><td>Normal bis hell</td><td>Lehmfarben (acholisch)</td></tr>
+<tr><td>Juckreiz</td><td>Nein</td><td>Möglich, stark bei PBC</td><td>Typisch</td></tr>
+<tr><td>Weitere Zeichen</td><td>Blässe, große Milz</td><td>Müdigkeit, Übelkeit, Leberhautzeichen</td><td>Kolik (Stein) oder Gewichtsverlust (Tumor), Fettstuhl</td></tr></table>
+<p><b>Drei Bilder sofort erkennen:</b></p>
+<ul><li><b>Charcot-Trias:</b> Fieber, Schmerz rechts oben, Ikterus = <b>akute Cholangitis</b>, oft unvollständig. Plus Schock und Verwirrtheit: <b>Reynolds-Pentade</b>, Lebensgefahr.</li>
+<li><b>Courvoisier-Zeichen:</b> schmerzlose, pralle Gallenblase plus Ikterus = eher Tumor. Bei Steinen ist sie meist narbig und klein.</li>
+<li><b>Ikterus, Verwirrtheit, hohe INR:</b> akutes Leberversagen.</li></ul>
+<p class="kt"><b>Merke:</b> Dunkler Urin + heller Stuhl + Juckreiz = Cholestase.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann sind die Augen gelb? Schon früher einmal?“</td><td>Tage: Stein, Hepatitis, Hämolyse. Wochen: Tumor, PBC. Immer wieder: Gilbert</td></tr>
+<tr><td>„Ist der Urin dunkel wie Bier? Der Stuhl hell wie Lehm? Juckt die Haut?“</td><td>Cholestase</td></tr>
+<tr><td>„Haben Sie Schmerzen rechts oben? In Wellen? Bis in Schulter oder Rücken?“</td><td>Kolik: Stein. Rücken: Pankreas. Kein Schmerz: Tumorverdacht</td></tr>
+<tr><td>„Hatten Sie Fieber oder Schüttelfrost?“</td><td>Cholangitis: Notfall</td></tr>
+<tr><td>„Haben Sie abgenommen? Neu Zucker bekommen? Glänzt der Stuhl fettig?“</td><td>Pankreaskarzinom</td></tr>
+<tr><td>„Welche Mittel nahmen Sie in den letzten drei Monaten? Auch Antibiotika, Tees, Muskelaufbau? Wie viel Paracetamol?“</td><td>Medikamentenschaden, auch Wochen <b>nach</b> dem Absetzen</td></tr>
+<tr><td>„Wie viel Alkohol trinken Sie an einem normalen Tag?“</td><td>Alkoholhepatitis, Zirrhose</td></tr>
+<tr><td>„Waren Sie im Ausland? Muscheln, rohes Schweinefleisch? Transfusion, Tätowierung, Spritzen, ungeschützter Sex?“</td><td>Hepatitis A und E (Essen), B und C (Blut, Sex); Malaria</td></tr>
+<tr><td>„Gibt es in der Familie Blutarmut oder gelbe Augen? Darmentzündung? Gallenblase entfernt? Schwanger?“</td><td>Hämolyse, Gilbert; PSC; Reststein, Narbe; Schwangerschaftscholestase</td></tr></table>
+<p class="kt"><b>Merke:</b> Fünf Pflichtfragen: Urin- und Stuhlfarbe, Schmerz, Fieber, Gewicht, Medikamente der letzten drei Monate.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte und Bewusstsein:</b> Fieber, Tachykardie und Ikterus gelten zunächst als Sepsis.</li>
+<li><b>Augen bei Tageslicht:</b> nach unten schauen lassen, Oberlid hochziehen. Weiße Skleren bei gelber Haut = <b>Pseudoikterus</b> (Karotin).</li>
+<li><b>Haut:</b> Kratzspuren, Xanthelasmen (Cholestase), Spider naevi, Palmarerythem (Zirrhose), Blässe (Hämolyse), blaue Flecken (INR hoch).</li>
+<li><b>Asterixis:</b> Arme ausstrecken, Hände hochklappen. Grobes Flattern: Hirnstörung durch die Leber.</li>
+<li><b>Leber:</b> weich und druckempfindlich = Hepatitis, Stauung. Hart und höckerig = Zirrhose, Metastasen.</li>
+<li><b>Gallenblase:</b> Schmerz stoppt die Einatmung = <b>Murphy-Zeichen</b> (Cholezystitis). Prall und schmerzlos = Courvoisier.</li>
+<li><b>Milz, Aszites, Halsvenen, Beinödeme:</b> Hämolyse, Pfortaderhochdruck, Rechtsherzschwäche.</li>
+<li><b>Virchow-Knoten</b> über dem linken Schlüsselbein: Tumor im Bauch.</li>
+<li><b>Rektale Untersuchung:</b> Stuhlfarbe, Teerstuhl.</li></ol>
+<p class="kt"><b>Merke:</b> Auch Fehlendes dokumentieren: kein Fieber, kein Asterixis, keine Leberhautzeichen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Welches Bilirubin?</b> Über 80 % indirekt: Störung vor der Leber oder bei der Konjugation. Etwa die Hälfte oder mehr direkt: Leberzelle oder Gallenwege.</p>
 <p><b>Schritt 2 – Welches Muster?</b></p>
-<table><tr><th>Muster</th><th>Führende Werte</th><th>Denken Sie an</th><th>Nächster Schritt</th></tr>
-<tr><td><b>Hämolyse</b></td><td>LDH ↑, Haptoglobin ↓, Retikulozyten ↑, indirektes Bilirubin ↑, oft Hb ↓</td><td>Kugelzellen, G6PD-Mangel, Autoantikörper</td><td>direkter Coombs-Test, Blutausstrich, Hämatologie</td></tr>
-<tr><td><b>Leberzellschaden (hepatitisch)</b></td><td>ALT und AST stark ↑ (über 1000 U/l bei Virus, Paracetamol, Schockleber)</td><td>Hepatitis, Medikament, Durchblutung</td><td>Virusserologie, Paracetamolspiegel, INR</td></tr>
-<tr><td><b>Gallestau (cholestatisch)</b></td><td>AP und γ-GT ↑, direktes Bilirubin ↑</td><td>Stein, Tumor, PBC, PSC, Medikament</td><td>Sonographie</td></tr>
-<tr><td><b>Nur Bilirubin</b></td><td>alle anderen Werte normal</td><td>indirekt: Gilbert; direkt: Dubin-Johnson, Rotor</td><td>Hämolyse ausschließen, dann beruhigen</td></tr></table>
-<p>AP kommt auch aus dem Knochen. Ist zusätzlich die γ-GT erhöht, stammt sie wahrscheinlich aus Leber oder Gallenwegen. Der <b>De-Ritis-Quotient</b> (AST geteilt durch ALT) hilft beim Leberzellschaden: ALT schwimmt frei in der Zelle und tritt schon bei leichtem Schaden aus, AST sitzt zum Teil in den Mitochondrien und folgt erst bei schwerem Schaden. Unter 1: typisch für Virushepatitis und Fettleber. Über 2: typisch für Alkohol. Bei sehr hoher AST mit normaler ALT an Muskel oder Herz denken.</p>
-<p class="kt"><b>Merke:</b> ALT/AST führen → Leberzelle. AP/γ-GT führen → Galle. LDH hoch und Haptoglobin niedrig → Blutzerfall.</p>
-<p><b>Schritt 3 – Wie gut arbeitet die Leber noch?</b> Transaminasen zeigen nur den Schaden. Die <b>Leistung</b> zeigen INR (oder Quick) und Albumin. Die INR reagiert in 1–2 Tagen, weil Faktor VII nur wenige Stunden lebt; Albumin sinkt erst nach Wochen. Ist die INR erhöht, unterscheidet der <b>Koller-Test</b> zwei Ursachen: Vitamin K i. v. geben und nach etwa 24 Stunden kontrollieren. Bessert sich die INR, fehlte nur das Vitamin (Gallestau). Bleibt sie hoch, bildet die Leber keine Faktoren mehr.</p>
-<p class="kt"><b>Merke:</b> Die INR ist der wichtigste Wert für die Gefahr: Sie zeigt die Leberleistung schneller als Albumin.</p>
-<p><b>Aufnahmelabor als Anordnung:</b> Blutbild, Bilirubin gesamt und direkt, AST, ALT, AP, γ-GT, INR, Albumin, LDH, Lipase, Kreatinin, Elektrolyte, Glukose, CRP, Urinstatus; bei jeder Frau im gebärfähigen Alter ein Schwangerschaftstest. Bei Fieber zwei Paar Blutkulturen <b>vor</b> dem Antibiotikum. Cholesterin ist bei längerer Cholestase erhöht. <b>Gezielt</b> nach dem Muster: Hämolysewerte; Hepatitis-Serologie (Anti-HAV-IgM, HBsAg, Anti-HBc, Anti-HCV, Hepatitis-E-Test); antimitochondriale Antikörper (AMA) für PBC; antinukleäre Antikörper (ANA), Antikörper gegen glatte Muskulatur (SMA) und IgG für AIH; Ferritin; bei Jüngeren Coeruloplasmin (Morbus Wilson).</p>
-<p><b>Schritt 4 – Sonographie (immer die erste Bildgebung):</b> strahlenfrei, sofort am Bett möglich. Am besten nach etwa sechs Stunden ohne Essen, denn dann ist die Gallenblase gefüllt; im Notfall wird nicht gewartet. Die entscheidende Frage lautet: <b>Sind die Gallenwege weit?</b></p>
-<table><tr><th>Befund</th><th>Bedeutung</th><th>Weiter mit</th></tr>
-<tr><td><b>Gallenwege weit</b> (DHC über etwa 7 mm; nach entfernter Gallenblase sind bis etwa 10 mm möglich). In der Leber liegen Gallengang und Pfortaderast wie zwei Flintenläufe nebeneinander (Doppelflinten-Phänomen)</td><td>Verschluss: posthepatischer Ikterus</td><td>Ursache suchen: Stein oder Tumor?</td></tr>
-<tr><td><b>Gallenwege normal</b></td><td>meist Leber oder Blut; ein frischer Stein ist trotzdem möglich</td><td>Labormuster; Zeichen von Zirrhose, Metastasen, Stauung suchen</td></tr>
-<tr><td><b>DHC und Pankreasgang beide weit</b> (Double-Duct-Zeichen)</td><td>Verschluss im Pankreaskopf oder an der Papille</td><td>CT, Tumorverdacht</td></tr></table>
-<p class="kt"><b>Merke:</b> Nach dem Labor teilt eine Frage alles: Gallenwege weit = Verschluss; nicht weit = Leber oder Blut.</p>
-<p><b>Schritt 5 – die Ursache des Verschlusses finden:</b></p>
-<table><tr><th>Methode</th><th>Wann</th><th>Was vorher beachten</th></tr>
-<tr><td><b>Endosonographie</b> (Ultraschall vom Zwölffingerdarm aus)</td><td>kleine Steine, kleine Tumoren; Gewebeprobe möglich</td><td>nüchtern, Sedierung, Einwilligung</td></tr>
-<tr><td><b>Magnetresonanz-Cholangiopankreatikographie (MRCP)</b></td><td>Steine, Engstellen, PSC; ohne Eingriff und ohne Strahlung</td><td>Schrittmacher? Metall? Platzangst?</td></tr>
-<tr><td><b>CT mit Kontrastmittel</b></td><td>Tumorverdacht: Ausbreitung, Gefäße, Metastasen</td><td>Kreatinin, Schilddrüse, Allergie, Metformin</td></tr>
-<tr><td><b>Endoskopische retrograde Cholangiopankreatikographie (ERCP)</b></td><td>wenn <b>behandelt</b> werden soll: Stein holen, Stent legen</td><td>nüchtern, INR und Thrombozyten, Blutverdünner, Aufklärung</td></tr>
-<tr><td>Leberbiopsie</td><td>unklarer Schaden in der Leber, wenn das Ergebnis die Therapie ändert</td><td>Gerinnung; nie als erster Schritt</td></tr></table>
-<p>Warum die ERCP nicht „nur zum Nachsehen“? Sie löst bei etwa 3–10 % der Patienten eine <b>Pankreatitis</b> aus, dazu kommen Blutung, Perforation und Cholangitis. MRCP und Endosonographie zeigen fast dasselbe ohne dieses Risiko. Bei Tumorverdacht gilt außerdem: <b>erst CT, dann Stent</b>, weil der Stent und eine mögliche Entzündung das Bild stören. Der Tumormarker CA 19-9 steigt schon durch den Stau selbst und beweist keinen Krebs.</p>
-<p class="kt"><b>Merke:</b> MRCP und Endosonographie zum Schauen, ERCP zum Behandeln. Bei Tumorverdacht CT vor dem Stent.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Die Tabelle fasst die Muster zusammen. In der Prüfung nennen Sie zuerst die drei Gruppen und dann je zwei Beispiele.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Hämolyse</td><td>Anämie, LDH ↑, Haptoglobin ↓, Retikulozyten ↑; kein Bilirubin im Urin</td></tr>
-<tr><td>Morbus Gilbert-Meulengracht</td><td>indirektes Bilirubin gering ↑ nach Fasten; Blutbild, LDH, Leberwerte <b>normal</b></td></tr>
-<tr><td>Akute Virushepatitis</td><td>erst grippeähnlich und Übelkeit, dann gelb; ALT meist über 1000 U/l, ALT höher als AST</td></tr>
-<tr><td>Alkoholhepatitis</td><td>AST meist unter 400 U/l und mehr als doppelt so hoch wie ALT, γ-GT sehr hoch, Fieber möglich</td></tr>
-<tr><td>Medikamentenschaden</td><td>zeitlicher Zusammenhang (Tage bis drei Monate); andere Ursachen ausgeschlossen; jedes Muster möglich</td></tr>
-<tr><td>Schockleber (ischämische Hepatitis)</td><td>nach Schock; ALT, AST und LDH extrem hoch, fallen in wenigen Tagen</td></tr>
-<tr><td>Choledocholithiasis</td><td><b>Kolik</b>, Cholestase, weiter DHC; Werte schwanken</td></tr>
-<tr><td>Akute Cholangitis</td><td>wie Stein, <b>plus Fieber</b> und Schüttelfrost</td></tr>
-<tr><td>Akute Cholezystitis</td><td>Murphy positiv, Fieber, meist <b>kein</b> deutlicher Ikterus; sonst an Gangstein oder Mirizzi-Syndrom denken</td></tr>
-<tr><td>Pankreaskopfkarzinom</td><td><b>schmerzlos</b>, Gewichtsverlust, Courvoisier-Zeichen, Double-Duct-Zeichen, neuer Diabetes</td></tr>
-<tr><td>PBC</td><td>Frau um 40–60, Juckreiz und Müdigkeit, AP ↑, <b>AMA positiv</b>, IgM ↑; Gallenwege im Bild normal</td></tr>
-<tr><td>PSC</td><td>eher jüngerer Mann mit <b>Colitis ulcerosa</b>, perlschnurartige Gänge in der MRCP, AMA negativ</td></tr>
-<tr><td>Pseudoikterus (Karotin)</td><td>Haut gelb-orange, <b>Skleren weiß</b>, Bilirubin normal</td></tr></table>
-<p class="kt"><b>Merke:</b> Kolik = Stein, Fieber = Cholangitis, schmerzlos = Tumor, AMA = PBC, Colitis ulcerosa = PSC.</p>
-<p><b>Juckreiz ohne Ikterus</b> hat viele andere Ursachen: Ekzem und Urtikaria, Krätze (Skabies), Medikamente (Opioide), chronisches Nierenversagen, Eisenmangel, Diabetes, Schilddrüsenkrankheiten, Lymphom. <b>Dunkler Urin ohne Bilirubin</b> kann Blut, Hämoglobin oder Myoglobin (Muskelzerfall) enthalten oder einfach sehr konzentriert sein.</p>
-<p class="kt"><b>Merke:</b> Juckreiz ohne Hautausschlag → Leberwerte, Kreatinin, Blutbild, Ferritin, Glukose und TSH prüfen.</p>` },
-    { h: '9. Therapie', html: `<p>Gegen das Bilirubin selbst gibt es beim Erwachsenen kein Mittel – man behandelt die <b>Ursache</b>. Die Dringlichkeit bestimmt der Patient, nicht der Bilirubinwert.</p>
-<table><tr><th>Ursache</th><th>Behandlung</th><th>Warum</th></tr>
-<tr><td><b>Akute Cholangitis</b></td><td>Volumen, Blutkulturen, Antibiotikum, <b>ERCP mit Galleableitung</b></td><td>Eiter unter Druck: Antibiotika kommen schlecht in den gestauten Gang</td></tr>
-<tr><td>Stein im Gallengang</td><td>ERCP mit Papillotomie und Steinextraktion, dann Entfernung der Gallenblase möglichst innerhalb von 72 Stunden</td><td>sonst neue Steine, Cholangitis, Pankreatitis (→ Thema Cholelithiasis)</td></tr>
-<tr><td>Tumorverschluss</td><td>Tumorboard; Operation, wenn möglich; sonst Metallstent per ERCP</td><td>lindert Juckreiz, ermöglicht Chemotherapie (→ Thema Pankreaskarzinom)</td></tr>
-<tr><td>Medikamentenschaden</td><td>Auslöser sofort absetzen, Werte engmaschig kontrollieren, Meldung als Nebenwirkung</td><td>meist Erholung; erneute Gabe kann tödlich sein</td></tr>
-<tr><td>Paracetamolvergiftung</td><td>Acetylcystein i. v. so früh wie möglich (→ Thema Intoxikationen)</td><td>füllt das schützende Glutathion auf</td></tr>
-<tr><td>Virushepatitis</td><td>A und E meist nur unterstützend; B und C nach Leitlinie (→ Thema Virushepatitiden)</td><td>antivirale Mittel verhindern Zirrhose</td></tr>
-<tr><td>Hämolyse</td><td>Auslöser meiden, Ursache behandeln, Transfusion bei Bedarf (→ Thema Anämie)</td><td>die Leber selbst ist gesund</td></tr>
-<tr><td>Gilbert-Meulengracht</td><td>nur Aufklärung</td><td>harmlos</td></tr></table>
-<p class="kt"><b>Merke:</b> Gestaute und infizierte Galle muss abfließen – Antibiotika allein reichen bei der Cholangitis nicht.</p>
-<p><b>Cholangitis genauer:</b> Antibiotikum innerhalb der ersten Stunde bei Sepsis. Beispiel: <b>Ceftriaxon</b> 2 g i. v. 1×/Tag plus <b>Metronidazol</b> 500 mg i. v. 3×/Tag; bei Sepsis, liegendem Stent oder Infektion im Krankenhaus <b>Piperacillin/Tazobactam</b> 4,5 g i. v. 3–4×/Tag (Dosis an die Niere anpassen; nicht bei schwerer Penicillinallergie). Hausstandard und Resistenzen beachten. <b>Zeitpunkt der ERCP:</b> im septischen Schock so früh wie möglich, spätestens innerhalb von etwa 12 Stunden nach Stabilisierung; sonst möglichst innerhalb von 24 Stunden (deutsche S3-Leitlinie). Die europäische ESGE erlaubt je nach Schwere bis zu 72 Stunden. Gelingt sie nicht, legt die Radiologie eine Drainage durch die Haut (perkutane transhepatische Cholangiodrainage, PTCD).</p>
-<p><b>Rund um die ERCP:</b> nüchtern, Gerinnung bekannt, schriftliche Aufklärung. Zur Vorbeugung der Pankreatitis erhält der Patient <b>Diclofenac oder Indometacin 100 mg rektal</b> (nicht bei Allergie, schwerer Nierenschwäche oder blutendem Ulkus). Danach Bauch, Temperatur und Kreislauf kontrollieren; bei Bauchschmerz Lipase bestimmen.</p>
-<p class="kt"><b>Merke:</b> Bauchschmerz nach ERCP: an Pankreatitis und Perforation denken – Lipase, Untersuchung, Oberarzt.</p>
-<p><b>Folgen der Cholestase behandeln:</b></p>
-<table><tr><th>Problem</th><th>Mittel und Dosis</th><th>Vorsicht</th></tr>
-<tr><td><b>Juckreiz</b></td><td><b>Colestyramin</b> 4 g 1–4×/Tag (bindet Gallensäuren im Darm). Wenn das nicht reicht: Rifampicin 150–300 mg 1–2×/Tag, Naltrexon 50 mg/Tag, Sertralin bis 100 mg/Tag</td><td>Andere Medikamente mindestens 1 Stunde vor oder 4–6 Stunden nach Colestyramin. Wirkt nicht bei völligem Verschluss – dann hilft nur der Abfluss. Rifampicin kann selbst die Leber schädigen: Werte kontrollieren</td></tr>
-<tr><td><b>INR hoch durch Vitamin-K-Mangel</b></td><td><b>Phytomenadion</b> (Vitamin K) 10 mg langsam i. v.</td><td>selten schwere allergische Reaktion; Wirkung nach 6–12 Stunden; orale Tropfen wirken ohne Galle schlecht</td></tr>
-<tr><td>Vitamin-A-, D-, E-Mangel</td><td>Ersatz nach Spiegel; Vitamin D und Kalzium für den Knochen</td><td>Vitamin A nicht überdosieren</td></tr></table>
-<p><span class="tag new">NEU</span> Die deutsche S3-Leitlinie zu autoimmunen Lebererkrankungen (2025) nennt bei Juckreiz durch <b>PSC</b> Bezafibrat oder Rifampicin als erste Wahl, beide außerhalb der Zulassung (off-label). Colestyramin bleibt die klassische Prüfungsantwort; sagen Sie in der Prüfung ruhig, dass sich die Empfehlungen hier ändern.</p>
-<p><b>PBC:</b> <b>Ursodeoxycholsäure</b> 13–15 mg/kg/Tag lebenslang verbessert den Verlauf; als Nebenwirkung kommt Durchfall vor. Reicht sie nach etwa einem Jahr nicht, entscheidet das Leberzentrum über ein zweites Mittel (Elafibranor, Seladelpar oder Bezafibrat off-label). Obeticholsäure ist in der Europäischen Union nicht mehr zugelassen. <b>PSC:</b> Engstellen endoskopisch weiten, regelmäßig nach Gallengangs- und Darmkrebs suchen; im Endstadium Transplantation.</p>
-<p class="kt"><b>Merke:</b> Colestyramin gegen Juckreiz, Vitamin K gegen die hohe INR, Ursodeoxycholsäure bei PBC.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Notaufnahme:</b> Die Pflege misst Vitalwerte und ordnet die Dringlichkeit zu (Triage). Gelb <b>und</b> Fieber, Verwirrtheit oder niedriger Blutdruck → sofort ein Arzt. Ein stabiler, schmerzloser Ikterus ist kein Schockraumfall, wird aber am selben Tag mit Labor und Sonographie untersucht. Sie sagen zur Pflege: „Bitte Zugang, Leberlabor mit direktem Bilirubin und Gerinnung, Urinstreifen. Der Patient bleibt nüchtern, bis der Ultraschall gelaufen ist.“</p>
-<p><b>Schritt 2 – Denken in Mustern:</b> <b>Befund:</b> gelb, dunkler Urin, heller Stuhl → <b>Interpretation:</b> Cholestase → <b>Frage:</b> Gallenwege weit? → <b>Diagnostik:</b> Sonographie. In vielen Häusern schallt der Assistenzarzt selbst und lässt den Befund vom Facharzt bestätigen, sonst schreiben Sie eine Anforderung: „Schmerzloser Ikterus seit 3 Wochen, Cholestase. Frage: Erweiterung der Gallenwege? Raumforderung Pankreaskopf? Lebermetastasen?“ Eine konkrete Frage bringt eine konkrete Antwort.</p>
-<p class="kt"><b>Merke:</b> Labor und Sonographie am Aufnahmetag; der Patient bleibt bis dahin nüchtern.</p>
-<p><b>Schritt 3 – Wann rufen Sie den Oberarzt?</b> <b>Sofort</b> bei Verdacht auf Cholangitis, bei Verwirrtheit, INR über 1,5 ohne Blutverdünner, Paracetamolvergiftung oder Hb-Abfall durch Hämolyse. <b>Am selben Tag</b> bei erweiterten Gallenwegen oder Tumorverdacht. Am Telefon: „Herr B., 58, Cholangitis bei Verdacht auf Gangstein. Temperatur 39,2, Blutdruck 95 zu 60, Puls 115, Bilirubin 6,4, DHC 12 mm. Blutkulturen sind ab, Piperacillin/Tazobactam läuft, 1 Liter Volumen ist drin. Ich bitte um eine dringliche ERCP und einen Intensivplatz.“</p>
-<p><b>Schritt 4 – Aufklärung zur ERCP</b> (durch einen Arzt, mit schriftlicher Einwilligung): „Der Abfluss Ihrer Galle ist verstopft. Wir gehen mit einem Schlauch durch den Mund bis in den Zwölffingerdarm und öffnen den Gallengang. Dabei bekommen Sie ein Schlafmittel. Bei etwa 3 bis 10 von 100 Patienten entzündet sich danach die Bauchspeicheldrüse, meistens leicht. Selten gibt es eine Blutung, ein Loch in der Darmwand oder eine Infektion.“ Danach fragen Sie: „Was haben Sie verstanden? Was möchten Sie noch wissen?“</p>
-<p class="kt"><b>Merke:</b> ERCP: aufklären über Pankreatitis, Blutung, Perforation, Cholangitis und Sedierung. Blutverdünner und INR vorher klären.</p>
-<p><b>Schritt 5 – Meldepflicht:</b> Bei <b>akuter Virushepatitis</b> melden Sie schon den <b>Verdacht</b>, dazu Erkrankung und Tod, namentlich an das Gesundheitsamt, unverzüglich und spätestens innerhalb von 24 Stunden (§ 6 IfSG). Den Erreger meldet das Labor (§ 7 IfSG). Beim ikterischen Patienten mit Durchfall und Verdacht auf Hepatitis A oder E: eigene Toilette, Händehygiene.</p>
-<p><b>Schritt 6 – Visite und Kontrolle:</b> täglich nach Urin- und Stuhlfarbe, Juckreiz, Fieber und Schlaf fragen; Bewusstsein prüfen; Bilirubin, INR und Entzündungswerte anfangs täglich. Nach erfolgreicher Ableitung fällt das Bilirubin langsam über Tage; die Haut bleibt oft noch länger gelb. Das erklären Sie dem Patienten, sonst glaubt er, der Eingriff habe versagt.</p>
-<p class="kt"><b>Merke:</b> Akute Virushepatitis: schon der Verdacht ist namentlich meldepflichtig, innerhalb von 24 Stunden.</p>
-<p><b>Schritt 7 – Schlechte Nachricht:</b> Der Verdacht auf Krebs wird nicht im Flur und nicht zwischen zwei Terminen besprochen. Ruhiger Raum, Angehörige auf Wunsch, kein Telefon. „Im Ultraschall sehen wir eine Veränderung an der Bauchspeicheldrüse, die den Gallengang verschließt. Ich mache mir Sorgen, dass es ein Tumor sein könnte. Sicher wissen wir es erst nach weiteren Untersuchungen.“ Dann schweigen und warten.</p>
-<p><b>Schritt 8 – Entlassung und Arztbrief:</b> Ursache des Ikterus, höchstes und letztes Bilirubin, INR, Bildbefunde, Eingriff mit Art des Stents (<b>Kunststoffstents müssen nach etwa 3 Monaten gewechselt oder entfernt werden</b>), abgesetzte Medikamente mit Warnung vor erneuter Gabe, ausstehende Befunde, nächster Termin. Warnhinweis an den Patienten: „Kommen Sie sofort wieder bei Fieber, Schüttelfrost oder wenn die Augen wieder gelb werden – der Stent kann verstopft sein.“</p>
+<table><tr><th>Muster</th><th>Werte</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Hämolyse</b></td><td>LDH ↑, Haptoglobin ↓, Retikulozyten ↑, oft Hb ↓</td><td>Direkter Coombs-Test, Blutausstrich</td></tr>
+<tr><td><b>Leberzellschaden</b></td><td>ALT und AST stark ↑ (über 1000 U/l bei Virus, Paracetamol, Schockleber)</td><td>Virusserologie, Paracetamolspiegel, INR</td></tr>
+<tr><td><b>Gallestau</b></td><td>AP und γ-GT ↑, direktes Bilirubin ↑</td><td>Sonographie</td></tr>
+<tr><td><b>Nur Bilirubin</b></td><td>Sonst alles normal</td><td>Hämolyse ausschließen, dann beruhigen (Gilbert)</td></tr></table>
+<p><b>De-Ritis-Quotient</b> (AST/ALT): unter 1 typisch für Virushepatitis und Fettleber, über 2 für Alkohol.</p>
+<p><b>Schritt 3 – Wie gut arbeitet die Leber?</b> INR (reagiert in 1–2 Tagen) und Albumin (Wochen), nicht die Transaminasen.</p>
+<p><b>Koller-Test:</b> Vitamin K i. v., Kontrolle nach etwa 24 Stunden. INR besser: Vitamin fehlte. INR bleibt hoch: Leber bildet keine Faktoren.</p>
+<ul><li><b>Aufnahmelabor zusätzlich:</b> Blutbild, Lipase, Kreatinin, Elektrolyte, Glukose, CRP, Urinstatus, Schwangerschaftstest. Bei Fieber: zwei Paar Blutkulturen <b>vor</b> dem Antibiotikum.</li>
+<li><b>Hepatitis-Serologie:</b> Anti-HAV-IgM, HBsAg, Anti-HBc, Anti-HCV, Hepatitis-E-Test.</li>
+<li><b>Antikörper:</b> AMA (PBC); ANA, SMA und IgG (AIH). Bei Jüngeren Coeruloplasmin (Morbus Wilson).</li></ul>
+<p><b>Schritt 4 – Sonographie: Sind die Gallenwege weit?</b> Am besten nach sechs Stunden nüchtern, im Notfall sofort.</p>
+<table><tr><th>Befund</th><th>Bedeutung</th></tr>
+<tr><td><b>Weit:</b> DHC über etwa 7 mm (ohne Gallenblase bis etwa 10 mm möglich), Doppelflinten-Phänomen</td><td>Verschluss: Stein oder Tumor?</td></tr>
+<tr><td><b>Normal</b></td><td>Meist Leber oder Blut; frischer Stein trotzdem möglich</td></tr>
+<tr><td><b>DHC und Pankreasgang weit</b> (Double-Duct-Zeichen)</td><td>Tumorverdacht Pankreaskopf oder Papille: CT</td></tr></table>
+<p><b>Schritt 5 – Ursache des Verschlusses:</b></p>
+<table><tr><th>Methode</th><th>Wofür?</th><th>Vorher beachten</th></tr>
+<tr><td><b>Endosonographie</b></td><td>Kleine Steine und Tumoren, Gewebeprobe</td><td>Nüchtern, Sedierung, Einwilligung</td></tr>
+<tr><td><b>MRCP</b></td><td>Steine, Engstellen, PSC; ohne Strahlung</td><td>Schrittmacher, Metall, Platzangst</td></tr>
+<tr><td><b>CT mit Kontrastmittel</b></td><td>Tumor: Ausbreitung, Gefäße, Metastasen</td><td>Kreatinin, Schilddrüse, Allergie, Metformin</td></tr>
+<tr><td><b>ERCP</b></td><td><b>Behandeln:</b> Stein holen, Stent legen</td><td>Nüchtern, INR, Thrombozyten, Blutverdünner, Aufklärung</td></tr></table>
+<p>Die ERCP löst bei 3–10 % eine <b>Pankreatitis</b> aus. CA 19-9 steigt schon durch den Stau und beweist keinen Krebs.</p>
+<p class="kt"><b>Merke:</b> MRCP und Endosonographie zum Schauen, ERCP zum Behandeln. Bei Tumorverdacht erst CT, dann Stent.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>Hämolyse</td><td>Anämie, LDH ↑, Haptoglobin ↓; kein Bilirubin im Urin</td></tr>
+<tr><td>Gilbert-Meulengracht</td><td>Nur indirektes Bilirubin gering ↑, nach Fasten</td></tr>
+<tr><td>Akute Virushepatitis</td><td>Erst grippeähnlich, dann gelb; ALT meist über 1000 U/l, höher als AST</td></tr>
+<tr><td>Alkoholhepatitis</td><td>AST meist unter 400 U/l, mehr als doppelt so hoch wie ALT</td></tr>
+<tr><td>Medikamentenschaden</td><td>Tage bis drei Monate nach Einnahme</td></tr>
+<tr><td>Schockleber</td><td>Nach Schock; ALT, AST, LDH extrem hoch, fallen in Tagen</td></tr>
+<tr><td>Choledocholithiasis</td><td><b>Kolik</b>, weiter DHC</td></tr>
+<tr><td>Akute Cholangitis</td><td>Wie Stein, <b>plus Fieber</b>, Schüttelfrost</td></tr>
+<tr><td>Akute Cholezystitis</td><td>Murphy positiv, Fieber, meist <b>kein</b> deutlicher Ikterus</td></tr>
+<tr><td>Pankreaskopfkarzinom</td><td><b>Schmerzlos</b>, Gewichtsverlust, Courvoisier, neuer Diabetes</td></tr>
+<tr><td>Primär biliäre Cholangitis (PBC)</td><td>Frau um 40–60, Juckreiz, AP ↑, <b>AMA positiv</b>; Gallenwege im Bild normal</td></tr>
+<tr><td>Primär sklerosierende Cholangitis (PSC)</td><td>Eher jüngerer Mann, <b>Colitis ulcerosa</b>, perlschnurartige Gänge, AMA negativ</td></tr></table>
+<p><b>Juckreiz ohne Ikterus und ohne Ausschlag:</b> Leberwerte, Kreatinin, Blutbild, Ferritin, Glukose und TSH prüfen.</p>
+<p class="kt"><b>Merke:</b> Kolik = Stein, Fieber = Cholangitis, schmerzlos = Tumor, AMA = PBC, Colitis ulcerosa = PSC.</p>` },
+    { h: '9. Therapie', html: `<p>Die Dringlichkeit bestimmt der Patient, nicht der Bilirubinwert.</p>
+<table><tr><th>Ursache</th><th>Behandlung</th></tr>
+<tr><td><b>Akute Cholangitis</b></td><td>Volumen, Blutkulturen, Antibiotikum, <b>ERCP mit Galleableitung</b></td></tr>
+<tr><td>Stein im Gallengang</td><td>ERCP mit Papillotomie und Steinextraktion, dann Gallenblase möglichst innerhalb von 72 Stunden entfernen (sonst neue Steine)</td></tr>
+<tr><td>Tumorverschluss</td><td>Tumorboard, Operation, wenn möglich; sonst Metallstent</td></tr>
+<tr><td>Medikamentenschaden</td><td>Sofort absetzen, Werte kontrollieren, melden; <b>erneute Gabe kann tödlich sein</b></td></tr>
+<tr><td>Paracetamolvergiftung</td><td>Acetylcystein i. v. so früh wie möglich</td></tr>
+<tr><td>Virushepatitis</td><td>A und E meist unterstützend; B und C nach Leitlinie antiviral</td></tr>
+<tr><td>Hämolyse</td><td>Auslöser meiden, Ursache behandeln, Transfusion bei Bedarf</td></tr></table>
+<p><b>Cholangitis:</b> Antibiotika allein reichen nicht, weil sie schlecht in den gestauten Gang kommen.</p>
+<ul><li><b>Standard:</b> Ceftriaxon 2 g i. v. 1×/Tag plus Metronidazol 500 mg i. v. 3×/Tag; bei Sepsis innerhalb der ersten Stunde.</li>
+<li><b>Sepsis, Stent oder Krankenhausinfektion:</b> Piperacillin/Tazobactam 4,5 g i. v. 3–4×/Tag. An die Niere anpassen; nicht bei schwerer Penicillinallergie.</li>
+<li><b>ERCP im septischen Schock:</b> so früh wie möglich, spätestens etwa 12 Stunden nach Stabilisierung.</li>
+<li><b>ERCP sonst:</b> möglichst innerhalb von 24 Stunden (deutsche S3-Leitlinie); die ESGE erlaubt je nach Schwere bis 72 Stunden.</li>
+<li><b>ERCP gelingt nicht:</b> Drainage durch die Haut (PTCD).</li>
+<li><b>Pankreatitis vorbeugen:</b> Diclofenac oder Indometacin 100 mg rektal zur ERCP. Nicht bei Allergie, schwerer Nierenschwäche, blutendem Ulkus.</li></ul>
+<table><tr><th>Folge der Cholestase</th><th>Mittel</th><th>Vorsicht</th></tr>
+<tr><td><b>Juckreiz</b></td><td><b>Colestyramin</b> 4 g 1–4×/Tag; danach Rifampicin 150–300 mg 1–2×/Tag, Naltrexon 50 mg/Tag oder Sertralin bis 100 mg/Tag</td><td>Andere Mittel mindestens 1 Stunde vorher oder 4–6 Stunden danach. Wirkt nicht bei völligem Verschluss. Rifampicin: Leberwerte kontrollieren</td></tr>
+<tr><td><b>INR hoch</b> durch Vitamin-K-Mangel</td><td><b>Phytomenadion</b> (Vitamin K) 10 mg langsam i. v.</td><td>Selten schwere Allergie; wirkt nach 6–12 Stunden; Tropfen wirken ohne Galle schlecht</td></tr></table>
+<ul><li><span class="tag new">NEU</span> Bei Juckreiz durch PSC nennt die S3-Leitlinie 2025 Bezafibrat oder Rifampicin zuerst (off-label).</li>
+<li><b>PBC:</b> Ursodeoxycholsäure 13–15 mg/kg/Tag lebenslang. Reicht das nach etwa einem Jahr nicht, entscheidet das Leberzentrum über ein zweites Mittel.</li>
+<li><b>PSC:</b> Engstellen weiten, nach Gallengangs- und Darmkrebs suchen.</li></ul>
+<p class="kt"><b>Merke:</b> Gestaute, infizierte Galle muss abfließen.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme (Triage):</b> Gelb plus Fieber, Verwirrtheit oder niedriger Blutdruck: sofort ein Arzt. Zugang, Leberlabor, Gerinnung, Urinstreifen, nüchtern lassen.</li>
+<li><b>Sonographie anmelden</b> mit konkreter Frage: „Schmerzloser Ikterus seit 3 Wochen. Gallenwege weit? Raumforderung im Pankreaskopf?“</li>
+<li><b>Oberarzt sofort:</b> Cholangitis, Verwirrtheit, INR über 1,5 ohne Blutverdünner, Paracetamolvergiftung, Hb-Abfall. <b>Am selben Tag:</b> weite Gallenwege, Tumorverdacht.</li>
+<li><b>Am Telefon:</b> „58-Jähriger, Cholangitis bei Gangstein, Temperatur 39,2, RR 95 zu 60. Antibiotikum läuft. Ich bitte um dringliche ERCP und Intensivplatz.“</li>
+<li><b>ERCP aufklären:</b> „Ihr Gallenabfluss ist verstopft. Wir öffnen ihn mit einem Schlauch durch den Mund. Sie bekommen ein Schlafmittel.“</li>
+<li><b>Risiken nennen:</b> „Bei 3 bis 10 von 100 entzündet sich die Bauchspeicheldrüse. Selten gibt es Blutung, ein Loch im Darm oder eine Infektion.“</li>
+<li><b>Meldepflicht:</b> akute Virushepatitis schon bei <b>Verdacht</b> namentlich, innerhalb von 24 Stunden (§ 6 IfSG). Den Erreger meldet das Labor (§ 7 IfSG).</li>
+<li><b>Visite:</b> Farben, Juckreiz, Fieber, Bewusstsein; Bilirubin und INR anfangs täglich.</li>
+<li><b>Krebsverdacht</b> in Ruhe besprechen: „Es könnte ein Tumor sein. Sicher wissen wir es erst nach weiteren Untersuchungen.“</li>
+<li><b>Arztbrief:</b> Ursache, Werte, abgesetzte Mittel, Art des Stents. <b>Kunststoffstents nach etwa 3 Monaten wechseln oder entfernen.</b></li></ol>
 <p class="kt"><b>Merke:</b> Stent + Fieber oder neuer Ikterus = Stentverschluss mit Cholangitis, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Woran Sie ihn erkennen</th><th>Was Sie tun</th></tr>
-<tr><td><b>Biliäre Sepsis</b> (schwere Cholangitis)</td><td>Fieber, Schüttelfrost, Hypotonie, Verwirrtheit, Laktat ↑</td><td>Oberarzt, Blutkulturen, Antibiotikum innerhalb einer Stunde, Volumen (→ Thema Sepsis), dringliche ERCP, Intensivstation</td></tr>
-<tr><td><b>Akutes Leberversagen</b></td><td>Ikterus, INR ≥ 1,5 <b>und</b> Bewusstseinsstörung ohne vorherige Leberkrankheit</td><td>Intensivstation, Glukose stündlich, Paracetamolspiegel, Acetylcystein großzügig, <b>früh mit einem Transplantationszentrum telefonieren</b></td></tr>
-<tr><td><b>Schwere Hämolyse</b></td><td>rascher Hb-Abfall, dunkler Urin, Rückenschmerz, Nierenversagen</td><td>Auslöser stoppen, Volumen, Hämatologie, Transfusion vorbereiten; läuft gerade Blut: <b>sofort abstellen</b></td></tr>
-<tr><td><b>Blutung bei Vitamin-K-Mangel</b></td><td>Nasenbluten, Hämatome, INR ↑</td><td>Vitamin K i. v.; bei lebensbedrohlicher Blutung zusätzlich Prothrombinkomplex (PPSB)</td></tr>
-<tr><td><b>Kernikterus</b> beim Neugeborenen</td><td>gelb, trinkschwach, schlapp, schrilles Schreien, Überstrecken</td><td>sofort Kinderklinik: Phototherapie, notfalls Austauschtransfusion</td></tr></table>
-<p class="kt"><b>Merke:</b> Beim akuten Leberversagen sinkt der Blutzucker, weil die Leber keine Glukose mehr liefert – engmaschig messen.</p>
-<p><b>Neugeborene:</b> Ein leichter Ikterus zwischen dem 3. und 10. Lebenstag ist häufig und meist harmlos, weil das Leberenzym noch unreif ist. <b>Nie harmlos</b> sind: gelb in den ersten 24 Stunden (Blutgruppenunverträglichkeit, Morbus haemolyticus neonatorum), länger als zwei Wochen gelb oder <b>erhöhtes direktes Bilirubin mit hellem Stuhl</b> – dahinter kann eine Gallengangsatresie stecken, die früh operiert werden muss. Indirektes Bilirubin ist fettlöslich, überwindet die unreife Blut-Hirn-Schranke und schädigt die Basalganglien. Blaues Licht (Phototherapie) macht es wasserlöslich.</p>
-<p><b>Schwangere:</b> Juckreiz an Handflächen und Fußsohlen im letzten Drittel → Gallensäuren bestimmen (Schwangerschaftscholestase, Risiko für das Kind). Ikterus mit hohem Blutdruck, Oberbauchschmerz und niedrigen Thrombozyten → <b>HELLP-Syndrom</b>, sofort Geburtshilfe.</p>
-<p class="kt"><b>Merke:</b> Ikterus am ersten Lebenstag und Ikterus in der Schwangerschaft gelten als gefährlich, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> „Ikterus ist ein Leitsymptom. Ich schließe zuerst einen Notfall aus und teile dann in prä-, intra- und posthepatisch ein.“</p>
-<ol><li><b>Notfall?</b> Fieber, Schock, Verwirrtheit, hohe INR.</li>
-<li><b>Anamnese:</b> Urin- und Stuhlfarbe, Schmerz, Gewicht, Medikamente, Alkohol, Reisen.</li>
-<li><b>Labor:</b> direktes und indirektes Bilirubin, dann das Muster.</li>
-<li><b>Sonographie:</b> Gallenwege weit oder nicht?</li>
-<li><b>Danach gezielt:</b> MRCP, Endosonographie oder CT; ERCP zur Behandlung; Therapie der Ursache.</li></ol>
-<p><b>Beliebte Nachfragen:</b> „Warum ist der Urin bei Hämolyse nicht bierbraun?“ – Indirektes Bilirubin hängt am Albumin und passiert den Nierenfilter nicht. „Warum ist die INR beim Verschluss erhöht?“ – Ohne Galle kein Vitamin K; Koller-Test. „Was ist das Courvoisier-Zeichen?“ – schmerzlose, pralle Gallenblase mit Ikterus, Verdacht auf Tumor. „MRCP oder ERCP?“ – Schauen oder Behandeln. „Was sehen Sie bei der Hämolyse im Urin?“ – mehr Urobilinogen, kein Bilirubin; bei Zerfall in den Gefäßen auch Hämoglobin.</p>
-<p><b>Typische Fehler:</b> sofort „ERCP“ sagen statt Sonographie; Medikamente vergessen; bei Fieber und Ikterus auf Laborwerte warten; Gilbert-Meulengracht annehmen, ohne eine Hämolyse auszuschließen; CA 19-9 als Beweis für Krebs werten; Transaminasen als Maß der Leberleistung bezeichnen.</p>
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Erkennen</th><th>Tun</th></tr>
+<tr><td><b>Biliäre Sepsis</b></td><td>Fieber, Hypotonie, Verwirrtheit, Laktat ↑</td><td>Oberarzt, Blutkulturen, Antibiotikum innerhalb einer Stunde, Volumen, dringliche ERCP, Intensivstation</td></tr>
+<tr><td><b>Akutes Leberversagen</b></td><td>Ikterus, INR ≥ 1,5 <b>und</b> Bewusstseinsstörung ohne vorherige Leberkrankheit</td><td>Intensivstation, Glukose stündlich, Paracetamolspiegel, Acetylcystein großzügig, <b>früh Transplantationszentrum anrufen</b></td></tr>
+<tr><td><b>Schwere Hämolyse</b></td><td>Hb-Abfall, dunkler Urin, Rückenschmerz</td><td>Auslöser stoppen, laufende Transfusion <b>sofort abstellen</b>, Volumen, Hämatologie</td></tr>
+<tr><td><b>Blutung bei Vitamin-K-Mangel</b></td><td>Nasenbluten, Hämatome, INR ↑</td><td>Vitamin K i. v.; lebensbedrohlich: zusätzlich PPSB</td></tr>
+<tr><td><b>HELLP-Syndrom</b> (Schwangere)</td><td>Hoher Blutdruck, Oberbauchschmerz, Thrombozyten ↓</td><td>Sofort Geburtshilfe</td></tr>
+<tr><td><b>Kernikterus</b> (Neugeborene)</td><td>Trinkschwach, schlapp, schrilles Schreien</td><td>Kinderklinik: Phototherapie, notfalls Austauschtransfusion</td></tr></table>
+<ul><li><b>Neugeborene:</b> Leichter Ikterus vom 3. bis 10. Lebenstag ist meist harmlos, weil das Leberenzym unreif ist.</li>
+<li><b>Nie harmlos:</b> gelb in den ersten 24 Stunden, länger als zwei Wochen, oder direktes Bilirubin ↑ mit hellem Stuhl (Gallengangsatresie, früh operieren).</li>
+<li><b>Schwangere mit Juckreiz</b> an Handflächen und Fußsohlen: Gallensäuren bestimmen (Schwangerschaftscholestase).</li></ul>
+<p class="kt"><b>Merke:</b> Beim akuten Leberversagen sinkt der Blutzucker, weil die Leber keine Glukose mehr liefert.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Notfall ausschließen → Anamnese → direktes oder indirektes Bilirubin → Labormuster → Sonographie: Gallenwege weit? → MRCP, Endosonographie oder CT → ERCP zur Behandlung.</p>
+<ul><li>„Warum ist der Urin bei Hämolyse nicht bierbraun?“ – Indirektes Bilirubin hängt am Albumin und passiert den Nierenfilter nicht.</li></ul>
+<p><b>Häufige Fehler:</b> ERCP vor Sonographie, bei Fieber auf Laborwerte warten, Transaminasen als Leberleistung.</p>
 <p class="kt"><b>Merke:</b> Erster Satz: „Ikterus ist ein Leitsymptom – ich unterscheide prä-, intra- und posthepatische Ursachen.“</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AIH</dt><dd>Autoimmunhepatitis</dd><dt>ALT / AST</dt><dd>Alanin- / Aspartat-Aminotransferase (früher GPT / GOT)</dd><dt>AMA / ANA / SMA</dt><dd>antimitochondriale / antinukleäre Antikörper / Antikörper gegen glatte Muskulatur</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DHC</dt><dd>Ductus hepatocholedochus</dd><dt>ERCP</dt><dd>endoskopische retrograde Cholangiopankreatikographie</dd><dt>G6PD</dt><dd>Glukose-6-Phosphat-Dehydrogenase</dd><dt>γ-GT</dt><dd>Gamma-Glutamyltransferase</dd><dt>HAV / HBsAg / HBc / HCV</dt><dd>Hepatitis-A-Virus / Hepatitis-B-Oberflächenantigen / Hepatitis-B-Core / Hepatitis-C-Virus</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>HELLP</dt><dd>Hämolyse, erhöhte Leberwerte, niedrige Thrombozyten</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>MRCP</dt><dd>Magnetresonanz-Cholangiopankreatikographie</dd><dt>PBC / PSC</dt><dd>primär biliäre / primär sklerosierende Cholangitis</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat</dd><dt>PTCD</dt><dd>perkutane transhepatische Cholangiodrainage</dd><dt>RR</dt><dd>Blutdruck nach Riva-Rocci</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
   ],

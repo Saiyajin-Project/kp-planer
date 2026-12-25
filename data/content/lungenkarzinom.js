@@ -16,316 +16,168 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 57–59', 'Lernkarten S. 300–304', '444 S. 210–214 (handschriftliche TNM-/Stadienskizzen)', 'Lehrbuch KP Medizin S. 34, 172', 'Radiologie und Strahlenschutz S. 15–17'],
   lecture: [
-    {
-      h: '1. Einführung',
-      html: `<p>Das <b>Lungenkarzinom</b> (Bronchialkarzinom, Lungenkrebs) ist ein bösartiger Tumor, der von den Zellen der Bronchien oder der Lungenbläschen ausgeht. In Deutschland erkranken jedes Jahr rund 57.000 Menschen daran. Es ist bei Männern die häufigste und bei Frauen die zweithäufigste Krebstodesursache. Der wichtigste Grund ist das Rauchen: Etwa neun von zehn Erkrankungen hängen damit zusammen.</p>
-<p class="kt"><b>Merke:</b> Lungenkrebs ist häufig, tödlich und in den meisten Fällen durch Rauchen verursacht – deshalb gehört zu jeder Anamnese die Frage nach den Packungsjahren.</p>
-<p><b>Warum das Thema für Sie so wichtig ist:</b> Das Lungenkarzinom macht <b>keine Frühsymptome</b>. Die meisten Patienten kommen erst, wenn der Tumor schon gestreut hat; dann ist er nicht mehr heilbar. Heilbar ist er fast nur, wenn er früh und oft zufällig entdeckt wird – zum Beispiel als <b>Rundherd</b> im Röntgenbild, das eigentlich wegen etwas anderem gemacht wurde. Als Assistenzarzt sind Sie oft derjenige, der so einen Befund als Erster liest. Ihre Aufgaben sind dann: den Befund ernst nehmen, die Abklärung Schritt für Schritt organisieren, den Patienten in der <b>Tumorkonferenz</b> vorstellen und ihn – meist zusammen mit dem Oberarzt – über eine schwere Diagnose aufklären. Genau diese Schritte fragt auch der Prüfer.</p>
-<p class="kt"><b>Merke:</b> Vier Kernaufgaben: Rundherd richtig abklären, Histologie und Stadium sichern, Therapie in der Tumorkonferenz festlegen, die Diagnose einfühlsam und klar mitteilen.</p>`
-    },
-    {
-      h: '2. Grundlagen',
-      html: `<p><b>Grundlagenwissen – Bronchialbaum und Lage:</b> Die Luftröhre (Trachea) teilt sich an der Karina in den rechten und linken Hauptbronchus, diese in Lappen-, Segment- und immer kleinere Bronchien bis zu den Alveolen. Ein Tumor in den großen, <b>hilusnahen</b> Bronchien heißt <b>zentral</b>; er ist mit dem Bronchoskop erreichbar und verlegt früh einen Bronchus. Ein Tumor in der Lungenperipherie heißt <b>peripher</b>; er macht lange keine Beschwerden und wird eher mit einer Nadel durch die Brustwand oder operativ erreicht. Die rechte Lunge hat drei Lappen (10 Segmente), die linke zwei Lappen (9 Segmente, abhängig von der Zählweise 8–10) – wichtig, wenn später berechnet wird, wie viel Lunge nach einer Operation übrig bleibt.</p>
-<p class="kt"><b>Merke:</b> Zentral = bronchoskopisch erreichbar, früh Bronchusverlegung; peripher = lange stumm, Punktion durch die Brustwand oder Operation.</p>
-<p><b>Lymphabfluss – Grundlage der N-Kategorie:</b> Lymphe fließt von der Lunge zuerst zu den Lymphknoten im Lungengewebe und am Lungenhilus (gleiche Seite = <b>N1</b>), dann ins Mediastinum, den Raum zwischen den Lungen (gleiche Seite oder unter der Karina = <b>N2</b>), und schließlich zur Gegenseite oder in die Lymphknoten über dem Schlüsselbein (supraklavikulär = <b>N3</b>). Je weiter der Tumor auf diesem Weg gekommen ist, desto weniger hilft eine Operation allein. Darum ist die Frage „Sind die mediastinalen Lymphknoten befallen?“ die wichtigste Frage beim nicht-kleinzelligen Karzinom ohne Fernmetastasen.</p>
-<p class="kt"><b>Merke:</b> N1 hilär, N2 mediastinal gleiche Seite, N3 Gegenseite oder supraklavikulär – der mediastinale Lymphknotenstatus entscheidet oft über Operation oder Radiochemotherapie.</p>
-<p><b>Nachbarstrukturen – warum der Tumor bestimmte Symptome macht:</b> Der <b>N. laryngeus recurrens</b> (Stimmbandnerv) zieht links um den Aortenbogen und läuft damit nah an den linken Hilus- und Mediastinallymphknoten → Heiserkeit spricht für einen Befall dort. Der <b>N. phrenicus</b> versorgt das Zwerchfell → Zwerchfellhochstand. Die <b>V. cava superior</b> bringt das Blut aus Kopf und Armen zum Herzen → obere Einflussstauung bei Kompression. In der Lungenspitze liegen der <b>Plexus brachialis</b> (Armnerven) und das <b>Ganglion stellatum</b> (Sympathikus für Auge und Gesicht).</p>
-<p class="kt"><b>Merke:</b> Heiserkeit, Zwerchfellhochstand, gestaute Halsvenen und Horner-Syndrom zeigen, dass der Tumor in Nachbarstrukturen eingewachsen ist – meist ein fortgeschrittenes Stadium.</p>
-<p><b>Histologische Einteilung:</b> Für Therapie und Prognose ist die wichtigste Frage: kleinzellig oder nicht-kleinzellig?</p>
-<table><tr><th>Typ</th><th>Anteil</th><th>Typisch</th><th>Warum wichtig</th></tr>
-<tr><td>Adenokarzinom (NSCLC)</td><td>ca. 40–50 %</td><td>peripher; auch bei Nichtrauchern und Frauen; oft Drüsen- und Schleimbildung</td><td>häufig behandelbare Treibermutationen (z. B. EGFR, ALK)</td></tr>
-<tr><td>Plattenepithelkarzinom (NSCLC)</td><td>ca. 25–30 %</td><td>zentral; fast immer Raucher; kann zerfallen (Kaverne)</td><td>Paraneoplasie Hyperkalzämie; bestimmte Chemotherapien (Pemetrexed) wirken nicht</td></tr>
-<tr><td>Großzelliges Karzinom (NSCLC)</td><td>wenige %</td><td>peripher, rasch wachsend</td><td>wird wie NSCLC behandelt</td></tr>
-<tr><td>Kleinzelliges Karzinom (SCLC)</td><td>ca. 13–15 %</td><td>zentral, fast nur Raucher, neuroendokrin, wächst sehr schnell, streut früh</td><td>meist bei Diagnose schon metastasiert; Paraneoplasien (SIADH, ACTH, Lambert-Eaton); anfangs sehr chemo- und strahlenempfindlich</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst die Histologie (SCLC oder NSCLC, beim NSCLC zusätzlich Adeno oder Plattenepithel), dann das Stadium – beides zusammen bestimmt die Therapie.</p>
-<p><b>Packungsjahre (pack years) berechnen:</b> Packungen pro Tag × Raucherjahre. Beispiel: 1,5 Packungen täglich über 30 Jahre = 45 Packungsjahre. Eine Packung entspricht 20 Zigaretten. Das Risiko steigt mit Menge und Dauer; nach einem Rauchstopp sinkt es über viele Jahre, erreicht aber nie ganz das Niveau eines Nichtrauchers.</p>
-<p class="kt"><b>Merke:</b> Packungsjahre = Packungen/Tag × Jahre; in der Prüfung immer ausrechnen und dokumentieren.</p>`
-    },
-    {
-      h: '3. Krankheitsverständnis',
-      html: `<p><b>Wie Krebs in der Lunge entsteht – einfach erklärt:</b> Tabakrauch enthält mehr als 70 krebserregende Stoffe. Sie schädigen das Erbgut (DNA) der Bronchialschleimhaut bei jedem Zug ein wenig. Meist repariert die Zelle das. Über Jahrzehnte sammeln sich aber Fehler an, bis eine Zelle sich ungebremst teilt. Die ganze Schleimhaut ist geschädigt („Feldkanzerisierung“) – darum können auch Zweittumoren entstehen. Weitere Ursachen wirken ähnlich: Radon (radioaktives Gas aus dem Boden, in Deutschland die zweithäufigste Ursache), Asbest, Quarzstaub, Arsen, Chrom, Nickel, Feinstaub, Passivrauchen und Narben nach Lungenerkrankungen.</p>
-<p class="kt"><b>Merke:</b> Rauchen schädigt die ganze Schleimhaut, nicht nur eine Stelle – deshalb Rauchstopp auch nach erfolgreicher Operation.</p>
-<p><b>Treibermutationen – warum Nichtraucher anders sind:</b> Bei Adenokarzinomen, besonders bei Nichtrauchern, Frauen und Patienten aus Ostasien, wird das Wachstum oft von <b>einer einzigen</b> Genveränderung angetrieben, zum Beispiel einer aktivierenden EGFR-Mutation oder einer ALK-Umlagerung. Die Tumorzelle hängt dann von diesem einen Signal ab. Blockiert man es mit einer Tablette (Tyrosinkinase-Hemmer), schrumpft der Tumor oft deutlich. Darum wird das Tumorgewebe molekular untersucht, bevor die Therapie festgelegt wird.</p>
-<p class="kt"><b>Merke:</b> Treibermutation gefunden → zielgerichtete Tablette statt (oder vor) Chemotherapie; deshalb nie ohne Molekularpathologie behandeln, wenn sie die Therapie ändern kann.</p>
-<p><b>Wie der Tumor dem Immunsystem entkommt:</b> Abwehrzellen (T-Zellen) können Tumorzellen erkennen und töten. Viele Tumoren tragen aber das Eiweiß <b>PD-L1</b>; es bindet an den Rezeptor <b>PD-1</b> auf der T-Zelle und schaltet sie ab – wie ein Bremspedal. Immuntherapeutika (Checkpoint-Hemmer) blockieren diese Bremse; das Immunsystem greift wieder an. Die Kehrseite: Es greift dann manchmal auch gesundes Gewebe an (immunvermittelte Nebenwirkungen, Abschnitt 9).</p>
-<p class="kt"><b>Merke:</b> Viel PD-L1 auf dem Tumor = Immuntherapie wirkt meist besser; Nebenwirkungen sind Autoimmunentzündungen (Lunge, Darm, Leber, Schilddrüse).</p>
-<p><b>Wachstum und Ausbreitung:</b> Ein Tumor wächst zunächst lokal und verlegt Bronchien (Atelektase, Retentionspneumonie), wächst in Pleura, Brustwand oder Mediastinum ein, streut über die Lymphe in Hilus und Mediastinum und über das Blut in <b>Gehirn, Knochen, Leber und Nebennieren</b>. Die Volumenverdopplungszeit (Zeit, in der sich das Volumen verdoppelt) liegt bei einem bösartigen soliden Rundherd typischerweise bei 20 bis 400 Tagen. Wächst ein solider Herd über zwei Jahre gar nicht, ist er fast sicher gutartig; verdoppelt er sich in wenigen Tagen, ist es eher eine Entzündung.</p>
-<p class="kt"><b>Merke:</b> Metastasen typisch in Gehirn, Knochen, Leber, Nebennieren; ein seit zwei Jahren unveränderter solider Rundherd ist praktisch immer gutartig.</p>
-<p><b>Paraneoplasien – Fernwirkungen ohne Metastase:</b> Manche Tumoren bilden Hormone oder lösen Antikörper aus. Das kleinzellige Karzinom stammt von neuroendokrinen Zellen ab und bildet deshalb oft <b>ADH</b> (Wasser wird zurückgehalten → Verdünnungshyponatriämie, SIADH) oder <b>ACTH</b> (Cushing-Syndrom mit Hypokaliämie, Hypertonie, Hyperglykämie). Antikörper gegen Kalziumkanäle an der Nervenendigung verursachen das <b>Lambert-Eaton-Syndrom</b>. Das Plattenepithelkarzinom bildet <b>PTHrP</b>, ein parathormonähnliches Eiweiß → Hyperkalzämie. Paraneoplasien können dem Tumornachweis um Monate vorausgehen.</p>
-<p class="kt"><b>Merke:</b> Unklare Hyponatriämie, neu aufgetretenes Cushing-Syndrom oder Hyperkalzämie beim Raucher → an Lungenkarzinom denken und den Thorax bildgebend untersuchen.</p>`
-    },
-    {
-      h: '4. Klinik',
-      html: `<p>Das Lungenkarzinom hat <b>keine Frühsymptome</b>. Die Lunge selbst hat keine Schmerzfasern; Beschwerden entstehen erst, wenn der Tumor einen Bronchus reizt oder verlegt, in Nachbarorgane einwächst oder gestreut hat. Die folgende Tabelle ordnet die Symptome ihrer Ursache zu.</p>
-<table><tr><th>Symptom</th><th>Warum es entsteht</th><th>Was es Ihnen sagt</th></tr>
-<tr><td>Husten über 4 Wochen oder veränderter „Raucherhusten“</td><td>Tumor reizt die Bronchialschleimhaut</td><td>beim Raucher immer abklären (Röntgen-Thorax)</td></tr>
-<tr><td>Hämoptysen (Blut im Auswurf)</td><td>Tumor zerfällt oder arrodiert kleine Gefäße</td><td>Warnsymptom, schon einmalig abklärungsbedürftig</td></tr>
-<tr><td>Atemnot</td><td>Bronchusverlegung, Erguss, Lymphangiosis</td><td>oft fortgeschritten</td></tr>
-<tr><td>Wiederkehrende Pneumonie am selben Ort</td><td>Retentionspneumonie hinter einem verlegten Bronchus</td><td>Infiltrat, das sich nicht zurückbildet → CT, Bronchoskopie</td></tr>
-<tr><td>Thoraxschmerz</td><td>Einwachsen in Pleura, Brustwand, Rippen</td><td>lokal fortgeschritten (T3/T4)</td></tr>
-<tr><td>Heiserkeit</td><td>Lähmung des N. recurrens</td><td>meist mediastinaler Befall, eher links</td></tr>
-<tr><td>Gestaute Hals- und Brustvenen, geschwollenes Gesicht</td><td>Kompression der V. cava superior (obere Einflussstauung)</td><td>Notfall, Abschnitt 11</td></tr>
-<tr><td>Schluckstörung</td><td>Druck auf die Speiseröhre</td><td>mediastinale Tumormasse</td></tr>
-<tr><td>Gewichtsverlust, Nachtschweiß, Fieber</td><td>B-Symptomatik durch Botenstoffe des Tumors</td><td>fortgeschrittene Erkrankung</td></tr>
-<tr><td>Kopfschmerz, Krampfanfall, Lähmung, Wesensänderung</td><td>Hirnmetastasen</td><td>MRT des Schädels</td></tr>
-<tr><td>Knochenschmerz, pathologische Fraktur</td><td>Knochenmetastasen</td><td>bei Rückenschmerz mit neurologischen Ausfällen an Rückenmarkskompression denken</td></tr></table>
-<p class="kt"><b>Merke:</b> Husten über 4 Wochen, Hämoptysen oder eine nicht heilende Pneumonie beim Raucher sind bis zum Beweis des Gegenteils tumorverdächtig.</p>
-<p><b>Pancoast-Tumor (Sonderform):</b> Ein peripherer Tumor in der <b>Lungenspitze</b> wächst früh in seine Umgebung: in den Plexus brachialis (Schulter-Arm-Schmerz, Schwäche und Gefühlsstörung der Hand, typisch an der Ellenseite), in den Halssympathikus (<b>Horner-Syndrom</b>: Ptosis = hängendes Lid, Miosis = enge Pupille, Enophthalmus = eingesunkenes Auge, oft auch weniger Schwitzen im Gesicht auf derselben Seite) und in die oberen Rippen. Husten fehlt oft. Viele Patienten werden deshalb zuerst orthopädisch wegen „Schulterschmerzen“ behandelt.</p>
-<p class="kt"><b>Merke:</b> Schulter-Arm-Schmerz plus Horner-Syndrom beim Raucher → Pancoast-Tumor; die Lungenspitze im Röntgenbild genau ansehen.</p>
-<p><b>Paraneoplastische Syndrome im Überblick:</b></p>
-<table><tr><th>Syndrom</th><th>Typischer Tumor</th><th>Befund</th></tr>
-<tr><td>SIADH</td><td>kleinzellig</td><td>Hyponatriämie, Verwirrtheit, Übelkeit, Krampfanfall</td></tr>
-<tr><td>Ektopes ACTH (Cushing)</td><td>kleinzellig</td><td>Hypokaliämie, Hypertonie, Hyperglykämie, Muskelschwäche (oft ohne typisches Cushing-Aussehen, weil es schnell geht)</td></tr>
-<tr><td>Lambert-Eaton-Syndrom</td><td>kleinzellig</td><td>Schwäche der rumpfnahen Beinmuskeln, bei wiederholter Anstrengung kurz besser; Mundtrockenheit, abgeschwächte Reflexe</td></tr>
-<tr><td>Hyperkalzämie (PTHrP)</td><td>Plattenepithel</td><td>Durst, viel Urin, Verstopfung, Verwirrtheit, Herzrhythmusstörungen</td></tr>
-<tr><td>Hypertrophe Osteoarthropathie (Pierre-Marie-Bamberger)</td><td>NSCLC</td><td>Trommelschlegelfinger, Uhrglasnägel, schmerzhafte Knochenhautverdickung</td></tr>
-<tr><td>Neurologische Syndrome (z. B. Anti-Hu-Antikörper)</td><td>kleinzellig</td><td>Kleinhirnstörung, sensible Neuropathie, Enzephalitis</td></tr>
-<tr><td>Thromboseneigung (Trousseau-Syndrom)</td><td>alle, v. a. Adeno</td><td>wiederkehrende oder wandernde Thrombosen, Lungenembolie</td></tr></table>
-<p class="kt"><b>Merke:</b> SCLC macht Hormone (ADH, ACTH) und Lambert-Eaton; Plattenepithel macht Hyperkalzämie – „Platte stellt Kalzium parat“.</p>`
-    },
-    {
-      h: '5. Anamnese',
-      html: `<p>Die Anamnese hat beim Tumorverdacht drei Ziele: Wie wahrscheinlich ist ein Tumor? Gibt es Hinweise auf Ausbreitung oder Paraneoplasie? Wie belastbar ist der Patient (für Operation oder Chemotherapie)? Sprechen Sie in einfacher Sprache und nennen Sie das Wort „Krebs“ nicht, bevor die Diagnose gesichert ist – fragen Sie aber offen nach den Sorgen des Patienten.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Husten</td><td>„Seit wann husten Sie? Hat sich Ihr Husten in letzter Zeit verändert – häufiger, anders, zu anderen Tageszeiten?“</td><td>neuer oder veränderter Husten über 4 Wochen = Warnzeichen</td></tr>
-<tr><td>Blut</td><td>„Haben Sie schon einmal Blut abgehustet? Wie viel – Fäden, ein Teelöffel, eine Tasse? Wie oft?“</td><td>Menge einschätzen: viel Blut = Notfall</td></tr>
-<tr><td>Atemnot und Schmerz</td><td>„Bekommen Sie schlechter Luft als früher? Wie viele Stockwerke schaffen Sie ohne Pause? Haben Sie Schmerzen in Brust, Schulter oder Arm?“</td><td>Belastbarkeit (wichtig für die Operabilität); Schulter-Arm-Schmerz → Pancoast</td></tr>
-<tr><td>Stimme und Schlucken</td><td>„Ist Ihre Stimme heiser geworden? Bleibt Ihnen das Essen im Hals stecken?“</td><td>Recurrensparese, mediastinale Ausbreitung</td></tr>
-<tr><td>B-Symptomatik</td><td>„Haben Sie ungewollt abgenommen? Wie viel in welcher Zeit? Schwitzen Sie nachts so stark, dass Sie den Schlafanzug wechseln müssen? Hatten Sie Fieber?“</td><td>Gewichtsverlust &gt; 10 % in 6 Monaten = B-Symptom</td></tr>
-<tr><td>Metastasen-Hinweise</td><td>„Haben Sie neue Kopfschmerzen, Sehstörungen, Lähmungen oder einen Krampfanfall gehabt? Haben Sie Knochen- oder Rückenschmerzen, besonders nachts?“</td><td>Hirn- und Knochenmetastasen; Rückenschmerz + Taubheit/Schwäche der Beine = Notfall</td></tr>
-<tr><td>Rauchen</td><td>„Rauchen Sie oder haben Sie früher geraucht? Wie viele Zigaretten am Tag, seit welchem Alter? Wann haben Sie aufgehört?“</td><td>Packungsjahre ausrechnen; aktueller Raucher → Rauchstopp anbieten</td></tr>
-<tr><td>Beruf und Umwelt</td><td>„Was haben Sie beruflich gemacht – und zwar Ihr ganzes Leben lang? Hatten Sie mit Asbest, Staub, Chemikalien zu tun, z. B. auf dem Bau, als Dachdecker, in der Werft, im Bergbau?“</td><td>Asbest, Quarz, Radon (Uranbergbau) → Berufskrankheit, Meldung (Abschnitt 10)</td></tr>
-<tr><td>Vorerkrankungen</td><td>„Welche Erkrankungen haben Sie? Hatten Sie schon einmal Krebs? Tuberkulose? Haben Sie Herz- oder Lungenprobleme?“</td><td>Metastase eines anderen Tumors? alte Tuberkulose-Narbe? Komorbidität für die Operation</td></tr>
-<tr><td>Medikamente</td><td>„Welche Medikamente nehmen Sie, auch Blutverdünner?“</td><td>Antikoagulanzien vor Biopsie pausieren</td></tr>
-<tr><td>Familie und sozial</td><td>„Hatte jemand in Ihrer Familie Lungenkrebs? Wer lebt mit Ihnen zusammen? Wer unterstützt Sie?“</td><td>Versorgung, Ansprechpartner, wer beim Diagnosegespräch dabei sein soll</td></tr>
-<tr><td>Vorstellungen und Sorgen</td><td>„Haben Sie sich selbst schon Gedanken gemacht, woher die Beschwerden kommen? Was beschäftigt Sie am meisten?“</td><td>bereitet das spätere Gespräch über die Diagnose vor</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer Packungsjahre, die vollständige Berufsanamnese (Asbest!), B-Symptome und Hinweise auf Hirn- oder Knochenmetastasen erfragen.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Hämoptysen“ → „Blut beim Abhusten“; „B-Symptomatik“ → „Gewichtsverlust, Nachtschweiß, Fieber“; „Raumforderung“ oder „Rundherd“ → „ein Schatten in der Lunge, den wir genauer untersuchen müssen“; „Biopsie“ → „eine kleine Gewebeprobe“; „Metastase“ → „Absiedlung“ oder „Tochtergeschwulst“. Dokumentiert wird in Fachsprache, z. B.: „Seit 6 Wochen trockener Reizhusten, einmalig Hämoptysen (blutig tingiertes Sputum), Gewichtsverlust von 4 kg in 3 Monaten, kein Nachtschweiß. Aktiver Raucher, 45 py. Berufsanamnese: 30 Jahre Dachdecker mit Asbestexposition.“</p>
-<p class="kt"><b>Merke:</b> Beim Tumorverdacht in Alltagssprache sprechen, Begriffe wie „Krebs“ erst nach gesicherter Diagnose – aber nie lügen, wenn der Patient direkt fragt: „Das ist möglich; deshalb untersuchen wir es jetzt gründlich.“</p>`
-    },
-    {
-      h: '6. Körperliche Untersuchung',
-      html: `<p>Die Untersuchung ist beim frühen Lungenkarzinom oft normal. Sie suchen gezielt nach Zeichen der Ausbreitung und schätzen ein, wie belastbar der Patient ist.</p>
-<table><tr><th>Was</th><th>Wie</th><th>Bedeutung</th></tr>
-<tr><td>Allgemeinzustand</td><td>Gewicht, Größe, BMI; wie mobil ist der Patient? ECOG-Status einschätzen</td><td>Kachexie; ECOG entscheidet über Therapiefähigkeit</td></tr>
-<tr><td>Lymphknoten</td><td>Hinter dem Patienten stehen, mit den Fingerkuppen in der Grube über dem Schlüsselbein (supraklavikulär) und am Hals kreisend tasten; Patient den Kopf leicht zur untersuchten Seite neigen lassen</td><td>harter, schmerzloser, nicht verschieblicher Knoten = metastasenverdächtig (N3) und leicht zu punktieren</td></tr>
-<tr><td>Hände</td><td>Finger von der Seite ansehen; Schamroth-Zeichen: Rückseiten der Endglieder beider Zeigefinger aneinanderlegen – normal bleibt ein rautenförmiges Fenster</td><td>Fenster verschwunden = Trommelschlegelfinger (Paraneoplasie, chronische Hypoxie)</td></tr>
-<tr><td>Gesicht und Augen</td><td>Lidspalten und Pupillen seitenvergleichend</td><td>Horner-Syndrom → Pancoast-Tumor</td></tr>
-<tr><td>Hals und Brustwand</td><td>Halsvenen im Sitzen, Venenzeichnung der Brust, Gesichtsschwellung</td><td>obere Einflussstauung</td></tr>
-<tr><td>Lunge</td><td>Perkussion, Stimmfremitus, Auskultation seitenvergleichend</td><td>Dämpfung mit abgeschwächtem Atemgeräusch und Stimmfremitus → Erguss oder Atelektase; einseitiges Giemen oder Stridor → Bronchusverlegung</td></tr>
-<tr><td>Abdomen</td><td>Lebergröße, Druckschmerz rechter Oberbauch</td><td>Lebermetastasen</td></tr>
-<tr><td>Skelett</td><td>Klopfschmerz über der Wirbelsäule</td><td>Knochenmetastasen</td></tr>
-<tr><td>Neurologie</td><td>Orientierung, Hirnnerven, Kraft, Gefühl, Reflexe, Gang</td><td>Hirnmetastasen, Lambert-Eaton (rumpfnahe Schwäche), Rückenmarkskompression</td></tr></table>
-<p class="kt"><b>Merke:</b> Supraklavikuläre Lymphknoten immer tasten – ein tastbarer Knoten bedeutet N3 und ist oft der einfachste Weg zur Histologie.</p>
-<p><b>ECOG-Leistungsstatus</b> – die Onkologie fragt in jeder Tumorkonferenz danach:</p>
+    { h: '1. Einführung', html: `<p>Das <b>Lungenkarzinom</b> (Bronchialkarzinom, Lungenkrebs) geht von Zellen der Bronchien oder Lungenbläschen aus. Etwa neun von zehn Erkrankungen hängen mit dem Rauchen zusammen.</p>
+<p>Es macht <b>keine Frühsymptome</b>. Heilbar ist es fast nur, wenn man es früh findet, oft zufällig als <b>Rundherd</b> im Röntgenbild.</p>
+<p class="kt"><b>Merke:</b> Vier Aufgaben: Rundherd abklären, Histologie und Stadium sichern, Tumorkonferenz, Diagnose klar und einfühlsam mitteilen.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Typ</th><th>Typisch</th><th>Warum wichtig</th></tr>
+<tr><td><b>Adenokarzinom</b> (NSCLC), 40–50 %</td><td>Peripher, auch Nichtraucher</td><td>Oft behandelbare Treibermutation</td></tr>
+<tr><td><b>Plattenepithelkarzinom</b> (NSCLC), 25–30 %</td><td>Zentral, Raucher</td><td>Hyperkalzämie; Pemetrexed wirkt nicht</td></tr>
+<tr><td><b>Großzelliges Karzinom</b> (NSCLC), wenige %</td><td>Peripher</td><td>Therapie wie NSCLC</td></tr>
+<tr><td><b>Kleinzelliges Karzinom</b> (SCLC), 13–15 %</td><td>Zentral, Raucher, wächst schnell</td><td>Streut früh, Paraneoplasien, anfangs chemoempfindlich</td></tr></table>
+<ul><li><b>Zentral</b> (hilusnah): bronchoskopisch erreichbar, verlegt früh einen Bronchus. <b>Peripher:</b> lange stumm.</li>
+<li><b>Lymphknoten:</b> N1 = Hilus gleiche Seite, N2 = Mediastinum gleiche Seite oder unter der Karina, N3 = Gegenseite oder supraklavikulär.</li>
+<li><b>Packungsjahre</b> = Packungen pro Tag × Jahre (1 Packung = 20 Zigaretten). Beispiel: 1,5 × 30 = 45.</li></ul>
+<p class="kt"><b>Merke:</b> Histologie und Stadium zusammen bestimmen die Therapie.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Entstehung:</b> Tabakrauch schädigt die DNA der ganzen Bronchialschleimhaut (<b>Feldkanzerisierung</b>). Deshalb drohen Zweittumoren.</li>
+<li><b>Weitere Ursachen:</b> Radon, Asbest, Quarzstaub, Arsen, Chrom, Nickel, Passivrauchen.</li>
+<li><b>Treibermutation</b> (z. B. EGFR, ALK): Ein einziges Signal treibt den Tumor an. Eine Tablette kann es blockieren.</li>
+<li><b>PD-L1</b> auf dem Tumor schaltet T-Zellen ab. Checkpoint-Hemmer lösen diese Bremse, können aber Autoimmunentzündungen auslösen.</li>
+<li><b>Metastasen:</b> Gehirn, Knochen, Leber, Nebennieren.</li>
+<li><b>Volumenverdopplungszeit:</b> bei bösartigen soliden Herden meist 20–400 Tage. In wenigen Tagen: eher Entzündung.</li>
+<li><b>Paraneoplasie:</b> Fernwirkung durch Hormone oder Antikörper, ohne Metastase, oft Monate vor der Diagnose.</li></ul>
+<p class="kt"><b>Merke:</b> Rauchstopp hilft auch nach der Operation, weil die ganze Schleimhaut geschädigt ist.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum?</th></tr>
+<tr><td>Husten über 4 Wochen, veränderter „Raucherhusten“</td><td>Tumor reizt die Schleimhaut</td></tr>
+<tr><td>Hämoptysen (Blut im Auswurf)</td><td>Tumor zerfällt; schon einmalig abklären</td></tr>
+<tr><td>Pneumonie immer am selben Ort</td><td>Bronchus verlegt (Retentionspneumonie)</td></tr>
+<tr><td>Atemnot, Thoraxschmerz</td><td>Verlegung, Erguss; Einwachsen in Pleura oder Rippen</td></tr>
+<tr><td>Heiserkeit</td><td>N. recurrens gelähmt, eher links</td></tr>
+<tr><td>Gesicht geschwollen, Halsvenen gestaut</td><td>V. cava superior zugedrückt: Notfall</td></tr>
+<tr><td>Gewichtsverlust, Nachtschweiß, Fieber</td><td>B-Symptomatik</td></tr>
+<tr><td>Kopfschmerz, Krampfanfall, Knochenschmerz</td><td>Metastasen</td></tr></table>
+<p><b>Pancoast-Tumor</b> (Lungenspitze): Schulter-Arm-Schmerz und <b>Horner-Syndrom</b> (hängendes Lid, enge Pupille, eingesunkenes Auge), weil er in Plexus brachialis und Sympathikus wächst.</p>
+<table><tr><th>Paraneoplasie</th><th>Tumor</th><th>Befund</th></tr>
+<tr><td><b>SIADH</b></td><td>SCLC</td><td>Hyponatriämie, Verwirrtheit</td></tr>
+<tr><td><b>Ektopes ACTH</b> (Cushing)</td><td>SCLC</td><td>Hypokaliämie, Hypertonie, Hyperglykämie</td></tr>
+<tr><td><b>Lambert-Eaton-Syndrom</b></td><td>SCLC</td><td>Rumpfnahe Beinschwäche, bei Anstrengung kurz besser</td></tr>
+<tr><td><b>Hyperkalzämie</b> (PTHrP)</td><td>Plattenepithel</td><td>Durst, viel Urin, Verstopfung</td></tr>
+<tr><td><b>Trousseau-Syndrom</b></td><td>Alle, v. a. Adeno</td><td>Wiederkehrende Thrombosen</td></tr>
+<tr><td><b>Pierre-Marie-Bamberger</b></td><td>NSCLC</td><td>Trommelschlegelfinger, Knochenhautschmerz</td></tr></table>
+<p class="kt"><b>Merke:</b> SCLC macht Hormone und Lambert-Eaton, Plattenepithel macht Hyperkalzämie.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann husten Sie? Hat sich der Husten verändert?“</td><td>Über 4 Wochen: Warnzeichen</td></tr>
+<tr><td>„Haben Sie Blut abgehustet? Fäden, Teelöffel, Tasse?“</td><td>Viel Blut = Notfall</td></tr>
+<tr><td>„Wie viele Stockwerke schaffen Sie ohne Pause?“</td><td>Operabilität</td></tr>
+<tr><td>„Schmerzen in Schulter oder Arm? Heiser?“</td><td>Pancoast; Recurrensparese</td></tr>
+<tr><td>„Haben Sie abgenommen? Nachtschweiß? Fieber?“</td><td>&gt; 10 % in 6 Monaten = B-Symptom</td></tr>
+<tr><td>„Neue Kopfschmerzen, Lähmungen, Rückenschmerzen?“</td><td>Metastasen; mit Beinschwäche Notfall</td></tr>
+<tr><td>„Wie viele Zigaretten am Tag, seit welchem Alter?“</td><td>Packungsjahre</td></tr>
+<tr><td>„Was haben Sie Ihr ganzes Leben lang beruflich gemacht? Asbest, Staub?“</td><td>Berufskrankheit</td></tr>
+<tr><td>„Hatten Sie schon Krebs oder Tuberkulose? Blutverdünner?“</td><td>Metastase, Narbe; vor Biopsie pausieren</td></tr>
+<tr><td>„Was beschäftigt Sie am meisten?“</td><td>Bereitet das Diagnosegespräch vor</td></tr></table>
+<p>Vor gesicherter Diagnose nicht von „Krebs“ sprechen, aber nie lügen: „Das ist möglich; deshalb untersuchen wir es jetzt gründlich.“</p>
+<p class="kt"><b>Merke:</b> Packungsjahre, Berufsanamnese, B-Symptome und Metastasenzeichen immer erfragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Allgemein:</b> Gewicht, BMI, Belastbarkeit (ECOG).</li><li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein tasten: hart, schmerzlos, fest = Verdacht auf N3, leicht zu punktieren.</li>
+<li><b>Hände:</b> Beim <b>Schamroth-Zeichen</b> legt man die Zeigefinger-Endglieder aneinander. Fehlt das Fenster, sind es Trommelschlegelfinger.</li>
+<li><b>Gesicht, Hals:</b> Horner-Syndrom, gestaute Venen.</li>
+<li><b>Lunge:</b> Dämpfung mit leisem Atemgeräusch = Erguss oder Atelektase. Einseitiges Giemen = Bronchus verlegt.</li>
+<li><b>Leber, Wirbelsäule (Klopfschmerz), Neurologie:</b> Metastasen?</li></ul>
 <table><tr><th>ECOG</th><th>Bedeutung</th></tr>
-<tr><td>0</td><td>voll aktiv, keine Einschränkung</td></tr>
-<tr><td>1</td><td>bei schwerer körperlicher Arbeit eingeschränkt, leichte Arbeit möglich</td></tr>
-<tr><td>2</td><td>versorgt sich selbst, nicht arbeitsfähig, mehr als die Hälfte des Tages auf den Beinen</td></tr>
-<tr><td>3</td><td>versorgt sich nur eingeschränkt, mehr als die Hälfte des Tages im Bett oder Stuhl</td></tr>
-<tr><td>4</td><td>vollständig pflegebedürftig, bettlägerig</td></tr></table>
-<p class="kt"><b>Merke:</b> ECOG 0–1: in der Regel jede Therapie möglich; ECOG 3–4: belastende Therapien schaden meist mehr, als sie nützen.</p>`
-    },
-    {
-      h: '7. Diagnostik',
-      html: `<p>Die Diagnostik beantwortet nacheinander vier Fragen: <b>1. Ist der Herd bösartig?</b> <b>2. Welche Histologie (und welche Mutationen)?</b> <b>3. Wie weit hat er sich ausgebreitet (Stadium)?</b> <b>4. Verträgt der Patient die Therapie (funktionelle Operabilität)?</b> Die Reihenfolge ist wichtig: Wer zuerst die Stelle punktiert, die gleichzeitig das höchste Stadium beweist (z. B. einen supraklavikulären Lymphknoten), spart dem Patienten Eingriffe.</p>
-<p class="kt"><b>Merke:</b> Gutartig oder bösartig → Histologie → Stadium → Belastbarkeit; wenn möglich die Stelle biopsieren, die Diagnose und höchstes Stadium zugleich sichert.</p>
-<p><b>A. Abklärung eines Rundherds – Schritt für Schritt</b></p>
-<p>Ein <b>Rundherd</b> ist ein rundlicher Schatten bis 3 cm, rundum von Lungengewebe umgeben; größere Herde heißen Raumforderung und sind fast immer bösartig. Bei Rauchern über 40 Jahren gilt jeder neue Rundherd bis zum Beweis des Gegenteils als Karzinom.</p>
-<p><b>Schritt 1 – Voraufnahmen besorgen.</b> Das ist der wichtigste und billigste Schritt: Fragen Sie beim Hausarzt, früheren Kliniken oder im Bildarchiv (PACS) nach alten Röntgen- oder CT-Bildern. Ist der Herd seit mehr als zwei Jahren unverändert groß (solide Herde), ist er gutartig, und die Abklärung ist beendet. Ist er neu oder gewachsen, geht es weiter.</p>
-<p><b>Schritt 2 – CT-Thorax mit Kontrastmittel, inklusive Oberbauch.</b> Veranlasst vom Stationsarzt nach Rücksprache mit dem Oberarzt; die Radiologie prüft die rechtfertigende Indikation (Strahlenschutz). Vorher beachten: Kreatinin/eGFR (Kontrastmittel und Niere), TSH (jodhaltiges Kontrastmittel und Schilddrüsenüberfunktion), Kontrastmittelallergie, Metformin nach Hausstandard pausieren. Auf der Anforderung steht eine klare Frage, z. B. „Rundherd rechter Oberlappen im Röntgen – Dignität? Lymphknoten? Metastasen in Leber/Nebennieren?“. Der Befund beschreibt Größe, Lage, Rand, Dichte und Verkalkung.</p>
-<table><tr><th>Merkmal im CT</th><th>Eher bösartig</th><th>Eher gutartig</th></tr>
-<tr><td>Größe</td><td>über 8 mm, je größer desto wahrscheinlicher</td><td>unter 6 mm</td></tr>
-<tr><td>Rand</td><td>unscharf, strahlige Ausläufer (Spiculae), Einziehung der Pleura</td><td>glatt, scharf begrenzt</td></tr>
-<tr><td>Verkalkung</td><td>fehlt oder exzentrisch, punktförmig</td><td>zentral, zwiebelschalenartig, komplett oder popcornartig (Hamartom)</td></tr>
-<tr><td>Fett im Herd</td><td>–</td><td>typisch für Hamartom</td></tr>
-<tr><td>Dichte</td><td>teilsolide (Milchglas mit solidem Anteil)</td><td>reine Verkalkung</td></tr>
-<tr><td>Verlauf</td><td>wächst über Monate</td><td>solide und 2 Jahre stabil; oder bildet sich in Wochen zurück (Entzündung)</td></tr>
-<tr><td>Patient</td><td>Raucher, älter, Emphysem, Oberlappen, früherer Tumor</td><td>jung, Nichtraucher</td></tr></table>
-<p class="kt"><b>Merke:</b> Spiculae, Größe über 8 mm, Wachstum, Raucher und Oberlappen sprechen für Malignität; Popcornkalk, Fett und zwei Jahre Stabilität für Gutartigkeit.</p>
-<p><b>Schritt 3 – Wahrscheinlichkeit einschätzen und das Vorgehen nach der Größe wählen.</b> Für zufällig entdeckte solide Einzelherde orientiert sich die deutsche Praxis an den Fleischner-Empfehlungen (2017), auf die auch die S3-Leitlinie verweist. Ein Rechenmodell (z. B. Brock-Modell) schätzt die Wahrscheinlichkeit aus Größe, Lage, Rand, Alter und Raucherstatus. In der Lungenkrebs-Früherkennung gelten eigene Auswertungsregeln (Lung-RADS).</p>
-<table><tr><th>Solider Einzelherd</th><th>Niedriges Risiko (Nichtraucher, jung)</th><th>Hohes Risiko (Raucher, älter)</th></tr>
-<tr><td>unter 6 mm</td><td>keine Kontrolle</td><td>ggf. CT nach 12 Monaten</td></tr>
-<tr><td>6–8 mm</td><td>CT nach 6–12 Monaten</td><td>CT nach 6–12 und nach 18–24 Monaten</td></tr>
-<tr><td>über 8 mm</td><td colspan="2">CT nach 3 Monaten, PET-CT oder Gewebeprobe – je nach Wahrscheinlichkeit; bei hoher Wahrscheinlichkeit direkt Histologie oder Operation</td></tr></table>
-<p>Milchglasherde und teilsolide Herde wachsen langsamer (oft frühe Adenokarzinome) und werden deshalb länger kontrolliert, bis zu 5 Jahre. Wächst der solide Anteil, ist der Herd hochverdächtig.</p>
-<p class="kt"><b>Merke:</b> Unter 6 mm meist keine Kontrolle, 6–8 mm CT-Verlauf, über 8 mm aktiv abklären (PET-CT, Biopsie oder Resektion).</p>
-<p><b>Schritt 4 – PET-CT bei Herden über 8 mm und vor jeder kurativen Therapie.</b> Die FDG-PET-CT zeigt den Zuckerverbrauch: Tumorgewebe leuchtet. Sie hilft, den Herd einzuschätzen, und findet Lymphknoten- und Fernmetastasen. Grenzen: <b>falsch negativ</b> bei sehr kleinen Herden (unter etwa 8 mm), Milchglasherden und langsam wachsenden Tumoren (Karzinoid); <b>falsch positiv</b> bei Entzündungen, Tuberkulose, Sarkoidose oder Pilzinfektionen. Vorher beachten: nüchtern ca. 6 Stunden, Blutzucker möglichst unter 150–200 mg/dl (sonst nimmt der Tumor weniger markierten Zucker auf). Ein leuchtender mediastinaler Lymphknoten beweist keinen Befall – er muss histologisch gesichert werden, bevor man dem Patienten deswegen eine Operation vorenthält.</p>
-<p class="kt"><b>Merke:</b> PET-positiver Lymphknoten = verdächtig, nicht bewiesen → vor der Therapieentscheidung histologisch sichern (EBUS).</p>
-<p><b>Schritt 5 – Histologie gewinnen.</b> Welches Verfahren, hängt von der Lage ab:</p>
-<table><tr><th>Verfahren</th><th>Wann</th><th>Vorher beachten</th><th>Danach</th></tr>
-<tr><td>Bronchoskopie mit Biopsie (flexibel, in Sedierung)</td><td>zentraler Tumor; Herde, die navigationsgestützt erreichbar sind</td><td>Aufklärung (elektiv am Vortag), nüchtern (6 h feste Nahrung, 2 h klare Flüssigkeit), Gerinnung und Thrombozyten, Antikoagulation nach Hausstandard pausieren (z. B. DOAK 24–48 h), Pulsoxymetrie</td><td>2 h nichts essen oder trinken (Rachen betäubt, Verschluckgefahr); nach Biopsie aus der Peripherie Röntgen-Thorax gegen Pneumothorax</td></tr>
-<tr><td>EBUS-TBNA (Ultraschall-Bronchoskopie mit Nadelpunktion)</td><td>vergrößerte oder PET-positive mediastinale und hiläre Lymphknoten; zentraler Tumor neben dem Bronchus</td><td>wie Bronchoskopie</td><td>wie Bronchoskopie; Komplikationen selten</td></tr>
-<tr><td>CT-gesteuerte Punktion durch die Brustwand</td><td>peripherer Herd</td><td>Aufklärung (Pneumothorax in etwa 15–25 %, Drainage in etwa 5 %, Blutung, Hämoptysen, sehr selten Luftembolie), Gerinnung, Antikoagulation pausieren</td><td>Röntgen-Thorax nach 2–4 h; Bettruhe nach Hausstandard; bei Atemnot sofort Pneumothorax ausschließen</td></tr>
-<tr><td>Punktion eines supraklavikulären Lymphknotens oder eines Pleuraergusses</td><td>wenn vorhanden – beweist zugleich N3 bzw. M1a</td><td>Sonographie, Gerinnung</td><td>Zytologie, ggf. Zellblock für Molekularpathologie</td></tr>
-<tr><td>Mediastinoskopie, Thorakoskopie (VATS)</td><td>EBUS negativ, aber Verdacht bleibt; Pleurabefall</td><td>Operation in Narkose, Aufklärung durch die Thoraxchirurgie</td><td>stationär</td></tr>
-<tr><td>Direkte Operation (Resektion) ohne vorherige Histologie</td><td>peripherer Herd mit hoher Tumorwahrscheinlichkeit bei operablem Patienten</td><td>Vorstellung in der Tumorkonferenz; Schnellschnitt während der Operation</td><td>Diagnose und Therapie in einem Eingriff</td></tr></table>
-<p class="kt"><b>Merke:</b> Zentral → Bronchoskopie, Lymphknoten im Mediastinum → EBUS, peripher → CT-gesteuerte Punktion; nach Punktion oder peripherer Biopsie immer an den Pneumothorax denken.</p>
-<p><b>Schritt 6 – Pathologie und Molekularpathologie.</b> Der Pathologe bestimmt den Typ (bei Bedarf mit Immunhistochemie, z. B. TTF-1 beim Adenokarzinom, p40 beim Plattenepithelkarzinom). Beim nicht-kleinzelligen Karzinom werden bei fortgeschrittener Erkrankung alle therapierelevanten Veränderungen untersucht, meist mit einer Panel-Sequenzierung (NGS): EGFR, ALK, ROS1, BRAF V600, KRAS G12C, MET (Exon-14-Skipping), RET, NTRK, HER2 sowie die PD-L1-Expression (als Tumor Proportion Score, TPS, in %). Auch in frühen operierten Stadien (ab IB bzw. II) werden EGFR, ALK und PD-L1 bestimmt, weil davon die Therapie nach der Operation abhängt. Achten Sie darauf, dass genug Gewebe gewonnen wird – sonst muss der Patient erneut biopsiert werden. Die Ergebnisse dauern oft 1–2 Wochen; planen Sie die Tumorkonferenz danach.</p>
-<p class="kt"><b>Merke:</b> Beim NSCLC vor der Therapie: Histologie, Treibermutationen und PD-L1 – erst dann ist die Tumorkonferenz vollständig.</p>
-<p><b>Schritt 7 – Staging (Ausbreitung).</b></p>
-<ul><li><b>CT Thorax und Oberbauch mit Kontrastmittel</b> (Leber und Nebennieren) – bei allen.</li>
-<li><b>FDG-PET-CT</b> – bei allen Patienten, bei denen eine kurative Therapie infrage kommt; sie ersetzt die Knochenszintigraphie.</li>
-<li><b>MRT des Schädels mit Kontrastmittel</b> – beim NSCLC bei kurativem Ansatz ab Stadium II (bei Symptomen immer), beim kleinzelligen Karzinom immer. Das CT des Schädels ist nur Ersatz, wenn ein MRT nicht möglich ist (z. B. nicht MRT-fähiger Schrittmacher).</li>
-<li><b>Invasives mediastinales Staging</b> (EBUS, ggf. Mediastinoskopie) – bei vergrößerten oder PET-positiven Lymphknoten und bei zentralem Tumor.</li>
-<li><b>Knochenszintigraphie</b> – nur, wenn keine PET-CT gemacht wird.</li></ul>
-<p>Das Ergebnis wird als <b>TNM</b> beschrieben (c = klinisch vor der Operation, p = pathologisch nach der Operation, y = nach Vorbehandlung). Die Stadien fassen T, N und M zusammen:</p>
-<table><tr><th>Stadium</th><th>Typische TNM-Kombination (8. Auflage)</th><th>Was es grob bedeutet</th></tr>
-<tr><td>I (IA–IB)</td><td>T1–T2a, N0</td><td>klein, keine Lymphknoten → Operation</td></tr>
-<tr><td>II (IIA–IIB)</td><td>T2b N0; T1–T2 N1; T3 N0</td><td>Operation plus Systemtherapie davor oder danach</td></tr>
-<tr><td>IIIA</td><td>T1–T2 N2; T3 N1; T4 N0–N1</td><td>Grauzone: manchmal Operation mit Systemtherapie, sonst Radiochemotherapie</td></tr>
-<tr><td>IIIB–IIIC</td><td>N3 oder T3–T4 mit N2</td><td>meist nicht operabel → Radiochemotherapie</td></tr>
-<tr><td>IV (IVA–IVB)</td><td>jedes M1 (Pleura/Perikard/Gegenlunge oder Fernmetastasen)</td><td>Systemtherapie, nicht heilbar (Ausnahme: einzelne Metastase, „oligometastasiert“)</td></tr></table>
-<p><span class="tag new">NEU</span> Seit 2025 gilt die 9. Auflage der TNM-Klassifikation: Die T-Kategorien bleiben, N2 wird in N2a (eine Lymphknotenstation) und N2b (mehrere Stationen) geteilt, M1c in M1c1 (mehrere Metastasen in einem Organsystem) und M1c2 (in mehreren Organsystemen). Dadurch rutschen manche Patienten ein Stadium nach oben oder unten (z. B. T1 N2a jetzt IIB). In der Prüfung genügt meist die Grundlogik.</p>
-<p class="kt"><b>Merke:</b> Jedes M1 ist Stadium IV; N3 oder T4 mit N2 heißt in der Regel „nicht operabel“ – das Stadium wird in der Tumorkonferenz festgelegt.</p>
-<p><b>Schritt 8 – Labor.</b> Blutbild, Elektrolyte mit <b>Natrium und Kalzium</b> (Paraneoplasie), Nieren- und Leberwerte, Gerinnung (vor Biopsie), LDH, Blutzucker; vor Immuntherapie zusätzlich TSH und Kortisol als Ausgangswerte. Tumormarker (NSE und ProGRP beim kleinzelligen, CYFRA 21-1 und CEA beim nicht-kleinzelligen Karzinom) dienen <b>nie</b> der Diagnose, höchstens der Verlaufskontrolle.</p>
-<p class="kt"><b>Merke:</b> Natrium und Kalzium gehören in jedes Aufnahmelabor beim Lungentumor; Tumormarker beweisen nichts.</p>
-<p><b>Schritt 9 – Funktionelle Operabilität.</b> Vor einer Operation prüft man, ob nach der Entfernung genug Lunge übrig bleibt und ob das Herz die Operation verträgt (Details zur Methode: Thema Lungenfunktion).</p>
-<ul><li>Lungenfunktion mit <b>FEV₁</b> und <b>Diffusionskapazität (DLCO)</b>. Liegen beide bei mindestens 80 % des Sollwerts, ist der Patient funktionell operabel.</li>
-<li>Sonst werden die <b>vorhergesagten postoperativen Werte</b> (ppo) berechnet: Wert vor der Operation × (verbleibende Segmente / alle Segmente). Beispiel: FEV₁ 70 %, Lobektomie rechts oben (3 von 19 Segmenten): 70 % × 16/19 ≈ 59 %.</li>
-<li>Liegt ppoFEV₁ oder ppoDLCO unter etwa 30 %, oder ist die Leistungsfähigkeit grenzwertig, folgt eine <b>Spiroergometrie</b>: Eine maximale Sauerstoffaufnahme (VO₂max) unter 10 ml/kg/min bedeutet sehr hohes Risiko; über 20 ml/kg/min ist auch eine große Resektion möglich.</li>
-<li>Kardiale Abklärung nach Risiko (EKG, Echokardiographie, ggf. Belastungstest).</li></ul>
-<p><span class="tag new">NEU</span> Die alte starre Grenze „FEV₁ über 1,5 l“ (so noch in den Lernkarten) ist durch die Berechnung der postoperativen Werte ersetzt.</p>
-<p class="kt"><b>Merke:</b> Operabilität = FEV₁ und DLCO; unter 80 % ppo-Werte berechnen, bei Grenzbefund Spiroergometrie – nicht mehr nur „FEV₁ über 1,5 Liter“.</p>`
-    },
-    {
-      h: '8. Differenzialdiagnosen – Nicht verwechseln',
-      html: `<p><b>Nicht verwechseln:</b> Nicht jeder Rundherd ist Krebs, und nicht jeder Lungenkrebs zeigt sich als Rundherd. Die Tabelle nennt die wichtigsten Alternativen und das unterscheidende Merkmal (Röntgenzeichen allgemein: Thema Röntgen Thorax).</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Lungenmetastase eines anderen Tumors</td><td>meist <b>mehrere</b>, rund, scharf begrenzt, eher in den Unterfeldern; Tumoranamnese (Darm, Brust, Niere, Melanom, Sarkom)</td></tr>
-<tr><td>Hamartom</td><td>häufigster gutartiger Lungentumor; glatt, <b>Popcornkalk</b> und Fett im CT, wächst kaum</td></tr>
-<tr><td>Granulom (alte Tuberkulose, Pilz)</td><td>klein, zentral oder komplett verkalkt, oft mit verkalkten Lymphknoten; über Jahre stabil</td></tr>
-<tr><td>Aktive Tuberkulose</td><td>Oberlappen, Kaverne, Nachtschweiß und Gewichtsverlust wie beim Tumor; Sputum auf säurefeste Stäbchen und PCR, Isolation (Thema Tuberkulose)</td></tr>
-<tr><td>Rundpneumonie, Lungenabszess</td><td>Fieber, CRP hoch, Abszess mit Spiegel; bildet sich unter Antibiotika zurück – <b>Röntgenkontrolle nach 6–8 Wochen</b> beim Raucher</td></tr>
-<tr><td>Karzinoid (neuroendokriner Tumor, niedrig bösartig)</td><td>oft zentral, jüngere Patienten, Nichtraucher; gut durchblutet (Blutung bei Biopsie), im FDG-PET oft negativ</td></tr>
-<tr><td>Sarkoidose</td><td>beidseitig vergrößerte Hiluslymphknoten, jüngere Patienten, Erythema nodosum; EBUS zeigt Granulome ohne Nekrose (Thema Sarkoidose)</td></tr>
-<tr><td>Lymphom</td><td>große mediastinale Lymphknoten, B-Symptome, jüngere Patienten; Histologie entscheidet (vor Kortison sichern)</td></tr>
-<tr><td>Pleuramesotheliom</td><td>geht von der Pleura aus: knotige Pleuraverdickung, Erguss, Asbest vor 20–40 Jahren</td></tr>
-<tr><td>Aspergillom</td><td>Pilzball in einer alten Höhle, sichelförmige Luft darüber; Hämoptysen</td></tr>
-<tr><td>Granulomatose mit Polyangiitis</td><td>mehrere, teils einschmelzende Herde, dazu Nasen- und Nierenbeteiligung, ANCA positiv</td></tr>
-<tr><td>Pseudoherde</td><td>Mamille, Hautwarze, Rippenkallus, Gefäß im Anschnitt – verschwinden in der zweiten Ebene oder im CT</td></tr></table>
-<p class="kt"><b>Merke:</b> Einzelner spikulierter Herd beim Raucher = Karzinom bis zum Beweis des Gegenteils; viele runde glatte Herde = eher Metastasen; Popcornkalk = Hamartom; jede Pneumonie beim Raucher wird nach 6–8 Wochen kontrolliert.</p>
-<p><b>Klinische Differenzialdiagnosen der Leitsymptome:</b> Hämoptysen kommen auch bei Bronchitis, Bronchiektasen, Tuberkulose, Lungenembolie und unter Antikoagulation vor; chronischer Husten auch bei COPD, Asthma, Reflux, ACE-Hemmer und Postnasal-Drip; eine Hyponatriämie auch durch Diuretika, Herz- oder Leberinsuffizienz. Beim Raucher über 40 schließen Sie den Tumor trotzdem aus, bevor Sie sich mit einer harmlosen Erklärung zufrieden geben.</p>
-<p class="kt"><b>Merke:</b> Eine harmlose Erklärung für Husten oder Blut im Auswurf entbindet beim Raucher nicht von der Bildgebung.</p>`
-    },
-    {
-      h: '9. Therapie',
-      html: `<p><b>Grundprinzip:</b> Die Therapie richtet sich nach fünf Dingen: <b>Histologie</b> (kleinzellig oder nicht), <b>Stadium</b>, <b>Molekularpathologie</b> (Treibermutation, PD-L1), <b>Belastbarkeit</b> (ECOG, Lungenfunktion, Begleiterkrankungen) und dem <b>Willen des Patienten</b>. Sie wird nicht von einem Arzt allein, sondern in der <b>Tumorkonferenz</b> festgelegt (Abschnitt 10). Für die Prüfung müssen Sie die Grundzüge je Stadium und die wichtigsten Nebenwirkungen kennen; das genaue Chemotherapieschema legt die Onkologie fest – als Berufsanfänger ordnen Sie Zytostatika nie selbst an.</p>
-<p class="kt"><b>Merke:</b> Histologie + Stadium + Mutationen + Belastbarkeit + Patientenwille → Empfehlung der Tumorkonferenz; kurativ (Heilung) oder palliativ (Lebenszeit und -qualität).</p>
-<p><b>A. Nicht-kleinzelliges Lungenkarzinom (NSCLC) nach Stadium</b></p>
-<table><tr><th>Stadium</th><th>Ziel</th><th>Therapie</th></tr>
-<tr><td>I</td><td>kurativ</td><td><b>Lobektomie</b> mit systematischer Lymphknotendissektion, heute meist minimalinvasiv (VATS oder roboterassistiert); bei kleinen peripheren Tumoren bis 2 cm ohne Lymphknotenbefall ist eine Segmentresektion gleichwertig. Funktionell inoperabel → <b>stereotaktische Bestrahlung (SBRT)</b></td></tr>
-<tr><td>II–IIIA (resektabel)</td><td>kurativ</td><td>Operation plus Systemtherapie: <b>vor</b> der Operation Chemo-Immuntherapie (platinhaltige Chemotherapie + PD-1/PD-L1-Antikörper, meist 3–4 Zyklen; „perioperativ“, wenn die Immuntherapie nach der Operation weitergeht) oder <b>nach</b> der Operation cisplatinhaltige Chemotherapie (4 Zyklen), ggf. gefolgt von Immuntherapie bei hoher PD-L1-Expression. Bei EGFR-Mutation nach der Operation <b>Osimertinib</b> für 3 Jahre, bei ALK-Umlagerung <b>Alectinib</b> für 2 Jahre</td></tr>
-<tr><td>III (nicht resektabel)</td><td>kurativ</td><td><b>Simultane Radiochemotherapie</b> (platinhaltig, Bestrahlung ca. 60–66 Gy über etwa 6 Wochen), danach <b>Durvalumab</b> für 12 Monate (in der EU bei PD-L1 ≥ 1 %); bei EGFR-Mutation statt Durvalumab Osimertinib</td></tr>
-<tr><td>IV mit Treibermutation</td><td>palliativ</td><td><b>Zielgerichtete Tablette</b>: z. B. EGFR → Osimertinib (allein oder mit Chemotherapie), ALK → Alectinib, Brigatinib oder Lorlatinib; weitere Hemmer für ROS1, BRAF, KRAS G12C, MET, RET, NTRK, HER2</td></tr>
-<tr><td>IV ohne Treibermutation</td><td>palliativ</td><td>PD-L1 ≥ 50 %: <b>Immuntherapie allein</b> (z. B. Pembrolizumab) oder kombiniert; sonst <b>Chemo-Immuntherapie</b> (platinhaltige Chemotherapie + PD-1/PD-L1-Antikörper; Pemetrexed nur bei Nicht-Plattenepithel); bei ECOG 2 abgeschwächte Therapie; bei ECOG 3–4 meist nur bestmögliche unterstützende Behandlung</td></tr>
-<tr><td>IV oligometastasiert (z. B. eine Hirn- oder Nebennierenmetastase)</td><td>evtl. kurativ</td><td>Systemtherapie plus lokale Behandlung von Tumor und Metastase (Operation, Stereotaxie) – Einzelfallentscheidung der Tumorkonferenz</td></tr></table>
-<p class="kt"><b>Merke:</b> I–II operieren (inoperabel: SBRT); III nicht resektabel: Radiochemotherapie + Durvalumab; IV: erst Molekularpathologie, dann Tablette oder Immun-(Chemo-)therapie.</p>
-<p><b>B. Kleinzelliges Lungenkarzinom (SCLC)</b> – praktisch nach „Limited“ und „Extensive Disease“ eingeteilt:</p>
-<table><tr><th>Situation</th><th>Therapie</th></tr>
-<tr><td>Sehr früh (T1–T2 N0, sog. Very Limited Disease, ca. 5 %)</td><td>Operation, danach Chemotherapie mit Cisplatin/Etoposid</td></tr>
-<tr><td>Limited Disease (auf eine Brustkorbhälfte begrenzt, ein Bestrahlungsfeld)</td><td><b>Simultane Radiochemotherapie</b> mit Cisplatin (oder Carboplatin) + Etoposid, 4 Zyklen; danach Durvalumab-Konsolidierung (seit 2025 in der EU zugelassen); dann prophylaktische Schädelbestrahlung oder regelmäßige MRT-Kontrollen des Schädels</td></tr>
-<tr><td>Extensive Disease (Fernmetastasen, ca. 2/3 bei Diagnose)</td><td><b>Carboplatin/Etoposid + Atezolizumab oder Durvalumab</b> (4 Zyklen), danach Erhaltung mit dem Antikörper; ggf. Bestrahlung des Thorax; bei Rückfall z. B. Topotecan</td></tr></table>
-<p>Das kleinzellige Karzinom spricht anfangs sehr gut an – oft schrumpft der Tumor innerhalb von Tagen –, kommt aber meist innerhalb eines Jahres zurück. Deshalb ist es fast nie ein Fall für die alleinige Operation.</p>
-<p class="kt"><b>Merke:</b> SCLC = Chemotherapie ist die Basis (Platin + Etoposid), bei Limited Disease simultan mit Bestrahlung, bei Extensive Disease plus Immuntherapie.</p>
-<p><b>C. Wichtige Medikamente – Dosis, Kontraindikationen, Nebenwirkungen, Überwachung</b> (Beispieldosierungen; maßgeblich ist das Schema der Onkologie):</p>
-<table><tr><th>Wirkstoff</th><th>Typische Dosis</th><th>Kontraindikation/Vorsicht</th><th>Nebenwirkungen</th><th>Überwachung</th></tr>
-<tr><td>Cisplatin</td><td>75 mg/m² i.v. Tag 1, alle 3 Wochen</td><td>eGFR unter etwa 60 ml/min, Hörstörung, Neuropathie, Herzinsuffizienz (viel Flüssigkeit nötig) → dann Carboplatin</td><td>Nierenschaden, starke Übelkeit, Hörschaden, Polyneuropathie, Magnesiumverlust</td><td>Kreatinin, Elektrolyte inkl. Magnesium; Wässerung vor und nach der Gabe, Bilanz</td></tr>
-<tr><td>Carboplatin</td><td>nach Nierenfunktion: AUC 5 (Calvert-Formel)</td><td>schwere Knochenmarkschwäche</td><td>Blutbildveränderungen, v. a. Thrombozytopenie</td><td>Blutbild vor jedem Zyklus</td></tr>
-<tr><td>Pemetrexed</td><td>500 mg/m² i.v. alle 3 Wochen</td><td>Plattenepithelkarzinom (wirkt nicht), eGFR unter 45 ml/min; NSAR vorher pausieren</td><td>Knochenmarkschwäche, Hautausschlag, Schleimhautentzündung</td><td>Folsäure täglich ab 1 Woche vorher und Vitamin B₁₂ i.m. alle 9 Wochen, Dexamethason am Vortag bis Folgetag (Haut)</td></tr>
-<tr><td>Etoposid</td><td>100 mg/m² i.v. Tag 1–3, alle 3 Wochen</td><td>schwere Knochenmarkschwäche</td><td>Neutropenie, Haarausfall, Übelkeit</td><td>Blutbild (Tiefpunkt nach ca. 10–14 Tagen)</td></tr>
-<tr><td>PD-1/PD-L1-Antikörper (z. B. Pembrolizumab 200 mg alle 3 oder 400 mg alle 6 Wochen; Durvalumab 1500 mg alle 4 Wochen; Atezolizumab 1200 mg alle 3 Wochen)</td><td>i.v. als Kurzinfusion</td><td>aktive Autoimmunerkrankung, Organtransplantation, hohe Kortisondosen → Nutzen/Risiko abwägen</td><td>immunvermittelt: Pneumonitis, Kolitis (Durchfall), Hepatitis, Schilddrüsenentzündung, Hypophysitis, Nebenniereninsuffizienz, Diabetes Typ 1, Hautausschlag – auch noch Monate nach Therapieende</td><td>vor jeder Gabe Leber- und Nierenwerte, Blutzucker, regelmäßig TSH, bei Beschwerden Kortisol; Patientenausweis</td></tr>
-<tr><td>Osimertinib</td><td>80 mg p.o. 1×/Tag</td><td>Johanniskraut und starke CYP3A4-Induktoren; Vorsicht bei langem QT</td><td>Durchfall, Hautausschlag, Nagelbettentzündung, QT-Verlängerung, selten Pneumonitis</td><td>EKG (QT), Elektrolyte; neue Atemnot → CT</td></tr>
-<tr><td>Alectinib</td><td>600 mg p.o. 2×/Tag zum Essen</td><td>–</td><td>Muskelschmerz (CK ↑), Bradykardie, Leberwerte ↑, Lichtempfindlichkeit, Ödeme</td><td>Leberwerte, CK, Puls</td></tr></table>
-<p class="kt"><b>Merke:</b> Cisplatin = Niere, Ohr, Nerv, Übelkeit → Wässerung und Magnesium; Pemetrexed nur mit Folsäure und B₁₂; Immuntherapie = Autoimmunentzündung jedes Organs – neue Beschwerden immer als mögliche Nebenwirkung abklären.</p>
-<p><b>Immunvermittelte Nebenwirkungen erkennen – Auf Station:</b> Kommt ein Patient unter Immuntherapie mit neuem Husten und Atemnot (Pneumonitis), Durchfall (Kolitis), Müdigkeit und niedrigem Blutdruck (Nebenniere oder Hypophyse) oder erhöhten Leberwerten, denken Sie zuerst an die Therapie. Ab mittlerem Schweregrad (Grad 2) wird die Immuntherapie pausiert und Prednisolon 1 mg/kg/Tag gegeben, bei schweren Verläufen Methylprednisolon 1–2 mg/kg i.v. stationär; die Onkologie wird sofort informiert. Kortison wird über mindestens 4–6 Wochen ausgeschlichen.</p>
-<p class="kt"><b>Merke:</b> Neue Beschwerden unter Checkpoint-Hemmern = immunvermittelte Nebenwirkung bis zum Beweis des Gegenteils; Therapie pausieren, Kortison, Onkologie informieren.</p>
-<p><b>Antiemese bei Cisplatin (hoch emetogen):</b> Vorbeugend am Tag 1 ein NK₁-Antagonist (z. B. Aprepitant 125 mg p.o., Tag 2–3 je 80 mg), ein 5-HT₃-Antagonist (z. B. Granisetron) und Dexamethason (Tag 1 12 mg, Tag 2–4 8 mg), ergänzt durch Olanzapin 5 mg abends (S3-Leitlinie Supportive Therapie). Übelkeit lässt sich vorbeugend viel besser verhindern als nachträglich behandeln.</p>
-<p class="kt"><b>Merke:</b> Bei Cisplatin Dreier- bzw. Viererkombination gegen Übelkeit schon vor der ersten Gabe.</p>
-<p><b>D. Palliative und unterstützende Therapie:</b> Jedem Patienten mit nicht heilbarer Erkrankung soll früh – möglichst in den ersten Wochen nach Diagnose – eine <b>Palliativversorgung</b> angeboten werden (S3-Leitlinie Palliativmedizin); sie verbessert Lebensqualität und in Studien sogar die Überlebenszeit. Sie bedeutet nicht „Aufgeben“, sondern läuft parallel zur Tumortherapie. Dazu gehören:</p>
-<ul><li><b>Schmerzen</b> nach WHO-Stufenschema, Opioide ohne falsche Zurückhaltung, immer mit Abführmittel (Thema Analgetika).</li>
-<li><b>Atemnot:</b> Ursache behandeln (Erguss punktieren, Stent bei Bronchusverlegung, Bestrahlung), symptomatisch niedrig dosiertes Morphin (z. B. 2,5–5 mg p.o. bei Bedarf), Ventilator, ruhige Atmosphäre; Sauerstoff nur bei Hypoxämie.</li>
-<li><b>Maligner Pleuraerguss:</b> Punktion, bei Wiederauftreten Pleurodese oder dauerhafter Pleurakatheter (Thema Pleuraerguss).</li>
-<li><b>Knochenmetastasen:</b> Bestrahlung gegen Schmerz und Bruchgefahr; Zoledronat (4 mg i.v. alle 4 Wochen, Dosis nach Nierenfunktion) oder Denosumab (120 mg s.c. alle 4 Wochen, mit Kalzium und Vitamin D); vorher Zahnstatus wegen Kiefernekrose.</li>
-<li><b>Hirnmetastasen:</b> Stereotaxie oder Operation bei wenigen Herden, Dexamethason nur bei Symptomen durch Ödem.</li>
-<li><b>Ernährung, Bewegung, Psychoonkologie, Sozialdienst, Seelsorge</b> und früh über Vorsorgevollmacht und Patientenverfügung sprechen.</li></ul>
-<p class="kt"><b>Merke:</b> Palliativversorgung früh und parallel zur Tumortherapie anbieten – sie ist kein Abbruch der Behandlung.</p>
-<p><b>E. Rauchstopp – immer, auch nach der Diagnose:</b> Wer weiterraucht, hat mehr Komplikationen nach der Operation, verträgt Bestrahlung schlechter und lebt kürzer. Angebot: kurze Beratung, Nikotinersatz (Pflaster plus schnell wirksames Präparat wie Kaugummi oder Spray) und/oder <b>Vareniclin</b> (Tag 1–3 0,5 mg 1×/Tag, Tag 4–7 0,5 mg 2×/Tag, dann 1 mg 2×/Tag für 12 Wochen; Nebenwirkungen Übelkeit, lebhafte Träume; Dosis bei schwerer Niereninsuffizienz reduzieren) nach der S3-Leitlinie Tabakentwöhnung.</p>
-<p class="kt"><b>Merke:</b> Rauchstopp ist Teil der Tumortherapie – Beratung plus Nikotinersatz oder Vareniclin anbieten und dokumentieren.</p>`
-    },
-    {
-      h: '10. Klinischer Ablauf in Deutschland',
-      html: `<p>Ein typischer Weg: Der Hausarzt veranlasst wegen Husten ein Röntgenbild, sieht einen Rundherd und überweist in die pneumologische Ambulanz oder zur elektiven stationären Aufnahme. Viele Patienten werden in einem von der Deutschen Krebsgesellschaft (DKG) zertifizierten <b>Lungenkrebszentrum</b> behandelt; dort sind Abläufe und Fristen genau geregelt. Fragen Sie in Ihren ersten Tagen nach dem Hausstandard (SOP).</p>
-<p><b>Schritt 1 – Aufnahme und Plan:</b> Sie erheben Anamnese und Befund (Abschnitte 5 und 6), sehen sich die mitgebrachten Bilder an und legen mit dem Oberarzt die Reihenfolge fest: CT (falls noch nicht vorhanden) → PET-CT und MRT des Schädels → Bronchoskopie/EBUS oder CT-Punktion → Lungenfunktion. Dokumentation z. B.: „Aufnahme zur Abklärung eines Rundherds rechter Oberlappen (2,9 cm, spikuliert) bei 45 py. Procedere: PET-CT, cMRT, EBUS-TBNA am Donnerstag, Lungenfunktion mit DLCO, danach Vorstellung in der Tumorkonferenz.“</p>
-<p class="kt"><b>Merke:</b> Diagnostik planen statt einzeln anfordern – und die Ergebnisse so terminieren, dass der Patient vollständig in die Tumorkonferenz kommt.</p>
-<p><b>Schritt 2 – Aufklärung vor Eingriffen:</b> Vor Bronchoskopie, CT-Punktion, Portanlage oder Chemotherapie klärt ein Arzt auf, der den Eingriff versteht (§ 630e BGB): mündlich, verständlich, rechtzeitig (bei geplanten Eingriffen in der Regel am Vortag), über Art, Nutzen, Risiken, Alternativen und Folgen einer Ablehnung. Der Aufklärungsbogen ergänzt das Gespräch, ersetzt es nicht; der Patient bekommt eine Kopie. Die Einwilligung (§ 630d BGB) wird dokumentiert (Grundlagen: Thema Aufklärung). Beispiel für die CT-Punktion in Patientensprache: „Wir möchten mit einer dünnen Nadel durch die Haut eine kleine Gewebeprobe aus dem Schatten in Ihrer Lunge entnehmen. Dafür liegen Sie im CT, die Stelle wird örtlich betäubt. Das häufigste Problem ist, dass dabei etwas Luft zwischen Lunge und Brustwand gelangt. Meist ist das harmlos und verschwindet von selbst; bei etwa einem von zwanzig Patienten müssen wir für einige Tage einen dünnen Schlauch einlegen. Manchmal husten Sie danach etwas Blut. Die Alternative wäre eine Operation, bei der man den Herd direkt entfernt.“</p>
-<p class="kt"><b>Merke:</b> Aufklärung = Arzt, mündlich, rechtzeitig, verständlich, mit Risiken und Alternativen; Bogen nur als Ergänzung, Kopie an den Patienten, alles dokumentieren.</p>
-<p><b>Schritt 3 – Die Tumorkonferenz (Tumorboard):</b> Das ist eine meist wöchentliche Besprechung, in der Fachleute aller beteiligten Fächer gemeinsam eine Therapieempfehlung abgeben: Pneumologie, Thoraxchirurgie, Strahlentherapie, internistische Onkologie, Pathologie, Radiologie, Nuklearmedizin, oft auch Palliativmedizin und Psychoonkologie. Jeder Patient mit Lungenkarzinom soll <b>vor</b> Beginn der Therapie vorgestellt werden, nach der Operation erneut und bei Fortschreiten der Erkrankung wieder.</p>
-<ul><li><b>Ihre Aufgabe als Stationsarzt:</b> den Patienten anmelden (Formular im Krankenhausinformationssystem, KIS) mit einer klaren Fragestellung, z. B. „Primärfall, Therapieempfehlung erbeten“ oder „Operabilität bei grenzwertiger Lungenfunktion?“.</li>
-<li><b>In die Anmeldung gehören:</b> Alter, relevante Vorerkrankungen, ECOG, Rauchstatus, Histologie mit Molekularpathologie und PD-L1 (oder „ausstehend“), klinisches TNM, Lungenfunktion (FEV₁, DLCO), Herzbefunde, und was der Patient selbst möchte.</li>
-<li><b>In der Konferenz:</b> Radiologie und Nuklearmedizin zeigen die Bilder, die Pathologie den Befund; Sie oder der Oberarzt stellen den Patienten kurz vor: „Herr K., 66 Jahre, ECOG 0, aktiver Raucher mit 45 Packungsjahren. Adenokarzinom des rechten Oberlappens, gesichert per EBUS aus Station 4R, cT1c cN2 cM0, Stadium IIIA, EGFR und ALK negativ, PD-L1 60 %. FEV₁ 82 %, DLCO 74 %. Der Patient wünscht eine Therapie mit dem Ziel der Heilung. Frage: Therapieempfehlung.“</li>
-<li><b>Danach:</b> Der Beschluss wird schriftlich protokolliert und steht in der Akte. Er ist eine <b>Empfehlung</b> – entscheiden muss der aufgeklärte Patient. Weicht man davon ab (z. B. weil der Patient ablehnt), wird das mit Begründung dokumentiert. Der Beschluss wird im Arztbrief zitiert.</li></ul>
-<p class="kt"><b>Merke:</b> Tumorkonferenz vor jeder Therapie: Sie melden mit Fragestellung und vollständigen Daten (Histologie, Mutationen, TNM, ECOG, Lungenfunktion, Patientenwunsch) an; das Ergebnis ist eine dokumentierte Empfehlung, die der Patient annehmen oder ablehnen kann.</p>
-<p><b>Schritt 4 – Die Diagnose mitteilen (Überbringen schlechter Nachrichten):</b> In Deutschland führt meist der Oberarzt oder Facharzt das erste Diagnosegespräch; als Berufsanfänger sind Sie dabei und übernehmen später selbst. In der Prüfung sollen Sie zeigen, dass Sie ein solches Gespräch strukturiert führen können. Bewährt hat sich das SPIKES-Schema (Grundlagen: Thema Anamnese und Kommunikation); hier angewandt auf das Lungenkarzinom:</p>
-<table><tr><th>Schritt</th><th>Was Sie tun</th><th>So können Sie es sagen</th></tr>
-<tr><td><b>S</b>etting – vorbereiten</td><td>alle Befunde kennen (am besten schon mit dem Ergebnis der Tumorkonferenz), ruhiger Raum statt Mehrbettzimmer, 30 Minuten Zeit, Dienst-Telefon an einen Kollegen geben, sitzen, Taschentücher; Angehörige nur, wenn der Patient das möchte; bei Sprachbarriere professionellen Dolmetscher, nie Kinder übersetzen lassen; Pflegekraft dazu</td><td>„Herr K., wir haben jetzt alle Ergebnisse. Ich möchte sie in Ruhe mit Ihnen besprechen. Möchten Sie, dass jemand dabei ist?“</td></tr>
-<tr><td><b>P</b>erception – Vorwissen erfragen</td><td>erst zuhören: Was weiß und vermutet der Patient?</td><td>„Was haben Sie bisher über die Untersuchungen erfahren?“ – „Was denken Sie selbst, woher der Schatten kommt?“</td></tr>
-<tr><td><b>I</b>nvitation – wie viel will er wissen?</td><td>Recht auf Information und Recht auf Nichtwissen respektieren</td><td>„Manche Menschen möchten alle Einzelheiten wissen, andere zuerst nur das Wichtigste. Wie ist das bei Ihnen?“</td></tr>
-<tr><td><b>K</b>nowledge – die Nachricht überbringen</td><td>Vorwarnung, dann klar und kurz, ohne Fachbegriffe; Pause; in kleinen Portionen weiter; Verständnis prüfen</td><td>„Ich habe leider keine guten Nachrichten.“ (Pause) „In der Gewebeprobe haben wir Krebszellen gefunden. Sie haben Lungenkrebs.“ (Pause) – später: „Können Sie mir mit Ihren Worten sagen, was Sie verstanden haben?“</td></tr>
-<tr><td><b>E</b>motions – Gefühle aufnehmen</td><td>Schweigen aushalten, Gefühle benennen, nicht sofort mit Zahlen oder Plänen trösten; keine falschen Versprechen</td><td>„Ich sehe, dass Sie das sehr trifft.“ – „Das ist viel auf einmal. Nehmen Sie sich Zeit.“</td></tr>
-<tr><td><b>S</b>trategy und Summary – Plan und Zusammenfassung</td><td>Empfehlung der Tumorkonferenz erklären, Ziel (Heilung oder Kontrolle) ehrlich benennen, nächste Schritte und Termin, Ansprechpartner, Unterstützung anbieten</td><td>„Die Fachleute aus mehreren Abteilungen haben Ihren Befund gemeinsam besprochen. Der Krebs hat einen Lymphknoten in der Brustmitte erreicht, aber nicht in andere Organe gestreut. Ziel ist die Heilung. Dafür empfehlen wir zuerst drei Behandlungen mit Medikamenten und danach eine Operation. Wir sprechen morgen in Ruhe über die Einzelheiten. Schreiben Sie sich gern Ihre Fragen auf.“</td></tr></table>
-<p class="kt"><b>Merke:</b> SPIKES: vorbereiten – Vorwissen erfragen – Informationswunsch klären – Vorwarnung, dann klare Worte („Lungenkrebs“) – Gefühle aushalten und benennen – Plan, Ziel und nächster Termin.</p>
-<p><b>Schwierige Fragen und gute Antworten:</b></p>
-<ul><li><b>„Wie lange habe ich noch?“</b> – Nicht ausweichen, aber auch keine genaue Zahl erfinden: „Das kann ich für Sie persönlich nicht genau sagen. Ohne Behandlung würde die Erkrankung eher in Monaten fortschreiten; mit Behandlung leben viele Menschen deutlich länger, manche mehrere Jahre. Wir sehen nach den ersten Behandlungen, wie Ihr Körper anspricht. Was ist Ihnen für die nächste Zeit besonders wichtig?“</li>
-<li><b>Palliative Situation:</b> Nicht „Da kann man nichts mehr machen“, sondern: „Wir können die Erkrankung leider nicht mehr heilen. Wir können sie aber behandeln, oft über längere Zeit, und wir können viel tun, damit Sie möglichst wenig Beschwerden haben.“</li>
-<li><b>„Bin ich selbst schuld, weil ich geraucht habe?“</b> – „Rauchen erhöht das Risiko, aber die Frage nach der Schuld hilft Ihnen jetzt nicht weiter. Was jetzt hilft: Wenn Sie aufhören zu rauchen, vertragen Sie die Behandlung besser. Dabei unterstützen wir Sie.“</li>
-<li><b>Angehörige bitten: „Sagen Sie es ihm nicht.“</b> – Der Patient hat ein Recht auf die Information über seine eigene Erkrankung; Angehörige erfahren Befunde nur mit seinem Einverständnis (Schweigepflicht, § 203 StGB; Thema Schweigepflicht). „Ich verstehe, dass Sie ihn schützen möchten. Ich werde ihn fragen, wie viel er wissen möchte, und das respektieren.“</li></ul>
-<p><b>Dokumentation des Gesprächs:</b> Datum, Uhrzeit, Anwesende, welche Diagnose und welcher Plan mitgeteilt wurden, Reaktion und Fragen des Patienten, vereinbarte nächste Schritte, angebotene Unterstützung (Psychoonkologie, Sozialdienst, Krebsberatungsstelle).</p>
-<p class="kt"><b>Merke:</b> Ehrlich, aber mit Hoffnung auf das Erreichbare; keine erfundenen Zahlen; Angehörige nur mit Einwilligung des Patienten informieren; Gespräch dokumentieren.</p>
-<p><b>Schritt 5 – Meldungen:</b> (1) <b>Krebsregister:</b> In Bayern sind Ärzte nach dem Bayerischen Krebsregistergesetz verpflichtet, Diagnose, Therapie und Verlauf an das Bayerische Krebsregister zu melden; der Patient wird darüber informiert. (2) <b>Berufskrankheit:</b> Bei begründetem Verdacht, dass der Tumor beruflich verursacht ist, muss der Arzt eine Anzeige an die Unfallversicherung (Berufsgenossenschaft) oder den Gewerbearzt schicken (§ 202 SGB VII) – auch ohne Einwilligung des Patienten, aber mit seiner Information. Wichtige Berufskrankheiten: Lungenkrebs durch Asbest (BK 4104), durch Quarzstaub mit Silikose (BK 4112), durch ionisierende Strahlung wie Radon im Uranbergbau (BK 2402). Für den Patienten kann das eine Rente bedeuten.</p>
-<p class="kt"><b>Merke:</b> Bei Asbest-, Quarz- oder Radonexposition BK-Verdachtsanzeige stellen (§ 202 SGB VII); Krebsregister-Meldung nicht vergessen.</p>
-<p><b>Schritt 6 – Wann Sie den Oberarzt sofort informieren:</b> massive Hämoptysen; Stridor oder rasch zunehmende obere Einflussstauung; neue neurologische Ausfälle oder Rückenschmerz mit Lähmung; Natrium unter 125 mmol/l oder Kalzium über 3,5 mmol/l bzw. jede symptomatische Elektrolytstörung; Fieber unter Chemotherapie; Atemnot nach Punktion; wenn ein Patient Befunde wissen will, die noch nicht besprochen sind; wenn das Therapieziel unklar ist oder der Patient die Empfehlung ablehnt.</p>
-<p class="kt"><b>Merke:</b> Notfälle (Blutung, Stridor, Querschnitt, Fieber unter Chemo, schwere Elektrolytstörung) und alle Gespräche über Diagnose und Therapieziel – Oberarzt einbeziehen.</p>
-<p><b>Schritt 7 – Arztbrief und Entlassung:</b> Die Diagnose steht vollständig im Brief, z. B.: „Adenokarzinom des rechten Oberlappens (ICD-10 C34.1), cT1c cN2 (Station 4R) cM0, UICC-Stadium IIIA (8. Auflage); EGFR, ALK, ROS1 negativ, PD-L1 (TPS) 60 %; ECOG 0.“ Dazu: Beschluss der Tumorkonferenz im Wortlaut, Termine (Port, erste Therapie, Wiedervorstellung Thoraxchirurgie), Rauchstopp-Maßnahmen, erfolgte Meldungen (Krebsregister, BK-Anzeige), Kontakt der Krebsberatungsstelle. Der Sozialdienst berät zu Anschlussrehabilitation, Schwerbehindertenausweis und Krankengeld. Nach kurativer Therapie folgt eine strukturierte Nachsorge mit CT-Kontrollen, anfangs etwa alle 6 Monate.</p>
-<p class="kt"><b>Merke:</b> Arztbrief = vollständige Diagnose mit TNM, Stadium, Molekularpathologie und ECOG + Tumorkonferenz-Beschluss + Termine + Meldungen + Unterstützungsangebote.</p>`
-    },
-    {
-      h: '11. Komplikationen und Notfälle',
-      html: `<p>Viele Notfälle beim Lungenkarzinom sind vorhersehbar. Erkennen Sie sie früh, handeln Sie nach Priorität (ABCDE) und rufen Sie den Oberarzt hinzu.</p>
-<table><tr><th>Notfall</th><th>Erkennen</th><th>Sofort tun</th></tr>
-<tr><td><b>Massive Hämoptoe</b> (große Blutmenge oder jede Blutung mit Atemnot/Sättigungsabfall)</td><td>hellrotes, schaumiges Blut, Atemnot, Angst</td><td>Patient auf die <b>blutende Seite</b> legen (schützt die gesunde Lunge), Sauerstoff, zwei großlumige Zugänge, Blutbild, Gerinnung, Kreuzblut; Antikoagulation stoppen; Tranexamsäure 1 g i.v.; Oberarzt, Anästhesie und Bronchoskopie sofort; bei Erstickungsgefahr Intubation (großer Tubus); dann Bronchoskopie und Embolisation der Bronchialarterie</td></tr>
-<tr><td><b>Obere Einflussstauung</b> (V.-cava-superior-Syndrom)</td><td>geschwollenes Gesicht und Arme, gestaute Hals- und Brustwandvenen, Kopfschmerz, Atemnot; gefährlich bei Stridor oder Bewusstseinsstörung</td><td>Oberkörper hoch, Sauerstoff; CT; zügig Histologie sichern (bei Lymphomverdacht vor Kortison!); bei schweren Symptomen Stent in die Hohlvene; danach Tumortherapie (beim SCLC wirkt die Chemotherapie schnell)</td></tr>
-<tr><td><b>Rückenmarkskompression</b> durch Wirbelmetastase</td><td>Rückenschmerz, dann Schwäche der Beine, Gefühlsstörung, Blasen- und Mastdarmstörung</td><td>Dexamethason (z. B. 16 mg/Tag, mit Magenschutz), MRT der gesamten Wirbelsäule innerhalb von 24 h, Neurochirurgie und Strahlentherapie sofort; je früher, desto eher geht die Lähmung zurück</td></tr>
-<tr><td><b>Hirnmetastasen mit Hirndruck</b></td><td>Kopfschmerz, Erbrechen, Krampfanfall, Lähmung, Verwirrtheit</td><td>Dexamethason (z. B. 4–8 mg/Tag, bei schweren Symptomen mehr), bei Krampfanfall Antiepileptikum (z. B. Levetiracetam), MRT, Strahlentherapie/Neurochirurgie</td></tr>
-<tr><td><b>Hyperkalzämie</b></td><td>Durst, viel Urin, Verstopfung, Übelkeit, Verwirrtheit, kurze QT-Zeit</td><td>Isotone Kochsalzlösung (je nach Herzfunktion z. B. 200–300 ml/h, Bilanz), danach Zoledronat 4 mg i.v. (Nierenfunktion beachten) oder Denosumab; Calcitonin zur Überbrückung; Furosemid nur nach Volumengabe; kalziumerhöhende Medikamente absetzen</td></tr>
-<tr><td><b>Schwere Hyponatriämie (SIADH)</b></td><td>Verwirrtheit, Erbrechen, Krampfanfall</td><td>bei schweren Symptomen 150 ml 3 %-NaCl über 20 min (ggf. wiederholen), Ziel Anstieg 5 mmol/l; insgesamt höchstens ca. 8–10 mmol/l in 24 h; sonst Trinkmengenbeschränkung, Harnstoff oder Tolvaptan (siehe Prüferfrage 3; Thema Elektrolyte)</td></tr>
-<tr><td><b>Febrile Neutropenie</b> nach Chemotherapie</td><td>Fieber ≥ 38,3 °C (oder ≥ 38,0 °C über 1 h) bei Neutrophilen unter 500/µl, oft ohne Fokus</td><td>Blutkulturen, dann innerhalb von 1 h Breitspektrum-Antibiose (z. B. Piperacillin/Tazobactam 4,5 g i.v. alle 6–8 h); Schutzisolation; Oberarzt (Thema Sepsis)</td></tr>
-<tr><td><b>Pneumothorax nach Punktion</b></td><td>neue Atemnot, Brustschmerz, abgeschwächtes Atemgeräusch</td><td>Röntgen-Thorax, Sauerstoff; bei großem oder symptomatischem Pneumothorax Drainage (Thema Pneumothorax)</td></tr>
-<tr><td><b>Pneumonitis</b> (nach Bestrahlung oder unter Immuntherapie)</td><td>trockener Husten, Atemnot, Fieber, Wochen nach Bestrahlung oder unter Checkpoint-Hemmern</td><td>CT, Infekt ausschließen, Prednisolon, Immuntherapie pausieren, Onkologie</td></tr></table>
-<p class="kt"><b>Merke:</b> Blutung → auf die blutende Seite legen; Querschnitt-Zeichen → Dexamethason und MRT innerhalb von 24 h; Fieber unter Chemo → Antibiose innerhalb einer Stunde.</p>
-<p><b>Weitere Komplikationen:</b> Lungenembolie und tiefe Venenthrombose (Tumorpatienten haben ein mehrfach erhöhtes Risiko; Therapie meist mit niedermolekularem Heparin oder einem DOAK; Thema Lungenembolie), maligner Pleura- oder Perikarderguss mit Tamponade, Retentionspneumonie, Kachexie. Nach einer Lobektomie: Luftleck über die Drainage, Pneumonie, Vorhofflimmern, Nachblutung – Frühmobilisation und Atemtherapie beugen vor.</p>
-<p class="kt"><b>Merke:</b> Tumorpatienten haben ein hohes Thromboserisiko – bei plötzlicher Atemnot immer an die Lungenembolie denken.</p>`
-    },
-    {
-      h: '12. Kenntnisprüfung',
-      html: `<p><b>Wie das Thema in Bayern geprüft wird:</b> Typisch ist ein älterer Raucher mit Husten, Hämoptysen oder Gewichtsverlust – oder ein Röntgenbild mit Rundherd, das Sie beschreiben sollen. Danach fragt der Prüfer: „Was ist Ihr Verdacht? Wie gehen Sie weiter vor? Wie klären Sie den Patienten auf?“ Antworten Sie strukturiert: zuerst die Verdachtsdiagnose und das Gefährlichste, dann die Schritte in der richtigen Reihenfolge.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Beschreiben Sie das Röntgenbild.“</td><td>Art der Aufnahme, Qualität → Befund mit Größe, Lage, Rand, Verkalkung → Verdacht → nächster Schritt (Voraufnahmen, CT)</td></tr>
-<tr><td>„Wie klären Sie einen Rundherd ab?“</td><td>Voraufnahmen → CT mit KM → Risiko und Größe → PET-CT → Histologie (zentral Bronchoskopie/EBUS, peripher CT-Punktion) → Staging → Tumorkonferenz</td></tr>
-<tr><td>„Welche Staginguntersuchungen?“</td><td>CT Thorax/Oberbauch, PET-CT, MRT Schädel, EBUS bei verdächtigen Lymphknoten</td></tr>
-<tr><td>„Wie behandeln Sie?“</td><td>erst Histologie, Stadium, Molekularpathologie, ECOG → Stadium I–II Operation, III Radiochemotherapie + Durvalumab, IV zielgerichtet oder Immuntherapie; SCLC Chemo(radio)therapie</td></tr>
-<tr><td>„Was ist eine Tumorkonferenz?“</td><td>interdisziplinär, vor jeder Therapie, Ihre Anmeldung mit vollständigen Daten, Empfehlung dokumentiert, Patient entscheidet</td></tr>
-<tr><td>„Wie teilen Sie die Diagnose mit?“</td><td>SPIKES mit Beispielsätzen</td></tr>
-<tr><td>„Welche Paraneoplasien kennen Sie?“</td><td>SIADH, ACTH, Lambert-Eaton (SCLC); Hyperkalzämie (Plattenepithel); Trommelschlegelfinger</td></tr></table>
-<p class="kt"><b>Merke:</b> Rundherd → Voraufnahmen, CT, PET-CT, Histologie, Staging, Tumorkonferenz, Gespräch – diese Reihenfolge laut aufsagen können.</p>
-<p><b>Typische Prüfungsfallen:</b> Tumormarker als Diagnosebeweis nennen; einen PET-positiven Lymphknoten ohne Histologie als Metastase werten; die Berufsanamnese (Asbest) und die BK-Anzeige vergessen; beim Raucher mit Pneumonie die Röntgenkontrolle nach 6–8 Wochen vergessen; das kleinzellige Karzinom „einfach operieren“ wollen; die Diagnose im Fachjargon („Adenokarzinom cT1c N2“) oder nur „Raumforderung“ statt „Krebs“ mitteilen; den Pemetrexed-Einsatz beim Plattenepithelkarzinom; bei Hyponatriämie zu schnell ausgleichen.</p>
-<p><b>Aktiver Abruf:</b> Decken Sie die Tabellen ab und beantworten Sie laut: Welche drei Merkmale machen einen Rundherd verdächtig? Wann ist ein Rundherd sicher gutartig? Welche Untersuchung bei zentralem, welche bei peripherem Herd? Was bedeutet N2? Welche fünf Faktoren bestimmen die Therapie? Wie lautet der erste Satz, mit dem Sie die Diagnose mitteilen?</p>
-<p class="kt"><b>Merke:</b> Wer versteht, warum der mediastinale Lymphknotenstatus, die Histologie und die Mutationen die Therapie bestimmen, kann auch unbekannte Prüferfragen herleiten.</p>`
-    },
-    {
-      h: 'Abkürzungen',
-      html: `<dl class="abbr"><dt>ACTH</dt><dd>adrenocorticotropes Hormon</dd><dt>ADH</dt><dd>antidiuretisches Hormon</dd><dt>ALK</dt><dd>anaplastische Lymphomkinase</dd><dt>ANCA</dt><dd>antineutrophile zytoplasmatische Antikörper</dd><dt>AUC</dt><dd>Fläche unter der Konzentrationskurve (area under the curve), Dosisgröße bei Carboplatin</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>BK</dt><dd>Berufskrankheit</dd><dt>BMI</dt><dd>Body-Mass-Index</dd><dt>CEA</dt><dd>karzinoembryonales Antigen</dd><dt>CK</dt><dd>Kreatinkinase</dd><dt>cMRT</dt><dd>kraniale Magnetresonanztomographie (MRT des Schädels)</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CYFRA 21-1</dt><dd>Zytokeratin-Fragment 21-1 (Tumormarker)</dd><dt>DKG</dt><dd>Deutsche Krebsgesellschaft</dd><dt>DLCO</dt><dd>Diffusionskapazität für Kohlenmonoxid</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EBUS-TBNA</dt><dd>endobronchialer Ultraschall mit transbronchialer Nadelaspiration</dd><dt>ECOG</dt><dd>Eastern Cooperative Oncology Group (Leistungsstatus)</dd><dt>EGFR</dt><dd>epidermaler Wachstumsfaktor-Rezeptor</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>FDG</dt><dd>Fluordesoxyglukose (markierter Zucker)</dd><dt>FEV₁</dt><dd>Einsekundenkapazität</dd><dt>Gy</dt><dd>Gray (Strahlendosis)</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>KM</dt><dd>Kontrastmittel</dd><dt>NGS</dt><dd>Next-Generation-Sequenzierung (Panel-Gentest)</dd><dt>NK₁</dt><dd>Neurokinin-1-Rezeptor</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NSCLC</dt><dd>nicht-kleinzelliges Lungenkarzinom</dd><dt>NSE</dt><dd>neuronenspezifische Enolase</dd><dt>PACS</dt><dd>digitales Bildarchiv (picture archiving and communication system)</dd><dt>PD-1/PD-L1</dt><dd>programmed death 1 / programmed death ligand 1</dd><dt>PET-CT</dt><dd>Positronen-Emissions-Tomographie kombiniert mit CT</dd><dt>ppo</dt><dd>vorhergesagter postoperativer Wert (predicted postoperative)</dd><dt>ProGRP</dt><dd>Pro-Gastrin-Releasing-Peptid (Tumormarker)</dd><dt>PTHrP</dt><dd>Parathormon-verwandtes Peptid</dd><dt>py</dt><dd>Packungsjahre (pack years)</dd><dt>SBRT</dt><dd>stereotaktische Körperstammbestrahlung</dd><dt>SCLC</dt><dd>kleinzelliges Lungenkarzinom</dd><dt>SGB VII</dt><dd>Sozialgesetzbuch, Siebtes Buch (Unfallversicherung)</dd><dt>SIADH</dt><dd>Syndrom der inadäquaten ADH-Sekretion</dd><dt>SOP</dt><dd>Standardarbeitsanweisung</dd><dt>SPIKES</dt><dd>Setting, Perception, Invitation, Knowledge, Emotions, Strategy/Summary</dd><dt>StGB</dt><dd>Strafgesetzbuch</dd><dt>SUV</dt><dd>standardisierter Aufnahmewert im PET</dd><dt>TNM</dt><dd>Tumor, Nodus (Lymphknoten), Metastase</dd><dt>TPS</dt><dd>Tumor Proportion Score (Anteil PD-L1-positiver Tumorzellen)</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TTF-1</dt><dd>thyreoidaler Transkriptionsfaktor 1</dd><dt>UICC</dt><dd>Union for International Cancer Control</dd><dt>VATS</dt><dd>videoassistierte Thorakoskopie</dd><dt>VO₂max</dt><dd>maximale Sauerstoffaufnahme</dd></dl>`
-    }
+<tr><td>0</td><td>Voll aktiv</td></tr>
+<tr><td>1</td><td>Nur leichte Arbeit</td></tr>
+<tr><td>2</td><td>Selbstversorger, nicht arbeitsfähig, über die Hälfte des Tages auf</td></tr>
+<tr><td>3</td><td>Über die Hälfte des Tages im Bett oder Stuhl</td></tr>
+<tr><td>4</td><td>Bettlägerig, pflegebedürftig</td></tr></table>
+<p class="kt"><b>Merke:</b> ECOG 0–1: meist jede Therapie möglich. ECOG 3–4: belastende Therapie schadet meist mehr.</p>` },
+    { h: '7. Diagnostik', html: `<p>Ein <b>Rundherd</b> ist höchstens 3 cm groß und von Lungengewebe umgeben. Größere Herde sind fast immer bösartig.</p>
+<ol><li><b>Voraufnahmen</b> besorgen (Hausarzt, PACS). Solider Herd über 2 Jahre unverändert: gutartig, fertig.</li>
+<li><b>CT Thorax und Oberbauch mit Kontrastmittel.</b> Vorher eGFR, TSH, Allergie; Metformin nach Hausstandard pausieren.</li>
+<li><b>Risiko schätzen</b> (z. B. Brock-Modell), dann nach Größe vorgehen. Die Früherkennung nutzt eigene Regeln (Lung-RADS).</li>
+<li><b>PET-CT</b> bei Herden über 8 mm und vor kurativer Therapie. Falsch positiv bei Entzündung, falsch negativ bei kleinen Herden und Karzinoid.</li>
+<li><b>Histologie</b>, möglichst dort, wo sie zugleich das höchste Stadium beweist.</li></ol>
+<table><tr><th>CT-Merkmal</th><th>Eher bösartig</th><th>Eher gutartig</th></tr>
+<tr><td>Rand</td><td>Strahlig (Spiculae)</td><td>Glatt</td></tr>
+<tr><td>Kalk, Fett</td><td>Kein oder exzentrischer Kalk</td><td>Zentral, Popcornkalk, Fett (Hamartom)</td></tr>
+<tr><td>Verlauf</td><td>Wächst über Monate</td><td>2 Jahre stabil</td></tr></table>
+<table><tr><th>Solider Herd</th><th>Niedriges Risiko</th><th>Hohes Risiko</th></tr>
+<tr><td>&lt; 6 mm</td><td>Keine Kontrolle</td><td>Ggf. CT nach 12 Monaten</td></tr>
+<tr><td>6–8 mm</td><td>CT nach 6–12 Monaten</td><td>CT nach 6–12 und 18–24 Monaten</td></tr>
+<tr><td>&gt; 8 mm</td><td colspan="2">CT nach 3 Monaten, PET-CT oder Biopsie; bei hohem Verdacht direkt Histologie oder Operation</td></tr></table>
+<table><tr><th>Gewebe aus</th><th>Verfahren</th></tr>
+<tr><td>Zentralem Tumor</td><td>Bronchoskopie. Nüchtern: 6 h Essen, 2 h klare Flüssigkeit; DOAK 24–48 h pausieren</td></tr>
+<tr><td>Mediastinalen Lymphknoten</td><td>EBUS-TBNA; negativ trotz Verdacht: Mediastinoskopie</td></tr>
+<tr><td>Peripherem Herd</td><td>CT-Punktion (Pneumothorax 15–25 %), Röntgen nach 2–4 h; oder direkt Operation mit Schnellschnitt</td></tr></table>
+<ul><li><b>Zelltyp:</b> TTF-1 spricht für Adeno-, p40 für Plattenepithelkarzinom.</li><li><b>Molekularpathologie</b> (NGS-Panel) beim NSCLC: EGFR, ALK, ROS1, BRAF, KRAS G12C, MET, RET, NTRK, HER2 und PD-L1 (TPS in %).</li>
+<li><b>MRT Schädel (cMRT):</b> SCLC immer, NSCLC bei kurativem Ansatz ab Stadium II, bei Symptomen immer.</li>
+<li><b>Labor:</b> Blutbild, Natrium, Kalzium, Nieren- und Leberwerte, LDH, Gerinnung. Tumormarker (NSE, ProGRP, CYFRA 21-1, CEA) nur zum Verlauf.</li></ul>
+<table><tr><th>Stadium (UICC, 8. Auflage)</th><th>TNM</th></tr>
+<tr><td>IA–IB</td><td>T1–T2a N0</td></tr>
+<tr><td>IIA–IIB</td><td>T2b N0; T1–T2 N1; T3 N0</td></tr>
+<tr><td>IIIA</td><td>T1–T2 N2; T3 N1; T4 N0–N1</td></tr>
+<tr><td>IIIB–IIIC</td><td>N3 oder T3–T4 N2</td></tr>
+<tr><td>IVA–IVB</td><td>Jedes M1</td></tr></table>
+<p><span class="tag new">NEU</span> 9. Auflage seit 2025: N2a (eine Station), N2b (mehrere); M1c1 (ein Organsystem), M1c2 (mehrere).</p>
+<p><b>Funktionell operabel?</b> FEV₁ und DLCO je ≥ 80 %: ja. Sonst postoperative Werte berechnen: Wert × verbleibende Segmente / alle Segmente, z. B. 70 % × 16/19 ≈ 59 %.</p><p> ppoFEV₁ oder ppoDLCO unter etwa 30 %: Spiroergometrie. VO₂max &lt; 10 ml/kg/min: sehr hohes Risiko; &gt; 20: auch große Resektion möglich.</p>
+<p class="kt"><b>Merke:</b> Ein PET-positiver Lymphknoten ist verdächtig, nicht bewiesen: vor der Therapieentscheidung histologisch sichern.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Merkmal</th></tr>
+<tr><td><b>Metastasen</b></td><td>Meist mehrere, rund, glatt; Tumor bekannt</td></tr>
+<tr><td><b>Hamartom</b></td><td>Popcornkalk, Fett</td></tr>
+<tr><td><b>Granulom</b></td><td>Klein, zentral verkalkt, stabil</td></tr>
+<tr><td><b>Tuberkulose</b></td><td>Oberlappen, Kaverne; Sputum mit PCR, Isolation</td></tr>
+<tr><td><b>Rundpneumonie, Abszess</b></td><td>Fieber, CRP hoch; bessert sich unter Antibiotika</td></tr>
+<tr><td><b>Karzinoid</b></td><td>Jünger, zentral, PET oft negativ, blutet bei Biopsie</td></tr>
+<tr><td><b>Sarkoidose</b></td><td>Hiluslymphknoten beidseits, Erythema nodosum</td></tr>
+<tr><td><b>Lymphom</b></td><td>Große mediastinale Lymphknoten; Histologie vor Kortison</td></tr>
+<tr><td><b>Pleuramesotheliom</b></td><td>Knotige Pleura, Asbest vor 20–40 Jahren</td></tr>
+<tr><td><b>Granulomatose mit Polyangiitis</b></td><td>Mehrere Herde, Nase, Niere, ANCA</td></tr></table>
+<p>Husten kommt auch von COPD, Asthma, Reflux oder ACE-Hemmern. Beim Raucher trotzdem Bildgebung.</p>
+<p class="kt"><b>Merke:</b> Jede Pneumonie beim Raucher nach 6–8 Wochen im Röntgen kontrollieren.</p>` },
+    { h: '9. Therapie', html: `<table><tr><th>NSCLC-Stadium</th><th>Therapie</th></tr>
+<tr><td><b>I</b></td><td>Lobektomie mit Lymphknoten, meist VATS; bis 2 cm peripher auch Segmentresektion. Inoperabel: Bestrahlung (SBRT)</td></tr>
+<tr><td><b>II–IIIA</b> resektabel</td><td>Operation plus Chemo-Immuntherapie davor (<b>perioperativ</b>: Immuntherapie läuft danach weiter) oder Cisplatin-Chemotherapie danach. Zusätzlich nach Operation: EGFR Osimertinib 3 Jahre, ALK Alectinib 2 Jahre</td></tr>
+<tr><td><b>III</b> nicht resektabel</td><td>Simultane Radiochemotherapie (60–66 Gy), dann Durvalumab 12 Monate (EU: PD-L1 ≥ 1 %); bei EGFR Osimertinib</td></tr>
+<tr><td><b>IV</b> mit Treibermutation</td><td>Tablette: EGFR Osimertinib, ALK Alectinib oder Lorlatinib</td></tr>
+<tr><td><b>IV</b> ohne Treibermutation</td><td>PD-L1 ≥ 50 %: Immuntherapie allein (Pembrolizumab) oder kombiniert; sonst Chemo-Immuntherapie</td></tr>
+<tr><td><b>IV oligometastasiert</b></td><td>Zusätzlich Tumor und Metastase lokal behandeln; evtl. heilbar</td></tr></table>
+<table><tr><th>SCLC</th><th>Therapie</th></tr>
+<tr><td><b>T1–T2 N0</b></td><td>Operation, dann Cisplatin/Etoposid</td></tr>
+<tr><td><b>Limited Disease</b> (ein Bestrahlungsfeld)</td><td>Simultane Radiochemotherapie mit Platin/Etoposid, 4 Zyklen; dann Durvalumab; Schädelbestrahlung oder MRT-Kontrollen</td></tr>
+<tr><td><b>Extensive Disease</b></td><td>Carboplatin/Etoposid + Atezolizumab oder Durvalumab</td></tr></table>
+<p>Das Schema bestimmt die Onkologie; Zytostatika ordnen Sie nie selbst an.</p>
+<table><tr><th>Mittel, Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Cisplatin</b> 75 mg/m² alle 3 Wochen</td><td>Nicht bei eGFR &lt; 60, Hörstörung, Neuropathie, Herzinsuffizienz. Schadet Niere, Ohr, Nerv: wässern, Magnesium</td></tr>
+<tr><td><b>Carboplatin</b> AUC 5 (Calvert-Formel)</td><td>Nicht bei schwerer Knochenmarkschwäche; Thrombozytopenie</td></tr>
+<tr><td><b>Etoposid</b> 100 mg/m² Tag 1–3</td><td>Nicht bei schwerer Knochenmarkschwäche; Neutropenie</td></tr>
+<tr><td><b>Pemetrexed</b> 500 mg/m² alle 3 Wochen</td><td>Nicht bei Plattenepithel, eGFR &lt; 45; NSAR pausieren; Folsäure täglich ab 1 Woche vorher, Vitamin B₁₂ alle 9 Wochen</td></tr>
+<tr><td><b>Pembrolizumab</b> 200 mg alle 3 oder 400 mg alle 6 Wochen; <b>Durvalumab</b> 1500 mg alle 4; <b>Atezolizumab</b> 1200 mg alle 3</td><td>Vorsicht bei Autoimmunkrankheit, Transplantat, hoher Kortisondosis. Leberwerte, TSH, Blutzucker</td></tr>
+<tr><td><b>Osimertinib</b> 80 mg 1×/d</td><td>EKG (QT-Zeit); keine CYP3A4-Induktoren (Johanniskraut)</td></tr>
+<tr><td><b>Alectinib</b> 600 mg 2×/d zum Essen</td><td>CK, Leberwerte, Puls</td></tr></table>
+<ul><li><b>Neue Beschwerden unter Immuntherapie</b> (Husten, Durchfall, Müdigkeit): ab Grad 2 pausieren, Prednisolon 1 mg/kg/d, schwer Methylprednisolon 1–2 mg/kg i.v., Onkologie anrufen. Über mindestens 4–6 Wochen ausschleichen.</li>
+<li><b>Vor Cisplatin gegen Übelkeit:</b> Aprepitant 125 mg (NK₁-Antagonist), Granisetron (5-HT₃-Antagonist), Dexamethason 12 mg, Olanzapin 5 mg.</li>
+<li><b>Palliativversorgung</b> früh und parallel zur Tumortherapie: Schmerz nach WHO-Schema, Morphin 2,5–5 mg p.o. bei Atemnot, Pleurodese bei wiederkehrendem Erguss.</li><li><b>Knochenmetastasen:</b> Bestrahlung, Zoledronat 4 mg i.v. oder Denosumab 120 mg s.c. alle 4 Wochen. Vorher Zahnstatus, weil Kiefernekrose droht.</li>
+<li><b>Rauchstopp:</b> Beratung, Nikotinersatz oder Vareniclin: Tag 1–3 0,5 mg 1×/d, Tag 4–7 0,5 mg 2×/d, dann 1 mg 2×/d für 12 Wochen; bei schwerer Niereninsuffizienz weniger.</li></ul>
+<p class="kt"><b>Merke:</b> Histologie, Stadium, Mutation, Belastbarkeit und Patientenwille bestimmen die Therapie.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Aufnahme:</b> Diagnostik mit dem Oberarzt planen, oft im DKG-Lungenkrebszentrum nach SOP.</li>
+<li><b>Aufklärung</b> vor Eingriffen (§ 630e BGB): Arzt, mündlich, meist am Vortag. „Wir entnehmen mit einer dünnen Nadel eine Probe. Dabei kann Luft neben die Lunge gelangen; etwa einer von zwanzig braucht dann einen dünnen Schlauch.“</li>
+<li><b>Tumorkonferenz</b> vor jeder Therapie im KIS anmelden: Frage, Alter, ECOG, Histologie, Mutationen, TNM, Lungenfunktion, Patientenwunsch. Sie gibt eine <b>Empfehlung</b>, der Patient entscheidet.</li>
+<li><b>Diagnose mitteilen</b> nach SPIKES (Tabelle), meist mit dem Oberarzt.</li>
+<li><b>Meldungen:</b> Krebsregister; bei Verdacht auf Berufskrankheit (Asbest, Quarz, Radon) Anzeige nach § 202 SGB VII, auch ohne Einwilligung.</li>
+<li><b>Oberarzt sofort:</b> massive Hämoptysen, Stridor, Lähmung, Natrium &lt; 125 oder Kalzium &gt; 3,5 mmol/l, Fieber unter Chemotherapie, Atemnot nach Punktion.</li>
+<li><b>Arztbrief:</b> ICD-10-Code, TNM, Stadium, Mutationen, ECOG, Konferenzbeschluss, Termine, Meldungen. Nachsorge nach kurativer Therapie: CT anfangs etwa alle 6 Monate.</li></ol>
+<table><tr><th>SPIKES</th><th>So sagen Sie es</th></tr>
+<tr><td><b>Setting:</b> ruhiger Raum, Zeit</td><td>„Möchten Sie, dass jemand dabei ist?“</td></tr>
+<tr><td><b>Perception:</b> Vorwissen</td><td>„Was haben Sie bisher erfahren?“</td></tr>
+<tr><td><b>Invitation:</b> Wunsch</td><td>„Möchten Sie alle Einzelheiten wissen?“</td></tr>
+<tr><td><b>Knowledge:</b> Vorwarnung, dann klar</td><td>„Ich habe leider keine guten Nachrichten. Sie haben Lungenkrebs.“ (Pause)</td></tr>
+<tr><td><b>Emotions:</b> aushalten</td><td>„Ich sehe, dass Sie das sehr trifft.“</td></tr>
+<tr><td><b>Strategy, Summary:</b> Plan</td><td>„Ziel ist die Heilung. Wir empfehlen …“</td></tr></table>
+<p>Angehörige informieren Sie nur mit Einverständnis (§ 203 StGB). „Wie lange habe ich noch?“ – „Das kann ich für Sie persönlich nicht genau sagen. Was ist Ihnen jetzt besonders wichtig?“</p>
+<p class="kt"><b>Merke:</b> Klare Worte, keine erfundenen Zahlen, keine falschen Versprechen; Gespräch dokumentieren.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p>Immer zuerst ABCDE und Oberarzt rufen.</p>
+<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Massive Hämoptoe</b></td><td>Auf die <b>blutende Seite</b> legen, Sauerstoff, zwei Zugänge, Kreuzblut, Antikoagulation stoppen, Tranexamsäure 1 g i.v., Anästhesie, Bronchoskopie, Embolisation</td></tr>
+<tr><td><b>Obere Einflussstauung</b></td><td>Oberkörper hoch, Sauerstoff, CT, Histologie (bei Lymphomverdacht vor Kortison); schwer: Stent</td></tr>
+<tr><td><b>Rückenmarkskompression</b></td><td>Dexamethason z. B. 16 mg/d mit Magenschutz, MRT der ganzen Wirbelsäule in 24 h, Neurochirurgie, Strahlentherapie</td></tr>
+<tr><td><b>Hirndruck</b></td><td>Dexamethason z. B. 4–8 mg/d, MRT; bei Krampfanfall Levetiracetam</td></tr>
+<tr><td><b>Hyperkalzämie</b></td><td>Isotone Kochsalzlösung 200–300 ml/h (Herzfunktion beachten), dann Zoledronat 4 mg i.v. (Nierenfunktion beachten)</td></tr>
+<tr><td><b>Schwere Hyponatriämie</b></td><td>150 ml NaCl 3 % über 20 min, Ziel Anstieg 5 mmol/l; insgesamt höchstens 8–10 mmol/l in 24 h</td></tr>
+<tr><td><b>Febrile Neutropenie</b></td><td>≥ 38,3 °C (oder ≥ 38,0 °C über 1 h), Neutrophile &lt; 500/µl: Blutkulturen, in 1 h Piperacillin/Tazobactam 4,5 g i.v.</td></tr>
+<tr><td><b>Pneumothorax</b> nach Punktion</td><td>Röntgen, Sauerstoff, ggf. Drainage</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei plötzlicher Atemnot an Lungenembolie denken, weil Tumorpatienten leicht Thrombosen bekommen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Voraufnahmen → CT → Risiko und Größe → PET-CT → Histologie → Staging → Tumorkonferenz → Gespräch → Therapie.</p>
+<p><b>Häufige Fehler:</b> Tumormarker als Beweis, PET-Lymphknoten nicht gesichert, Asbest nicht erfragt, SCLC „einfach operieren“, „Raumforderung“ statt „Krebs“ sagen, Natrium zu schnell ausgleichen.</p>
+<p class="kt"><b>Merke:</b> Erst Histologie, Stadium und Mutationen, dann Therapie.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACTH</dt><dd>adrenocorticotropes Hormon</dd><dt>ALK</dt><dd>anaplastische Lymphomkinase</dd><dt>ANCA</dt><dd>antineutrophile zytoplasmatische Antikörper</dd><dt>AUC</dt><dd>Fläche unter der Konzentrationskurve (area under the curve), Dosisgröße bei Carboplatin</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>BMI</dt><dd>Body-Mass-Index</dd><dt>CEA</dt><dd>karzinoembryonales Antigen</dd><dt>CK</dt><dd>Kreatinkinase</dd><dt>cMRT</dt><dd>kraniale Magnetresonanztomographie (MRT des Schädels)</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CYFRA 21-1</dt><dd>Zytokeratin-Fragment 21-1 (Tumormarker)</dd><dt>DKG</dt><dd>Deutsche Krebsgesellschaft</dd><dt>DLCO</dt><dd>Diffusionskapazität für Kohlenmonoxid</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EBUS-TBNA</dt><dd>endobronchialer Ultraschall mit transbronchialer Nadelaspiration</dd><dt>ECOG</dt><dd>Eastern Cooperative Oncology Group (Leistungsstatus)</dd><dt>EGFR</dt><dd>epidermaler Wachstumsfaktor-Rezeptor</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>FEV₁</dt><dd>Einsekundenkapazität</dd><dt>Gy</dt><dd>Gray (Strahlendosis)</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>NGS</dt><dd>Next-Generation-Sequenzierung (Panel-Gentest)</dd><dt>NK₁</dt><dd>Neurokinin-1-Rezeptor</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NSCLC</dt><dd>nicht-kleinzelliges Lungenkarzinom</dd><dt>NSE</dt><dd>neuronenspezifische Enolase</dd><dt>PACS</dt><dd>digitales Bildarchiv (picture archiving and communication system)</dd><dt>PD-1/PD-L1</dt><dd>programmed death 1 / programmed death ligand 1</dd><dt>PET-CT</dt><dd>Positronen-Emissions-Tomographie kombiniert mit CT</dd><dt>ProGRP</dt><dd>Pro-Gastrin-Releasing-Peptid (Tumormarker)</dd><dt>PTHrP</dt><dd>Parathormon-verwandtes Peptid</dd><dt>SBRT</dt><dd>stereotaktische Körperstammbestrahlung</dd><dt>SCLC</dt><dd>kleinzelliges Lungenkarzinom</dd><dt>SGB VII</dt><dd>Sozialgesetzbuch, Siebtes Buch (Unfallversicherung)</dd><dt>SIADH</dt><dd>Syndrom der inadäquaten ADH-Sekretion</dd><dt>SOP</dt><dd>Standardarbeitsanweisung</dd><dt>SPIKES</dt><dd>Setting, Perception, Invitation, Knowledge, Emotions, Strategy/Summary</dd><dt>StGB</dt><dd>Strafgesetzbuch</dd><dt>TNM</dt><dd>Tumor, Nodus (Lymphknoten), Metastase</dd><dt>TPS</dt><dd>Tumor Proportion Score (Anteil PD-L1-positiver Tumorzellen)</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TTF-1</dt><dd>thyreoidaler Transkriptionsfaktor 1</dd><dt>UICC</dt><dd>Union for International Cancer Control</dd><dt>VATS</dt><dd>videoassistierte Thorakoskopie</dd><dt>VO₂max</dt><dd>maximale Sauerstoffaufnahme</dd></dl>` }
   ],
   summary: [
     {

@@ -9,158 +9,148 @@ STUDY_CONTENT.add({
   ],
   sources: ['Lernkarten S. 65–73', 'Lehrbuch KP Medizin S. 339–341', '50 EKG-Fälle S. 208'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>körperliche Untersuchung des Abdomens</b> (Bauch) braucht nur Augen, Ohren, Hände und ein Stethoskop. In fünf bis zehn Minuten klären Sie damit die wichtigste Frage bei Bauchschmerzen: <b>Ist das ein Notfall, der sofort einen Chirurgen braucht, oder ist Zeit für eine ruhige Abklärung?</b> Ein brettharter Bauch, eine eingeklemmte Hernie oder ein pulsierender Tumor verändern das Vorgehen sofort, noch bevor ein Laborwert da ist.</p>
-<p class="kt"><b>Merke:</b> Die Bauchuntersuchung beantwortet zuerst eine Frage: Notfall für die Chirurgie – ja oder nein?</p>
-<p><b>Wann Sie sie im Alltag brauchen:</b> bei jeder stationären Aufnahme (auch wenn der Patient wegen des Knies kommt), bei jedem Bauchschmerz in der Notaufnahme, täglich in der Visite nach einer Bauchoperation und bei Leberkranken. <b>Für die Prüfung:</b> Sie untersuchen oft einen echten Patienten und beschreiben dabei laut, was Sie tun. Bewertet werden die Reihenfolge, der Umgang mit dem Patienten und die Fachsprache beim Befund.</p>
-<p class="kt"><b>Merke:</b> Bei jeder Aufnahme wird der Bauch untersucht, unabhängig vom Aufnahmegrund.</p>
-<p>Hier geht es um das Handwerk und die Deutung der Befunde. Die Behandlung einzelner Krankheiten steht in den Themen Akutes Abdomen, Appendizitis, Leistenhernie, Galle und Leberzirrhose.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Landkarte des Bauches:</b> Mit einer senkrechten und einer waagerechten Linie durch den Nabel teilt man den Bauch in vier <b>Quadranten</b>. Genauer ist die Einteilung in neun Regionen: oben rechtes Hypochondrium, <b>Epigastrium</b> (Oberbauchmitte), linkes Hypochondrium; in der Mitte rechte Flanke, Nabelregion (<b>periumbilikal</b>), linke Flanke; unten rechte Leiste, Schamregion (Regio pubica), linke Leiste. Wer weiß, welches Organ wo liegt, hat zum Schmerzort sofort passende Verdachtsdiagnosen.</p>
-<table><tr><th>Ort</th><th>Was dort liegt</th><th>Daran denken</th></tr>
-<tr><td>Rechter Oberbauch</td><td>Leber, Gallenblase, Duodenum, rechte Kolonflexur</td><td>Gallenkolik, Cholezystitis, Hepatitis, gestaute Leber; auch Unterlappenpneumonie rechts</td></tr>
+    { h: '1. Einführung', html: `<p>Die <b>Untersuchung des Abdomens</b> (Bauch) braucht nur Augen, Ohren, Hände und ein Stethoskop. Sie klärt in fünf bis zehn Minuten: Ist das ein Notfall für die Chirurgie?</p>
+<ul><li><b>Im Alltag:</b> bei jeder Aufnahme, bei jedem Bauchschmerz, täglich nach Bauchoperationen und bei Leberkranken.</li>
+<li><b>In der Prüfung:</b> Sie untersuchen oft einen echten Patienten und beschreiben laut, was Sie tun.</li></ul>
+<p class="kt"><b>Merke:</b> Bei jeder Aufnahme wird der Bauch untersucht, unabhängig vom Aufnahmegrund.</p>` },
+    { h: '2. Grundlagen', html: `<p>Zwei Linien durch den Nabel teilen den Bauch in vier <b>Quadranten</b>. Oberbauchmitte heißt <b>Epigastrium</b>, um den Nabel <b>periumbilikal</b>.</p>
+<table><tr><th>Ort</th><th>Organe</th><th>Daran denken</th></tr>
+<tr><td>Rechter Oberbauch</td><td>Leber, Gallenblase, Duodenum</td><td>Gallenkolik, Cholezystitis, Hepatitis, Pneumonie rechts unten</td></tr>
 <tr><td>Epigastrium</td><td>Magen, Pankreas, Aorta</td><td>Ulkus, Pankreatitis, <b>Hinterwandinfarkt</b>, Aortenaneurysma</td></tr>
 <tr><td>Linker Oberbauch</td><td>Milz, Magen, Pankreasschwanz</td><td>Milzruptur, Milzinfarkt, Pankreatitis</td></tr>
-<tr><td>Rechter Unterbauch</td><td>Zökum, Appendix, rechtes Ovar, Ureter</td><td>Appendizitis, Morbus Crohn, Extrauteringravidität, Harnleiterstein</td></tr>
-<tr><td>Linker Unterbauch</td><td>Sigma, linkes Ovar, Ureter</td><td>Sigmadivertikulitis, gynäkologische Ursachen, Harnleiterstein</td></tr>
-<tr><td>Leisten</td><td>Leisten- und Schenkelkanal</td><td>Hernie, eingeklemmte Hernie als Ursache eines Ileus</td></tr></table>
-<p class="kt"><b>Merke:</b> Beim Schmerzort immer das Organ darunter mitdenken – und bei Oberbauchschmerz auch Herz und Lunge.</p>
-<p><b>Warum es zwei Arten von Bauchschmerz gibt:</b> Die Organe sind vom inneren Bauchfell (Peritoneum viscerale) überzogen. Seine Nerven melden vor allem Dehnung, aber ungenau. Das ergibt den <b>viszeralen Schmerz</b>: dumpf oder wellenförmig, in der Mitte empfunden, mit Übelkeit und Schwitzen; der Patient läuft herum. Das äußere Bauchfell (Peritoneum parietale) an der Bauchwand hat dagegen dieselben Nerven wie die Haut. Erreicht eine Entzündung diese Schicht, entsteht <b>somatischer Schmerz</b>: scharf, mit einem Finger zu zeigen, bei jeder Erschütterung stärker. Der Patient liegt still. Bei der Appendizitis sieht man beides nacheinander: erst dumpf um den Nabel, Stunden später scharf im rechten Unterbauch.</p>
-<p class="kt"><b>Merke:</b> Unruhig und sich krümmend = Kolik (viszeral). Still liegend mit angezogenen Beinen = Bauchfellreizung (somatisch).</p>
-<p><b>Warum der Bauch hart wird:</b> Dieselben Nerven versorgen parietales Bauchfell und Bauchmuskeln. Ist das Bauchfell entzündet, spannen sich die Muskeln darüber reflexhaft an. Diese <b>Abwehrspannung</b> kann der Patient nicht abstellen. Angst, Kälte oder Kitzeln führen ebenfalls zum Anspannen, aber willkürlich: Beim Ablenken und Ausatmen wird der Bauch weich.</p>
-<p class="kt"><b>Merke:</b> Echte Abwehrspannung bleibt auch bei Ablenkung und Ausatmung bestehen.</p>` },
-    { h: '3. Indikation und Vorbereitung', html: `<p><b>Indikation:</b> Bauchschmerz, Übelkeit, Erbrechen, Stuhlveränderung, Gelbsucht, Blutung, unklares Fieber oder Gewichtsverlust, Zunahme des Bauchumfangs, Zustand nach Operation oder Unfall und jede Aufnahmeuntersuchung. Eine Kontraindikation gibt es nicht. Vorsicht gilt bei Verdacht auf Aortenaneurysma (nur sanft tasten), bei frischer Milzverletzung oder Mononukleose (die Milz ist verletzlich) und an frischen Operationswunden.</p>
-<p><b>So bereiten Sie den Patienten vor – und warum:</b></p>
-<table><tr><th>Schritt</th><th>So sagen oder tun Sie es</th><th>Warum</th></tr>
-<tr><td>Hygiene und Vorstellung</td><td>Hände desinfizieren. „Guten Tag, mein Name ist … Ich bin Ärztin/Arzt auf dieser Station und möchte jetzt Ihren Bauch untersuchen. Sind Sie damit einverstanden?“</td><td>Infektionsschutz; ohne Einwilligung keine Untersuchung</td></tr>
-<tr><td>Blase und Privatsphäre</td><td>„Müssen Sie vorher noch zur Toilette?“ Vorhang oder Tür schließen, nur so weit freimachen wie nötig, Begleitperson anbieten.</td><td>Eine volle Blase drückt und täuscht einen Tumor vor; Scham führt zu Anspannung.</td></tr>
-<tr><td>Lagerung</td><td>Flach auf dem Rücken, Arme neben dem Körper, Knierolle oder Beine angewinkelt. Sichtbar von den Brustwarzen bis zu den Leisten.</td><td>Entspannt die Bauchmuskeln; verdeckte Leisten bedeuten übersehene Hernien.</td></tr>
-<tr><td>Hände und Stethoskop anwärmen</td><td>Sie stehen oder sitzen rechts vom Patienten.</td><td>Kälte löst willkürliche Anspannung aus; die Leber tastet man am besten von rechts.</td></tr>
-<tr><td>Schmerzort erfragen</td><td>„Zeigen Sie mir bitte mit einem Finger, wo es am meisten wehtut. Dort untersuche ich zuletzt.“</td><td>Tut es gleich am Anfang weh, spannt der Patient überall an.</td></tr></table>
-<p class="kt"><b>Merke:</b> Einverständnis, leere Blase, flache Rückenlage mit angewinkelten Beinen, warme Hände, schmerzhafte Stelle zuletzt.</p>` },
-    { h: '4. Leitsymptome des Bauches', html: `<p>Die Beschwerde bestimmt, worauf Sie bei der Untersuchung besonders achten.</p>
-<table><tr><th>Beschwerde</th><th>Was im Körper passiert</th><th>Worauf bei der Untersuchung achten</th></tr>
-<tr><td>Wellenförmiger Schmerz (Kolik)</td><td>Ein Hohlorgan zieht sich gegen ein Hindernis zusammen (Stein, Darmverschluss).</td><td>Unruhe, klingende Darmgeräusche, Klopfschmerz im Nierenlager, Murphy-Zeichen</td></tr>
-<tr><td>Dauerschmerz, bei Bewegung schlimmer</td><td>gereiztes parietales Bauchfell</td><td>Abwehrspannung, Loslass- und Erschütterungsschmerz</td></tr>
-<tr><td>Kein Stuhl, keine Winde, Erbrechen</td><td>Darminhalt wird nicht weiterbewegt (<b>Ileus</b>).</td><td>geblähter Bauch, Darmgeräusche, Narben, <b>alle Bruchpforten</b>, rektale Untersuchung</td></tr>
-<tr><td>Gelbe Augen, dunkler Urin, heller Stuhl</td><td>Bilirubin staut sich.</td><td>Leberrand, tastbare Gallenblase, Leberhautzeichen, Kratzspuren</td></tr>
-<tr><td>Bauch wird dicker</td><td>Die fünf F: Fett, Flüssigkeit, Flatus (Gas), Fäzes (Stuhl), Fetus; dazu Tumor oder volle Blase</td><td>Flankendämpfung, Tympanie, tastbare Resistenz</td></tr>
-<tr><td>Schwarzer oder blutiger Stuhl</td><td>Blutung im Verdauungstrakt</td><td>Puls, Blutdruck, Farbe des Stuhls am Fingerling</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei Ileuszeichen sind Narben und Bruchpforten Pflicht: Verwachsungen und eingeklemmte Hernien sind häufige Ursachen.</p>` },
-    { h: '5. Anamnese', html: `<p>Ohne Anamnese ist der Tastbefund nur halb so viel wert. Diese Fragen stellen Sie vor oder während der Untersuchung:</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Seit wann haben Sie die Schmerzen? Kamen sie von einer Sekunde auf die andere oder nach und nach?“</td><td>schlagartig → Perforation, Gefäßverschluss, Ruptur; langsam → Entzündung</td></tr>
-<tr><td>Ort und Wanderung</td><td>„Wo hat es angefangen, wo ist es jetzt? Zieht es in Rücken, Schulter oder Leiste?“</td><td>Nabel → rechts unten: Appendizitis; Rücken: Pankreatitis, Aorta; rechte Schulter: Galle; Leiste: Harnleiterstein</td></tr>
-<tr><td>Charakter</td><td>„Ist der Schmerz ständig da oder kommt er in Wellen? Können Sie stillliegen?“</td><td>Kolik oder Bauchfellreizung</td></tr>
-<tr><td>Erbrechen, Stuhl, Winde</td><td>„Haben Sie erbrochen? Wie sah es aus? Wann hatten Sie zuletzt Stuhlgang, wann ging zuletzt Luft ab? War Blut dabei oder war der Stuhl schwarz?“</td><td>fehlende Winde → Ileus; Blut, Teerstuhl → Blutung</td></tr>
-<tr><td>Wasserlassen</td><td>„Brennt es beim Wasserlassen? Ist der Urin dunkel oder blutig?“</td><td>Harnwegsinfekt, Stein, Gallenstau</td></tr>
-<tr><td>Frauen</td><td>„Wann war Ihre letzte Regelblutung? Könnten Sie schwanger sein?“</td><td>im gebärfähigen Alter immer Schwangerschaftstest (Extrauteringravidität!)</td></tr>
-<tr><td>Voroperationen, Hernien</td><td>„Sind Sie schon einmal am Bauch operiert worden? Haben Sie eine Beule in der Leiste bemerkt?“</td><td>Briden, Hernie; Appendix schon entfernt?</td></tr>
-<tr><td>Medikamente, Alkohol</td><td>„Nehmen Sie Schmerzmittel, Blutverdünner oder Kortison? Trinken Sie Alkohol, wie viel?“</td><td>Ulkus, Blutung, abgeschwächte Bauchzeichen unter Kortison, Leberschaden, Pankreatitis</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer fragen: schlagartig oder langsam? Letzter Stuhl und letzter Windabgang? Voroperationen? Schwangerschaft möglich?</p>
-<p><b>Patientensprache:</b> „Flatulenz“ heißt im Gespräch „Winde“ oder „Blähungen“, „Emesis“ „Erbrechen“, „Defäkation“ „Stuhlgang“, „Abdomen“ „Bauch“. Auch während der Untersuchung sprechen Sie einfach: „Atmen Sie bitte tief durch den Mund ein. Tut es mehr weh, wenn ich drücke oder wenn ich loslasse?“</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Reihenfolge: Inspektion → Auskultation → Perkussion → Palpation.</b> Das weicht von Herz und Lunge ab. Grund: Klopfen und Drücken regen den Darm an und können die Geräusche verändern. Außerdem schmerzt das Tasten am meisten, deshalb kommt es zuletzt. Vorher messen Sie Blutdruck, Puls, Atemfrequenz, Temperatur und Sauerstoffsättigung und schätzen das Bewusstsein ein.</p>
-<p class="kt"><b>Merke:</b> Am Bauch erst hören, dann klopfen, dann tasten.</p>
-<p><b>Schritt 1 – Inspektion (etwa eine Minute, vom Fußende und von der Seite):</b> Allgemein- und Ernährungszustand; Liegt der Patient still oder wälzt er sich? Form des Bauches (flach, eingesunken, vorgewölbt, seitengleich), Haut (Gelbfärbung, Rötung, Kratzspuren, blaue Flecken), <b>Narben</b> mit Ort und Länge, Drainagen, künstlicher Ausgang (Stoma), sichtbare Venen, Pulsationen. Dann: „Heben Sie bitte den Kopf an und husten Sie einmal kräftig.“ Dabei treten Hernien hervor. Verzieht der Patient beim Husten vor Schmerz das Gesicht, ist das schon ein Hinweis auf eine Bauchfellreizung.</p>
-<p class="kt"><b>Merke:</b> Husten lassen: zeigt Hernien und prüft gleichzeitig schonend auf Bauchfellreizung.</p>
-<p><b>Schritt 2 – Auskultation:</b> Membran des Stethoskops leicht auf jeden der vier Quadranten setzen. Normal sind unregelmäßig wiederkehrende, gurgelnde (glucksende) Geräusche. Die Angaben zur normalen Zahl schwanken stark (Lernkarten 5–10 pro Minute, andere Lehrbücher bis etwa 30), deshalb zählt vor allem der Klang. Hören Sie nichts, warten Sie: „keine Darmgeräusche“ dürfen Sie erst sagen, wenn Sie mindestens eine Minute je Quadrant gehört haben; die Lernkarten verlangen drei Minuten. Danach die <b>Gefäße</b>: Aorta zwischen Schwertfortsatz und Nabel, Nierenarterien etwas seitlich davon, Beckenarterien (Aa. iliacae) in den unteren Quadranten. Ein rauschendes Strömungsgeräusch bedeutet Wirbel im Blut durch Enge oder Aneurysma.</p>
-<p class="kt"><b>Merke:</b> Darmgeräusche in vier Quadranten, danach Aorta, Nieren- und Beckenarterien.</p>
-<p><b>Schritt 3 – Perkussion:</b> Den Mittelfinger einer Hand fest auflegen und mit dem anderen Mittelfinger locker aus dem Handgelenk darauf klopfen. Über Luft klingt es <b>tympanitisch</b> (trommelartig), über Leber, Tumor, voller Blase und Flüssigkeit <b>gedämpft</b>.</p>
-<ul><li><b>Lebergröße:</b> in der Medioklavikularlinie von der Lunge abwärts klopfen. Der Wechsel sonor → gedämpft ist der obere, der Wechsel gedämpft → tympanitisch der untere Leberrand. Abstand messen: normal etwa 7–12 cm. In tiefer Einatmung wiederholen: Die Leber soll nach unten wandern.</li>
-<li><b>Kratzauskultation</b> als Alternative: Stethoskop über der Leber unterhalb des Schwertfortsatzes aufsetzen, mit dem Fingernagel waagerecht entlang der Medioklavikularlinie nach oben kratzen. Über der Leber wird das Geräusch deutlich lauter, weil dichtes Gewebe den Schall besser leitet als Luft.</li>
-<li><b>Aszites (freie Flüssigkeit):</b> In Rückenlage vom Nabel zur Flanke klopfen und die Grenze zur Dämpfung markieren. Patienten auf die Seite drehen, kurz warten, erneut klopfen. Verschiebt sich die Grenze, ist das die <b>wandernde Dämpfung</b>. Sinnvoll ist die Probe nur, wenn die Flanken überhaupt gedämpft sind: Fehlt die Flankendämpfung, ist viel Aszites unwahrscheinlich.</li>
-<li><b>Nierenlager:</b> Patient sitzt. Eine flache Hand auf den unteren Rippenbogen am Rücken legen und mit der Faust vorsichtig darauf klopfen, erst die gesunde Seite. Vorwarnen!</li></ul>
-<p class="kt"><b>Merke:</b> Tympanitisch = Luft, gedämpft = Organ, Tumor oder Flüssigkeit. Wandert die Dämpfung beim Drehen mit, spricht das für Aszites; die Sonographie sichert ihn.</p>
-<p><b>Schritt 4 – Palpation:</b> Schauen Sie dabei <b>ins Gesicht</b> des Patienten, nicht auf Ihre Hände. Erste Runde <b>oberflächlich</b>: flache Hand, Fingerkuppen etwa 1 cm eindrücken, alle Quadranten, weit weg vom Schmerz beginnen. Gesucht werden Druckschmerz und Abwehrspannung. Zweite Runde <b>tief</b>: mit beiden Händen übereinander, Ausatmung ausnutzen; gesucht werden <b>Resistenzen</b> (tastbare Verhärtungen). Beschreiben Sie eine Resistenz mit Ort, Größe, Oberfläche, Verschieblichkeit und Schmerzhaftigkeit.</p>
-<table><tr><th>Organ</th><th>So wird es gemacht</th><th>Normal</th></tr>
-<tr><td>Leber</td><td>Im rechten <b>Unterbauch</b> beginnen, sonst übersieht man eine sehr große Leber. Hand flach auflegen, „tief einatmen“ lassen, in der Ausatmung schrittweise zum Rippenbogen rücken. Das Zwerchfell schiebt den Leberrand beim Einatmen gegen Ihre Finger.</td><td>Rand nicht oder knapp unter dem Rippenbogen tastbar, weich, glatt, nicht schmerzhaft</td></tr>
-<tr><td>Gallenblase</td><td>Finger unter den rechten Rippenbogen in der Medioklavikularlinie drücken, tief einatmen lassen (Murphy-Zeichen)</td><td>nicht tastbar, Einatmung ohne Abbruch</td></tr>
-<tr><td>Milz</td><td>Linke Hand hebt die linke Flanke an, die rechte tastet vom linken Unterbauch zum linken Rippenbogen; tief einatmen lassen. Gelingt es nicht, in Rechtsseitenlage wiederholen.</td><td>nicht tastbar</td></tr>
-<tr><td>Aorta</td><td>Oberhalb des Nabels beide Hände seitlich der Mittellinie sanft eindrücken und die Breite der Pulsation schätzen</td><td>schmale Pulsation; breiter als etwa 3 cm → Sonographie</td></tr>
-<tr><td>Aszites bei großer Menge</td><td>Eine Hand an die Flanke legen, mit der anderen an die Gegenseite tippen (Undulationsphänomen); der Patient oder ein Helfer legt eine Handkante auf die Mittellinie, damit nicht das Fettgewebe die Welle leitet.</td><td>keine Welle</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst oberflächlich, dann tief, Blick ins Gesicht. Leber und Milz von unten nach oben in tiefer Einatmung suchen.</p>
-<p><b>Loslassschmerz schonend prüfen:</b> langsam eindrücken und plötzlich loslassen ist sehr schmerzhaft. Sagen Sie es vorher an und tun Sie es nur einmal. Husten, leichtes Beklopfen der Bauchdecke oder Hüpfen auf einem Bein geben fast dieselbe Auskunft mit weniger Schmerz.</p>
-<p><b>Schritt 5 – Bruchpforten (im Liegen und im Stehen, immer beide Seiten):</b> Nabel, Narben, Leisten und Schenkelregion ansehen und beim Husten betasten. <b>Leistenhernie beim Mann:</b> Der Patient steht, Sie sitzen davor. Den Kleinfinger mit lockerer Skrotalhaut von unten in den äußeren Leistenring führen und husten lassen. Stößt etwas gegen die <b>Fingerspitze</b>, passt das zur indirekten, gegen die <b>seitliche Fingerbeere</b> zur direkten Hernie. Die Unterscheidung am Finger ist unsicher und ändert die Behandlung kaum, wird aber gern gefragt. Eine Vorwölbung <b>unterhalb</b> des Leistenbandes ist eine Schenkelhernie. Prüfen Sie, ob sich die Hernie zurückschieben lässt (reponibel), ob sie schmerzt und ob Darmgeräusche darin zu hören sind.</p>
-<p class="kt"><b>Merke:</b> Kein Bauchbefund ist vollständig ohne Bruchpforten auf beiden Seiten.</p>
-<p><b>Schritt 6 – Digitale rektale Untersuchung (DRU):</b> In der mündlich-praktischen Prüfung nennen Sie sie nur: „Zum Abschluss würde ich eine digitale rektale Untersuchung durchführen.“ Auf Station gilt: erklären („Ich taste jetzt mit dem Finger den Enddarm aus. Das ist unangenehm, sollte aber nicht wehtun.“), Einverständnis einholen, Begleitperson anbieten, Linksseitenlage mit angezogenen Knien, Handschuh, Gleitmittel. Zuerst ansehen (Fissur, Fistel, Hämorrhoiden, Abszess), dann beim leichten Pressen den Finger einführen: Schließmuskelspannung, ringsum die Schleimhaut, beim Mann vorn die Prostata, vorn oben der <b>Douglas-Raum</b> (tiefster Punkt der Bauchhöhle; beim Mann liegt er zwischen Mastdarm und Harnblase und heißt auch Proust-Raum). Am Ende den Fingerling auf Blut und Stuhlfarbe ansehen. Orte gibt man wie auf einer Uhr in Steinschnittlage an: 12 Uhr ist vorn, also Richtung Hodensack oder Schambein.</p>
-<p class="kt"><b>Merke:</b> DRU in der Prüfung nennen, im Klinikalltag bei Blutung, Ileus und akutem Abdomen wirklich durchführen.</p>` },
-    { h: '7. Befunde und ihre Bedeutung', html: `<p>Ein einzelnes Zeichen beweist selten etwas. Erst mehrere Befunde zusammen mit der Anamnese ergeben eine Verdachtsdiagnose.</p>
-<p><b>Haut und Leberhautzeichen:</b> Die kranke Leber baut Östrogene schlechter ab und bildet weniger Eiweiß. Daraus erklären sich <b>Spider naevi</b> (kleine Gefäßsternchen an Gesicht und Oberkörper), Palmarerythem (rote Handflächen), Gynäkomastie und Bauchglatze (fehlende Bauchbehaarung beim Mann), Lacklippen und Lackzunge, Weißnägel. Dazu kommt die Dupuytren-Kontraktur (Beugestellung von Ring- und Kleinfinger). Das <b>Caput medusae</b> sind erweiterte Venen um den Nabel: Das Blut umgeht die Leber, weil der Druck in der Pfortader zu hoch ist. Gelbe Skleren sieht man meist ab einem Bilirubin von etwa 2 mg/dl, die gelbe Haut später.</p>
-<p class="kt"><b>Merke:</b> Spider naevi, Palmarerythem, Bauchglatze und Caput medusae zusammen → an Leberzirrhose denken und nach Aszites suchen.</p>
-<p><b>Blaue Flecken ohne Stoß:</b> um den Nabel <b>Cullen-Zeichen</b>, an den Flanken <b>Grey-Turner-Zeichen</b>. Blut aus dem Raum hinter dem Bauchfell sickert bis unter die Haut, klassisch bei schwerer nekrotisierender Pankreatitis, aber auch bei anderen Blutungen in den Bauchraum. Beides ist selten und erscheint oft erst nach ein bis zwei Tagen.</p>
-<table><tr><th>Darmgeräusche</th><th>Bedeutung</th><th>Warum</th></tr>
-<tr><td>hochgestellt, metallisch, spritzend</td><td>mechanischer Ileus im frühen Stadium</td><td>Der Darm arbeitet gegen das Hindernis an; Flüssigkeit und Luft in gespannten Schlingen klingen hell.</td></tr>
-<tr><td>„Totenstille“</td><td>paralytischer Ileus, Peritonitis; auch der mechanische Ileus im Spätstadium</td><td>Der Darm ist gelähmt oder erschöpft (nach Operation, durch Opioide, bei Kaliummangel).</td></tr>
-<tr><td>lebhaft, lautes Kollern</td><td>Gastroenteritis, Blut im Darm</td><td>beschleunigte Peristaltik</td></tr></table>
-<p class="kt"><b>Merke:</b> Klingend = Hindernis, still = Lähmung. Ein mechanischer Ileus kann später still werden; die Auskultation allein schließt nichts aus.</p>
-<p><b>Peritonismus</b> nennt man die Zeichen der Bauchfellreizung: Abwehrspannung, Loslassschmerz, Erschütterungsschmerz. An einer Stelle begrenzt = lokaler Peritonismus (z. B. Appendizitis). Der ganze Bauch bretthart = diffuse Peritonitis, z. B. nach Perforation. Teigig-prall ist der „Gummibauch“ der akuten Pankreatitis: Die Entzündung liegt hinter dem Bauchfell und spannt die Muskeln weniger an. <b>Ob der Schmerz aus der Bauchwand kommt</b>, zeigt das <b>Carnett-Zeichen</b>: Auf die schmerzhafte Stelle drücken und den Patienten den Kopf heben lassen. Wird es schlimmer, liegt die Ursache eher in der Bauchwand; bei einem Organ schützen die angespannten Muskeln, der Schmerz lässt nach.</p>
-<p class="kt"><b>Merke:</b> Bretthart = Perforation oder Peritonitis bis zum Beweis des Gegenteils. Fehlende Abwehrspannung schließt sie bei Alten, unter Kortison und bei Adipositas nicht aus.</p>
-<p><b>Appendizitiszeichen:</b></p>
-<table><tr><th>Zeichen</th><th>So prüfen Sie es</th><th>Warum es wehtut</th></tr>
-<tr><td>McBurney-Punkt</td><td>Linie vom rechten vorderen oberen Darmbeinstachel (Spina iliaca anterior superior) zum Nabel; Druck am ersten Drittel von außen</td><td>über dem Abgang der Appendix</td></tr>
-<tr><td>Lanz-Punkt</td><td>Linie zwischen beiden Spinae; Druck am rechten Drittelpunkt</td><td>über der Appendixspitze, wenn sie ins Becken zeigt</td></tr>
-<tr><td>Blumberg-Zeichen</td><td>links eindrücken, plötzlich loslassen: Schmerz rechts</td><td>Das entzündete Bauchfell federt mit.</td></tr>
-<tr><td>Rovsing-Zeichen</td><td>Dickdarm von links unten rückwärts Richtung Zökum ausstreichen: Schmerz rechts</td><td>Luft und Druck erreichen das entzündete Zökum.</td></tr>
-<tr><td>Psoaszeichen</td><td>Rechtes Bein gestreckt gegen Ihren Widerstand anheben lassen</td><td>Der Hüftbeuger liegt direkt unter einer retrozökalen Appendix.</td></tr>
-<tr><td>Baldwin-Zeichen</td><td>Das gestreckt angehobene rechte Bein fallen lassen: Schmerz in der Flanke</td><td>Erschütterung bei retrozökaler Lage</td></tr>
-<tr><td>Douglas-Schmerz</td><td>Schmerz bei der DRU vorn oben</td><td>Entzündung oder Eiter am tiefsten Punkt</td></tr></table>
-<p>Die Zeichen sind bei vielen Patienten mit Appendizitis nicht alle vorhanden. In internationalen Texten heißt „Blumberg-Zeichen“ oft einfach jeder Loslassschmerz, in Deutschland meint man den kontralateralen.</p>
-<p class="kt"><b>Merke:</b> McBurney und Lanz = Druck, Blumberg = Loslassen links, Rovsing = Ausstreichen, Psoas und Baldwin = retrozökale Lage.</p>
-<p><b>Organbefunde:</b> Eine vergrößerte, weiche, druckschmerzhafte Leber passt zu Hepatitis oder Rückstau bei Rechtsherzinsuffizienz; hart und knotig zu Zirrhose oder Metastasen. Bei fortgeschrittener Zirrhose ist die Leber oft klein und gar nicht tastbar. Ein Lungenemphysem drückt die Leber nach unten und täuscht eine Vergrößerung vor: deshalb immer den oberen Rand mitbestimmen. <b>Murphy-Zeichen positiv</b> → Cholezystitis. <b>Courvoisier-Zeichen</b>: pralle, schmerzlose Gallenblase und Ikterus. Ein Tumor verschließt den Gallengang langsam, die Gallenblase dehnt sich; bei Steinen ist sie meist narbig geschrumpft und kann das nicht. <b>Tastbare Milz</b> → portale Hypertension, Mononukleose, Leukämie (z. B. chronische myeloische Leukämie), Lymphom. <b>Klopfschmerz im Nierenlager</b> → Pyelonephritis (mit Fieber) oder Harnstau durch Stein (mit Kolik).</p>
-<p class="kt"><b>Merke:</b> Murphy = Schmerz = Entzündung. Courvoisier = schmerzlos + gelb = Tumorverdacht.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Diese Befundpaare werden oft verwechselt und in der Prüfung gern gegeneinander gefragt:</p>
-<table class="mix"><tr><th>Befund A</th><th>Befund B</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Kolik</td><td>Peritonitis</td><td>Kolik: unruhig, Schmerz in Wellen, Bauch dazwischen weich. Peritonitis: liegt still, Dauerschmerz, Abwehrspannung.</td></tr>
-<tr><td>Mechanischer Ileus</td><td>Paralytischer Ileus</td><td>Mechanisch: klingende Geräusche, Koliken, schwallartiges Erbrechen. Paralytisch: Stille, geblähter Bauch, eher Dauerdruck.</td></tr>
-<tr><td>Murphy-Zeichen</td><td>Courvoisier-Zeichen</td><td>Murphy: Schmerz stoppt die Einatmung (Cholezystitis). Courvoisier: prall, schmerzlos, Ikterus (Verschluss unterhalb der Gallenblase durch Tumor).</td></tr>
-<tr><td>Aszites</td><td>Meteorismus (Luft) oder Adipositas</td><td>Aszites: gedämpfte Flanken, Dämpfung wandert. Meteorismus: überall tympanitisch. Adipositas: Nabel eingezogen, keine wandernde Dämpfung; im Zweifel Sonographie.</td></tr>
-<tr><td>Vergrößerte Milz</td><td>Vergrößerte linke Niere</td><td>Milz: wandert bei Einatmung nach rechts unten, man kommt nicht zwischen sie und den Rippenbogen, Dämpfung. Niere: von hinten und vorn zu tasten, darüber Darm mit Tympanie.</td></tr>
-<tr><td>Leistenhernie</td><td>Schenkelhernie</td><td>Leistenhernie: oberhalb des Leistenbandes, meist Männer. Schenkelhernie: unterhalb, eher ältere Frauen, klemmt häufig ein.</td></tr>
-<tr><td>Indirekte Leistenhernie</td><td>Direkte Leistenhernie</td><td>Indirekt: seitlich der Vasa epigastrica inferiora, Anprall an der Fingerspitze. Direkt: innen davon, Anprall an der Fingerbeere, erworben.</td></tr>
-<tr><td>Oberbauchschmerz aus dem Bauch</td><td>Hinterwandinfarkt, Unterlappenpneumonie</td><td>Herz und Lunge: Bauch meist weich, wenig Druckschmerz. EKG, Troponin, Lunge abhören.</td></tr>
-<tr><td>Volle Harnblase</td><td>Unterbauchtumor, Schwangerschaft</td><td>Blase: gedämpft über der Symphyse, nach Entleerung oder Katheter verschwunden; bei Frauen Schwangerschaftstest.</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei Oberbauchschmerz ohne passenden Tastbefund immer an das Herz denken und ein EKG schreiben.</p>` },
-    { h: '9. Erste Maßnahmen nach dem Befund', html: `<p>Aus dem Tastbefund folgt, was in den nächsten Minuten geschieht. Muster: Befund → Verdacht → nächste Untersuchung → Behandlung.</p>
-<table><tr><th>Befund</th><th>Nächster Schritt</th><th>Warum</th></tr>
-<tr><td>Brettharter Bauch oder instabiler Kreislauf</td><td>ABCDE, zwei großlumige Zugänge, Blutentnahme mit Laktat, Gerinnung und Kreuzprobe, <b>sofort Chirurgie und Oberarzt</b>, Nahrungskarenz; Computertomographie (CT) nur, wenn der Zustand es zulässt</td><td>Bei Perforation oder Blutung zählt die Zeit bis zur Operation.</td></tr>
-<tr><td>Lokaler Druckschmerz mit Peritonismus</td><td>Labor (Blutbild, C-reaktives Protein, Lipase, Leberwerte, Kreatinin), Urinstatus, Schwangerschaftstest, Sonographie, chirurgisches Konsil</td><td>Appendizitis, Cholezystitis und Divertikulitis lassen sich so meist trennen.</td></tr>
-<tr><td>Klingende Darmgeräusche, geblähter Bauch, Erbrechen</td><td>nichts essen und trinken, Magensonde, Flüssigkeit und Elektrolyte, CT mit Kontrastmittel, Chirurgie</td><td>Eine abgeschnürte Schlinge kann absterben.</td></tr>
-<tr><td>Schmerzhafte, nicht reponible Hernie</td><td>nüchtern lassen, sofort Chirurgie; nicht mit Gewalt zurückdrücken</td><td>Sonst schiebt man eventuell abgestorbenen Darm in den Bauch zurück.</td></tr>
-<tr><td>Neuer Aszites</td><td>Sonographie, dann <b>diagnostische Parazentese</b>: Zellzahl, Eiweiß, Albumin, Bakterienkultur in Blutkulturflaschen</td><td>Ab 250 neutrophilen Granulozyten/µl gilt eine spontan bakterielle Peritonitis als gesichert und wird sofort behandelt (Details → Leberzirrhose).</td></tr>
-<tr><td>Breite Pulsation</td><td>sofort Sonographie der Aorta; mit Schmerz oder Schock Gefäßchirurgie und CT-Angiographie</td><td>rupturgefährdetes Aortenaneurysma</td></tr></table>
-<p class="kt"><b>Merke:</b> Bretthart, nicht reponible Hernie oder breite schmerzhafte Pulsation: Chirurgie anrufen, bevor alle Befunde da sind.</p>
-<p><b>Schmerzmittel nicht zurückhalten:</b> Früher hieß es, Analgesie verdecke den Befund. Das ist überholt: Der entspannte Patient lässt sich sogar besser untersuchen. Befund vorher dokumentieren, dann geben:</p>
-<ul><li><b>Metamizol</b> 1 g als Kurzinfusion über etwa 15 Minuten, bis 4× täglich. Nicht bei Allergie, früherer Agranulozytose, Knochenmarksstörung oder instabilem Kreislauf. Nebenwirkungen: Blutdruckabfall bei schneller Gabe, sehr selten Agranulozytose → Patienten über Fieber und Halsschmerzen aufklären.</li>
-<li><b>Piritramid</b> (Opioid) 3,75–7,5 mg langsam i. v., nach Wirkung wiederholen. Atmung, Sättigung und Wachheit überwachen; Vorsicht bei Alten und bei Schlafapnoe. Nebenwirkungen: Atemdepression, Übelkeit, träger Darm.</li>
-<li><b>Butylscopolamin</b> 20 mg langsam i. v. kann krampfartige Schmerzen lindern, bei Harnleiterkolik ohne belegten Zusatznutzen. Nicht bei mechanischem Ileus, Tachyarrhythmie, Engwinkelglaukom, Myasthenia gravis oder Harnverhalt.</li></ul>
-<p class="kt"><b>Merke:</b> Erst Befund dokumentieren, dann früh Schmerzmittel geben. Butylscopolamin nie bei mechanischem Ileus.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>In der Notaufnahme:</b> Die Pflege macht die <b>Triage</b> (Ersteinschätzung der Dringlichkeit, oft Manchester-System) und misst die Vitalwerte. Sie als Assistenzarzt erheben Anamnese und Befund, legen den Zugang, nehmen Blut ab und fordern im Krankenhausinformationssystem (KIS) die Sonographie an. Beispiel einer guten Anforderung: „Druckschmerz und Abwehrspannung rechter Unterbauch, Fieber 38,2 °C – Appendizitis? Freie Flüssigkeit?“. Je genauer die Frage, desto brauchbarer die Antwort. Der Patient bleibt nüchtern, bis die Chirurgie entschieden hat.</p>
-<p class="kt"><b>Merke:</b> Bei unklarem Bauch nüchtern lassen, bis klar ist, dass nicht operiert wird.</p>
-<p><b>Das chirurgische Konsil</b> (Mitbeurteilung durch ein anderes Fach) melden Sie telefonisch nach <b>SBAR</b> (Situation, Background, Assessment, Recommendation): „Ich habe eine 24-jährige Patientin mit Schmerzen im rechten Unterbauch seit 12 Stunden (S). Keine Voroperation, letzte Regel vor drei Wochen, Schwangerschaftstest negativ (B). McBurney und Blumberg positiv, lokale Abwehrspannung, CRP 68 mg/l, ich gehe von einer Appendizitis aus (A). Bitte sehen Sie die Patientin jetzt an (R).“</p>
-<p><b>Oberarzt informieren</b> Sie sofort bei diffuser Abwehrspannung, Schockzeichen, nicht reponibler Hernie, Verdacht auf Aortenaneurysma und wenn der Schmerz viel stärker ist als der Tastbefund (Mesenterialischämie). Auch wenn Sie unsicher sind, rufen Sie an.</p>
-<p class="kt"><b>Merke:</b> Starker Schmerz bei weichem Bauch ist kein beruhigender Befund: an Mesenterialischämie denken und den Oberarzt rufen.</p>
-<p><b>Verlauf:</b> Ein Bauchbefund ist eine Momentaufnahme. Bei unklarem Befund untersucht möglichst <b>dieselbe Person</b> nach 1–2 Stunden erneut und vergleicht. Nach einer Bauchoperation fragen Sie in der Visite: „Sind schon Winde abgegangen? Hatten Sie Stuhlgang?“ und tasten den Bauch; neue Abwehrspannung, Fieber oder Herzrasen lassen an eine undichte Naht (Anastomoseninsuffizienz) denken.</p>
-<p><b>So dokumentieren Sie den Normalbefund:</b> „Abdomen: im Niveau, keine Narben, keine Hernien. Darmgeräusche über allen vier Quadranten regelrecht, keine Strömungsgeräusche. Bauchdecke weich, kein Druckschmerz, keine Abwehrspannung, keine Resistenzen. Leber am Rippenbogen, Milz nicht palpabel. Nierenlager beidseits frei. Bruchpforten geschlossen. DRU: nicht durchgeführt.“ <b>Nicht untersucht heißt nicht untersucht</b> – schreiben Sie nie einen Normalbefund für etwas, das Sie nicht geprüft haben. Zum pathologischen Befund gehören Ort, Stärke, Uhrzeit und gegebene Schmerzmittel.</p>
-<p class="kt"><b>Merke:</b> Uhrzeit und Befund notieren, nach 1–2 Stunden selbst nachuntersuchen, Nichtuntersuchtes offen benennen.</p>` },
-    { h: '11. Komplikationen, Notfälle und typische Fehler', html: `<table><tr><th>Notfall</th><th>So erkennen Sie ihn am Bauch</th><th>Sofort</th></tr>
-<tr><td>Perforation, diffuse Peritonitis</td><td>bretthart, still, kaltschweißig; Leberdämpfung kann durch freie Luft fehlen</td><td>Volumen, Antibiose nach Blutkulturen, Chirurgie</td></tr>
-<tr><td>Rupturiertes Aortenaneurysma</td><td>Rücken- oder Flankenschmerz, Schock, pulsierender Tumor (fehlt oft)</td><td>Sonographie am Bett, Gefäßchirurgie, Blutprodukte</td></tr>
-<tr><td>Eingeklemmte Hernie</td><td>harte, schmerzhafte Beule, Ileuszeichen</td><td>Notfall-OP</td></tr>
-<tr><td>Mesenterialischämie</td><td>stärkster Schmerz, Bauch zunächst weich; oft Vorhofflimmern</td><td>CT-Angiographie, Gefäß- und Viszeralchirurgie</td></tr>
-<tr><td>Milzruptur</td><td>Schmerz links oben, evtl. linke Schulter, nach Unfall auch verzögert</td><td>Sonographie auf freie Flüssigkeit, Schockbehandlung</td></tr>
-<tr><td>Rupturierte Extrauteringravidität</td><td>Frau im gebärfähigen Alter, Unterbauchschmerz, Kreislaufschwäche</td><td>Schwangerschaftstest, Gynäkologie</td></tr></table>
-<p class="kt"><b>Merke:</b> Schock plus Bauchschmerz = Blutung oder Perforation, bis das Gegenteil bewiesen ist.</p>
-<p><b>Typische Fehler:</b> auf der schmerzhaften Stelle beginnen; Hose nicht weit genug öffnen und die Hernie übersehen; nach zehn Sekunden „keine Darmgeräusche“ notieren; Leber erst am Rippenbogen suchen und eine sehr große Leber verpassen; stark auf ein Aneurysma drücken; Alter, Kortison und Diabetes als Grund für schwache Zeichen vergessen; bei Unterbauchschmerz den Schwangerschaftstest vergessen; bei Männern mit Unterbauchschmerz den Hoden nicht ansehen (Hodentorsion).</p>
-<p class="kt"><b>Merke:</b> Bei Unterbauchschmerz gehören Leisten, beim Mann der Hoden und bei der Frau der Schwangerschaftstest dazu.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So führen Sie vor:</b> Sprechen Sie mit dem Patienten in Alltagssprache und mit dem Prüfer in Fachsprache. Ein Gerüst für den ganzen Ablauf:</p>
-<ol><li>„Ich desinfiziere mir die Hände, stelle mich vor und hole das Einverständnis ein.“</li>
-<li>„Ich lagere den Patienten flach mit angewinkelten Beinen und frage nach dem Schmerzort.“</li>
-<li>Inspektion → Auskultation → Perkussion → Palpation, jeweils mit Normalbefund benennen.</li>
+<tr><td>Rechter Unterbauch</td><td>Appendix, Zökum, Ovar, Ureter</td><td>Appendizitis, Morbus Crohn, Extrauteringravidität, Harnleiterstein</td></tr>
+<tr><td>Linker Unterbauch</td><td>Sigma, Ovar, Ureter</td><td>Sigmadivertikulitis, Harnleiterstein, gynäkologische Ursachen</td></tr></table>
+<table><tr><th></th><th>Viszeraler Schmerz</th><th>Somatischer Schmerz</th></tr>
+<tr><td>Quelle</td><td>Inneres Bauchfell (Peritoneum viscerale): meldet Dehnung, ungenau</td><td>Äußeres Bauchfell (Peritoneum parietale): Nerven wie die Haut</td></tr>
+<tr><td>Gefühl</td><td>Dumpf, wellenförmig, in der Mitte</td><td>Scharf, mit einem Finger zu zeigen</td></tr>
+<tr><td>Patient</td><td>Läuft herum</td><td>Liegt still</td></tr></table>
+<ul><li><b>Appendizitis</b> zeigt beides nacheinander: erst dumpf um den Nabel, Stunden später scharf rechts unten.</li>
+<li><b>Abwehrspannung:</b> Dieselben Nerven versorgen äußeres Bauchfell und Bauchmuskeln. Bei Entzündung spannen sich die Muskeln reflexhaft an.</li></ul>
+<p class="kt"><b>Merke:</b> Echte Abwehrspannung bleibt bei Ablenkung und Ausatmung bestehen, Anspannung durch Angst oder Kälte nicht.</p>` },
+    { h: '3. Indikation und Vorbereitung', html: `<p><b>Indikation:</b> Bauchbeschwerden, Gelbsucht, Blutung, unklares Fieber, Gewichtsverlust, nach Operation oder Unfall, jede Aufnahme. Keine Kontraindikation. <b>Vorsicht</b> bei Verdacht auf Aortenaneurysma (nur sanft tasten), verletzter Milz, Mononukleose und frischen Wunden.</p>
+<table><tr><th>Schritt</th><th>Warum?</th></tr>
+<tr><td>Hände desinfizieren, vorstellen: „Ich möchte Ihren Bauch untersuchen. Sind Sie einverstanden?“</td><td>Ohne Einwilligung keine Untersuchung</td></tr>
+<tr><td>„Müssen Sie noch zur Toilette?“</td><td>Volle Blase täuscht einen Tumor vor</td></tr>
+<tr><td>Tür schließen, Begleitperson anbieten</td><td>Scham spannt an</td></tr>
+<tr><td>Flach lagern, Beine angewinkelt, frei von Brustwarzen bis Leisten</td><td>Muskeln entspannt, keine Hernie übersehen</td></tr>
+<tr><td>Hände und Stethoskop anwärmen, rechts stehen</td><td>Kälte spannt an; Leber von rechts tasten</td></tr>
+<tr><td>„Zeigen Sie mit einem Finger, wo es am meisten wehtut.“</td><td>Dort zuletzt tasten, sonst spannt alles an</td></tr></table>
+<p class="kt"><b>Merke:</b> Einverständnis, leere Blase, angewinkelte Beine, warme Hände, schmerzhafte Stelle zuletzt.</p>` },
+    { h: '4. Leitsymptome des Bauches', html: `<table><tr><th>Beschwerde</th><th>Was passiert?</th><th>Worauf achten?</th></tr>
+<tr><td>Kolik (wellenförmig)</td><td>Hohlorgan zieht sich gegen ein Hindernis zusammen</td><td>Unruhe, klingende Darmgeräusche, Nierenlager, Murphy-Zeichen</td></tr>
+<tr><td>Dauerschmerz, schlimmer bei Bewegung</td><td>Äußeres Bauchfell gereizt</td><td>Abwehrspannung, Loslassschmerz</td></tr>
+<tr><td>Kein Stuhl, keine Winde, Erbrechen</td><td><b>Ileus</b>: Darminhalt steht</td><td>Blähbauch, Narben, <b>alle Bruchpforten</b>, rektal</td></tr>
+<tr><td>Gelbe Augen, dunkler Urin, heller Stuhl</td><td>Bilirubin staut sich</td><td>Leberrand, Gallenblase, Leberhautzeichen</td></tr>
+<tr><td>Bauch wird dicker</td><td>Fünf F: Fett, Flüssigkeit, Flatus, Fäzes, Fetus; Tumor, volle Blase</td><td>Flankendämpfung, Tympanie, Resistenz</td></tr>
+<tr><td>Schwarzer oder blutiger Stuhl</td><td>Blutung im Verdauungstrakt</td><td>Puls, Blutdruck, Fingerling</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei Ileus Narben und Bruchpforten ansehen: Verwachsungen und eingeklemmte Hernien sind häufige Ursachen.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Kamen die Schmerzen plötzlich oder nach und nach?“</td><td>Schlagartig: Perforation, Gefäßverschluss, Ruptur. Langsam: Entzündung</td></tr>
+<tr><td>„Wo hat es angefangen, wo ist es jetzt? Zieht es irgendwohin?“</td><td>Nabel → rechts unten: Appendizitis; Rücken: Pankreatitis, Aorta; rechte Schulter: Galle; Leiste: Harnleiterstein</td></tr>
+<tr><td>„Kommt es in Wellen? Können Sie stillliegen?“</td><td>Kolik oder Bauchfellreizung</td></tr>
+<tr><td>„Haben Sie erbrochen? Wann zuletzt Stuhlgang, wann Winde?“</td><td>Ileus</td></tr>
+<tr><td>„War Blut dabei oder der Stuhl schwarz?“</td><td>Blutung</td></tr>
+<tr><td>„Brennt es beim Wasserlassen? Ist der Urin dunkel oder blutig?“</td><td>Harnwegsinfekt, Stein, Gallenstau</td></tr>
+<tr><td>„Wann war die letzte Regel? Könnten Sie schwanger sein?“</td><td>Im gebärfähigen Alter immer Schwangerschaftstest</td></tr>
+<tr><td>„Wurden Sie am Bauch operiert? Beule in der Leiste?“</td><td>Briden, Hernie</td></tr>
+<tr><td>„Nehmen Sie Schmerzmittel, Blutverdünner, Kortison? Alkohol?“</td><td>Ulkus, Blutung, Leber, Pankreatitis; Kortison schwächt Bauchzeichen ab</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer fragen: schlagartig oder langsam, letzter Stuhl und Windabgang, Voroperationen, Schwangerschaft.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Reihenfolge: Inspektion → Auskultation → Perkussion → Palpation.</b> Klopfen und Drücken verändern die Darmgeräusche, Tasten schmerzt am meisten. Vorher Vitalwerte messen.</p>
+<ol><li><b>Inspektion:</b> Liegt der Patient still? Form, Haut, <b>Narben</b>, Stoma, Venen, Pulsationen. „Heben Sie den Kopf und husten Sie“: zeigt Hernien und Bauchfellreizung.</li>
+<li><b>Auskultation:</b> alle vier Quadranten, normal gurgelnd. „Keine Darmgeräusche“ erst nach mindestens einer Minute je Quadrant. Danach Aorta, Nieren- und Beckenarterien: Rauschen = Enge oder Aneurysma.</li>
+<li><b>Perkussion:</b> <b>tympanitisch</b> = Luft, <b>gedämpft</b> = Organ, Tumor, Flüssigkeit. Leber in der Medioklavikularlinie von der Lunge abwärts klopfen, normal etwa 7–12 cm.</li>
+<li><b>Palpation:</b> <b>ins Gesicht</b> schauen. Erst oberflächlich (etwa 1 cm) auf Druckschmerz und Abwehrspannung, fern vom Schmerz beginnen. Dann tief auf <b>Resistenzen</b>: Ort, Größe, Oberfläche, Verschieblichkeit, Schmerz.</li></ol>
+<table><tr><th>Ziel</th><th>So geht es</th><th>Normal</th></tr>
+<tr><td>Leber</td><td>Im rechten <b>Unterbauch</b> beginnen, bei tiefer Einatmung Richtung Rippenbogen tasten</td><td>Rand höchstens knapp tastbar, weich, glatt</td></tr>
+<tr><td>Gallenblase (Murphy-Zeichen)</td><td>Unter den rechten Rippenbogen drücken, tief einatmen lassen</td><td>Kein Abbruch der Einatmung</td></tr>
+<tr><td>Milz</td><td>Vom linken Unterbauch zum Rippenbogen, sonst Rechtsseitenlage</td><td>Nicht tastbar</td></tr>
+<tr><td>Aorta</td><td>Oberhalb des Nabels beidhändig sanft</td><td>Schmal; über etwa 3 cm: Sonographie</td></tr>
+<tr><td>Aszites</td><td>Vom Nabel zur Flanke klopfen, auf die Seite drehen, erneut klopfen</td><td>Dämpfung wandert nicht</td></tr>
+<tr><td>Nierenlager</td><td>Vorwarnen, im Sitzen vorsichtig klopfen, gesunde Seite zuerst</td><td>Kein Schmerz</td></tr></table>
+<ul><li><b>Loslassschmerz:</b> ankündigen, nur einmal prüfen. Husten oder leichtes Beklopfen ist schonender.</li>
+<li><b>Bruchpforten:</b> Nabel, Narben, Leisten, Schenkel; beidseits, im Liegen und Stehen, beim Husten. Ist die Hernie <b>reponibel</b> (zurückschiebbar)?</li>
+<li><b>Leistenhernie beim Mann:</b> Kleinfinger durch die Skrotalhaut in den äußeren Leistenring führen, husten lassen.</li>
+<li><b>Digitale rektale Untersuchung (DRU):</b> in der Prüfung nur nennen, bei Blutung, Ileus und akutem Abdomen wirklich durchführen.</li>
+<li><b>Ablauf der DRU:</b> Einverständnis, Linksseitenlage, Gleitmittel; Schließmuskel, Schleimhaut, Prostata, <b>Douglas-Raum</b> (tiefster Punkt der Bauchhöhle), Blut am Fingerling.</li></ul>
+<p class="kt"><b>Merke:</b> Am Bauch erst hören, dann klopfen, dann tasten.</p>` },
+    { h: '7. Befunde und ihre Bedeutung', html: `<table><tr><th>Befund</th><th>Bedeutung</th></tr>
+<tr><td>Spider naevi, Palmarerythem, Bauchglatze, Caput medusae</td><td>Zirrhose: Östrogenabbau gestört, Pfortaderdruck hoch</td></tr>
+<tr><td>Blaue Flecken: Nabel (<b>Cullen</b>), Flanke (<b>Grey-Turner</b>)</td><td>Schwere Pankreatitis, Blutung im Bauch; selten</td></tr>
+<tr><td>Klingende, metallische Darmgeräusche</td><td>Früher mechanischer Ileus: Darm arbeitet gegen das Hindernis</td></tr>
+<tr><td>„Totenstille“</td><td>Paralytischer Ileus, Peritonitis, später mechanischer Ileus</td></tr>
+<tr><td>Peritonismus an einer Stelle</td><td>Lokale Entzündung, z. B. Appendizitis</td></tr>
+<tr><td>Ganzer Bauch bretthart</td><td>Diffuse Peritonitis, Perforation</td></tr>
+<tr><td>Prall-teigig (Gummibauch)</td><td>Pankreatitis: Entzündung liegt hinter dem Bauchfell</td></tr>
+<tr><td><b>Carnett-Zeichen:</b> Druckschmerz beim Kopfheben stärker</td><td>Ursache in der Bauchwand</td></tr>
+<tr><td>Leber weich, schmerzhaft / hart, knotig</td><td>Hepatitis, Rückstau / Zirrhose, Metastasen</td></tr>
+<tr><td>Tastbare Milz</td><td>Portale Hypertension, Mononukleose, Leukämie, Lymphom</td></tr>
+<tr><td>Nierenlager klopfschmerzhaft</td><td>Pyelonephritis (Fieber), Harnstau (Kolik)</td></tr></table>
+<p><b>Peritonismus</b> = Abwehrspannung, Loslass- und Erschütterungsschmerz. Bei Alten, unter Kortison und bei Adipositas kann die Abwehrspannung trotz Peritonitis fehlen.</p>
+<ul><li><b>Leber immer oben und unten bestimmen:</b> Ein Lungenemphysem drückt sie nach unten und täuscht eine Vergrößerung vor. Bei fortgeschrittener Zirrhose ist sie oft klein.</li>
+<li><b>Courvoisier-Zeichen:</b> Ein Tumor verschließt den Gallengang langsam, die Gallenblase dehnt sich schmerzlos. Bei Steinen ist sie meist narbig geschrumpft und kann das nicht.</li></ul>
+<p>Bei Appendizitis sind oft nicht alle Zeichen vorhanden:</p>
+<table><tr><th>Appendizitiszeichen</th><th>So prüfen Sie</th></tr>
+<tr><td>McBurney-Punkt</td><td>Linie rechter vorderer Darmbeinstachel–Nabel, äußeres Drittel drücken</td></tr>
+<tr><td>Lanz-Punkt</td><td>Linie zwischen beiden Darmbeinstacheln, rechter Drittelpunkt</td></tr>
+<tr><td>Blumberg-Zeichen</td><td>Links eindrücken, loslassen: Schmerz rechts</td></tr>
+<tr><td>Rovsing-Zeichen</td><td>Dickdarm Richtung Zökum ausstreichen: Schmerz rechts</td></tr>
+<tr><td>Psoaszeichen</td><td>Rechtes Bein gegen Widerstand heben (retrozökale Lage)</td></tr>
+<tr><td>Baldwin-Zeichen</td><td>Gehobenes rechtes Bein fallen lassen: Flankenschmerz (retrozökale Lage)</td></tr>
+<tr><td>Douglas-Schmerz</td><td>Schmerz vorn oben bei der DRU</td></tr></table>
+<p class="kt"><b>Merke:</b> Bretthart = Perforation oder Peritonitis bis zum Beweis des Gegenteils.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Befund A</th><th>Befund B</th></tr>
+<tr><td><b>Kolik:</b> unruhig, Wellen, Bauch dazwischen weich</td><td><b>Peritonitis:</b> liegt still, Dauerschmerz, Abwehrspannung</td></tr>
+<tr><td><b>Mechanischer Ileus:</b> klingend, Koliken, schwallartiges Erbrechen</td><td><b>Paralytischer Ileus:</b> Stille, Blähbauch, Dauerdruck</td></tr>
+<tr><td><b>Murphy:</b> Schmerz stoppt Einatmung, Cholezystitis</td><td><b>Courvoisier:</b> pralle, schmerzlose Gallenblase, Ikterus, Tumorverdacht</td></tr>
+<tr><td><b>Aszites:</b> Flanken gedämpft, Dämpfung wandert</td><td><b>Meteorismus</b> (Luft): überall tympanitisch. <b>Adipositas:</b> Nabel eingezogen</td></tr>
+<tr><td><b>Milz:</b> atemverschieblich, kein Spalt zum Rippenbogen, gedämpft</td><td><b>Linke Niere:</b> von hinten und vorn tastbar, darüber Tympanie</td></tr>
+<tr><td><b>Leistenhernie:</b> oberhalb des Leistenbandes, meist Männer</td><td><b>Schenkelhernie:</b> unterhalb, ältere Frauen, klemmt häufig ein</td></tr>
+<tr><td><b>Indirekte Leistenhernie:</b> seitlich der Vasa epigastrica inferiora, Anprall Fingerspitze</td><td><b>Direkte:</b> innen davon, Anprall Fingerbeere, erworben</td></tr>
+<tr><td><b>Bauchursache:</b> passender Tastbefund</td><td><b>Hinterwandinfarkt, Pneumonie:</b> Bauch meist weich; EKG, Troponin, Lunge abhören</td></tr>
+<tr><td><b>Volle Blase:</b> nach Entleerung weg</td><td><b>Tumor, Schwangerschaft:</b> bleibt; Schwangerschaftstest</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei Oberbauchschmerz ohne passenden Tastbefund an das Herz denken und ein EKG schreiben.</p>` },
+    { h: '9. Erste Maßnahmen nach dem Befund', html: `<table><tr><th>Befund</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Bretthart oder instabil</b></td><td>ABCDE, zwei große Zugänge, Laktat, Gerinnung, Kreuzprobe, <b>sofort Chirurgie und Oberarzt</b>, nüchtern; CT nur, wenn der Zustand es zulässt</td></tr>
+<tr><td>Lokaler Peritonismus</td><td>Blutbild, CRP, Lipase, Leberwerte, Kreatinin, Urin, Schwangerschaftstest, Sonographie, chirurgisches Konsil</td></tr>
+<tr><td>Ileuszeichen</td><td>Nüchtern, Magensonde, Flüssigkeit, Elektrolyte, CT mit Kontrastmittel, Chirurgie: Abgeschnürter Darm stirbt ab</td></tr>
+<tr><td>Schmerzhafte, nicht reponible Hernie</td><td>Nüchtern, sofort Chirurgie, <b>nicht</b> mit Gewalt zurückdrücken: Darm kann abgestorben sein</td></tr>
+<tr><td>Neuer Aszites</td><td>Sonographie, dann diagnostische Parazentese (Punktion); ab 250 neutrophilen Granulozyten/µl spontan bakterielle Peritonitis: sofort behandeln</td></tr>
+<tr><td>Breite Pulsation</td><td>Sofort Sonographie; mit Schmerz oder Schock Gefäßchirurgie, CT-Angiographie</td></tr></table>
+<p><b>Schmerzmittel nicht zurückhalten:</b> Der entspannte Patient lässt sich sogar besser untersuchen.</p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Metamizol</b></td><td>1 g Kurzinfusion über 15 Minuten, bis 4×/Tag</td><td>Nicht bei Allergie, früherer Agranulozytose, Knochenmarksstörung, instabilem Kreislauf. Über Fieber und Halsschmerz aufklären. Zu schnell: Blutdruckabfall</td></tr>
+<tr><td><b>Piritramid</b></td><td>3,75–7,5 mg langsam i. v., nach Wirkung wiederholen</td><td>Atmung, Sättigung, Wachheit überwachen; Vorsicht bei Alten, Schlafapnoe; macht Übelkeit, trägen Darm</td></tr>
+<tr><td><b>Butylscopolamin</b> (Krämpfe)</td><td>20 mg langsam i. v.</td><td>Nicht bei mechanischem Ileus, Tachyarrhythmie, Engwinkelglaukom, Myasthenia gravis, Harnverhalt</td></tr></table>
+<p class="kt"><b>Merke:</b> Erst Befund dokumentieren, dann früh Schmerzmittel geben.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage:</b> Die Pflege schätzt die Dringlichkeit ein und misst Vitalwerte.</li>
+<li><b>Anamnese, Befund, Zugang, Blut.</b> Nüchtern lassen, bis klar ist, dass nicht operiert wird.</li>
+<li><b>Sonographie im KIS anfordern</b> mit Frage: „Abwehrspannung rechter Unterbauch, Fieber 38,2 °C – Appendizitis?“</li>
+<li><b>Chirurgie anrufen</b> nach SBAR: „24-jährige Patientin, seit 12 Stunden Schmerz rechts unten. Schwangerschaftstest negativ. McBurney positiv, CRP 68. Verdacht Appendizitis. Bitte jetzt ansehen.“</li>
+<li><b>Oberarzt sofort</b> bei diffuser Abwehrspannung, Schock, nicht reponibler Hernie, Aneurysmaverdacht und starkem Schmerz bei weichem Bauch (Mesenterialischämie).</li>
+<li><b>Aufklären:</b> „Ich untersuche Sie in ein bis zwei Stunden noch einmal. Bitte essen und trinken Sie bis dahin nichts.“</li>
+<li><b>Verlauf:</b> dieselbe Person tastet nach 1–2 Stunden erneut.</li>
+<li><b>Nach Bauchoperation:</b> „Gehen Winde ab?“ Neue Abwehrspannung, Fieber oder Herzrasen: Anastomoseninsuffizienz (undichte Naht).</li></ol>
+<p><b>Normalbefund:</b> „Bauchdecke weich, kein Druckschmerz, keine Abwehrspannung, keine Resistenzen. Darmgeräusche regelrecht. Leber am Rippenbogen, Milz nicht palpabel. Nierenlager frei, Bruchpforten geschlossen. DRU nicht durchgeführt.“</p>
+<p class="kt"><b>Merke:</b> Uhrzeit und Befund notieren; nie einen Normalbefund schreiben, den Sie nicht geprüft haben.</p>` },
+    { h: '11. Komplikationen, Notfälle und typische Fehler', html: `<table><tr><th>Notfall</th><th>Erkennen</th><th>Sofort</th></tr>
+<tr><td><b>Perforation</b></td><td>Bretthart, still, kaltschweißig</td><td>Volumen, Blutkulturen, dann Antibiose, Chirurgie</td></tr>
+<tr><td><b>Rupturiertes Aortenaneurysma</b></td><td>Rückenschmerz, Schock; Pulsation fehlt oft</td><td>Sonographie am Bett, Gefäßchirurgie, Blutprodukte</td></tr>
+<tr><td><b>Eingeklemmte Hernie</b></td><td>Harte, schmerzhafte Beule, Ileuszeichen</td><td>Notfall-OP</td></tr>
+<tr><td><b>Mesenterialischämie</b></td><td>Stärkster Schmerz, Bauch zunächst weich; Vorhofflimmern</td><td>CT-Angiographie, Gefäß- und Viszeralchirurgie</td></tr>
+<tr><td><b>Milzruptur</b></td><td>Schmerz links oben, nach Unfall auch verzögert</td><td>Sonographie, Schockbehandlung</td></tr>
+<tr><td><b>Rupturierte Extrauteringravidität</b></td><td>Unterbauchschmerz, Kreislaufschwäche</td><td>Schwangerschaftstest, Gynäkologie</td></tr></table>
+<p><b>Typische Fehler:</b> auf der schmerzhaften Stelle beginnen, Schwangerschaftstest vergessen, Hernie oder große Leber übersehen, stark auf ein Aneurysma drücken, bei Männern den Hoden nicht ansehen (Hodentorsion).</p>
+<p class="kt"><b>Merke:</b> Schock plus Bauchschmerz = Blutung oder Perforation, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p>Mit dem Patienten Alltagssprache, mit dem Prüfer Fachsprache. <b>Antwortgerüst:</b></p>
+<ol><li>Hände desinfizieren, vorstellen, Einverständnis.</li>
+<li>Lagern, Schmerzort erfragen.</li>
+<li>Inspektion → Auskultation → Perkussion → Palpation, Befund jeweils nennen.</li>
 <li>Leber, Milz, Nierenlager, Bruchpforten.</li>
 <li>„Eine digitale rektale Untersuchung würde ich anschließen.“</li>
-<li>Befund in zwei Sätzen zusammenfassen, Verdacht und nächsten Schritt nennen. Patienten zudecken und sich bedanken.</li></ol>
-<p class="kt"><b>Merke:</b> Laut denken: Was tue ich, was finde ich, was bedeutet es, was folgt daraus?</p>
-<p><b>Häufige Nachfragen:</b> Warum erst auskultieren? Wo liegen McBurney und Lanz? Unterschied Murphy – Courvoisier? Wie weisen Sie Aszites nach? Welche Leberhautzeichen kennen Sie? Direkte und indirekte Hernie? Welche Krankheiten außerhalb des Bauches machen Bauchschmerzen? Üben Sie diese Antworten in je zwei bis drei Sätzen.</p>
-<p class="kt"><b>Merke:</b> Prüfungsklassiker: Reihenfolge mit Begründung, Appendizitiszeichen, Murphy/Courvoisier, Aszites-Nachweis.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Reihenfolge der Notfalluntersuchung: Atemweg, Beatmung, Kreislauf, Bewusstsein, Entkleiden</dd><dt>AZ / EZ</dt><dd>Allgemeinzustand / Ernährungszustand</dd><dt>CML</dt><dd>chronische myeloische Leukämie</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digitale rektale Untersuchung</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>MCL</dt><dd>Medioklavikularlinie</dd><dt>OP</dt><dd>Operation</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd></dl>` }
+<li>Befund, Verdacht, nächster Schritt; Patienten zudecken, danken.</li></ol>
+<p><b>Nachfragen:</b> Warum erst auskultieren? McBurney und Lanz? Murphy oder Courvoisier? Aszites-Nachweis? Leberhautzeichen? Direkte oder indirekte Hernie?</p>
+<p class="kt"><b>Merke:</b> Laut denken: Was tue ich, was finde ich, was bedeutet es, was folgt daraus?</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Reihenfolge der Notfalluntersuchung: Atemweg, Beatmung, Kreislauf, Bewusstsein, Entkleiden</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digitale rektale Untersuchung</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>OP</dt><dd>Operation</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd></dl>` }
   ],
   summary: [
     { h: 'Setting & Reihenfolge', points: [

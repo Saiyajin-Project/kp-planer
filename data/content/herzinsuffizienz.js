@@ -11,215 +11,159 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 67–72', 'Lernkarten S. 102–106', '444 S. 70–77 (inkl. handschriftlicher Dosierungen)', 'Lehrbuch KP Medizin S. 23, 149–150', '50 EKG-Fälle S. 29, 49–52, 151, 195, 204–207', 'EKG-Kurs S. 126'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Bei einer <b>Herzinsuffizienz</b> (Herzschwäche, englisch heart failure) kann das Herz den Körper nicht mehr ausreichend mit Blut versorgen – oder es schafft das nur noch mit krankhaft erhöhten Drücken in seinen Kammern. Herzinsuffizienz ist keine einzelne Krankheit, sondern ein <b>klinisches Syndrom</b>: eine typische Kombination aus Beschwerden (Atemnot, Müdigkeit, geschwollene Beine) und Befunden (Stauung, Ödeme), die am Ende vieler Herzerkrankungen steht – vor allem der koronaren Herzkrankheit (KHK) und des Bluthochdrucks.</p>
-<p><b>Warum ist das Thema so wichtig?</b> Etwa 1–2 % aller Erwachsenen sind betroffen, bei über 70-Jährigen mehr als jeder Zehnte. In Deutschland ist die Herzinsuffizienz einer der häufigsten Gründe für eine stationäre Aufnahme überhaupt. Ohne Behandlung ist die Prognose schlechter als bei vielen Krebserkrankungen; mit leitliniengerechter Therapie lassen sich Sterblichkeit und Krankenhausaufenthalte aber deutlich senken. Als Assistenzarzt in der Inneren Medizin sehen Sie fast jeden Tag einen Patienten mit dekompensierter Herzinsuffizienz.</p>
-<p><b>Für die Prüfung:</b> Herzinsuffizienz ist ein klassischer Prüfungsfall. Erwartet werden: Definition und Einteilung (Ejektionsfraktion, NYHA), Pathophysiologie mit Bezug zur Therapie, strukturierte Diagnostik, die vier prognoseverbessernden Medikamentengruppen mit Dosierung und Kontrollen, Indikationen für ICD und CRT sowie das Vorgehen beim akuten Lungenödem.</p>
-<p class="kt"><b>Merke:</b> Herzinsuffizienz ist ein Syndrom aus Beschwerden und Befunden bei einer Herzerkrankung – häufig, gefährlich und gut behandelbar, wenn man die Therapie konsequent einsetzt.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Grundlagenwissen – was das Herz leisten muss:</b> Das <b>Herzzeitvolumen</b> (HZV, Blutmenge pro Minute) ist Schlagvolumen × Herzfrequenz, in Ruhe etwa 5 l/min. Das Schlagvolumen hängt von drei Größen ab:</p>
-<table><tr><th>Größe</th><th>Einfach erklärt</th><th>Bei Herzinsuffizienz</th></tr>
-<tr><td>Vorlast</td><td>wie stark die Kammer am Ende der Diastole gefüllt und gedehnt ist</td><td>erhöht (Salz- und Wasserretention) → Stauung</td></tr>
-<tr><td>Nachlast</td><td>gegen welchen Widerstand die Kammer auswerfen muss (Blutdruck, Gefäßweite, Aortenklappe)</td><td>erhöht (Gefäßverengung) → Herz muss noch mehr arbeiten</td></tr>
-<tr><td>Kontraktilität</td><td>wie kräftig sich der Muskel zusammenzieht</td><td>vermindert (z. B. Infarktnarbe)</td></tr></table>
-<p>Der <b>Frank-Starling-Mechanismus</b> beschreibt, dass ein stärker gedehnter Herzmuskel kräftiger auswirft – wie ein Gummiband, das man weiter spannt. Das gesunde Herz passt sich so jedem Schlag an. Ein überdehntes, geschädigtes Herz liegt aber am flachen Ende dieser Kurve: Mehr Füllung bringt kaum mehr Auswurf, sondern nur mehr Stauung.</p>
-<p class="kt"><b>Merke:</b> Herzzeitvolumen = Schlagvolumen × Frequenz; das Schlagvolumen bestimmen Vorlast, Nachlast und Kontraktilität – an diesen drei Stellschrauben setzt die Therapie an.</p>
-<p><b>Die Ejektionsfraktion (EF)</b> ist der Anteil des Blutes, den die linke Kammer bei einem Schlag auswirft: Schlagvolumen geteilt durch enddiastolisches Volumen × 100. Beispiel: Die Kammer ist mit 120 ml gefüllt und wirft 72 ml aus → EF 60 %. Normal sind etwa 55–70 %. Die EF wird in der Echokardiographie gemessen und ist die wichtigste Zahl für die Therapieentscheidung.</p>
-<p><b>Systolisch und diastolisch:</b> Bei der <b>systolischen</b> Funktionsstörung pumpt die Kammer zu schwach – die EF ist reduziert. Bei der <b>diastolischen</b> Funktionsstörung ist die Kammer steif und füllt sich schlecht; sie wirft prozentual normal aus, aber aus einem zu kleinen Volumen und nur mit hohem Füllungsdruck – die EF ist erhalten.</p>
-<p><b>Wohin staut sich das Blut?</b> Das linke Herz bekommt sein Blut aus der Lunge. Schafft es dieses Blut nicht weiter, staut es sich in die Lunge zurück → Atemnot. Das rechte Herz bekommt sein Blut aus dem Körper. Schafft es das nicht, staut es sich in die Körpervenen → Halsvenen, Leber, Beine. Häufigste Ursache einer Rechtsherzinsuffizienz ist übrigens die Linksherzinsuffizienz: Der Rückstau in die Lunge erhöht den Druck, gegen den das rechte Herz pumpen muss.</p>
-<p class="kt"><b>Merke:</b> Links staut sich in die Lunge, rechts in den Körper; die häufigste Ursache der Rechtsherzinsuffizienz ist die Linksherzinsuffizienz.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Ursachen – wie das Herz versagt:</b></p>
-<table><tr><th>Mechanismus</th><th>Beispiele</th></tr>
-<tr><td>Muskel geschädigt (Kontraktilität ↓)</td><td>KHK und Herzinfarkt (häufigste Ursache, „ischämische Kardiomyopathie“), dilatative Kardiomyopathie, Myokarditis, toxisch (Alkohol, Kokain, Chemotherapie mit Anthrazyklinen oder Trastuzumab), Tachymyopathie bei lange zu schnellem Vorhofflimmern</td></tr>
-<tr><td>Druckbelastung (Nachlast ↑)</td><td>arterielle Hypertonie, Aortenstenose, pulmonale Hypertonie, Lungenembolie</td></tr>
-<tr><td>Volumenbelastung (Vorlast ↑)</td><td>Mitral- und Aorteninsuffizienz, Shunts (Vorhof- oder Ventrikelseptumdefekt)</td></tr>
-<tr><td>Füllungsstörung (Kammer zu steif)</td><td>Hypertrophie bei Hypertonie, Amyloidose, restriktive Kardiomyopathie, Pericarditis constrictiva, Perikardtamponade, Mitralstenose</td></tr>
-<tr><td>Rhythmus</td><td>Vorhofflimmern mit schneller Überleitung, ausgeprägte Bradykardie</td></tr>
-<tr><td>„High-Output“ (Körper braucht zu viel)</td><td>schwere Anämie, Schilddrüsenüberfunktion, große arteriovenöse Fistel (selten)</td></tr></table>
-<p>Eine typische Abfolge über Jahrzehnte ist: Bluthochdruck → KHK → Herzinfarkt → Herzinsuffizienz. Deshalb fragen Sie bei jedem Patienten nach der Ursache – sie bestimmt einen Teil der Therapie (z. B. Revaskularisation, Klappenersatz, Alkoholverzicht).</p>
-<p class="kt"><b>Merke:</b> Häufigste Ursachen sind KHK und Hypertonie; jede neu diagnostizierte Herzinsuffizienz braucht eine Ursachenklärung.</p>
-<p><b>Was im Körper passiert – die Kompensation wird zum Problem:</b> Pumpt das Herz zu wenig, meldet der Körper „Blutdruck zu niedrig, zu wenig Volumen“ und schaltet Notprogramme ein. Kurzfristig helfen sie, langfristig schaden sie – ein Teufelskreis. Genau hier greifen die Medikamente an:</p>
-<table><tr><th>Notprogramm</th><th>Kurzfristiger Nutzen</th><th>Langfristiger Schaden</th><th>Medikament dagegen</th></tr>
-<tr><td>Sympathikus (Noradrenalin)</td><td>Herz schlägt schneller und kräftiger</td><td>kürzere Diastole → schlechtere Füllung und Koronardurchblutung, höherer Sauerstoffverbrauch, Rhythmusstörungen, Absterben von Herzmuskelzellen</td><td>Betablocker</td></tr>
-<tr><td>Renin-Angiotensin-Aldosteron-System (RAAS)</td><td>Angiotensin II verengt die Gefäße (Blutdruck), Aldosteron hält Salz und Wasser zurück (Volumen)</td><td>Nachlast ↑, Vorlast ↑, Ödeme, Fibrose (Vernarbung) des Herzmuskels</td><td>ACE-Hemmer/ARNI bzw. Sartane, MRA</td></tr>
-<tr><td>Antidiuretisches Hormon (ADH)</td><td>Niere hält Wasser zurück</td><td>Überwässerung, niedriges Natrium (Hyponatriämie)</td><td>Diuretika (symptomatisch)</td></tr>
-<tr><td>Natriuretische Peptide (BNP, ANP)</td><td>Gegenspieler: fördern Salzausscheidung und Gefäßweitung</td><td>reichen nicht aus; ihr Anstieg ist aber ein gutes Messsignal</td><td>Sacubitril verhindert ihren Abbau (im ARNI)</td></tr>
-<tr><td>Umbau (Remodeling)</td><td>Hypertrophie verteilt die Wandspannung</td><td>Dilatation, Fibrose, die Kammer wird rund und schwach</td><td>alle vier Säulen bremsen ihn</td></tr></table>
-<p>SGLT2-Hemmer (die vierte Säule) wirken über mehrere Wege: Sie lassen die Niere Zucker und Salz ausscheiden, entlasten so das Volumen und schützen Herz und Niere – auch ohne Diabetes.</p>
-<p class="kt"><b>Merke:</b> Sympathikus und RAAS halten kurzfristig den Kreislauf aufrecht, schädigen aber langfristig das Herz – Betablocker, RAAS-Hemmer und MRA durchbrechen diesen Teufelskreis und verbessern deshalb die Prognose.</p>
-<p><b>Einteilung nach der EF (ESC 2021):</b></p>
-<table><tr><th>Form</th><th>EF</th><th>Was das bedeutet</th></tr>
-<tr><td>HFrEF (reduced = reduziert)</td><td>≤ 40 %</td><td>Pumpschwäche; hier ist die medikamentöse Therapie am besten belegt</td></tr>
-<tr><td>HFmrEF (mildly reduced = leicht reduziert)</td><td>41–49 %</td><td>Übergangsform; Therapie ähnlich wie HFrEF, aber schwächer belegt</td></tr>
-<tr><td>HFpEF (preserved = erhalten)</td><td>≥ 50 %</td><td>steife Kammer; zusätzlich nötig: Zeichen einer strukturellen oder diastolischen Störung und erhöhte natriuretische Peptide; typisch bei älteren Frauen mit Hypertonie, Adipositas, Diabetes, Vorhofflimmern</td></tr></table>
-<p>Steigt die EF unter Therapie von ≤ 40 % auf über 40 %, spricht man von <b>HFimpEF</b> (improved = verbessert). Die Medikamente werden dann nicht abgesetzt – sonst fällt die EF oft wieder ab. Weitere Einteilungen: Links-, Rechts- oder Globalherzinsuffizienz; akut oder chronisch; <b>kompensiert</b> (stabil, keine Stauung) oder <b>dekompensiert</b> (Verschlechterung mit Stauung, meist durch einen Auslöser).</p>
-<p class="kt"><b>Merke:</b> HFrEF ≤ 40 %, HFmrEF 41–49 %, HFpEF ≥ 50 %; eine verbesserte EF ist kein Grund, die Medikamente abzusetzen.</p>` },
-    { h: '4. Klinik', html: `<p>Die Beschwerden lassen sich fast alle aus zwei Mechanismen ableiten: <b>Rückwärtsversagen</b> (Blut staut sich vor dem schwachen Herzteil) und <b>Vorwärtsversagen</b> (zu wenig Blut kommt bei den Organen an).</p>
-<table><tr><th>Form</th><th>Symptome und Zeichen</th><th>Warum?</th></tr>
-<tr><td>Linksherz – Rückwärtsversagen</td><td>Belastungsdyspnoe bis Ruhedyspnoe, Orthopnoe, paroxysmale nächtliche Dyspnoe, nächtlicher Husten, Asthma cardiale, Lungenödem (rasselnde Atmung, schaumiger, evtl. rötlicher Auswurf), Pleuraergüsse</td><td>Druck in den Lungenkapillaren steigt → Flüssigkeit tritt ins Lungengewebe und in die Alveolen; im Liegen strömt mehr Blut zum Herzen zurück</td></tr>
-<tr><td>Linksherz – Vorwärtsversagen</td><td>Leistungsminderung, Müdigkeit, Schwäche, kalte blasse Haut, Verwirrtheit (v. a. bei Älteren), Nierenfunktionsverschlechterung</td><td>Organe werden zu wenig durchblutet</td></tr>
-<tr><td>Rechtsherz – Rückwärtsversagen</td><td>Beinödeme (abends stärker), Gewichtszunahme, gestaute Halsvenen, Stauungsleber (Druckschmerz rechter Oberbauch, später Leberzirrhose = „cirrhose cardiaque“), Aszites, Stauungsgastritis (Appetitlosigkeit, Übelkeit), bei Bettlägerigen Ödeme am Kreuzbein</td><td>Druck in den Körpervenen steigt → Flüssigkeit tritt ins Gewebe</td></tr>
-<tr><td>Allgemein</td><td>Nykturie (nachts viel Wasser lassen), Tachykardie, Gewichtsverlust bis Kachexie im Endstadium</td><td>im Liegen kehrt Ödemflüssigkeit in die Blutbahn zurück und die Niere wird besser durchblutet; Sympathikus</td></tr></table>
-<p class="kt"><b>Merke:</b> Rückwärtsversagen = Stauung (links Lunge, rechts Körper), Vorwärtsversagen = Minderdurchblutung (Müdigkeit, Verwirrtheit, Niere).</p>
-<p><b>Schweregrad nach NYHA</b> (New York Heart Association) – richtet sich nur nach den Beschwerden des Patienten:</p>
-<table><tr><th>NYHA</th><th>Beschwerden</th><th>Beispiel</th></tr>
-<tr><td>I</td><td>keine – Herzerkrankung nachgewiesen, aber keine Einschränkung</td><td>normale Belastung problemlos</td></tr>
-<tr><td>II</td><td>bei stärkerer Belastung</td><td>Luftnot ab etwa zwei Stockwerken, beim schnellen Gehen</td></tr>
-<tr><td>III</td><td>bei leichter Belastung, in Ruhe beschwerdefrei</td><td>Luftnot nach einem Stockwerk, beim Gehen in der Ebene, beim Anziehen</td></tr>
-<tr><td>IV</td><td>in Ruhe, Bettlägerigkeit</td><td>Luftnot im Sitzen, beim Sprechen</td></tr></table>
-<p class="kt"><b>Merke:</b> NYHA beschreibt die Beschwerden, nicht die EF – ein Patient mit EF 25 % kann NYHA II, einer mit EF 55 % NYHA III sein. Das NYHA-Stadium kann sich unter Therapie bessern.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese beantwortet drei Fragen: Ist es eine Herzinsuffizienz? Was ist die Ursache? Was hat die aktuelle Verschlechterung ausgelöst? Fragen Sie in einfacher Sprache; ist der Patient sehr kurzatmig, stellen Sie kurze Fragen, die er mit Ja oder Nein beantworten kann, und ergänzen später (auch durch Angehörige oder den Hausarztbrief).</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Atemnot und Belastbarkeit</td><td>„Seit wann bekommen Sie schlechter Luft? Wie viele Stockwerke schaffen Sie ohne Pause? Was ging vor einem Monat noch, was heute nicht mehr?“</td><td>NYHA-Stadium, Tempo der Verschlechterung</td></tr>
-<tr><td>Orthopnoe, nächtliche Atemnot</td><td>„Können Sie flach liegen? Mit wie vielen Kissen schlafen Sie? Wachen Sie nachts auf, weil Sie keine Luft bekommen, und müssen sich hinsetzen oder ans Fenster?“</td><td>typisch für Lungenstauung</td></tr>
-<tr><td>Ödeme und Gewicht</td><td>„Sind Ihre Beine oder Knöchel dicker geworden? Passen die Schuhe noch? Haben Sie zugenommen – wie viel in welcher Zeit? Wiegen Sie sich regelmäßig?“</td><td>mehrere Kilo in wenigen Tagen = Wasser, nicht Fett</td></tr>
-<tr><td>Nykturie, Bauch</td><td>„Müssen Sie nachts öfter Wasser lassen? Ist Ihr Bauch dicker geworden? Haben Sie weniger Appetit oder Druck im rechten Oberbauch?“</td><td>Rechtsherzstauung</td></tr>
-<tr><td>Ursache: Herz</td><td>„Hatten Sie einen Herzinfarkt, einen Stent oder eine Bypass-Operation? Haben Sie Bluthochdruck? Ist ein Herzklappenfehler bekannt? Haben Sie Druck auf der Brust bei Belastung?“</td><td>KHK, Hypertonie, Vitien</td></tr>
-<tr><td>Ursache: Rhythmus</td><td>„Spüren Sie Herzrasen oder Herzstolpern? Ist es regelmäßig oder unregelmäßig?“</td><td>Vorhofflimmern als Ursache oder Auslöser</td></tr>
-<tr><td>Ursache: sonstige</td><td>„Wie viel Alkohol trinken Sie pro Tag? Hatten Sie eine Chemotherapie oder Bestrahlung? Waren Sie in letzter Zeit erkältet oder hatten Fieber? Gibt es in Ihrer Familie Herzmuskelerkrankungen oder plötzliche Todesfälle in jungen Jahren?“</td><td>toxisch, Myokarditis, erbliche Kardiomyopathie</td></tr>
-<tr><td>Auslöser der Verschlechterung</td><td>„Haben Sie in letzter Zeit neue Tabletten bekommen oder gegen Schmerzen etwas eingenommen, z. B. Ibuprofen oder Diclofenac? Haben Sie Ihre Wassertabletten regelmäßig genommen? Haben Sie salzig gegessen oder viel getrunken? Hatten Sie einen Infekt?“</td><td>NSAR, fehlende Einnahme (Adhärenz), Salz, Infekt – sehr häufige und vermeidbare Auslöser</td></tr>
-<tr><td>Medikamente vollständig</td><td>„Bitte zeigen Sie mir Ihren Medikamentenplan. Welche Dosis nehmen Sie wann?“</td><td>Bundeseinheitlicher Medikationsplan; Dosierungen der Herzinsuffizienz-Therapie für die Titration</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jeder Dekompensation aktiv nach dem Auslöser fragen – NSAR, vergessene Diuretika, Salz, Infekt und Rhythmusstörungen sind die häufigsten.</p>
-<p><b>Fachsprache und Patientensprache:</b> Der Patient sagt „Ich krieg nachts keine Luft und muss mich ans offene Fenster setzen“, in der Akte steht „paroxysmale nächtliche Dyspnoe“. Er sagt „Ich brauche drei Kissen“ – Sie dokumentieren „Orthopnoe (3 Kissen)“. Im Gespräch erklären Sie: „Ihr Herz pumpt zu schwach, deshalb staut sich Wasser in der Lunge und in den Beinen.“</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Die Untersuchung beantwortet zwei Fragen, die die Akuttherapie bestimmen: <b>Ist der Patient gestaut („feucht“)?</b> und <b>Ist er ausreichend durchblutet („warm“)?</b> (Technik der Herzuntersuchung im Detail → Thema Körperliche Untersuchung Herz und Gefäße.)</p>
-<p><b>Vitalwerte zuerst:</b> Blutdruck, Herzfrequenz und Rhythmus, Atemfrequenz (selbst zählen – sie ist der empfindlichste Warnwert), Sauerstoffsättigung (SpO₂), Temperatur, Gewicht. Eine Atemfrequenz über 25/min mit SpO₂ unter 90 % ist ein Zeichen schwerer Dekompensation.</p>
-<table><tr><th>Untersuchung</th><th>Befund bei Herzinsuffizienz</th><th>Bedeutung</th></tr>
-<tr><td>Inspektion</td><td>Sprechdyspnoe, Orthopnoe (sitzt aufrecht), Zyanose, kalte marmorierte Haut</td><td>Schweregrad; kalte Haut = Minderperfusion</td></tr>
-<tr><td>Hals</td><td>gestaute Halsvenen bei 45°, positiver hepatojugulärer Reflux</td><td>erhöhter Druck im rechten Herzen – zuverlässigstes Stauungszeichen</td></tr>
-<tr><td>Herz</td><td>Herzspitzenstoß nach links unten verlagert und verbreitert; 3. Herzton (Galopp); Holosystolikum an der Spitze</td><td>erweiterte Kammer; Volumenbelastung; funktionelle Mitralinsuffizienz durch den erweiterten Klappenring</td></tr>
-<tr><td>Puls</td><td>Tachykardie, unregelmäßig (Vorhofflimmern), selten Pulsus alternans</td><td>Sympathikus, Auslöser, schwere Schädigung</td></tr>
-<tr><td>Lunge</td><td>feinblasige, nicht klingende Rasselgeräusche beidseits basal (Höhe dokumentieren!), Giemen (Asthma cardiale), basale Dämpfung (Pleuraerguss)</td><td>Lungenstauung</td></tr>
-<tr><td>Abdomen</td><td>vergrößerte, druckschmerzhafte Leber, Aszites</td><td>Rechtsherzstauung</td></tr>
-<tr><td>Beine</td><td>beidseitige, eindrückbare Ödeme (Delle), bei Bettlägerigen am Kreuzbein</td><td>Rechtsherzstauung, Volumenüberladung</td></tr></table>
-<p class="kt"><b>Merke:</b> Gestaute Halsvenen, Rasselgeräusche, 3. Herzton und Ödeme zeigen die Stauung; kalte Haut, Verwirrtheit und wenig Urin zeigen die Minderdurchblutung.</p>
-<p><b>Wie prüfen Sie das Ödem?</b> Drücken Sie mit dem Daumen 5–10 Sekunden fest auf das Schienbein oder den Knöchel. Bleibt danach eine Delle stehen, handelt es sich um ein eindrückbares (Wasser-)Ödem. Dokumentieren Sie, bis wohin es reicht („Ödeme beidseits bis zur Mitte des Unterschenkels“) – so lässt sich der Verlauf bei der Visite vergleichen. Einseitige Ödeme passen nicht zur Herzinsuffizienz: dann an eine Thrombose denken.</p>
-<p><b>Die vier Profile der akuten Herzinsuffizienz (ESC 2021)</b> – praktisch und prüfungsrelevant:</p>
-<table><tr><th></th><th>gestaut („feucht“)</th><th>nicht gestaut („trocken“)</th></tr>
-<tr><td><b>gut durchblutet („warm“)</b></td><td>warm-feucht – häufigstes Profil: Diuretikum, bei hohem Blutdruck Vasodilatator</td><td>warm-trocken – kompensiert: Therapie optimieren</td></tr>
-<tr><td><b>minderdurchblutet („kalt“)</b></td><td>kalt-feucht – kardiogener Schock droht: Intensivstation, Inotropika/Vasopressoren, dann Diuretikum</td><td>kalt-trocken – selten: Volumenmangel ausschließen, vorsichtig Flüssigkeit, ggf. Inotropika</td></tr></table>
-<p class="kt"><b>Merke:</b> „Warm und feucht“ ist der Normalfall in der Notaufnahme und braucht Diuretika; „kalt und feucht“ ist ein Notfall für die Intensivstation.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Weg zur Diagnose (ESC 2021, NVL 2023):</b> Verdacht aus Anamnese und Untersuchung → natriuretisches Peptid und EKG → sind sie auffällig, folgt die <b>Echokardiographie</b>. Ein normales natriuretisches Peptid macht eine Herzinsuffizienz sehr unwahrscheinlich – dann suchen Sie eine andere Ursache für die Beschwerden.</p>
-<table><tr><th>Situation</th><th>Herzinsuffizienz unwahrscheinlich bei</th></tr>
-<tr><td>chronische Beschwerden (ambulant, schleichend)</td><td>NT-proBNP &lt; 125 pg/ml bzw. BNP &lt; 35 pg/ml</td></tr>
-<tr><td>akute Atemnot (Notaufnahme)</td><td>NT-proBNP &lt; 300 pg/ml bzw. BNP &lt; 100 pg/ml</td></tr></table>
-<p>Für die akute Herzinsuffizienz sprechen altersabhängig hohe Werte (NT-proBNP über 450 pg/ml unter 55 Jahren, über 900 pg/ml zwischen 55 und 75, über 1800 pg/ml über 75 Jahren). Erhöht sind die Peptide aber auch bei Niereninsuffizienz, Vorhofflimmern, Lungenembolie, pulmonaler Hypertonie, Sepsis und im hohen Alter; bei starkem Übergewicht sind sie dagegen oft falsch niedrig. Unter Sacubitril/Valsartan steigt BNP an (sein Abbau wird gehemmt), NT-proBNP bleibt verwertbar.</p>
-<p class="kt"><b>Merke:</b> Natriuretische Peptide sind vor allem ein Ausschlusstest – ein normaler Wert spricht stark gegen Herzinsuffizienz, ein hoher Wert beweist sie nicht.</p>
-<p><b>Echokardiographie – die zentrale Untersuchung:</b> Sie zeigt die EF (Einteilung!), Größe der Kammern und Vorhöfe, Wanddicke (Hypertrophie), regionale Wandbewegungsstörungen (Hinweis auf Infarktnarbe/KHK), Klappenfehler, die diastolische Funktion (Füllungsdruck), die Funktion des rechten Ventrikels, den Druck in der Lungenarterie, einen Perikarderguss und die Weite der unteren Hohlvene (V. cava inferior; weit und nicht atemvariabel = hoher Füllungsdruck). Wer veranlasst? Der Stationsarzt meldet sie bei der kardiologischen Funktionsabteilung im Krankenhausinformationssystem an, mit Fragestellung: „LV-Funktion? Vitium? Rechtsherzbelastung?“ Eine Vorbereitung ist nicht nötig.</p>
-<p class="kt"><b>Merke:</b> Ohne Echo keine Einteilung und keine gezielte Therapie – jede neue Herzinsuffizienz bekommt eine Echokardiographie.</p>
-<p><b>EKG:</b> Ein völlig normales EKG macht eine HFrEF unwahrscheinlich. Typische Befunde: Q-Zacken oder R-Verlust nach Infarkt, Linkshypertrophie (Sokolow-Lyon-Index), Linksschenkelblock (wichtig für die CRT-Indikation, QRS-Breite messen!), Vorhofflimmern, Tachykardie, Niedervoltage (Amyloidose, Perikarderguss).</p>
-<p><b>Röntgen-Thorax:</b> Herzgröße (Herz-Thorax-Quotient über 0,5), Zeichen der Lungenstauung in zunehmender Schwere: Umverteilung der Gefäße in die Oberfelder (Kranialisation) → interstitielles Ödem mit Kerley-B-Linien → alveoläres Ödem (schmetterlingsförmig um die Lungenwurzeln) → Pleuraergüsse (oft beidseits, rechts betont). Das Röntgen hilft auch, Differenzialdiagnosen wie Pneumonie oder Pneumothorax zu erkennen (→ Thema Röntgen-Thorax). Am Bett zeigt der Lungenultraschall viele B-Linien bei Stauung.</p>
-<p class="kt"><b>Merke:</b> Röntgenzeichen der Stauung in Reihenfolge: Kranialisation → Kerley-B-Linien → alveoläres Ödem → Erguss.</p>
-<p><b>Labor – und warum:</b></p>
-<table><tr><th>Wert</th><th>Warum?</th></tr>
-<tr><td>NT-proBNP oder BNP</td><td>Diagnose, Verlauf, Prognose</td></tr>
-<tr><td>Kreatinin, eGFR, Harnstoff, Natrium, Kalium</td><td>Ausgangswert vor ACE-Hemmer, MRA, Diuretika; kardiorenales Syndrom; Hyponatriämie zeigt schwere Erkrankung</td></tr>
-<tr><td>Blutbild</td><td>Anämie verschlechtert die Herzinsuffizienz</td></tr>
-<tr><td>Ferritin und Transferrinsättigung</td><td>Eisenmangel (Ferritin &lt; 100 ng/ml oder 100–299 ng/ml mit Transferrinsättigung &lt; 20 %) – auch ohne Anämie behandeln</td></tr>
-<tr><td>Troponin</td><td>akuter Infarkt als Ursache oder Auslöser? (bei Dekompensation oft leicht erhöht – Verlauf entscheidet)</td></tr>
-<tr><td>TSH</td><td>Schilddrüsenüber- oder -unterfunktion</td></tr>
-<tr><td>Leberwerte, Albumin</td><td>Stauungsleber, Differenzialdiagnose Leberzirrhose</td></tr>
-<tr><td>Glukose, HbA1c, Lipide</td><td>Risikofaktoren, Diabetes beeinflusst die Medikamentenwahl</td></tr>
-<tr><td>Blutgasanalyse (BGA)</td><td>bei schwerer Atemnot: Sauerstoff- und CO₂-Werte, Laktat (Minderperfusion)</td></tr></table>
-<p class="kt"><b>Merke:</b> Vor Therapiebeginn immer Kreatinin und Kalium bestimmen – sie sind die Sicherheitswerte für fast alle Herzinsuffizienz-Medikamente.</p>
-<p><b>Ursachenklärung:</b> Bei Verdacht auf KHK Koronarangiographie (Herzkatheter) oder Koronar-CT; Kardio-MRT bei unklarer Ursache (Myokarditis, Amyloidose, Sarkoidose, Speicherkrankheiten); selten Myokardbiopsie, wenn sich daraus eine Therapie ergibt. Ein elektiver Herzkatheter braucht eine Aufklärung mit Bedenkzeit (in der Regel am Vortag) und aktuelle Werte für Kreatinin, Kalium, Gerinnung und TSH (Kontrastmittel enthält Jod).</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Atemnot und Beinödeme haben viele Ursachen. Die Tabelle zeigt, woran Sie die wichtigsten Verwechslungen erkennen.</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Gemeinsam mit Herzinsuffizienz</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>COPD-Exazerbation</td><td>Atemnot, Giemen</td><td>Raucheranamnese, Auswurf, verlängertes Exspirium, Überblähung im Röntgen, oft erhöhtes CO₂; NT-proBNP normal oder nur leicht erhöht</td></tr>
-<tr><td>Pneumonie</td><td>Atemnot, Rasselgeräusche, Erguss</td><td>Fieber, eitriger Auswurf, einseitige klingende Rasselgeräusche, Infiltrat, CRP/PCT hoch (kann aber eine Dekompensation auslösen!)</td></tr>
-<tr><td>Lungenembolie</td><td>akute Atemnot, Tachykardie, gestaute Halsvenen</td><td>plötzlicher Beginn, Thromboserisiko, Lunge frei, D-Dimere, CT-Angiographie, rechtes Herz im Echo belastet</td></tr>
-<tr><td>Niereninsuffizienz, nephrotisches Syndrom</td><td>Ödeme, Überwässerung</td><td>Kreatinin stark erhöht bzw. Proteinurie und niedriges Albumin; Ödeme auch im Gesicht (Lider)</td></tr>
-<tr><td>Leberzirrhose</td><td>Ödeme, Aszites</td><td>Halsvenen nicht gestaut, Leberhautzeichen, niedriges Albumin, hoher INR</td></tr>
-<tr><td>Venöse Insuffizienz, Medikamente</td><td>Knöchelödeme</td><td>Krampfadern, Hautverfärbung; Kalziumantagonisten (Amlodipin) → Ödeme ohne Stauung, keine Atemnot</td></tr>
-<tr><td>Perikarderguss, Pericarditis constrictiva</td><td>Halsvenenstauung, Ödeme, Atemnot</td><td>leise Herztöne, Pulsus paradoxus, Kussmaul-Zeichen; Echo zeigt Erguss bzw. starres Perikard</td></tr>
-<tr><td>Anämie, Hyperthyreose</td><td>Belastungsdyspnoe, Tachykardie</td><td>Hämoglobin bzw. TSH; Herz oft strukturell normal (können aber eine Herzinsuffizienz verschlechtern)</td></tr>
-<tr><td>HFrEF ↔ HFpEF</td><td>gleiche Beschwerden</td><td>nur das Echo unterscheidet: EF ≤ 40 % bzw. ≥ 50 % mit steifer Kammer</td></tr></table>
-<p class="kt"><b>Merke:</b> Gestaute Halsvenen trennen kardiale von hepatischen und renalen Ödemen; Echo und NT-proBNP entscheiden zwischen Herz und Lunge.</p>` },
-    { h: '9. Therapie', html: `<p><b>A. Allgemeine Maßnahmen (für alle Patienten):</b></p>
-<ul><li><b>Schulung:</b> Täglich morgens nach dem Toilettengang, vor dem Frühstück, wiegen und notieren. Nimmt das Gewicht um mehr als 2 kg in 3 Tagen zu (manche Schulungen: 1 kg über Nacht), soll der Patient den Arzt kontaktieren – das ist Wasser, nicht Fett. Viele Patienten lernen, ihre Diuretikadosis danach selbst anzupassen.</li>
-<li><b>Salz:</b> nicht mehr als etwa 5 g Kochsalz pro Tag. <b>Trinkmenge</b> nicht pauschal begrenzen; eine Begrenzung auf etwa 1,5–2 l/Tag nur bei schwerer Herzinsuffizienz mit Stauung oder Hyponatriämie.</li>
-<li><b>Bewegung:</b> regelmäßiges, angepasstes Ausdauertraining bei stabilen Patienten (z. B. in einer Herzsportgruppe) – verbessert Belastbarkeit und Lebensqualität. Bettruhe nur kurz in der akuten Phase.</li>
-<li>Rauchstopp, Alkohol meiden (bei alkoholtoxischer Kardiomyopathie ganz), Gewicht normalisieren.</li>
-<li><b>Impfungen (STIKO):</b> jährlich Influenza, Pneumokokken, COVID-19 nach Empfehlung, RSV ab 75 Jahren bzw. ab 60 Jahren bei schwerer Grunderkrankung.</li>
-<li><b>Meiden:</b> NSAR (Salz- und Wasserretention, Niere), Glitazone, bei HFrEF Verapamil und Diltiazem (schwächen die Pumpkraft), Klasse-I-Antiarrhythmika (z. B. Flecainid), Dronedaron; Kortison nur wenn nötig.</li></ul>
-<p class="kt"><b>Merke:</b> Tägliches Wiegen, wenig Salz, Bewegung, Impfungen – und keine NSAR: Das ist Therapie, nicht nur Beratung.</p>
-<p><b>B. HFrEF – die vier prognoseverbessernden Säulen (ESC 2021/2023, NVL 2023):</b> Alle vier Gruppen senken Sterblichkeit und Krankenhausaufenthalte. Sie werden nicht mehr streng nacheinander nach NYHA-Stadium eingeführt, sondern bei jeder symptomatischen HFrEF möglichst innerhalb weniger Wochen alle begonnen und dann schrittweise auf die Zieldosis oder die höchste verträgliche Dosis gesteigert („auftitrieren“, meist alle 1–2 Wochen).</p>
-<table><tr><th>Gruppe</th><th>Beispiel: Start → Zieldosis</th><th>Kontraindikationen (Auswahl)</th><th>Nebenwirkungen</th><th>Kontrolle</th></tr>
-<tr><td>ACE-Hemmer <i>oder</i> ARNI (Sartan bei ACE-Hemmer-Unverträglichkeit)</td><td>Ramipril 2,5 mg 2×/d → 5 mg 2×/d; Enalapril 2,5 mg 2×/d → 10–20 mg 2×/d; Sacubitril/Valsartan 49/51 mg 2×/d (bei niedrigem Blutdruck oder eGFR &lt; 30: 24/26 mg) → 97/103 mg 2×/d; Candesartan 4–8 mg → 32 mg 1×/d; Valsartan 40 mg 2×/d → 160 mg 2×/d</td><td>früheres Angioödem, Schwangerschaft, beidseitige Nierenarterienstenose, Kalium &gt; 5,0 mmol/l; ARNI nie mit ACE-Hemmer (36 h Pause)</td><td>Hypotonie, Kreatininanstieg, Hyperkaliämie, Reizhusten (nur ACE-Hemmer), Angioödem</td><td>Blutdruck; Kreatinin und Kalium vor Beginn, 1–2 Wochen nach Beginn und nach jeder Steigerung, dann alle 3–4 Monate</td></tr>
-<tr><td>Betablocker (nur die geprüften)</td><td>Bisoprolol 1,25 mg → 10 mg 1×/d; Metoprololsuccinat 12,5–25 mg → 200 mg 1×/d; Carvedilol 3,125 mg 2×/d → 25 mg 2×/d (über 85 kg 50 mg 2×/d); Nebivolol 1,25 mg → 10 mg 1×/d</td><td>AV-Block II.–III. Grades ohne Schrittmacher, symptomatische Bradykardie, kardiogener Schock, schweres Asthma (COPD ist keine Kontraindikation)</td><td>Bradykardie, Hypotonie, anfangs Müdigkeit und kurzfristig mehr Stauung</td><td>Herzfrequenz (Ziel in Ruhe etwa 60–70/min), Blutdruck, Gewicht; nur bei stabilem, nicht gestautem Patienten beginnen: „start low, go slow“</td></tr>
-<tr><td>MRA</td><td>Spironolacton 12,5–25 mg → 50 mg 1×/d; Eplerenon 25 mg → 50 mg 1×/d</td><td>Kalium &gt; 5,0 mmol/l, eGFR &lt; 30 ml/min</td><td>Hyperkaliämie, Nierenfunktion ↓; Spironolacton: Gynäkomastie (dann Eplerenon)</td><td>Kalium und Kreatinin nach 1 und 4 Wochen, dann regelmäßig; keine Kaliumpräparate ohne Grund</td></tr>
-<tr><td>SGLT2-Hemmer</td><td>Dapagliflozin 10 mg oder Empagliflozin 10 mg 1×/d (keine Titration)</td><td>Typ-1-Diabetes, eGFR unter 20–25 ml/min (Beginn), frühere Ketoazidose</td><td>Genitalpilzinfektionen, Volumenmangel, selten Ketoazidose (auch bei normalem Blutzucker)</td><td>3 Tage vor Operationen und bei akuter schwerer Erkrankung oder Nahrungskarenz pausieren; leichter, harmloser eGFR-Abfall zu Beginn</td></tr></table>
-<p class="kt"><b>Merke:</b> HFrEF = vier Säulen gleichzeitig: ACE-Hemmer/ARNI + Betablocker + MRA + SGLT2-Hemmer; niedrig beginnen, alle 1–2 Wochen steigern, Kalium und Kreatinin kontrollieren.</p>
-<p><b>Praktische Regeln bei Problemen (wann weiter, wann reduzieren?):</b></p>
-<ul><li><b>Kreatinin</b> steigt nach Beginn eines RAAS-Hemmers oft leicht an – ein Anstieg bis etwa 50 % über den Ausgangswert (bzw. bis 3 mg/dl) ist akzeptabel, wenn der Patient ausreichend Urin ausscheidet. Zuerst nephrotoxische Medikamente (NSAR) absetzen und bei fehlender Stauung das Diuretikum reduzieren; erst bei weiterem Anstieg den ACE-Hemmer halbieren.</li>
-<li><b>Kalium</b> bis 5,5 mmol/l ist tolerabel; über 5,5 mmol/l Dosis von MRA und RAAS-Hemmer halbieren, über 6,0 mmol/l absetzen und die Hyperkaliämie behandeln (→ Thema Elektrolyte). Kaliumbinder können helfen, die Therapie fortzuführen.</li>
-<li><b>Niedriger Blutdruck</b> ohne Beschwerden ist kein Grund zur Reduktion. Bei Schwindel zuerst andere blutdrucksenkende Mittel weglassen (Nitrate, Amlodipin, Alphablocker), bei fehlender Stauung das Diuretikum reduzieren – die Prognose-Medikamente zuletzt.</li>
-<li><b>Betablocker in der Dekompensation</b> nicht reflexartig absetzen – nur bei kardiogenem Schock oder schwerer Bradykardie pausieren; sonst weitergeben oder vorübergehend reduzieren.</li></ul>
-<p class="kt"><b>Merke:</b> Leichter Kreatinin- und Kaliumanstieg ist erwartet; erst die „Begleitmedikamente“ anpassen, die Prognose-Medikamente so lange wie möglich halten.</p>
-<p><b>C. Diuretika – gegen die Stauung, nicht für die Prognose:</b> Schleifendiuretika (Furosemid oral 20–40 mg, üblich 40–240 mg/Tag; Torasemid 5–10 mg, üblich 10–20 mg/Tag) beseitigen Ödeme und Atemnot. Ziel ist die niedrigste Dosis, mit der der Patient nicht gestaut ist (Euvolämie, „Trockengewicht“). Bei ungenügender Wirkung wird ein Thiaziddiuretikum (z. B. Hydrochlorothiazid) kurz hinzugenommen („sequenzielle Nephronblockade“ – Achtung, starke Elektrolytverschiebungen). Nebenwirkungen: Hypokaliämie, Hyponatriämie, Kreatininanstieg, Gicht, Hypotonie.</p>
-<p class="kt"><b>Merke:</b> Diuretika lindern die Beschwerden, verbessern aber die Prognose nicht – so viel wie nötig, so wenig wie möglich.</p>
-<p><b>D. Zusätzliche Medikamente bei ausgewählten Patienten:</b></p>
-<ul><li><b>Eisen intravenös</b> (Eisencarboxymaltose oder Eisenderisomaltose) bei Eisenmangel (Definition siehe Diagnostik), auch ohne Anämie: bessert Belastbarkeit und senkt Krankenhausaufenthalte (ESC 2023). Orales Eisen wirkt hier nicht ausreichend.</li>
-<li><b>Ivabradin</b> 5 mg 2×/d → 7,5 mg 2×/d: nur bei Sinusrhythmus und Ruhefrequenz ≥ 70/min trotz maximal verträglichem Betablocker oder bei Betablocker-Unverträglichkeit.</li>
-<li><b>Digoxin</b> (0,0625–0,25 mg/d): Reserve bei weiter symptomatischen Patienten oder zur Frequenzkontrolle bei Vorhofflimmern; niedrigen Spiegel anstreben (etwa 0,5–0,9 ng/ml), Vorsicht bei Niereninsuffizienz und Hypokaliämie (Intoxikation).</li>
-<li><b>Vericiguat</b> 2,5 mg → 10 mg 1×/d: nach kürzlicher Verschlechterung trotz Standardtherapie.</li>
-<li><b>Gerinnungshemmung</b> nur bei eigener Indikation (Vorhofflimmern, Ventrikelthrombus) – nicht wegen der Herzinsuffizienz allein.</li></ul>
-<p><b>E. Geräte und Eingriffe:</b></p>
-<table><tr><th>Verfahren</th><th>Indikation (vereinfacht, ESC 2021)</th><th>Warum?</th></tr>
-<tr><td>ICD (implantierbarer Defibrillator) primärprophylaktisch</td><td>EF ≤ 35 % und NYHA II–III trotz mindestens 3 Monaten optimaler Medikamente, v. a. bei ischämischer Ursache; nicht in den ersten 40 Tagen nach einem Infarkt; Lebenserwartung über 1 Jahr</td><td>verhindert den plötzlichen Herztod durch Kammerflimmern</td></tr>
-<tr><td>ICD sekundärprophylaktisch</td><td>nach überlebtem Kammerflimmern oder Kammertachykardie mit Kreislaufinstabilität</td><td>hohes Wiederholungsrisiko</td></tr>
-<tr><td>CRT (Resynchronisation, 3-Kammer-Schrittmacher)</td><td>EF ≤ 35 %, Sinusrhythmus, Linksschenkelblock mit QRS ≥ 150 ms trotz optimaler Therapie (bei 130–149 ms erwägen)</td><td>beim Linksschenkelblock zieht sich die linke Kammer ungleichzeitig zusammen; die dritte Elektrode über den Koronarvenensinus synchronisiert sie</td></tr>
-<tr><td>Revaskularisation (Stent, Bypass)</td><td>KHK mit Beschwerden oder viel ischämischem, aber lebendem Muskel</td><td>Ursache behandeln</td></tr>
-<tr><td>Kathetergestützte Mitralklappenreparatur (TEER)</td><td>hochgradige funktionelle Mitralinsuffizienz trotz optimaler Therapie</td><td>vermindert die Volumenbelastung</td></tr>
-<tr><td>Linksventrikuläres Unterstützungssystem (LVAD), Herztransplantation</td><td>fortgeschrittene Herzinsuffizienz trotz aller Maßnahmen</td><td>letzte Optionen, in spezialisierten Zentren</td></tr></table>
-<p class="kt"><b>Merke:</b> ICD und CRT erst nach mindestens 3 Monaten optimaler Medikamente und erneuter EF-Messung – viele Patienten erholen sich unter Therapie.</p>
-<p><b>F. HFmrEF und HFpEF:</b> SGLT2-Hemmer sind seit dem ESC-Update 2023 für beide Formen empfohlen (weniger Krankenhausaufenthalte). Diuretika gegen die Stauung. Ganz wichtig ist die Behandlung der Begleiterkrankungen: Blutdruck einstellen, Vorhofflimmern behandeln, Gewicht reduzieren, Diabetes, Eisenmangel. Bei HFmrEF können zusätzlich ACE-Hemmer/ARNI, Betablocker und MRA erwogen werden.</p>
-<p class="kt"><b>Merke:</b> HFpEF: SGLT2-Hemmer, Diuretikum bei Stauung und konsequente Behandlung von Hypertonie, Vorhofflimmern und Adipositas.</p>
-<p><b>G. Akute (dekompensierte) Herzinsuffizienz und Lungenödem – klar priorisiert (ESC 2021):</b></p>
-<ol><li><b>Sofort:</b> Oberkörper hoch, Beine tief (Herzbett-Lage), Monitor, venöser Zugang, Vitalwerte; Oberarzt bei Lungenödem oder Instabilität sofort informieren.</li>
-<li><b>Sauerstoff</b> nur bei SpO₂ &lt; 90 % (bei COPD Ziel 88–92 %). Bei Atemfrequenz über 25/min und SpO₂ &lt; 90 % trotz Sauerstoff früh <b>CPAP oder NIV</b> (Maskenbeatmung) – sie drückt Ödemflüssigkeit aus den Alveolen und entlastet das Herz.</li>
-<li><b>Furosemid i.v.:</b> 20–40 mg bei Patienten ohne Diuretika-Vortherapie, sonst das 1- bis 2-Fache der bisherigen oralen Tagesdosis als i.v.-Dosis. Nach 2 Stunden prüfen: Natrium im Spontanurin unter 50–70 mmol/l oder in den ersten 6 Stunden weniger als 100–150 ml Urin pro Stunde → ungenügende Wirkung, Dosis verdoppeln. Blasenkatheter nur, wenn die Bilanz anders nicht messbar ist.</li>
-<li><b>Nitrate</b> bei systolischem Blutdruck über 110 mmHg: z. B. Glyceroltrinitrat 0,4–0,8 mg als Spray unter die Zunge, danach ggf. als Dauerinfusion (Start 10–20 µg/min) – senken Vor- und Nachlast. Nicht bei Hypotonie, schwerer Aortenstenose, nach Einnahme von PDE-5-Hemmern (z. B. Sildenafil) in den letzten 24–48 Stunden.</li>
-<li><b>Auslöser suchen und behandeln</b> (Merkwort CHAMPIT): akutes Koronarsyndrom (sofort EKG, Troponin – bei STEMI Herzkatheter), hypertensive Krise, Arrhythmie (z. B. tachykardes Vorhofflimmern – bei Instabilität elektrische Kardioversion), mechanische Ursache (Klappenabriss, Septumruptur), Lungenembolie, Infektion, Tamponade.</li>
-<li><b>Nicht routinemäßig:</b> Morphin (nur bei starker Angst oder Schmerz, niedrig dosiert; es kann die Atmung dämpfen und war in Studien mit schlechterem Verlauf verbunden).</li>
-<li><b>Daneben:</b> Thromboseprophylaxe (z. B. Enoxaparin 40 mg s.c. 1×/d, sofern keine Antikoagulation besteht), Ein- und Ausfuhrbilanz, tägliches Gewicht, Kalium/Kreatinin/Natrium täglich; Prognose-Medikamente möglichst weitergeben und vor der Entlassung beginnen oder steigern; SGLT2-Hemmer schon im Krankenhaus starten.</li></ol>
-<p class="kt"><b>Merke:</b> Lungenödem: Sitzen – Sauerstoff nur bei SpO₂ &lt; 90 % – früh CPAP/NIV – Furosemid i.v. – Nitrat bei RR &gt; 110 mmHg – Auslöser suchen; Morphin nicht routinemäßig.</p>
-<p><b>H. Kardiogener Schock</b> (systolisch &lt; 90 mmHg mit Zeichen der Minderdurchblutung wie kalter Haut, Laktat erhöht, wenig Urin, Verwirrtheit): Intensivstation, Noradrenalin als Vasopressor, Dobutamin zur Steigerung der Pumpkraft, sofortige Ursachenbehandlung (beim Infarkt Herzkatheter), ggf. mechanische Kreislaufunterstützung (z. B. Impella, ECLS) im Zentrum (→ Thema Schock).</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft eine dekompensierte Herzinsuffizienz typischerweise in einer deutschen Klinik ab. Die Details unterscheiden sich von Haus zu Haus (Hausstandards, „SOP“) – fragen Sie danach.</p>
-<p><b>Schritt 1 – Notaufnahme und Triage:</b> In der Zentralen Notaufnahme (ZNA) schätzt die Pflege die Dringlichkeit ein (meist Manchester-Triage-System). Ein Patient mit Ruhedyspnoe und SpO₂ 86 % ist mindestens „orange“ (Arztkontakt innerhalb von 10 Minuten). Die Pflege misst Vitalwerte, schließt den Monitor an, schreibt oft schon ein EKG.</p>
-<p><b>Schritt 2 – Erster Arztkontakt:</b> Sie beurteilen nach ABCDE, erkennen das Profil (warm/kalt, feucht/trocken) und ordnen klar an, z. B.: „Bitte Oberkörper hoch, 2 Liter Sauerstoff über Nasenbrille mit Ziel 94 bis 98 Prozent, Zugang legen, Blut abnehmen mit Blutbild, Elektrolyten, Kreatinin, NT-proBNP, Troponin, TSH, Leberwerten; 40 mg Furosemid i.v.; zwei Hübe Nitro, wenn der systolische Druck über 110 bleibt.“ Danach dokumentieren Sie jede Gabe mit Uhrzeit. Röntgen-Thorax (im Liegen am Bett, wenn der Patient nicht in die Radiologie kann) und eine orientierende Echokardiographie folgen.</p>
-<p class="kt"><b>Merke:</b> Anordnungen klar formulieren: Was, wie viel, auf welchem Weg, mit welchem Ziel – dann dokumentieren.</p>
-<p><b>Schritt 3 – Wann Sie den Oberarzt informieren:</b> Lungenödem mit Atemfrequenz ≥ 30/min oder SpO₂ unter 90 % trotz Sauerstoff (CPAP/NIV, ggf. Intensivstation), systolischer Druck unter 90 mmHg oder Zeichen der Minderdurchblutung (kardiogener Schock), ST-Hebungen oder dynamisches Troponin, instabile Rhythmusstörung, Kalium über 6,0 mmol/l, steigendes CO₂ oder Bewusstseinsminderung, unklares Therapieziel (Patientenverfügung) – und immer, wenn Sie unsicher sind. Mit SBAR: „<i>Situation:</i> Ich rufe an wegen Frau K., 78 Jahre, mit akuter Luftnot. <i>Hintergrund:</i> bekannte ischämische Kardiomyopathie mit EF 30 %, seit zehn Tagen Ibuprofen. <i>Einschätzung:</i> warm und feucht, RR 158/92, Sättigung 88 Prozent, Rasselgeräusche bis Skapulamitte, Ödeme bis zum Knie – dekompensierte Herzinsuffizienz, ausgelöst wohl durch NSAR. <i>Empfehlung:</i> Ich habe 40 mg Furosemid und Nitro gegeben und möchte sie auf die Überwachungsstation aufnehmen; falls die Sättigung nicht steigt, CPAP. Einverstanden?“</p>
-<p><b>Schritt 4 – Aufnahme und Anordnungen auf Station</b> (Normalstation oder Überwachungsstation/IMC): Sie schreiben die Anordnungen in die Kurve:</p>
-<ul><li>Tägliches Gewicht morgens nüchtern mit derselben Waage, Ein- und Ausfuhrbilanz (Ziel z. B. minus 1–2 Liter pro Tag in den ersten Tagen).</li>
-<li>Furosemid i.v. in fester Dosis (z. B. 40 mg 2×/Tag, morgens und mittags – nicht abends, sonst kein Schlaf wegen Harndrang).</li>
-<li>Labor täglich: Kalium, Natrium, Kreatinin (Diurese!).</li>
-<li>Vitalwerte nach Stationsstandard, Sauerstoff nach Ziel-Sättigung.</li>
-<li>Thromboseprophylaxe, Mobilisation mit der Physiotherapie, sobald die Atemnot es erlaubt.</li>
-<li>Medikamentenplan anpassen: NSAR absetzen, Prognose-Medikamente prüfen.</li></ul>
-<p class="kt"><b>Merke:</b> Gewicht und Bilanz sind die wichtigsten Verlaufswerte – ohne tägliches Wiegen kann man eine Dekompensation nicht sicher steuern.</p>
-<p><b>Schritt 5 – Visite:</b> Täglich prüfen Sie: Gewicht und Bilanz, Atemnot, Rasselgeräusche (bis wohin?), Halsvenen, Ödeme, Blutdruck, Laborwerte. Daraus entscheiden Sie: Diuretikum weiter i.v., reduzieren oder auf oral umstellen? Kann ein weiteres Prognose-Medikament begonnen oder gesteigert werden? Bei der Oberarzt- oder Chefarztvisite stellen Sie kurz vor: „Frau K., Tag 3 nach Aufnahme wegen dekompensierter HFrEF, Gewicht minus 4 kg, nur noch Knöchelödeme, Lunge basal fast frei, Kalium 4,4, Kreatinin 1,3 rückläufig. Ich schlage vor, heute Dapagliflozin zu beginnen und morgen auf orales Torasemid umzustellen.“</p>
-<p><b>Schritt 6 – Ursache klären, Konsile:</b> Ist die Ursache unklar, melden Sie eine Echokardiographie und ggf. einen Herzkatheter an (Aufklärung mit Bedenkzeit, in der Regel am Vortag, Einwilligung schriftlich). Auf einer allgemein-internistischen Station kann ein kardiologisches Konsil angefordert werden; Schriftliche Konsilanfrage mit klarer Frage, z. B. „HFrEF EF 30 %, Indikation zu ICD/CRT? Weiteres Vorgehen bei Mitralinsuffizienz?“.</p>
-<p><b>Schritt 7 – Entlassung (Entlassmanagement):</b> Vor der Entlassung ist der Patient kompensiert („Entlassgewicht“ dokumentieren), auf orale Diuretika umgestellt, und die Prognose-Medikamente sind begonnen. Die Pflege oder eine spezialisierte Herzinsuffizienz-Pflegekraft schult Patient und Angehörige (Wiegen, Gewichtstagebuch, Warnzeichen, Salz, Medikamente). Der Sozialdienst organisiert bei Bedarf eine kardiologische Anschlussheilbehandlung (Reha) oder häusliche Hilfe. Ein Kontrolltermin beim Hausarzt oder Kardiologen soll innerhalb von 1–2 Wochen stattfinden (Labor, Weiter-Titration) – nach dem ESC-Update 2023 werden die Medikamente in den ersten Wochen nach der Entlassung rasch und unter engmaschiger Kontrolle gesteigert. Patienten mit HFrEF (EF unter 40 %), NYHA II–III und ICD/CRT oder einem Klinikaufenthalt wegen Herzinsuffizienz im letzten Jahr können in Deutschland ein Telemonitoring als Kassenleistung erhalten.</p>
-<p><b>Schritt 8 – Arztbrief:</b> Diagnose mit Form, EF und NYHA-Stadium („Akut dekompensierte Herzinsuffizienz bei HFrEF, EF 30 %, ischämische Kardiomyopathie, NYHA III, Auslöser NSAR-Einnahme“), wichtige Befunde (Echo, Labor bei Aufnahme und Entlassung), Verlauf in kurzen Sätzen, Entlassgewicht, Medikamentenplan mit Änderungen und Begründung, konkrete Empfehlungen: „Kalium- und Kreatininkontrolle in einer Woche; Steigerung von Bisoprolol auf 5 mg bei Herzfrequenz über 70/min; erneute Echokardiographie nach 3 Monaten optimaler Therapie zur Prüfung der ICD-Indikation; keine NSAR.“</p>
-<p class="kt"><b>Merke:</b> Ein guter Arztbrief enthält EF, NYHA, Auslöser, Entlassgewicht, den Titrationsplan und den Termin zur Echo-Kontrolle – damit der Hausarzt weiterbehandeln kann.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Woran erkennen?</th><th>Was tun?</th></tr>
-<tr><td>Akutes Lungenödem</td><td>schwerste Atemnot, Sitzen, Rasseln „auf Distanz“, schaumiger Auswurf, SpO₂ ↓</td><td>Vorgehen siehe Therapie G; Oberarzt sofort</td></tr>
-<tr><td>Kardiogener Schock</td><td>RR systolisch &lt; 90 mmHg, kalte Haut, Laktat ↑, Oligurie, Verwirrtheit</td><td>Intensivstation, Noradrenalin, Dobutamin, Ursache behandeln</td></tr>
-<tr><td>Plötzlicher Herztod, ventrikuläre Tachykardie</td><td>Bewusstlosigkeit, kein Puls</td><td>Reanimation, Defibrillation (→ Thema Reanimation); Prophylaxe: ICD-Indikation prüfen</td></tr>
-<tr><td>Vorhofflimmern</td><td>unregelmäßiger Puls, Verschlechterung</td><td>Frequenz- oder Rhythmuskontrolle, Antikoagulation nach CHA₂DS₂-VA-Score (→ Thema Vorhofflimmern)</td></tr>
-<tr><td>Hyperkaliämie</td><td>Kalium &gt; 5,5 mmol/l unter RAAS-Hemmern/MRA; EKG: hohe spitze T-Wellen, Bradykardie</td><td>Dosis anpassen, bei &gt; 6,0 mmol/l oder EKG-Veränderungen Notfalltherapie</td></tr>
-<tr><td>Hypokaliämie, Hyponatriämie</td><td>unter Diuretika; Schwäche, Rhythmusstörungen bzw. Verwirrtheit</td><td>Kalium ersetzen bzw. Diuretikum anpassen; Hyponatriämie zeigt schwere Erkrankung</td></tr>
-<tr><td>Kardiorenales Syndrom</td><td>Kreatinin steigt bei Stauung und Minderdurchblutung</td><td>Stauung beseitigen (oft verbessert das die Niere), NSAR weg, Ursache prüfen</td></tr>
-<tr><td>Thromben und Embolien</td><td>Schlaganfall, Ventrikelthrombus im Echo</td><td>Antikoagulation bei Thrombus oder Vorhofflimmern</td></tr>
-<tr><td>Digitalis-Intoxikation</td><td>Übelkeit, Gelb-Grün-Sehen, Verwirrtheit, Bradykardie, Rhythmusstörungen; begünstigt durch Hypokaliämie und Niereninsuffizienz</td><td>absetzen, Spiegel, Kalium normalisieren, bei Lebensgefahr Antidot (Digitalis-Antikörper)</td></tr>
-<tr><td>Zentrale Schlafapnoe (Cheyne-Stokes-Atmung)</td><td>periodisch an- und abschwellende Atmung mit Pausen</td><td>Herzinsuffizienz optimieren; eine adaptive Servoventilation ist bei EF ≤ 45 % kontraindiziert (erhöhte Sterblichkeit)</td></tr>
-<tr><td>Kardiale Kachexie, Depression</td><td>Gewichtsverlust trotz Ödemen, Antriebslosigkeit</td><td>Ernährung, Bewegung, psychosoziale Unterstützung; im Endstadium Palliativversorgung besprechen</td></tr></table>
-<p class="kt"><b>Merke:</b> Die gefährlichsten Komplikationen sind Lungenödem, kardiogener Schock und plötzlicher Herztod; unter der Therapie selbst drohen vor allem Kaliumstörungen.</p>
-<p><b>Prognose:</b> Die Sterblichkeit steigt mit dem NYHA-Stadium deutlich an (im Stadium IV stirbt ohne Therapie etwa jeder Zweite innerhalb eines Jahres). Jede Dekompensation mit Krankenhausaufenthalt verschlechtert die Prognose – deshalb ist die Verhinderung der nächsten Dekompensation (Schulung, Titration, frühe Nachsorge) ein zentrales Therapieziel. Bei fortgeschrittener Erkrankung gehören auch Gespräche über Therapieziele, Patientenverfügung und eine mögliche Deaktivierung des ICD am Lebensende dazu.</p>
-<p class="kt"><b>Merke:</b> Jede Dekompensation verschlechtert die Prognose – die beste Notfallbehandlung ist die, die man durch gute Nachsorge verhindert.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p>Typische Prüferfragen: „Definieren Sie Herzinsuffizienz.“ – „Erläutern Sie die NYHA-Klassifikation.“ – „Was ist die Ejektionsfraktion, wie teilt man danach ein?“ – „Welche Kompensationsmechanismen gibt es, und was hat das mit der Therapie zu tun?“ – „Wie behandeln Sie eine HFrEF?“ – „Was bedeuten ICD und CRT, wann sind sie indiziert?“ – „Wie gehen Sie beim akuten Lungenödem vor?“ – „Welche Medikamente sind bei Herzinsuffizienz zu vermeiden?“</p>
-<p><b>So antworten Sie strukturiert:</b> Definition → Einteilung (EF, NYHA) → häufigste Ursachen → Pathophysiologie in einem Satz mit Bezug zur Therapie → Klinik (Rückwärts-/Vorwärtsversagen) → Diagnostik (Peptid, EKG, Echo, Röntgen, Labor) → Therapie (allgemein, vier Säulen, Diuretika, Geräte) → Akuttherapie. Bei einem Fall beginnen Sie immer mit der Stabilisierung (ABCDE), dann Verdachtsdiagnose, Differenzialdiagnosen, Diagnostik, Therapie.</p>
-<p class="kt"><b>Merke:</b> In der Prüfung zuerst die Stabilisierung nennen, dann strukturiert vom Befund zur Therapie – und bei jedem Medikament die Kontrolle (Kalium, Kreatinin, Herzfrequenz) dazusagen.</p>
-<p><b>Prüfungsfallen:</b> Die alte „Stufentherapie nach NYHA“ (ab I ACE-Hemmer, ab II Betablocker …) ist überholt – heute alle vier Säulen früh. SGLT2-Hemmer nicht vergessen (fehlen in älteren Büchern). Diuretika und Digitalis verbessern die Prognose nicht. Sauerstoff nur bei SpO₂ unter 90 %, Morphin nicht routinemäßig. Betablocker bei Dekompensation nicht automatisch absetzen. ARNI erst 36 Stunden nach dem letzten ACE-Hemmer. Verapamil und Diltiazem bei HFrEF vermeiden.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>ADH</dt><dd>antidiuretisches Hormon</dd><dt>ANP</dt><dd>atriales natriuretisches Peptid</dd><dt>ARB</dt><dd>Angiotensin-Rezeptor-Blocker (Sartan)</dd><dt>ARNI</dt><dd>Angiotensin-Rezeptor-Neprilysin-Inhibitor</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BNP</dt><dd>B-Typ natriuretisches Peptid</dd><dt>CPAP</dt><dd>Continuous Positive Airway Pressure</dd><dt>CRT</dt><dd>kardiale Resynchronisationstherapie</dd><dt>ECLS</dt><dd>Extracorporeal Life Support</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>HFimpEF</dt><dd>Heart Failure with improved EF</dd><dt>HFmrEF</dt><dd>Heart Failure with mildly reduced EF</dd><dt>HFpEF</dt><dd>Heart Failure with preserved EF</dd><dt>HFrEF</dt><dd>Heart Failure with reduced EF</dd><dt>HZV</dt><dd>Herzzeitvolumen</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>IMC</dt><dd>Intermediate Care (Überwachungsstation)</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LVAD</dt><dd>Left Ventricular Assist Device</dd><dt>MRA</dt><dd>Mineralokortikoid-Rezeptor-Antagonist</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-BNP</dd><dt>NVL</dt><dd>Nationale VersorgungsLeitlinie</dd><dt>NYHA</dt><dd>New York Heart Association</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SGLT2</dt><dd>Natrium-Glukose-Cotransporter 2</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TEER</dt><dd>Transcatheter Edge-to-Edge Repair</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd></dl>` }
+    { h: '1. Einführung', html: `<p>Bei einer <b>Herzinsuffizienz</b> (Herzschwäche) pumpt das Herz zu wenig Blut oder schafft es nur mit krankhaft hohem Druck in den Kammern. Sie ist ein <b>Syndrom</b> aus Beschwerden und Befunden.</p>
+<p>Betroffen sind 1–2 % der Erwachsenen, über 70 Jahren mehr als jeder Zehnte.</p>
+<p class="kt"><b>Merke:</b> Herzinsuffizienz ist häufig, gefährlich und gut behandelbar.</p>` },
+    { h: '2. Grundlagen', html: `<p>Das <b>Herzzeitvolumen (HZV)</b> ist Schlagvolumen × Herzfrequenz, in Ruhe etwa 5 l/min. Drei Größen bestimmen das Schlagvolumen:</p>
+<table><tr><th>Größe</th><th>Bedeutung</th><th>Bei Herzinsuffizienz</th></tr>
+<tr><td><b>Vorlast</b></td><td>Füllung am Ende der Diastole</td><td>Erhöht: Stauung</td></tr>
+<tr><td><b>Nachlast</b></td><td>Widerstand beim Auswerfen</td><td>Erhöht: mehr Arbeit</td></tr>
+<tr><td><b>Kontraktilität</b></td><td>Kraft des Muskels</td><td>Vermindert, z. B. Infarktnarbe</td></tr></table>
+<ul><li><b>Frank-Starling-Mechanismus:</b> Mehr Dehnung bringt mehr Auswurf. Beim überdehnten Herzen bringt sie nur Stauung.</li>
+<li><b>Ejektionsfraktion (EF):</b> Anteil des Blutes, den die linke Kammer pro Schlag auswirft, normal etwa 55–70 %.</li>
+<li><b>Systolische Störung:</b> Die Kammer pumpt zu schwach, die EF ist reduziert.</li>
+<li><b>Diastolische Störung:</b> Die Kammer ist steif und füllt sich schlecht, die EF ist erhalten.</li></ul>
+<p class="kt"><b>Merke:</b> Links staut in die Lunge, rechts in den Körper. Häufigste Ursache der Rechtsherzinsuffizienz ist die Linksherzinsuffizienz.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Ursache</th><th>Beispiele</th></tr>
+<tr><td><b>Muskel geschädigt</b></td><td>KHK und Infarkt (ischämische Kardiomyopathie, am häufigsten), dilatative Kardiomyopathie, Myokarditis, Alkohol, Chemotherapie, Tachymyopathie (Herz lange zu schnell)</td></tr>
+<tr><td><b>Druckbelastung</b></td><td>Hypertonie, Aortenstenose, Lungenembolie</td></tr>
+<tr><td><b>Volumenbelastung</b></td><td>Mitral- und Aorteninsuffizienz, Shunts</td></tr>
+<tr><td><b>Kammer füllt sich schlecht</b></td><td>Hypertrophie, Amyloidose, Pericarditis constrictiva, Mitralstenose</td></tr>
+<tr><td><b>Rhythmus</b></td><td>Schnelles Vorhofflimmern, Bradykardie</td></tr>
+<tr><td><b>Hoher Bedarf</b></td><td>Schwere Anämie, Hyperthyreose</td></tr></table>
+<p>Notprogramme des Körpers helfen kurz, schaden aber auf Dauer:</p>
+<table><tr><th>Notprogramm</th><th>Schaden auf Dauer</th><th>Dagegen</th></tr>
+<tr><td><b>Sympathikus</b></td><td>Mehr Sauerstoffverbrauch, Rhythmusstörungen, Zelltod</td><td>Betablocker</td></tr>
+<tr><td><b>RAAS</b></td><td>Enge Gefäße, Salz und Wasser bleiben, Fibrose</td><td>ACE-Hemmer/ARNI, MRA</td></tr>
+<tr><td><b>ADH</b></td><td>Überwässerung, Hyponatriämie</td><td>Diuretika</td></tr>
+<tr><td><b>BNP, ANP</b> (Gegenspieler)</td><td>Fördern Salzausscheidung, reichen nicht aus</td><td>Sacubitril hemmt ihren Abbau</td></tr></table>
+<p>SGLT2-Hemmer scheiden Zucker und Salz aus und schützen Herz und Niere, auch ohne Diabetes.</p>
+<table><tr><th>Form (ESC)</th><th>EF</th><th>Bedeutung</th></tr>
+<tr><td><b>HFrEF</b></td><td>≤ 40 %</td><td>Pumpschwäche, Therapie am besten belegt</td></tr>
+<tr><td><b>HFmrEF</b></td><td>41–49 %</td><td>Übergangsform</td></tr>
+<tr><td><b>HFpEF</b></td><td>≥ 50 %</td><td>Steife Kammer plus erhöhte natriuretische Peptide; oft ältere Frauen mit Hypertonie, Adipositas</td></tr>
+<tr><td><b>HFimpEF</b></td><td>Von ≤ 40 % auf &gt; 40 % gestiegen</td><td>Medikamente <b>nicht</b> absetzen, sonst fällt die EF oft wieder</td></tr></table>
+<p><b>Dekompensiert</b> heißt: Verschlechterung mit Stauung.</p>
+<p class="kt"><b>Merke:</b> Sympathikus und RAAS schädigen auf Dauer das Herz. Wer sie bremst, verbessert die Prognose.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Form</th><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td><b>Linksherz, Rückstau</b></td><td>Dyspnoe, Orthopnoe, nächtliche Atemnot, Husten, Giemen (Asthma cardiale), Lungenödem mit schaumigem Auswurf</td><td>Druck in den Lungenkapillaren presst Wasser in die Alveolen; im Liegen fließt mehr Blut zum Herzen</td></tr>
+<tr><td><b>Linksherz, Vorwärtsversagen</b></td><td>Müdigkeit, kalte Haut, Verwirrtheit, schlechte Nierenwerte</td><td>Organe bekommen zu wenig Blut</td></tr>
+<tr><td><b>Rechtsherz, Rückstau</b></td><td>Beinödeme, Gewichtszunahme, gestaute Halsvenen, Stauungsleber, Aszites, Appetitlosigkeit</td><td>Druck in den Körpervenen steigt</td></tr>
+<tr><td><b>Allgemein</b></td><td>Nykturie, Tachykardie, Kachexie im Endstadium</td><td>Im Liegen kehrt Ödemwasser ins Blut zurück</td></tr></table>
+<table><tr><th>NYHA</th><th>Beschwerden</th></tr>
+<tr><td><b>I</b></td><td>Keine, Herzerkrankung nachgewiesen</td></tr>
+<tr><td><b>II</b></td><td>Bei stärkerer Belastung, etwa ab zwei Stockwerken</td></tr>
+<tr><td><b>III</b></td><td>Bei leichter Belastung, z. B. ein Stockwerk, Anziehen</td></tr>
+<tr><td><b>IV</b></td><td>In Ruhe</td></tr></table>
+<p class="kt"><b>Merke:</b> NYHA beschreibt die Beschwerden, nicht die EF: Auch mit EF 25 % kann man NYHA II sein.</p>` },
+    { h: '5. Anamnese', html: `<p>Drei Ziele: Ist es das Herz? Was ist die Ursache? Was war der Auslöser?</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wie viele Stockwerke schaffen Sie ohne Pause? Und vor einem Monat?“</td><td>NYHA, Tempo</td></tr>
+<tr><td>„Mit wie vielen Kissen schlafen Sie? Wachen Sie nachts mit Luftnot auf?“</td><td>Lungenstauung</td></tr>
+<tr><td>„Sind die Beine dicker? Wie viel haben Sie in welcher Zeit zugenommen?“</td><td>Mehrere Kilo in Tagen = Wasser</td></tr>
+<tr><td>„Müssen Sie nachts Wasser lassen? Ist der Bauch dicker?“</td><td>Rechtsherzstauung</td></tr>
+<tr><td>„Hatten Sie Herzinfarkt, Bluthochdruck, Klappenfehler, Druck auf der Brust?“</td><td>Ursache KHK, Hypertonie, Vitium</td></tr>
+<tr><td>„Spüren Sie Herzrasen oder Stolpern?“</td><td>Vorhofflimmern</td></tr>
+<tr><td>„Alkohol? Chemotherapie? Infekt? Plötzliche Todesfälle in der Familie?“</td><td>Toxisch, Myokarditis, erblich</td></tr>
+<tr><td>„Nehmen Sie Ibuprofen? Wassertabletten vergessen? Salzig gegessen?“</td><td>Häufige, vermeidbare Auslöser</td></tr>
+<tr><td>„Zeigen Sie mir bitte Ihren Medikamentenplan.“</td><td>Medikationsplan: Dosis steigern?</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei jeder Dekompensation nach dem Auslöser fragen: NSAR, vergessene Diuretika, Salz, Infekt, Rhythmusstörung.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Zwei Fragen bestimmen die Akuttherapie: <b>Gestaut („feucht“)?</b> <b>Gut durchblutet („warm“)?</b></p>
+<ol><li><b>Vitalwerte und Gewicht:</b> Atemfrequenz selbst zählen. Über 25/min mit SpO₂ unter 90 % ist schwer.</li>
+<li><b>Ansehen:</b> Sprechdyspnoe, Zyanose, kalte marmorierte Haut.</li>
+<li><b>Halsvenen bei 45°</b> und hepatojugulärer Reflux: zuverlässigstes Stauungszeichen.</li>
+<li><b>Herz:</b> Spitzenstoß nach links unten verlagert, 3. Herzton, Holosystolikum an der Spitze (funktionelle Mitralinsuffizienz).</li>
+<li><b>Lunge:</b> feinblasige, nicht klingende Rasselgeräusche beidseits basal, Höhe notieren. Dämpfung = Erguss.</li>
+<li><b>Bauch:</b> große, schmerzhafte Leber, Aszites.</li>
+<li><b>Beine:</b> 5–10 Sekunden drücken. Bleibt eine Delle, ist es ein Ödem; Höhe notieren. Bei Bettlägerigen am Kreuzbein prüfen. Einseitig: an Thrombose denken.</li></ol>
+<table><tr><th></th><th>Feucht (gestaut)</th><th>Trocken</th></tr>
+<tr><td><b>Warm</b></td><td>Häufigstes Profil: Diuretikum, bei hohem Blutdruck Vasodilatator</td><td>Kompensiert: Therapie optimieren</td></tr>
+<tr><td><b>Kalt</b></td><td>Schock droht: Intensivstation, Inotropika/Vasopressoren, dann Diuretikum</td><td>Selten: Volumenmangel ausschließen, vorsichtig Flüssigkeit</td></tr></table>
+<p class="kt"><b>Merke:</b> Warm-feucht braucht Diuretika, kalt-feucht die Intensivstation.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Weg:</b> Verdacht → natriuretisches Peptid und EKG → Echokardiographie.</p>
+<table><tr><th>Situation</th><th>Unwahrscheinlich bei</th></tr>
+<tr><td>Chronische Beschwerden</td><td>NT-proBNP &lt; 125 pg/ml oder BNP &lt; 35 pg/ml</td></tr>
+<tr><td>Akute Atemnot</td><td>NT-proBNP &lt; 300 pg/ml oder BNP &lt; 100 pg/ml</td></tr></table>
+<ul><li><b>Für akute Herzinsuffizienz spricht NT-proBNP</b> &gt; 450 pg/ml (unter 55 Jahren), &gt; 900 (55–75 Jahre), &gt; 1800 (über 75 Jahre).</li>
+<li><b>Auch erhöht</b> bei Niereninsuffizienz, Vorhofflimmern, Lungenembolie, Sepsis. <b>Falsch niedrig</b> bei Adipositas. Unter Sacubitril steigt BNP, daher NT-proBNP messen.</li>
+<li><b>Echokardiographie:</b> EF, Kammergröße, Wandbewegung (Infarktnarbe?), Klappen, Füllungsdruck, rechtes Herz. Anmeldung mit Frage: „LV-Funktion? Vitium? Rechtsherzbelastung?“</li>
+<li><b>EKG:</b> Infarktzeichen, Hypertrophie, Vorhofflimmern, Linksschenkelblock (QRS messen!). Ein normales EKG macht eine HFrEF unwahrscheinlich.</li>
+<li><b>Röntgen-Thorax:</b> Herz-Thorax-Quotient &gt; 0,5; Stauung in Reihenfolge: Kranialisation → Kerley-B-Linien → alveoläres Ödem → Erguss.</li></ul>
+<table><tr><th>Labor</th><th>Warum?</th></tr>
+<tr><td>Kreatinin, eGFR, Kalium, Natrium</td><td>Ausgangswert vor der Therapie</td></tr>
+<tr><td>Blutbild, TSH, Leberwerte, HbA1c, Lipide</td><td>Anämie, Schilddrüse, Stauungsleber, Risiko</td></tr>
+<tr><td>Ferritin, Transferrinsättigung</td><td>Eisenmangel: Ferritin &lt; 100 ng/ml oder 100–299 mit Sättigung &lt; 20 %</td></tr>
+<tr><td>Troponin</td><td>Infarkt? Verlauf entscheidet</td></tr>
+<tr><td>BGA bei schwerer Atemnot</td><td>O₂, CO₂, Laktat</td></tr></table>
+<p><b>Ursache suchen:</b> bei KHK-Verdacht Koronarangiographie oder Koronar-CT, bei unklarer Ursache Kardio-MRT.</p>
+<p class="kt"><b>Merke:</b> Ein normales Peptid spricht stark gegen Herzinsuffizienz, ein hohes beweist sie nicht. Ohne Echo keine Einteilung.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Gemeinsam</th><th>Unterschied</th></tr>
+<tr><td><b>COPD-Exazerbation</b></td><td>Atemnot, Giemen</td><td>Raucher, langes Exspirium, CO₂ oft hoch, NT-proBNP kaum erhöht</td></tr>
+<tr><td><b>Pneumonie</b></td><td>Atemnot, Rasseln</td><td>Fieber, eitriger Auswurf, einseitig klingend, CRP/PCT hoch</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Atemnot, gestaute Halsvenen</td><td>Plötzlich, Lunge frei, CT-Angiographie</td></tr>
+<tr><td><b>Nierenkrankheit</b></td><td>Ödeme</td><td>Kreatinin hoch oder Proteinurie, Lidödeme</td></tr>
+<tr><td><b>Leberzirrhose</b></td><td>Ödeme, Aszites</td><td>Halsvenen <b>nicht</b> gestaut, Albumin niedrig, INR hoch</td></tr>
+<tr><td><b>Venenschwäche, Amlodipin</b></td><td>Knöchelödeme</td><td>Keine Atemnot, Krampfadern</td></tr>
+<tr><td><b>Perikarderguss</b></td><td>Halsvenenstauung</td><td>Leise Herztöne, Pulsus paradoxus, Echo</td></tr>
+<tr><td><b>Anämie, Hyperthyreose</b></td><td>Belastungsdyspnoe</td><td>Hämoglobin, TSH</td></tr></table>
+<p class="kt"><b>Merke:</b> Gestaute Halsvenen trennen Herz von Leber und Niere. Echo und NT-proBNP trennen Herz von Lunge.</p>` },
+    { h: '9. Therapie', html: `<p><b>A. Für alle</b></p>
+<ul><li><b>Täglich morgens wiegen:</b> Über 2 kg mehr in 3 Tagen heißt Arzt anrufen, weil das Wasser ist.</li>
+<li><b>Salz</b> höchstens etwa 5 g/Tag. <b>Trinkmenge</b> nur bei schwerer Stauung oder Hyponatriämie auf 1,5–2 l/Tag begrenzen.</li>
+<li><b>Ausdauertraining</b>, Rauchstopp, Alkohol meiden, Impfungen nach STIKO (Influenza, Pneumokokken, COVID-19, RSV).</li>
+<li><b>Meiden:</b> NSAR, Glitazone, Dronedaron, Klasse-I-Antiarrhythmika; bei HFrEF Verapamil und Diltiazem, weil sie die Pumpkraft schwächen.</li></ul>
+<p><b>B. HFrEF: vier Säulen (NVL, ESC).</b> Alle senken die Sterblichkeit. Innerhalb weniger Wochen alle beginnen, alle 1–2 Wochen steigern.</p>
+<table><tr><th>Säule</th><th>Start → Ziel</th><th>Nicht bei</th><th>Kontrolle, Nebenwirkung</th></tr>
+<tr><td><b>ACE-Hemmer</b> <i>oder</i> <b>ARNI</b> (Sartan bei Unverträglichkeit)</td><td>Ramipril 2,5 → 5 mg 2×/d; Sacubitril/Valsartan 49/51 → 97/103 mg 2×/d (Start 24/26 mg bei niedrigem RR oder eGFR &lt; 30); Candesartan 4–8 → 32 mg 1×/d</td><td>Angioödem, Schwangerschaft, beidseitige Nierenarterienstenose, Kalium &gt; 5,0 mmol/l; ARNI nie mit ACE-Hemmer (36 h Pause)</td><td>RR, Kreatinin, Kalium vorher, nach 1–2 Wochen und jeder Steigerung; Reizhusten (ACE-Hemmer)</td></tr>
+<tr><td><b>Betablocker</b></td><td>Bisoprolol 1,25 → 10 mg 1×/d; Metoprololsuccinat 12,5–25 → 200 mg 1×/d</td><td>AV-Block II.–III. Grades ohne Schrittmacher, symptomatische Bradykardie, kardiogener Schock, schweres Asthma (COPD erlaubt)</td><td>Puls-Ziel 60–70/min; nur ohne Stauung beginnen</td></tr>
+<tr><td><b>MRA</b></td><td>Spironolacton 12,5–25 → 50 mg 1×/d; Eplerenon 25 → 50 mg 1×/d</td><td>Kalium &gt; 5,0 mmol/l, eGFR &lt; 30</td><td>Kalium, Kreatinin nach 1 und 4 Wochen; Gynäkomastie: Eplerenon</td></tr>
+<tr><td><b>SGLT2-Hemmer</b></td><td>Dapagliflozin oder Empagliflozin 10 mg 1×/d</td><td>Typ-1-Diabetes, eGFR &lt; 20–25, frühere Ketoazidose</td><td>Genitalpilz, Ketoazidose; 3 Tage vor Operation und bei schwerer Krankheit pausieren</td></tr></table>
+<ul><li><b>Kreatinin</b> bis etwa 50 % über Ausgangswert ist erlaubt. Sonst zuerst NSAR absetzen, ohne Stauung Diuretikum senken.</li>
+<li><b>Kalium</b> &gt; 5,5 mmol/l: MRA und RAAS-Hemmer halbieren; &gt; 6,0: absetzen und behandeln. Kaliumbinder können helfen.</li>
+<li><b>Niedriger Blutdruck</b> ohne Beschwerden: nichts ändern.</li>
+<li><b>Betablocker bei Dekompensation</b> nur bei Schock oder schwerer Bradykardie pausieren.</li></ul>
+<p><b>C. Diuretika</b> lindern Stauung, verbessern aber nicht die Prognose. Furosemid 20–40 mg oder Torasemid 5–10 mg oral, Ziel Euvolämie (Trockengewicht). Reicht das nicht: kurz ein Thiazid dazu (sequenzielle Nephronblockade), Elektrolyte kontrollieren.</p>
+<p><b>D. Zusätzlich:</b> Eisen i.v. (Eisencarboxymaltose) bei Eisenmangel, auch ohne Anämie. Ivabradin nur bei Sinusrhythmus ≥ 70/min trotz Betablocker. Digoxin ist Reserve.</p>
+<table><tr><th>E. Gerät</th><th>Wann?</th><th>Warum?</th></tr>
+<tr><td><b>ICD</b></td><td>EF ≤ 35 % und NYHA II–III trotz ≥ 3 Monaten optimaler Therapie, frühestens 40 Tage nach Infarkt, Lebenserwartung über 1 Jahr; oder nach überlebtem Kammerflimmern</td><td>Verhindert plötzlichen Herztod</td></tr>
+<tr><td><b>CRT</b></td><td>EF ≤ 35 %, Sinusrhythmus, Linksschenkelblock mit QRS ≥ 150 ms (130–149 ms erwägen)</td><td>Kammer schlägt wieder gleichzeitig</td></tr>
+<tr><td><b>TEER; LVAD, Transplantation</b></td><td>Schwere Mitralinsuffizienz; Endstadium</td><td>Klappe dichter; letzte Optionen</td></tr></table>
+<p><b>F. HFmrEF und HFpEF:</b> SGLT2-Hemmer, Diuretikum bei Stauung, Begleiterkrankungen behandeln (Hypertonie, Vorhofflimmern, Adipositas).</p>
+<p><b>G. Akut:</b> Ablauf beim Lungenödem in Schritt 11.</p>
+<p class="kt"><b>Merke:</b> HFrEF = ACE-Hemmer/ARNI + Betablocker + MRA + SGLT2-Hemmer: niedrig beginnen, steigern, Kalium und Kreatinin kontrollieren.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage</b> in der ZNA (Manchester-Triage-System): Ruhedyspnoe mit SpO₂ 86 % ist mindestens „orange“, Arztkontakt innerhalb von 10 Minuten.</li>
+<li><b>Erstkontakt:</b> ABCDE, Profil bestimmen, klar anordnen (Was, wie viel, welcher Weg, welches Ziel; SOP beachten), dokumentieren.</li>
+<li><b>Oberarzt anrufen</b> bei Lungenödem, systolisch &lt; 90 mmHg, ST-Hebung, instabilem Rhythmus, Kalium &gt; 6,0 mmol/l, Bewusstseinsstörung oder Unsicherheit.</li>
+<li><b>SBAR:</b> „Frau K., 78, akute Luftnot. EF 30 %, seit zehn Tagen Ibuprofen. Warm und feucht, Sättigung 88 Prozent. Furosemid und Nitro gegeben. Aufnahme auf die Überwachungsstation (IMC), notfalls CPAP. Einverstanden?“</li>
+<li><b>Station:</b> täglich Gewicht, Bilanz, Kalium, Natrium, Kreatinin. Furosemid morgens und mittags, nicht abends. Enoxaparin 40 mg s.c. 1×/d, wenn keine Antikoagulation besteht. NSAR absetzen.</li>
+<li><b>Visite:</b> Stauung weniger? Dann auf orales Diuretikum umstellen und Prognose-Medikamente beginnen oder steigern.</li>
+<li><b>Herzkatheter:</b> Aufklärung mit Bedenkzeit, meist am Vortag, schriftliche Einwilligung.</li>
+<li><b>Aufklären:</b> „Ihr Herz pumpt zu schwach, deshalb staut sich Wasser in Lunge und Beinen. Wiegen Sie sich täglich.“</li>
+<li><b>Entlassung und Arztbrief:</b> EF, NYHA, Auslöser, Entlassgewicht, Steigerungsplan. Kontrolle nach 1–2 Wochen, Echo nach 3 Monaten (ICD?). Bei Bedarf Anschlussheilbehandlung.</li></ol>
+<p class="kt"><b>Merke:</b> Gewicht und Bilanz sind die wichtigsten Verlaufswerte.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Akutes Lungenödem</b> (schwerste Atemnot, Rasseln, schaumiger Auswurf):</p>
+<ol><li><b>Herzbett-Lage:</b> Oberkörper hoch, Beine tief. Monitor, Zugang, Oberarzt sofort.</li>
+<li><b>Sauerstoff</b> nur bei SpO₂ &lt; 90 % (COPD: Ziel 88–92 %). Bei Atemfrequenz &gt; 25/min und SpO₂ &lt; 90 % trotz Sauerstoff früh <b>CPAP oder NIV</b>.</li>
+<li><b>Furosemid i.v.:</b> 20–40 mg ohne Vortherapie, sonst das 1- bis 2-Fache der oralen Tagesdosis. Dosis verdoppeln, wenn nach 2 Stunden Natrium im Urin &lt; 50–70 mmol/l oder in den ersten 6 Stunden &lt; 100–150 ml Urin/h.</li>
+<li><b>Nitrat</b> bei systolisch &gt; 110 mmHg: Glyceroltrinitrat 0,4–0,8 mg sublingual. Nicht bei Hypotonie, schwerer Aortenstenose oder PDE-5-Hemmern in den letzten 24–48 Stunden.</li>
+<li><b>Auslöser (CHAMPIT):</b> Koronarsyndrom (EKG; STEMI → Herzkatheter), hypertensive Krise, Arrhythmie, mechanische Ursache, Lungenembolie, Infektion, Tamponade.</li>
+<li><b>Morphin</b> nicht routinemäßig, weil es die Atmung dämpft.</li></ol>
+<table><tr><th>Problem</th><th>Erkennen</th><th>Tun</th></tr>
+<tr><td><b>Kardiogener Schock</b></td><td>Systolisch &lt; 90 mmHg, kalte Haut, Laktat hoch, wenig Urin</td><td>Intensivstation, Noradrenalin, Dobutamin, Ursache; evtl. Impella, ECLS</td></tr>
+<tr><td><b>Kammerflimmern</b></td><td>Bewusstlos, kein Puls</td><td>Reanimation, Defibrillation</td></tr>
+<tr><td><b>Vorhofflimmern</b></td><td>Unregelmäßiger Puls</td><td>Frequenz- oder Rhythmuskontrolle, Antikoagulation nach CHA₂DS₂-VA</td></tr>
+<tr><td><b>Hyperkaliämie</b></td><td>Spitze T-Wellen, Bradykardie</td><td>&gt; 6,0 mmol/l oder EKG-Veränderung: Notfalltherapie</td></tr>
+<tr><td><b>Kardiorenales Syndrom</b></td><td>Kreatinin steigt bei Stauung</td><td>Entstauen, NSAR weg</td></tr>
+<tr><td><b>Digitalis-Vergiftung</b></td><td>Übelkeit, Gelb-Grün-Sehen, Bradykardie</td><td>Absetzen, Kalium normalisieren, Digitalis-Antikörper</td></tr>
+<tr><td><b>Cheyne-Stokes-Atmung</b></td><td>An- und abschwellend mit Pausen</td><td>Keine adaptive Servoventilation bei EF ≤ 45 %</td></tr></table>
+<p class="kt"><b>Merke:</b> Sitzen → Sauerstoff → CPAP/NIV → Furosemid → Nitrat → Auslöser.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Stabilisieren (ABCDE) → Definition → EF und NYHA → Ursachen → Rück- und Vorwärtsversagen → Peptid, EKG, Echo, Röntgen, Labor → vier Säulen, Diuretika, Geräte → Akuttherapie.</p>
+<ul><li>„Stufentherapie nach NYHA?“ – Überholt, heute alle vier Säulen früh.</li>
+<li>„Was verbessert die Prognose nicht?“ – Diuretika und Digitalis.</li>
+<li>„Von ACE-Hemmer auf ARNI?“ – Erst nach 36 Stunden Pause.</li></ul>
+<p><b>Häufige Fehler:</b> SGLT2-Hemmer vergessen, Betablocker automatisch absetzen, Verapamil bei HFrEF.</p>
+<p class="kt"><b>Merke:</b> Zu jedem Medikament die Kontrolle nennen: Kalium, Kreatinin, Herzfrequenz.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ADH</dt><dd>antidiuretisches Hormon</dd><dt>ANP</dt><dd>atriales natriuretisches Peptid</dd><dt>ARNI</dt><dd>Angiotensin-Rezeptor-Neprilysin-Inhibitor</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BNP</dt><dd>B-Typ natriuretisches Peptid</dd><dt>CPAP</dt><dd>Continuous Positive Airway Pressure</dd><dt>CRT</dt><dd>kardiale Resynchronisationstherapie</dd><dt>ECLS</dt><dd>Extracorporeal Life Support</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>HFimpEF</dt><dd>Heart Failure with improved EF</dd><dt>HFmrEF</dt><dd>Heart Failure with mildly reduced EF</dd><dt>HFpEF</dt><dd>Heart Failure with preserved EF</dd><dt>HFrEF</dt><dd>Heart Failure with reduced EF</dd><dt>HZV</dt><dd>Herzzeitvolumen</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>IMC</dt><dd>Intermediate Care (Überwachungsstation)</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LVAD</dt><dd>Left Ventricular Assist Device</dd><dt>MRA</dt><dd>Mineralokortikoid-Rezeptor-Antagonist</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-BNP</dd><dt>NVL</dt><dd>Nationale VersorgungsLeitlinie</dd><dt>NYHA</dt><dd>New York Heart Association</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SGLT2</dt><dd>Natrium-Glukose-Cotransporter 2</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TEER</dt><dd>Transcatheter Edge-to-Edge Repair</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd></dl>` }
   ],
   summary: [
     { h: 'Definition, Ätiologie & Einteilung', points: [

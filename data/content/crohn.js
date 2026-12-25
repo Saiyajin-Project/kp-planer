@@ -10,212 +10,164 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 355–358', 'Lernkarten S. 324–328', '444 S. 339–341', 'Innere Medizin in Frage und Antwort S. 25–26', 'Lehrbuch KP Medizin S. 40, 186–187', 'Last Minute Pharmakologie S. 35, 97'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Morbus Crohn</b> ist eine chronische Entzündung des Darms, die in Schüben verläuft und bisher nicht heilbar ist. Zusammen mit der Colitis ulcerosa bildet er die Gruppe der <b>chronisch-entzündlichen Darmerkrankungen (CED)</b>. Drei Eigenschaften unterscheiden ihn von der Colitis: Er kann <b>jeden Abschnitt vom Mund bis zum After</b> treffen, er befällt den Darm <b>in einzelnen Herden mit gesunden Strecken dazwischen</b>, und die Entzündung geht durch die <b>ganze Darmwand</b>. In Deutschland leben über 200.000 Menschen damit. Die meisten erkranken zwischen 15 und 35 Jahren, Frauen und Männer gleich häufig.</p>
-<p class="kt"><b>Merke:</b> Morbus Crohn = chronisch, schubförmig, vom Mund bis zum After möglich, herdförmig, durch die ganze Wand.</p>
-<p><b>Warum das Thema für Sie wichtig ist:</b> Die Patienten sind jung und brauchen eine Behandlung für Jahrzehnte. In der Notaufnahme kommt der Crohn oft als „Verdacht auf Blinddarmentzündung“, auf Station als Schub, Abszess oder Darmverschluss. Prüfer fragen fast immer den Vergleich mit der Colitis ulcerosa. Im Alltag stehen vor jeder Therapie vier Fragen: <b>Ist es wirklich Crohn?</b> <b>Wo sitzt er und wie aktiv ist er?</b> <b>Gibt es eine Komplikation (Abszess, Fistel, Stenose)?</b> <b>Liegt gleichzeitig eine Infektion vor?</b></p>
-<p class="kt"><b>Merke:</b> Vor jeder Therapie: Diagnose, Ort, Aktivität, Komplikation und Infektion klären.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die Darmwand hat vier Schichten,</b> von innen nach außen: Schleimhaut (Mukosa), Bindegewebe mit Gefäßen (Submukosa), Muskelschicht (Muscularis propria) und die glatte Außenhaut (Serosa). Eine Entzündung, die alle vier Schichten durchdringt, heißt <b>transmural</b>. Erreicht sie die Außenseite, kann sie auf Nachbarorgane übergreifen. Damit verstehen Sie schon, warum beim Crohn Fisteln und Abszesse entstehen.</p>
-<p class="kt"><b>Merke:</b> Transmural heißt durch alle Schichten – das ist der Grund für Fisteln, Abszesse und Engstellen.</p>
-<p><b>Das terminale Ileum</b> ist das letzte Stück des Dünndarms vor dem Dickdarm. Es liegt im rechten Unterbauch, direkt neben dem Wurmfortsatz (Appendix). Nur hier werden zwei Stoffe aufgenommen: <b>Vitamin B₁₂</b> (gebunden an den Intrinsic Factor aus dem Magen) und die <b>Gallensäuren</b>, die zur Leber zurückkehren und erneut benutzt werden. Fällt dieses Stück durch Entzündung oder Operation aus, folgt eine Kette:</p>
-<table><tr><th>Was fehlt</th><th>Was dann passiert</th><th>Was der Patient bekommt</th></tr>
-<tr><td>Aufnahme von Vitamin B₁₂</td><td>gestörte Blutbildung, Nervenschäden</td><td>makrozytäre Anämie, Kribbeln in den Füßen</td></tr>
-<tr><td>Rückaufnahme der Gallensäuren, kleiner Verlust</td><td>Gallensäuren reizen den Dickdarm, er gibt Wasser ab</td><td>wässriger Durchfall, die „chologene Diarrhö“</td></tr>
-<tr><td>Rückaufnahme der Gallensäuren, großer Verlust</td><td>Die Leber kommt mit der Neubildung nicht nach, Fett wird nicht mehr verdaut</td><td>Fettstuhl (Steatorrhö), Mangel an Vitamin A, D, E, K</td></tr>
-<tr><td>Gallensäuren in der Galle</td><td>Cholesterin fällt aus</td><td>Gallensteine</td></tr>
-<tr><td>freies Calcium im Darm</td><td>Fett bindet Calcium; Oxalat bleibt frei und wird im Dickdarm aufgenommen</td><td>Oxalat-Nierensteine</td></tr></table>
-<p class="kt"><b>Merke:</b> Krankes terminales Ileum → Mangel an B₁₂ und Gallensäuren → Durchfall, Fettstuhl, Gallen- und Nierensteine.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Wie die Krankheit entsteht:</b> Normalerweise trennt eine Schleim- und Zellschicht die Milliarden Darmbakterien vom Immunsystem. Beim Crohn ist diese Barriere gestört: Bestimmte Zellen erkennen und bekämpfen Bakterien schlechter, der Schleim ist verändert, die Zellschicht zu durchlässig. Bakterien dringen in die Wand ein. Das Immunsystem antwortet mit einer Entzündung, die sich nicht mehr abschaltet. Botenstoffe wie der <b>Tumornekrosefaktor alpha (TNF-α)</b> und <b>Interleukin 23 (IL-23)</b> halten sie am Laufen. Genau an diesen Stoffen setzen moderne Medikamente an.</p>
-<p><b>Wer ein höheres Risiko hat:</b> Menschen mit Verwandten mit CED, Träger von Veränderungen im Gen NOD2 (ein Bakterien-Sensor) und <b>Raucher</b>. Rauchen macht beim Crohn mehr Schübe, mehr Fisteln und mehr Operationen. Belastung und Stress lösen die Krankheit nicht aus, können den Verlauf aber verschlechtern.</p>
-<p class="kt"><b>Merke:</b> Gestörte Barriere + Bakterien + überschießende Abwehr. Rauchen ist der wichtigste Faktor, den der Patient selbst ändern kann.</p>
-<p><b>Vom Geschwür zur Komplikation:</b> Zuerst entstehen kleine Schleimhautdefekte (Aphthen), dann tiefe, längliche Geschwüre. Von da an gibt es drei Wege. Bleibt es bei der Entzündung, spricht man vom <b>entzündlichen</b> Typ. Heilt die Wand immer wieder mit Narben ab, wird das Lumen eng: <b>strikturierender</b> Typ. Bricht das Geschwür nach außen durch, entsteht ein Gang (<b>Fistel</b>) oder eine Eiterhöhle (<b>Abszess</b>): <b>penetrierender</b> Typ. Die <b>Montreal-Klassifikation</b> hält das fest:</p>
-<table><tr><th>Buchstabe</th><th>Bedeutung</th><th>Stufen</th></tr>
-<tr><td>A (age)</td><td>Alter bei Diagnose</td><td>A1 bis 16 Jahre, A2 17–40 Jahre, A3 über 40 Jahre</td></tr>
-<tr><td>L (location)</td><td>Ort</td><td>L1 Ileum, L2 Kolon, L3 beides, L4 oberer Verdauungstrakt (Zusatz)</td></tr>
-<tr><td>B (behaviour)</td><td>Verhalten</td><td>B1 entzündlich, B2 strikturierend, B3 penetrierend; Zusatz p = perianal, also am After</td></tr></table>
-<p>Beispiel für den Arztbrief: „Morbus Crohn, Montreal A2 L3 B1“ bedeutet: Diagnose mit 17–40 Jahren, Ileum und Kolon betroffen, bisher ohne Engstelle oder Fistel.</p>
-<p class="kt"><b>Merke:</b> B1 entzündet, B2 eng, B3 durchgebrochen. Mit den Jahren wandern viele Patienten von B1 zu B2 oder B3 – deshalb früh wirksam behandeln.</p>` },
-    { h: '4. Klinik', html: `<p>Der Verlauf ist schubförmig: Wochen mit Beschwerden wechseln mit ruhigen Zeiten (<b>Remission</b>). Halten die Symptome trotz Therapie länger als sechs Monate an, heißt der Verlauf <b>chronisch aktiv</b>.</p>
-<table><tr><th>Beschwerde</th><th>Warum sie entsteht</th></tr>
-<tr><td>Durchfall, meist <b>ohne</b> Blut, etwa 3–6 × am Tag</td><td>Der entzündete Dünndarm nimmt weniger Wasser auf, Gallensäuren reizen den Dickdarm. Blut fehlt meist, weil der Enddarm oft frei bleibt.</td></tr>
-<tr><td>Schmerz im <b>rechten Unterbauch</b>, oft krampfartig nach dem Essen</td><td>Dort liegt das terminale Ileum; Nahrung staut sich vor der engen Stelle.</td></tr>
-<tr><td>leichte Temperatur, Müdigkeit</td><td>Botenstoffe der Entzündung</td></tr>
-<tr><td>Gewichtsverlust, bei Kindern Wachstumsstörung</td><td>Essen schmerzt, Nährstoffe werden schlecht aufgenommen, die Entzündung verbraucht Energie</td></tr>
-<tr><td>Blässe, Luftnot bei Belastung</td><td>Anämie: Eisenmangel, B₁₂-Mangel und chronische Entzündung</td></tr>
-<tr><td>Schmerz, Nässen oder Eiter am After</td><td>perianale Fistel, Abszess oder Fissur – oft das <b>erste</b> Zeichen</td></tr>
-<tr><td>Aphthen im Mund</td><td>Auch die Mundschleimhaut kann erkranken</td></tr></table>
-<p class="kt"><b>Merke:</b> Junger Mensch + wochenlang unblutiger Durchfall + Schmerz rechts unten + Gewichtsverlust = an Crohn denken. Immer nach Beschwerden am After fragen.</p>
-<p><b>Beschwerden außerhalb des Darms (extraintestinale Manifestationen):</b> Dieselben Entzündungszellen wandern auch in andere Organe. Für die Therapie hilft die Frage, ob die Beschwerde mit dem Darm mitläuft:</p>
-<table><tr><th>Organ</th><th>Mit dem Darmschub</th><th>Eher unabhängig vom Darm</th></tr>
-<tr><td>Gelenke</td><td>Arthritis weniger großer Gelenke, z. B. Knie</td><td>Entzündung von Wirbelsäule und Kreuz-Darmbein-Gelenk (Sakroiliitis): tiefer Rückenschmerz nachts und morgens</td></tr>
-<tr><td>Haut</td><td>Erythema nodosum: schmerzhafte rote Knoten am Schienbein</td><td>Pyoderma gangraenosum: rasch wachsendes, sehr schmerzhaftes Geschwür</td></tr>
-<tr><td>Auge</td><td>Episkleritis: rotes Auge, Sehen normal</td><td>Uveitis: Schmerz, Lichtscheu, schlechteres Sehen → <b>noch am selben Tag</b> zum Augenarzt</td></tr>
-<tr><td>Leber</td><td>–</td><td>primär sklerosierende Cholangitis (PSC), häufiger bei Colitis ulcerosa</td></tr></table>
-<p class="kt"><b>Merke:</b> Erythema nodosum und Episkleritis bessern sich mit dem Darm. Rotes, schmerzhaftes Auge mit Sehstörung ist ein Notfall.</p>` },
-    { h: '5. Anamnese', html: `<p>Viele Patienten schämen sich, über Stuhl und After zu sprechen. Sagen Sie deshalb am Anfang: „Ich stelle Ihnen jetzt einige sehr persönliche Fragen. Die stelle ich allen Patienten mit Durchfall, weil sie mir bei der Diagnose helfen.“</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Seit wann haben Sie die Beschwerden? Gab es zwischendurch gute Zeiten?“</td><td>Tage → eher Infektion; über vier Wochen mit Pausen → CED</td></tr>
-<tr><td>Stuhl</td><td>„Wie oft gehen Sie am Tag zur Toilette? Auch nachts? Ist Blut oder Schleim dabei? Glänzt der Stuhl fettig?“</td><td>Nächtlicher Durchfall spricht gegen Reizdarm; viel Blut eher Colitis; fettig → Gallensäureverlust</td></tr>
-<tr><td>Schmerz</td><td>„Zeigen Sie mir bitte mit einem Finger, wo es wehtut. Kommt der Schmerz nach dem Essen? Gehen noch Winde ab?“</td><td>rechts unten → Ileum; Krämpfe nach dem Essen, keine Winde → Stenose, Ileus</td></tr>
-<tr><td>Allgemein</td><td>„Haben Sie ungewollt abgenommen? Wie viel in welcher Zeit? Hatten Sie Fieber?“</td><td>Gewicht ist ein Maß für die Schwere; hohes Fieber → Abszess</td></tr>
-<tr><td>After</td><td>„Haben Sie Schmerzen, Schwellungen oder Ausfluss am After?“</td><td>Fistel oder Abszess</td></tr>
-<tr><td>Außerhalb des Darms</td><td>„Hatten Sie Gelenkschmerzen, rote Knoten an den Beinen, rote Augen oder offene Stellen im Mund?“</td><td>stützt die Diagnose</td></tr>
-<tr><td>Fistelzeichen</td><td>„Kommt beim Wasserlassen Luft mit? Haben Sie oft Blasenentzündungen?“ Bei Frauen: „Geht Luft oder Stuhl über die Scheide ab?“</td><td>Gang zur Blase bzw. zur Scheide</td></tr>
-<tr><td>Medikamente</td><td>„Haben Sie Antibiotika oder Schmerzmittel wie Ibuprofen genommen?“</td><td>Antibiotika → C. difficile; Ibuprofen kann selbst Geschwüre und Schübe machen</td></tr>
-<tr><td>Rauchen, Familie, Reise</td><td>„Rauchen Sie? Hat jemand in der Familie eine Darmentzündung? Waren Sie im Ausland?“</td><td>Risiko, Tuberkulose, Amöben</td></tr>
-<tr><td>Lebensplanung</td><td>„Besteht ein Kinderwunsch oder könnten Sie schwanger sein?“</td><td>Methotrexat und Upadacitinib sind dann verboten</td></tr></table>
-<p class="kt"><b>Merke:</b> Nachts, Gewicht, After, Rauchen – diese vier Punkte werden am häufigsten vergessen.</p>
-<p><b>Bei bekanntem Crohn</b> fragen Sie zusätzlich: Seit wann bekannt? Welche Abschnitte? Welche Operationen, wie viel Darm wurde entfernt? Welche Medikamente mit welchem Erfolg, wann war die letzte Dosis? „Nehmen Sie die Tabletten wirklich regelmäßig?“ Oft ist die vergessene Einnahme der Grund für den Schub.</p>
-<p>Fachsprache und Patientensprache: „Diarrhö“ → „Durchfall“; „Stenose“ → „Engstelle im Darm“; „Fistel“ → „ein kleiner Gang, der dort nicht hingehört“; „Remission“ → „Ruhephase“.</p>
-<p class="kt"><b>Merke:</b> Bei bekanntem Crohn immer Voroperationen, bisherige Therapien und die tatsächliche Einnahme klären.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst Kreislauf und Allgemeinzustand:</b> Puls, Blutdruck, Temperatur, Gewicht und Größe. Fieber über 38,5 °C mit schnellem Puls passt eher zu einem Abszess als zu einem einfachen Schub.</p>
-<table><tr><th>Schritt</th><th>So geht es</th><th>Mögliche Befunde und Bedeutung</th></tr>
-<tr><td>Inspektion</td><td>Mund, Augenbindehaut, Haut, Schienbeine, Narben am Bauch</td><td>Aphthen; Blässe = Anämie; rote Knoten = Erythema nodosum; Narben = frühere Darmoperation</td></tr>
-<tr><td>Auskultation</td><td>vor dem Tasten, alle vier Quadranten</td><td>hochgestellte, „klingende“ Geräusche = Stenose; Stille = paralytischer Ileus</td></tr>
-<tr><td>Palpation</td><td>Beine angewinkelt, fern vom Schmerz beginnen, dabei ins Gesicht schauen</td><td>Druckschmerz rechts unten; walzenförmiger, tastbarer Widerstand = verbackene Darmschlingen (Konglomerattumor) oder Abszess; Abwehrspannung = Bauchfellentzündung</td></tr>
-<tr><td>Psoaszeichen</td><td>rechtes Bein gegen Widerstand im Hüftgelenk beugen lassen</td><td>Schmerz = Reizung am Hüftbeugemuskel: Appendizitis oder Psoasabszess</td></tr>
-<tr><td>After</td><td>Seitenlage, Gesäßbacken spreizen, Haut ansehen</td><td>Öffnungen mit Sekret = Fistel; gerötete, heiße, schmerzhafte Schwellung = Abszess; seitlich gelegene Fissur ist verdächtig</td></tr>
-<tr><td>Digital-rektale Untersuchung (DRU)</td><td>erst erklären, Einverständnis, Begleitperson anbieten; bei starkem Schmerz verschieben</td><td>Blut, Eiter, Stenose</td></tr>
-<tr><td>Gelenke, Wirbelsäule</td><td>Schwellung, Beweglichkeit</td><td>Begleitarthritis</td></tr></table>
-<p>Erklärung für den Patienten: „Ich möchte mir auch die Haut um den After ansehen, weil diese Erkrankung dort Veränderungen machen kann. Ist das für Sie in Ordnung? Möchten Sie, dass jemand dabei ist?“</p>
-<p class="kt"><b>Merke:</b> Mund und After gehören immer zur Untersuchung. Tastbarer Widerstand mit Fieber = Abszess, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '7. Diagnostik', html: `<p>Es gibt <b>keinen einzelnen Test</b>, der Crohn beweist. Die Diagnose entsteht aus Verlauf, Labor, Spiegelung, Gewebe und Bildgebung zusammen. Der Weg geht von einfach zu aufwendig: Blut und Stuhl → Ultraschall → Spiegelung → Dünndarmbild.</p>
-<p class="kt"><b>Merke:</b> Crohn ist eine Diagnose aus Klinik + Labor + Endoskopie + Histologie + Bildgebung.</p>
-<p><b>Schritt 1 – Labor (ordnet der Aufnahmearzt am ersten Tag an):</b></p>
-<table><tr><th>Test</th><th>Warum</th><th>Erwarteter Befund und Folge</th></tr>
-<tr><td>Blutbild</td><td>Anämie, Entzündung</td><td>Hämoglobin (Hb) ↓, Leukozyten und Thrombozyten ↑</td></tr>
-<tr><td>C-reaktives Protein (CRP)</td><td>Aktivität</td><td>meist ↑; sehr hoch → Abszess suchen</td></tr>
-<tr><td>Ferritin und Transferrinsättigung</td><td>Eisenmangel</td><td>Ferritin steigt bei Entzündung mit an; bis 100 µg/l ist dann noch ein Eisenmangel möglich</td></tr>
-<tr><td>Vitamin B₁₂, Folsäure, Vitamin D, Albumin</td><td>Mangel</td><td>niedrig → ersetzen</td></tr>
-<tr><td>Kreatinin, Elektrolyte, Leberwerte</td><td>Flüssigkeitsverlust, Dosierung, PSC</td><td>Kalium ↓ bei Durchfall; alkalische Phosphatase ↑ → Gallenwege ansehen</td></tr>
-<tr><td>Schwangerschaftstest</td><td>vor Bildgebung und Medikamenten</td><td>bei jeder Frau im gebärfähigen Alter</td></tr>
-<tr><td>Stuhl auf Bakterien und Clostridioides difficile</td><td>Infektion sieht gleich aus</td><td>positiv → erst Infektion behandeln</td></tr>
-<tr><td>Calprotectin im Stuhl</td><td>Eiweiß aus weißen Blutkörperchen</td><td>normal → Reizdarm wahrscheinlicher; hoch → Entzündung, Spiegelung nötig. Es beweist keinen Crohn, denn auch Infektionen erhöhen es.</td></tr></table>
-<p>Antikörper wie ASCA (eher Crohn) und p-ANCA (eher Colitis ulcerosa) werden in der Prüfung gefragt. Die S3-Leitlinie empfiehlt sie und Gentests aber <b>nicht</b> zur Diagnosestellung, weil sie zu ungenau sind.</p>
-<p class="kt"><b>Merke:</b> Calprotectin trennt entzündlich von funktionell, nicht Crohn von Infektion. ASCA nur als Prüfungswissen.</p>
-<p><b>Schritt 2 – Ultraschall des Darms:</b> sofort verfügbar, ohne Strahlen, ohne Vorbereitung. Eine Wand über etwa 3 mm ist verdächtig. Im Querschnitt sieht der verdickte Darm wie eine Zielscheibe aus (Kokarde). Man erkennt auch Abszess, Fistel, eine weite Schlinge vor einer Engstelle und freie Flüssigkeit.</p>
-<p><b>Schritt 3 – Ileokoloskopie mit Stufenbiopsien:</b> der wichtigste Test. Der Untersucher spiegelt den ganzen Dickdarm und geht ein Stück in das terminale Ileum hinein. <b>Stufenbiopsien</b> heißt: mindestens zwei Proben aus dem Ileum und aus jedem von fünf Dickdarmabschnitten, auch aus normal aussehender Schleimhaut. Warum? Nur so sieht der Pathologe das Muster „krank – gesund – krank“.</p>
-<ul><li><b>Vorher:</b> Aufklärung mindestens am Vortag (Blutung, Perforation, Sedierung), Gerinnung und Medikamente prüfen, Darmreinigung. Bei Verdacht auf Ileus oder Perforation ist sie verboten.</li><li><b>Typisches Bild:</b> Aphthen, landkartenartige und längliche Geschwüre („Schneckenspuren“), Pflastersteinrelief, Engstellen, dazwischen gesunde Strecken (Skip lesions).</li><li><b>Unter dem Mikroskop:</b> Entzündung aller Schichten, Granulome aus Epitheloidzellen ohne Verkäsung. Sie finden sich nur bei einem Teil der Patienten (etwa 30 %); fehlende Granulome schließen Crohn nicht aus.</li></ul>
-<p class="kt"><b>Merke:</b> Ileokoloskopie mit je zwei Biopsien aus Ileum und fünf Kolonsegmenten. Granulome stützen die Diagnose stark, ihr Fehlen widerlegt sie nicht.</p>
-<p><b>Schritt 4 – Dünndarm und oberer Verdauungstrakt:</b> Weil jeder Abschnitt krank sein kann, gehört ein Dünndarmbild zur Erstdiagnose. Eine Magenspiegelung zeigt Befall von Speiseröhre, Magen und Zwölffingerdarm.</p>
-<p>So läuft die <b>MR-Enterographie</b> (MRT des Dünndarms, „nach Sellink“): Der Patient ist nüchtern und trinkt eine Mannitol-Lösung, die den Darm entfaltet. Dann erhält er Butylscopolamin i. v., damit sich der Darm nicht bewegt, und Gadolinium als Kontrastmittel. Die Untersuchung dauert etwa 30 Minuten. Fragen Sie vorher nach Herzschrittmacher und Metall, Glaukom und Herzrasen (wegen Butylscopolamin), Nierenschwäche und Schwangerschaft. Gesucht werden verdickte Wand, Engstellen, Fisteln, Abszesse und große Lymphknoten. Bei der älteren Enteroklysma-Technik kam die Flüssigkeit über eine Sonde in den Dünndarm.</p>
-<p>Bei <b>Fisteln am After</b> ordnen Sie ein MRT des Beckens an, alternativ eine Endosonographie. Ein CT ist dem Notfall vorbehalten (Verdacht auf Perforation oder Abszess, wenn Ultraschall und MRT nicht reichen), denn junge Patienten sammeln sonst über die Jahre viel Strahlung. Die <b>Kapselendoskopie</b> kommt infrage, wenn MRT und Ultraschall normal sind; bei Engstellen bleibt die Kapsel stecken, deshalb Stenosen vorher ausschließen.</p>
-<p class="kt"><b>Merke:</b> Dünndarm: Ultraschall und MR-Enterographie statt Röntgen. After: Becken-MRT. CT nur im Notfall.</p>
-<p><b>Schritt 5 – Aktivität messen:</b> Der <b>CDAI</b> (Crohn’s Disease Activity Index, nach Best) sammelt eine Woche lang Stuhlzahl, Schmerz, Befinden und Befunde: über 150 Punkte aktiv, über 450 schwer. Er wird vor allem in Studien benutzt. Am Bett geht der kurze <b>Harvey-Bradshaw-Index</b> schneller. Vor und nach jeder Therapieänderung zählen objektive Werte: CRP, Calprotectin und Ultraschall innerhalb der ersten drei Monate.</p>
-<p class="kt"><b>Merke:</b> Nicht nur nach dem Gefühl behandeln: Aktivität vor und nach der Therapie mit CRP, Calprotectin und Ultraschall belegen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Die Prüfungsfrage schlechthin ist der Vergleich mit der Colitis ulcerosa. Leiten Sie alles aus zwei Punkten ab: <b>wo</b> (überall in Herden ↔ vom Rektum lückenlos aufwärts) und <b>wie tief</b> (ganze Wand ↔ nur Schleimhaut und Submukosa).</p>
-<table class="mix"><tr><th>Merkmal</th><th>Morbus Crohn</th><th>Colitis ulcerosa</th></tr>
-<tr><td>Ort</td><td>Mund bis After, meist terminales Ileum und Kolon</td><td>nur Dickdarm, immer ab Rektum</td></tr>
-<tr><td>Muster</td><td>herdförmig, Skip lesions</td><td>lückenlos</td></tr>
-<tr><td>Tiefe</td><td>transmural</td><td>Mukosa und Submukosa</td></tr>
-<tr><td>Stuhl</td><td>meist unblutig</td><td>blutig-schleimig, häufig, mit Tenesmen</td></tr>
-<tr><td>Schmerz</td><td>rechter Unterbauch</td><td>linker Unterbauch, vor dem Stuhlgang</td></tr>
-<tr><td>Ernährungszustand</td><td>oft vermindert</td><td>meist normal</td></tr>
-<tr><td>Fisteln, Stenosen</td><td>häufig</td><td>sehr selten</td></tr>
-<tr><td>Endoskopie</td><td>Schneckenspuren, Pflastersteinrelief</td><td>Kontaktblutung, Pseudopolypen, Fahrradschlauch</td></tr>
-<tr><td>Histologie</td><td>Granulome (nicht immer)</td><td>Kryptenabszesse, keine Granulome</td></tr>
-<tr><td>Rauchen</td><td>verschlechtert</td><td>eher schützend (nie empfehlen)</td></tr>
-<tr><td>Operation</td><td>heilt nicht</td><td>Proktokolektomie entfernt das kranke Organ</td></tr></table>
-<p class="kt"><b>Merke:</b> Crohn: überall, herdförmig, tief. Colitis: Rektum, lückenlos, oberflächlich. Alle anderen Unterschiede folgen daraus.</p>
-<table class="mix"><tr><th>Andere Krankheit</th><th>Was dafür spricht</th><th>Womit Sie abgrenzen</th></tr>
-<tr><td>Akute Appendizitis</td><td>Beginn in Stunden, wandernder Schmerz, keine Vorgeschichte</td><td>Ultraschall: verdickte Appendix, Ileum normal</td></tr>
-<tr><td>Infektiöse Ileitis (Yersinien, Campylobacter)</td><td>Beginn in Tagen, Fieber, andere Kranke</td><td>Stuhlkultur, heilt in Wochen aus</td></tr>
-<tr><td>Darmtuberkulose</td><td>Herkunft aus Endemiegebiet, Nachtschweiß</td><td>IGRA, Röntgen-Thorax, <b>verkäsende</b> Granulome. Wichtig: Kortison würde schaden</td></tr>
-<tr><td>Reizdarmsyndrom</td><td>keine Nachtsymptome, Gewicht stabil</td><td>CRP und Calprotectin normal</td></tr>
-<tr><td>Zöliakie</td><td>Blähungen, Eisenmangel, oft ohne Schmerz rechts</td><td>Transglutaminase-IgA, Duodenalbiopsie</td></tr>
-<tr><td>Darmkrebs oder Lymphom</td><td>höheres Alter, stetiger Verlauf</td><td>Biopsie</td></tr>
-<tr><td>Ischämische Kolitis</td><td>älter, Gefäßkrankheit, plötzlich Schmerz und Blut</td><td>CT, Lage an der linken Flexur</td></tr>
-<tr><td>Divertikulitis</td><td>meist links unten, älter</td><td>Ultraschall, CT</td></tr>
-<tr><td>Darmschaden durch NSAR</td><td>regelmäßig Ibuprofen oder Diclofenac</td><td>Besserung nach Absetzen</td></tr></table>
-<p class="kt"><b>Merke:</b> Rechter Unterbauch in Stunden = Appendizitis, in Tagen = Infektion, in Wochen bis Monaten = Crohn (oder Tuberkulose, Tumor).</p>` },
-    { h: '9. Therapie', html: `<p><b>Ziel</b> ist nicht nur weniger Durchfall, sondern eine dauerhafte Ruhephase <b>ohne Kortison</b> mit normaler Lebensqualität. Die Behandlung hat drei Teile: Schub beruhigen (Induktion), Ruhe erhalten (Erhaltung), Komplikationen behandeln.</p>
-<p><b>Allgemeine Maßnahmen für jeden Patienten:</b></p>
-<ul><li><b>Rauchstopp</b>, mit konkreter Hilfe (Beratung, Nikotinersatz).</li>
-<li><b>Ernährung:</b> keine spezielle „Crohn-Diät“, ausgewogen essen, Ernährungsberatung. Bei Engstellen faserarme Kost. Milch nur bei Laktoseintoleranz meiden. Bei Kindern ist flüssige Trinknahrung über Wochen sogar die erste Wahl statt Kortison.</li>
-<li><b>Eisen:</b> bei aktiver Entzündung i. v., weil der Darm Tabletten schlecht aufnimmt. Gesamtmenge laut Leitlinie bei Hb ab 10 g/dl: 1.000 mg (unter 70 kg) oder 1.500 mg (ab 70 kg); bei Hb 7–10 g/dl: 1.500 bzw. 2.000 mg, auf mehrere Infusionen verteilt.</li>
-<li><b>Vitamin B₁₂</b> nach Ileumresektion oder bei Mangel, Vitamin D und Calcium unter Kortison.</li>
-<li><b>Colestyramin</b> 4 g ein- bis dreimal täglich bei chologener Diarrhö. Es bindet Gallensäuren, aber auch andere Medikamente: diese 1 Stunde vorher oder 4 Stunden danach nehmen. Bei Fettstuhl nicht geben, es verschlimmert ihn.</li>
-<li><b>Schmerz:</b> Paracetamol, Metamizol oder Butylscopolamin (nicht bei Ileus). Ibuprofen und Diclofenac meiden, Opioide nicht auf Dauer.</li>
-<li><b>Thromboseprophylaxe</b> bei jedem stationären Schub, z. B. Enoxaparin 40 mg s. c. 1 × täglich (bei schwerer Niereninsuffizienz weniger). Entzündung macht das Blut gerinnungsbereit.</li></ul>
-<p class="kt"><b>Merke:</b> Rauchstopp, Mangel ersetzen, keine NSAR, Thromboseprophylaxe im Krankenhaus – das gilt bei jedem Schub.</p>
-<p><b>Schubtherapie nach Ort und Aktivität</b> (S3-Leitlinie, Version 2024):</p>
-<table><tr><th>Situation</th><th>Therapie</th><th>Warum</th></tr>
-<tr><td>Ileum/rechtes Kolon, leichte Aktivität</td><td><b>Budesonid 9 mg/Tag</b> oral, etwa 8 Wochen, dann ausschleichen</td><td>wirkt im Darm und wird in der Leber fast ganz abgebaut (First-pass-Effekt) → wenig Nebenwirkungen</td></tr>
-<tr><td>hohe Aktivität, ausgedehnter Dünndarm, oberer Trakt oder Dickdarm</td><td><b>Prednisolon 1 mg/kg KG/Tag</b> morgens, höchstens 75 mg; bei Erbrechen i. v.</td><td>muss den ganzen Körper erreichen</td></tr>
-<tr><td>nur Enddarm/linkes Kolon</td><td>zusätzlich Zäpfchen, Schaum oder Einlauf</td><td>wirkt direkt am Ort</td></tr>
-<tr><td>Prednisolon wirkt nicht oder geht nicht weg</td><td>Biologikum, Upadacitinib oder Operation</td><td>Kortison weiterzugeben schadet nur</td></tr></table>
-<p>Prednisolon wird <b>ausgeschlichen</b>, zum Beispiel jede Woche 10 mg weniger, ab 20 mg jede Woche 5 mg weniger. Abruptes Absetzen nach Wochen kann eine Nebennierenschwäche auslösen. <b>Überwachung:</b> Blutdruck, Blutzucker, Kalium, Stimmung, Infektionen; Vitamin D geben und bei längerer Gabe die Knochendichte messen.</p>
-<p><b>Zwei Begriffe, die der Prüfer hören will:</b> <b>Steroidrefraktär</b> – weiter aktiv trotz Prednisolon bis 0,75–1 mg/kg KG über etwa vier Wochen. <b>Steroidabhängig</b> – die Dosis lässt sich in drei Monaten nicht unter 10 mg Prednisolon (3 mg Budesonid) senken, der Schub kommt innerhalb von drei Monaten nach dem Absetzen zurück, oder es ist mehr als eine Kortisonkur pro Jahr nötig.</p>
-<p class="kt"><b>Merke:</b> Leicht und ileozökal → Budesonid 9 mg. Schwer oder ausgedehnt → Prednisolon 1 mg/kg (max. 75 mg). Kortison nie als Dauertherapie.</p>
-<p><b>Vor Immunsuppression prüfen:</b></p>
-<ul><li><b>Abszess</b> ausgeschlossen? <b>Infektion</b> (C. difficile, Zytomegalievirus) ausgeschlossen?</li>
-<li><b>Tuberkulose:</b> Anamnese, IGRA-Bluttest, Röntgen-Thorax. Warum? TNF-α hält alte Tuberkuloseherde in Kapseln fest; blockiert man ihn, können sie aufbrechen.</li>
-<li><b>Hepatitis B</b> (HBs-Antigen und Anti-HBc), Hepatitis C, HIV: Hepatitis B kann reaktiviert werden.</li>
-<li><b>Impfstatus:</b> Lebendimpfungen (Masern, Mumps, Röteln, Varizellen) müssen vor Beginn erfolgen, unter Immunsuppression sind sie verboten. Totimpfungen (Grippe, Pneumokokken, Herpes zoster als Totimpfstoff, COVID-19) sind erlaubt und erwünscht.</li>
-<li><b>TPMT-Aktivität</b> vor Azathioprin, Schwangerschaftstest vor Methotrexat und Upadacitinib.</li></ul>
-<p class="kt"><b>Merke:</b> Vor Biologika: Abszess, Tuberkulose, Hepatitis B, Impfungen. Die Therapie darf erst starten, wenn diese Ergebnisse da sind.</p>
-<p><b>Die wichtigsten Mittel bei schwerem, steroidrefraktärem oder steroidabhängigem Verlauf:</b></p>
-<table><tr><th>Mittel</th><th>Dosis Erwachsene</th><th>Beachten</th></tr>
-<tr><td><b>Infliximab</b> (Anti-TNF)</td><td>5 mg/kg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>erste Wahl bei komplexen Fisteln am After; oft mit Azathioprin, das Antikörper gegen das Mittel verhindert. Infusionsreaktion. Nicht bei schwerer Herzinsuffizienz, aktiver Tuberkulose, Sepsis, Abszess</td></tr>
-<tr><td><b>Adalimumab</b> (Anti-TNF)</td><td>80 mg s. c., nach 2 Wochen 40 mg, dann 40 mg alle 2 Wochen (schneller: 160 mg, dann 80 mg)</td><td>Patient spritzt selbst; sonst wie Infliximab</td></tr>
-<tr><td><b>Vedolizumab</b></td><td>300 mg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>wirkt fast nur im Darm, wenig Infektionen, aber langsamer Beginn</td></tr>
-<tr><td><b>Ustekinumab</b> (IL-12/23)</td><td>einmal etwa 6 mg/kg i. v., dann 90 mg s. c. alle 8–12 Wochen</td><td>gut verträglich</td></tr>
-<tr><td><b>Risankizumab</b> (IL-23)</td><td>600 mg i. v. Woche 0, 4, 8, dann 360 mg s. c. alle 8 Wochen</td><td>auch nach Versagen von Anti-TNF; Leberwerte prüfen</td></tr>
-<tr><td><b>Upadacitinib</b> (JAK-Hemmer)</td><td>45 mg oral 1 × täglich für 12 Wochen, dann 15 oder 30 mg</td><td>wirkt schnell; Thrombose, Herzinfarkt, Gürtelrose, Krebs. Ab 65 Jahren, bei Rauchern und Herz-Kreislauf-Risiko nur ohne Alternative. Verboten in der Schwangerschaft</td></tr></table>
-<p>Neu zugelassen sind auch Guselkumab und Mirikizumab (beide gegen IL-23). Die Leitlinie nennt keine feste Reihenfolge; die Wahl trifft der Gastroenterologe mit dem Patienten nach Begleiterkrankungen, Fisteln, Alter und Kinderwunsch. <b>Früh</b> beginnt man damit bei jungem Alter, langem Dünndarmbefall, Fisteln am After und schwerem Beginn, weil sonst bleibende Darmschäden drohen.</p>
-<p class="kt"><b>Merke:</b> Komplexe perianale Fistel → Infliximab nach Drainage. Bei Infektionsrisiko eher Vedolizumab oder IL-23-Antikörper. JAK-Hemmer nicht bei Schwangerschaft und nur vorsichtig bei Gefäßrisiko.</p>
-<p><b>Klassische Mittel zur Remissionserhaltung:</b></p>
-<table><tr><th>Mittel</th><th>Dosis</th><th>Nebenwirkungen und Kontrolle</th></tr>
-<tr><td><b>Azathioprin</b></td><td>2–2,5 mg/kg KG/Tag, langsam steigern; wirkt erst nach etwa 3 Monaten</td><td>Leukopenie, Leberschaden, Pankreatitis in den ersten Wochen, heller Hautkrebs, selten Lymphom. Blutbild und Leberwerte anfangs wöchentlich, später alle 3 Monate; Sonnenschutz und Hautkontrolle. <b>Nicht mit Allopurinol</b>: Knochenmark versagt</td></tr>
-<tr><td><b>Methotrexat</b></td><td>25 mg s. c. oder i. m. <b>einmal pro Woche</b>, später 15 mg; dazu Folsäure</td><td>Leber, Lunge, Blutbild; schädigt das ungeborene Kind. Niemals täglich – tödliche Verwechslung</td></tr></table>
-<p>Die ECCO-Leitlinie (2024) sieht Azathioprin zurückhaltender als früher, weil Infliximab besser wirkt. <b>Mesalazin</b> wird beim Crohn nicht mehr empfohlen; nur nach einer Operation ohne Risikofaktoren nennt die deutsche Leitlinie es noch als mögliche Alternative.</p>
-<p class="kt"><b>Merke:</b> Azathioprin: TPMT, Blutbild, kein Allopurinol. Methotrexat: einmal pro Woche. Mesalazin gehört zur Colitis, nicht zum Crohn.</p>
-<p><b>Operation:</b> Sie heilt nicht, denn der Crohn kann am Rest wiederkommen, oft genau an der Naht. Deshalb wird so wenig Darm wie möglich entfernt.</p>
-<table><tr><th>Problem</th><th>Vorgehen</th></tr>
-<tr><td>freie Perforation, Bauchfellentzündung, Ileus ohne Besserung, nicht stillbare Blutung, Krebs</td><td>Operation, im Notfall sofort</td></tr>
-<tr><td>kurze narbige Engstelle bis etwa 5 cm</td><td>endoskopische Ballondilatation; sonst <b>Strikturoplastik</b> (längs aufschneiden, quer vernähen) oder sparsame Resektion</td></tr>
-<tr><td>Abszess im Bauch</td><td>Antibiotika und Drainage durch die Haut unter Ultraschall oder CT; kleine Abszesse nur mit Antibiotika. Amboss zieht die Grenze bei 5 cm; entscheidend sind Größe, Erreichbarkeit und Zustand des Patienten</td></tr>
-<tr><td>nur kurzes Ileumstück befallen, Kortison wirkt nicht</td><td>Ileozökalresektion ist laut Leitlinie <b>gleichwertig</b> zu Infliximab</td></tr>
-<tr><td>Fistel am After</td><td>erst Abszess öffnen, dann lockerer Faden (<b>Seton</b>) als Drainage, dann Infliximab; beschwerdefreie Fistel meist in Ruhe lassen</td></tr>
-<tr><td>Fistel zur Harnblase</td><td>Operation, sonst drohen Harnwegsinfekte und Sepsis</td></tr></table>
-<p>Vor einer geplanten Operation: Ernährung verbessern, Kortison möglichst senken (Wundheilung), Rauchstopp. Danach Kontrollspiegelung nach etwa sechs Monaten (Leitlinienrahmen 6–12). Der <b>Rutgeerts-Score</b> beschreibt den Rückfall an der Naht. Bei Risikofaktoren beginnt sofort eine Prophylaxe mit Azathioprin oder Anti-TNF.</p>
-<p class="kt"><b>Merke:</b> Darmsparend operieren. Erst Eiter ableiten, dann immunsupprimieren – nie umgekehrt.</p>
-<p><b>Schwangerschaft:</b> Am besten in einer Ruhephase schwanger werden. Ein Schub schadet dem Kind mehr als die meisten Medikamente. Kortison, Azathioprin und Anti-TNF dürfen bei Bedarf weiterlaufen; Methotrexat und Upadacitinib sind verboten.</p>
-<p class="kt"><b>Merke:</b> In der Schwangerschaft gefährdet der unbehandelte Schub das Kind. Verboten: Methotrexat und Upadacitinib.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Wer behandelt wo?</b> Der Hausarzt schickt zum Gastroenterologen; Spiegelung und Dauertherapie laufen meist ambulant, oft mit einer <b>CED-Fachassistenz</b> (besonders geschulte Pflege- oder Praxiskraft, die Spritzen erklärt und Kontrollen plant). Ins Krankenhaus kommen Patienten mit schwerem Schub, Fieber, Abszess, Ileus, starkem Gewichtsverlust oder unklarer Diagnose.</p>
-<p><b>Schritt 1 – Notaufnahme:</b> Die Pflege macht die Ersteinschätzung (Triage). Sie sehen den Patienten, messen Vitalwerte, legen einen venösen Zugang und nehmen Blut ab. Bis eine Operation ausgeschlossen ist, bleibt der Patient <b>nüchtern</b>. Bei Schmerz rechts unten machen Sie Ultraschall oder melden ihn an und rufen früh die Chirurgie dazu.</p>
-<p><b>Schritt 2 – Aufnahme auf Station:</b> Anordnungen, die Sie eintragen: Infusion nach Trinkmenge und Labor, Schmerzmittel, Enoxaparin, Stuhlproben, Stuhlprotokoll, tägliches Gewicht, Medikamentenplan. Bei Durchfall unklarer Ursache Kontaktisolierung, bis eine Infektion ausgeschlossen ist.</p>
-<p><b>Schritt 3 – Spiegelung anmelden und aufklären:</b> „Wir möchten mit einem weichen Schlauch in den Dickdarm und das Ende des Dünndarms sehen und kleine Proben nehmen. Vorher trinken Sie ein Abführmittel. Sie bekommen auf Wunsch ein Schlafmittel und dürfen danach 24 Stunden nicht Auto fahren. Selten kommt es zu einer Blutung, sehr selten zu einem Loch im Darm, das operiert werden müsste. Haben Sie Fragen?“ Unterschrift und Zeitpunkt dokumentieren.</p>
-<p><b>Schritt 4 – Visite:</b> Fragen Sie täglich: Stuhlzahl, Blut, Schmerz, Fieber, Appetit. Dann Bauch, CRP-Verlauf. So stellen Sie kurz vor: „Frau K., zweiter Tag Prednisolon 50 mg bei Erstdiagnose Morbus Crohn, Stuhl von sechs auf vier, CRP von 64 auf 38, fieberfrei, Bauch weich. Plan: Gewebebefund abwarten, Tuberkulose- und Hepatitis-Test sind abgenommen, Vorstellung in der CED-Ambulanz.“</p>
-<p class="kt"><b>Merke:</b> Erst Infektion und Abszess ausschließen, dann Kortison. Stuhlprotokoll und CRP zeigen täglich, ob es wirkt.</p>
-<p><b>Oberarzt sofort informieren bei:</b> Abwehrspannung, Fieber über 38,5 °C, tastbarem Widerstand, Erbrechen mit geblähtem Bauch, kreislaufwirksamer Blutung, Verdacht auf Abszess – und immer <b>vor</b> der ersten Immunsuppression. Beispiel: „Herr S., 31, bekannter Crohn, seit heute 39,2 Fieber und ein druckschmerzhafter Widerstand rechts unten, CRP 210. Im Ultraschall eine 4 cm große Flüssigkeitsansammlung. Ich gebe noch kein Kortison, habe Blutkulturen abgenommen, möchte mit Ceftriaxon und Metronidazol beginnen und die Radiologie wegen einer Drainage anrufen.“</p>
-<p>Schwierige Fälle bespricht man in einer gemeinsamen Konferenz von Gastroenterologie, Chirurgie und Radiologie.</p>
-<p class="kt"><b>Merke:</b> Fieber + Widerstand beim Crohn: Oberarzt, Chirurgie und Radiologie anrufen, kein Kortison.</p>
-<p><b>Schritt 5 – Entlassung und Arztbrief:</b> Diagnose mit Montreal-Klassifikation, Aktivität, Histologie (oder „steht aus“), Kortisonplan mit <b>Datum für jede Stufe</b>, Ergebnisse von IGRA und Hepatitis-Test, Impflücken, nächster Termin. Beispiel: „Prednisolon 50 mg 1-0-0, wöchentliche Reduktion um 10 mg bis 20 mg, danach um 5 mg pro Woche. Wir bitten um Kontrolle von CRP, Blutbild und Blutzucker in einer Woche sowie um Vorstellung in der gastroenterologischen Praxis innerhalb von zwei Wochen.“</p>
-<p>Dem Patienten sagen Sie: „Setzen Sie das Kortison nicht plötzlich ab. Kommen Sie sofort bei Fieber, starken Bauchschmerzen, Erbrechen oder wenn weder Stuhl noch Winde abgehen.“ Weisen Sie auf Selbsthilfegruppen, Rehabilitation und Hilfe beim Rauchstopp hin.</p>
-<p class="kt"><b>Merke:</b> Der Brief braucht einen datierten Kortisonplan und die Ergebnisse der Tests vor Biologika.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>So erkennen Sie sie</th><th>So handeln Sie</th></tr>
-<tr><td><b>Abszess im Bauch</b></td><td>Fieber, Widerstand, CRP sehr hoch</td><td>Bildgebung, Blutkulturen, Antibiotika (z. B. Ceftriaxon 2 g i. v. 1 × täglich plus Metronidazol 500 mg i. v. 3 × täglich), Drainage; Immunsuppression warten lassen</td></tr>
-<tr><td><b>Stenose, Ileus</b></td><td>Krämpfe nach dem Essen, Erbrechen, Blähbauch, klingende Darmgeräusche</td><td>nüchtern, Magensonde, Infusion, Chirurgie; Entzündung → Kortison, Narbe → Ballon oder Operation</td></tr>
-<tr><td><b>Freie Perforation</b></td><td>plötzlich stärkster Schmerz, harter Bauch, freie Luft; unter Kortison oft <b>stumm</b></td><td>Notoperation, Antibiotika, Volumen</td></tr>
-<tr><td><b>Fistel</b></td><td>Darm–Darm: Durchfall; Darm–Blase: Luft im Urin; Darm–Haut: Sekret</td><td>MRT, Abszess ausschließen, siehe Abschnitt 9</td></tr>
-<tr><td><b>Toxisches Megakolon</b></td><td>seltener als bei Colitis: weiter Dickdarm und schweres Krankheitsbild</td><td>Intensivstation, Chirurgie</td></tr>
-<tr><td><b>Thrombose, Lungenembolie</b></td><td>Beinschwellung, Atemnot</td><td>sofort abklären; vorbeugen durch Heparin</td></tr>
-<tr><td><b>Darmkrebs</b></td><td>keine frühen Zeichen</td><td>bei ausgedehntem Kolonbefall (mindestens ein Drittel) Überwachungskoloskopie ab etwa 8 Jahren nach Beginn, wie bei Colitis ulcerosa</td></tr>
-<tr><td><b>Langzeitfolgen</b></td><td>Osteoporose, Nieren- und Gallensteine, Amyloidose, Kurzdarmsyndrom</td><td>Knochendichte, viel trinken und oxalatarm essen, Urineiweiß prüfen</td></tr></table>
-<p class="kt"><b>Merke:</b> Kortison verdeckt Bauchzeichen. Neuer Schmerz oder schneller Puls unter Kortison → an Perforation denken und Bild machen.</p>
-<p><b>Reihenfolge beim schwer kranken Crohn-Patienten mit hartem Bauch:</b></p>
-<ol><li>ABCDE-Schema, Monitor, zwei venöse Zugänge, Volumen.</li><li>Oberarzt und Viszeralchirurgie sofort anrufen.</li><li>Labor mit Laktat, Gerinnung, Blutgruppe; Blutkulturen.</li><li>Nüchtern, Schmerztherapie, Breitbandantibiotikum.</li><li>CT Abdomen: freie Luft? Abszess? Ileus?</li><li>Hat der Patient wochenlang Kortison genommen, die Dosis nicht weglassen, sondern mit Anästhesie und Oberarzt eine Stressdosis festlegen.</li></ol>
-<p><b>Prognose:</b> Etwa ein Drittel hat einen milden Verlauf, ein weiteres Drittel bleibt chronisch aktiv oder entwickelt Komplikationen. Viele brauchen im Lauf des Lebens mindestens eine Operation. Bei guter Behandlung ist die Lebenserwartung nahezu normal.</p>
-<p class="kt"><b>Merke:</b> Nicht heilbar, aber gut behandelbar; die Lebenserwartung ist nahezu normal.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> als Fall („24-Jährige mit Schmerzen rechts unten“), als Vergleich mit der Colitis ulcerosa oder als Aufklärung zur Koloskopie. In der Chirurgie taucht der Crohn als Differenzialdiagnose der Appendizitis auf.</p>
-<p><b>Gerüst für die mündliche Antwort:</b></p>
-<ol><li>Definition in einem Satz: chronisch, herdförmig, transmural, Mund bis After.</li><li>Leitsymptome und Beschwerden außerhalb des Darms.</li><li>Differenzialdiagnosen: Appendizitis, Infektion, Colitis ulcerosa.</li><li>Diagnostik: Labor, Stuhl mit Calprotectin, Ultraschall, Ileokoloskopie mit Stufenbiopsien, MR-Enterographie.</li><li>Therapie nach Ort und Aktivität: Budesonid → Prednisolon → Biologikum; vorher Infektionen ausschließen.</li><li>Komplikationen, Operation darmsparend, Nachsorge.</li></ol>
-<p class="kt"><b>Merke:</b> Definition → Klinik → Differenzialdiagnosen → Diagnostik → Stufentherapie → Komplikationen.</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>„Geben Sie Mesalazin?“ → Nein, beim Crohn nicht ausreichend wirksam. In älteren Büchern steht es noch.</li><li>„Der Patient hat Fieber und einen Abszess. Kortison?“ → Erst drainieren und Antibiotika.</li><li>„Keine Granulome – also kein Crohn?“ → Doch möglich, sie fehlen oft.</li><li>„Warum bekommt ein Crohn-Patient Nierensteine?“ → Fett bindet Calcium, freies Oxalat wird aufgenommen.</li><li>„Heilt die Operation?“ → Nein, anders als bei der Colitis.</li><li>„Kann Crohn zu Krebs führen?“ → Ja, bei ausgedehntem Kolonbefall.</li></ul>
-<p>Patientengerechte Erklärung zum Üben: „Bei Ihnen greift das Abwehrsystem die eigene Darmwand an. Das kann an verschiedenen Stellen passieren und kommt in Schüben. Heilen können wir die Krankheit noch nicht, aber wir haben gute Medikamente, damit Sie normal leben können. Das Wichtigste, was Sie selbst tun können, ist mit dem Rauchen aufzuhören.“</p>
-<p class="kt"><b>Merke:</b> Immer einen Satz zum Rauchstopp und einen zum Infektionsausschluss sagen – beides wird erwartet.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ASCA</dt><dd>Antikörper gegen Saccharomyces cerevisiae (Bäckerhefe)</dd><dt>CDAI</dt><dd>Crohn’s Disease Activity Index</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CMV</dt><dd>Zytomegalievirus</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>ECCO</dt><dd>Europäische Fachgesellschaft für Crohn und Colitis</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IGRA</dt><dd>Interferon-Gamma-Release-Assay (Tuberkulose-Bluttest)</dd><dt>IL</dt><dd>Interleukin</dd><dt>i. v. / s. c. / i. m.</dt><dd>in die Vene / unter die Haut / in den Muskel</dd><dt>JAK</dt><dd>Januskinase</dd><dt>KG</dt><dd>Körpergewicht</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>p-ANCA</dt><dd>perinukleäre Anti-Neutrophilen-Antikörper</dd><dt>PSC</dt><dd>primär sklerosierende Cholangitis</dd><dt>TNF</dt><dd>Tumornekrosefaktor</dd><dt>TPMT</dt><dd>Thiopurin-Methyltransferase</dd></dl>` }
+    { h: '1. Einführung', html: `<p><b>Morbus Crohn</b> ist eine chronische Darmentzündung, die in Schüben verläuft und nicht heilbar ist. Mit der Colitis ulcerosa bildet er die <b>chronisch-entzündlichen Darmerkrankungen (CED)</b>. Die meisten erkranken zwischen 15 und 35 Jahren.</p>
+<p>In der Notaufnahme kommt er oft als „Verdacht auf Blinddarmentzündung“, auf Station als Schub, Abszess oder Darmverschluss.</p>
+<p class="kt"><b>Merke:</b> Vor jeder Therapie klären: Ist es Crohn? Wo und wie aktiv? Komplikation? Infektion?</p>` },
+    { h: '2. Grundlagen', html: `<p>Die Darmwand hat vier Schichten: Mukosa, Submukosa, Muskelschicht, Serosa. <b>Transmural</b> heißt: Die Entzündung geht durch alle vier. Deshalb entstehen Fisteln, Abszesse und Engstellen.</p>
+<p>Das <b>terminale Ileum</b> liegt rechts unten neben der Appendix. Nur hier nimmt der Darm Vitamin B₁₂ und Gallensäuren auf. Ist es krank oder entfernt, folgt:</p>
+<table><tr><th>Was fehlt</th><th>Folge</th></tr>
+<tr><td>Vitamin B₁₂</td><td>Makrozytäre Anämie, Kribbeln in den Füßen</td></tr>
+<tr><td>Wenig Gallensäuren verloren</td><td>Sie reizen den Dickdarm: wässrige „chologene Diarrhö“</td></tr>
+<tr><td>Viel Gallensäuren verloren</td><td>Fettstuhl, Mangel an Vitamin A, D, E, K; Gallensteine</td></tr>
+<tr><td>Freies Calcium im Darm</td><td>Fett bindet Calcium, Oxalat wird aufgenommen: Nierensteine</td></tr></table>
+<p class="kt"><b>Merke:</b> Krankes Ileum = Mangel an B₁₂ und Gallensäuren.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Entstehung:</b> Die Darmbarriere ist gestört, Bakterien dringen in die Wand ein. Die Abwehr schaltet sich nicht mehr ab.</li>
+<li><b>TNF-α</b> und <b>Interleukin 23 (IL-23)</b> halten die Entzündung am Laufen. Dort greifen moderne Medikamente an.</li>
+<li><b>Risiko:</b> Verwandte mit CED, NOD2-Gen, <b>Rauchen</b> (mehr Schübe, Fisteln und Operationen).</li>
+<li><b>Verlauf:</b> Aus Aphthen werden tiefe Geschwüre. Narben verengen den Darm, Durchbrüche machen Fisteln (Gänge) und Abszesse.</li></ul>
+<table><tr><th>Montreal-Klassifikation</th><th>Stufen</th></tr>
+<tr><td><b>A</b> – Alter bei Diagnose</td><td>A1 bis 16, A2 17–40, A3 über 40 Jahre</td></tr>
+<tr><td><b>L</b> – Ort</td><td>L1 Ileum, L2 Kolon, L3 beides, L4 oberer Trakt</td></tr>
+<tr><td><b>B</b> – Verhalten</td><td>B1 entzündlich, B2 strikturierender Typ (eng), B3 penetrierender Typ (durchgebrochen); p = perianal</td></tr></table>
+<p class="kt"><b>Merke:</b> Viele Patienten wandern von B1 zu B2 oder B3, deshalb früh wirksam behandeln.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Warum?</th></tr>
+<tr><td>Durchfall, meist <b>ohne</b> Blut, 3–6× am Tag</td><td>Weniger Wasseraufnahme; der Enddarm bleibt oft frei</td></tr>
+<tr><td>Schmerz <b>rechts unten</b>, oft nach dem Essen</td><td>Terminales Ileum; Nahrung staut sich vor der Enge</td></tr>
+<tr><td>Gewichtsverlust, bei Kindern Wachstumsstörung</td><td>Schlechte Aufnahme, hoher Verbrauch</td></tr>
+<tr><td>Blässe, Müdigkeit</td><td>Mangel an Eisen und B₁₂, Entzündung</td></tr>
+<tr><td>Schmerz, Nässen, Eiter am After</td><td>Fistel, Abszess; oft das <b>erste</b> Zeichen</td></tr></table>
+<p><b>Außerhalb des Darms:</b></p>
+<table><tr><th>Organ</th><th>Läuft mit dem Schub</th><th>Eher unabhängig</th></tr>
+<tr><td>Gelenke</td><td>Arthritis großer Gelenke</td><td>Sakroiliitis: nächtlicher Rückenschmerz</td></tr>
+<tr><td>Haut</td><td>Erythema nodosum: rote Knoten am Schienbein</td><td>Pyoderma gangraenosum: schmerzhaftes Geschwür</td></tr>
+<tr><td>Auge</td><td>Episkleritis: rot, Sehen normal</td><td>Uveitis: Schmerz, schlechtes Sehen; <b>am selben Tag</b> zum Augenarzt</td></tr>
+<tr><td>Leber</td><td>–</td><td>PSC, häufiger bei Colitis</td></tr></table>
+<p class="kt"><b>Merke:</b> Junger Mensch, wochenlang unblutiger Durchfall, Schmerz rechts unten, Gewichtsverlust: an Crohn denken.</p>` },
+    { h: '5. Anamnese', html: `<p>Einstieg: „Ich stelle Ihnen einige persönliche Fragen. Die stelle ich allen Patienten mit Durchfall.“</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann? Gab es gute Zeiten?“</td><td>Tage: Infektion. Über 4 Wochen: CED</td></tr>
+<tr><td>„Wie oft Stuhlgang? Auch nachts? Blut?“</td><td>Nachts spricht gegen Reizdarm; viel Blut eher Colitis</td></tr>
+<tr><td>„Wo tut es weh? Nach dem Essen? Gehen Winde ab?“</td><td>Stenose, Ileus</td></tr>
+<tr><td>„Abgenommen? Wie viel? Fieber?“</td><td>Schwere; hohes Fieber: Abszess</td></tr>
+<tr><td>„Schmerzen oder Ausfluss am After?“</td><td>Fistel, Abszess</td></tr>
+<tr><td>„Kommt beim Wasserlassen Luft mit?“</td><td>Fistel zur Blase</td></tr>
+<tr><td>„Gelenkschmerzen, rote Augen, rote Knoten?“</td><td>Stützt die Diagnose</td></tr>
+<tr><td>„Antibiotika? Ibuprofen?“</td><td>C. difficile; Ibuprofen fördert Schübe</td></tr>
+<tr><td>„Rauchen Sie? Darmkranke in der Familie? Auslandsreise?“</td><td>Risiko; Tuberkulose, Amöben</td></tr>
+<tr><td>„Kinderwunsch oder schwanger?“</td><td>Methotrexat, Upadacitinib verboten</td></tr></table>
+<p>Bei bekanntem Crohn zusätzlich: Operationen, bisherige Medikamente, „Nehmen Sie die Tabletten wirklich regelmäßig?“</p>
+<p class="kt"><b>Merke:</b> Oft vergessen: Nachts, Gewicht, After, Rauchen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte, Gewicht:</b> Fieber über 38,5 °C mit schnellem Puls passt eher zum Abszess als zum einfachen Schub.</li>
+<li><b>Ansehen:</b> Mund (Aphthen), Augen, Schienbeine, Narben am Bauch.</li>
+<li><b>Abhören</b> vor dem Tasten: klingende Geräusche = Stenose, Stille = paralytischer Ileus.</li>
+<li><b>Tasten</b>, fern vom Schmerz beginnen: Widerstand rechts unten = verbackene Schlingen oder Abszess. Abwehrspannung = Bauchfellentzündung.</li>
+<li><b>Psoaszeichen:</b> Rechtes Bein gegen Widerstand beugen. Schmerz = Appendizitis oder Psoasabszess.</li>
+<li><b>After ansehen, DRU:</b> vorher erklären, Einverständnis, Begleitperson anbieten; bei starkem Schmerz verschieben.</li></ol>
+<p class="kt"><b>Merke:</b> Tastbarer Widerstand mit Fieber ist ein Abszess, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Kein einzelner Test</b> beweist den Crohn. Es zählen Klinik, Labor, Endoskopie, Histologie und Bildgebung zusammen.</p>
+<p><b>Schritt 1 – Labor am ersten Tag:</b></p>
+<table><tr><th>Test</th><th>Bedeutung</th></tr>
+<tr><td>Blutbild, CRP</td><td>Anämie; CRP sehr hoch: Abszess suchen</td></tr>
+<tr><td>Ferritin</td><td>Steigt bei Entzündung; bis 100 µg/l trotzdem Eisenmangel möglich</td></tr>
+<tr><td>B₁₂, Folsäure, Vitamin D, Albumin</td><td>Mangel ersetzen</td></tr>
+<tr><td>Kreatinin, Elektrolyte, Leberwerte</td><td>Kalium oft niedrig; alkalische Phosphatase hoch: Gallenwege ansehen</td></tr>
+<tr><td>Schwangerschaftstest</td><td>Vor Bildgebung und Medikamenten</td></tr>
+<tr><td>Stuhl: Bakterien, C. difficile</td><td>Positiv: erst Infektion behandeln</td></tr>
+<tr><td>Calprotectin im Stuhl</td><td>Normal: eher Reizdarm. Hoch: Spiegelung; auch Infektionen erhöhen es</td></tr></table>
+<p><b>Schritt 2 – Ultraschall:</b> Wand über etwa 3 mm ist verdächtig (Kokarde). Er zeigt auch Abszess, Fistel und Engstelle.</p>
+<p><b>Schritt 3 – Ileokoloskopie mit Stufenbiopsien,</b> der wichtigste Test: je mindestens zwei Proben aus Ileum und fünf Kolonabschnitten, auch aus gesunder Schleimhaut. Nur so sieht man das Muster „krank – gesund – krank“.</p>
+<ul><li><b>Vorher:</b> Aufklärung mindestens am Vortag, Gerinnung, Darmreinigung. <b>Verboten</b> bei Verdacht auf Ileus oder Perforation.</li>
+<li><b>Bild:</b> längliche Geschwüre („Schneckenspuren“), Pflastersteinrelief, gesunde Strecken dazwischen (Skip lesions).</li>
+<li><b>Histologie:</b> Granulome ohne Verkäsung, nur bei etwa 30 %. Fehlen sie, ist Crohn trotzdem möglich.</li></ul>
+<p><b>Schritt 4 – Dünndarm und Komplikationen:</b></p>
+<ul><li><b>MR-Enterographie:</b> bei Erstdiagnose, mit Mannitol-Lösung, Butylscopolamin und Gadolinium. Vorher nach Schrittmacher, Glaukom, Herzrasen, Nierenschwäche und Schwangerschaft fragen.</li>
+<li><b>Fistel am After:</b> MRT des Beckens.</li>
+<li><b>CT</b> nur im Notfall, weil junge Patienten sonst viel Strahlung sammeln.</li>
+<li><b>Kapselendoskopie:</b> wenn MRT und Ultraschall normal sind. Vorher Stenose ausschließen, sonst bleibt die Kapsel stecken.</li></ul>
+<p><b>Schritt 5 – Aktivität:</b> CDAI über 150 Punkte = aktiv, über 450 = schwer. Am Bett schneller: Harvey-Bradshaw-Index. Nach Therapiebeginn CRP, Calprotectin und Ultraschall innerhalb von drei Monaten kontrollieren.</p>
+<p class="kt"><b>Merke:</b> Calprotectin trennt Entzündung von Reizdarm, nicht Crohn von Infektion. ASCA und Gentests stellen keine Diagnose.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Merkmal</th><th>Morbus Crohn</th><th>Colitis ulcerosa</th></tr>
+<tr><td>Ort</td><td>Mund bis After, oft terminales Ileum</td><td>Nur Dickdarm, immer ab Rektum</td></tr>
+<tr><td>Muster</td><td>Herdförmig</td><td>Lückenlos</td></tr>
+<tr><td>Tiefe</td><td>Transmural</td><td>Mukosa, Submukosa</td></tr>
+<tr><td>Stuhl</td><td>Meist unblutig</td><td>Blutig-schleimig, Tenesmen</td></tr>
+<tr><td>Schmerz</td><td>Rechts unten</td><td>Links unten</td></tr>
+<tr><td>Fisteln, Stenosen</td><td>Häufig</td><td>Sehr selten</td></tr>
+<tr><td>Endoskopie</td><td>Pflastersteinrelief</td><td>Pseudopolypen, Kontaktblutung</td></tr>
+<tr><td>Histologie</td><td>Granulome</td><td>Kryptenabszesse</td></tr>
+<tr><td>Rauchen</td><td>Verschlechtert</td><td>Eher schützend (nie empfehlen)</td></tr>
+<tr><td>Operation</td><td>Heilt nicht</td><td>Entfernt das kranke Organ</td></tr></table>
+<table class="mix"><tr><th>Andere Krankheit</th><th>Unterschied</th></tr>
+<tr><td><b>Appendizitis</b></td><td>Beginn in Stunden; Ultraschall: dicke Appendix</td></tr>
+<tr><td><b>Infektiöse Ileitis</b> (Yersinien)</td><td>Beginn in Tagen, Fieber; Stuhlkultur</td></tr>
+<tr><td><b>Darmtuberkulose</b></td><td>Endemiegebiet; IGRA, <b>verkäsende</b> Granulome; Kortison schadet</td></tr>
+<tr><td><b>Reizdarm</b></td><td>Nachts ruhig, Gewicht stabil, Calprotectin normal</td></tr>
+<tr><td><b>Zöliakie</b></td><td>Transglutaminase-IgA, Duodenalbiopsie</td></tr>
+<tr><td><b>Darmkrebs, Lymphom</b></td><td>Älter, stetiger Verlauf; Biopsie</td></tr>
+<tr><td><b>Ischämische Kolitis, Divertikulitis</b></td><td>Älter, meist links; CT</td></tr>
+<tr><td><b>NSAR-Schaden</b></td><td>Besser nach Absetzen</td></tr></table>
+<p class="kt"><b>Merke:</b> Crohn: überall, herdförmig, tief. Colitis: Rektum, lückenlos, oberflächlich.</p>` },
+    { h: '9. Therapie', html: `<p><b>Ziel:</b> dauerhafte Ruhephase (<b>Remission</b>) <b>ohne Kortison</b>.</p>
+<table><tr><th>Situation im Schub</th><th>Therapie</th></tr>
+<tr><td>Ileum, rechtes Kolon, leicht</td><td><b>Budesonid 9 mg/d</b> oral, etwa 8 Wochen, dann ausschleichen; wenig Nebenwirkungen, weil die Leber es abbaut</td></tr>
+<tr><td>Hohe Aktivität oder ausgedehnt</td><td><b>Prednisolon 1 mg/kg/d</b> morgens, höchstens 75 mg; bei Erbrechen i. v.</td></tr>
+<tr><td>Enddarm, linkes Kolon</td><td>Zusätzlich Zäpfchen, Schaum, Einlauf</td></tr>
+<tr><td>Steroidrefraktär oder steroidabhängig</td><td>Biologikum, Upadacitinib oder Operation</td></tr></table>
+<ul><li><b>Ausschleichen:</b> jede Woche 10 mg weniger, ab 20 mg jede Woche 5 mg. Sonst droht Nebennierenschwäche. Blutdruck, Blutzucker und Kalium kontrollieren, Vitamin D und Calcium geben.</li>
+<li><b>Steroidrefraktär:</b> aktiv trotz Prednisolon bis 0,75–1 mg/kg über etwa vier Wochen.</li>
+<li><b>Steroidabhängig:</b> in drei Monaten nicht unter 10 mg Prednisolon (3 mg Budesonid), Rückfall binnen drei Monaten nach Absetzen oder mehr als eine Kortisonkur pro Jahr.</li></ul>
+<p><b>Vor Immunsuppression ausschließen oder prüfen:</b> Abszess, C. difficile, CMV, Tuberkulose (IGRA, Röntgen-Thorax), Hepatitis B (HBs-Antigen, Anti-HBc), Hepatitis C, HIV, Schwangerschaft. Lebendimpfungen nur vorher; Totimpfungen (Grippe, Pneumokokken, COVID-19) erwünscht.</p>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Infliximab</b> (Anti-TNF)</td><td>5 mg/kg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>Erste Wahl bei komplexer Analfistel. Nicht bei schwerer Herzinsuffizienz, Tuberkulose, Sepsis, Abszess</td></tr>
+<tr><td><b>Adalimumab</b> (Anti-TNF)</td><td>80 mg s. c., nach 2 Wochen 40 mg, dann 40 mg alle 2 Wochen</td><td>Wie Infliximab</td></tr>
+<tr><td><b>Vedolizumab</b></td><td>300 mg i. v. Woche 0, 2, 6, dann alle 8 Wochen</td><td>Wirkt fast nur im Darm: wenig Infektionen, langsam</td></tr>
+<tr><td><b>Ustekinumab</b> (IL-12/23)</td><td>Etwa 6 mg/kg i. v., dann 90 mg s. c. alle 8–12 Wochen</td><td>Gut verträglich</td></tr>
+<tr><td><b>Risankizumab</b> (IL-23)</td><td>600 mg i. v. Woche 0, 4, 8, dann 360 mg s. c. alle 8 Wochen</td><td>Leberwerte</td></tr>
+<tr><td><b>Upadacitinib</b> (JAK-Hemmer)</td><td>45 mg oral 1×/d für 12 Wochen, dann 15 oder 30 mg</td><td>Thrombose, Infarkt, Gürtelrose. Nicht in der Schwangerschaft; ab 65, bei Rauchern und Gefäßrisiko nur ohne Alternative</td></tr>
+<tr><td><b>Azathioprin</b></td><td>2–2,5 mg/kg/d, wirkt nach etwa 3 Monaten</td><td>Vorher TPMT. Leukopenie, Pankreatitis, Leberschaden, Hautkrebs. Blutbild und Leberwerte anfangs wöchentlich, später alle 3 Monate. <b>Nie mit Allopurinol</b></td></tr>
+<tr><td><b>Methotrexat</b></td><td>25 mg s. c. <b>einmal pro Woche</b>, später 15 mg, plus Folsäure</td><td>Nie täglich (tödlich); nicht in der Schwangerschaft</td></tr></table>
+<p><b>Mesalazin</b> wird beim Crohn nicht mehr empfohlen (Ausnahme: nach Operation ohne Risikofaktoren möglich). Azathioprin sieht die ECCO-Leitlinie zurückhaltender, weil Infliximab besser wirkt.</p><p> In der <b>Schwangerschaft</b> dürfen Kortison, Azathioprin und Anti-TNF weiterlaufen, weil der Schub dem Kind mehr schadet.</p>
+<ul><li><b>Immer:</b> Rauchstopp, ausgewogene Ernährung, Mangel ersetzen. Bei Kindern ist flüssige Trinknahrung erste Wahl statt Kortison.</li><li><b>Eisen</b> im Schub i. v.: bei Hb ab 10 g/dl 1.000 mg (unter 70 kg) oder 1.500 mg (ab 70 kg), bei Hb 7–10 g/dl 1.500 bzw. 2.000 mg.</li>
+<li><b>Schmerz:</b> Paracetamol, Metamizol, Butylscopolamin (nicht bei Ileus). Kein Ibuprofen.</li>
+<li><b>Stationär:</b> Enoxaparin 40 mg s. c. 1×/d, bei schwerer Niereninsuffizienz weniger.</li>
+<li><b>Chologene Diarrhö:</b> Colestyramin 4 g 1–3×/d, andere Mittel 1 Stunde vorher oder 4 Stunden danach. Nicht bei Fettstuhl.</li></ul>
+<table><tr><th>Problem</th><th>Vorgehen (darmsparend)</th></tr>
+<tr><td>Perforation, Ileus ohne Besserung, nicht stillbare Blutung, Krebs, Blasenfistel</td><td>Operation, im Notfall sofort</td></tr>
+<tr><td>Kurze Narbenenge bis 5 cm</td><td>Ballondilatation, sonst Strikturoplastik oder Resektion</td></tr>
+<tr><td>Abszess im Bauch</td><td>Antibiotika und Drainage; kleine nur Antibiotika</td></tr>
+<tr><td>Kurzer Ileumbefall, Kortison wirkt nicht</td><td>Ileozökalresektion gleichwertig zu Infliximab</td></tr>
+<tr><td>Analfistel</td><td>Abszess öffnen, Faden (Seton), dann Infliximab</td></tr></table>
+<p>Nach der Operation Kontrollspiegelung nach etwa sechs Monaten (Rutgeerts-Score). Bei Risikofaktoren sofort Azathioprin oder Anti-TNF.</p>
+<p class="kt"><b>Merke:</b> Erst Eiter ableiten, dann immunsupprimieren, nie umgekehrt.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme:</b> Vitalwerte, Zugang, Labor, Ultraschall. <b>Nüchtern</b>, bis eine Operation ausgeschlossen ist. Chirurgie früh rufen.</li>
+<li><b>Station:</b> Infusion, Enoxaparin, Stuhlproben, Stuhlprotokoll, Gewicht. Kontaktisolierung, bis eine Infektion ausgeschlossen ist.</li>
+<li><b>Koloskopie aufklären:</b> „Wir sehen mit einem weichen Schlauch in den Darm und nehmen kleine Proben. Selten blutet es, sehr selten entsteht ein Loch, das operiert werden müsste.“</li>
+<li><b>Visite:</b> täglich Stuhlzahl, Blut, Schmerz, Fieber, CRP.</li>
+<li><b>Oberarzt sofort:</b> Abwehrspannung, Fieber über 38,5 °C, Widerstand, Erbrechen mit geblähtem Bauch, Blutung, immer <b>vor</b> der ersten Immunsuppression.</li>
+<li><b>Anruf:</b> „Bekannter Crohn, 39,2 Fieber, Widerstand rechts unten, CRP 210. Im Ultraschall 4 cm Flüssigkeit. Kein Kortison, Blutkulturen sind abgenommen. Antibiotika und Drainage?“</li>
+<li><b>Arztbrief:</b> Montreal, Histologie, IGRA, Hepatitis, Impflücken, Kortisonplan mit <b>Datum für jede Stufe</b>.</li>
+<li><b>Entlassung:</b> „Setzen Sie das Kortison nicht plötzlich ab. Kommen Sie sofort bei Fieber, starken Bauchschmerzen oder Erbrechen.“ Weiter in der CED-Ambulanz mit <b>CED-Fachassistenz</b>.</li></ol>
+<p class="kt"><b>Merke:</b> Fieber und Widerstand: Oberarzt, Chirurgie, Radiologie anrufen, kein Kortison.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Zeichen</th><th>Handeln</th></tr>
+<tr><td><b>Abszess</b></td><td>Fieber, Widerstand</td><td>Bild, Blutkulturen, Ceftriaxon 2 g i. v. 1×/d plus Metronidazol 500 mg i. v. 3×/d, Drainage</td></tr>
+<tr><td><b>Ileus</b></td><td>Erbrechen, Blähbauch</td><td>Nüchtern, Magensonde, Infusion, Chirurgie</td></tr>
+<tr><td><b>Perforation</b></td><td>Harter Bauch, freie Luft; unter Kortison oft <b>stumm</b></td><td>Notoperation</td></tr>
+<tr><td><b>Toxisches Megakolon</b></td><td>Weiter Dickdarm, schwer krank</td><td>Intensivstation, Chirurgie</td></tr>
+<tr><td><b>Darmkrebs</b></td><td>Keine frühen Zeichen</td><td>Bei ausgedehntem Kolonbefall Koloskopie ab etwa 8 Jahren</td></tr></table>
+<p><b>Harter Bauch – Reihenfolge:</b></p>
+<ol><li>ABCDE, Monitor, zwei Zugänge, Volumen.</li>
+<li>Oberarzt und Viszeralchirurgie anrufen.</li>
+<li>Labor mit Laktat, Gerinnung, Blutgruppe; Blutkulturen.</li>
+<li>Nüchtern, Schmerztherapie, Breitbandantibiotikum.</li>
+<li>CT Abdomen: freie Luft, Abszess, Ileus?</li>
+<li>Nach wochenlangem Kortison: nicht weglassen, <b>Stressdosis</b> festlegen.</li></ol>
+<p class="kt"><b>Merke:</b> Kortison verdeckt Bauchzeichen: Bei neuem Schmerz oder schnellem Puls an Perforation denken.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → Klinik → Differenzialdiagnosen → Labor, Calprotectin, Ultraschall, Ileokoloskopie, MR-Enterographie → Budesonid, Prednisolon, Biologikum → Komplikationen → Operation.</p>
+<ul><li>„Mesalazin?“ – Nein, das gehört zur Colitis.</li>
+<li>„Abszess und Kortison?“ – Erst Drainage und Antibiotika.</li>
+<li>„Heilt die Operation?“ – Nein, der Crohn kommt oft an der Naht wieder.</li></ul>
+<p class="kt"><b>Merke:</b> Immer Rauchstopp und Infektionsausschluss nennen.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ASCA</dt><dd>Antikörper gegen Saccharomyces cerevisiae (Bäckerhefe)</dd><dt>CDAI</dt><dd>Crohn’s Disease Activity Index</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CMV</dt><dd>Zytomegalievirus</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>ECCO</dt><dd>Europäische Fachgesellschaft für Crohn und Colitis</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IGRA</dt><dd>Interferon-Gamma-Release-Assay (Tuberkulose-Bluttest)</dd><dt>IL</dt><dd>Interleukin</dd><dt>i. v. / s. c. / i. m.</dt><dd>in die Vene / unter die Haut / in den Muskel</dd><dt>JAK</dt><dd>Januskinase</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>PSC</dt><dd>primär sklerosierende Cholangitis</dd><dt>TNF</dt><dd>Tumornekrosefaktor</dd><dt>TPMT</dt><dd>Thiopurin-Methyltransferase</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Ätiologie', points: [

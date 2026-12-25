@@ -14,201 +14,160 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 177', '444 S. 158', 'Lehrbuch KP Medizin S. 345', 'Innere Medizin in Frage und Antwort S. 127'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Ein <b>Ödem</b> ist eine Schwellung, weil sich zu viel Flüssigkeit im <b>Interstitium</b> sammelt – im Raum zwischen den Zellen, außerhalb der Gefäße. Patienten sagen: „Ich habe Wasser in den Beinen“. Sammelt sich die Flüssigkeit dagegen in einer Körperhöhle, spricht man von einem Höhlenerguss: im Bauch <b>Aszites</b> (Bauchwasser), im Spalt zwischen Lunge und Brustwand <b>Pleuraerguss</b>.</p>
-<p class="kt"><b>Merke:</b> Ödem = Flüssigkeit zwischen den Zellen; Aszites und Pleuraerguss = Flüssigkeit in einer Körperhöhle.</p>
-<p><b>Ein Ödem ist keine Diagnose, sondern ein Symptom.</b> Dahinter kann etwas Harmloses stecken (langes Stehen, ein Blutdruckmittel) oder etwas Gefährliches (Beinvenenthrombose, Herz-, Nieren- oder Leberversagen). Ihre Aufgabe ist deshalb nicht, „das Wasser wegzumachen“, sondern die <b>Ursache</b> zu finden. Dafür genügen am Anfang drei Fragen: <b>Einseitig oder beidseitig? Akut oder langsam entstanden? Eindrückbar oder nicht?</b> Beinödeme sehen Sie auf jeder internistischen Station täglich, und in der Kenntnisprüfung kommen sie oft als Befund am Patienten vor: „Sie sehen geschwollene Unterschenkel – woran denken Sie?“</p>
-<p class="kt"><b>Merke:</b> Drei Startfragen: ein- oder beidseitig, akut oder chronisch, eindrückbar oder nicht. Sie grenzen die Ursache schon am Bett ein.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Warum bleibt das Wasser normalerweise im Gefäß?</b> Die Wand der Kapillaren (kleinste Blutgefäße) lässt Wasser und Salze durch, große Eiweiße kaum. An dieser Wand wirken zwei Kräfte gegeneinander:</p>
-<ul><li><b>Hydrostatischer Druck</b> – der Blutdruck in der Kapillare. Er <b>drückt</b> Wasser hinaus ins Gewebe.</li>
-<li><b>Onkotischer Druck</b> – die Sogwirkung der Bluteiweiße, vor allem des Albumins aus der Leber. Er <b>hält</b> das Wasser im Gefäß.</li></ul>
-<p>Es tritt immer etwas mehr Wasser aus, als zurückkehrt. Diesen Rest sammeln die <b>Lymphgefäße</b> ein und bringen ihn in die Venen zurück. Dieses Gleichgewicht heißt <b>Starling-Mechanismus</b>. Vergleich: Ein Gartenschlauch mit feinen Löchern (Kapillare), ein Schwamm im Schlauch (Albumin) und ein Abfluss im Boden (Lymphe). Nass wird der Boden, wenn der Druck zu hoch, der Schwamm zu klein, die Löcher zu groß oder der Abfluss verstopft ist.</p>
-<p class="kt"><b>Merke:</b> Blutdruck in der Kapillare drückt Wasser hinaus, Albumin hält es fest, die Lymphe räumt den Rest auf.</p>
-<p><b>Warum schwellen gerade die Knöchel?</b> Im Stehen lastet die ganze Blutsäule vom Herzen bis zum Fuß auf den Beinvenen, der Druck ist unten am höchsten. Normalerweise pumpen die Wadenmuskeln das Blut beim Gehen nach oben (Muskelpumpe), und Venenklappen verhindern den Rückfluss. Beim bettlägerigen Patienten ist der tiefste Punkt nicht der Knöchel, sondern das <b>Kreuzbein</b> – dort müssen Sie dann suchen.</p>
-<p><b>Warum sieht man Ödeme erst spät?</b> Das Gewebe kann viel Wasser aufnehmen. Beidseitige Beinödeme fallen erst auf, wenn etwa 2–3 Liter zu viel im Körper sind. Vorher zeigt nur die Waage, dass etwas nicht stimmt.</p>
-<p class="kt"><b>Merke:</b> Ödeme folgen der Schwerkraft: beim Gehenden Knöchel, beim Liegenden Kreuzbein. Die Waage zeigt die Einlagerung früher als das Auge.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Jede Ursache lässt sich einem der vier Mechanismen zuordnen. Wer den Mechanismus kennt, versteht auch, welche Behandlung helfen kann.</p>
-<table><tr><th>Mechanismus</th><th>Was passiert</th><th>Beispiele</th></tr>
-<tr><td><b>1. Hydrostatischer Druck ↑</b></td><td>Blut staut sich vor einem Hindernis oder es ist zu viel Flüssigkeit im Kreislauf</td><td>Rechtsherzinsuffizienz, Niereninsuffizienz, akutes Nierenversagen, tiefe Venenthrombose (TVT), postthrombotisches Syndrom, chronisch-venöse Insuffizienz (CVI)</td></tr>
-<tr><td><b>2. Onkotischer Druck ↓</b></td><td>zu wenig Albumin im Blut (Hypalbuminämie)</td><td>Verlust über die Niere (nephrotisches Syndrom) oder den Darm (enterales Eiweißverlustsyndrom), zu wenig Bildung (Leberzirrhose), zu wenig Zufuhr (Malnutrition)</td></tr>
-<tr><td><b>3. Kapillarpermeabilität ↑</b></td><td>die Gefäßwand wird undicht, auch Eiweiß tritt aus</td><td>Entzündung (Erysipel), Allergie, Trauma, Verbrennung, Sepsis</td></tr>
-<tr><td><b>4. Lymphabfluss ↓</b></td><td>eiweißreiche Flüssigkeit bleibt liegen, das Gewebe verhärtet mit der Zeit</td><td>Lymphödem: angeboren (primär) oder nach Lymphknotenentfernung, Bestrahlung, durch Tumor (sekundär)</td></tr></table>
-<p class="kt"><b>Merke:</b> Vier Ursachen: Druck ↑, Eiweiß ↓, Wand undicht, Lymphe blockiert.</p>
-<p><b>Der Teufelskreis mit den Nieren:</b> Bei Herzinsuffizienz pumpt das Herz zu wenig in die Arterien, bei Leberzirrhose sind die Gefäße im Bauchraum stark erweitert. In beiden Fällen misst die Niere „zu wenig Blut“, obwohl der Körper voller Wasser ist. Sie aktiviert das <b>Renin-Angiotensin-Aldosteron-System (RAAS)</b>: Aldosteron lässt die Niere Natrium zurückhalten, und Wasser folgt dem Natrium. Das erhöht den Druck in den Kapillaren weiter – es entstehen noch mehr Ödeme. Daraus folgt die Therapie: wenig Kochsalz, Diuretika, und bei Zirrhose gezielt ein Gegenspieler des Aldosterons (Spironolacton).</p>
-<p class="kt"><b>Merke:</b> Wasser folgt dem Natrium. Darum steht bei kardialen, renalen und hepatischen Ödemen weniger Kochsalz vor weniger Trinken.</p>
-<p><b>Warum das nephrotische Syndrom die Augenlider anschwellen lässt:</b> Der niedrige Eiweißgehalt wirkt im ganzen Körper, nicht nur unten. Im Liegen verteilt sich die Flüssigkeit, und das lockere Gewebe der Augenlider gibt am leichtesten nach. Bei Herzinsuffizienz bestimmt dagegen der Venendruck den Ort: Die Ödeme sitzen unten.</p>
-<p><b>Warum Amlodipin dicke Knöchel macht:</b> Dihydropyridin-Kalziumantagonisten erweitern die Arteriolen, also den Zufluss, aber kaum die Venen, den Abfluss. Der Druck in der Kapillare steigt. Der Körper hat dabei <b>nicht</b> zu viel Wasser – deshalb helfen Diuretika kaum. NSAR (z. B. Ibuprofen) und Glukokortikoide machen Ödeme auf anderem Weg: Sie lassen die Niere Salz und Wasser zurückhalten.</p>
-<p class="kt"><b>Merke:</b> Amlodipin-Ödem = Umverteilung, nicht Überwässerung → Dosis senken oder wechseln statt Diuretikum.</p>
-<p><b>Sonderformen, die nur wie Ödeme aussehen:</b> Beim <b>Myxödem</b> lagern sich bei Schilddrüsenerkrankungen zuckerhaltige, wasserbindende Stoffe im Gewebe ein – generalisiert bei Unterfunktion (Hypothyreose), am Schienbein (prätibial) bei Morbus Basedow. Beim <b>Lipödem</b> ist das Fettgewebe an Beinen und oft Armen schmerzhaft vermehrt. In beiden Fällen lässt sich keine Delle drücken, weil kein frei verschiebbares Wasser da ist.</p>
-<p class="kt"><b>Merke:</b> Myxödem = eingelagerte Schleimstoffe, Lipödem = schmerzhaftes Fettgewebe; beide sind nicht eindrückbar.</p>` },
-    { h: '4. Klinik', html: `<p><b>Verteilung und Tempo</b> ordnen die Ursachen am schnellsten:</p>
-<table><tr><th></th><th>Beidseitig / generalisiert</th><th>Einseitig / lokalisiert</th></tr>
-<tr><td><b>Akut</b> (Stunden bis Tage)</td><td>akut dekompensierte Herzinsuffizienz, akutes Nierenversagen, nephrotisches Syndrom, Präeklampsie in der Schwangerschaft</td><td><b>TVT</b>, Erysipel, Trauma, rupturierte Baker-Zyste, allergische Reaktion</td></tr>
-<tr><td><b>Chronisch</b> (Wochen bis Jahre)</td><td>chronische Herz- oder Niereninsuffizienz, Leberzirrhose, Medikamente, Hypothyreose, Malnutrition, CVI beider Beine</td><td>CVI, postthrombotisches Syndrom, Lymphödem; Tumor im Becken, der Venen oder Lymphbahnen drückt</td></tr></table>
-<p>Der Grund: Eine Systemerkrankung (Herz, Niere, Leber, Eiweiß) betrifft beide Beine gleich. Ein einzelnes dickes Bein braucht eine Ursache <b>in diesem Bein</b> oder im Becken derselben Seite.</p>
-<p class="kt"><b>Merke:</b> Beidseitig = Systemerkrankung oder Medikament. Einseitig = lokale Ursache, und das ist eine TVT, bis das Gegenteil bewiesen ist.</p>
-<p><b>Welche Beschwerden dazugehören und warum:</b></p>
-<table><tr><th>Der Patient berichtet</th><th>Warum</th><th>Hinweis auf</th></tr>
-<tr><td>abends dicke Knöchel, morgens besser, Schuhe drücken</td><td>tagsüber steigt der Venendruck, nachts läuft das Wasser zurück</td><td>CVI, Herzinsuffizienz, Medikament</td></tr>
-<tr><td>Luftnot bei Belastung oder im Liegen, nachts häufiges Wasserlassen</td><td>Rückstau in die Lunge; nachts wird Ödemwasser ausgeschieden</td><td>Herzinsuffizienz</td></tr>
-<tr><td>morgens geschwollene Augenlider, schäumender Urin</td><td>Eiweißmangel im Blut; Eiweiß im Urin schäumt</td><td>nephrotisches Syndrom</td></tr>
-<tr><td>zunehmender Bauchumfang, Gelbsucht, blaue Flecken</td><td>Aszites durch Pfortaderhochdruck; die Leber bildet zu wenig Albumin und Gerinnungsfaktoren</td><td>Leberzirrhose</td></tr>
-<tr><td>plötzlich dickes, gespanntes, schmerzendes Bein</td><td>Thrombus verlegt den Abfluss</td><td>TVT</td></tr>
-<tr><td>Fieber, Schüttelfrost, scharf begrenzte heiße Rötung</td><td>bakterielle Entzündung macht die Kapillaren undicht</td><td>Erysipel</td></tr>
-<tr><td>Müdigkeit, Kältegefühl, Gewichtszunahme, Verstopfung</td><td>verlangsamter Stoffwechsel</td><td>Hypothyreose (Myxödem)</td></tr></table>
-<p class="kt"><b>Merke:</b> Luftnot → Herz; Lidödem und schäumender Urin → Niere; Bauch und Gelbsucht → Leber; plötzlicher einseitiger Schmerz → TVT.</p>
-<p>Bei sehr starker Einlagerung schwillt auch der Rumpf an, einschließlich Bauchhaut und Genitale: <b>Anasarka</b>. Das ist immer ein Grund für die stationäre Aufnahme.</p>
-<p class="kt"><b>Merke:</b> Anasarka = Ödeme des ganzen Körpers → stationär behandeln.</p>` },
-    { h: '5. Anamnese', html: `<p>Zuerst klären Sie Gefahr (TVT, Lungenembolie, Lungenödem), dann das betroffene Organ, dann Medikamente. Fragen Sie in Alltagssprache.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn, Ort</td><td>„Seit wann sind die Beine dick? Kam das plötzlich oder nach und nach? Ist nur ein Bein betroffen oder beide?“</td><td>plötzlich und einseitig → TVT</td></tr>
-<tr><td>Tagesverlauf</td><td>„Ist es abends schlimmer? Ist die Schwellung morgens weg? Haben Sie morgens dicke Augenlider?“</td><td>abends → Venen/Herz; Lider morgens → Niere</td></tr>
-<tr><td>Schmerz, Entzündung</td><td>„Tut das Bein weh? Ist es heiß oder rot? Hatten Sie Fieber? Haben Sie sich verletzt?“</td><td>TVT, Erysipel, Trauma</td></tr>
-<tr><td>Atmung, Herz</td><td>„Bekommen Sie schlecht Luft? Beim Treppensteigen oder in Ruhe? Mit wie vielen Kissen schlafen Sie? Haben Sie Schmerzen in der Brust?“</td><td>Herzinsuffizienz; plötzliche Luftnot mit einseitigem Bein → Lungenembolie</td></tr>
-<tr><td>Gewicht</td><td>„Haben Sie in den letzten Tagen zugenommen? Wie viel?“</td><td>schnelle Zunahme = Wasser, nicht Fett (über 2 kg in 3 Tagen ist ein Warnzeichen)</td></tr>
-<tr><td>Niere</td><td>„Schäumt der Urin? Lassen Sie weniger Wasser als sonst? Sind Nierenprobleme bekannt?“</td><td>Proteinurie, Nierenversagen</td></tr>
-<tr><td>Leber</td><td>„Wie viel Alkohol trinken Sie, an wie vielen Tagen? Ist der Bauch dicker geworden? Hatten Sie eine Leberentzündung?“</td><td>Zirrhose</td></tr>
-<tr><td><b>Medikamente</b></td><td>„Welche Medikamente nehmen Sie, auch ohne Rezept? Schmerzmittel? Wurde in den letzten Wochen etwas neu begonnen oder erhöht?“</td><td>Amlodipin, NSAR, Glukokortikoide, Glitazone (Pioglitazon), Pregabalin/Gabapentin, Östrogene, Minoxidil</td></tr>
-<tr><td>Thromboserisiko</td><td>„Sind Sie kürzlich operiert worden, lange gereist oder gelegen? Hatten Sie schon eine Thrombose? Nehmen Sie die Pille? Haben Sie eine Krebserkrankung?“</td><td>Wells-Score</td></tr>
-<tr><td>Lymphabfluss</td><td>„Wurden Ihnen Lymphknoten entfernt? Wurden Sie bestrahlt?“</td><td>sekundäres Lymphödem</td></tr>
-<tr><td>Schwangerschaft</td><td>„Könnten Sie schwanger sein? Haben Sie Kopfschmerzen oder Sehstörungen?“</td><td>Präeklampsie (Blutdruck ≥ 140/90 mmHg mit Eiweiß im Urin oder Organschaden nach der 20. Woche)</td></tr>
-<tr><td>Ernährung</td><td>„Haben Sie ungewollt abgenommen? Haben Sie lange Durchfall?“</td><td>Malnutrition, Eiweißverlust über den Darm, Tumor</td></tr></table>
-<p class="kt"><b>Merke:</b> Die Medikamentenfrage ist Pflicht: Ein Ödem durch Amlodipin oder NSAR erkennt man nur, wenn man danach fragt.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Ödeme“ → „Wassereinlagerungen“; „Diuretikum“ → „Wassertablette, die mehr Urin ausscheiden lässt“; „Proteinurie“ → „Eiweiß im Urin“; „tiefe Beinvenenthrombose“ → „Blutgerinnsel in einer tiefen Beinvene“. In der Akte steht dann: „Seit 3 Wochen progrediente, symmetrische Unterschenkelödeme, abends betont, Gewichtszunahme 5 kg, NYHA III, Orthopnoe mit 3 Kissen. Kein Schmerz, kein Fieber. Amlodipin vor 4 Wochen von 5 auf 10 mg erhöht.“</p>
-<p class="kt"><b>Merke:</b> Immer Dauer, Seite, Gewichtsverlauf, Luftnot und Medikamente dokumentieren.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst Vitalwerte:</b> Blutdruck, Puls, Atemfrequenz, Sauerstoffsättigung, Temperatur und das <b>Gewicht</b>. Das Aufnahmegewicht ist der Vergleichswert für die ganze Behandlung – fehlt es, können Sie später nicht beurteilen, ob das Diuretikum wirkt.</p>
-<p><b>Eindrückbarkeit prüfen – Schritt für Schritt:</b></p>
-<ol><li>Patient liegt, beide Beine sind frei (Socken aus). Fragen Sie: „Tut es hier weh?“, bevor Sie drücken.</li>
-<li>Beide Beine vergleichen: Umfang, Farbe, Haut, Füße mitbetroffen?</li>
-<li>Mit dem Daumen am Innenknöchel und auf der Vorderkante des Schienbeins etwa 5–10 Sekunden fest drücken. Dort liegt Knochen direkt unter der Haut, das Wasser kann nur zur Seite weichen.</li>
-<li>Loslassen und mit dem Finger über die Stelle streichen: Bleibt eine <b>Delle</b>, ist das Ödem eindrückbar. Sie füllt sich in Sekunden bis Minuten wieder.</li>
-<li>Höhe festhalten: nur Knöchel, Unterschenkel, Oberschenkel, Rumpf? Beim liegenden Patienten zusätzlich über dem Kreuzbein drücken.</li></ol>
+    { h: '1. Einführung', html: `<p>Ein <b>Ödem</b> ist eine Schwellung durch zu viel Flüssigkeit im <b>Interstitium</b>, dem Raum zwischen den Zellen. Flüssigkeit in einer Körperhöhle heißt Erguss: <b>Aszites</b> (Bauch) oder <b>Pleuraerguss</b> (zwischen Lunge und Brustwand).</p>
+<p><b>Ein Ödem ist ein Symptom, keine Diagnose.</b> Suchen Sie die Ursache: Sie kann harmlos sein (langes Stehen, Blutdruckmittel) oder gefährlich (Thrombose, Herzversagen).</p>
+<p class="kt"><b>Merke:</b> Drei Startfragen: Ein- oder beidseitig? Akut oder chronisch? Eindrückbar oder nicht?</p>` },
+    { h: '2. Grundlagen', html: `<p>Drei Kräfte bestimmen, wo das Wasser bleibt (<b>Starling-Mechanismus</b>):</p>
+<ul><li><b>Hydrostatischer Druck:</b> Der Blutdruck in der Kapillare drückt Wasser ins Gewebe.</li>
+<li><b>Onkotischer Druck:</b> Bluteiweiße, vor allem Albumin aus der Leber, halten Wasser im Gefäß.</li>
+<li><b>Lymphgefäße</b> bringen den Rest in die Venen zurück.</li></ul>
+<p><b>Warum die Knöchel?</b> Im Stehen ist der Venendruck unten am höchsten. Beim Liegenden ist das <b>Kreuzbein</b> der tiefste Punkt.</p>
+<p>Beidseitige Beinödeme sieht man erst ab etwa 2–3 Litern Einlagerung, die Waage zeigt sie früher.</p>
+<p class="kt"><b>Merke:</b> Ödeme folgen der Schwerkraft: beim Gehenden Knöchel, beim Liegenden Kreuzbein.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Mechanismus</th><th>Was passiert</th><th>Beispiele</th></tr>
+<tr><td><b>1. Hydrostatischer Druck ↑</b></td><td>Blutstau oder zu viel Flüssigkeit</td><td>Rechtsherzinsuffizienz, Nierenversagen, tiefe Venenthrombose (TVT), postthrombotisches Syndrom, chronisch-venöse Insuffizienz (CVI)</td></tr>
+<tr><td><b>2. Onkotischer Druck ↓</b></td><td>Zu wenig Albumin (Hypalbuminämie)</td><td>Nephrotisches Syndrom, enterales Eiweißverlustsyndrom, Leberzirrhose, Malnutrition</td></tr>
+<tr><td><b>3. Kapillarpermeabilität ↑</b></td><td>Gefäßwand undicht</td><td>Erysipel, Allergie, Trauma, Verbrennung, Sepsis</td></tr>
+<tr><td><b>4. Lymphabfluss ↓</b></td><td>Eiweißreiche Flüssigkeit bleibt liegen, Gewebe verhärtet</td><td>Lymphödem: angeboren (primär) oder nach Lymphknotenentfernung, Bestrahlung, durch Tumor (sekundär)</td></tr></table>
+<ul><li><b>Teufelskreis der Niere:</b> Bei Herzinsuffizienz und Zirrhose misst die Niere „zu wenig Blut“ und aktiviert das <b>RAAS</b>. Aldosteron hält Natrium zurück, Wasser folgt. Darum hilft wenig Kochsalz.</li>
+<li><b>Lidödem bei Eiweißmangel:</b> Das lockere Lidgewebe gibt zuerst nach.</li>
+<li><b>Amlodipin</b> erweitert die Arteriolen, aber kaum die Venen. Der Kapillardruck steigt ohne Überwässerung, daher helfen Diuretika kaum.</li>
+<li><b>NSAR und Glukokortikoide</b> lassen die Niere Salz und Wasser zurückhalten.</li>
+<li><b>Myxödem:</b> wasserbindende Stoffe im Gewebe, generalisiert bei Hypothyreose, am Schienbein (prätibial) bei Morbus Basedow.</li>
+<li><b>Lipödem:</b> schmerzhaft vermehrtes Fettgewebe.</li></ul>
+<p class="kt"><b>Merke:</b> Vier Ursachen: Druck hoch, Eiweiß niedrig, Wand undicht, Lymphe blockiert.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th></th><th>Beidseitig</th><th>Einseitig</th></tr>
+<tr><td><b>Akut</b> (Stunden bis Tage)</td><td>Dekompensierte Herzinsuffizienz, akutes Nierenversagen, nephrotisches Syndrom, Präeklampsie</td><td><b>TVT</b>, Erysipel, Trauma, rupturierte Baker-Zyste, Allergie</td></tr>
+<tr><td><b>Chronisch</b> (Wochen bis Jahre)</td><td>Herz- oder Niereninsuffizienz, Zirrhose, Medikamente, Hypothyreose, Malnutrition, CVI</td><td>CVI, postthrombotisches Syndrom, Lymphödem, Beckentumor</td></tr></table>
+<table><tr><th>Beschwerde</th><th>Warum</th><th>Hinweis auf</th></tr>
+<tr><td>Abends dicke Knöchel, morgens besser</td><td>Nachts läuft das Wasser zurück</td><td>CVI, Herzinsuffizienz, Medikament</td></tr>
+<tr><td>Luftnot, nachts häufiges Wasserlassen</td><td>Rückstau in die Lunge; Ödemwasser wird nachts ausgeschieden</td><td>Herzinsuffizienz</td></tr>
+<tr><td>Morgens dicke Lider, schäumender Urin</td><td>Eiweiß geht in den Urin verloren</td><td>Nephrotisches Syndrom</td></tr>
+<tr><td>Dicker Bauch, Gelbsucht, blaue Flecken</td><td>Pfortaderhochdruck, wenig Lebereiweiß</td><td>Zirrhose</td></tr>
+<tr><td>Müdigkeit, Kältegefühl</td><td>Langsamer Stoffwechsel</td><td>Hypothyreose</td></tr></table>
+<p><b>Anasarka:</b> Ödeme am ganzen Körper, immer stationär behandeln.</p>
+<p class="kt"><b>Merke:</b> Beidseitig = Systemerkrankung oder Medikament. Akut einseitig = TVT, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann? Plötzlich? Ein Bein oder beide?“</td><td>Plötzlich, einseitig: TVT</td></tr>
+<tr><td>„Abends schlimmer? Morgens dicke Augenlider?“</td><td>Abends: Venen, Herz. Lider: Niere</td></tr>
+<tr><td>„Schmerzen? Heiß oder rot? Fieber? Verletzung?“</td><td>TVT, Erysipel, Trauma</td></tr>
+<tr><td>„Bekommen Sie schlecht Luft? Mit wie vielen Kissen schlafen Sie?“</td><td>Herzinsuffizienz; plötzlich mit dickem Bein: Lungenembolie</td></tr>
+<tr><td>„Haben Sie in den letzten Tagen zugenommen?“</td><td>Über 2 kg in 3 Tagen = Wasser, Warnzeichen</td></tr>
+<tr><td>„Schäumt der Urin? Weniger Urin?“</td><td>Proteinurie, Nierenversagen</td></tr>
+<tr><td>„Wie viel Alkohol trinken Sie? Ist der Bauch dicker?“</td><td>Zirrhose</td></tr>
+<tr><td><b>„Welche Medikamente nehmen Sie, auch ohne Rezept? Etwas neu oder erhöht?“</b></td><td>Amlodipin, NSAR, Glukokortikoide, Pioglitazon, Pregabalin/Gabapentin, Östrogene, Minoxidil</td></tr>
+<tr><td>„Operation, lange Reise, frühere Thrombose, Pille, Krebs?“</td><td>Thromboserisiko</td></tr>
+<tr><td>„Wurden Lymphknoten entfernt oder bestrahlt?“</td><td>Sekundäres Lymphödem</td></tr>
+<tr><td>„Könnten Sie schwanger sein? Kopfschmerzen, Sehstörungen?“</td><td>Präeklampsie: nach der 20. Woche ≥ 140/90 mmHg mit Eiweiß im Urin oder Organschaden</td></tr>
+<tr><td>„Abgenommen? Lange Durchfall?“</td><td>Malnutrition, Eiweißverlust, Tumor</td></tr></table>
+<p class="kt"><b>Merke:</b> Die Medikamentenfrage ist Pflicht.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte und Gewicht:</b> Das Aufnahmegewicht ist der Vergleichswert für die Behandlung.</li>
+<li><b>Ansehen:</b> beide Beine frei; Umfang, Farbe, Haut und Füße vergleichen.</li>
+<li><b>Drücken:</b> nach Schmerz fragen, dann 5–10 Sekunden mit dem Daumen auf Innenknöchel und Schienbein. Bleibt eine <b>Delle</b>, ist das Ödem eindrückbar.</li>
+<li><b>Höhe notieren:</b> Knöchel, Unterschenkel, Oberschenkel, Rumpf. Beim Liegenden auch das Kreuzbein drücken.</li>
+<li><b>Umfang messen:</b> 10 cm unterhalb der Tuberositas tibiae. Mehr als 3 cm Unterschied ist ein TVT-Punkt.</li>
+<li><b>Stemmer-Zeichen:</b> Lässt sich an der 2. Zehe keine Hautfalte abheben, ist es positiv: Lymphödem. Negativ schließt ein frühes nicht aus.</li></ol>
 <table><tr><th>Befund</th><th>Bedeutung</th></tr>
-<tr><td>eindrückbar, weich</td><td>kardial, renal, hepatisch, venös, medikamentös – eiweißarmes, verschiebbares Wasser</td></tr>
-<tr><td>nicht eindrückbar, prall-hart</td><td>Lymphödem im späten Stadium: Eiweiß hat das Gewebe verhärtet (Fibrose). <b>Im Frühstadium ist auch das Lymphödem noch eindrückbar.</b></td></tr>
-<tr><td>nicht eindrückbar, teigig</td><td>Myxödem</td></tr>
-<tr><td>keine Delle, Druck schmerzt, Füße schlank</td><td>Lipödem</td></tr></table>
-<p class="kt"><b>Merke:</b> Delle am Schienbein = verschiebbares Wasser. Keine Delle = spätes Lymphödem, Myxödem oder Lipödem.</p>
-<p><b>Stemmer-Zeichen:</b> Versuchen Sie, an der Oberseite der 2. Zehe eine Hautfalte abzuheben. Gelingt es nicht, ist das Zeichen <b>positiv</b> und spricht für ein Lymphödem. Ein negatives Zeichen schließt es im Frühstadium nicht aus. Weitere Lymphödem-Zeichen: Schwellung von Zehen und Fußrücken, kastenförmige Zehen (Kastenzehen), tiefe Querfalten.</p>
-<p><b>Umfang messen:</b> Mit dem Maßband an beiden Beinen an derselben Stelle, für den Wells-Score 10 cm unterhalb der Tuberositas tibiae (Knochenvorsprung unter der Kniescheibe). Ein Unterschied von <b>mehr als 3 cm</b> zählt als Punkt für eine TVT. Schreiben Sie die Messhöhe auf, sonst ist die Kontrolle wertlos.</p>
-<p><b>TVT-Druckpunkte:</b> Wadenschmerz beim Hochziehen des Fußes (Homans), beim Zusammendrücken der Wade (Meyer) und bei Druck auf die innere Fußsohle (Payr). Diese Zeichen werden in der Prüfung gern gefragt, sind aber unzuverlässig: Sie können eine Thrombose weder beweisen noch ausschließen.</p>
-<p class="kt"><b>Merke:</b> Stemmer positiv = Lymphödem. Umfangsdifferenz über 3 cm = TVT-Punkt. Homans, Meyer und Payr kennen, sich aber nie darauf verlassen.</p>
-<p><b>Danach die Organe absuchen</b> – das Ödem zeigt, <i>dass</i> etwas nicht stimmt, der übrige Körper zeigt, <i>was</i>:</p>
-<table><tr><th>Region</th><th>Was Sie tun</th><th>Befund und Bedeutung</th></tr>
-<tr><td>Hals</td><td>Oberkörper 45° hoch, Kopf leicht zur Seite, Halsvenen ansehen; dann etwa 10 Sekunden auf den rechten Oberbauch drücken</td><td>gestaute Halsvenen, hepatojugulärer Reflux (Vene füllt sich beim Drücken und bleibt voll) → Rechtsherzinsuffizienz</td></tr>
-<tr><td>Lunge, Herz</td><td>basal beidseits abhören und abklopfen; Herztöne</td><td>feuchte Rasselgeräusche → Lungenstauung; Dämpfung → Pleuraerguss; 3. Herzton oder Herzgeräusch → Herzerkrankung</td></tr>
-<tr><td>Haut, Augen</td><td>Skleren, Hände, Oberkörper ansehen</td><td>Leberhautzeichen (Spider naevi, Palmarerythem), Ikterus → Zirrhose; Lidödeme → Niere</td></tr>
-<tr><td>Bauch</td><td>Flanken abklopfen, Patient auf die Seite drehen, erneut klopfen</td><td>wandernde Dämpfung → Aszites; vergrößerte, druckschmerzhafte Leber → Stauungsleber</td></tr>
-<tr><td>Beinhaut</td><td>Innenknöchel ansehen</td><td>braune Verfärbung (Hyperpigmentierung), Verhärtung, Ulcus cruris → CVI; scharf begrenzte Rötung und eine Eintrittspforte zwischen den Zehen → Erysipel</td></tr>
-<tr><td>Fußpulse</td><td>A. dorsalis pedis und A. tibialis posterior tasten</td><td>fehlen sie, erst den Knöchel-Arm-Index messen, <b>bevor</b> Kompression verordnet wird</td></tr>
-<tr><td>Leiste, Becken</td><td>Lymphknoten tasten</td><td>Knoten bei Tumor oder Infektion; bei unklarem einseitigem Ödem an einen Beckentumor denken</td></tr></table>
-<p><b>So wird es dokumentiert:</b> „Symmetrische, eindrückbare Unterschenkelödeme bis Knie, Stemmer negativ, Waden weich, kein Druckschmerz, Fußpulse beidseits tastbar. Halsvenen bei 45° gestaut, hepatojugulärer Reflux positiv, feuchte Rasselgeräusche basal beidseits.“</p>
-<p class="kt"><b>Merke:</b> Nach dem Bein immer Halsvenen, Lunge, Leber, Bauch und Fußpulse untersuchen – dort steht die Ursache.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Weg A – akutes einseitiges Bein: zuerst die TVT klären, noch am selben Tag.</b> Der <b>Wells-Score</b> schätzt am Bett die Wahrscheinlichkeit (Kriterien → Thema tiefe Venenthrombose). Warum nicht gleich D-Dimere bei jedem? D-Dimere sind Abbauprodukte von Gerinnseln. Sie steigen auch bei Infekt, Operation, Tumor, Schwangerschaft und im Alter. Ein negativer Wert schließt eine TVT bei niedriger Wahrscheinlichkeit aus; ein positiver beweist nichts.</p>
-<ul><li>Wells 0–1 Punkt → D-Dimere. Negativ: TVT praktisch ausgeschlossen. Positiv: Kompressionssonographie.</li>
-<li>Wells ≥ 2 Punkte → direkt <b>Kompressionssonographie</b>. Der Untersucher drückt mit dem Schallkopf auf die Vene. Eine gesunde Vene fällt zusammen; mit Thrombus bleibt sie offen.</li></ul>
-<p class="kt"><b>Merke:</b> Niedriges Risiko → D-Dimere; hohes Risiko → sofort Ultraschall. Nicht komprimierbare Vene = Thrombose.</p>
-<p><b>Weg B – beidseitige Ödeme: systematisch Herz, Niere, Leber, Eiweiß und Schilddrüse prüfen.</b> Das Labor ordnen Sie bei der Aufnahme an, die Pflege nimmt es oft schon mit dem Zugang ab.</p>
-<table><tr><th>Untersuchung</th><th>Warum</th><th>Wie das Ergebnis weiterführt</th></tr>
-<tr><td>NT-proBNP</td><td>steigt, wenn die Herzkammern gedehnt werden</td><td>unter 125 pg/ml (akute Luftnot: unter 300 pg/ml) → Herzinsuffizienz unwahrscheinlich; erhöht → Echokardiographie. Auch Niereninsuffizienz, Vorhofflimmern und Alter erhöhen den Wert, starkes Übergewicht senkt ihn</td></tr>
-<tr><td>Kreatinin, geschätzte glomeruläre Filtrationsrate (eGFR), Elektrolyte</td><td>Nierenfunktion; Ausgangswert vor Diuretika</td><td>Anstieg → Nierenversagen? Kalium und Natrium bestimmen, welches Diuretikum möglich ist</td></tr>
-<tr><td>Albumin, Gesamteiweiß</td><td>onkotischer Druck</td><td>niedrig → drei Fragen: über die Niere verloren, in der Leber nicht gebildet, zu wenig aufgenommen?</td></tr>
-<tr><td><b>Urinstix</b>, Albumin- bzw. Protein-Kreatinin-Quotient im Spontanurin</td><td>Eiweißverlust über die Niere; einfach, schnell, oft vergessen</td><td>Proteinurie &gt; 3,5 g/Tag und Serumalbumin &lt; 30 g/l → nephrotisches Syndrom; zusätzlich Blut im Urin → Glomerulonephritis</td></tr>
-<tr><td>Leberwerte, INR, Bilirubin</td><td>Leberschaden und Syntheseleistung</td><td>Albumin niedrig und INR hoch → Zirrhose</td></tr>
-<tr><td>TSH</td><td>Hypothyreose, Basedow</td><td>hoch → Unterfunktion; niedrig mit prätibialer Schwellung → Basedow</td></tr>
-<tr><td>Blutbild, CRP</td><td>Anämie (verschlechtert Herzinsuffizienz), Entzündung</td><td>CRP hoch und Rötung → Erysipel</td></tr></table>
-<p class="kt"><b>Merke:</b> Beidseitige Ödeme = NT-proBNP + Kreatinin + Albumin + Leberwerte + TSH + <b>Urin auf Eiweiß</b>. Der Urinstix wird am häufigsten vergessen.</p>
-<p><b>Apparative Untersuchungen nach Verdacht:</b> <b>EKG</b> und <b>Echokardiographie</b> (Pumpfunktion, Klappen, Druck im rechten Herzen) bei Herzverdacht; <b>Röntgen-Thorax</b> bei Luftnot (Stauung, Erguss); <b>Abdomensonographie</b> für Leber, Aszites, Nieren, Harnstau und die untere Hohlvene; bei unklarem einseitigem Ödem CT oder MRT des Beckens (Tumor? Beckenvenenthrombose?). Die Sonographie braucht keine Strahlung und keine Vorbereitung; für das Abdomen sollte der Patient möglichst nüchtern sein, weil Darmgas die Sicht stört. Vor einem CT mit Kontrastmittel prüfen Sie Kreatinin, TSH und Allergien.</p>
-<p><b>Das Muster im Überblick:</b></p>
-<table><tr><th></th><th>Kardial</th><th>Nephrotisch</th><th>Hepatisch</th></tr>
-<tr><td>Halsvenen</td><td>gestaut</td><td>nicht gestaut</td><td>meist nicht gestaut</td></tr>
-<tr><td>Albumin</td><td>meist normal</td><td>stark ↓</td><td>↓</td></tr>
-<tr><td>Urineiweiß</td><td>keines oder wenig</td><td>massiv</td><td>keines oder wenig</td></tr>
-<tr><td>NT-proBNP</td><td>↑↑</td><td>normal oder leicht ↑</td><td>normal oder leicht ↑</td></tr>
-<tr><td>Führender Ort</td><td>Beine, Lunge</td><td>Lider, dann überall</td><td>Bauch (Aszites) vor den Beinen</td></tr></table>
-<p class="kt"><b>Merke:</b> Gestaute Halsvenen trennen Herz von Niere und Leber: Beim Eiweißmangel sind sie nicht gestaut.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Die häufigste Prüfungsfrage lautet: „Wie unterscheiden Sie …?“ Nennen Sie dann je Krankheit <b>ein</b> Merkmal, das nur dort passt.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Tiefe Venenthrombose</td><td>akut, einseitig, ziehender Schmerz, bläulich-rot (livide), nicht scharf begrenzt; Vene im Ultraschall nicht komprimierbar</td></tr>
-<tr><td>Erysipel</td><td>scharf begrenzte, heiße Rötung, <b>Fieber und Schüttelfrost</b>, CRP ↑, Eintrittspforte (oft Fußpilz)</td></tr>
-<tr><td>Rupturierte Baker-Zyste</td><td>plötzlicher Schmerz in Kniekehle und Wade bei bekannter Arthrose oder Rheuma; Sonographie zeigt die Zyste</td></tr>
-<tr><td>Muskelfaserriss</td><td>Schmerz genau bei einer Bewegung, Bluterguss, lokaler Druckpunkt</td></tr>
-<tr><td>Chronisch-venöse Insuffizienz</td><td>abends schlimmer, Krampfadern, braune Haut und Ulkus am Innenknöchel</td></tr>
-<tr><td>Lymphödem</td><td>Zehen und Fußrücken betroffen, <b>Stemmer positiv</b>, oft einseitig, spät hart</td></tr>
-<tr><td>Lipödem</td><td>fast nur Frauen, immer symmetrisch, druckschmerzhaft, blaue Flecken, <b>Füße frei</b>, Stemmer negativ</td></tr>
-<tr><td>Kardiales Ödem</td><td>gestaute Halsvenen, Luftnot, NT-proBNP ↑</td></tr>
-<tr><td>Nephrotisches Syndrom</td><td>Lidödeme, schäumender Urin, Proteinurie &gt; 3,5 g/Tag</td></tr>
+<tr><td>Eindrückbar, weich</td><td>Herz, Niere, Leber, Venen, Medikament</td></tr>
+<tr><td>Nicht eindrückbar, hart; Kastenzehen</td><td>Spätes Lymphödem (Fibrose). <b>Früh ist es noch eindrückbar.</b></td></tr>
+<tr><td>Nicht eindrückbar, teigig</td><td>Myxödem</td></tr>
+<tr><td>Keine Delle, Druckschmerz, Füße schlank</td><td>Lipödem</td></tr></table>
+<p><b>Homans, Meyer, Payr</b> (Wadenschmerz bei Fußhebung, Wadendruck, Fußsohlendruck) sind unzuverlässig.</p>
+<table><tr><th>Region</th><th>Befund und Bedeutung</th></tr>
+<tr><td>Hals, Oberkörper 45°</td><td>Gestaute Halsvenen; hepatojugulärer Reflux (etwa 10 Sekunden auf den rechten Oberbauch drücken): Rechtsherzinsuffizienz</td></tr>
+<tr><td>Lunge, Herz</td><td>Feuchte Rasselgeräusche: Stauung. Dämpfung: Pleuraerguss. 3. Herzton: Herzerkrankung</td></tr>
+<tr><td>Haut, Bauch</td><td>Spider naevi, Palmarerythem, Ikterus, wandernde Dämpfung (Aszites): Zirrhose</td></tr>
+<tr><td>Beinhaut</td><td>Braun, verhärtet, Ulcus cruris: CVI. Scharfe Rötung, Wunde zwischen den Zehen: Erysipel</td></tr>
+<tr><td>Fußpulse</td><td>Fehlen sie: erst Knöchel-Arm-Index, <b>dann</b> über Kompression entscheiden</td></tr>
+</table>
+<p class="kt"><b>Merke:</b> Nach dem Bein immer Halsvenen, Lunge, Leber, Bauch und Fußpulse untersuchen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Weg A – akutes einseitiges Bein: TVT noch am selben Tag klären.</b> Zuerst den Wells-Score bestimmen (Kriterien → Thema tiefe Venenthrombose).</p>
+<ul><li><b>Wells 0–1:</b> D-Dimere. Negativ: TVT praktisch ausgeschlossen. Positiv: Kompressionssonographie, denn auch Infekt, Operation, Tumor, Schwangerschaft und Alter erhöhen sie.</li>
+<li><b>Wells ≥ 2:</b> direkt <b>Kompressionssonographie</b>. Eine Vene mit Thrombus lässt sich nicht zusammendrücken.</li></ul>
+<p><b>Weg B – beidseitige Ödeme:</b></p>
+<table><tr><th>Untersuchung</th><th>Ergebnis</th></tr>
+<tr><td>NT-proBNP</td><td>&lt; 125 pg/ml (akute Luftnot: &lt; 300 pg/ml): Herzinsuffizienz unwahrscheinlich. Erhöht: Echo. Niereninsuffizienz, Vorhofflimmern, Alter erhöhen, Übergewicht senkt</td></tr>
+<tr><td>Kreatinin, eGFR, Elektrolyte</td><td>Nierenversagen? Ausgangswert vor Diuretika</td></tr>
+<tr><td>Albumin</td><td>Niedrig: Verlust, zu wenig Bildung oder Zufuhr?</td></tr>
+<tr><td><b>Urinstix</b>, Protein-Kreatinin-Quotient</td><td>Proteinurie &gt; 3,5 g/Tag und Serumalbumin &lt; 30 g/l: nephrotisches Syndrom. Dazu Blut: Glomerulonephritis</td></tr>
+<tr><td>Leberwerte, INR, Bilirubin</td><td>Albumin niedrig, INR hoch: Zirrhose</td></tr>
+<tr><td>TSH</td><td>Hoch: Unterfunktion. Niedrig mit prätibialer Schwellung: Basedow</td></tr>
+</table>
+<p><b>Apparativ:</b> EKG und Echokardiographie bei Herzverdacht, Röntgen-Thorax bei Luftnot, Abdomensonographie für Leber, Aszites und Nieren. Unklares einseitiges Ödem: CT oder MRT des Beckens (Tumor, Beckenvenenthrombose?).</p>
+<p class="kt"><b>Merke:</b> Bei beidseitigen Ödemen nie den Urinstix vergessen.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>Tiefe Venenthrombose</td><td>Akut, einseitig, livide; Vene nicht komprimierbar</td></tr>
+<tr><td>Erysipel</td><td>Scharf begrenzte heiße Rötung, <b>Fieber, Schüttelfrost</b>, CRP ↑, oft Fußpilz</td></tr>
+<tr><td>Rupturierte Baker-Zyste</td><td>Plötzlicher Schmerz in der Kniekehle bei Arthrose oder Rheuma; Sonographie</td></tr>
+<tr><td>Muskelfaserriss</td><td>Schmerz bei einer Bewegung, Bluterguss</td></tr>
+<tr><td>Chronisch-venöse Insuffizienz</td><td>Abends schlimmer, Krampfadern, braune Haut, Ulkus am Innenknöchel</td></tr>
+<tr><td>Lymphödem</td><td>Zehen und Fußrücken dick, <b>Stemmer positiv</b></td></tr>
+<tr><td>Lipödem</td><td>Fast nur Frauen, symmetrisch, Schmerz, blaue Flecken, <b>Füße frei</b>, Stemmer negativ</td></tr>
+<tr><td>Kardiales Ödem</td><td>Gestaute Halsvenen, Luftnot, NT-proBNP ↑</td></tr>
+<tr><td>Nephrotisches Syndrom</td><td>Lidödeme, schäumender Urin, Albumin stark ↓, Halsvenen nicht gestaut</td></tr>
 <tr><td>Hepatisches Ödem</td><td>Aszites führt, Leberhautzeichen, INR ↑</td></tr>
-<tr><td>Myxödem</td><td>teigig, keine Delle, TSH verändert</td></tr>
-<tr><td>Medikamentenödem</td><td>zeitlicher Zusammenhang mit neuem Mittel oder höherer Dosis, sonst unauffällige Befunde</td></tr>
-<tr><td>Angioödem (Quincke-Ödem)</td><td>Lippen, Lider, Zunge schwellen in Minuten bis Stunden; Atemweg in Gefahr</td></tr></table>
-<p class="kt"><b>Merke:</b> Lymphödem: Füße dick, Stemmer positiv. Lipödem: Füße schlank, Stemmer negativ, Schmerz. TVT: livide ohne Fieber. Erysipel: hochrot mit Fieber.</p>` },
-    { h: '9. Therapie', html: `<p><b>Grundsatz: Sie behandeln die Ursache, nicht das Ödem.</b> Ein Diuretikum hilft nur, wenn der Körper zu viel Salz und Wasser enthält – also bei Herz, Niere und Leber. Bei Venenleiden, Lymphödem, Lipödem, Entzündung und Amlodipin ist es der falsche Weg: Es entzieht dem Blut Wasser, das Ödem bleibt, und der Patient wird schwindlig oder entwickelt ein Nierenversagen.</p>
+<tr><td>Myxödem</td><td>Teigig, keine Delle, TSH verändert</td></tr>
+<tr><td>Medikamentenödem</td><td>Beginn nach neuem Mittel oder höherer Dosis</td></tr>
+<tr><td>Angioödem (Quincke-Ödem)</td><td>Lippen, Lider, Zunge in Minuten bis Stunden; Atemweg in Gefahr</td></tr></table>
+<p class="kt"><b>Merke:</b> Lymphödem: Füße dick, Stemmer positiv. Lipödem: Füße schlank, Stemmer negativ.</p>` },
+    { h: '9. Therapie', html: `<p><b>Behandeln Sie die Ursache.</b> Diuretika helfen nur bei Überwässerung (Herz, Niere, Leber). Bei CVI, Lymphödem, Lipödem und Amlodipin schaden sie (Schwindel, Nierenversagen).</p>
 <table><tr><th>Ursache</th><th>Behandlung</th><th>Warum</th></tr>
-<tr><td><b>Herzinsuffizienz</b></td><td>Schleifendiuretikum, Kochsalz einschränken, dazu die prognoseverbessernde Therapie (→ Thema Herzinsuffizienz)</td><td>Das Diuretikum lindert Beschwerden, die übrigen Mittel verlängern das Leben</td></tr>
-<tr><td><b>Nephrotisches Syndrom</b></td><td>Kochsalz einschränken, Schleifendiuretikum (oft höhere Dosis), ACE-Hemmer oder Sartan, Grunderkrankung mit der Nephrologie behandeln, Thromboserisiko beachten</td><td>ACE-Hemmer/Sartane senken den Druck im Nierenfilter und damit den Eiweißverlust</td></tr>
-<tr><td><b>Leberzirrhose mit Aszites</b></td><td>Kochsalz einschränken, <b>Spironolacton</b> als Basis, bei Bedarf plus Furosemid; große Mengen punktieren</td><td>Aldosteron ist hier der Motor der Salzretention</td></tr>
-<tr><td><b>TVT</b></td><td>Antikoagulation, z. B. Rivaroxaban 15 mg 2×/Tag für 21 Tage, danach 20 mg 1×/Tag; sofort aufstehen lassen; Kompression (→ Thema tiefe Venenthrombose)</td><td>verhindert Wachstum des Thrombus und Lungenembolie</td></tr>
-<tr><td><b>CVI, postthrombotisch</b></td><td>Kompression, Bewegung, Hochlagern, Hautpflege; Krampfadern behandeln</td><td>Druck von außen ersetzt die schwachen Venenklappen</td></tr>
-<tr><td><b>Lymphödem</b></td><td><b>komplexe physikalische Entstauungstherapie</b>: manuelle Lymphdrainage, Kompression, Bewegung, Hautpflege, Anleitung zur Selbstbehandlung</td><td>Eiweiß muss abtransportiert werden; Diuretika entziehen nur Wasser</td></tr>
-<tr><td><b>Lipödem</b></td><td>Kompression gegen Schmerz, Bewegung, Gewicht stabil halten; bei Leidensdruck Fettabsaugung (Liposuktion)</td><td>krankes Fettgewebe lässt sich nicht ausschwemmen</td></tr>
-<tr><td><b>Medikament</b></td><td>Dosis senken, absetzen oder wechseln; bei Amlodipin hilft oft die Kombination mit einem ACE-Hemmer oder Sartan</td><td>ACE-Hemmer erweitern auch die Venen und senken so den Kapillardruck</td></tr>
-<tr><td><b>Erysipel</b></td><td>Penicillin, Hochlagern, Eintrittspforte behandeln (→ Thema Erysipel)</td><td>Streptokokken</td></tr>
-<tr><td><b>Hypothyreose</b></td><td>Levothyroxin</td><td>Myxödem bildet sich langsam zurück</td></tr></table>
-<p class="kt"><b>Merke:</b> Diuretika nur bei Überwässerung (Herz, Niere, Leber). Nicht bei Lymphödem, Lipödem, CVI oder Amlodipin.</p>
-<p><b>Die Diuretika, die Sie beherrschen müssen:</b></p>
-<table><tr><th></th><th>Schleifendiuretikum (Furosemid, Torasemid)</th><th>Spironolacton</th></tr>
-<tr><td>Dosis</td><td>Furosemid 20–40 mg/Tag oral morgens oder Torasemid 5–10 mg/Tag. Bei akuter Stauung Furosemid i. v.: 20–40 mg, wenn der Patient bisher keines nimmt, sonst die 1- bis 2-fache orale Tagesdosis</td><td>Herzinsuffizienz 25–50 mg/Tag; Aszites 100 mg/Tag, steigerbar bis 400 mg/Tag, ggf. plus Furosemid 40 mg (bis 160 mg)</td></tr>
-<tr><td>Nebenwirkungen</td><td>Kalium ↓, Natrium ↓, Austrocknung, Blutdruckabfall, Kreatininanstieg, Gicht; Hörschaden bei schneller hoher i. v.-Gabe</td><td><b>Kalium ↑</b>, Brustvergrößerung beim Mann (Gynäkomastie)</td></tr>
-<tr><td>Kontraindikationen</td><td>Anurie, schwerer Kalium- oder Natriummangel, Volumenmangel, Coma hepaticum</td><td>Kalium &gt; 5,0 mmol/l, schwere Niereninsuffizienz, Anurie; Vorsicht mit ACE-Hemmer oder Sartan</td></tr>
-<tr><td>Überwachung</td><td colspan="2">täglich Gewicht (morgens, nüchtern, nach dem Toilettengang), Ein- und Ausfuhr, Blutdruck; Natrium, Kalium und Kreatinin zu Beginn alle 1–3 Tage, später seltener</td></tr></table>
-<p>Morgens geben, weil der Patient sonst nachts auf die Toilette muss – bei alten Menschen ein Sturzrisiko. <b>Wie schnell ausschwemmen?</b> Etwa 0,5–1 kg pro Tag. Bei Zirrhose ohne Beinödeme höchstens 0,5 kg/Tag, mit Beinödemen höchstens 1 kg/Tag: Aszites kehrt nur langsam ins Blut zurück, zu schnelles Entwässern führt zum Nierenversagen. Bei der ambulanten Einstellung genügt das wöchentliche Labor, bei hohen Dosen öfter.</p>
-<p class="kt"><b>Merke:</b> Furosemid senkt Kalium, Spironolacton hebt es. Steuerung über die Waage: 0,5–1 kg pro Tag.</p>
-<p><b>Große Aszitespunktion:</b> Werden mehr als 5 Liter abgelassen, bekommt der Patient Albumin i. v. (8 g je Liter), damit der Kreislauf nicht einbricht. Einzelheiten → Thema Leberzirrhose. Albumin-Infusionen allein, um Ödeme bei Eiweißmangel zu behandeln, sind dagegen keine Routine: Beim nephrotischen Syndrom ist das Albumin nach kurzer Zeit im Urin.</p>
-<p class="kt"><b>Merke:</b> Albumin gehört zur großen Aszitespunktion (&gt; 5 l), nicht zur Routinebehandlung von Beinödemen.</p>
-<p><b>Kompressionstherapie – vorher Fußpulse tasten.</b> Kontraindiziert ist sie laut Leitlinie (2026) bei:</p>
-<ul><li>fortgeschrittener peripherer arterieller Verschlusskrankheit (pAVK): Knöchel-Arm-Index &lt; 0,5, Knöchelarteriendruck &lt; 60 mmHg oder Zehendruck &lt; 30 mmHg – der Strumpf würde die letzte Durchblutung abdrücken,</li>
-<li>dekompensierter Herzinsuffizienz (NYHA III und IV) – das Wasser aus den Beinen würde das Herz überlasten,</li>
-<li>septischer Phlebitis und Phlegmasia coerulea dolens (Verschluss fast aller Beinvenen).</li></ul>
-<p>Vorsicht bei Gefühlsstörung (diabetische Polyneuropathie): Der Patient merkt Druckstellen nicht. Sagen Sie ihm: „Nehmen Sie den Strumpf sofort ab und melden Sie sich, wenn die Zehen blau oder weiß werden, kribbeln oder stärker schmerzen.“</p>
-<p class="kt"><b>Merke:</b> Keine Kompression ohne Pulsstatus. Knöchel-Arm-Index &lt; 0,5 und dekompensiertes Herz = kontraindiziert.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Notaufnahme und Triage:</b> Die Pflege schätzt die Dringlichkeit ein. Luftnot, niedrige Sättigung oder Schwellung im Gesicht gehen sofort in den Überwachungsraum. Ein schmerzendes einseitiges Bein kommt zügig dran, chronische Knöchelödeme können warten. Schuhe und Socken werden bei <b>jedem</b> Patienten ausgezogen.</p>
-<p><b>Schritt 2 – Entscheidung ein- oder beidseitig:</b> Bei Verdacht auf TVT berechnen Sie den Wells-Score und melden die Sonographie an: „Akute Schwellung linker Unterschenkel, Umfang plus 4 cm, Wells 3 – TVT?“ Ist der Ultraschall nicht sofort möglich und die Wahrscheinlichkeit hoch, wird nach Prüfung der Blutungsrisiken schon vorher antikoaguliert. Die Entscheidung sprechen Sie als Anfänger mit dem Oberarzt ab.</p>
-<p class="kt"><b>Merke:</b> Hoher TVT-Verdacht und kein Ultraschall verfügbar → erst antikoagulieren, dann untersuchen.</p>
-<p><b>Schritt 3 – Ambulant oder stationär?</b> Stationär: Luftnot oder Sättigung &lt; 90 %, Anasarka, neues nephrotisches Syndrom, Nierenversagen, entgleiste Elektrolyte, dekompensierte Zirrhose, Verdacht auf Präeklampsie (Geburtshilfe), Fieber mit schlechtem Allgemeinzustand. Ambulant: stabile CVI, Lymph- und Lipödem, Medikamentenödem, unkomplizierte TVT mit gesicherter Versorgung.</p>
-<p><b>Schritt 4 – Anordnungen in der Kurve:</b> „Furosemid 40 mg i. v. 1-0-0; täglich wiegen, morgens nüchtern; Ein- und Ausfuhr bilanzieren; Zielgewicht minus 1 kg pro Tag; kochsalzarme Kost; Elektrolyte und Kreatinin morgen früh; Amlodipin pausiert; Thromboseprophylaxe.“ Die Pflege wiegt und bilanziert – erklären Sie, wofür Sie die Zahlen brauchen. Bei Bettlägerigen gehört ein Dekubitusschutz dazu, weil gespannte Haut leicht aufbricht.</p>
-<p class="kt"><b>Merke:</b> Jede Diuretika-Anordnung enthält Dosis, Zielgewicht, tägliches Wiegen und die nächste Elektrolytkontrolle.</p>
-<p><b>Schritt 5 – Oberarzt informieren bei:</b> Luftnot, Sättigungsabfall oder Lungenödem; Verdacht auf Lungenembolie; Zungen-, Lippen- oder Kehlkopfschwellung; blauem, prallem, stark schmerzendem Bein; Kalium &lt; 3,0 oder &gt; 5,5 mmol/l; Natrium &lt; 125 mmol/l; Kreatininanstieg oder Urin &lt; 0,5 ml/kg/h; Schwangeren mit hohem Blutdruck. Nach dem Schema Situation, Hintergrund, Einschätzung, Empfehlung (SBAR): „Frau K., 74, dekompensierte Herzinsuffizienz. Trotz 40 mg Furosemid seit zwei Stunden nur 100 ml Urin, Sättigung 89 %. Ich denke, die Dosis reicht nicht. Ich möchte auf 80 mg i. v. erhöhen und sie auf die Überwachungsstation legen. Einverstanden?“</p>
-<p><b>Schritt 6 – Aufklärung in einfacher Sprache:</b> „Ihr Herz pumpt im Moment zu schwach. Deshalb staut sich Wasser in den Beinen. Sie bekommen ein Mittel, mit dem Sie viel Wasser lassen. Wir wiegen Sie jeden Morgen, damit wir sehen, ob es wirkt. Sagen Sie bitte Bescheid, wenn Ihnen schwindlig wird oder Sie Wadenkrämpfe bekommen.“</p>
-<p><b>Schritt 7 – Visite:</b> Täglich Gewicht, Bilanz, Blutdruck im Liegen und Stehen, Ödemhöhe, Lunge, Labor. Kurz vorstellen: „Tag 3, minus 3,2 kg, Ödeme nur noch am Knöchel, Kalium 3,6, Kreatinin stabil. Ich würde auf Torasemid 10 mg oral umstellen.“ Je nach Ursache Konsil: Kardiologie, Nephrologie (Nierenbiopsie?), Gastroenterologie, Angiologie/Phlebologie.</p>
-<p class="kt"><b>Merke:</b> Visite bei Ödemen = Gewicht, Bilanz, Blutdruck, Ödemhöhe, Kalium, Natrium, Kreatinin.</p>
-<p><b>Schritt 8 – Entlassung:</b> Der Arztbrief nennt die <b>Ursache</b> (nicht nur „Beinödeme“), das <b>Entlassungsgewicht</b>, abgesetzte Medikamente mit Grund und das Procedere, z. B.: „Entlassungsgewicht 78,4 kg. Wir bitten um Kontrolle von Kalium, Natrium und Kreatinin in 5–7 Tagen. Amlodipin wegen Knöchelödemen beendet, bitte nicht erneut ansetzen.“ Dem Patienten sagen Sie: „Wiegen Sie sich jeden Morgen. Nehmen Sie in drei Tagen mehr als zwei Kilo zu, gehen Sie zum Hausarzt.“ Kompressionsstrümpfe und manuelle Lymphdrainage werden vom Arzt verordnet (Hilfsmittel- bzw. Heilmittelverordnung); Strümpfe werden morgens am entstauten Bein angemessen und vor dem Aufstehen angezogen.</p>
-<p class="kt"><b>Merke:</b> In den Arztbrief gehören Ursache, Entlassungsgewicht, geänderte Medikamente mit Begründung und der nächste Labortermin.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Akutes Lungenödem:</b> Der Patient sitzt aufrecht, ringt nach Luft, hat Rasselgeräusche und manchmal schaumigen Auswurf. Flüssigkeit füllt die Lungenbläschen. Reihenfolge:</p>
-<ol><li>Hilfe rufen, <b>Oberkörper hoch, Beine tief</b> – das senkt sofort den Rückstrom zum Herzen.</li>
-<li>Monitor; <b>Sauerstoff</b> bei Sättigung &lt; 90 %; bei Atemnot früh Überdruckmaske (CPAP), wenn der Patient wach ist.</li>
-<li>Venöser Zugang, <b>Furosemid 40 mg i. v.</b> (bei Vorbehandlung 1- bis 2-fache Tagesdosis).</li>
-<li><b>Glyceroltrinitrat</b> 0,4–0,8 mg unter die Zunge, nur bei systolischem Blutdruck &gt; 110 mmHg; nicht nach Sildenafil und nicht bei schwerer Aortenstenose.</li>
-<li>EKG und Troponin: Ursache suchen (Infarkt, Rhythmusstörung, Blutdruckkrise). Oberarzt und Intensivstation informieren.</li></ol>
-<p class="kt"><b>Merke:</b> Lungenödem: Hinsetzen – Sauerstoff/CPAP – Furosemid i. v. – Nitrat bei ausreichendem Blutdruck – Ursache suchen.</p>
-<p><b>Angioödem (Quincke-Ödem):</b> Gefährlich ist der Kehlkopf: Heiserkeit, kloßige Sprache, pfeifendes Geräusch beim Einatmen (Stridor). Sofort Notfallteam mit Anästhesie. Es gibt zwei Formen, die verschieden behandelt werden:</p>
-<ul><li><b>Allergisch (Histamin)</b>, meist mit Quaddeln und Juckreiz: bei Atemnot oder Kreislaufbeteiligung sofort <b>Adrenalin 0,5 mg i. m.</b> in den seitlichen Oberschenkel, dann Volumen, Antihistaminikum, Glukokortikoid (→ Thema Anaphylaxie).</li>
-<li><b>Bradykinin-vermittelt</b> (ACE-Hemmer oder angeboren), <b>ohne</b> Quaddeln: Adrenalin, Antihistaminika und Kortison wirken schlecht. ACE-Hemmer sofort und dauerhaft absetzen, Atemweg sichern; Icatibant 30 mg s. c. oder C1-Inhibitor-Konzentrat (beim ACE-Hemmer-Angioödem außerhalb der Zulassung, Oberarztentscheidung).</li></ul>
-<p class="kt"><b>Merke:</b> Quaddeln = Histamin → Adrenalin. Keine Quaddeln und ACE-Hemmer = Bradykinin → Atemweg sichern, Icatibant.</p>
-<p><b>Lungenembolie bei TVT:</b> dickes Bein plus plötzliche Luftnot, schneller Puls oder Kollaps. Monitor, Sauerstoff, Heparin nach Oberarztrücksprache, CT-Angiographie (→ Thema Lungenembolie). <b>Phlegmasia coerulea dolens:</b> das ganze Bein ist prall, blau und extrem schmerzhaft, Pulse fehlen – sofort Gefäßchirurgie, denn das Bein und das Leben sind bedroht.</p>
-<p class="kt"><b>Merke:</b> Dickes Bein + Luftnot = Lungenembolie. Dickes blaues Bein ohne Puls = gefäßchirurgischer Notfall.</p>
-<p><b>Folgen der Ödeme und der Behandlung:</b> Hautrisse, Erysipele und offene Beine durch die gespannte Haut; Thrombosen beim nephrotischen Syndrom, weil auch gerinnungshemmende Eiweiße (Antithrombin) verloren gehen; durch Diuretika Kaliummangel mit Rhythmusstörungen, Natriummangel mit Verwirrtheit, Austrocknung und Nierenversagen. Wer ohne Grund lange Diuretika nimmt, kann beim Absetzen reaktiv Wasser einlagern (<b>idiopathisches</b> bzw. diuretikainduziertes Ödem) und hält sie deshalb für unentbehrlich – hier wird langsam ausgeschlichen.</p>
-<p class="kt"><b>Merke:</b> Verwirrtheit, Wadenkrämpfe oder Schwindel unter Diuretika → sofort Elektrolyte und Kreatinin kontrollieren.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie die Antwort auf:</b> Definition in einem Satz → vier Mechanismen → ein- oder beidseitig → gezielte Anamnese und Untersuchung → Labor mit Urin → Bildgebung → Therapie der Ursache. Beginnen Sie bei einem akuten einseitigen Bein immer mit der TVT.</p>
-<p><b>Musterantwort in einer Minute:</b> „Ein Ödem ist eine Flüssigkeitsansammlung im Interstitium. Ursachen sind ein erhöhter hydrostatischer Druck, ein erniedrigter onkotischer Druck, eine gesteigerte Kapillarpermeabilität und ein gestörter Lymphabfluss. Klinisch unterscheide ich zuerst einseitige von beidseitigen Ödemen. Ein akut einseitig geschwollenes Bein ist bis zum Beweis des Gegenteils eine tiefe Beinvenenthrombose. Bei beidseitigen Ödemen suche ich nach Herz-, Nieren- und Lebererkrankungen und frage nach Medikamenten.“</p>
-<p><b>Am Patienten:</b> Prüfer lassen die Eindrückbarkeit gern vorführen. Kündigen Sie an: „Ich drücke jetzt kurz auf Ihr Schienbein, das kann etwas unangenehm sein.“ Vergleichen Sie beide Seiten, tasten Sie danach die Fußpulse und sprechen Sie Ihren Befund laut aus.</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>Reflexhaft Furosemid geben, bevor die Ursache klar ist.</li>
-<li>Den Urinstix vergessen und so das nephrotische Syndrom übersehen.</li>
-<li>Kompression anordnen, ohne Pulse zu tasten.</li>
-<li>Positive D-Dimere als Beweis für eine Thrombose nennen.</li>
-<li>Sagen, ein Lymphödem sei nie eindrückbar – im Frühstadium ist es das.</li>
-<li>Beim liegenden Patienten das Kreuzbein nicht untersuchen.</li></ul>
-<p class="kt"><b>Merke:</b> Struktur schlägt Aufzählung: Mechanismus → Seite → Ursache → Beweis → ursächliche Therapie.</p>` },
+<tr><td><b>Herzinsuffizienz</b></td><td>Schleifendiuretikum, wenig Kochsalz, prognoseverbessernde Therapie (→ Thema Herzinsuffizienz)</td><td>Diuretikum lindert nur</td></tr>
+<tr><td><b>Nephrotisches Syndrom</b></td><td>Wenig Kochsalz, Schleifendiuretikum (oft höhere Dosis), ACE-Hemmer oder Sartan, Nephrologie; Thromboserisiko beachten</td><td>ACE-Hemmer mindert den Eiweißverlust</td></tr>
+<tr><td><b>Zirrhose mit Aszites</b></td><td>Wenig Kochsalz, <b>Spironolacton</b>, bei Bedarf plus Furosemid; große Mengen punktieren</td><td>Aldosteron treibt die Salzretention</td></tr>
+<tr><td><b>TVT</b></td><td>Z. B. Rivaroxaban 15 mg 2×/Tag für 21 Tage, dann 20 mg 1×/Tag; aufstehen; Kompression</td><td>Verhindert Lungenembolie</td></tr>
+<tr><td><b>CVI, postthrombotisch</b></td><td>Kompression, Bewegung, Hochlagern, Hautpflege; Krampfadern behandeln</td><td>Ersetzt schwache Venenklappen</td></tr>
+<tr><td><b>Lymphödem</b></td><td><b>Komplexe physikalische Entstauungstherapie</b>: Lymphdrainage, Kompression, Bewegung, Hautpflege</td><td>Diuretika entziehen nur Wasser, kein Eiweiß</td></tr>
+<tr><td><b>Lipödem</b></td><td>Kompression, Bewegung, Gewicht halten; ggf. Liposuktion</td><td>Fett lässt sich nicht ausschwemmen</td></tr>
+<tr><td><b>Amlodipin u. a.</b></td><td>Dosis senken, absetzen, wechseln oder ACE-Hemmer/Sartan dazu</td><td>ACE-Hemmer erweitern auch die Venen</td></tr>
+<tr><td><b>Erysipel</b></td><td>Penicillin, Hochlagern, Eintrittspforte behandeln</td><td>Streptokokken</td></tr>
+<tr><td><b>Hypothyreose</b></td><td>Levothyroxin</td><td>Unterfunktion</td></tr></table>
+<table><tr><th></th><th>Schleifendiuretikum</th><th>Spironolacton</th></tr>
+<tr><td>Dosis</td><td>Furosemid 20–40 mg/Tag oder Torasemid 5–10 mg/Tag oral morgens. Akute Stauung: Furosemid 20–40 mg i. v.; bei Vorbehandlung 1- bis 2-fache orale Tagesdosis</td><td>Herzinsuffizienz 25–50 mg/Tag. Aszites 100 mg/Tag, bis 400 mg/Tag, ggf. plus Furosemid 40 mg (bis 160 mg)</td></tr>
+<tr><td>Nebenwirkungen</td><td>Kalium ↓, Natrium ↓, Austrocknung, Hypotonie, Kreatinin ↑, Gicht; Hörschaden bei schneller hoher i. v.-Gabe</td><td><b>Kalium ↑</b>, Gynäkomastie</td></tr>
+<tr><td>Kontraindikationen</td><td>Anurie, schwerer Kalium- oder Natriummangel, Volumenmangel, Coma hepaticum</td><td>Kalium &gt; 5,0 mmol/l, schwere Niereninsuffizienz, Anurie; Vorsicht mit ACE-Hemmer oder Sartan</td></tr></table>
+<ul><li><b>Überwachen:</b> täglich Gewicht, Bilanz und Blutdruck; Natrium, Kalium, Kreatinin anfangs alle 1–3 Tage, ambulant wöchentlich.</li>
+<li><b>Tempo:</b> 0,5–1 kg pro Tag. Bei Zirrhose ohne Beinödeme höchstens 0,5 kg, mit Beinödemen höchstens 1 kg, weil sonst Nierenversagen droht.</li>
+<li><b>Aszitespunktion über 5 Liter:</b> Albumin i. v. (8 g je Liter) schützt den Kreislauf. Beim nephrotischen Syndrom keine Routine.</li></ul>
+<p><b>Kompression: vorher Fußpulse tasten.</b> Verboten bei:</p>
+<ul><li>fortgeschrittener <b>pAVK</b>: Knöchel-Arm-Index &lt; 0,5, Knöchelarteriendruck &lt; 60 mmHg oder Zehendruck &lt; 30 mmHg, weil der Strumpf die Durchblutung abdrückt</li>
+<li>dekompensierter Herzinsuffizienz (NYHA III und IV), weil das Beinwasser das Herz überlastet</li>
+<li>septischer Phlebitis und Phlegmasia coerulea dolens</li></ul>
+<p>Vorsicht bei Polyneuropathie, weil Druckstellen nicht gespürt werden. Strumpf sofort ab bei blauen, weißen, kribbelnden oder schmerzenden Zehen.</p>
+<p class="kt"><b>Merke:</b> Furosemid senkt Kalium, Spironolacton hebt es.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage:</b> Luftnot, niedrige Sättigung oder Gesichtsschwellung: sofort in den Überwachungsraum.</li>
+<li><b>TVT-Verdacht:</b> Sonographie anmelden. Hoher Verdacht, kein Ultraschall verfügbar: Blutungsrisiko prüfen, Oberarzt fragen, schon antikoagulieren.</li>
+<li><b>Stationär:</b> Luftnot, Sättigung &lt; 90 %, Anasarka, neues nephrotisches Syndrom, Nierenversagen, entgleiste Elektrolyte, dekompensierte Zirrhose, Präeklampsie-Verdacht, Fieber mit schlechtem Allgemeinzustand.</li>
+<li><b>Anordnen:</b> „Furosemid 40 mg i. v. 1-0-0, täglich nüchtern wiegen, Bilanz, Ziel minus 1 kg pro Tag, kochsalzarm, Elektrolyte und Kreatinin morgen, Thromboseprophylaxe.“</li>
+<li><b>Aufklären:</b> „Ihr Herz pumpt zu schwach, deshalb staut sich Wasser. Das Mittel schwemmt es aus. Wir wiegen Sie jeden Morgen. Melden Sie Schwindel oder Wadenkrämpfe.“</li>
+<li><b>Arztbrief:</b> Ursache, Entlassungsgewicht, geänderte Medikamente mit Grund, Laborkontrolle in 5–7 Tagen.</li>
+<li><b>Entlassen:</b> „Wiegen Sie sich jeden Morgen. Bei mehr als zwei Kilo in drei Tagen gehen Sie zum Hausarzt.“</li></ol>
+<p><b>Oberarzt anrufen</b> bei:</p>
+<ul><li>Luftnot, Sättigungsabfall, Verdacht auf Lungenembolie, Schwellung an Zunge, Lippen oder Kehlkopf</li>
+<li>blauem, prallem, stark schmerzendem Bein</li>
+<li>Kalium &lt; 3,0 oder &gt; 5,5 mmol/l, Natrium &lt; 125 mmol/l</li>
+<li>Kreatininanstieg, Urin &lt; 0,5 ml/kg/h, Schwangeren mit hohem Blutdruck</li></ul>
+<p><b>Nach SBAR:</b> „Frau K., 74, dekompensierte Herzinsuffizienz. Trotz 40 mg Furosemid seit zwei Stunden nur 100 ml Urin, Sättigung 89 %. Ich möchte auf 80 mg i. v. erhöhen. Einverstanden?“</p>
+<p class="kt"><b>Merke:</b> Diuretikum anordnen heißt: Dosis, Zielgewicht, tägliches Wiegen, nächste Elektrolytkontrolle.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Akutes Lungenödem</b> (Atemnot, Rasselgeräusche, schaumiger Auswurf):</p>
+<ol><li>Hilfe rufen, <b>Oberkörper hoch, Beine tief</b>: senkt den Rückstrom zum Herzen.</li>
+<li>Monitor, <b>Sauerstoff</b> bei Sättigung &lt; 90 %, früh CPAP, wenn der Patient wach ist.</li>
+<li>Zugang, <b>Furosemid 40 mg i. v.</b> (bei Vorbehandlung 1- bis 2-fache Tagesdosis).</li>
+<li><b>Glyceroltrinitrat</b> 0,4–0,8 mg unter die Zunge, nur bei systolisch &gt; 110 mmHg; nicht nach Sildenafil, nicht bei schwerer Aortenstenose.</li>
+<li>EKG und Troponin: Ursache suchen. Oberarzt und Intensivstation informieren.</li></ol>
+<p><b>Angioödem</b> mit Heiserkeit, kloßiger Sprache oder Stridor: sofort Notfallteam mit Anästhesie.</p>
+<ul><li><b>Allergisch</b> (Histamin, meist Quaddeln): bei Atemnot oder Kreislaufbeteiligung sofort <b>Adrenalin 0,5 mg i. m.</b> in den seitlichen Oberschenkel, dann Volumen, Antihistaminikum, Glukokortikoid.</li>
+<li><b>Bradykinin</b> (ACE-Hemmer oder angeboren, <b>keine</b> Quaddeln): Adrenalin, Antihistaminika und Kortison wirken schlecht. Atemweg sichern, ACE-Hemmer sofort und dauerhaft absetzen.</li>
+<li>Dazu Icatibant 30 mg s. c. oder C1-Inhibitor-Konzentrat; beim ACE-Hemmer-Angioödem außerhalb der Zulassung, Oberarztentscheidung.</li></ul>
+<ul><li><b>Lungenembolie</b> (dickes Bein plus Luftnot, schneller Puls, Kollaps): Monitor, Sauerstoff, Heparin nach Oberarztrücksprache, CT-Angiographie.</li>
+<li><b>Phlegmasia coerulea dolens</b> (Bein prall, blau, extrem schmerzhaft, pulslos): sofort Gefäßchirurgie.</li>
+<li><b>Nephrotisches Syndrom:</b> Thrombosen, weil Antithrombin verloren geht.</li>
+<li><b>Diuretika:</b> Rhythmusstörungen durch Kaliummangel, Verwirrtheit durch Natriummangel, Nierenversagen.</li>
+<li><b>Diuretika ohne Grund:</b> langsam ausschleichen, sonst droht ein <b>idiopathisches</b> Ödem.</li></ul>
+<p class="kt"><b>Merke:</b> Quaddeln = Histamin = Adrenalin. Keine Quaddeln und ACE-Hemmer = Bradykinin = Atemweg sichern, Icatibant.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → vier Mechanismen → ein- oder beidseitig → Anamnese und Untersuchung → Labor mit Urin → Bildgebung → Therapie der Ursache. Akut einseitig: mit der TVT beginnen.</p>
+<p><b>Häufige Fehler:</b> Furosemid ohne geklärte Ursache, Urinstix vergessen, Kompression ohne Pulse, D-Dimere als Beweis, Lymphödem als „nie eindrückbar“, Kreuzbein nicht untersucht.</p>
+<p class="kt"><b>Merke:</b> Mechanismus → Seite → Ursache → Beweis → ursächliche Therapie.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACE</dt><dd>Angiotensin-konvertierendes Enzym</dd><dt>CPAP</dt><dd>kontinuierlicher positiver Atemwegsdruck (Atemmaske)</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT / MRT</dt><dd>Computertomographie / Magnetresonanztomographie</dd><dt>CVI</dt><dd>chronisch-venöse Insuffizienz</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>NYHA</dt><dd>New York Heart Association (Stadien der Herzinsuffizienz)</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation (Übergabeschema)</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
   ],
   summary: [

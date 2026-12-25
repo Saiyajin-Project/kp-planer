@@ -12,211 +12,174 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 131–132', 'Lernkarten S. 305–308', '444 S. 285–288', 'Innere Medizin in Frage und Antwort S. 31', 'Lehrbuch KP Medizin S. 179, 185', 'Medikamentenprofile S. 17–18, 20, 32', 'Medikamente kurz S. 4'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Eine <b>gastrointestinale Blutung</b> (GI-Blutung) ist eine Blutung in den Magen-Darm-Trakt. Sie reicht von wenigen Tropfen, die niemand sieht, bis zur Massenblutung, an der ein Mensch in Minuten sterben kann. Das Blut kommt oben heraus (Erbrechen), unten (Stuhl) oder bleibt zunächst im Darm verborgen. Deshalb kann ein Patient im Schock sein, <b>bevor</b> man Blut sieht.</p>
-<p class="kt"><b>Merke:</b> Ein Patient mit Kollaps, Blässe und schnellem Puls kann in den Darm bluten, auch wenn noch kein Blut zu sehen ist.</p>
-<p><b>Warum das Thema wichtig ist:</b> Die GI-Blutung ist einer der häufigsten internistischen Notfälle, und sie prüft genau das, was Sie als Berufsanfänger können müssen: einen instabilen Patienten <b>zuerst stabilisieren</b>, rechtzeitig Hilfe holen und <b>dann</b> die Quelle suchen. Drei Fragen führen durch jeden Fall: <b>Ist der Kreislauf stabil? Kommt das Blut eher von oben oder von unten? Könnten es Varizen bei Leberzirrhose sein?</b> Die dritte Frage ist wichtig, weil Varizenblutungen von der ersten Minute an andere Medikamente brauchen.</p>
-<p class="kt"><b>Merke:</b> Drei Fragen: stabil oder instabil? oben oder unten? Varizen oder nicht?</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die Grenze zwischen oben und unten</b> ist das <b>Treitz-Band</b> (Ligamentum suspensorium duodeni). Es hängt den Übergang vom Zwölffingerdarm (Duodenum) zum Leerdarm (Jejunum) auf. Alles davor – Speiseröhre, Magen, Duodenum – ist „obere“ Blutung und mit der Magenspiegelung erreichbar. Alles danach ist „untere“ Blutung, meist aus dem Dickdarm. Der Dünndarm dazwischen heißt heute <b>mittlerer</b> Abschnitt und braucht eigene Methoden.</p>
-<table><tr><th></th><th>Obere GI-Blutung</th><th>Untere GI-Blutung</th></tr>
-<tr><td>Anteil</td><td>etwa 80–90 %</td><td>etwa 10–20 %</td></tr>
-<tr><td>Ort</td><td>Speiseröhre, Magen, Duodenum</td><td>Dünndarm hinter dem Treitz-Band, Kolon, Rektum, Anus</td></tr>
-<tr><td>Untersuchung</td><td>Ösophagogastroduodenoskopie (ÖGD, „Magenspiegelung“)</td><td>Koloskopie („Darmspiegelung“)</td></tr></table>
-<p class="kt"><b>Merke:</b> Treitz-Band = Grenze. Etwa vier von fünf Blutungen kommen von oben.</p>
-<p><b>Was der Körper bei Blutverlust tut:</b> Verliert ein Mensch Blut, sinkt die Füllung des Herzens. Der Körper schlägt Alarm: Das Herz schlägt schneller, Haut und Darm werden weniger durchblutet, damit Herz und Gehirn genug bekommen. Deshalb ist der Patient blass, kaltschweißig und tachykard, <b>lange bevor der Blutdruck fällt</b>. Ein normaler Blutdruck beruhigt also nicht. Hilfreich ist der <b>Schockindex</b>: Puls geteilt durch systolischen Blutdruck. Normal sind etwa 0,5–0,7; über 1 ist ein Warnzeichen. Vorsicht bei Betablockern: Sie verhindern den schnellen Puls und täuschen Stabilität vor.</p>
-<p><b>Warum der Hämoglobinwert (Hb) zuerst normal ist:</b> Der Patient verliert Vollblut – rote Zellen und Plasma im gleichen Verhältnis. Die <b>Konzentration</b> bleibt gleich. Erst wenn über Stunden Gewebswasser ins Gefäß strömt oder Sie Infusionen geben, wird das verbliebene Blut verdünnt, und der Hb fällt.</p>
-<p class="kt"><b>Merke:</b> Bei akuter Blutung zählen Puls, Blutdruck und Haut – ein normaler Hb schließt eine schwere Blutung nicht aus.</p>
-<p><b>Pfortaderhochdruck (portale Hypertension):</b> Bei Leberzirrhose fließt das Blut aus dem Darm schlecht durch die vernarbte Leber. Der Druck in der Pfortader steigt, das Blut sucht Umwege über die Venen der Speiseröhre und des Magens. Diese dünnwandigen Venen erweitern sich zu <b>Varizen</b> (Krampfadern) und können platzen. Zusätzlich fehlen Gerinnungsfaktoren und Thrombozyten.</p>
-<p class="kt"><b>Merke:</b> Zirrhose → Pfortaderdruck ↑ → Varizen in Ösophagus und Magenfundus → lebensgefährliche Blutung.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Ursachen der oberen Blutung und wie sie entstehen:</b></p>
-<table><tr><th>Ursache</th><th>Mechanismus</th><th>Hinweis</th></tr>
-<tr><td><b>Ulcus duodeni / ventriculi</b> (häufigste Ursache, etwa die Hälfte)</td><td>Säure frisst sich bis in ein Gefäß. NSAR und ASS hemmen die schützenden Prostaglandine; Helicobacter pylori entzündet die Schleimhaut</td><td>Schmerzmittel, Oberbauchschmerz; Blutung kann auch schmerzlos sein</td></tr>
-<tr><td><b>Ösophagus- oder Fundusvarizen</b></td><td>Pfortaderhochdruck</td><td>Zirrhose, Alkohol, Leberhautzeichen; schwallartiges Bluterbrechen</td></tr>
-<tr><td>Erosive Gastritis/Duodenitis, schwere Refluxösophagitis</td><td>oberflächliche Schleimhautschäden</td><td>NSAR, Alkohol, Sodbrennen; oft schwächer</td></tr>
-<tr><td>Mallory-Weiss-Läsion</td><td>Schleimhauteinriss am Mageneingang durch heftiges Erbrechen</td><td>erst Erbrechen ohne Blut, dann mit Blut</td></tr>
-<tr><td>Karzinom von Ösophagus oder Magen</td><td>Tumor zerfällt</td><td>Gewichtsverlust, Schluckstörung, meist chronische Sickerblutung</td></tr>
-<tr><td>Ulcus Dieulafoy</td><td>große Arterie direkt unter der Schleimhaut, winziger Defekt</td><td>massive, schmerzlose, wiederkehrende Blutung, Quelle schwer zu finden</td></tr>
-<tr><td>Aortoenterale Fistel</td><td>Gefäßprothese bricht in das Duodenum ein</td><td>frühere Aortenoperation</td></tr></table>
-<p class="kt"><b>Merke:</b> Oben: Ulkus am häufigsten, Varizen am gefährlichsten. Immer nach NSAR, ASS und Leber fragen.</p>
-<p><b>Ursachen der unteren und mittleren Blutung:</b></p>
-<table><tr><th>Ursache</th><th>Hinweis</th></tr>
-<tr><td><b>Hämorrhoiden</b> (häufigste Quelle insgesamt)</td><td>hellrotes Blut auf dem Papier oder auf dem Stuhl, schmerzlos; selten kreislaufwirksam</td></tr>
-<tr><td><b>Divertikelblutung</b> (häufigste stärkere Blutung im Alter)</td><td>plötzlich, schmerzlos, viel rotes Blut; hört oft von selbst auf</td></tr>
-<tr><td>Angiodysplasien</td><td>ältere Patienten, wiederholt; gehäuft bei Aortenklappenstenose (Heyde-Syndrom)</td></tr>
-<tr><td>Kolorektales Karzinom, Polypen, Analkarzinom</td><td>Blut mit dem Stuhl vermischt, veränderte Stuhlgewohnheiten, Eisenmangel</td></tr>
-<tr><td>Chronisch-entzündliche Darmerkrankung (CED)</td><td>jüngere Patienten, blutig-schleimiger Durchfall, Krämpfe</td></tr>
-<tr><td>Ischämische Kolitis</td><td>Gefäßkranke; erst Bauchschmerz, dann blutiger Durchfall</td></tr>
-<tr><td>Infektiöse Kolitis</td><td>Fieber, Durchfall, Reise, weitere Erkrankte</td></tr>
-<tr><td>Analfissur</td><td>stechender Schmerz beim Stuhlgang, etwas hellrotes Blut</td></tr>
-<tr><td>Nach Polypenabtragung</td><td>Stunden bis etwa zwei Wochen nach der Koloskopie</td></tr>
-<tr><td>Dünndarm: Angiodysplasien, NSAR-Ulzera, Tumoren, Meckel-Divertikel</td><td>ÖGD und Koloskopie ohne Quelle; Meckel-Divertikel bei Kindern und jungen Erwachsenen</td></tr></table>
-<p class="kt"><b>Merke:</b> Hämorrhoiden sind häufig – trotzdem nie als Erklärung annehmen, bevor ein Karzinom ausgeschlossen ist.</p>
-<p><b>Sichtbar oder verborgen:</b> Eine <b>overte</b> Blutung sieht man. Eine <b>okkulte</b> Blutung verrät sich nur durch Eisenmangelanämie oder einen positiven Stuhltest. Eine Eisenmangelanämie beim Mann oder bei der Frau nach den Wechseljahren ist darum immer ein Grund für ÖGD und Koloskopie: Der Tumor blutet oft jahrelang still.</p>
-<p><b>Medikamente, die Blutungen fördern:</b> NSAR (Ibuprofen, Diclofenac), Acetylsalicylsäure (ASS), Clopidogrel, Prasugrel, Ticagrelor, Phenprocoumon, direkte orale Antikoagulanzien (DOAK), Heparin und selektive Serotonin-Wiederaufnahmehemmer (SSRI). Glukokortikoide allein erhöhen das Risiko wenig, <b>zusammen mit NSAR</b> aber stark. Bei solchen Kombinationen gehört ein Protonenpumpenhemmer (PPI) als Magenschutz dazu.</p>
-<p class="kt"><b>Merke:</b> Gefährlich sind Kombinationen: NSAR + ASS, NSAR + Antikoagulans, NSAR + Kortison, NSAR + SSRI.</p>` },
-    { h: '4. Klinik', html: `<p><b>Die Farbe des Blutes erzählt, wie lange es unterwegs war.</b> Magensäure wandelt Hämoglobin in schwarzes Hämatin um, Darmbakterien zersetzen es weiter.</p>
-<table><tr><th>Zeichen</th><th>Aussehen</th><th>Warum</th><th>Quelle</th></tr>
-<tr><td><b>Hämatemesis</b></td><td>Erbrechen von rotem Blut</td><td>starke Blutung, kein Säurekontakt</td><td>oben (Varizen, spritzendes Ulkus)</td></tr>
-<tr><td><b>Kaffeesatzerbrechen</b></td><td>braun-schwarze Krümel</td><td>Hämatin durch Magensäure</td><td>oben, langsamer oder schon beendet</td></tr>
-<tr><td><b>Meläna</b> (Teerstuhl)</td><td>schwarz, glänzend, klebrig, stinkt stark</td><td>Blut wurde lange im Darm verdaut</td><td>meist oben; auch Dünndarm oder rechtes Kolon bei langsamer Passage</td></tr>
-<tr><td><b>Hämatochezie</b></td><td>rotes oder dunkelrotes Blut aus dem After</td><td>kurzer Weg oder sehr schnelle Passage</td><td>meist unten; <b>bei Schock auch oben</b></td></tr>
-<tr><td>Blut auf dem Stuhl / Papier</td><td>hellrot, nicht vermischt</td><td>Quelle dicht am Ausgang</td><td>Hämorrhoiden, Fissur, Rektumkarzinom</td></tr></table>
-<p class="kt"><b>Merke:</b> Teerstuhl meist oben, rotes Blut meist unten. Ausnahme: rotes Blut mit Schock kann eine massive obere Blutung sein.</p>
-<p><b>Akuter Blutverlust:</b> Schwindel beim Aufstehen, Kollaps (Synkope), Durst, kalter Schweiß, Tachykardie, Tachypnoe, dann Blutdruckabfall, wenig Urin und Verwirrtheit – das volle Bild des hämorrhagischen Schocks. <b>Chronischer Blutverlust:</b> Müdigkeit, Blässe, Belastungsdyspnoe, bei Herzkranken Angina pectoris. Der Körper hat Zeit, sich anzupassen; ein Hb von 6 g/dl kann dann erstaunlich gut vertragen werden.</p>
-<p><b>Falscher Alarm:</b> Eisentabletten, Aktivkohle, Bismut, Heidelbeeren, Lakritz oder viel Spinat färben den Stuhl dunkel – er ist dann aber nicht klebrig-glänzend und riecht nicht so faulig. Rote Bete färbt ihn rot. Verschlucktes Blut aus der Nase (Epistaxis) kann Bluterbrechen vortäuschen, und ausgehustetes Blut (Hämoptoe) ist hellrot und schaumig.</p>
-<p class="kt"><b>Merke:</b> Schwarzer Stuhl: erst nach Eisen, Kohle und Bismut fragen, dann mit der rektalen Untersuchung prüfen.</p>` },
-    { h: '5. Anamnese', html: `<p><b>Beim instabilen Patienten fragen Sie, während das Team Zugänge legt</b> – vier Fragen reichen zunächst: Wie viel Blut? Welche Blutverdünner oder Schmerzmittel? Leberkrankheit? Allergien? Den Rest erfahren Sie später oder von Angehörigen und vom Rettungsdienst (<b>Fremdanamnese</b>).</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Blutung</td><td>„Haben Sie Blut erbrochen? War es rot oder wie Kaffeesatz? Welche Farbe hat der Stuhl? Schwarz und klebrig wie Teer? Wie oft und wie viel, eher ein Löffel oder eine Tasse?“</td><td>Quelle und Stärke</td></tr>
-<tr><td>Beginn</td><td>„Seit wann? Gab es so etwas schon einmal?“</td><td>Rezidiv, bekanntes Ulkus oder Varizen</td></tr>
-<tr><td>Kreislauf</td><td>„Ist Ihnen schwindlig? Waren Sie bewusstlos? Haben Sie Schmerzen in der Brust oder Luftnot?“</td><td>großer Verlust; Infarkt durch Blutarmut</td></tr>
-<tr><td>Vor der Blutung</td><td>„Mussten Sie vorher stark erbrechen? Haben Sie Bauchschmerzen? Wann, vor oder nach dem Essen?“</td><td>Mallory-Weiss; Ulkus (Nüchternschmerz eher Duodenum, Schmerz beim Essen eher Magen)</td></tr>
-<tr><td><b>Medikamente</b></td><td>„Nehmen Sie Blutverdünner? Welchen, und wann war die letzte Tablette? Aspirin? Schmerzmittel wie Ibuprofen oder Diclofenac, auch ohne Rezept? Eisentabletten?“</td><td>Uhrzeit der letzten Einnahme entscheidet über ein Gegenmittel</td></tr>
-<tr><td><b>Leber, Alkohol</b></td><td>„Ist eine Leberkrankheit bekannt? Wie viel Alkohol trinken Sie am Tag?“</td><td>Varizen → sofort andere Therapie; später Entzugsgefahr</td></tr>
-<tr><td>Warnzeichen für Krebs</td><td>„Haben Sie ungewollt abgenommen? Hat sich der Stuhlgang verändert? Gibt es Darmkrebs in der Familie? Wann war die letzte Darmspiegelung?“</td><td>Karzinom, Polypenabtragung</td></tr>
-<tr><td>Vorerkrankungen, Operationen</td><td>„Haben Sie Herzprobleme, einen Stent oder eine künstliche Herzklappe? Wurden Sie an der Bauchschlagader operiert?“</td><td>Transfusionsschwelle, Risiko beim Pausieren; Fistel</td></tr>
-<tr><td>Vor der Endoskopie</td><td>„Wann haben Sie zuletzt gegessen und getrunken? Haben Sie Allergien? Lockere Zähne?“</td><td>Aspiration, Sedierung</td></tr></table>
-<p class="kt"><b>Merke:</b> Pflichtfragen: Blutverdünner mit Uhrzeit der letzten Einnahme, Schmerzmittel, Leber/Alkohol, Herz/Stent, letzte Mahlzeit.</p>
-<p><b>Patientensprache:</b> „Hämatemesis“ → „Blut erbrochen“; „Meläna“ → „schwarzer, klebriger Stuhl wie Teer“; „Antikoagulanzien“ → „Blutverdünner“; „Gastroskopie“ → „Magenspiegelung“. In der Akte: „Seit gestern Abend 4× Meläna, heute Synkope im Bad. Ibuprofen 600 mg 3×/Tag seit 2 Wochen, Apixaban 5 mg 2×/Tag, letzte Einnahme heute 7:00 Uhr. Keine Hämatemesis, keine Lebererkrankung, kein Alkohol.“</p>
-<p class="kt"><b>Merke:</b> Viele Patienten halten Ibuprofen nicht für ein Medikament – ausdrücklich nach Schmerztabletten ohne Rezept fragen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst ABCDE</b> – die Reihenfolge richtet sich danach, was am schnellsten tötet:</p>
-<table><tr><th>Schritt</th><th>Was Sie prüfen</th><th>Bei GI-Blutung wichtig</th></tr>
-<tr><td><b>A</b>irway (Atemweg)</td><td>Spricht der Patient klar? Blut im Mund?</td><td>Bluterbrechen + Schläfrigkeit = Aspirationsgefahr → Anästhesie rufen</td></tr>
-<tr><td><b>B</b>reathing (Atmung)</td><td>Atemfrequenz, Sättigung, Lunge abhören</td><td>Tachypnoe ist ein frühes Schockzeichen</td></tr>
-<tr><td><b>C</b>irculation (Kreislauf)</td><td>Puls, Blutdruck, Hauttemperatur, Rekapillarisierungszeit (Nagelbett drücken; normal &lt; 2 Sekunden)</td><td>Schockindex &gt; 1, kalte marmorierte Haut</td></tr>
-<tr><td><b>D</b>isability (Bewusstsein)</td><td>Wachheit, Orientierung, Blutzucker</td><td>Schock, hepatische Enzephalopathie, Alkohol</td></tr>
-<tr><td><b>E</b>xposure (Entkleiden)</td><td>Haut, Bauch, After, Temperatur</td><td>Leberhautzeichen, Hämatome, Teerstuhl</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst ABCDE, dann Details. Tachykardie und kalte Haut kommen vor dem Blutdruckabfall.</p>
-<p><b>Danach gezielt:</b></p>
-<ul><li><b>Bindehäute und Schleimhäute:</b> blass → Anämie.</li>
-<li><b>Mund, Nase, Rachen:</b> Nasenbluten oder Zahnfleischblutung als Quelle?</li>
-<li><b>Leberzeichen:</b> Ikterus, Spider naevi, Palmarerythem, Aszites, große Milz, grobes Zittern der ausgestreckten Hände (Asterixis) → an Varizen denken.</li>
-<li><b>Bauch:</b> Druckschmerz im Oberbauch (Ulkus); brettharter Bauch → <b>Perforation</b>, dann keine Endoskopie, sondern CT und Chirurgie; Operationsnarben.</li>
-<li><b>Herz:</b> raues Systolikum über der Aorta (Aortenklappenstenose → Angiodysplasien).</li></ul>
-<p><b>Digital-rektale Untersuchung (DRU) – gehört zu jeder GI-Blutung:</b> Erklären Sie: „Ich muss kurz mit dem Finger den Enddarm untersuchen. Das ist unangenehm, dauert aber nur einen Moment. Sind Sie einverstanden?“ Eine zweite Person ist dabei, der Patient wird abgedeckt. Er liegt auf der linken Seite mit angezogenen Beinen. After ansehen (Hämorrhoiden, Fissur), Handschuh und Gleitmittel, Finger langsam einführen, ringsum tasten, dann den <b>Fingerling ansehen</b>: schwarz-klebrig, rot oder braun? Einwilligung und Befund dokumentieren.</p>
-<p class="kt"><b>Merke:</b> Keine GI-Blutung ohne rektale Untersuchung: Sie zeigt in 30 Sekunden Teerstuhl, frisches Blut oder einen Rektumtumor.</p>
-<p><b>Dokumentation:</b> „Blasse, kaltschweißige Patientin, wach, orientiert. RR 98/60 mmHg, Puls 112/min, Schockindex 1,1, Rekapillarisierungszeit 3 s. Abdomen weich, epigastrischer Druckschmerz, keine Abwehrspannung. Keine Leberhautzeichen. DRU: Teerstuhl am Fingerling, kein Tumor tastbar.“</p>
-<p class="kt"><b>Merke:</b> Immer notieren: Vitalwerte mit Uhrzeit, Bauchbefund (Abwehrspannung?), Leberzeichen, DRU.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Blutabnahme gleich beim Legen der Zugänge:</b></p>
-<table><tr><th>Wert</th><th>Warum</th><th>Folge</th></tr>
-<tr><td>Blutbild (Hb, Hämatokrit, Thrombozyten)</td><td>Ausgangswert; Kontrolle alle 4–6 Stunden</td><td>Transfusion? Kleine, blasse Erythrozyten (MCV ↓) → chronische Blutung</td></tr>
-<tr><td><b>Blutgruppe, Antikörpersuchtest, Kreuzprobe</b></td><td>Blut muss passen; das dauert etwa 45–60 Minuten</td><td>2–4 Erythrozytenkonzentrate (EK) bereitstellen; im Notfall ungekreuzt Blutgruppe 0</td></tr>
-<tr><td>INR, partielle Thromboplastinzeit (PTT), ggf. Anti-Xa-Aktivität</td><td>Gerinnungsstörung, Blutverdünner</td><td>Gegenmittel? Eine normale INR schließt eine DOAK-Wirkung nicht aus; bei Zirrhose zeigt die INR das Blutungsrisiko nicht zuverlässig</td></tr>
-<tr><td>Harnstoff, Kreatinin</td><td>Blut im Dünndarm wird als Eiweiß verdaut → Harnstoff ↑</td><td>Harnstoff hoch bei fast normalem Kreatinin → eher obere Blutung</td></tr>
-<tr><td>Laktat, Blutgasanalyse (BGA)</td><td>zeigt Sauerstoffmangel im Gewebe; Hb nach 2 Minuten</td><td>Laktat hoch → Schock, Intensivstation</td></tr>
-<tr><td>Leberwerte, Bilirubin, Albumin, Elektrolyte</td><td>Zirrhose? Kalzium und Kalium vor Transfusion</td><td>Varizenverdacht</td></tr>
-<tr><td>EKG, Troponin</td><td>Blutarmut kann einen Infarkt auslösen</td><td>bei Herzkranken und Brustschmerz immer</td></tr></table>
-<p>Der Test auf okkultes Blut im Stuhl gehört zur Früherkennung und zur Abklärung einer Anämie. Bei sichtbarer Blutung ist er sinnlos: Sie sehen das Blut ja.</p>
-<p class="kt"><b>Merke:</b> Zugang + Blutbild + Gerinnung + Kreuzblut + Laktat in einem Schritt. Harnstoff ↑ bei normalem Kreatinin spricht für eine obere Blutung.</p>
-<p><b>Wie gefährdet ist der Patient?</b> Der <b>Glasgow-Blatchford-Score</b> wird <b>vor</b> der Endoskopie berechnet und braucht nur Harnstoff, Hb, Blutdruck, Puls und die Angaben zu Teerstuhl, Synkope, Leber- und Herzerkrankung. 0–1 Punkte: ambulante Abklärung ist vertretbar. Ab 12 Punkten: hohes Risiko. Für untere Blutungen gibt es den <b>Oakland-Score</b> (≤ 8 Punkte: ambulant möglich). Der <b>Rockall-Score</b> enthält den Endoskopiebefund und schätzt <b>danach</b> das Rezidiv- und Sterberisiko. Verdacht auf Varizenblutung heißt immer: stationär.</p>
-<p class="kt"><b>Merke:</b> Blatchford vor der Spiegelung (0–1 = ambulant), Rockall nach der Spiegelung, Oakland für unten (≤ 8 = ambulant).</p>
-<p><b>Wann wird gespiegelt?</b> <span class="tag new">NEU</span> Die deutsche Leitlinie (Version 2025) staffelt nach Risiko:</p>
-<table><tr><th>Situation</th><th>Zeitpunkt</th></tr>
-<tr><td>Schock, der sich trotz Behandlung nicht bessert</td><td>sofortige Notfall-ÖGD unter intensivmedizinischer Versorgung</td></tr>
-<tr><td>Verdacht auf Varizenblutung, unter Terlipressin stabil</td><td>ÖGD innerhalb von 12 Stunden</td></tr>
-<tr><td>Nicht-variköse obere Blutung mit Risikofaktoren (z. B. Blatchford ≥ 12), stabilisiert</td><td>ÖGD nach 6–24 Stunden</td></tr>
-<tr><td>Stabil, ohne Risikofaktoren</td><td>ÖGD nach 24–72 Stunden</td></tr>
-<tr><td>Untere Blutung, stabil</td><td>Koloskopie nach Darmvorbereitung innerhalb von 24–72 Stunden</td></tr>
-<tr><td>Starke Hämatochezie, instabil</td><td>zuerst ÖGD; ohne Quelle dann CT-Angiographie und/oder Koloskopie innerhalb von 24 Stunden</td></tr></table>
-<p>Warum nicht immer sofort? Beim schlecht stabilisierten Patienten schadet die Untersuchung mehr, als sie nützt (Aspiration, Kreislaufstillstand unter Sedierung), und nachts fehlt oft das erfahrene Team. Die europäische Leitlinie (ESGE) nennt für obere Blutungen einheitlich „innerhalb von 24 Stunden“ und empfiehlt für die instabile untere Blutung zuerst die CT-Angiographie – beide Wege sind vertretbar. <i>Abweichung in den Quellen: Amboss nennt für die stabile Hämatochezie eine Koloskopie innerhalb von 12 Stunden; ein Vorteil dieser Eile ist nicht belegt.</i></p>
-<p class="kt"><b>Merke:</b> Erst stabilisieren, dann spiegeln. Varizen: 12 Stunden. Hochrisiko-Ulkus: 6–24 Stunden. Unten und stabil: 24–72 Stunden.</p>
-<p><b>Vorbereitung der ÖGD:</b> nüchtern lassen; bei schwerer Blutung <b>Erythromycin 250 mg i. v.</b> als Kurzinfusion 30–120 Minuten vorher (entleert den Magen; Einsatz außerhalb der Zulassung, vorher QT-Zeit im EKG und Wechselwirkungen prüfen), alternativ Metoclopramid. <b>Vorbereitung der Koloskopie:</b> 4–6 Liter Macrogol-Lösung (Polyethylenglykol) trinken – ohne sauberen Darm sieht man die Quelle nicht. Bei Verdacht auf Ileus oder Perforation ist das verboten.</p>
-<p><b>Quelle nicht gefunden?</b> Blutet es weiter, folgt rasch eine <b>CT-Angiographie</b>: Tritt Kontrastmittel in den Darm aus, ist die Stelle gefunden, und die Radiologie kann das Gefäß verschließen. Blutet es nicht mehr stark, wird die Spiegelung wiederholt und möglichst innerhalb von 48 Stunden der Dünndarm mit der <b>Kapselendoskopie</b> untersucht (nicht bei Verdacht auf eine Engstelle). Zur Behandlung im Dünndarm dient die Doppelballonenteroskopie.</p>
-<p class="kt"><b>Merke:</b> ÖGD und Koloskopie leer: starke Blutung → CT-Angiographie; schwache → Kapselendoskopie.</p>
-<p><b>Forrest-Klassifikation:</b> Findet der Endoskopiker ein Ulkus, beschreibt er es nach Forrest. Das sagt voraus, ob es wieder blutet, und bestimmt die Behandlung.</p>
-<table><tr><th>Stadium</th><th>Bild</th><th>Endoskopisch behandeln?</th></tr>
-<tr><td><b>Ia</b></td><td>spritzende arterielle Blutung</td><td>ja, sofort</td></tr>
-<tr><td><b>Ib</b></td><td>sickernde Blutung</td><td>ja</td></tr>
-<tr><td><b>IIa</b></td><td>sichtbarer Gefäßstumpf, blutet gerade nicht</td><td>ja</td></tr>
-<tr><td><b>IIb</b></td><td>festsitzendes Blutgerinnsel (Koagel)</td><td>Koagel ablösen, dann nach Befund</td></tr>
-<tr><td><b>IIc</b></td><td>schwarzer Hämatinbelag</td><td>nein, PPI</td></tr>
-<tr><td><b>III</b></td><td>sauberer, fibrinbelegter Grund</td><td>nein, PPI</td></tr></table>
-<p class="kt"><b>Merke:</b> Forrest I blutet, II hat geblutet, III zeigt keine Blutungszeichen. Endoskopisch behandelt werden Ia, Ib, IIa.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Zwei Unterscheidungen zählen: Ist es wirklich eine GI-Blutung? Und wenn ja, welche Quelle?</p>
-<table class="mix"><tr><th>Bild</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Ulkusblutung</td><td>NSAR/ASS, Oberbauchschmerz, Teerstuhl oder Kaffeesatz, keine Leberzeichen</td></tr>
-<tr><td>Varizenblutung</td><td>Zirrhosezeichen, schwallartig rotes Bluterbrechen, Thrombozyten niedrig</td></tr>
-<tr><td>Mallory-Weiss-Läsion</td><td>erst Würgen und Erbrechen ohne Blut, <b>dann</b> Blut; meist harmlos</td></tr>
-<tr><td>Boerhaave-Syndrom (Ösophagusruptur)</td><td>nach Erbrechen <b>vernichtender Brustschmerz</b>, Luft unter der Haut, schwer krank; kaum Blut → CT, Chirurgie</td></tr>
-<tr><td>Hämoptoe / Hämoptysen</td><td>Blut wird gehustet: hellrot, <b>schaumig</b>, Lungenerkrankung</td></tr>
-<tr><td>Epistaxis (verschluckt)</td><td>Blut an der Rachenhinterwand</td></tr>
-<tr><td>Dunkler Stuhl durch Eisen, Kohle, Bismut</td><td>matt, geformt, nicht klebrig, Hb und Kreislauf normal</td></tr>
-<tr><td>Divertikelblutung</td><td>alt, <b>schmerzlos</b>, plötzlich viel rotes Blut</td></tr>
-<tr><td>Ischämische Kolitis</td><td><b>Schmerz</b> zuerst, dann blutiger Durchfall; Gefäßkranke</td></tr>
-<tr><td>Colitis ulcerosa</td><td>jung, blutig-schleimige Durchfälle über Wochen, schmerzhafter Stuhldrang</td></tr>
-<tr><td>Hämorrhoiden</td><td>hellrot auf dem Papier, schmerzlos, Stuhl normal gefärbt</td></tr>
-<tr><td>Analfissur</td><td>starker Schmerz beim Stuhlgang</td></tr>
-<tr><td>Kolorektales Karzinom</td><td>Blut mit Stuhl vermischt, Eisenmangel, Gewichtsverlust, neue Stuhlgewohnheiten</td></tr></table>
-<p class="kt"><b>Merke:</b> Husten + Schaum = Lunge; Würgen, dann Blut = Mallory-Weiss; schmerzlos und viel = Divertikel; Schmerz vor Blut = Ischämie.</p>` },
-    { h: '9. Therapie', html: `<p><b>Schritt 1 – Stabilisieren (jeder Patient, vor jeder Endoskopie):</b></p>
-<ol><li><b>Hilfe holen</b>, Monitor anschließen, flach lagern (bei Bluterbrechen auf die Seite), nichts essen oder trinken.</li>
-<li><b>Sauerstoff</b> bei niedriger Sättigung oder Schock.</li>
-<li><b>Zwei großlumige Venenzugänge</b> (mindestens 18 G/grün, besser 16 G/grau): Dicke, kurze Kanülen lassen viel mehr durchlaufen als dünne.</li>
-<li><b>Balancierte Vollelektrolytlösung</b>, z. B. 500 ml zügig, dann neu beurteilen. Ziel: systolischer Blutdruck etwa 90–100 mmHg, klares Bewusstsein, Urin. Zu viel Flüssigkeit verdünnt die Gerinnung und erhöht bei Zirrhose den Pfortaderdruck. Reicht das nicht: vorübergehend Noradrenalin auf der Intensivstation.</li>
-<li><b>Atemweg sichern:</b> Bei anhaltendem schwerem Bluterbrechen oder starker Eintrübung (hepatische Enzephalopathie Grad III–IV, Glasgow Coma Scale ≤ 8) intubiert die Anästhesie <b>vor</b> der Spiegelung.</li></ol>
-<p class="kt"><b>Merke:</b> Zugänge, Volumen, Kreuzblut, Hilfe – dann erst Endoskopie. Bei Eintrübung und Bluterbrechen vorher intubieren.</p>
-<p><b>Transfusion:</b> Erythrozytenkonzentrat bei <b>Hb &lt; 7 g/dl</b>, Ziel 7–9 g/dl. Bei Herz-Kreislauf-Erkrankung schon ab etwa 8 g/dl (ESGE bei unterer Blutung: Ziel dann ≥ 10 g/dl) oder bei Zeichen des Sauerstoffmangels (Brustschmerz, EKG-Veränderung, Laktat ↑). Über 10 g/dl in der Regel keine Transfusion. <b>Im hämorrhagischen Schock entscheidet der Patient, nicht der Hb.</b> Ein EK hebt den Hb um etwa 1 g/dl. Warum so sparsam? Bei Patienten mit restriktiver Transfusion gab es weniger neue Blutungen und weniger Todesfälle. Vor jedem Beutel macht der Arzt selbst den Bedside-Test (→ Thema Transfusion).</p>
-<p class="kt"><b>Merke:</b> Schwelle 7 g/dl, bei Herzkranken etwa 8 g/dl, im Schock sofort – ohne auf den Laborwert zu warten.</p>
-<p><b>Gerinnung:</b> Thrombozyten bei aktiver Blutung ab &lt; 50.000/µl erwägen; Fibrinogen und Faktoren gezielt nach Labor. Tranexamsäure wird <b>nicht</b> routinemäßig gegeben: Sie senkt bei GI-Blutung die Sterblichkeit nicht und kann Thrombosen fördern. Gefrorenes Frischplasma (FFP) soll bei Varizenblutung vermieden werden, weil das Volumen den Pfortaderdruck erhöht.</p>
-<p><b>Schritt 2 – Verdacht auf obere, nicht-variköse Blutung:</b></p>
-<ul><li><b>Pantoprazol 80 mg i. v.</b> als Bolus, danach bis zur Endoskopie weiter: 40 mg i. v. 3×/Tag oder 8 mg/h als Dauerinfusion. Warum? Ein Gerinnsel hält nur, wenn der Magen nicht zu sauer ist. Der PPI ersetzt die Endoskopie nicht und darf sie nicht verzögern.</li>
-<li><b>Endoskopische Blutstillung:</b> Metallclip, thermische Verfahren (Koagulation, Argon-Plasma) oder Over-the-scope-Clip. Adrenalin (z. B. 1 : 10.000) unterspritzt man nur <b>zusätzlich</b>, weil die Wirkung nach kurzer Zeit nachlässt.</li>
-<li>Nach Blutstillung bei Forrest Ia, Ib, IIa: hochdosierter PPI für <b>72 Stunden</b>, dann oral.</li>
-<li><b>Helicobacter pylori</b> möglichst schon in der ersten Spiegelung per Biopsie testen und behandeln (→ Thema Ulkus). Unter Blutung und PPI ist der Test öfter falsch negativ → später wiederholen.</li>
-<li><b>Erneute Blutung:</b> zweite Endoskopie → <b>Embolisation</b> durch die Radiologie (transarteriell) → Operation, wenn beides versagt oder nicht verfügbar ist.</li></ul>
-<p class="kt"><b>Merke:</b> Ulkus: PPI 80 mg i. v. → Clip oder Hitze (± Adrenalin) → PPI 72 h → Helicobacter. Rezidiv: Endoskopie – Embolisation – Operation.</p>
-<p><b>Schritt 2 – Verdacht auf Varizenblutung (Zirrhose!): drei Dinge sofort, vor der Endoskopie:</b></p>
-<table><tr><th>Medikament</th><th>Dosis</th><th>Warum</th><th>Vorsicht</th></tr>
-<tr><td><b>Terlipressin</b></td><td>1–2 mg i. v. alle 4–6 h oder 2 mg Bolus, dann 4 mg/24 h als Dauerinfusion (besser verträglich); bis zu 5 Tage</td><td>verengt die Bauchgefäße, senkt den Pfortaderdruck</td><td>Durchblutungsstörungen von Herz, Darm, Fingern; niedriges Natrium; Atemversagen. Nicht bei akutem Koronarsyndrom oder schwerer Gefäßerkrankung → dann Somatostatin 250 µg Bolus und 250 µg/h oder Octreotid 50 µg Bolus und 50 µg/h</td></tr>
-<tr><td><b>Ceftriaxon</b></td><td>1 g i. v. 1×/Tag, 3–7 Tage (die Leitlinie nennt an einer Stelle auch 2 g)</td><td>senkt Infektionen, neue Blutungen und Sterblichkeit</td><td>Allergie</td></tr>
-<tr><td><b>Lactulose</b></td><td>z. B. 20–30 ml 2–4×/Tag, Ziel 2–3 weiche Stühle/Tag; sobald sicheres Schlucken möglich ist</td><td>Blut im Darm wird zu Ammoniak → Enzephalopathie</td><td>nicht oral beim eingetrübten Patienten (sonst Einlauf)</td></tr></table>
-<p>Innerhalb von 12 Stunden folgt die <b>Gummibandligatur</b>, bei Fundusvarizen Cyanoacrylat-Kleber. Bestätigt sich die Varizenblutung, wird der PPI wieder abgesetzt, wenn es keinen anderen Grund für ihn gibt. Blutet es weiter: selbstexpandierender <b>Metallstent</b> in der Speiseröhre als Brücke (<span class="tag new">NEU</span> Ballonsonden nur noch in Einzelfällen), dann <b>TIPS</b>. Bei hohem Risiko (Child-Pugh C 10–13 Punkte oder B über 7 Punkte mit aktiver Blutung) wird der TIPS schon vorbeugend innerhalb von 72 Stunden angelegt. Zur Vorbeugung der nächsten Blutung: Carvedilol (oder Propranolol) <b>plus</b> wiederholte Ligatur – aber erst nach Ende der akuten Phase.</p>
-<p class="kt"><b>Merke:</b> Varizenverdacht: Terlipressin + Ceftriaxon sofort, Ligatur in 12 Stunden, bei Versagen Stent und TIPS.</p>
-<p><b>Untere Blutung:</b> Viele hören von selbst auf. In der Koloskopie werden Divertikel mit Clip oder Ligatur, Angiodysplasien thermisch (Argon-Plasma) behandelt. Bei Versagen Embolisation, zuletzt Darmresektion – vorher muss die Quelle möglichst genau bekannt sein, sonst entfernt man den falschen Abschnitt.</p>
-<p class="kt"><b>Merke:</b> Divertikel → Clip/Ligatur; Angiodysplasie → Argon-Plasma; Versagen → Embolisation, dann Operation.</p>
-<p><b>Blutverdünner – die Entscheidung trifft nie der Anfänger allein:</b></p>
-<table><tr><th>Medikament</th><th>In der akuten Blutung</th><th>Danach</th></tr>
-<tr><td>ASS nach Infarkt, Stent, Schlaganfall (Sekundärprävention)</td><td>weitergeben</td><td>falls pausiert: direkt nach Blutstillung wieder beginnen</td></tr>
-<tr><td>ASS ohne Gefäßerkrankung (Primärprävention)</td><td>absetzen</td><td>nicht wieder beginnen</td></tr>
-<tr><td>ASS + Clopidogrel/Prasugrel/Ticagrelor</td><td>ASS weiter, zweites Mittel nach Rücksprache mit der Kardiologie</td><td>zweites Mittel innerhalb von 7 Tagen wieder</td></tr>
-<tr><td>Phenprocoumon</td><td>pausieren; lebensbedrohlich: <b>PPSB</b> 25–50 IE/kg nach INR <b>plus Vitamin K</b> 10 mg i. v. langsam</td><td rowspan="3">Wiederbeginn innerhalb von 7 Tagen nach Blutstillung, je nach Thromboserisiko; Bridging mit Heparin nur bei sehr hohem Risiko (z. B. mechanische Mitralklappe)</td></tr>
-<tr><td>Dabigatran</td><td>pausieren; lebensbedrohlich: <b>Idarucizumab</b> 2 × 2,5 g i. v.</td></tr>
-<tr><td>Apixaban, Rivaroxaban, Edoxaban</td><td>pausieren; lebensbedrohlich: <b>Andexanet alfa</b> (zugelassen für Apixaban und Rivaroxaban) oder PPSB 50 IE/kg (außerhalb der Zulassung)</td></tr></table>
-<p>Warum wirkt Vitamin K allein nicht? Die Leber braucht 6–12 Stunden, um neue Faktoren zu bilden; PPSB liefert sie sofort, wirkt aber kürzer als Phenprocoumon – deshalb beides. Gegenmittel erhöhen das Thromboserisiko und sind darum nur für lebensbedrohliche Blutungen gedacht.</p>
-<p class="kt"><b>Merke:</b> ASS nach Stent weitergeben, Antikoagulation pausieren und innerhalb von 7 Tagen neu beginnen. Gegenmittel nur bei Lebensgefahr.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Triage und Schockraum (Minute 0–10):</b> Bluterbrechen, Schockindex über 1 oder Kollaps → sofortiger Arztkontakt (Rot oder Orange). Der Patient kommt an den Monitor. Sie sagen laut, wer was tut: „Bitte zwei graue Zugänge, Notfalllabor mit Kreuzblut, 500 ml Vollelektrolytlösung im Schuss, 80 mg Pantoprazol i. v. Ich rufe den Oberarzt.“</p>
-<p><b>Schritt 2 – Oberarzt sofort informieren:</b> bei jeder relevanten GI-Blutung, denn nur der Oberarzt bzw. der diensthabende Endoskopiker (Rufdienst) entscheidet über die Notfallendoskopie. Mit dem SBAR-Schema (Situation, Hintergrund, Einschätzung, Empfehlung): „Frau K., 71, Teerstuhl seit gestern, heute Kollaps. Nimmt Apixaban und Ibuprofen, letzte Dosis vor sechs Stunden. Blutdruck 98 zu 60, Puls 112, Hb 8,4, Laktat 3,1, Blatchford 16. Ich denke an eine Ulkusblutung. Sie hat zwei Zugänge, Volumen und Pantoprazol; zwei Konzentrate sind gekreuzt. Ich möchte sie auf die Intensivstation aufnehmen und bitte um eine Notfall-ÖGD.“</p>
-<p class="kt"><b>Merke:</b> Relevante GI-Blutung = Oberarzt sofort anrufen, mit Vitalwerten, Hb, Blutverdünner und Blatchford-Score.</p>
-<p><b>Schritt 3 – Aufklärung und Einwilligung:</b> In einfacher Sprache: „Sie verlieren Blut, wahrscheinlich aus dem Magen. Wir müssen mit einem dünnen Schlauch mit Kamera hineinschauen und die Stelle verschließen. Sie bekommen ein Mittel, damit Sie schlafen. Risiken sind eine Verletzung der Wand, eine neue Blutung, eine Lungenentzündung durch Verschlucken und Probleme mit Atmung oder Kreislauf. Ohne die Untersuchung könnten Sie weiter Blut verlieren.“ Auch über die Transfusion wird aufgeklärt. Ist der Patient bewusstlos und kein Vertreter erreichbar, wird nach dem <b>mutmaßlichen Willen</b> behandelt (§ 630d BGB) – das begründen Sie in der Akte. Lehnt ein wacher, einsichtsfähiger Patient Blut ab (z. B. Zeugen Jehovas), gilt sein Wille; sofort Oberarzt hinzuziehen.</p>
-<p><b>Schritt 4 – Wohin?</b> Instabil, Varizen, Blatchford hoch oder schwere Begleiterkrankung → Intensiv- oder Überwachungsstation (IMC). Stabil mit mittlerem Risiko → Normalstation mit engen Kontrollen. Blatchford 0–1 → nach Rücksprache nach Hause mit zeitnahem Endoskopietermin.</p>
-<p class="kt"><b>Merke:</b> Im Notfall ohne ansprechbaren Patienten: mutmaßlicher Wille, dokumentieren. Ein erklärtes Nein zu Blut ist bindend.</p>
-<p><b>Schritt 5 – In der Endoskopie:</b> Eine eigene, dafür geschulte Person überwacht Sedierung (meist Propofol), Atmung und Kreislauf. Vorher gibt es einen Sicherheitscheck: Name, Eingriff, Blutverdünner, Allergien, Blutkonserven verfügbar? Der Befundbericht nennt Quelle, Forrest-Stadium, Methode und die Empfehlung zum weiteren Vorgehen – <b>diese Empfehlung übertragen Sie in Ihre Anordnungen</b>.</p>
-<p><b>Schritt 6 – Anordnungen danach:</b> „Vitalwerte alle 15 Minuten in der ersten Stunde, dann stündlich. Hb-Kontrolle nach 4 und 8 Stunden, dann 12-stündlich. Pantoprazol 40 mg i. v. 3×/Tag bis Tag 3. Nüchtern bis zur Freigabe, danach flüssige Kost. Stuhlfarbe dokumentieren. Zwei EK auf Abruf. Apixaban und Ibuprofen pausiert. Arzt rufen bei Puls &gt; 100, systolisch &lt; 100 mmHg, erneutem Blut oder Hb-Abfall um 2 g/dl.“ Medikamentöse Thromboseprophylaxe erst nach Rücksprache, bis dahin Strümpfe bzw. Bewegung.</p>
-<p>Sagen Sie Patient und Pflege, dass der Stuhl noch <b>einige Tage schwarz</b> sein kann. Das ist altes Blut. Gefährlich ist die Kombination aus neuem Teerstuhl, schnellem Puls und fallendem Hb.</p>
-<p class="kt"><b>Merke:</b> Anordnung immer mit Rufgrenzen: Ab welchem Puls, Blutdruck und Hb soll die Pflege Sie rufen?</p>
-<p><b>Schritt 7 – Visite und Konsile:</b> Täglich Kreislauf, Stuhlfarbe, Hb, Harnstoff. Vorstellung: „Frau K., Tag 2 nach Ulkusblutung Forrest IIa, zwei Clips. Kreislaufstabil, Hb 8,6 und seit 24 Stunden konstant. Ich würde die Kost aufbauen, morgen auf orales Pantoprazol umstellen und den Beginn von Apixaban an Tag 5 bis 7 mit der Kardiologie besprechen.“ Konsile: Gastroenterologie, Chirurgie (früh informieren bei großem Ulkus), Radiologie (Embolisation), Kardiologie (Blutverdünner), Sozialdienst/Suchtberatung bei Alkohol.</p>
-<p><b>Schritt 8 – Entlassung und Arztbrief:</b> Diagnose mit Forrest-Stadium und Behandlung, niedrigster und letzter Hb, Zahl der EK, Helicobacter-Ergebnis, PPI mit Dauer, Eisenersatz, <b>genaues Datum für den Wiederbeginn der Blutverdünnung</b>, „NSAR dauerhaft meiden, bei Schmerzen Paracetamol“, Hb-Kontrolle beim Hausarzt nach einer Woche. Ein <b>Magenulkus</b> wird nach etwa 4–8 Wochen erneut gespiegelt und biopsiert, weil sich dahinter ein Karzinom verbergen kann; beim unkomplizierten Duodenalulkus ist das nicht nötig. Der Erfolg der Helicobacter-Behandlung wird frühestens 4 Wochen nach Ende geprüft, der PPI dafür 2 Wochen pausiert.</p>
-<p class="kt"><b>Merke:</b> Arztbrief: Quelle und Forrest, Hb, EK, Helicobacter, PPI-Dauer, Startdatum der Blutverdünnung, Kontrollspiegelung beim Magenulkus.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Woran Sie sie erkennen</th><th>Was Sie tun</th></tr>
-<tr><td><b>Hämorrhagischer Schock</b></td><td>Puls ↑, Blutdruck ↓, kalte Haut, Verwirrtheit, Laktat ↑, kein Urin</td><td>Reanimations-/Notfallteam, Volumen, ungekreuzte EK der Gruppe 0, Massivtransfusionsprotokoll der Klinik, Wärme, Kalzium, sofortige Endoskopie oder Embolisation</td></tr>
-<tr><td><b>Erneute Blutung</b> (meist in den ersten 72 h)</td><td>frisches Bluterbrechen, Hb-Abfall ≥ 2 g/dl, neuer Teerstuhl mit Tachykardie</td><td>stabilisieren, Oberarzt, zweite Endoskopie</td></tr>
-<tr><td><b>Aspiration</b></td><td>Husten, Sättigungsabfall, später Fieber</td><td>Seitenlage, absaugen, Sauerstoff, bei Eintrübung Intubation; Antibiotikum erst bei Pneumonie</td></tr>
-<tr><td><b>Hepatische Enzephalopathie</b></td><td>verlangsamt, verwirrt, Flattertremor bei Zirrhose</td><td>Lactulose, Infekt suchen, keine Benzodiazepine, Atemweg im Blick</td></tr>
-<tr><td><b>Herzinfarkt durch Blutarmut</b> (Typ 2)</td><td>Brustschmerz, ST-Senkung, Troponin ↑</td><td>Hb anheben, Kardiologie; keine reflexhafte Heparingabe während der Blutung</td></tr>
-<tr><td><b>Akutes Nierenversagen</b></td><td>Urin &lt; 0,5 ml/kg/h, Kreatinin ↑</td><td>Volumen, nierenschädliche Mittel stoppen</td></tr>
-<tr><td><b>Perforation</b> (Ulkus oder nach Endoskopie)</td><td>plötzlicher Schmerz, harter Bauch, freie Luft im CT</td><td>nüchtern, Antibiotikum, sofort Chirurgie</td></tr></table>
-<p class="kt"><b>Merke:</b> In den ersten 72 Stunden ist das Rezidivrisiko am höchsten. Neue Tachykardie nach Blutstillung = Rezidiv, bis das Gegenteil bewiesen ist.</p>
-<p><b>Zwei Fallen auf Station:</b> Alkoholkranke Patienten rutschen nach 1–3 Tagen in den <b>Entzug</b> – Unruhe, Zittern und Tachykardie werden dann leicht mit einer neuen Blutung verwechselt (→ Thema Alkoholdelir; Thiamin geben). Und nach einer Aortenprothese ist jede GI-Blutung eine <b>aortoenterale Fistel</b>, bis das CT sie ausschließt: Einer kleinen Vorblutung folgt die tödliche.</p>
-<p class="kt"><b>Merke:</b> Aortenprothese + GI-Blutung → sofort CT-Angiographie und Gefäßchirurgie.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> „Zuerst sichere ich die Vitalfunktionen, dann suche ich die Quelle.“ Dieser Satz gehört an den Anfang. Wer mit „Ich mache eine Gastroskopie“ beginnt, hat den wichtigsten Schritt ausgelassen.</p>
-<ol><li><b>Stabilisieren:</b> ABCDE, Monitor, zwei große Zugänge, Volumen, Kreuzblut, EK.</li>
-<li><b>Eingrenzen:</b> Farbe des Blutes, Medikamente, Leber, rektale Untersuchung, Blatchford-Score.</li>
-<li><b>Medikamente vor der Endoskopie:</b> PPI; bei Zirrhose Terlipressin und Ceftriaxon.</li>
-<li><b>Endoskopie:</b> Zeitpunkt nach Risiko, Forrest, Blutstillung.</li>
-<li><b>Danach:</b> PPI, Helicobacter, Blutverdünner, Rezidiv, Vorbeugung.</li></ol>
-<p><b>Beliebte Nachfragen:</b> „Warum ist der Hb normal?“ – Vollblutverlust, noch keine Verdünnung. „Warum Terlipressin?“ – senkt den Pfortaderdruck. „Warum Antibiotika ohne Fieber?“ – Zirrhosepatienten infizieren sich nach einer Blutung sehr häufig. „Was tun bei Marcumar?“ – PPSB plus Vitamin K bei Lebensgefahr. „Nennen Sie Forrest IIa.“ – sichtbarer Gefäßstumpf, behandeln.</p>
-<p><b>Typische Fehler:</b> auf den Hb warten, statt auf den Puls zu schauen; die rektale Untersuchung vergessen; bei jedem roten Blut Hämorrhoiden annehmen; bei Zirrhose Antibiotikum und Terlipressin erst nach der Spiegelung geben; ASS nach Stent absetzen; „Hb &lt; 6 <i>mg</i>/dl“ sagen – die Einheit ist g/dl.</p>
+    { h: '1. Einführung', html: `<p>Eine <b>gastrointestinale Blutung (GI-Blutung)</b> ist eine Blutung in den Magen-Darm-Trakt.</p>
+<p>Ein Patient kann im Schock sein, <b>bevor</b> man Blut sieht.</p>
+<p class="kt"><b>Merke:</b> Drei Fragen: Ist der Kreislauf stabil? Kommt das Blut von oben oder unten? Sind es Varizen?</p>` },
+    { h: '2. Grundlagen', html: `<p>Das <b>Treitz-Band</b> am Übergang vom Duodenum zum Jejunum trennt oben und unten:</p>
+<table><tr><th></th><th>Obere Blutung</th><th>Untere Blutung</th></tr>
+<tr><td><b>Anteil</b></td><td>80–90 %</td><td>10–20 %</td></tr>
+<tr><td><b>Ort</b></td><td>Speiseröhre, Magen, Duodenum</td><td>Dünndarm dahinter, Kolon, Rektum, Anus</td></tr>
+<tr><td><b>Untersuchung</b></td><td>Magenspiegelung (ÖGD)</td><td>Darmspiegelung (Koloskopie)</td></tr></table>
+<ul><li><b>Puls steigt vor dem Blutdruckabfall:</b> Der Körper verengt Gefäße in Haut und Darm, damit Herz und Gehirn genug Blut bekommen.</li>
+<li><b>Schockindex</b> = Puls geteilt durch systolischen Blutdruck. Normal 0,5–0,7, über 1 ist ein Warnzeichen.</li>
+<li><b>Falle Betablocker:</b> Sie verhindern den schnellen Puls.</li>
+<li><b>Hb anfangs normal:</b> Zellen und Plasma gehen gemeinsam verloren. Erst die Verdünnung über Stunden senkt den Hb.</li>
+<li><b>Varizen:</b> Bei Leberzirrhose steigt der Pfortaderdruck. Blut weicht in Venen von Speiseröhre und Magen aus, diese können platzen.</li></ul>
+<p class="kt"><b>Merke:</b> Puls, Blutdruck und Haut zählen. Ein normaler Hb schließt eine schwere Blutung nicht aus.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Quelle oben</th><th>Warum blutet es?</th><th>Hinweis</th></tr>
+<tr><td><b>Ulkus</b> (etwa die Hälfte)</td><td>Säure erreicht ein Gefäß; NSAR, ASS, Helicobacter pylori schwächen den Schutz</td><td>Schmerzmittel, Oberbauchschmerz</td></tr>
+<tr><td><b>Varizen</b></td><td>Pfortaderhochdruck</td><td>Zirrhose, schwallartiges Bluterbrechen</td></tr>
+<tr><td><b>Gastritis, Refluxösophagitis</b></td><td>Oberflächlicher Schaden</td><td>NSAR, Alkohol; oft schwächer</td></tr>
+<tr><td><b>Mallory-Weiss-Läsion</b></td><td>Schleimhaut reißt beim Erbrechen</td><td>Erst Erbrechen ohne Blut, dann mit</td></tr>
+<tr><td><b>Karzinom</b></td><td>Tumor zerfällt</td><td>Gewichtsverlust, Schluckstörung</td></tr></table>
+<table><tr><th>Quelle unten</th><th>Hinweis</th></tr>
+<tr><td><b>Hämorrhoiden</b></td><td>Hellrot auf dem Papier, schmerzlos</td></tr>
+<tr><td><b>Divertikel</b></td><td>Alter, plötzlich viel rotes Blut, schmerzlos</td></tr>
+<tr><td><b>Angiodysplasien</b></td><td>Alter, wiederholt; mit Aortenklappenstenose: Heyde-Syndrom</td></tr>
+<tr><td><b>Karzinom, Polypen</b></td><td>Blut im Stuhl vermischt, Eisenmangel</td></tr>
+<tr><td><b>Kolitis</b></td><td>Blutiger Durchfall: chronisch-entzündlich, infektiös oder ischämisch</td></tr>
+<tr><td><b>Polypenabtragung</b></td><td>Bis etwa zwei Wochen danach</td></tr>
+<tr><td><b>Dünndarm</b></td><td>ÖGD und Koloskopie leer; bei Jungen Meckel-Divertikel</td></tr></table>
+<ul><li><b>Okkulte Blutung:</b> Man sieht sie nicht. Eisenmangelanämie bei Männern oder nach den Wechseljahren braucht ÖGD und Koloskopie, weil ein Tumor still bluten kann.</li>
+<li><b>Gefährliche Kombinationen:</b> NSAR mit ASS, Antikoagulans, Kortison oder SSRI. Dann gehört ein Protonenpumpenhemmer (PPI) dazu.</li></ul>
+<p class="kt"><b>Merke:</b> Ulkus ist oben am häufigsten, Varizen sind am gefährlichsten. Hämorrhoiden nie annehmen, bevor ein Karzinom ausgeschlossen ist.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th><th>Quelle</th></tr>
+<tr><td><b>Hämatemesis:</b> rotes Bluterbrechen</td><td>Stark, kein Säurekontakt</td><td>Oben</td></tr>
+<tr><td><b>Kaffeesatzerbrechen</b></td><td>Magensäure macht Blut schwarz (Hämatin)</td><td>Oben, langsamer</td></tr>
+<tr><td><b>Meläna</b> (Teerstuhl): schwarz, glänzend, klebrig, stinkend</td><td>Lange im Darm verdaut</td><td>Meist oben, auch Dünndarm oder rechtes Kolon</td></tr>
+<tr><td><b>Hämatochezie:</b> rotes Blut aus dem After</td><td>Kurzer Weg oder schnelle Passage</td><td>Meist unten, <b>bei Schock auch oben</b></td></tr></table>
+<ul><li><b>Akuter Verlust:</b> Schwindel, Kollaps, kalter Schweiß, schneller Puls, dann Blutdruckabfall, wenig Urin, Verwirrtheit.</li>
+<li><b>Chronischer Verlust:</b> Müdigkeit, Blässe, Luftnot bei Belastung.</li></ul>
+<p class="kt"><b>Merke:</b> Teerstuhl kommt meist von oben, rotes Blut meist von unten; rotes Blut mit Schock kann von oben sein.</p>` },
+    { h: '5. Anamnese', html: `<p>Beim instabilen Patienten reichen zuerst vier Fragen: Wie viel Blut? Blutverdünner oder Schmerzmittel? Leberkrankheit? Allergien?</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Haben Sie Blut erbrochen? Rot oder wie Kaffeesatz? Ist der Stuhl schwarz und klebrig wie Teer? Wie viel? Seit wann?“</td><td>Quelle, Stärke</td></tr>
+<tr><td>„Waren Sie bewusstlos? Haben Sie Brustschmerzen oder Luftnot?“</td><td>Großer Verlust, Herzinfarkt</td></tr>
+<tr><td>„Mussten Sie vorher stark erbrechen? Haben Sie Bauchschmerzen?“</td><td>Mallory-Weiss, Ulkus</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner? Welchen, <b>wann zuletzt</b>?“</td><td>Entscheidet über das Gegenmittel</td></tr>
+<tr><td>„Nehmen Sie Aspirin, Ibuprofen oder Diclofenac, auch ohne Rezept?“</td><td>Ulkus; Patienten vergessen es oft</td></tr>
+<tr><td>„Ist die Leber krank? Wie viel Alkohol trinken Sie?“</td><td>Varizen, später Entzug</td></tr>
+<tr><td>„Haben Sie abgenommen? Hat sich der Stuhlgang verändert? Letzte Darmspiegelung?“</td><td>Karzinom</td></tr>
+<tr><td>„Haben Sie einen Stent, eine künstliche Herzklappe, eine Operation an der Bauchschlagader?“</td><td>Risiko beim Pausieren, Fistel</td></tr>
+<tr><td>„Wann haben Sie zuletzt gegessen?“</td><td>Aspiration</td></tr></table>
+<p class="kt"><b>Merke:</b> Pflichtfragen: Blutverdünner mit Uhrzeit, Schmerzmittel, Leber, Herz, letzte Mahlzeit.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<table><tr><th>ABCDE</th><th>Bei GI-Blutung wichtig</th></tr>
+<tr><td><b>A</b> Atemweg</td><td>Bluterbrechen + Schläfrigkeit = Aspirationsgefahr: Anästhesie rufen</td></tr>
+<tr><td><b>B</b> Atmung</td><td>Schnelle Atmung ist ein frühes Schockzeichen</td></tr>
+<tr><td><b>C</b> Kreislauf</td><td>Puls, Blutdruck, kalte Haut, Rekapillarisierungszeit (normal &lt; 2 Sekunden)</td></tr>
+<tr><td><b>D</b> Bewusstsein</td><td>Schock, hepatische Enzephalopathie, Alkohol; Blutzucker messen</td></tr>
+<tr><td><b>E</b> Entkleiden</td><td>Haut, Bauch, After</td></tr></table>
+<ul><li><b>Leberzeichen:</b> Ikterus, Spider naevi, Aszites, Flattertremor (Asterixis) sprechen für Varizen.</li>
+<li><b>Bauch:</b> Druckschmerz im Oberbauch passt zum Ulkus. Brettharter Bauch heißt <b>Perforation</b>: keine Endoskopie, sondern CT und Chirurgie.</li>
+<li><b>Digital-rektale Untersuchung (DRU):</b> erklären, Einwilligung holen, zweite Person dabei. After ansehen, ringsum tasten, Fingerling ansehen: schwarz, rot oder braun?</li></ul>
+<p class="kt"><b>Merke:</b> Keine GI-Blutung ohne rektale Untersuchung.</p>` },
+    { h: '7. Diagnostik', html: `<table><tr><th>Wert</th><th>Warum?</th></tr>
+<tr><td><b>Blutbild</b></td><td>Ausgangswert, Kontrolle alle 4–6 Stunden; MCV niedrig: chronische Blutung</td></tr>
+<tr><td><b>Blutgruppe, Kreuzprobe</b></td><td>Dauert 45–60 Minuten; 2–4 Erythrozytenkonzentrate (EK) bereitstellen</td></tr>
+<tr><td><b>INR, PTT</b>, evtl. Anti-Xa</td><td>Normale INR schließt eine DOAK-Wirkung nicht aus</td></tr>
+<tr><td><b>Harnstoff, Kreatinin</b></td><td>Harnstoff hoch, Kreatinin fast normal: eher oben, weil Blut als Eiweiß verdaut wird</td></tr>
+<tr><td><b>Laktat, Blutgasanalyse (BGA)</b></td><td>Hohes Laktat = Schock; schneller Hb</td></tr>
+<tr><td><b>Leberwerte, Elektrolyte</b></td><td>Zirrhose? Kalium, Kalzium vor Transfusion</td></tr>
+<tr><td><b>EKG, Troponin</b></td><td>Blutarmut kann einen Infarkt auslösen</td></tr></table>
+<table><tr><th>Score</th><th>Wann?</th><th>Bedeutung</th></tr>
+<tr><td><b>Glasgow-Blatchford</b></td><td>Oben, <b>vor</b> der Spiegelung: Harnstoff, Hb, Blutdruck, Puls, Teerstuhl, Synkope, Leber, Herz</td><td>0–1: ambulant vertretbar; ≥ 12: hohes Risiko</td></tr>
+<tr><td><b>Oakland</b></td><td>Unten</td><td>≤ 8: ambulant möglich</td></tr>
+<tr><td><b>Rockall</b></td><td><b>Nach</b> der Spiegelung</td><td>Rezidiv- und Sterberisiko</td></tr></table>
+<p>Verdacht auf Varizenblutung heißt immer: stationär.</p>
+<table><tr><th>Situation</th><th>Zeitpunkt (deutsche Leitlinie 2025)</th></tr>
+<tr><td>Schock trotz Behandlung</td><td>Sofort Notfall-ÖGD, Intensivversorgung</td></tr>
+<tr><td>Varizenverdacht, stabil</td><td>ÖGD innerhalb von 12 Stunden</td></tr>
+<tr><td>Obere Blutung, Risikofaktoren (z. B. Blatchford ≥ 12), stabilisiert</td><td>ÖGD nach 6–24 Stunden</td></tr>
+<tr><td>Obere Blutung, stabil, ohne Risikofaktoren</td><td>ÖGD nach 24–72 Stunden</td></tr>
+<tr><td>Untere Blutung, stabil</td><td>Koloskopie innerhalb von 24–72 Stunden</td></tr>
+<tr><td>Starke Hämatochezie, instabil</td><td>Zuerst ÖGD, dann CT-Angiographie oder Koloskopie innerhalb von 24 Stunden</td></tr></table>
+<p>Die europäische Leitlinie (ESGE) nennt für oben einheitlich 24 Stunden und für die instabile untere Blutung zuerst die CT-Angiographie.</p>
+<ul><li><b>Vor der ÖGD:</b> nüchtern. Bei schwerer Blutung Erythromycin 250 mg i.v. 30–120 Minuten vorher, damit der Magen leer ist. Vorher QT-Zeit und Wechselwirkungen prüfen.</li>
+<li><b>Vor der Koloskopie:</b> 4–6 Liter Macrogol trinken. Verboten bei Ileus oder Perforation.</li>
+<li><b>Keine Quelle:</b> starke Blutung CT-Angiographie, schwache Kapselendoskopie (nicht bei Verdacht auf Engstelle).</li></ul>
+<table><tr><th>Forrest</th><th>Ulkus</th><th>Endoskopisch behandeln?</th></tr>
+<tr><td><b>Ia</b></td><td>Spritzt</td><td>Ja, sofort</td></tr>
+<tr><td><b>Ib</b></td><td>Sickert</td><td>Ja</td></tr>
+<tr><td><b>IIa</b></td><td>Sichtbarer Gefäßstumpf</td><td>Ja</td></tr>
+<tr><td><b>IIb</b></td><td>Festes Gerinnsel</td><td>Ablösen, dann nach Befund</td></tr>
+<tr><td><b>IIc</b></td><td>Schwarzer Belag</td><td>Nein, PPI</td></tr>
+<tr><td><b>III</b></td><td>Sauberer Grund</td><td>Nein, PPI</td></tr></table>
+<p class="kt"><b>Merke:</b> Erst stabilisieren, dann spiegeln, sonst drohen Aspiration und Kreislaufstillstand unter Sedierung.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th></tr>
+<tr><td><b>Ulkusblutung</b></td><td>NSAR, Oberbauchschmerz, keine Leberzeichen</td></tr>
+<tr><td><b>Varizenblutung</b></td><td>Leberzeichen, schwallartig rot, Thrombozyten niedrig</td></tr>
+<tr><td><b>Mallory-Weiss-Läsion</b></td><td>Erst Würgen, <b>dann</b> Blut; meist harmlos</td></tr>
+<tr><td><b>Boerhaave-Syndrom</b></td><td>Nach Erbrechen <b>vernichtender Brustschmerz</b>, kaum Blut: CT, Chirurgie</td></tr>
+<tr><td><b>Hämoptoe</b></td><td>Gehustet, hellrot, <b>schaumig</b></td></tr>
+<tr><td><b>Verschlucktes Nasenbluten</b></td><td>Blut an der Rachenhinterwand</td></tr>
+<tr><td><b>Eisen, Kohle, Bismut</b></td><td>Stuhl matt, geformt; Hb normal</td></tr>
+<tr><td><b>Divertikelblutung</b></td><td>Alt, <b>schmerzlos</b>, viel rotes Blut</td></tr>
+<tr><td><b>Ischämische Kolitis</b></td><td>Gefäßkrank, <b>Schmerz</b> zuerst, dann blutiger Durchfall</td></tr>
+<tr><td><b>Colitis ulcerosa</b></td><td>Jung, blutig-schleimiger Durchfall über Wochen</td></tr>
+<tr><td><b>Hämorrhoiden</b></td><td>Hellrot auf dem Papier, schmerzlos</td></tr>
+<tr><td><b>Analfissur</b></td><td>Starker Schmerz beim Stuhlgang</td></tr>
+<tr><td><b>Kolorektales Karzinom</b></td><td>Blut vermischt, Eisenmangel, Gewichtsverlust</td></tr></table>
+<p class="kt"><b>Merke:</b> Schaum = Lunge, Würgen vor Blut = Mallory-Weiss, Schmerz vor Blut = Ischämie.</p>` },
+    { h: '9. Therapie', html: `<p><b>Schritt 1 – Stabilisieren, vor jeder Endoskopie:</b></p>
+<ol><li><b>Hilfe holen</b>, Monitor, flach lagern (bei Bluterbrechen Seitenlage), nüchtern. Sauerstoff bei niedriger Sättigung oder Schock.</li>
+<li><b>Zwei große Zugänge</b> (mindestens 18 G, besser 16 G), Kreuzblut abnehmen.</li>
+<li><b>Vollelektrolytlösung</b> 500 ml zügig, neu beurteilen. Ziel: systolisch etwa 90–100 mmHg. Zu viel verdünnt die Gerinnung und erhöht den Pfortaderdruck. Reicht das nicht: Noradrenalin, Intensivstation.</li>
+<li><b>Intubation vor der Spiegelung</b> bei schwerem Bluterbrechen oder starker Eintrübung (Glasgow Coma Scale ≤ 8).</li>
+<li><b>EK</b> bei Hb &lt; 7 g/dl, Ziel 7–9 g/dl. Bei Herzkranken ab etwa 8 g/dl oder bei Sauerstoffmangel. <b>Im Schock sofort</b>, ohne auf den Hb zu warten.</li>
+<li><b>Bedside-Test</b> macht der Arzt selbst vor jedem Beutel.</li></ol>
+<p>Thrombozyten bei &lt; 50.000/µl erwägen. Tranexamsäure <b>nicht</b> routinemäßig: kein Überlebensvorteil, Thrombosegefahr. Frischplasma (FFP) bei Varizen vermeiden.</p>
+<p><b>Schritt 2a – Verdacht auf Ulkus:</b></p>
+<ul><li><b>Pantoprazol</b> 80 mg i.v., dann 40 mg i.v. 3×/d oder 8 mg/h, weil ein Gerinnsel in Säure nicht hält. Der PPI darf die Endoskopie nicht verzögern.</li>
+<li><b>Blutstillung:</b> Clip oder Hitze. Adrenalin nur zusätzlich, weil es kurz wirkt.</li>
+<li><b>Danach</b> bei Forrest Ia, Ib, IIa hochdosierter PPI für 72 Stunden, dann oral.</li>
+<li><b>Helicobacter pylori</b> testen und behandeln. Unter Blutung und PPI oft falsch negativ, dann wiederholen.</li>
+<li><b>Neue Blutung:</b> zweite Endoskopie, dann Embolisation, dann Operation.</li></ul>
+<p><b>Schritt 2b – Verdacht auf Varizen: sofort, vor der Endoskopie:</b></p>
+<table><tr><th>Medikament</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Terlipressin</b> (senkt den Pfortaderdruck)</td><td>1–2 mg i.v. alle 4–6 h oder 2 mg Bolus, dann 4 mg/24 h; bis 5 Tage</td><td>Nicht bei akutem Koronarsyndrom oder schwerer Gefäßkrankheit. Natrium, Atmung, Durchblutung überwachen</td></tr>
+<tr><td><b>Ersatz:</b> Somatostatin oder Octreotid</td><td>Somatostatin 250 µg Bolus, dann 250 µg/h; Octreotid 50 µg Bolus, dann 50 µg/h</td><td>Wenn Terlipressin verboten ist</td></tr>
+<tr><td><b>Ceftriaxon</b> (weniger Infekte, Blutungen, Todesfälle)</td><td>1 g i.v. 1×/d, 3–7 Tage</td><td>Allergie</td></tr>
+<tr><td><b>Lactulose</b> (gegen Enzephalopathie)</td><td>20–30 ml 2–4×/d, Ziel 2–3 weiche Stühle/d</td><td>Eingetrübt: nicht oral, sondern Einlauf</td></tr></table>
+<ul><li><b>Innerhalb von 12 Stunden:</b> Gummibandligatur, bei Fundusvarizen Cyanoacrylat-Kleber. Danach PPI absetzen, wenn kein anderer Grund besteht.</li>
+<li><b>Blutet es weiter:</b> Metallstent als Brücke, dann TIPS (Verbindung in der Leber, die den Druck senkt).</li>
+<li><b>Hohes Risiko</b> (Child-Pugh C 10–13 oder B über 7 mit aktiver Blutung): TIPS vorbeugend innerhalb von 72 Stunden.</li>
+<li><b>Vorbeugen:</b> Carvedilol oder Propranolol plus Ligatur, erst nach der akuten Phase.</li></ul>
+<p><b>Untere Blutung:</b> Divertikel Clip oder Ligatur, Angiodysplasie Argon-Plasma (Hitze). Bei Versagen Embolisation, zuletzt Operation.</p>
+<table><tr><th>Blutverdünner</th><th>Akut</th><th>Danach</th></tr>
+<tr><td><b>ASS</b> nach Infarkt, Stent, Schlaganfall</td><td><b>Weitergeben</b></td><td>Falls pausiert: direkt nach Blutstillung</td></tr>
+<tr><td><b>ASS</b> ohne Gefäßkrankheit</td><td>Absetzen</td><td>Nicht wieder beginnen</td></tr>
+<tr><td><b>ASS + zweites Mittel</b>, z. B. Clopidogrel</td><td>ASS weiter, Kardiologie fragen</td><td>Zweites Mittel innerhalb von 7 Tagen</td></tr>
+<tr><td><b>Phenprocoumon</b></td><td>Pausieren. Lebensgefahr: PPSB 25–50 IE/kg <b>plus</b> Vitamin K 10 mg langsam i.v.</td><td rowspan="3">Innerhalb von 7 Tagen, je nach Thromboserisiko. Bridging mit Heparin nur bei sehr hohem Risiko</td></tr>
+<tr><td><b>Dabigatran</b></td><td>Pausieren. Lebensgefahr: Idarucizumab 2 × 2,5 g i.v.</td></tr>
+<tr><td><b>Xa-Hemmer</b>, z. B. Apixaban</td><td>Pausieren. Lebensgefahr: Andexanet alfa (Apixaban, Rivaroxaban) oder PPSB 50 IE/kg (außerhalb der Zulassung)</td></tr></table>
+<p>Bei Phenprocoumon beides geben, weil Vitamin K 6–12 Stunden braucht und PPSB sofort, aber kürzer wirkt.</p>
+<p class="kt"><b>Merke:</b> Ulkus: PPI, dann Endoskopie. Varizen: Terlipressin und Ceftriaxon sofort, dann Ligatur.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage:</b> Bluterbrechen, Schockindex über 1 oder Kollaps: sofort Arzt, Monitor, Schockraum.</li>
+<li><b>Oberarzt sofort anrufen</b> (SBAR): „71-Jährige, Teerstuhl, Kollaps. Apixaban vor sechs Stunden. Blutdruck 98 zu 60, Puls 112, Hb 8,4, Blatchford 16. Ich bitte um Intensivbett und Notfall-ÖGD.“</li>
+<li><b>Aufklären:</b> „Sie verlieren Blut, wahrscheinlich aus dem Magen. Wir schauen mit einer Kamera hinein und verschließen die Stelle. Sie schlafen dabei.“</li>
+<li><b>Risiken nennen:</b> Verletzung der Wand, neue Blutung, Verschlucken, Kreislaufprobleme. Auch über die Transfusion aufklären.</li>
+<li><b>Bewusstlos, kein Vertreter:</b> nach mutmaßlichem Willen behandeln (§ 630d BGB). Lehnt ein einsichtsfähiger Patient Blut ab, gilt sein Wille.</li>
+<li><b>Wohin?</b> Instabil, Varizen, hoher Score: Intensiv- oder Überwachungsstation (IMC). Blatchford 0–1: nach Rücksprache nach Hause.</li>
+<li><b>Nach der Endoskopie:</b> Vitalwerte engmaschig, Hb nach 4 und 8 Stunden. Rufgrenzen: Puls &gt; 100, systolisch &lt; 100 mmHg, neues Blut, Hb-Abfall um 2 g/dl.</li>
+<li><b>Schwarzer Stuhl</b> bleibt einige Tage möglich: altes Blut.</li>
+<li><b>Arztbrief:</b> Quelle, Forrest, Hb, EK, Helicobacter, PPI-Dauer, <b>Datum für den Wiederbeginn der Blutverdünnung</b>, NSAR meiden, Hb-Kontrolle nach einer Woche.</li>
+<li><b>Magenulkus:</b> nach 4–8 Wochen erneut spiegeln und Proben nehmen, weil ein Karzinom dahinterstecken kann.</li></ol>
+<p class="kt"><b>Merke:</b> Relevante GI-Blutung = Oberarzt sofort anrufen, mit Vitalwerten, Hb, Blutverdünner und Score.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Hämorrhagischer Schock:</b> Puls ↑, Blutdruck ↓, kalt, verwirrt</td><td>Notfallteam, Volumen, ungekreuzte EK Gruppe 0, Massivtransfusionsprotokoll, Wärme, Kalzium, Endoskopie oder Embolisation</td></tr>
+<tr><td><b>Neue Blutung:</b> Tachykardie, Hb-Abfall ≥ 2 g/dl</td><td>Stabilisieren, Oberarzt, zweite Endoskopie</td></tr>
+<tr><td><b>Aspiration</b></td><td>Seitenlage, absaugen, Sauerstoff; eingetrübt: Intubation</td></tr>
+<tr><td><b>Hepatische Enzephalopathie</b></td><td>Lactulose, Infekt suchen, <b>keine</b> Benzodiazepine</td></tr>
+<tr><td><b>Herzinfarkt durch Blutarmut:</b> Brustschmerz, ST-Senkung</td><td>Hb anheben, Kardiologie, nicht reflexhaft Heparin</td></tr>
+<tr><td><b>Perforation:</b> harter Bauch</td><td>Nüchtern, Antibiotikum, sofort Chirurgie</td></tr>
+<tr><td><b>Aortenprothese + GI-Blutung</b> (aortoenterale Fistel?)</td><td>Sofort CT-Angiographie, Gefäßchirurgie: Nach kleiner Vorblutung droht die tödliche</td></tr>
+<tr><td><b>Alkoholentzug</b> nach 1–3 Tagen</td><td>Nicht mit neuer Blutung verwechseln; Thiamin</td></tr></table>
+<p class="kt"><b>Merke:</b> In den ersten 72 Stunden ist das Rezidivrisiko am höchsten. Neue Tachykardie = Verdacht auf Rezidiv.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Stabilisieren (ABCDE, Zugänge, Volumen, Kreuzblut) → eingrenzen (Farbe, Medikamente, Leber, DRU, Blatchford) → PPI oder Terlipressin mit Ceftriaxon → Endoskopie, Forrest → Helicobacter, Blutverdünner, Vorbeugung.</p>
+<ul><li>„Warum Antibiotika ohne Fieber?“ – Bei Zirrhose sind Infekte nach einer Blutung sehr häufig.</li></ul>
+<p><b>Häufige Fehler:</b> auf den Hb warten, DRU vergessen, Terlipressin erst nach der Spiegelung, ASS nach Stent absetzen, Hb in mg/dl statt g/dl.</p>
 <p class="kt"><b>Merke:</b> Erster Satz in der Prüfung: „Zuerst stabilisiere ich den Kreislauf.“</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>EK</dt><dd>Erythrozytenkonzentrat</dd><dt>ESGE</dt><dd>European Society of Gastrointestinal Endoscopy</dd><dt>FFP</dt><dd>Fresh Frozen Plasma, gefrorenes Frischplasma</dd><dt>GI</dt><dd>gastrointestinal</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IMC</dt><dd>Intermediate Care, Überwachungsstation</dd><dt>INR / PTT</dt><dd>International Normalized Ratio / partielle Thromboplastinzeit</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat (Faktoren II, VII, IX, X)</dd><dt>RR</dt><dd>Blutdruck nach Riva-Rocci</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SSRI</dt><dd>selektive Serotonin-Wiederaufnahmehemmer</dd><dt>TIPS</dt><dd>transjugulärer intrahepatischer portosystemischer Shunt</dd></dl>` }
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>EK</dt><dd>Erythrozytenkonzentrat</dd><dt>ESGE</dt><dd>European Society of Gastrointestinal Endoscopy</dd><dt>FFP</dt><dd>Fresh Frozen Plasma, gefrorenes Frischplasma</dd><dt>GI</dt><dd>gastrointestinal</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IMC</dt><dd>Intermediate Care, Überwachungsstation</dd><dt>INR / PTT</dt><dd>International Normalized Ratio / partielle Thromboplastinzeit</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat (Faktoren II, VII, IX, X)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SSRI</dt><dd>selektive Serotonin-Wiederaufnahmehemmer</dd><dt>TIPS</dt><dd>transjugulärer intrahepatischer portosystemischer Shunt</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Ursachen', points: [

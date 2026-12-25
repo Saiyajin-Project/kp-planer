@@ -12,197 +12,170 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 126–127', '50 EKG-Fälle S. 52', 'EKG-Kurs S. 118–120', 'Medikamentenprofile S. 11'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Eine <b>Kardiomyopathie (CM)</b> ist eine Erkrankung des Herzmuskels selbst. Der Muskel ist in Bau und Funktion verändert, <b>ohne</b> dass eine koronare Herzkrankheit (KHK), Bluthochdruck, ein Klappenfehler oder ein angeborener Herzfehler das erklärt. Das ist der wichtigste Satz des Themas. Zuerst suchen Sie die häufigen Ursachen einer Herzschwäche; erst wenn diese ausgeschlossen sind oder das Ausmaß nicht erklären, sprechen Sie von einer Kardiomyopathie.</p>
-<p class="kt"><b>Merke:</b> Kardiomyopathie = kranker Herzmuskel ohne ausreichende äußere Ursache (keine KHK, kein Hochdruck, kein Vitium).</p>
-<p><b>Die fünf Formen nach ihrem Aussehen (ESC 2023):</b></p>
-<table><tr><th>Form</th><th>Bild in einem Satz</th><th>Hauptproblem</th></tr>
-<tr><td><b>Dilatative Kardiomyopathie (DCM)</b></td><td>linke Kammer weit und schwach</td><td>Pumpschwäche in der Systole</td></tr>
-<tr><td><b>Hypertrophe Kardiomyopathie (HCM)</b></td><td>Wand dick, Kammer klein; mit Enge am Ausgang heißt sie obstruktiv (HOCM)</td><td>gestörte Füllung, Ausflusshindernis, Rhythmusstörungen</td></tr>
-<tr><td><b>Nicht-dilatierte linksventrikuläre Kardiomyopathie (NDLVC)</b> <span class="tag new">NEU</span></td><td>Narben oder Pumpschwäche ohne weite Kammer</td><td>Rhythmusstörungen</td></tr>
-<tr><td><b>Arrhythmogene rechtsventrikuläre Kardiomyopathie (ARVC)</b></td><td>Muskel vor allem der rechten Kammer wird durch Fett und Bindegewebe ersetzt</td><td>Kammertachykardien bei jungen Menschen</td></tr>
-<tr><td><b>Restriktive Kardiomyopathie (RCM)</b></td><td>Kammer steif, Vorhöfe riesig</td><td>Füllung in der Diastole</td></tr></table>
-<p>Daneben gibt es das <b>Takotsubo-Syndrom</b>, eine meist vorübergehende Pumpstörung nach starkem Stress.</p>
-<p class="kt"><b>Merke:</b> DCM = weit und schwach. HCM = dick und eng. RCM = steif. ARVC = rechts vernarbt, rhythmusgefährlich.</p>
-<p><b>Warum das für Sie wichtig ist:</b> Die DCM ist die häufigste Kardiomyopathie; Sie treffen sie als „Herzinsuffizienz bei einem noch jungen Patienten“. Die HCM betrifft etwa einen von 500 Menschen und ist die häufigste genetische Herzerkrankung. Sie gehört zu den häufigen Ursachen des plötzlichen Herztods junger Sportler. Ein einziges Gespräch über die Familie kann hier mehrere Leben retten, weil auch Eltern, Geschwister und Kinder betroffen sein können.</p>
-<p class="kt"><b>Merke:</b> Bei jeder Kardiomyopathie behandeln Sie nicht nur einen Patienten, sondern denken an die ganze Familie.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Systole und Diastole – zwei Arten zu versagen:</b> In der Systole presst die Kammer Blut hinaus. Die <b>linksventrikuläre Ejektionsfraktion (LVEF)</b> gibt an, welcher Anteil der Füllung pro Schlag ausgeworfen wird, normal mindestens 50 %. In der Diastole muss die Kammer weich sein, damit sie sich füllt. Bei der DCM versagt die Pumpe: LVEF niedrig. Bei HCM und RCM ist die Füllung gestört: Die LVEF kann normal oder sogar hoch sein, und trotzdem hat der Patient Atemnot, weil sich das Blut vor der steifen Kammer staut.</p>
-<p class="kt"><b>Merke:</b> Eine normale LVEF schließt eine Kardiomyopathie nicht aus.</p>
-<p><b>Der Ausflusstrakt der linken Kammer (LVOT):</b> Das ist der kurze Kanal unter der Aortenklappe. Auf der einen Seite liegt die Kammerscheidewand (<b>Septum</b>), auf der anderen das vordere Segel der Mitralklappe. Ist das Septum verdickt, wird der Kanal eng. Das Blut schießt schneller hindurch und zieht das Mitralsegel wie ein Segel im Wind zum Septum. Diese Bewegung heißt <b>SAM</b> (systolic anterior motion). Zwei Dinge passieren gleichzeitig: Der Ausgang wird verlegt, und die Mitralklappe schließt nicht mehr dicht.</p>
-<p><b>Dynamische Enge – der Schlüssel zu allen Prüfungsfragen:</b> Anders als bei der Aortenstenose ist diese Enge nicht fest. Sie ändert sich von Schlag zu Schlag. Je <b>kleiner</b> die Kammer und je <b>kräftiger</b> sie sich zusammenzieht, desto näher kommen sich Septum und Mitralsegel.</p>
-<table><tr><th>Was passiert</th><th>Wirkung</th><th>Enge und Geräusch</th></tr>
-<tr><td>Pressen (Valsalva), Aufstehen, Flüssigkeitsmangel, Diuretika, Nitrate</td><td>weniger Füllung (Vorlast ↓) → Kammer kleiner</td><td>stärker, lauter</td></tr>
-<tr><td>Gefäßerweiterer wie Nifedipin, ACE-Hemmer</td><td>Widerstand sinkt (Nachlast ↓) → Kammer entleert sich weiter</td><td>stärker, lauter</td></tr>
-<tr><td>Sport, Digitalis, Dobutamin, Adrenalin</td><td>Kraft ↑ (positiv inotrop)</td><td>stärker, lauter</td></tr>
-<tr><td>Hocke, Beine anheben, Infusion</td><td>mehr Füllung → Kammer größer</td><td>schwächer, leiser</td></tr>
-<tr><td>Betablocker, Verapamil</td><td>Kraft ↓, Herzfrequenz ↓, längere Füllung</td><td>schwächer, leiser</td></tr></table>
-<p class="kt"><b>Merke:</b> HOCM mag eine volle, ruhige Kammer. Alles, was die Kammer leert oder antreibt, verstärkt die Enge.</p>
-<p><b>Vererbung:</b> Viele Kardiomyopathien werden <b>autosomal-dominant</b> vererbt: Jedes Kind eines Betroffenen hat ein Risiko von 50 %, die Genveränderung zu erben. Nicht jeder Träger wird krank, und die Schwere ist selbst innerhalb einer Familie sehr verschieden. Bei der HCM sind vor allem Gene für die Kraftmaschine des Muskels betroffen (Sarkomergene), bei der ARVC Gene für die Zellverbindungen (Desmosomen), bei der DCM oft Titin oder Lamin A/C.</p>
-<p class="kt"><b>Merke:</b> Autosomal-dominant = 50 % Risiko pro Kind; Träger können gesund bleiben und müssen trotzdem kontrolliert werden.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Dilatative Kardiomyopathie:</b> Muskelzellen gehen zugrunde oder arbeiten schlecht. Die Kammer wird weit, um das Schlagvolumen zu halten. In der weiten Kammer steht die Wand unter höherer Spannung, sie wird weiter überlastet: ein Teufelskreis, den Sympathikus und Renin-Angiotensin-System antreiben (→ Thema Herzinsuffizienz). Dazu kommen drei Folgen. Der Klappenring dehnt sich mit, die Mitralklappe wird undicht. Narben erzeugen Rhythmusstörungen. Im langsam fließenden Blut entstehen Gerinnsel.</p>
-<p>Ursachen, die Sie aktiv suchen müssen, weil man sie behandeln oder beenden kann:</p>
-<ul><li><b>Genetisch</b> (bei einem erheblichen Teil der Patienten): Titin, Lamin A/C. Lamin-Träger haben früh AV-Block und Kammertachykardien.</li>
-<li><b>Entzündlich:</b> nach Myokarditis, meist viral; Autoimmunerkrankungen wie systemischer Lupus.</li>
-<li><b>Toxisch:</b> Alkohol, Kokain, Chemotherapie (Anthrazykline, Trastuzumab), Bestrahlung.</li>
-<li><b>Tachykardiomyopathie:</b> Wochen bis Monate dauernde schnelle Herzfrequenz, z. B. unbehandeltes Vorhofflimmern. Wird die Frequenz normal, erholt sich das Herz oft.</li>
-<li><b>Hormone und Mangel:</b> Schilddrüse, Phäochromozytom, Thiaminmangel, Hämochromatose (Eisen).</li>
-<li><b>Peripartal:</b> letzter Schwangerschaftsmonat bis 5 Monate nach der Geburt.</li></ul>
-<p>Ist nichts zu finden, heißt sie idiopathisch. <span class="tag new">NEU</span> Ältere Skripte nennen KHK, Hochdruck und Klappenfehler als „sekundäre DCM“. Nach ESC 2023 gehören sie nicht dazu; man spricht dann von ischämischer Herzerkrankung bzw. Druck- oder Volumenbelastung. Im Klinikalltag hören Sie trotzdem oft „ischämische Kardiomyopathie“.</p>
-<p class="kt"><b>Merke:</b> Bei neuer DCM immer nach umkehrbaren Ursachen suchen: Alkohol, schnelle Rhythmusstörung, Myokarditis, Schilddrüse, Medikamente, Schwangerschaft.</p>
-<p><b>Hypertrophe Kardiomyopathie:</b> Veränderte Sarkomerproteine lassen den Muskel zu stark arbeiten. Er wird dick, die Muskelfasern liegen ungeordnet, dazwischen bildet sich Bindegewebe. Meist ist das Septum am stärksten betroffen (asymmetrische Septumhypertrophie). Daraus folgen vier Probleme: (1) steife Kammer → Atemnot; (2) dicker Muskel mit engen kleinen Gefäßen → Angina pectoris ohne Koronarstenose; (3) Enge im Ausflusstrakt bei etwa zwei Dritteln, oft erst bei Belastung → Schwindel, Synkope; (4) Narben → Kammertachykardie, Kammerflimmern. Der gedehnte linke Vorhof beginnt oft zu flimmern.</p>
-<p class="kt"><b>Merke:</b> HCM = dicke, steife, vernarbte Kammer; HOCM = zusätzlich Ausflusshindernis mit SAM und Mitralinsuffizienz.</p>
-<p><b>Die übrigen Formen kurz:</b> Bei der <b>ARVC</b> lösen sich die Zellverbindungen vor allem unter Belastung; die Zellen sterben ab und werden durch Fett und Bindegewebe ersetzt. Sport beschleunigt die Krankheit. Bei der <b>RCM</b> lagern sich Stoffe im Muskel ab (Amyloid, Eisen) oder er vernarbt (Sarkoidose, Bestrahlung). Bei <b>Takotsubo</b> betäubt eine Flut von Stresshormonen den Herzmuskel, meist an der Spitze; die Kammer sieht dann aus wie eine japanische Tintenfischfalle. Zur <b>NDLVC</b> zählt man Patienten mit Narben oder leichter Pumpschwäche ohne weite Kammer.</p>
-<p class="kt"><b>Merke:</b> Sport verschlechtert die ARVC; Ablagerungen machen die RCM; Stresshormone machen Takotsubo.</p>` },
-    { h: '4. Klinik', html: `<p>Die Beschwerden sind bei allen Formen ähnlich. Entscheidend ist, <b>wer</b> sie hat und <b>wann</b> sie auftreten.</p>
-<table><tr><th>Symptom</th><th>Mechanismus</th><th>Typisch bei</th></tr>
-<tr><td>Belastungsdyspnoe, später Ruhedyspnoe, Orthopnoe</td><td>Rückstau in die Lunge: schwache Pumpe oder steife Kammer</td><td>alle Formen</td></tr>
-<tr><td>Beinödeme, Aszites, gestaute Halsvenen</td><td>Rückstau vor dem rechten Herzen</td><td>DCM spät, RCM früh und ausgeprägt</td></tr>
-<tr><td>Müdigkeit, kalte Hände, wenig Urin</td><td>zu wenig Vorwärtsfluss</td><td>DCM fortgeschritten</td></tr>
-<tr><td>Synkope während oder direkt nach Belastung</td><td>Ausflusshindernis (nach dem Stopp sinkt der Rückstrom, die Kammer wird klein) oder Kammertachykardie</td><td>HCM, ARVC</td></tr>
-<tr><td>Angina pectoris</td><td>dicker Muskel braucht mehr Sauerstoff, als er bekommt</td><td>HCM; akut wie Infarkt: Takotsubo</td></tr>
-<tr><td>Herzrasen, Herzstolpern</td><td>Vorhofflimmern, ventrikuläre Tachykardie (VT)</td><td>alle Formen</td></tr>
-<tr><td>Schlaganfall, Arterienverschluss</td><td>Thrombus aus Kammer oder Vorhof</td><td>DCM, HCM mit Vorhofflimmern, Takotsubo</td></tr>
-<tr><td>Plötzlicher Herztod als erstes Zeichen</td><td>Kammerflimmern</td><td>HCM, ARVC, Lamin-DCM</td></tr></table>
-<p class="kt"><b>Merke:</b> Synkope beim Sport ist bis zum Beweis des Gegenteils kardial. Bei jungen Menschen an HCM, ARVC und Ionenkanalerkrankung denken.</p>
-<p><b>Typische Patienten – so erkennen Sie das Muster:</b> <b>DCM:</b> 48-Jähriger mit Luftnot über Wochen, viel Alkohol oder Infekt davor. <b>HCM:</b> junger, scheinbar gesunder Mensch, Geräusch bei der Sportuntersuchung oder Kollaps. <b>ARVC:</b> junger Sportler mit Herzrasen beim Training. <b>Amyloidose:</b> älterer Mensch mit dicker Herzwand, aber kleinen EKG-Ausschlägen, oft mit Karpaltunnel-OP beidseits in der Vorgeschichte. <b>Takotsubo:</b> Frau nach der Menopause mit Brustschmerz nach einem Todesfall oder Streit. <b>Peripartal:</b> junge Mutter, deren Atemnot und Ödeme man für „normal nach der Geburt“ hält.</p>
-<p class="kt"><b>Merke:</b> Atemnot und Ödeme um die Geburt nie einfach als normal abtun: NT-proBNP und Echo.</p>` },
-    { h: '5. Anamnese', html: `<p>Drei Ziele: Wie schwer ist die Herzschwäche? Besteht Gefahr für einen plötzlichen Herztod? Gibt es eine Ursache, die ich beseitigen kann?</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Belastbarkeit</td><td>„Was können Sie heute nicht mehr, was vor einem halben Jahr noch ging? Bekommen Sie im Liegen schlecht Luft?“</td><td>Schwere nach NYHA (Stadien I–IV), Dekompensation</td></tr>
-<tr><td>Ohnmacht</td><td>„Sind Sie schon einmal ohnmächtig geworden? War das beim Sport, direkt danach oder in Ruhe? Kam es ohne Vorwarnung?“</td><td>bei Belastung oder ohne Vorboten = Hochrisiko</td></tr>
-<tr><td>Rhythmus</td><td>„Haben Sie Anfälle von Herzrasen? Beginnen sie plötzlich? Wird Ihnen dabei schwindlig?“</td><td>VT, Vorhofflimmern</td></tr>
-<tr><td>Familie (3 Generationen)</td><td>„Ist in Ihrer Familie jemand vor dem 50. Lebensjahr plötzlich gestorben, auch durch einen ungeklärten Unfall oder Ertrinken? Hat jemand eine Herzmuskelerkrankung, einen Defibrillator oder ein neues Herz?“</td><td>erbliche Form; „ertrunken“ kann ein Herztod gewesen sein</td></tr>
-<tr><td>Alkohol, Drogen</td><td>„Wie viel Alkohol trinken Sie an einem normalen Tag? Ich frage das jeden Patienten, weil Alkohol den Herzmuskel schädigen kann. Haben Sie Kokain oder Aufputschmittel genommen?“</td><td>toxische DCM, bessert sich oft bei Verzicht</td></tr>
-<tr><td>Infekt</td><td>„Hatten Sie vor den Beschwerden eine Grippe oder einen Magen-Darm-Infekt?“</td><td>Myokarditis</td></tr>
-<tr><td>Krebsbehandlung</td><td>„Hatten Sie eine Chemotherapie oder eine Bestrahlung im Brustbereich?“</td><td>Anthrazykline, Trastuzumab</td></tr>
-<tr><td>Schwangerschaft</td><td>„Sind Sie schwanger oder haben Sie vor Kurzem entbunden? Möchten Sie noch Kinder?“</td><td>peripartale Form; Medikamentenwahl (ACE-Hemmer und Mavacamten schaden dem Kind)</td></tr>
-<tr><td>Hinweise auf Systemerkrankung</td><td>„Hatten Sie Operationen am Karpaltunnel? Taubheit in den Füßen? Sind Nieren- oder Muskelkrankheiten bekannt?“</td><td>Amyloidose, Morbus Fabry, Muskelerkrankung</td></tr>
-<tr><td>Sport, Beruf</td><td>„Welchen Sport machen Sie und wie intensiv? Fahren Sie beruflich Auto oder arbeiten Sie in der Höhe?“</td><td>Sportberatung, Fahreignung</td></tr>
-<tr><td>Medikamente</td><td>„Welche Medikamente nehmen Sie, auch Nitrospray, Potenzmittel oder Entwässerungstabletten?“</td><td>können eine HOCM verschlechtern</td></tr></table>
-<p class="kt"><b>Merke:</b> Pflichtfragen: Synkope bei Belastung? Plötzlicher Tod in der Familie? Alkohol, Drogen, Chemotherapie, Infekt, Schwangerschaft?</p>
-<p><b>Patientensprache:</b> „Hypertrophe Kardiomyopathie“ → „Ihr Herzmuskel ist an einer Stelle zu dick.“ „Dilatative Kardiomyopathie“ → „Ihr Herz ist ausgeleiert und pumpt zu schwach.“ „ICD“ → „ein kleines Gerät, das gefährliche Rhythmusstörungen erkennt und mit einem Stromstoß beendet“. Dokumentation: „Synkope unmittelbar nach Belastung ohne Prodromi; Vater mit 38 Jahren plötzlich verstorben; kein Alkohol, keine Drogen.“</p>
-<p class="kt"><b>Merke:</b> Einen Stammbaum über drei Generationen zeichnen und in der Akte ablegen – er ist bei Kardiomyopathien ein eigener Befund.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Beginnen Sie mit Vitalwerten und Stauungszeichen (Halsvenen, Rasselgeräusche, Ödeme, Leber, Gewicht). Danach suchen Sie gezielt nach dem Typ.</p>
-<table><tr><th>Form</th><th>Befunde</th><th>Warum</th></tr>
-<tr><td><b>DCM</b></td><td>Herzspitzenstoß nach außen unten verlagert und verbreitert; 3. Herzton; leises Holosystolikum an der Spitze</td><td>weite Kammer, schnelle Füllung eines schlaffen Muskels, Mitralinsuffizienz durch gedehnten Klappenring</td></tr>
-<tr><td><b>HOCM</b></td><td>raues Systolikum am linken Sternalrand, 3.–4. Zwischenrippenraum, wenig Fortleitung in die Karotiden; 4. Herzton; hebender Spitzenstoß; Karotispuls zuerst schnell, dann zweigipflig</td><td>Enge entsteht erst in der Mitte der Systole; Vorhof presst gegen eine steife Kammer</td></tr>
-<tr><td><b>HCM ohne Enge</b></td><td>oft normal</td><td>ohne Enge kein Geräusch – EKG und Echo entscheiden</td></tr>
-<tr><td><b>RCM</b></td><td>stark gestaute Halsvenen, Ödeme, Aszites; Halsvenen steigen beim Einatmen an (Kussmaul-Zeichen)</td><td>steife Kammer nimmt das zusätzliche Blut nicht auf</td></tr>
-<tr><td><b>Hinweise auf Amyloidose</b></td><td>vergrößerte Zunge, Einblutungen um die Augen, niedriger Blutdruck im Stehen</td><td>Ablagerung in anderen Organen und Nerven</td></tr></table>
-<p><b>Das Valsalva-Manöver praktisch:</b> Setzen Sie das Stethoskop am linken Sternalrand auf. Sagen Sie: „Bitte atmen Sie ein, halten Sie die Luft an und pressen Sie wie beim Stuhlgang, etwa zehn Sekunden.“ Beobachten Sie den Patienten; brechen Sie bei Schwindel ab. Wird das Geräusch lauter, spricht das für eine HOCM. Zur Gegenprobe lassen Sie ihn in die Hocke gehen (leiser) und rasch aufstehen (lauter). Fast alle anderen Systolika verhalten sich umgekehrt; eine Ausnahme ist der Mitralklappenprolaps.</p>
-<p class="kt"><b>Merke:</b> Lauter beim Pressen und Aufstehen, leiser in der Hocke = HOCM.</p>
-<p><b>Dokumentation:</b> „Cor: rhythmisch, 72/min, 3/6-Systolikum am linken Sternalrand, unter Valsalva 4/6, in der Hocke 1/6, keine Fortleitung in die Karotiden. Keine Stauungszeichen.“</p>
-<p class="kt"><b>Merke:</b> Das Geräusch immer mit dem Manöver zusammen dokumentieren – erst das macht den Befund beweisend.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Reihenfolge und Begründung:</b> EKG (sofort, bei jedem) → Labor → Echokardiographie → Koronardiagnostik zum Ausschluss einer KHK → Kardio-MRT → Langzeit-EKG → Genetik. Das Echo zeigt die Form, das MRT das Gewebe, das Langzeit-EKG das Risiko, die Genetik die Familie.</p>
-<p class="kt"><b>Merke:</b> Echo = Form, MRT = Narbe, Langzeit-EKG = Rhythmus, Genetik = Familie.</p>
-<table><tr><th>Untersuchung</th><th>DCM</th><th>HCM</th><th>Andere Formen</th></tr>
-<tr><td><b>EKG</b></td><td>oft Linksschenkelblock (LSB), Vorhofflimmern; AV-Block → an Lamin A/C oder Sarkoidose denken</td><td>in über 90 % auffällig: Linkshypertrophie, tiefe schmale Q-Zacken (I, aVL, V5–V6, inferior), tief negative T-Wellen (vor allem bei Verdickung der Spitze)</td><td>ARVC: T-Negativierung V1–V3, Epsilon-Welle; Amyloidose: kleine Ausschläge (Niedervoltage) trotz dicker Wand; Takotsubo: ST-Hebung, später tiefe T-Negativierung</td></tr>
-<tr><td><b>Labor</b></td><td colspan="3">Blutbild, Elektrolyte, Kreatinin, Leberwerte, TSH, Glukose, Ferritin und Transferrinsättigung, CRP, NT-proBNP (Dehnung der Kammer), Troponin (Muskelschaden); je nach Verdacht Schwangerschaftstest, CDT (Alkohol), Autoantikörper, freie Leichtketten und Immunfixation (Amyloidose), α-Galaktosidase A (Fabry)</td></tr>
-<tr><td><b>Echo (TTE)</b></td><td>linke Kammer weit (Enddiastole &gt; 58 mm beim Mann, &gt; 52 mm bei der Frau), LVEF &lt; 50 %, Wand überall schwach (global hypokinetisch); Thrombus?</td><td>Wanddicke ≥ 15 mm (≥ 13 mm bei Verwandten 1. Grades), SAM, Gradient im Ausflusstrakt in Ruhe und beim Pressen</td><td>ARVC: rechte Kammer weit, Aussackungen; RCM: kleine Kammern, große Vorhöfe; Takotsubo: Spitze steht, Basis pumpt</td></tr>
-<tr><td><b>Kardio-MRT</b> mit Late Gadolinium Enhancement (LGE)</td><td>Narbenstreifen in der Wandmitte; Infarktnarbe liegt dagegen innen (subendokardial)</td><td>genaue Wanddicke, Narben im Septum</td><td>Amyloidose: diffuse Anreicherung; Myokarditis: außen gelegene Herde</td></tr>
-<tr><td><b>Langzeit-EKG</b></td><td colspan="3">nicht anhaltende Kammertachykardien (nsVT), Vorhofflimmern, AV-Block – bei HCM mindestens 24–48 Stunden, wiederholt im Verlauf</td></tr></table>
-<p class="kt"><b>Merke:</b> Dicke Wand + große EKG-Ausschläge → HCM oder Hochdruck; dicke Wand + kleine EKG-Ausschläge → Amyloidose.</p>
-<p><b>Was Sie bei den Untersuchungen beachten:</b> Fordern Sie das Echo mit klarer Frage an, z. B.: „Belastungssynkope, Vater jung plötzlich verstorben. HCM? Wanddicke? Gradient in Ruhe und unter Valsalva?“ Der Zusatz „unter Valsalva“ ist wichtig: In Ruhe kann die Enge fehlen. Liegt der Gradient auch dann unter 50 mmHg und hat der Patient Beschwerden, folgt ein Belastungsecho. Bei MRT fragen Sie nach Schrittmacher, Metall im Körper, Platzangst und schwerer Niereninsuffizienz (Gadolinium).</p>
-<table><tr><th>Gradient im Ausflusstrakt</th><th>Bedeutung</th></tr>
-<tr><td>&lt; 30 mmHg in Ruhe und bei Provokation</td><td>keine Obstruktion</td></tr>
-<tr><td>≥ 30 mmHg (Ruhe oder Provokation)</td><td>obstruktive Form (HOCM)</td></tr>
-<tr><td>≥ 50 mmHg</td><td>bedeutsam für die Beschwerden; ab hier kommen Mavacamten oder Septumreduktion infrage, wenn Symptome trotz Therapie bleiben</td></tr></table>
-<p><span class="tag new">NEU</span> Notiz aus älteren Skripten: Septum über 13 mm und Verhältnis Septum zu Hinterwand über 1,3 – laut ESC 2023 zählt die Wanddicke ab 15 mm (ab 13 mm bei Verwandten).</p>
-<p class="kt"><b>Merke:</b> HOCM ab 30 mmHg, eingreifend behandeln ab 50 mmHg mit Symptomen. Immer auch unter Valsalva messen.</p>
-<p><b>KHK ausschließen:</b> Vor der Diagnose DCM braucht es bei Erwachsenen eine Koronardiagnostik (Koronar-CT oder Herzkatheter, je nach Wahrscheinlichkeit). Warum? Eine KHK ist viel häufiger und wird anders behandelt. Eine <b>Myokardbiopsie</b> ist selten nötig, z. B. bei rasch fortschreitender Herzschwäche mit Verdacht auf Riesenzellmyokarditis oder unklarer Speichererkrankung.</p>
-<p><b>Genetische Untersuchung:</b> Sie wird bei Patienten mit HCM, DCM, ARVC und NDLVC empfohlen, wenn das Ergebnis dem Patienten oder der Familie hilft. In Deutschland gilt das <b>Gendiagnostikgesetz (GenDG)</b>: vorher ärztliche Aufklärung, Bedenkzeit und schriftliche Einwilligung. Gesunde Verwandte dürfen vorhersagend nur nach genetischer Beratung durch besonders qualifizierte Ärzte getestet werden.</p>
-<p class="kt"><b>Merke:</b> Gentest nur mit Aufklärung und schriftlicher Einwilligung; bei gesunden Verwandten zusätzlich genetische Beratung vorher und nachher.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Zwei Fragen helfen: Warum ist die Wand dick? Warum ist die Kammer weit? Erst wenn Belastung und Durchblutung als Ursache ausscheiden, bleibt die Kardiomyopathie.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Ähnlich wie</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Aortenstenose</td><td>HOCM</td><td>eher älter, Fortleitung in beide Karotiden, Geräusch beim Pressen leiser, Klappe verkalkt; Enge ist fest</td></tr>
-<tr><td>Hypertensive Herzkrankheit</td><td>HCM</td><td>langjähriger Hochdruck, Wand gleichmäßig verdickt und meist unter 15 mm, andere Organschäden (Niere, Augen); bildet sich unter Behandlung zurück</td></tr>
-<tr><td>Sportlerherz</td><td>HCM / DCM</td><td>Ausdauersport, Wand selten über 13–14 mm, Kammer eher groß, Füllung normal, keine Familienanamnese, kein LGE; Rückgang nach Trainingspause</td></tr>
-<tr><td>Amyloidose</td><td>HCM</td><td>Niedervoltage, Karpaltunnelsyndrom, diffuse Anreicherung im MRT; Skelettszintigraphie positiv bei Transthyretin-Form (ATTR), Leichtketten bei AL-Form</td></tr>
-<tr><td>Morbus Fabry</td><td>HCM</td><td>Nierenerkrankung, brennende Hände und Füße, Hautflecken, kurze PQ-Zeit; α-Galaktosidase A niedrig – behandelbar</td></tr>
-<tr><td>Ischämische Herzerkrankung</td><td>DCM</td><td>Angina, Infarkt, regionale statt globaler Wandbewegungsstörung, Narbe innen; Koronarstenosen</td></tr>
-<tr><td>Myokarditis</td><td>DCM, Takotsubo</td><td>Infekt davor, Troponin ↑, Ödem im MRT (→ Thema Peri-/Myokarditis)</td></tr>
-<tr><td>Pericarditis constrictiva</td><td>RCM</td><td>Herzbeutel verdickt oder verkalkt, früher Tuberkulose, Herz-OP oder Bestrahlung; NT-proBNP oft wenig erhöht; durch Operation heilbar</td></tr>
-<tr><td>Akutes Koronarsyndrom (ACS)</td><td>Takotsubo</td><td>am Anfang nicht zu trennen → immer Koronarangiographie; bei Takotsubo keine passende Stenose, Bewegungsstörung geht über ein Gefäßgebiet hinaus</td></tr>
-<tr><td>Brugada-, Long-QT-Syndrom</td><td>HCM, ARVC</td><td>Synkope oder Herztod bei normalem Echo; Diagnose im EKG</td></tr></table>
-<p class="kt"><b>Merke:</b> Valsalva lauter = HOCM, leiser = Aortenstenose. Brustschmerz nach Stress ist zuerst ein ACS, bis die Koronarien gesehen wurden.</p>
-<p><b>Denkkette:</b> <b>Befund:</b> 26-Jährige, Synkope direkt nach Belastung, Systolikum wird beim Pressen lauter. <b>Interpretation:</b> dynamische Enge im Ausflusstrakt. <b>Verdachtsdiagnose:</b> HOCM. <b>Differenzialdiagnosen:</b> Aortenstenose bei bikuspider Klappe, ARVC, Long-QT-Syndrom. <b>Diagnostik:</b> EKG, Echo mit Valsalva, MRT, Langzeit-EKG. <b>Therapie:</b> Betablocker, Beratung zum ICD. <b>Überwachung:</b> Telemetrie, Familie untersuchen.</p>
-<p class="kt"><b>Merke:</b> Bei jeder unklaren Wandverdickung fragen: Hochdruck? Klappe? Sport? Speichererkrankung? Erst dann HCM.</p>` },
-    { h: '9. Therapie', html: `<p><b>Dilatative Kardiomyopathie – drei Aufgaben:</b> Ursache beseitigen, Herzinsuffizienz behandeln, Komplikationen verhindern.</p>
-<ol><li><b>Ursache:</b> völliger Alkoholverzicht, schädigende Medikamente mit der Onkologie besprechen, Frequenz bei Vorhofflimmern senken oder Sinusrhythmus herstellen, Schilddrüse und Eisenhaushalt behandeln.</li>
-<li><b>Vier Säulen der Herzinsuffizienztherapie</b> bei LVEF ≤ 40 %, alle früh und zunächst niedrig dosiert: ACE-Hemmer (Ramipril 2,5 mg 2×/d) oder ARNI (Sacubitril/Valsartan 49/51 mg 2×/d; 36 h Abstand zum ACE-Hemmer), Betablocker (Bisoprolol 1,25 mg/d, erst wenn nicht akut dekompensiert), MRA (Spironolacton 25 mg/d) und SGLT2-Hemmer (Dapagliflozin oder Empagliflozin 10 mg/d). Alle 1–2 Wochen steigern; Blutdruck, Herzfrequenz, Kalium und Kreatinin kontrollieren. Bei Stauung zusätzlich ein Schleifendiuretikum. Kontraindikationen, Zieldosen und Nebenwirkungen → Thema Herzinsuffizienz.</li>
-<li><b>Embolien verhindern:</b> Antikoagulation bei Vorhofflimmern oder Thrombus in der Kammer, nicht allein wegen der niedrigen LVEF.</li></ol>
-<p class="kt"><b>Merke:</b> DCM = Ursache suchen + vier Säulen + nach 3 Monaten neu messen.</p>
-<p><b>Geräte und Endstadium:</b> Bleibt die LVEF trotz mindestens 3 Monaten optimaler Therapie bei ≤ 35 % und bestehen Beschwerden, soll ein <b>ICD</b> erwogen werden. Warum warten? Viele Herzen erholen sich unter Therapie. Bei Hochrisikogenen (z. B. LMNA) wird früher entschieden. Bei LSB mit breitem QRS (vor allem ≥ 150 ms) hilft eine <b>CRT</b>. Reicht alles nicht, folgen Kunstherzpumpe (LVAD) oder Herztransplantation; melden Sie solche Patienten früh in einem Zentrum an. <span class="tag new">NEU</span> Das Skript nennt eine 10-Jahres-Überlebensrate von nur 10–15 %. Diese alte Zahl stammt aus der Zeit vor der heutigen Therapie; heute ist die Prognose deutlich besser, und ein Teil der Patienten erholt sich.</p>
-<p class="kt"><b>Merke:</b> ICD bei DCM erst nach ≥ 3 Monaten optimaler Therapie und LVEF ≤ 35 % – Ausnahme: überlebter Kreislaufstillstand, anhaltende VT oder Hochrisikogen.</p>
-<p><b>Hypertrophe obstruktive Kardiomyopathie – Stufenplan bei Symptomen:</b></p>
-<table><tr><th>Stufe</th><th>Dosis</th><th>Kontraindikationen, Nebenwirkungen, Überwachung</th></tr>
-<tr><td><b>1. Betablocker ohne Gefäßerweiterung</b></td><td>z. B. Metoprololsuccinat 47,5 mg/d, langsam bis 190 mg/d; oder Bisoprolol 2,5 mg bis 10 mg/d</td><td>nicht bei Asthma, AV-Block II–III, Bradykardie; Müdigkeit, Hypotonie. Ziel: Beschwerden und Ruhepuls sinken. Carvedilol und Nebivolol erweitern Gefäße und sind ungünstig</td></tr>
-<tr><td><b>2. Verapamil</b>, wenn Betablocker nicht gehen (alternativ Diltiazem)</td><td>Verapamil 40 mg 3×/d, steigern bis 240–480 mg/d</td><td><b>nicht zusammen mit Betablocker</b> (AV-Block, Asystolie), nicht bei LVEF ↓; Vorsicht bei sehr hohem Gradienten und Lungenstauung (kann ein Lungenödem auslösen); Verstopfung</td></tr>
-<tr><td><b>3. Zusatz: Mavacamten</b> <span class="tag new">NEU</span> (Myosin-Hemmer)</td><td>5 mg 1×/d, bei langsamen CYP2C19-Metabolisierern 2,5 mg; höchstens 15 mg bzw. 5 mg</td><td>nur vom erfahrenen Kardiologen; vorher Gentest auf CYP2C19 und LVEF ≥ 55 %; regelmäßige Echos; <b>Pause bei LVEF &lt; 50 %</b>. Kontraindiziert in der Schwangerschaft und ohne sichere Verhütung; Wechselwirkungen über CYP2C19 und CYP3A4 (z. B. Clarithromycin)</td></tr>
-<tr><td><b>oder Zusatz: Disopyramid</b></td><td>nach Fachinformation, in der Regel stationär begonnen</td><td>verlängert die QT-Zeit; Mundtrockenheit, Harnverhalt; nicht bei Glaukom oder Prostatavergrößerung; in Deutschland schwer erhältlich</td></tr>
-<tr><td><b>4. Septumreduktion</b></td><td colspan="2">bei Gradient ≥ 50 mmHg und NYHA III–IV oder Belastungssynkopen trotz Medikamenten, in erfahrenen Zentren: <b>Myektomie nach Morrow</b> (Chirurg schneidet Muskel aus dem Septum; gut für Jüngere und bei zusätzlicher Klappen-OP) oder <b>Alkoholseptumablation (TASH)</b> (Alkohol in einen Septumast; gut für Ältere; Risiko: AV-Block mit Schrittmacher)</td></tr></table>
-<p class="kt"><b>Merke:</b> HOCM: Betablocker → sonst Verapamil → Mavacamten oder Disopyramid dazu → Myektomie oder TASH. Betablocker und Verapamil nie kombinieren.</p>
-<p><b>Verboten oder gefährlich bei HOCM – mit Begründung:</b> Nitrate und Diuretika in hoher Dosis (Vorlast ↓), Nifedipin/Amlodipin und ACE-Hemmer (Nachlast ↓), Digitalis und Katecholamine wie Dobutamin (Kraft ↑), Austrocknung. Beschwerdefreie Patienten brauchen keine Medikamente gegen die Enge, aber Kontrollen und Risikoabschätzung.</p>
-<p class="kt"><b>Merke:</b> Bei HOCM nichts geben, was die Kammer leert, die Gefäße weitstellt oder den Muskel antreibt.</p>
-<p><b>Schutz vor dem plötzlichen Herztod bei HCM:</b> Nach überlebtem Kammerflimmern oder anhaltender VT mit Kreislaufwirkung bekommt der Patient einen ICD (Sekundärprophylaxe). Sonst berechnet man das 5-Jahres-Risiko mit dem <b>HCM-Risk-SCD</b>-Rechner der ESC. Er verwendet Alter, größte Wanddicke, Größe des linken Vorhofs, höchsten Gradienten, plötzlichen Herztod in der Familie, nsVT und ungeklärte Synkope.</p>
-<table><tr><th>5-Jahres-Risiko</th><th>Folge</th></tr>
-<tr><td>≥ 6 %</td><td>ICD soll erwogen werden (IIa) – in der Praxis meist angeboten</td></tr>
-<tr><td>4 bis &lt; 6 %</td><td>ICD kann erwogen werden</td></tr>
-<tr><td>&lt; 4 %</td><td>in der Regel kein ICD; Ausnahme bei ausgedehnten Narben (LGE ≥ 15 %) oder LVEF &lt; 50 %</td></tr></table>
-<p>Der Rechner gilt nicht für Jugendliche unter 16 Jahren, nicht für Leistungssportler und nicht für Speichererkrankungen.</p>
-<p><b>Vorhofflimmern bei HCM:</b> immer Antikoagulation (DOAK zuerst), unabhängig vom CHA₂DS₂-VA-Score, weil das Schlaganfallrisiko auch bei 0 Punkten hoch ist.</p>
-<p class="kt"><b>Merke:</b> HCM + Vorhofflimmern = immer antikoagulieren. HCM-Risk-SCD ≥ 6 % = über ICD sprechen.</p>
-<p><b>Weitere Formen – Therapie in Kürze:</b></p>
+    { h: '1. Einführung', html: `<p>Bei einer <b>Kardiomyopathie (CM)</b> ist der Herzmuskel selbst krank. KHK, Bluthochdruck, Klappenfehler oder angeborener Herzfehler erklären das <b>nicht</b>.</p>
+<table><tr><th>Form (ESC 2023)</th><th>Bild</th><th>Hauptproblem</th></tr>
+<tr><td><b>Dilatative (DCM)</b>, am häufigsten</td><td>Linke Kammer weit und schwach</td><td>Pumpschwäche</td></tr>
+<tr><td><b>Hypertrophe (HCM)</b>, etwa 1 von 500</td><td>Wand dick, Kammer klein; mit enger Ausflussbahn <b>HOCM</b></td><td>Füllung, Enge, Rhythmus</td></tr>
+<tr><td><b>Nicht-dilatierte linksventrikuläre (NDLVC)</b> <span class="tag new">NEU</span></td><td>Narben oder Pumpschwäche ohne weite Kammer</td><td>Rhythmus</td></tr>
+<tr><td><b>Arrhythmogene rechtsventrikuläre (ARVC)</b></td><td>Fett und Bindegewebe ersetzen den Muskel, vor allem rechts</td><td>Kammertachykardie bei Jungen</td></tr>
+<tr><td><b>Restriktive (RCM)</b></td><td>Kammer steif, Vorhöfe groß</td><td>Füllung</td></tr></table>
+<p><b>Takotsubo-Syndrom:</b> meist vorübergehende Pumpstörung nach starkem Stress.</p>
+<p class="kt"><b>Merke:</b> Viele Formen sind erblich. Denken Sie immer an die ganze Familie.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Pumpen (Systole):</b> Die Ejektionsfraktion (LVEF) ist normal mindestens 50 %. Bei DCM ist sie niedrig.</li>
+<li><b>Füllen (Diastole):</b> Bei HCM und RCM ist die Kammer steif. Trotz normaler LVEF staut sich Blut in die Lunge.</li>
+<li><b>Ausflusstrakt (LVOT):</b> Er liegt zwischen Septum und Mitralsegel. Ein dickes Septum macht ihn eng.</li>
+<li><b>SAM:</b> Der schnelle Blutstrom zieht das Mitralsegel zum Septum. Der Ausgang wird enger, die Mitralklappe undicht.</li>
+<li><b>Vererbung:</b> meist autosomal-dominant, also 50 % Risiko pro Kind. Nicht jeder Träger wird krank.</li>
+<li><b>Gene:</b> Sarkomergene bei HCM, Desmosomen (Zellverbindungen) bei ARVC, Titin oder Lamin A/C bei DCM.</li></ul>
+<p>Die Enge der HOCM ist <b>dynamisch</b>: Sie wächst, wenn die Kammer kleiner wird oder kräftiger pumpt.</p>
+<table><tr><th>Auslöser</th><th>Warum?</th><th>Enge und Geräusch</th></tr>
+<tr><td>Pressen, Aufstehen, Flüssigkeitsmangel, Diuretika, Nitrate</td><td>Weniger Füllung (Vorlast ↓)</td><td>Stärker, lauter</td></tr>
+<tr><td>Nifedipin, ACE-Hemmer</td><td>Weniger Widerstand (Nachlast ↓)</td><td>Stärker, lauter</td></tr>
+<tr><td>Sport, Digitalis, Dobutamin, Adrenalin</td><td>Mehr Kraft</td><td>Stärker, lauter</td></tr>
+<tr><td>Hocke, Beine hoch, Infusion</td><td>Mehr Füllung</td><td>Schwächer, leiser</td></tr>
+<tr><td>Betablocker, Verapamil</td><td>Weniger Kraft, langsamer</td><td>Schwächer, leiser</td></tr></table>
+<p class="kt"><b>Merke:</b> HOCM braucht eine volle, ruhige Kammer. Eine normale LVEF schließt keine Kardiomyopathie aus.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>DCM:</b> Muskelzellen gehen zugrunde, die Kammer wird weit, die Wandspannung steigt und schadet weiter. Folgen: Mitralinsuffizienz, Rhythmusstörungen, Gerinnsel. Ursachen suchen, weil viele behandelbar sind:</p>
+<table><tr><th>Ursache</th><th>Beispiele</th></tr>
+<tr><td>Genetisch</td><td>Titin; Lamin A/C mit frühem AV-Block und Kammertachykardie</td></tr>
+<tr><td>Entzündlich</td><td>Myokarditis, Lupus</td></tr>
+<tr><td>Toxisch</td><td>Alkohol, Kokain, Anthrazykline, Trastuzumab, Bestrahlung</td></tr>
+<tr><td>Schneller Rhythmus</td><td>Unbehandeltes Vorhofflimmern (Tachykardiomyopathie)</td></tr>
+<tr><td>Hormone, Stoffwechsel</td><td>Schilddrüse, Phäochromozytom, Thiaminmangel, Hämochromatose</td></tr>
+<tr><td>Schwangerschaft (peripartal)</td><td>Letzter Monat bis 5 Monate nach der Geburt</td></tr></table>
+<p><b>HCM:</b> Der Muskel arbeitet zu stark und wird dick, meist am Septum. Daraus folgen:</p>
+<ul><li>steife Kammer → Atemnot</li>
+<li>dicker Muskel, enge kleine Gefäße → Angina pectoris</li>
+<li>Enge bei etwa zwei Dritteln, oft erst bei Belastung → Synkope</li>
+<li>Narben → Kammertachykardie, Kammerflimmern</li></ul>
+<p><b>Andere:</b> Sport beschleunigt die ARVC. Bei RCM lagern sich Amyloid oder Eisen ab, oder der Muskel vernarbt. Bei Takotsubo lähmen Stresshormone meist die Herzspitze.</p>
+<p class="kt"><b>Merke:</b> Bei neuer DCM nach Alkohol, Medikamenten, Myokarditis, Schilddrüse, schnellem Rhythmus und Schwangerschaft suchen.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum?</th><th>Typisch bei</th></tr>
+<tr><td>Belastungsdyspnoe, Orthopnoe</td><td>Rückstau in die Lunge</td><td>Alle</td></tr>
+<tr><td>Ödeme, Aszites, volle Halsvenen</td><td>Rückstau rechts</td><td>DCM spät, RCM früh</td></tr>
+<tr><td><b>Synkope bei oder nach Belastung</b></td><td>Enge oder Kammertachykardie (VT)</td><td>HCM, ARVC</td></tr>
+<tr><td>Angina pectoris</td><td>Muskel braucht mehr Sauerstoff</td><td>HCM; akut Takotsubo</td></tr>
+
+<tr><td>Schlaganfall</td><td>Thrombus aus dem Herzen</td><td>DCM, HCM mit Vorhofflimmern, Takotsubo</td></tr>
+<tr><td>Plötzlicher Herztod</td><td>Kammerflimmern</td><td>HCM, ARVC, Lamin-DCM</td></tr></table>
+<ul>
+<li><b>Amyloidose:</b> älterer Mensch, dicke Wand, kleine EKG-Ausschläge, Karpaltunnel-OP beidseits.</li>
+<li><b>Takotsubo:</b> Frau nach der Menopause, Brustschmerz nach Trauer oder Streit.</li>
+<li><b>Peripartal:</b> Atemnot und Ödeme um die Geburt nie als normal abtun, sondern NT-proBNP und Echo.</li></ul>
+<p class="kt"><b>Merke:</b> Eine Synkope beim Sport ist kardial, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Was können Sie heute nicht mehr, was vor einem halben Jahr noch ging?“</td><td>Schwere nach NYHA I–IV</td></tr>
+<tr><td>„Waren Sie schon ohnmächtig? Beim Sport oder in Ruhe? Ohne Vorwarnung?“</td><td>Belastung oder keine Vorboten: Hochrisiko</td></tr>
+<tr><td>„Haben Sie Anfälle von Herzrasen?“</td><td>VT, Vorhofflimmern</td></tr>
+<tr><td>„Ist in Ihrer Familie jemand vor dem 50. Lebensjahr plötzlich gestorben, auch durch Ertrinken?“</td><td>Erbliche Form; Stammbaum über 3 Generationen zeichnen</td></tr>
+<tr><td>„Wie viel Alkohol trinken Sie? Haben Sie Kokain genommen?“</td><td>Toxische DCM</td></tr>
+<tr><td>„Hatten Sie davor einen Infekt? Eine Chemotherapie oder Bestrahlung?“</td><td>Myokarditis; Herzschaden durch Therapie</td></tr>
+<tr><td>„Sind Sie schwanger oder haben Sie kürzlich entbunden?“</td><td>Peripartale Form; ACE-Hemmer und Mavacamten schaden dem Kind</td></tr>
+<tr><td>„Karpaltunnel-OP? Taube Füße? Nierenkrankheit?“</td><td>Amyloidose, Morbus Fabry</td></tr>
+<tr><td>„Nehmen Sie Nitrospray, Potenzmittel oder Entwässerungstabletten?“</td><td>Verschlechtern eine HOCM</td></tr>
+<tr><td>„Welchen Sport machen Sie? Fahren Sie beruflich?“</td><td>Sport- und Fahrberatung</td></tr></table>
+<p class="kt"><b>Merke:</b> Pflichtfragen: Synkope bei Belastung? Plötzlicher Tod in der Familie? Alkohol, Infekt, Chemotherapie, Schwangerschaft?</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<table><tr><th>Form</th><th>Befund</th></tr>
+<tr><td><b>DCM</b></td><td>Spitzenstoß nach außen unten verlagert, 3. Herzton, leises Holosystolikum der Mitralinsuffizienz</td></tr>
+<tr><td><b>HOCM</b></td><td>Raues Systolikum links am Sternum, 3.–4. Zwischenrippenraum, kaum in die Karotiden fortgeleitet; 4. Herzton</td></tr>
+<tr><td><b>HCM ohne Enge</b></td><td>Oft normal: EKG und Echo entscheiden</td></tr>
+<tr><td><b>RCM</b></td><td>Stark gestaute Halsvenen, die beim Einatmen ansteigen (Kussmaul-Zeichen), Ödeme, Aszites</td></tr>
+<tr><td><b>Amyloidose</b></td><td>Große Zunge, Blutungen um die Augen, niedriger Blutdruck im Stehen</td></tr></table>
+<p><b>Valsalva-Manöver:</b> Stethoskop links am Sternum. „Atmen Sie ein, halten Sie die Luft an und pressen Sie etwa zehn Sekunden.“ Bei Schwindel abbrechen. Danach in Hocke und Stand vergleichen.</p>
+<p class="kt"><b>Merke:</b> Lauter beim Pressen und Aufstehen, leiser in der Hocke = HOCM.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Reihenfolge:</b> EKG → Labor → Echo → KHK ausschließen → Kardio-MRT → Langzeit-EKG → Genetik.</p>
+<table><tr><th>Test</th><th>DCM</th><th>HCM</th><th>Andere</th></tr>
+<tr><td><b>EKG</b></td><td>Oft Linksschenkelblock (LSB), Vorhofflimmern, AV-Block</td><td>Über 90 % auffällig: Linkshypertrophie, tiefe schmale Q-Zacken (I, aVL, V5–V6), negative T-Wellen</td><td>ARVC: T negativ V1–V3, Epsilon-Welle. Amyloidose: Niedervoltage. Takotsubo: ST-Hebung</td></tr>
+<tr><td><b>Echo (TTE)</b></td><td>Enddiastole &gt; 58 mm (Mann), &gt; 52 mm (Frau); LVEF &lt; 50 %, global hypokinetisch; Thrombus?</td><td>Wand ≥ 15 mm (Verwandte 1. Grades ≥ 13 mm), SAM, Gradient</td><td>ARVC: rechte Kammer weit. RCM: große Vorhöfe. Takotsubo: Spitze steht</td></tr>
+<tr><td><b>Kardio-MRT</b>, Narben im Late Gadolinium Enhancement (LGE)</td><td>Narbe in der Wandmitte; Infarktnarbe liegt innen</td><td>Narben im Septum</td><td>Amyloidose diffus, Myokarditis außen</td></tr></table>
+<ul><li><b>Labor für alle:</b> Blutbild, Elektrolyte, Kreatinin, Leberwerte, TSH, Glukose, Ferritin, Transferrinsättigung, CRP, NT-proBNP, Troponin.</li>
+<li><b>Labor bei Verdacht:</b> CDT (Alkohol), freie Leichtketten und Immunfixation (Amyloidose), α-Galaktosidase A (Fabry), Schwangerschaftstest.</li>
+<li><b>KHK ausschließen</b> mit Koronar-CT oder Herzkatheter, weil sie viel häufiger ist und anders behandelt wird.</li>
+<li><b>Langzeit-EKG</b> bei HCM mindestens 24–48 Stunden: nicht anhaltende Kammertachykardien (nsVT)?</li>
+<li><b>Gentest</b> nach Gendiagnostikgesetz (GenDG): Aufklärung, Bedenkzeit, schriftliche Einwilligung. Gesunde Verwandte nur mit genetischer Beratung testen.</li></ul>
+<table><tr><th>Gradient, in Ruhe und beim Pressen messen</th><th>Bedeutung</th></tr>
+<tr><td>&lt; 30 mmHg</td><td>Keine Obstruktion</td></tr>
+<tr><td>≥ 30 mmHg</td><td>HOCM</td></tr>
+<tr><td>≥ 50 mmHg</td><td>Mavacamten oder Septumreduktion möglich, wenn Symptome trotz Therapie bleiben</td></tr></table>
+<p>Beschwerden, aber auch beim Pressen unter 50 mmHg: Belastungsecho.</p>
+<p class="kt"><b>Merke:</b> Dicke Wand + große EKG-Ausschläge: HCM oder Hochdruck. Dicke Wand + kleine: Amyloidose.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Ähnlich wie</th><th>Unterschied</th></tr>
+<tr><td>Aortenstenose</td><td>HOCM</td><td>Älter, Fortleitung in die Karotiden, beim Pressen leiser</td></tr>
+<tr><td>Hypertensive Herzkrankheit</td><td>HCM</td><td>Langer Hochdruck, Wand gleichmäßig, meist unter 15 mm</td></tr>
+<tr><td>Sportlerherz</td><td>HCM, DCM</td><td>Wand selten über 13–14 mm, kein LGE, Rückgang nach Trainingspause</td></tr>
+<tr><td>Amyloidose</td><td>HCM</td><td>Niedervoltage; ATTR-Form: Skelettszintigraphie positiv; AL-Form: Leichtketten</td></tr>
+<tr><td>Morbus Fabry</td><td>HCM</td><td>Niere, brennende Hände und Füße, kurze PQ-Zeit; behandelbar</td></tr>
+<tr><td>Ischämische Herzerkrankung</td><td>DCM</td><td>Angina, Infarkt, regionale Wandstörung</td></tr>
+<tr><td>Myokarditis</td><td>DCM, Takotsubo</td><td>Infekt davor, Troponin ↑, Ödem im MRT</td></tr>
+<tr><td>Pericarditis constrictiva</td><td>RCM</td><td>Herzbeutel dick oder verkalkt; nach Tuberkulose, Herz-OP, Bestrahlung; durch Operation heilbar</td></tr>
+<tr><td>Akutes Koronarsyndrom (ACS)</td><td>Takotsubo</td><td>Anfangs nicht trennbar: immer Koronarangiographie</td></tr>
+<tr><td>Brugada-, Long-QT-Syndrom</td><td>HCM, ARVC</td><td>Echo normal, Diagnose im EKG</td></tr></table>
+<p class="kt"><b>Merke:</b> Brustschmerz nach Stress ist ein ACS, bis die Koronarien gesehen wurden.</p>` },
+    { h: '9. Therapie', html: `<p><b>DCM:</b></p>
+<ol><li><b>Ursache beseitigen:</b> Alkoholverzicht, Frequenz senken, Schilddrüse behandeln.</li>
+<li><b>Vier Säulen</b> bei LVEF ≤ 40 %, früh, alle 1–2 Wochen steigern. Blutdruck, Puls, Kalium und Kreatinin kontrollieren.</li>
+<li><b>Antikoagulieren</b> bei Vorhofflimmern oder Kammerthrombus, nicht allein wegen niedriger LVEF.</li>
+<li><b>ICD</b> erwägen, wenn die LVEF nach ≥ 3 Monaten optimaler Therapie ≤ 35 % bleibt und Beschwerden bestehen. Warten, weil sich viele Herzen erholen.</li>
+<li><b>ICD früher:</b> nach überlebtem Kreislaufstillstand, anhaltender VT, bei Hochrisikogen (LMNA).</li>
+<li><b>CRT</b> bei LSB, vor allem QRS ≥ 150 ms. <b>Endstadium:</b> Kunstherzpumpe (LVAD) oder Transplantation.</li></ol>
+<table><tr><th>Säule</th><th>Startdosis</th></tr>
+<tr><td>ACE-Hemmer <b>oder</b> ARNI</td><td>Ramipril 2,5 mg 2×/d <b>oder</b> Sacubitril/Valsartan 49/51 mg 2×/d; 36 h Abstand</td></tr>
+<tr><td>Betablocker</td><td>Bisoprolol 1,25 mg/d, nicht bei akuter Dekompensation beginnen</td></tr>
+<tr><td>MRA</td><td>Spironolacton 25 mg/d</td></tr>
+<tr><td>SGLT2-Hemmer</td><td>Dapagliflozin oder Empagliflozin 10 mg/d</td></tr></table>
+<p><b>HOCM mit Symptomen:</b></p>
+<table><tr><th>Stufe</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>1. Betablocker</b></td><td>Metoprololsuccinat 47,5 bis 190 mg/d oder Bisoprolol 2,5 bis 10 mg/d</td><td>Nicht bei Asthma, AV-Block II–III, Bradykardie. Carvedilol und Nebivolol ungünstig (Gefäße weit)</td></tr>
+<tr><td><b>2. Sonst Verapamil</b></td><td>40 mg 3×/d, bis 240–480 mg/d</td><td><b>Nie mit Betablocker</b> (AV-Block, Asystolie), nicht bei LVEF ↓. Vorsicht: sehr hoher Gradient, Lungenstauung</td></tr>
+<tr><td><b>3. Dazu Mavacamten</b> <span class="tag new">NEU</span></td><td>5 mg 1×/d, höchstens 15 mg; langsame CYP2C19-Metabolisierer 2,5 mg, höchstens 5 mg</td><td>Nur erfahrene Kardiologen. Start nur bei LVEF ≥ 55 %, <b>Pause unter 50 %</b>. Echo-Kontrollen, CYP2C19-Test. Nicht in der Schwangerschaft oder ohne Verhütung. Wechselwirkung CYP3A4 (Clarithromycin)</td></tr>
+<tr><td><b>oder Disopyramid</b></td><td>Nach Fachinformation, meist stationär</td><td>QT-Zeit länger; nicht bei Glaukom oder Prostatavergrößerung</td></tr>
+<tr><td><b>4. Septumreduktion</b></td><td>Myektomie (Morrow) oder Alkoholseptumablation (TASH)</td><td>Bei ≥ 50 mmHg und NYHA III–IV oder Belastungssynkope trotz Medikamenten. TASH: Risiko AV-Block</td></tr></table>
+<p><b>Gefährlich bei HOCM:</b> Nitrate, hoch dosierte Diuretika, Nifedipin, Amlodipin, ACE-Hemmer, Digitalis, Dobutamin, Austrocknung.</p>
+<p><b>ICD bei HCM:</b> nach Kammerflimmern oder anhaltender VT mit Kreislaufwirkung. Sonst das 5-Jahres-Risiko mit <b>HCM-Risk-SCD</b> berechnen (nicht unter 16 Jahren, bei Leistungssport oder Speicherkrankheit). Es zählen u. a. Wanddicke, Gradient, Synkope, nsVT, Familie.</p>
+<table><tr><th>Risiko</th><th>ICD</th></tr>
+<tr><td>≥ 6 %</td><td>Soll erwogen werden (IIa)</td></tr>
+<tr><td>4 bis &lt; 6 %</td><td>Kann erwogen werden</td></tr>
+<tr><td>&lt; 4 %</td><td>Meist nicht; Ausnahme LGE ≥ 15 % oder LVEF &lt; 50 %</td></tr></table>
+<p><b>HCM mit Vorhofflimmern:</b> immer antikoagulieren (DOAK zuerst), unabhängig vom CHA₂DS₂-VA-Score.</p>
 <table><tr><th>Form</th><th>Behandlung</th></tr>
-<tr><td>ARVC</td><td>kein Leistungssport und keine hochintensive Belastung, Betablocker (z. B. Metoprololsuccinat), bei Rezidiven Amiodaron, Flecainid nur durch Spezialisten oder Katheterablation; ICD nach Kreislaufstillstand oder anhaltender VT, sonst nach Risiko</td></tr>
-<tr><td>Amyloidose</td><td>vorsichtig entwässern; ATTR-Form: Tafamidis 61 mg/d; AL-Form: Hämatologie, Chemotherapie rasch; Verapamil vermeiden, Digitalis und Betablocker nur vorsichtig; bei Vorhofflimmern immer antikoagulieren</td></tr>
-<tr><td>Takotsubo</td><td>zunächst wie ACS überwachen; danach Betablocker/ACE-Hemmer, solange die Pumpfunktion gestört ist; bei Thrombus Antikoagulation; <b>Katecholamine möglichst meiden</b>. Erholung meist in Wochen, Echo-Kontrolle</td></tr>
-<tr><td>Peripartal</td><td>vor der Geburt keine ACE-Hemmer, ARNI, MRA oder SGLT2-Hemmer (Schaden für das Kind); Betablocker und Diuretika möglich. Nach der Geburt übliche Säulen, Bromocriptin 2,5 mg/d für mindestens 1 Woche erwägen, dabei Heparin wegen Thrombosegefahr; Beratung: erneute Schwangerschaft bei bleibender Pumpschwäche vermeiden</td></tr></table>
-<p class="kt"><b>Merke:</b> ARVC: Sportpause und ICD-Frage. Takotsubo: meist reversibel, Katecholamine meiden. Schwangerschaft: keine ACE-Hemmer.</p>
-<p><b>Sport und Alltag:</b> <span class="tag new">NEU</span> HCM-Patienten dürfen und sollen sich leicht bis mäßig bewegen; intensiver Sport wird nach Risikoprüfung einzeln besprochen. Bis zur Abklärung einer Synkope gilt aber: kein Sport. Bei HOCM viel trinken, bei Durchfall oder Fieber früh zum Arzt. Impfungen gegen Influenza und Pneumokokken wie bei Herzinsuffizienz.</p>
-<p class="kt"><b>Merke:</b> Moderate Bewegung ja, Leistungssport nur nach Einzelprüfung, nach ungeklärter Synkope vorerst gar nicht.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Das Beispiel zeigt den Weg einer jungen Patientin mit Belastungssynkope. Einzelheiten unterscheiden sich von Haus zu Haus.</p>
-<p><b>Schritt 1 – Notaufnahme (erste 15 Minuten):</b> Triage durch die Pflege, Monitor, Vitalwerte, 12-Kanal-EKG. Sie untersuchen nach dem ABCDE-Schema und hören das Herz ab, auch unter Valsalva. Anordnung: „Bitte Zugang, Blutbild, Elektrolyte, Kreatinin, Troponin, NT-proBNP und bei Frauen im gebärfähigen Alter einen Schwangerschaftstest. Patientin bleibt am Monitor. Kein Nitro, keine Entwässerung.“ Warum Monitor? Die nächste Rhythmusstörung kann tödlich sein, und nur ein aufgezeichnetes EKG beweist sie.</p>
-<p><b>Schritt 2 – Oberarzt anrufen</b> bei: Synkope bei Belastung, Kammertachykardie, Lungenödem, systolischem Druck unter 90 mmHg, neuer LVEF unter 35 %, Verdacht auf Myokarditis oder ACS. Nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung): „<i>Situation:</i> Frau K., 26, Synkope direkt nach dem Treppenlauf. <i>Hintergrund:</i> Vater mit 38 plötzlich gestorben. <i>Einschätzung:</i> Systolikum, das beim Pressen lauter wird, tiefe Q-Zacken und negative T-Wellen – Verdacht auf HOCM. <i>Empfehlung:</i> Aufnahme mit Telemetrie, Echo heute. Einverstanden?“</p>
-<p class="kt"><b>Merke:</b> Belastungssynkope bei jungen Menschen: nicht nach Hause schicken – Monitor, Echo, Oberarzt.</p>
-<p><b>Schritt 3 – Station:</b> Telemetrie, Sportverbot, ausreichend trinken, Hausmedikation prüfen. Bei DCM: tägliches Gewicht, Ein- und Ausfuhr, Kalium und Kreatinin alle 1–3 Tage, Beginn der vier Säulen. Echo, MRT und Langzeit-EKG werden im Krankenhausinformationssystem (KIS) mit Fragestellung angemeldet.</p>
-<p><b>Schritt 4 – Visite:</b> „Frau K., Tag 2, HCM mit Septum 22 mm, Gradient unter Valsalva 68, in der Telemetrie keine VT. Metoprolol gestern begonnen, gut vertragen. Heute MRT, danach Risikoberechnung und Gespräch über einen ICD.“</p>
-<p><b>Schritt 5 – Konsil und Besprechung:</b> Rhythmologie (ICD), Humangenetik, bei DCM im Endstadium ein Transplantationszentrum. Vor einem Klappen- oder Septumeingriff entscheidet das Herzteam.</p>
-<p><b>Schritt 6 – Aufklärung zum ICD (§ 630e BGB):</b> durch einen Arzt mit entsprechender Erfahrung, rechtzeitig vor dem Eingriff. So könnte es klingen: „Frau K., Ihr Herzmuskel ist an einer Stelle zu dick. Dadurch kann das Herz plötzlich in einen gefährlichen Rhythmus geraten. Wir haben Ihr persönliches Risiko berechnet: Von 100 Menschen mit denselben Werten hätten in fünf Jahren etwa 13 einen solchen Notfall. Ein Defibrillator kann ihn beenden. Er heilt die Krankheit nicht, und es gibt Nachteile: Blutung, Infektion, Probleme mit der Elektrode, unnötige Stromstöße. Sie müssen das nicht heute entscheiden.“</p>
-<p class="kt"><b>Merke:</b> ICD-Gespräch: Risiko in einfachen Zahlen, Nutzen und Nachteile, Alternativen, Bedenkzeit – dann dokumentieren.</p>
-<p><b>Schritt 7 – Familie:</b> Verwandte 1. Grades (Eltern, Geschwister, Kinder) brauchen Anamnese, EKG und Echo, bei bekannter Genveränderung einen gezielten Gentest. Sie dürfen die Angehörigen wegen der <b>Schweigepflicht</b> nicht selbst anrufen. Sie bitten den Patienten, die Information weiterzugeben, geben ihm einen Brief für die Familie mit und dokumentieren das.</p>
-<p><b>Schritt 8 – Entlassung und Arztbrief:</b> Diagnose mit Form, Wanddicke, Gradient, LVEF; Risikowert mit Datum; Medikation mit Zieldosis; <b>Liste gefährlicher Medikamente bei HOCM</b>; Sport- und Fahrberatung (nach Synkope nicht fahren, bis die Eignung nach den Begutachtungsleitlinien geklärt ist); Familienuntersuchung; Termin in der Kardiologie in 2–4 Wochen, danach mindestens jährlich EKG, Echo und Langzeit-EKG. Bei DCM Echo nach 3 Monaten optimaler Therapie.</p>
-<p class="kt"><b>Merke:</b> In den Arztbrief gehören Risikowert, Medikamenten-Warnliste, Sport- und Fahrberatung und das Familienscreening.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Kammertachykardie oder Kammerflimmern:</b> Kein Puls → sofort Reanimation und Defibrillation. Mit Puls, aber instabil (Bewusstseinsstörung, Schock, Brustschmerz, Lungenödem) → synchronisierte Kardioversion in Kurznarkose. Stabil → 12-Kanal-EKG schreiben, Oberarzt rufen, Kalium und Magnesium ausgleichen (→ Themen Reanimation und Tachykardie). Danach immer ICD-Indikation prüfen.</p>
-<p class="kt"><b>Merke:</b> Breite schnelle Kammerkomplexe bei bekannter Kardiomyopathie = Kammertachykardie, bis das Gegenteil bewiesen ist.</p>
-<p><b>Blutdruckabfall bei HOCM – hier ist das Gewohnte gefährlich:</b></p>
-<ol><li><b>Beine hoch, flach lagern</b> → mehr Rückstrom, Kammer wird größer.</li>
-<li><b>Volumen</b>, z. B. 250–500 ml Vollelektrolytlösung, danach neu beurteilen.</li>
-<li><b>Oberarzt und Intensivstation</b> rufen.</li>
-<li>Bleibt der Druck niedrig: reiner Gefäßverenger (<b>Phenylephrin</b>, ersatzweise vorsichtig Noradrenalin) → Nachlast steigt, Enge nimmt ab.</li>
-<li><b>Betablocker i.v.</b> (Esmolol oder Metoprolol) unter Monitor, wenn das Herz rast.</li>
-<li>Neues Vorhofflimmern mit Instabilität → elektrische Kardioversion.</li></ol>
-<p>Nicht geben: Nitro, Dobutamin, hoch dosierte Diuretika. Warum? Sie würden die Enge verstärken. Im Kreislaufstillstand gilt dagegen das normale Reanimationsschema einschließlich Adrenalin.</p>
-<p class="kt"><b>Merke:</b> HOCM im Schock: Beine hoch, Volumen, Gefäßverenger, Frequenz senken – kein Dobutamin, kein Nitro.</p>
-<table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td>Akute Dekompensation, kardiogener Schock (DCM)</td><td>Ruhedyspnoe, Rasselgeräusche; kalte Haut, wenig Urin, Laktat ↑</td><td>Sauerstoff, Furosemid i.v., Intensivstation; Auslöser suchen (→ Thema Herzinsuffizienz)</td></tr>
-<tr><td>Vorhofflimmern</td><td>plötzliche Verschlechterung, unregelmäßiger Puls</td><td>Frequenz oder Rhythmus kontrollieren, antikoagulieren; bei HOCM schnell Sinusrhythmus anstreben</td></tr>
-<tr><td>Thromboembolie</td><td>Schlaganfall, Bauchschmerz (Mesenterialinfarkt), kaltes Bein</td><td>Notfallpfad, Echo zur Quellensuche, Antikoagulation nach Rücksprache</td></tr>
-<tr><td>Höhergradiger AV-Block</td><td>Synkope, langsamer Puls; Lamin A/C, Sarkoidose, nach TASH</td><td>Monitor, Schrittmacher bzw. ICD</td></tr>
-<tr><td>Übergang der HCM in eine schwache Kammer</td><td>LVEF &lt; 50 %, Kammer wird weit</td><td>Therapie wie Herzinsuffizienz mit reduzierter LVEF; Mavacamten und Verapamil absetzen</td></tr>
-<tr><td>ICD-Schock</td><td>Patient berichtet einen „Schlag in der Brust“</td><td>einmalig und beschwerdefrei: zeitnah Gerät abfragen; mehrere Schocks oder Beschwerden: 112, Monitor, Elektrolyte, Rhythmologie</td></tr></table>
-<p class="kt"><b>Merke:</b> Plötzliche Verschlechterung bei Kardiomyopathie: zuerst an neues Vorhofflimmern, VT, Ischämie, Infekt und weggelassene Medikamente denken.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird das Thema geprüft:</b> Zwei Fälle sind typisch. Erstens die Synkope beim Sport mit Todesfall in der Familie (HCM). Zweitens die Herzinsuffizienz eines mittelalten Patienten ohne KHK (DCM). Oft folgt die Frage, warum Nitro oder Digitalis bei der HOCM schadet. Diese Frage können Sie mit einem Satz beantworten: Die Kammer wird kleiner oder kräftiger, Septum und Mitralsegel rücken zusammen, die Enge nimmt zu.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Welche Kardiomyopathien kennen Sie?“</td><td>Definition (Ausschluss KHK, Hochdruck, Vitium) → DCM, HCM, NDLVC, ARVC, RCM + Takotsubo</td></tr>
-<tr><td>„Wie unterscheiden Sie HOCM und Aortenstenose?“</td><td>Alter, Ort, Fortleitung, Valsalva, Echo</td></tr>
-<tr><td>„Wie behandeln Sie die DCM?“</td><td>Ursache → vier Säulen → 3 Monate → ICD/CRT → LVAD/Transplantation</td></tr>
-<tr><td>„Wie behandeln Sie die HOCM?“</td><td>Betablocker → Verapamil → Mavacamten → Septumreduktion; ICD nach Risiko; Verbotsliste</td></tr>
-<tr><td>„Was sagen Sie der Familie?“</td><td>Screening 1. Grades, Gentest nach GenDG, Schweigepflicht</td></tr>
-<tr><td>„Takotsubo oder Infarkt?“</td><td>erst Koronarangiographie, dann Diagnose</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jeder Kardiomyopathie vier Punkte nennen: Ursache, Herzinsuffizienz, Rhythmusrisiko, Familie.</p>
-<p><b>Typische Prüfungsfallen:</b> KHK nicht ausschließen; ICD bei DCM sofort statt nach 3 Monaten Therapie; Betablocker plus Verapamil; bei HCM mit Vorhofflimmern den Schlaganfall-Score rechnen und auf Antikoagulation verzichten; Septum/Hinterwand-Verhältnis als aktuelles Kriterium nennen; „Holzschuhform“ der DCM zuordnen (sie gehört zur Fallot-Tetralogie).</p>
-<p><b>Aktiver Abruf:</b> Decken Sie die Tabellen ab. Was macht die Enge der HOCM stärker, was schwächer? Welche Wanddicke gilt für Patienten, welche für Verwandte? Welche sechs umkehrbaren Ursachen der DCM fragen Sie ab? Woran erkennen Sie eine Amyloidose im EKG?</p>
-<p class="kt"><b>Merke:</b> Kammerfüllung verstanden = HOCM verstanden: volle, ruhige Kammer gut, leere, angetriebene Kammer schlecht.</p>` },
+<tr><td>ARVC</td><td>Kein Leistungssport, keine hochintensive Belastung, Betablocker, ICD nach Kreislaufstillstand oder anhaltender VT</td></tr>
+<tr><td>Amyloidose</td><td>ATTR: Tafamidis 61 mg/d. AL: rasch Hämatologie. Verapamil vermeiden</td></tr>
+<tr><td>Takotsubo</td><td>Wie ACS überwachen, Katecholamine möglichst meiden; Erholung meist in Wochen</td></tr>
+<tr><td>Peripartal</td><td>Vor der Geburt keine ACE-Hemmer, ARNI, MRA, SGLT2-Hemmer. Danach vier Säulen; Bromocriptin 2,5 mg/d ≥ 1 Woche mit Heparin erwägen</td></tr></table>
+<p class="kt"><b>Merke:</b> Betablocker und Verapamil nie kombinieren. Bei HOCM nichts geben, was die Kammer leert oder antreibt.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme:</b> Monitor, Vitalwerte, 12-Kanal-EKG, ABCDE, Auskultation mit Valsalva. Zugang, Troponin, NT-proBNP. Kein Nitro, keine Entwässerung.</li>
+<li><b>Oberarzt anrufen</b> bei Belastungssynkope, VT, Lungenödem, Blutdruck unter 90 mmHg, neuer LVEF unter 35 %, Verdacht auf Myokarditis oder ACS.</li>
+<li><b>SBAR:</b> „Frau K., 26, Synkope nach dem Treppenlauf. Vater mit 38 plötzlich gestorben. Systolikum, beim Pressen lauter: Verdacht auf HOCM. Telemetrie und Echo heute. Einverstanden?“</li>
+<li><b>Station:</b> Telemetrie, bis zur Klärung der Synkope kein Sport, bei HOCM viel trinken. Bei DCM täglich wiegen. Echo und MRT im KIS anmelden.</li>
+<li><b>Konsil:</b> Rhythmologie (ICD), Humangenetik.</li>
+<li><b>ICD-Aufklärung (§ 630e BGB):</b> „Ihr Herz kann plötzlich gefährlich schnell schlagen. Der Defibrillator beendet das, heilt aber nicht. Möglich sind Blutung, Infektion und unnötige Stromstöße.“</li>
+<li><b>Familie:</b> Verwandte 1. Grades brauchen Anamnese, EKG und Echo. Wegen der Schweigepflicht informiert der Patient sie selbst; geben Sie einen Brief mit.</li>
+<li><b>Arztbrief:</b> Form, Wanddicke, Gradient, LVEF, Risikowert, gefährliche Medikamente, Sport, Fahreignung. Kardiologie in 2–4 Wochen, dann mindestens jährlich.</li></ol>
+<p class="kt"><b>Merke:</b> Junge Menschen mit Belastungssynkope nicht nach Hause schicken: Monitor, Echo, Oberarzt.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Blutdruckabfall bei HOCM:</b></p>
+<ol><li>Flach lagern, Beine hoch.</li>
+<li>Volumen, z. B. 250–500 ml Vollelektrolytlösung, neu beurteilen.</li>
+<li>Oberarzt, Intensivstation rufen.</li>
+<li>Druck bleibt niedrig: Phenylephrin, ersatzweise vorsichtig Noradrenalin. Mehr Nachlast, weniger Enge.</li>
+<li>Herz rast: Esmolol oder Metoprolol i.v. unter Monitor.</li>
+<li>Neues Vorhofflimmern, instabil: elektrische Kardioversion.</li></ol>
+<p><b>Nicht geben:</b> Nitro, Dobutamin, hoch dosierte Diuretika. Im Kreislaufstillstand gilt das normale Schema mit Adrenalin.</p>
+<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Kammertachykardie</b></td><td>Kein Puls: Reanimation, Defibrillation. Instabil mit Puls: synchronisierte Kardioversion. Stabil: EKG, Oberarzt, Kalium und Magnesium. Danach ICD prüfen</td></tr>
+<tr><td><b>Dekompensation, Schock (DCM)</b></td><td>Sauerstoff, Furosemid i.v., Intensivstation, Auslöser suchen</td></tr>
+<tr><td><b>Neues Vorhofflimmern</b></td><td>Frequenz oder Rhythmus kontrollieren, antikoagulieren; bei HOCM schnell Sinusrhythmus</td></tr>
+
+
+<tr><td><b>HCM, LVEF fällt unter 50 %</b></td><td>Mavacamten und Verapamil absetzen, wie Herzinsuffizienz behandeln</td></tr>
+<tr><td><b>ICD-Schock</b></td><td>Einmal, beschwerdefrei: zeitnah abfragen. Mehrere oder Beschwerden: 112</td></tr></table>
+<p class="kt"><b>Merke:</b> HOCM im Schock: Beine hoch, Volumen, Gefäßverenger, Frequenz senken.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → KHK, Hochdruck, Klappenfehler ausschließen → EKG und Echo → MRT → Therapie → ICD-Risiko → Familie.</p>
+<ul><li>„Warum schadet Nitro bei HOCM?“ – Die Kammer wird kleiner, Septum und Mitralsegel rücken zusammen, die Enge nimmt zu.</li>
+<li>„HOCM oder Aortenstenose?“ – Alter, Fortleitung, Valsalva, Echo.</li>
+
+<li>„Takotsubo oder Infarkt?“ – Erst Koronarangiographie.</li></ul>
+<p><b>Häufige Fehler:</b> KHK nicht ausschließen, ICD bei DCM zu früh, bei HCM mit Vorhofflimmern nicht antikoagulieren.</p>
+<p class="kt"><b>Merke:</b> Vier Punkte nennen: Ursache, Herzinsuffizienz, Rhythmusrisiko, Familie.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Schema)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>AL</dt><dd>Leichtketten-Amyloidose</dd><dt>ARNI</dt><dd>Angiotensin-Rezeptor-Neprilysin-Inhibitor (Sacubitril/Valsartan)</dd><dt>ARVC</dt><dd>arrhythmogene rechtsventrikuläre Kardiomyopathie</dd><dt>ATTR</dt><dd>Transthyretin-Amyloidose</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>CDT</dt><dd>Carbohydrate-deficient Transferrin (Alkoholmarker)</dd><dt>CM</dt><dd>Kardiomyopathie</dd><dt>CRT</dt><dd>kardiale Resynchronisationstherapie</dd><dt>CYP</dt><dd>Cytochrom P450 (Leberenzyme für den Medikamentenabbau)</dd><dt>DCM</dt><dd>dilatative Kardiomyopathie</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>GenDG</dt><dd>Gendiagnostikgesetz</dd><dt>HCM</dt><dd>hypertrophe Kardiomyopathie</dd><dt>HOCM</dt><dd>hypertrophe obstruktive Kardiomyopathie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>LGE</dt><dd>Late Gadolinium Enhancement (Narbendarstellung im MRT)</dd><dt>LMNA</dt><dd>Gen für Lamin A/C</dd><dt>LSB</dt><dd>Linksschenkelblock</dd><dt>LVAD</dt><dd>linksventrikuläres Unterstützungssystem (Kunstherzpumpe)</dd><dt>LVEF</dt><dd>linksventrikuläre Ejektionsfraktion</dd><dt>LVOT</dt><dd>linksventrikulärer Ausflusstrakt</dd><dt>MRA</dt><dd>Mineralokortikoid-Rezeptor-Antagonist</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NDLVC</dt><dd>nicht-dilatierte linksventrikuläre Kardiomyopathie</dd><dt>nsVT</dt><dd>nicht anhaltende ventrikuläre Tachykardie</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>NYHA</dt><dd>New York Heart Association (Stadien I–IV)</dd><dt>RCM</dt><dd>restriktive Kardiomyopathie</dd><dt>SAM</dt><dd>systolic anterior motion (Vorwärtsbewegung des Mitralsegels)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SGLT2</dt><dd>Natrium-Glukose-Cotransporter 2</dd><dt>TASH</dt><dd>transkoronare Ablation der Septumhypertrophie</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TTE</dt><dd>transthorakale Echokardiographie</dd><dt>VT</dt><dd>ventrikuläre Tachykardie</dd></dl>` }
   ],
   summary: [

@@ -13,246 +13,164 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 15–22', 'Lernkarten S. 203–205', '444 S. 190–193', 'Lehrbuch KP Medizin S. 273', 'Radiologie und Strahlenschutz S. 6–9'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Ein <b>Pneumothorax</b> („Pneu“, umgangssprachlich „Lungenkollaps“) ist eine Ansammlung von Luft im <b>Pleuraspalt</b>, also im schmalen Raum zwischen dem Lungenfell (Pleura visceralis) und dem Rippenfell (Pleura parietalis). Normalerweise liegt dort keine Luft, sondern nur ein dünner Flüssigkeitsfilm. Dringt Luft ein, fällt die Lunge ganz oder teilweise in sich zusammen. Das Spektrum reicht vom kleinen Spitzenpneumothorax, den ein junger Mensch kaum bemerkt, bis zum <b>Spannungspneumothorax</b>, der innerhalb von Minuten zum Kreislaufstillstand führen kann.</p>
-<p class="kt"><b>Merke:</b> Pneumothorax = Luft im Pleuraspalt → Lunge kollabiert. Gefährlichste Form: Spannungspneumothorax.</p>
-<p><b>Wie häufig?</b> Ein Spontanpneumothorax trifft jährlich etwa 20 von 100.000 Männern und etwa 7 von 100.000 Frauen; Männer sind rund dreimal häufiger betroffen. Dazu kommen viele traumatische und iatrogene Fälle (durch ärztliche Eingriffe verursacht).</p>
-<p><b>Warum das Thema für Sie so wichtig ist:</b> Sie begegnen dem Pneumothorax an vier Stellen: in der <b>Notaufnahme</b> (junger Mann mit plötzlichem Brustschmerz), auf der <b>Station</b> (nach einer Pleurapunktion oder einem zentralen Venenkatheter – also möglicherweise nach Ihrem eigenen Eingriff), auf der <b>Intensivstation</b> (unter Beatmung) und im <b>Schockraum</b> (Unfallverletzte). In der Kenntnisprüfung sind drei Fragen Klassiker: „Woran erkennen Sie einen Spannungspneumothorax und was tun Sie sofort?“, „Wie legen Sie eine Thoraxdrainage?“ und „Wie klären Sie den Patienten darüber auf?“.</p>
-<p class="kt"><b>Merke:</b> Für die Prüfung müssen Sie drei Dinge sicher können: Spannungspneumothorax erkennen und entlasten, eine Thoraxdrainage Schritt für Schritt erklären, über die Drainage aufklären.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die Pleura – zwei Blätter mit einem Spalt dazwischen:</b> Die <b>Pleura visceralis</b> überzieht die Lunge selbst und hat keine Schmerzfasern. Die <b>Pleura parietalis</b> kleidet die Innenseite der Brustwand, das Zwerchfell und das Mediastinum aus; sie wird von den Interkostalnerven (und am Zwerchfell vom N. phrenicus) versorgt und ist sehr schmerzempfindlich. Dazwischen liegt der Pleuraspalt mit nur wenigen Millilitern Gleitflüssigkeit. Vergleich: zwei nasse Glasscheiben, die man gegeneinander verschieben, aber kaum voneinander abheben kann.</p>
-<p class="kt"><b>Merke:</b> Lungenfell (visceralis) ohne Schmerzfasern, Rippenfell (parietalis) sehr schmerzempfindlich – darum schmerzt jede Reizung der Pleura parietalis stechend und atemabhängig.</p>
-<p><b>Warum die Lunge an der Brustwand „klebt“ – der Unterdruck:</b> Die Lunge möchte sich wegen ihrer elastischen Fasern und der Oberflächenspannung in den Alveolen zusammenziehen. Die Brustwand möchte nach außen federn. Beide Kräfte ziehen in entgegengesetzte Richtungen; dadurch entsteht im Pleuraspalt ein <b>Unterdruck</b> (in Ruhe etwa −3 bis −5 cmH₂O, bei tiefer Einatmung deutlich negativer). Gelangt Luft in den Spalt – durch ein Loch in der Lunge oder in der Brustwand –, gleicht sich der Druck aus. Die Lunge folgt ihrer Eigenelastizität und fällt zusammen.</p>
-<p class="kt"><b>Merke:</b> Der Unterdruck im Pleuraspalt hält die Lunge entfaltet. Luft im Spalt hebt den Unterdruck auf → Kollaps.</p>
-<p><b>Folge für den Gasaustausch:</b> Die zusammengefallene Lunge wird kaum belüftet, aber weiter durchblutet (Shunt). Das Blut nimmt dort keinen Sauerstoff auf, der Sauerstoffpartialdruck (paO₂) sinkt. Ein junger Lungengesunder gleicht das mit der anderen Lunge oft gut aus. Ein Patient mit chronisch obstruktiver Lungenerkrankung (COPD) hat diese Reserve nicht – deshalb ist schon ein kleiner Pneumothorax bei ihm gefährlich.</p>
-<p class="kt"><b>Merke:</b> Gleiche Größe, anderes Risiko: Beim Lungenkranken ist ein kleiner Pneumothorax gefährlicher als ein großer beim Gesunden.</p>
-<p><b>Anatomie für Punktion und Drainage – das müssen Sie vor jedem Eingriff im Kopf haben:</b></p>
-<ul><li><b>Gefäß-Nerven-Bündel:</b> Interkostalvene, -arterie und -nerv laufen in einer Rinne am <b>Unterrand</b> jeder Rippe (von oben nach unten: Vene, Arterie, Nerv). Deshalb stechen Sie immer am <b>Oberrand der unteren Rippe</b> ein. Nahe der Wirbelsäule (medial des Schulterblattwinkels) verläuft die Arterie ungeschützt mitten im Zwischenrippenraum – dort nicht punktieren.</li>
-<li><b>Rippen zählen:</b> Tasten Sie den Knick zwischen Brustbeingriff und Brustbeinkörper (Angulus sterni). Dort setzt die 2. Rippe an; direkt darunter liegt der 2. Interkostalraum (ICR). Die Brustwarze liegt beim Mann meist auf Höhe des 4. ICR – bei Frauen und Übergewichtigen ist sie als Orientierung unzuverlässig.</li>
-<li><b>„Sicheres Dreieck“ (safe triangle):</b> begrenzt vom vorderen Rand des M. latissimus dorsi, vom seitlichen Rand des M. pectoralis major und von einer waagerechten Linie auf Höhe der Brustwarze (4.–5. ICR); die Spitze liegt unter der Achsel. Hier liegen keine großen Gefäße, und Zwerchfell, Leber und Milz sind weit genug entfernt.</li>
-<li><b>A. thoracica interna:</b> läuft etwa 1–2 cm neben dem Brustbein. Wer im 2. ICR punktiert, bleibt deshalb in der Medioklavikularlinie (MCL) und geht nicht weiter zur Mitte.</li></ul>
-<p class="kt"><b>Merke:</b> Immer am Oberrand der Rippe einstechen; Drainage im sicheren Dreieck (4.–5. ICR, vordere bis mittlere Axillarlinie); im 2. ICR nie medial der Medioklavikularlinie.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Einteilung nach der Ursache</b> – sie entscheidet über Risiko, Therapie und Rezidivgefahr:</p>
-<table><tr><th>Form</th><th>Wie entsteht er?</th><th>Typischer Patient</th><th>Was folgt daraus?</th></tr>
-<tr><td><b>Primärer Spontanpneumothorax (PSP)</b></td><td>Platzen kleiner Luftbläschen (Blebs) oder größerer Blasen (Bullae) unter der Pleura der Lungenspitze, ohne äußeren Anlass</td><td>junger, großer, schlanker Mann, Raucher (rund 90 % der Betroffenen rauchen; Risiko bis 20-fach erhöht, auch durch Cannabis)</td><td>gute Reserve, oft konservativ oder mit kleiner Drainage behandelbar; Rezidivrisiko 20–30 %</td></tr>
-<tr><td><b>Sekundärer Spontanpneumothorax (SSP)</b></td><td>auf dem Boden einer Lungenerkrankung: COPD/Emphysem (am häufigsten), zystische Fibrose (Mukoviszidose), Pneumocystis-Pneumonie, Tuberkulose, Lungenabszess, Lungenkarzinom, interstitielle Lungenerkrankung</td><td>älterer Raucher mit COPD</td><td>klinisch schwerer, fast immer Drainage und stationäre Aufnahme; höheres Rezidivrisiko</td></tr>
-<tr><td><b>Traumatischer Pneumothorax</b></td><td>stumpf (Rippenfraktur spießt die Lunge an, Aufprall auf das Lenkrad) oder penetrierend (Messerstich)</td><td>Unfallverletzter</td><td>an Begleitverletzungen denken (Blut, Rippen, Milz/Leber) → Thema Thoraxtrauma</td></tr>
-<tr><td><b>Iatrogener Pneumothorax</b></td><td>nach ärztlichem Eingriff: zentraler Venenkatheter (ZVK) über die V. subclavia, Pleurapunktion, Lungenbiopsie (durch die Brustwand oder bronchoskopisch), Schrittmacher- oder Port-Anlage, Beatmung mit hohen Drücken, Reanimation, Akupunktur</td><td>Stationspatient</td><td>nach jedem dieser Eingriffe aktiv danach suchen</td></tr></table>
-<p class="kt"><b>Merke:</b> PSP = junger schlanker Raucher ohne Lungenerkrankung; SSP = Lungenkranker, schwerer krank; dazu traumatisch und iatrogen (ZVK, Punktion, Biopsie, Beatmung).</p>
-<p><b>Seltene, aber prüfungsbeliebte Sonderform:</b> Der <b>katameniale Pneumothorax</b> tritt bei Frauen wiederholt rund um die Regelblutung auf; Ursache ist Endometriose-Gewebe am Zwerchfell oder an der Pleura. Fragen Sie bei jungen Frauen mit Rezidiven danach.</p>
-<p><b>Einteilung nach der Verbindung zur Außenluft:</b> Beim <b>geschlossenen</b> Pneumothorax stammt die Luft aus der Lunge, die Brustwand ist intakt (z. B. geplatzte Blase). Beim <b>offenen</b> Pneumothorax besteht ein Loch in der Brustwand: Bei jeder Einatmung wird Luft durch die Wunde gesaugt (man hört es manchmal), das Mediastinum pendelt hin und her (Mediastinalflattern), Atmung und Kreislauf leiden. Nach der Ausdehnung unterscheidet man den <b>Spitzenpneumothorax</b> (Luft nur an der Lungenspitze) und den <b>Mantelpneumothorax</b> (Luftsaum um die ganze Lunge).</p>
-<p class="kt"><b>Merke:</b> Geschlossen = Leck in der Lunge; offen = Loch in der Brustwand mit Mediastinalflattern.</p>
-<p><b>Der Spannungspneumothorax – Schritt für Schritt verstanden:</b></p>
-<ol><li>Das Leck wirkt wie ein <b>Ventil</b>: Bei der Einatmung strömt Luft in den Pleuraspalt, bei der Ausatmung legt sich ein Gewebelappen davor, die Luft kann nicht zurück.</li>
-<li>Mit jedem Atemzug steigt der Druck im Pleuraspalt, bis er höher ist als der Außendruck (Überdruck).</li>
-<li>Die betroffene Lunge kollabiert vollständig, das Mediastinum (Herz, große Gefäße, Luftröhre) wird zur gesunden Seite geschoben und drückt dort auch die gesunde Lunge zusammen → schwere Hypoxie.</li>
-<li>Die obere und untere Hohlvene werden abgeknickt und zusammengedrückt. Das Blut staut sich vor dem Herzen (gestaute Halsvenen), das Herz füllt sich kaum noch, das Herzzeitvolumen bricht ein → <b>obstruktiver Schock</b>, unbehandelt Kreislaufstillstand.</li></ol>
-<p>Besonders gefährdet sind <b>beatmete Patienten</b>: Das Beatmungsgerät presst bei jedem Hub Luft durch das Leck – aus einem kleinen Pneumothorax wird so in Minuten ein Spannungspneumothorax. Gleiches gilt für Unfallverletzte.</p>
-<p class="kt"><b>Merke:</b> Spannungspneumothorax = Ventil → Überdruck → Mediastinalverlagerung + abgeknickte Hohlvenen → obstruktiver Schock. Volumen allein hilft nicht, nur Entlastung.</p>
-<p><b>Hautemphysem:</b> Tritt Luft aus dem Pleuraspalt in das Unterhautgewebe (z. B. entlang einer Drainage oder bei Rippenfraktur), knistert die Haut beim Tasten wie frischer Schnee. Ein zunehmendes Hautemphysem bei liegender Drainage heißt: Die Luft kommt nicht ausreichend über die Drainage heraus.</p>
-<p class="kt"><b>Merke:</b> Hautemphysem = „Schneeballknirschen“ unter der Haut; nimmt es zu, prüfen Sie Lage und Durchgängigkeit der Drainage.</p>` },
-    { h: '4. Klinik', html: `<p>Auch hier lassen sich die Beschwerden aus dem Mechanismus ableiten:</p>
-<table><tr><th>Symptom / Befund</th><th>Warum es entsteht</th></tr>
-<tr><td>Plötzlicher, einseitiger, stechender Brustschmerz, stärker beim Einatmen und Husten; oft in Ruhe begonnen</td><td>Der Riss und die Bewegung der Pleura reizen die schmerzempfindliche Pleura parietalis.</td></tr>
-<tr><td>Atemnot (Dyspnoe), schnelle Atmung (Tachypnoe)</td><td>Ein Teil der Lunge fällt für den Gasaustausch aus (Shunt, weniger Volumen).</td></tr>
-<tr><td>Trockener Reizhusten</td><td>Die gereizte Pleura und die kollabierte Lunge lösen den Hustenreflex aus.</td></tr>
-<tr><td>Herzrasen (Tachykardie), evtl. Blaufärbung (Zyanose)</td><td>Hypoxie, Schmerz und Angst; beim Spannungspneumothorax zusätzlich der fallende Blutdruck.</td></tr>
-<tr><td>Schulterschmerz</td><td>Reizung der Zwerchfellpleura (N. phrenicus aus C3–C5 → Schulter).</td></tr></table>
-<p class="kt"><b>Merke:</b> Plötzlich + einseitig + stechend + atemabhängig + Atemnot = an Pneumothorax denken.</p>
-<p><b>Wie schwer der Patient wirkt, hängt weniger von der Größe als von der Reserve ab:</b> Ein kleiner PSP macht oft nur leichte Beschwerden, manche Patienten kommen erst nach Tagen. Beim SSP besteht dagegen oft schwere Atemnot, auch wenn der Pneumothorax im Röntgen klein aussieht – die vorgeschädigte Lunge kann nichts mehr ausgleichen.</p>
-<p class="kt"><b>Merke:</b> Starke Atemnot bei kleinem Pneumothorax → sekundärer Spontanpneumothorax, Patient ist gefährdet.</p>
-<p><b>Alarmzeichen des Spannungspneumothorax</b> (sofort handeln, Hilfe rufen):</p>
-<ul><li>schwerste, zunehmende Atemnot, Angst, Unruhe, Zyanose, fallende Sauerstoffsättigung (SpO₂),</li>
-<li>Tachykardie und <b>Hypotonie</b> bis zum Schock,</li>
-<li><b>gestaute Halsvenen</b> (können beim blutenden Unfallpatienten fehlen!),</li>
-<li>einseitig fehlendes Atemgeräusch und hypersonorer Klopfschall,</li>
-<li>Abweichen der Luftröhre zur gesunden Seite – ein <b>Spätzeichen</b>, auf das Sie nicht warten,</li>
-<li>beim beatmeten Patienten: plötzlich steigende Beatmungsdrücke, sinkende SpO₂ und fallender Blutdruck.</li></ul>
-<p class="kt"><b>Merke:</b> Atemnot + Hypotonie + gestaute Halsvenen + einseitig fehlendes Atemgeräusch = Spannungspneumothorax, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese klärt: Passt es zum Pneumothorax? Welche Form (primär, sekundär, traumatisch, iatrogen)? Gibt es Risiken für den Eingriff (Gerinnung, Allergien)? Ist der Patient sehr dyspnoisch, fragen Sie nur das Nötigste und handeln zuerst; den Rest holen Sie nach. Sprechen Sie in einfacher Sprache: nicht „Haben Sie Dyspnoe?“, sondern „Bekommen Sie schlecht Luft?“.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Wann genau haben die Beschwerden angefangen? Was haben Sie in dem Moment gemacht?“</td><td>schlagartig, oft in Ruhe → typisch; langsam über Tage → eher Erguss, Pneumonie</td></tr>
-<tr><td>Schmerz</td><td>„Wo genau tut es weh? Zeigen Sie bitte mit einem Finger. Wird es beim tiefen Einatmen oder Husten schlimmer? Strahlt der Schmerz in die Schulter oder den Arm aus?“</td><td>einseitig, atemabhängig → Pleura; drückend mit Ausstrahlung in Arm/Kiefer → Herz</td></tr>
-<tr><td>Atemnot</td><td>„Bekommen Sie schlecht Luft? Schon in Ruhe? Können Sie einen ganzen Satz sprechen, ohne Luft zu holen?“</td><td>Ruhedyspnoe → größerer Pneumothorax oder SSP</td></tr>
-<tr><td>Frühere Episoden</td><td>„Hatten Sie so etwas schon einmal? Auf welcher Seite? Wie wurde es damals behandelt?“</td><td>Rezidiv → Indikation zur Operation</td></tr>
-<tr><td>Lungenerkrankungen</td><td>„Ist bei Ihnen eine Lungenerkrankung bekannt, zum Beispiel COPD, Asthma, Mukoviszidose oder Tuberkulose?“</td><td>ja → SSP</td></tr>
-<tr><td>Rauchen</td><td>„Rauchen Sie? Wie viel und seit wann? Rauchen Sie auch Cannabis?“</td><td>Hauptrisikofaktor; Rauchstopp senkt das Rezidivrisiko</td></tr>
-<tr><td>Unfall, Eingriff</td><td>„Hatten Sie einen Unfall, einen Sturz oder einen Schlag auf die Brust? Hatten Sie in den letzten Tagen einen Eingriff – einen Katheter am Hals oder unter dem Schlüsselbein, eine Punktion, eine Lungenspiegelung, Akupunktur?“</td><td>traumatisch oder iatrogen</td></tr>
-<tr><td>Fliegen, Tauchen, Beruf</td><td>„Sind Sie kürzlich geflogen oder getaucht? Planen Sie eine Flugreise? Was arbeiten Sie?“</td><td>Druckwechsel; Piloten und Taucher → Rezidivprophylaxe früh besprechen</td></tr>
-<tr><td>Bei Frauen</td><td>„Treten die Beschwerden immer um die Regelblutung auf? Ist eine Endometriose bekannt?“</td><td>katamenialer Pneumothorax</td></tr>
-<tr><td>Familie</td><td>„Hatte jemand in Ihrer Familie schon einmal einen Lungenkollaps?“</td><td>erbliche Formen (z. B. Marfan-Syndrom, Birt-Hogg-Dubé-Syndrom)</td></tr>
-<tr><td>Medikamente, Allergien</td><td>„Nehmen Sie blutverdünnende Medikamente? Welche genau und wann zuletzt? Haben Sie Allergien, zum Beispiel gegen Betäubungsmittel beim Zahnarzt, Desinfektionsmittel oder Pflaster?“</td><td>Blutungsrisiko und Allergien vor der Drainage</td></tr>
-<tr><td>Abgrenzung</td><td>„Ist ein Bein geschwollen? Nehmen Sie die Pille? Haben Sie Fieber oder Auswurf?“</td><td>Lungenembolie, Pneumonie</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer fragen: Beginn, Seite, frühere Episoden, Lungenerkrankung, Rauchen, Trauma/Eingriff, Flug/Tauchen, Blutverdünner und Allergien.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst die Vitalparameter</b> – sie entscheiden, wie viel Zeit Sie haben: Atemfrequenz (selbst zählen, 30 Sekunden mal zwei), SpO₂, Herzfrequenz, Blutdruck. Bei Hypotonie und Atemnot denken Sie sofort an eine Spannung (Abschnitt 11).</p>
-<p><b>Dann der Thorax, immer im Seitenvergleich</b> – der Patient sitzt, der Oberkörper ist frei:</p>
-<table><tr><th>Schritt</th><th>Wie Sie vorgehen</th><th>Befund beim Pneumothorax und warum</th></tr>
-<tr><td>Inspektion</td><td>Patienten von vorn und hinten ansehen, tief atmen lassen; Halsvenen, Lippen, Verletzungen, Einstichstellen (ZVK) betrachten</td><td>betroffene Seite bewegt sich weniger („hinkt nach“), weil die Lunge kollabiert ist; ggf. Zyanose, gestaute Halsvenen</td></tr>
-<tr><td>Palpation</td><td>Hände flach und seitengleich auf den Rücken legen; Patient sagt mehrmals „neunundneunzig“ (Stimmfremitus); Haut abtasten</td><td>Stimmfremitus abgeschwächt bis aufgehoben (Luft leitet die Schwingung schlecht); Knistern = Hautemphysem</td></tr>
-<tr><td>Perkussion</td><td>von oben nach unten, abwechselnd links und rechts an der gleichen Stelle klopfen</td><td><b>hypersonorer</b> (lauter, tiefer) Klopfschall, weil unter der Brustwand nur Luft liegt</td></tr>
-<tr><td>Auskultation</td><td>mit der Membran, symmetrisch, Patient atmet durch den offenen Mund</td><td>Atemgeräusch abgeschwächt oder aufgehoben; Bronchophonie abgeschwächt</td></tr>
-<tr><td>Luftröhre</td><td>im Jugulum (Grube über dem Brustbein) tasten, ob die Trachea mittig liegt</td><td>beim Spannungspneumothorax zur gesunden Seite verschoben (spät)</td></tr></table>
-<p class="kt"><b>Merke:</b> Pneumothorax: Nachschleppen, Fremitus ↓, Klopfschall hypersonor, Atemgeräusch ↓. Erguss und Blut: Klopfschall gedämpft – der Klopfschall unterscheidet Luft von Flüssigkeit.</p>
-<p><b>Einordnen gegenüber anderen einseitigen Befunden</b> (Einzelheiten zur Untersuchungstechnik → Thema Lungenuntersuchung):</p>
-<table><tr><th></th><th>Klopfschall</th><th>Stimmfremitus</th><th>Atemgeräusch</th></tr>
-<tr><td>Pneumothorax</td><td>hypersonor</td><td>↓</td><td>↓ bis aufgehoben</td></tr>
-<tr><td>Pleuraerguss, Hämatothorax</td><td>gedämpft</td><td>↓</td><td>↓ bis aufgehoben</td></tr>
-<tr><td>Pneumonie (Infiltrat)</td><td>gedämpft</td><td>↑</td><td>Bronchialatmen, Rasselgeräusche</td></tr></table>
-<p class="kt"><b>Merke:</b> Fremitus ↓ = zwischen Lunge und Hand liegt Luft oder Flüssigkeit; Fremitus ↑ = dichtes Lungengewebe (Infiltrat).</p>
-<p><b>So dokumentieren Sie den Befund</b> (Fachsprache): „Thorax: asymmetrische Atemexkursion, rechts nachschleppend. Rechts hypersonorer Klopfschall, abgeschwächtes Atemgeräusch, Stimmfremitus aufgehoben. Kein Hautemphysem. Trachea mittelständig, Halsvenen nicht gestaut. Links unauffälliger Befund.“</p>
-<p class="kt"><b>Merke:</b> Dokumentieren Sie immer auch, was Sie nicht gefunden haben (keine gestauten Halsvenen, kein Hautemphysem) – das zeigt, dass Sie an die Spannung gedacht haben.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Denkweg:</b> Befund (plötzlicher Thoraxschmerz, hypersonorer Klopfschall rechts) → Interpretation (Luft im Pleuraspalt?) → Verdachtsdiagnose (Pneumothorax rechts) → Differenzialdiagnosen (Lungenembolie, akutes Koronarsyndrom, Pleuritis) → Diagnostik (Röntgen oder Sonographie, EKG) → Therapie (nach Größe, Symptomen, Form) → Überwachung (Vitalwerte, Röntgenkontrolle). Ausnahme: Beim Spannungspneumothorax springen Sie von der Verdachtsdiagnose direkt zur Therapie.</p>
-<p class="kt"><b>Merke:</b> Spannungspneumothorax ist eine klinische Diagnose – erst entlasten, dann Bildgebung.</p>
-<p><b>Röntgen-Thorax – die Basisuntersuchung:</b></p>
-<ul><li><b>Wer veranlasst, was vorher beachten:</b> Sie fordern die Aufnahme an und schreiben die Fragestellung dazu („Pneumothorax rechts?“). Nach dem Strahlenschutzgesetz braucht jede Röntgenaufnahme eine <b>rechtfertigende Indikation</b>, die ein fachkundiger Arzt (meist der Radiologe) stellt. Bei Frauen im gebärfähigen Alter fragen Sie nach einer Schwangerschaft.</li>
-<li><b>Technik:</b> Aufnahme im Stehen, posterior-anterior (p. a., Strahl von hinten nach vorn), in Einatmung; bei Bedarf zusätzlich seitlich. Eine Aufnahme in Ausatmung bringt keinen Vorteil (siehe <span class="tag new">NEU</span> unten).</li>
-<li><b>Befunde:</b> feine weiße Haarlinie = Rand der Lunge (Pleura visceralis, „Pneulinie“); außerhalb davon keine Lungengefäßzeichnung und vermehrte Schwärzung (Transparenz).</li>
-<li><b>Spannungszeichen:</b> Mediastinum zur Gegenseite verschoben, Zwerchfell auf der betroffenen Seite tiefstehend, Rippenzwischenräume weit, Lunge vollständig kollabiert.</li>
-<li><b>Im Liegen</b> (Intensivstation, Schockraum) steigt die Luft nach vorn-unten: Statt einer Spitzenlinie sieht man oft nur einen ungewöhnlich tiefen, dunklen seitlichen Rippen-Zwerchfell-Winkel („deep sulcus sign“). Ein Röntgenbild im Liegen kann einen Pneumothorax übersehen.</li>
-<li><b>Fallen:</b> Eine <b>Hautfalte</b> sieht aus wie eine Pneulinie, überschreitet aber oft die Thoraxgrenze, und außerhalb davon sind noch Gefäße zu sehen. Eine <b>große Bulla</b> (Emphysemblase) wirkt wie ein Pneumothorax, ihre Grenze ist aber zur Brustwand hin konkav. Im Zweifel CT – eine Drainage in eine Bulla wäre gefährlich.</li></ul>
-<p class="kt"><b>Merke:</b> Röntgen p. a. im Stehen in Einatmung: Pneulinie + keine Gefäßzeichnung außerhalb. Im Liegen auf das „deep sulcus sign“ achten.</p>
-<p><b>Wie groß ist der Pneumothorax?</b> Für den Verlauf messen Sie den größten Abstand zwischen Lungenrand und Brustwand in Zentimetern. Die Grenzwerte für „groß“ unterscheiden sich je nach Fachgesellschaft: britische Empfehlung ≥ 2 cm auf Hilushöhe (entspricht etwa der Hälfte des Hemithorax-Volumens), amerikanische ≥ 3 cm von der Lungenspitze bis zur Pleurakuppel. Die deutsche S3-Leitlinie und die britische Leitlinie von 2023 stellen die <b>Beschwerden</b> des Patienten vor die Größe: Wer stabil ist und kaum Atemnot hat, braucht oft keine Drainage, auch wenn der Pneumothorax größer ist.</p>
-<p class="kt"><b>Merke:</b> Größe in cm dokumentieren (für die Kontrolle), aber die Therapie richtet sich vor allem nach Beschwerden, Stabilität und Form (PSP oder SSP).</p>
-<p><b>Ein guter Röntgenbefund nennt:</b> Seite, maximale Spaltbreite in cm, Mediastinalverlagerung ja/nein, Rippenfrakturen ja/nein, Weichteil- oder Mediastinalemphysem ja/nein, Erguss oder Blut (Spiegel). Beispiel: „Pneumothorax links mit maximaler Spaltbreite von 3 cm apikal, keine Mediastinalverlagerung, keine Rippenfrakturen, kein Weichteilemphysem.“</p>
-<p class="kt"><b>Merke:</b> Befund = Seite + Breite in cm + Mediastinum + Rippen + Emphysem.</p>
-<p><b>Thoraxsonographie – schnell am Bett:</b> Im Schockraum, auf der Intensivstation und nach Punktionen ist der Ultraschall oft schneller und empfindlicher als das Röntgen im Liegen. Der Schallkopf liegt vorn im 2.–4. ICR (dort sammelt sich die Luft im Liegen).</p>
-<ul><li><b>Normal:</b> Man sieht die Lunge an der Pleuralinie hin- und hergleiten („Pleuragleiten“); im M-Mode entsteht unterhalb der Pleuralinie ein körniges Muster („Seashore-Zeichen“). Oft sieht man senkrechte helle Streifen (B-Linien), die nur entstehen, wenn Lunge direkt anliegt.</li>
-<li><b>Pneumothorax:</b> Pleuragleiten fehlt, B-Linien fehlen; im M-Mode nur parallele Linien („Barcode-“ bzw. „Stratosphären-Zeichen“).</li>
-<li><b>Beweisend:</b> der <b>Lungenpunkt</b> – die Stelle, an der Gleiten und Nicht-Gleiten aneinandergrenzen. Fehlendes Gleiten allein ist nicht beweisend (auch bei Verwachsungen, Intubation in einen Hauptbronchus, schwerem Emphysem).</li>
-<li><b>Grenzen:</b> Hautemphysem, Adipositas, Verbände, wenig Übung.</li></ul>
-<p class="kt"><b>Merke:</b> Sono: fehlendes Pleuragleiten + fehlende B-Linien = Verdacht; Lungenpunkt = Beweis.</p>
-<p><b>Computertomographie (CT) des Thorax</b> (ohne Kontrastmittel): bei unklarem Röntgenbild, zur Abgrenzung Bulla gegen Pneumothorax, beim SSP (Grunderkrankung?), beim Trauma (meist ohnehin Ganzkörper-CT) und zur Planung einer Operation (Blasen sichtbar?).</p>
-<p><b>Weitere Untersuchungen und ihr Warum:</b></p>
-<table><tr><th>Untersuchung</th><th>Wann</th><th>Erwartetes Ergebnis / Konsequenz</th></tr>
-<tr><td>Blutgasanalyse (BGA)</td><td>SpO₂ &lt; 92 %, SSP, COPD</td><td>paO₂ ↓; steigender paCO₂ = Erschöpfung → Oberarzt, Intensivstation erwägen</td></tr>
-<tr><td>Elektrokardiogramm (EKG)</td><td>bei jedem akuten Thoraxschmerz</td><td>Ausschluss eines akuten Koronarsyndroms; ein linksseitiger Pneumothorax kann die Ausschläge verkleinern</td></tr>
-<tr><td>Labor: Blutbild, Gerinnung (Quick/INR, PTT), Kreatinin</td><td>vor jeder Drainage</td><td>Blutungsrisiko; bei Trauma zusätzlich Blutgruppe und Kreuzblut</td></tr>
-<tr><td>Troponin, D-Dimere</td><td>nur bei Verdacht auf Herzinfarkt oder Lungenembolie</td><td>nicht routinemäßig</td></tr></table>
-<p class="kt"><b>Merke:</b> Röntgen (oder Sono) sichert die Diagnose; EKG schließt das Herz aus; Labor mit Gerinnung braucht man vor der Drainage, nicht für die Diagnose.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Plötzlicher Thoraxschmerz mit Atemnot hat mehrere lebensgefährliche Ursachen. Prüfen Sie sie aktiv, bevor Sie sich festlegen (→ Thema Thoraxschmerz):</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Gemeinsam mit dem Pneumothorax</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td><b>Lungenembolie</b></td><td>plötzliche Atemnot, atemabhängiger Schmerz, Tachykardie</td><td>Klopfschall und Atemgeräusch meist normal; Beinvenenthrombose, Risikofaktoren; D-Dimere, CT-Angiographie</td></tr>
-<tr><td><b>Akutes Koronarsyndrom</b></td><td>akuter Brustschmerz</td><td>drückend, Ausstrahlung in Arm/Kiefer, nicht atemabhängig; EKG-Veränderungen, Troponin</td></tr>
-<tr><td><b>Aortendissektion</b></td><td>plötzlicher, heftiger Schmerz</td><td>reißend, in den Rücken wandernd; Blutdruckdifferenz zwischen den Armen; CT-Angiographie</td></tr>
-<tr><td><b>Perikardtamponade</b></td><td>Hypotonie + gestaute Halsvenen (wie die Spannung)</td><td>beidseits normales Atemgeräusch, leise Herztöne, Perikarderguss im Ultraschall</td></tr>
-<tr><td><b>Pleuritis / Pneumonie</b></td><td>atemabhängiger Schmerz</td><td>Fieber, langsamer Beginn; Pleurareiben bzw. gedämpfter Klopfschall, Infiltrat im Röntgen</td></tr>
-<tr><td><b>Pleuraerguss, Hämatothorax</b></td><td>einseitig abgeschwächtes Atemgeräusch</td><td>Klopfschall <b>gedämpft</b> statt hypersonor; Verschattung im Röntgen, echofreier Raum im Ultraschall</td></tr>
-<tr><td><b>Große Bulla (Emphysemblase)</b></td><td>im Röntgen große luftgefüllte Fläche ohne Gefäße</td><td>Grenze zur Brustwand hin konkav, keine Pneulinie parallel zur Brustwand; CT – nicht drainieren!</td></tr>
-<tr><td><b>Rippenfraktur, Brustwandschmerz</b></td><td>atemabhängiger Schmerz</td><td>umschriebener Druckschmerz, Trauma; Lungenbefund normal (kann aber einen Pneumothorax verursachen)</td></tr>
-<tr><td><b>Ösophagusruptur (Boerhaave-Syndrom)</b></td><td>Thoraxschmerz, ggf. Luft im Mediastinum oder Pneumothorax links</td><td>nach heftigem Erbrechen; Mediastinalemphysem, Erguss links; CT mit oralem Kontrastmittel</td></tr>
-<tr><td><b>Panikattacke</b></td><td>Atemnot, Brustenge, Herzrasen</td><td>Untersuchung und Bildgebung normal – eine Ausschlussdiagnose, nie die erste Annahme</td></tr></table>
-<p class="kt"><b>Merke:</b> Hypersonor = Luft (Pneumothorax); gedämpft = Flüssigkeit (Erguss, Blut). Spannung und Tamponade haben beide Schock und gestaute Halsvenen – das Atemgeräusch unterscheidet sie.</p>` },
-    { h: '9. Therapie', html: `<p><b>Vier Fragen bestimmen die Therapie</b>, in dieser Reihenfolge: 1. Liegt eine Spannung vor? → sofort entlasten. 2. Ist der Patient instabil oder stark dyspnoisch? 3. Primär oder sekundär (oder traumatisch, unter Beatmung)? 4. Wie groß ist er?</p>
-<p class="kt"><b>Merke:</b> Spannung → Stabilität → Form → Größe. Die Größe kommt zuletzt.</p>
-<p><b>Allgemeinmaßnahmen bei jedem Patienten:</b></p>
-<ul><li><b>Oberkörper hochlagern</b> (erleichtert die Atmung), Monitoring (SpO₂, EKG, Blutdruck), venöser Zugang.</li>
-<li><b>Sauerstoff</b> nach Zielbereich: SpO₂ 92–96 %, bei Hyperkapnie-Risiko (COPD) 88–92 % (S3-Leitlinie Sauerstoff 2021). Sauerstoff kann zusätzlich die Aufnahme der Luft aus dem Pleuraspalt beschleunigen (er senkt den Stickstoff im Blut). Ob man nur deshalb hochdosiert Sauerstoff geben soll, wird unterschiedlich bewertet; bei COPD nie ohne Zielbereich.</li>
-<li><b>Schmerztherapie</b> – Schmerz hemmt das tiefe Atmen. Beispiele (Dosis an Nierenfunktion, Alter und Gewicht anpassen):
-<ul><li><b>Metamizol</b> 1 g als Kurzinfusion bis 4×/Tag. Kontraindikationen: frühere Agranulozytose, Knochenmarkstörung, Allergie. Nebenwirkungen: Blutdruckabfall bei schneller Gabe, selten Agranulozytose (bei Fieber und Halsschmerzen Blutbild).</li>
-<li><b>Ibuprofen</b> 400–600 mg bis 3×/Tag (Höchstdosis 2.400 mg/Tag). Kontraindikationen: Magen-Darm-Geschwür oder -Blutung, schwere Nieren- oder Herzinsuffizienz, Schwangerschaft im letzten Drittel. Bei Risiko mit Protonenpumpenhemmer.</li>
-<li><b>Piritramid</b> (Opioid) 3,75–7,5 mg i. v., langsam nach Wirkung wiederholt – z. B. vor der Drainage-Anlage. Überwachung: Atemfrequenz, Sedierung, SpO₂; Gegenmittel Naloxon.</li></ul></li>
-<li><b>Rauchstopp</b> – die wirksamste Maßnahme gegen Rezidive. Bieten Sie aktiv Hilfe an (Beratung, Nikotinersatz).</li></ul>
-<p class="kt"><b>Merke:</b> Hochlagern, Sauerstoff mit Zielbereich, ausreichend Schmerzmittel, Rauchstopp – bei jedem Pneumothorax.</p>
-<p><b>Was wird wann gemacht?</b></p>
-<table><tr><th>Situation</th><th>Vorgehen</th><th>Warum</th></tr>
-<tr><td>Spannungspneumothorax</td><td>sofort Nadeldekompression oder Fingerthorakostomie, danach Thoraxdrainage</td><td>lebensbedrohlicher Überdruck</td></tr>
-<tr><td>PSP, stabil, kaum Beschwerden</td><td>konservativ: Beobachtung, Schmerzmittel, Röntgenkontrolle nach etwa 24 h (stationär oder kurzfristige Wiedervorstellung, nach Hausstandard)</td><td>die Luft wird von allein resorbiert (etwa 1,5–2 % des Volumens pro Tag); eine Studie (2020) zeigte gute Ergebnisse auch bei größeren PSP</td></tr>
-<tr><td>PSP mit Atemnot oder deutlichen Beschwerden</td><td><b>Nadelaspiration</b> (Kanüle 16–18 G im 2. ICR MCL oder im sicheren Dreieck, bis etwa 2,5 l absaugen) oder kleinlumige Drainage (≤ 14 Charrière, Ch); scheitert die Aspiration → Drainage</td><td>schnelle Entlastung; Aspiration ist weniger belastend und oft ambulant möglich</td></tr>
-<tr><td>SSP</td><td>in der Regel Thoraxdrainage (kleinlumig) und stationäre Aufnahme; auch ein kleiner SSP wird stationär überwacht; Rezidivprophylaxe früh mit der Thoraxchirurgie besprechen</td><td>wenig Reserve, häufiger anhaltendes Luftleck, höheres Rezidivrisiko</td></tr>
-<tr><td>Beatmeter Patient</td><td>immer Thoraxdrainage</td><td>der Überdruck der Beatmung macht aus jedem Pneumothorax schnell eine Spannung</td></tr>
-<tr><td>Traumatisch, Hämatopneumothorax</td><td>Drainage; bei Blut großlumig (z. B. 24–28 Ch), damit Gerinnsel abfließen</td><td>Blutungskontrolle → Thema Thoraxtrauma</td></tr>
-<tr><td>Iatrogen</td><td>klein und stabil → Beobachtung; sonst Aspiration oder Drainage</td><td>meist kein Leck, das weiter Luft nachliefert</td></tr>
-<tr><td>Offener Pneumothorax</td><td>Wunde mit einem Ventilverband (Chest Seal) verschließen, dann Drainage; alter Notbehelf: Verband an drei Seiten abgeklebt</td><td>Luft soll hinaus-, aber nicht hineinkönnen</td></tr></table>
-<p class="kt"><b>Merke:</b> Kleiner stabiler PSP → abwarten; symptomatischer PSP → Aspiration oder kleine Drainage; SSP, Beatmung, Trauma → Drainage.</p>
-<p><b>Nadeldekompression beim Spannungspneumothorax – Schritt für Schritt:</b></p>
-<ol><li>Hilfe rufen, Sauerstoff hochdosiert, Monitor. Keine Bildgebung abwarten, keine schriftliche Aufklärung (Notfall: mutmaßliche Einwilligung).</li>
-<li>Ort: 4./5. ICR zwischen vorderer und mittlerer Axillarlinie (beim Erwachsenen bevorzugt, weil die Brustwand dort dünner ist) oder 2. ICR in der Medioklavikularlinie (Monaldi-Position).</li>
-<li>Haut kurz desinfizieren, großlumige Kanüle (z. B. 14 G, mindestens 5 cm, besser etwa 8 cm lang) senkrecht <b>am Oberrand der unteren Rippe</b> einstechen, bis Luft entweicht (Zischen); Metallnadel zurückziehen, Plastikkanüle liegen lassen.</li>
-<li>Erfolg prüfen: Blutdruck und Sättigung steigen. Die Kanüle ist nur eine Überbrückung – sie knickt leicht ab oder verstopft. Danach immer eine <b>Thoraxdrainage</b>.</li>
-<li>Beim beatmeten oder reanimierten Patienten ist die <b>Fingerthorakostomie</b> zuverlässiger: kleiner Schnitt im sicheren Dreieck, mit Klemme und Finger stumpf bis in den Pleuraraum; der Überdruck entweicht sofort.</li></ol>
-<p class="kt"><b>Merke:</b> Spannung: entlasten (Nadel oder Finger) → dann Thoraxdrainage → dann Röntgen.</p>
-<p><b>Thoraxdrainage – Schritt für Schritt</b> (wird in der Prüfung fast immer gefragt). Eine Thoraxdrainage ist ein Schlauch, der durch die Brustwand in den Pleuraraum gelegt wird, damit Luft oder Flüssigkeit dauerhaft abfließen kann und sich die Lunge wieder entfaltet.</p>
-<p><b>a) Indikation prüfen und Oberarzt einbinden:</b> symptomatischer oder großer Pneumothorax, SSP, Beatmung, Spannung (nach Entlastung), Hämatothorax, Empyem, großer Erguss. Als Berufsanfänger legen Sie die erste Drainage nicht allein; besprechen Sie Indikation und Ort mit dem Oberarzt.</p>
-<p><b>b) Aufklärung</b> (außer im Notfall): durch einen Arzt, mündlich, rechtzeitig und verständlich (§ 630e BGB), mit Aufklärungsbogen als Hilfe; der Patient erhält eine Kopie. Inhalt: was gemacht wird und warum, Alternativen (Beobachten, Nadelaspiration), Risiken: Schmerzen, Blutung (Interkostalarterie), Infektion bis zum Empyem, Verletzung von Lunge, Zwerchfell, Leber, Milz oder Herz, Fehllage mit Neuanlage, Hautemphysem, Nervenschmerzen, Reexpansionsödem, Narbe, Rezidiv. Formulierung für den Patienten: „Zwischen Lunge und Brustwand hat sich Luft gesammelt, deshalb ist Ihre rechte Lunge zusammengefallen. Wir legen in örtlicher Betäubung einen dünnen Schlauch zwischen zwei Rippen an der Seite ein. Darüber kann die Luft abfließen, und die Lunge entfaltet sich wieder. Der Schlauch bleibt meist zwei bis vier Tage.“</p>
-<p><b>c) Vorbereitung:</b></p>
-<ul><li><b>Seite doppelt prüfen</b> (Bild, Untersuchung, Patient fragen), Einstichstelle mit Ultraschall kontrollieren und markieren – eine Seitenverwechslung ist ein schwerer Fehler. Viele Häuser verlangen ein kurzes Team-Time-out („richtiger Patient, richtige Seite, richtiger Eingriff“).</li>
-<li><b>Gerinnung und Medikamente</b> prüfen (Thrombozyten, Quick/INR, Antikoagulanzien, Thrombozytenhemmer); im Notfall wird nicht auf Laborwerte gewartet.</li>
-<li><b>Material:</b> sterile Handschuhe, Kittel, Haube, Mund-Nasen-Schutz, Desinfektionsmittel, Lochtuch, Lokalanästhetikum (z. B. Lidocain 1 %), Spritzen und Kanülen, Skalpell, stumpfe Klemmen (Kornzange), Schere, Drainageschlauch passender Größe, Nahtmaterial (nicht resorbierbar), Schlitzkompressen, Pflaster, Ableitungssystem mit Wasserschloss (bzw. digitales System), Schlauchverbinder.</li>
-<li><b>Patient:</b> venöser Zugang, Monitoring (SpO₂, EKG), Sauerstoff; Schmerzmittel vorab (z. B. Piritramid i. v.); eine Pflegekraft assistiert und beobachtet den Patienten.</li></ul>
-<p><b>d) Lagerung:</b> Rückenlage mit leicht erhöhtem Oberkörper (30–45°), der Arm der betroffenen Seite hinter den Kopf gelegt – das öffnet die Zwischenrippenräume und zieht das Schulterblatt nach hinten. Alternative: sitzend, nach vorn auf einen Tisch gelehnt.</p>
-<p><b>e) Ort:</b> Bülau-Position im sicheren Dreieck, 4.–5. ICR zwischen vorderer und mittlerer Axillarlinie (Standard für Luft und Flüssigkeit). Monaldi-Position im 2. ICR MCL nur noch selten (Notfall, gekammerter Spitzenpneumothorax), weil Muskeln und A. thoracica interna im Weg liegen und die Narbe sichtbar ist.</p>
-<p><b>f) Durchführung (Minithorakotomie, stumpfe Technik):</b></p>
-<ol><li>Hände desinfizieren, steril anziehen, großflächig desinfizieren (Einwirkzeit des Mittels abwarten), steril abdecken.</li>
-<li><b>Lokalanästhesie</b> schichtweise: Haut, Unterhaut, Muskulatur, Periost am Oberrand der Rippe und besonders die schmerzempfindliche Pleura parietalis. Vor jeder Injektion aspirieren; lässt sich Luft (oder Flüssigkeit) ansaugen, sind Sie im Pleuraraum – das bestätigt den Ort. Lidocain nicht über 200 mg ohne Adrenalinzusatz (= 20 ml 1 %); Zeichen der Überdosierung: metallischer Geschmack, Kribbeln um den Mund, Krampfanfall, Herzrhythmusstörungen.</li>
-<li>Hautschnitt 2–3 cm parallel zur Rippe über dem Oberrand der unteren Rippe.</li>
-<li>Mit Klemme oder Schere <b>stumpf</b> durch die Interkostalmuskulatur über den Oberrand der Rippe präparieren; manche Operateure legen zusätzlich einen kurzen Tunnel nach oben an, damit sich der Kanal beim Ziehen besser schließt.</li>
-<li>Pleura parietalis stumpf eröffnen – bei Luft hört man ein Zischen, bei Flüssigkeit läuft sie heraus.</li>
-<li>Mit dem <b>Finger</b> eintasten: Liegt die Lunge frei? Gibt es Verwachsungen? Ist das Zwerchfell zu nahe (dann höher gehen)?</li>
-<li>Drainage mit der Klemme einführen, <b>ohne Trokar</b> (spitzer Metallstab: Gefahr der Organverletzung). Richtung bei Luft nach <b>vorn-oben (apikal)</b>, bei Flüssigkeit nach <b>hinten-unten (dorsobasal)</b>. Alle seitlichen Löcher des Schlauchs müssen im Thorax liegen, sonst saugt die Drainage Luft aus dem Gewebe (Hautemphysem).</li>
-<li>Anschluss an das Ableitungssystem. Zeichen der richtigen Lage: der Schlauch beschlägt, die Wassersäule schwankt mit der Atmung, Luft perlt oder Flüssigkeit fließt.</li>
-<li>Annähen mit einer Haltenaht; zusätzlich eine Tabaksbeutel- oder U-Naht vorlegen, mit der die Wunde beim Ziehen verschlossen wird. Schlitzkompresse, Schlauch zugfrei mit Pflaster an der Haut fixieren.</li></ol>
-<p><b>Seldinger-Technik als Alternative:</b> Kleinlumige Drainagen (z. B. 8–14 Ch, „Pigtail“) werden mit Nadel, Führungsdraht und Dilatator eingelegt – weniger schmerzhaft und für PSP und freie Ergüsse meist ausreichend. Nachteil: Sie verstopfen bei Blut oder Eiter leichter.</p>
-<p class="kt"><b>Merke:</b> Thoraxdrainage: Aufklärung → Seite prüfen (Sono) → Lagerung mit Arm hinter dem Kopf → sicheres Dreieck → Lokalanästhesie bis zur Pleura → Schnitt am Rippenoberrand → stumpf präparieren → Finger → Drainage ohne Trokar (Luft apikal, Flüssigkeit basal) → Wasserschloss → Annaht → Röntgen.</p>
-<p><b>g) Das Ableitungssystem verstehen:</b> Das Wasserschloss ist ein Rückschlagventil: Der Schlauch endet etwa 2 cm unter Wasser; Luft kann hinausperlen, aber nicht zurück. Moderne Einweg-Systeme haben drei Kammern: <b>Sekretkammer</b> (sammelt Flüssigkeit, Menge ablesbar), <b>Wasserschloss</b> (zeigt Luftleck als Blasen) und <b>Sogkontrollkammer</b> (begrenzt den Sog). Digitale Systeme messen das Luftleck in ml/min und den Druck. Ein <b>Sog</b> (meist −10 bis −20 cmH₂O) ist nicht immer nötig; viele beginnen ohne Sog und setzen ihn bei anhaltendem Leck oder unvollständiger Entfaltung ein (beim lange bestehenden großen Pneumothorax wegen des Reexpansionsödems zunächst ohne Sog).</p>
-<p class="kt"><b>Merke:</b> Blasen im Wasserschloss = Luftleck (Fistel); Schwanken der Wassersäule mit der Atmung = Drainage durchgängig; kein Schwanken = abgeknickt, verstopft, falsch gelegen – oder Lunge vollständig entfaltet.</p>
-<p><b>h) Kontrolle und Dokumentation nach der Anlage:</b> Röntgen-Thorax zur Lagekontrolle und Beurteilung der Entfaltung, Vitalzeichen, Schmerz, Hautemphysem. Dokumentation im Eingriffsprotokoll, z. B.: „Nach Aufklärung (Bogen unterschrieben) und Lokalanästhesie mit 15 ml Lidocain 1 % Anlage einer Thoraxdrainage 20 Ch rechts im 5. ICR vordere Axillarlinie in Minithorakotomie-Technik, Fingerexploration ohne Adhäsionen, Lage nach apikal, Annaht, Anschluss an Wasserschloss ohne Sog. Luft entweicht, keine Blutung. Patient kreislaufstabil. Röntgenkontrolle angefordert.“</p>
-<p><b>i) Überwachung auf Station</b> (Pflege und Arzt gemeinsam): Fördermenge und Aussehen (serös, blutig, eitrig) mehrmals täglich, Luftleck ja/nein, Schwanken, Sog, Hautemphysem, Verband, Schmerzen, Fieber. Regeln, die Sie der Pflege und dem Patienten erklären: Das System steht immer <b>unterhalb des Brustkorbs</b> (sonst läuft Flüssigkeit zurück); Schlauch nicht abknicken oder darauf liegen; beim Transport <b>nicht abklemmen</b>; abklemmen nur kurz zum Systemwechsel und <b>nie, solange es blubbert</b> (Gefahr der Spannung).</p>
-<p><b>j) Entfernen der Drainage:</b> wenn die Lunge im Röntgen entfaltet ist, seit etwa 24 h kein Luftleck mehr besteht und (bei Flüssigkeit) die Fördermenge gering ist (oft &lt; 200 ml/24 h, Hausstandard). Ein Abklemmversuch über einige Stunden mit Röntgenkontrolle vor dem Ziehen wird in manchen Häusern gemacht (so auch in den Lernkarten), ist aber kein allgemeiner Standard und nur ohne Luftleck erlaubt. Beim Ziehen darf der Druck im Brustkorb nicht negativ sein: Der Patient atmet aus und hält die Luft an oder presst (Valsalva-Manöver), keinesfalls tiefe Einatmung. Schlauch zügig ziehen, vorgelegte Naht sofort knoten, luftdichter Verband; Röntgenkontrolle einige Stunden danach (Rezidiv?). Fäden nach etwa 7–10 Tagen entfernen.</p>
-<p class="kt"><b>Merke:</b> Ziehen, wenn entfaltet und ≥ 24 h kein Leck; in Ausatmung/Valsalva ziehen; danach Röntgen. Nie abklemmen, solange es blubbert.</p>
-<p><b>Operation und Rezidivprophylaxe:</b> Die Thoraxchirurgie operiert minimalinvasiv per <b>videoassistierter Thorakoskopie (VATS)</b>: Sie entfernt die Blasen (Bullaresektion) und verklebt die Pleurablätter (<b>Pleurodese</b>) – mechanisch durch Anrauen (Abrasio), durch Teilentfernung der Pleura parietalis (Pleurektomie) oder chemisch mit Talkum. Indikationen: Rezidiv (auch auf der Gegenseite), anhaltendes Luftleck trotz Drainage (meist nach 3–5 Tagen), fehlende Wiederentfaltung, beidseitiger Pneumothorax, Spannungspneumothorax, Hämatopneumothorax, Risikoberufe (Piloten, Taucher) und oft schon das erste Ereignis eines SSP. Wer nicht operiert werden kann, erhält eine Talkum-Pleurodese über die Drainage oder bei anhaltendem Leck eine Eigenblut-Pleurodese („Blutpatch“).</p>
-<p class="kt"><b>Merke:</b> VATS mit Bullaresektion und Pleurodese bei Rezidiv, anhaltendem Luftleck (&gt; 3–5 Tage), fehlender Entfaltung, beidseitig, Spannung und Risikoberufen.</p>
-<p><b>Verhalten danach – was Sie dem Patienten sagen:</b> Nicht fliegen, bis das Röntgen die vollständige Ausheilung zeigt (viele Empfehlungen raten zu etwa 1–2 Wochen Abstand danach); Tauchen nach einem Spontanpneumothorax nur nach operativer Pleurodese, sonst dauerhaft nicht. Kein Kontaktsport und kein schweres Heben, bis die Lunge ausgeheilt ist (Dauer mit dem Behandler besprechen). Sofort wiederkommen bei erneutem Brustschmerz oder Atemnot. Und: Mit dem Rauchen aufhören.</p>
-<p class="kt"><b>Merke:</b> Entlassungsgespräch: Rauchstopp, kein Fliegen bis zur Ausheilung, Tauchen nur nach Pleurodese, bei Beschwerden sofort wiederkommen.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft ein Spontanpneumothorax in einer deutschen Klinik typischerweise ab. Wer die Drainage legt, ist von Haus zu Haus verschieden: Thoraxchirurgie, Allgemeinchirurgie, Pneumologie, Intensivmedizin oder die Notaufnahme. Fragen Sie in den ersten Tagen nach dem Hausstandard (SOP).</p>
-<p><b>Schritt 1 – Triage in der Zentralen Notaufnahme (ZNA):</b> Die Pflege stuft den Patienten nach dem Manchester-Triage-System (MTS) ein; Brustschmerz mit Atemnot ist mindestens „orange“ (Arztkontakt innerhalb von 10 Minuten), Schock „rot“ (sofort). Die Pflege misst Vitalwerte und schreibt meist schon ein EKG.</p>
-<p><b>Schritt 2 – Erster Arztkontakt:</b> ABCDE-Schema (Atemweg, Atmung, Kreislauf, Neurologie, Rest des Körpers → Thema Notfall). Bei Spannungszeichen: Hilfe rufen und sofort entlasten. Sonst kurze Anamnese, Untersuchung, Anordnung an die Pflege, z. B.: „Bitte Sauerstoff über die Nasenbrille, Ziel 92 bis 96 Prozent, Monitor, Zugang mit Blutbild, Gerinnung und Kreatinin. Ich melde ein Röntgen-Thorax an.“</p>
-<p><b>Schritt 3 – Bildgebung und Entscheidung:</b> Röntgen (oder Sono) bestätigt den Pneumothorax. Mit Form, Beschwerden und Größe entscheiden Sie zusammen mit dem Oberarzt: konservativ, Aspiration oder Drainage; ambulant oder stationär.</p>
-<p class="kt"><b>Merke:</b> ZNA: Triage → ABCDE → Spannung ausschließen → Röntgen/Sono → Entscheidung mit dem Oberarzt.</p>
-<p><b>Schritt 4 – Wann Sie den Oberarzt sofort informieren:</b></p>
-<ul><li>bei Verdacht auf Spannungspneumothorax (parallel zur Entlastung – nicht erst danach),</li>
-<li>bei SSP, beidseitigem Pneumothorax, Hämatopneumothorax oder Pneumothorax unter Beatmung,</li>
-<li>wenn eine Drainage nötig ist (Indikation, Ort, wer legt sie),</li>
-<li>bei Komplikationen: Blut über die Drainage, Kreislaufabfall, zunehmendes Hautemphysem, Fehllage,</li>
-<li>bei einem iatrogenen Pneumothorax nach Ihrem eigenen Eingriff.</li></ul>
-<p>Strukturiert nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung): „Hier ist … aus der Notaufnahme. <i>Situation:</i> Ich rufe an wegen Herrn S., 23 Jahre, mit Pneumothorax rechts. <i>Hintergrund:</i> Raucher, keine Vorerkrankungen, seit drei Stunden stechender Schmerz und Atemnot. <i>Einschätzung:</i> kreislaufstabil, Atemfrequenz 24, Sättigung 93 Prozent unter Raumluft; im Röntgen Mantelpneumothorax rechts mit 4 Zentimeter Spaltbreite, keine Mediastinalverlagerung. <i>Empfehlung:</i> Ich würde eine kleinlumige Drainage legen und ihn stationär aufnehmen. Können Sie dazukommen?“</p>
-<p class="kt"><b>Merke:</b> Oberarzt immer bei Spannung, SSP, Beatmung, Blut, Komplikationen und vor der ersten eigenen Drainage – strukturiert nach SBAR.</p>
-<p><b>Schritt 5 – Aufklärung und Einwilligung:</b> Die Aufklärung führt ein Arzt, der den Eingriff kennt; sie muss so rechtzeitig sein, dass der Patient überlegen kann, und so verständlich, dass er sie wirklich versteht (bei Sprachproblemen Dolmetscher, nicht das Kind des Patienten). Unterschrieben werden Aufklärungsbogen und Einwilligung; der Patient erhält eine Kopie (§ 630e BGB). Im echten Notfall (Spannung) handeln Sie nach der mutmaßlichen Einwilligung und dokumentieren, warum.</p>
-<p><b>Schritt 6 – Eingriff und Protokoll:</b> Drainage wie in Abschnitt 9; Protokoll mit Uhrzeit; Röntgenkontrolle.</p>
-<p><b>Schritt 7 – Stationäre Aufnahme und Anordnungen:</b> Aufnahmebefund (Anamnese, Befund, Diagnose, Procedere) und Anordnungen in der Kurve: „Thoraxdrainage rechts auf Wasserschloss ohne Sog, Fördermenge und Luftleck 3× täglich dokumentieren, nicht abklemmen. Röntgen-Thorax morgen früh. Metamizol 1 g bis 4× täglich, bei Bedarf Piritramid. Sauerstoff nach Ziel 92–96 %. Mobilisation erlaubt, System unter Thoraxniveau.“ Thromboseprophylaxe nach Risiko.</p>
-<p><b>Schritt 8 – Übergabe:</b> „Herr S., Zimmer 4, PSP rechts, Drainage seit heute 14 Uhr, Wasserschloss ohne Sog, blubbert noch leicht. Bitte melden, wenn er Atemnot bekommt, das Hautemphysem zunimmt oder Blut kommt.“</p>
-<p class="kt"><b>Merke:</b> Anordnungen zur Drainage immer schriftlich: Sog ja/nein, wie oft dokumentieren, nicht abklemmen, wann Röntgen.</p>
-<p><b>Schritt 9 – Visite im Verlauf:</b> Täglich prüfen: Atemnot, Schmerz, Vitalwerte, Luftleck (Blasen beim Husten?), Fördermenge, Wunde, Röntgen. Typischer Verlauf beim PSP: Tag 1–2 Leck sistiert, Lunge entfaltet → Drainage ziehen → Röntgenkontrolle → Entlassung. Besteht das Leck länger als 3–5 Tage oder entfaltet sich die Lunge nicht, melden Sie ein <b>Konsil</b> bei der Thoraxchirurgie an (Frage: „Indikation zur VATS bei persistierendem Luftleck?“).</p>
-<p><b>Schritt 10 – Iatrogener Pneumothorax:</b> Haben Sie selbst bei einer Punktion einen Pneumothorax verursacht, informieren Sie den Patienten offen und verständlich, behandeln ihn, dokumentieren sachlich, was geschehen ist, und informieren den Oberarzt. Viele Kliniken haben zusätzlich ein anonymes Meldesystem für kritische Ereignisse (CIRS, Critical Incident Reporting System) – es dient dem Lernen, nicht der Bestrafung.</p>
-<p><b>Schritt 11 – Arztbrief und Entlassung:</b> Diagnose mit Seite und Form, z. B. „Primärer Spontanpneumothorax rechts (Erstereignis), ICD-10 J93.1“, Therapie und Verlauf („Anlage einer Thoraxdrainage 12 Ch rechts am …, Entfernung am … nach Sistieren des Luftlecks, Lunge in der Abschlusskontrolle vollständig entfaltet“), Empfehlungen: „Dringende Empfehlung zum Rauchstopp. Keine Flugreisen bis zur Kontrolle; Tauchen ist nicht erlaubt. Körperliche Schonung für 2 Wochen. Klinische Kontrolle und ggf. Röntgen beim Hausarzt bzw. in unserer Ambulanz in 1–2 Wochen. Bei erneutem Thoraxschmerz oder Atemnot sofortige Wiedervorstellung.“ Arbeitsunfähigkeitsbescheinigung nach Beruf.</p>
-<p class="kt"><b>Merke:</b> Arztbrief: Seite, Form, Erst- oder Rezidivereignis, Drainage mit Datum, Abschlussbefund, Rauchstopp, Flug- und Tauchverbot, Kontrolltermin, Warnzeichen.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Spannungspneumothorax – der Ablauf im Notfall:</b> Erkennen (Abschnitt 4) → laut Hilfe rufen → Sauerstoff hochdosiert → sofort entlasten (Nadel 4./5. ICR vordere bis mittlere Axillarlinie oder 2. ICR MCL; unter Beatmung Fingerthorakostomie) → Erfolg prüfen → Thoraxdrainage → Röntgen. Im Kreislaufstillstand gehört der Spannungspneumothorax zu den behandelbaren Ursachen (4 H und HITS); beim traumatischen Kreislaufstillstand werden oft beide Seiten entlastet (ERC 2021).</p>
-<p class="kt"><b>Merke:</b> Spannung ist eine Minutenentscheidung: Hilfe – Sauerstoff – entlasten – Drainage.</p>
-<p><b>Reexpansionsödem:</b> Entfaltet sich eine Lunge, die lange (über etwa 3 Tage) kollabiert war, sehr schnell (z. B. unter starkem Sog), werden ihre Kapillaren undicht. Innerhalb von Stunden treten Husten, Atemnot, schaumiger Auswurf und Hypoxie auf; im Röntgen Verschattung der wiederentfalteten Seite. Vorbeugen: große, alte Pneumothoraces zunächst ohne Sog drainieren. Therapie: Sauerstoff, ggf. nicht-invasive Beatmung, Oberarzt informieren; meist bildet es sich in 1–2 Tagen zurück, kann aber selten schwer verlaufen.</p>
-<p class="kt"><b>Merke:</b> Lange kollabierte Lunge langsam entfalten – kein Sog am Anfang.</p>
-<p><b>Komplikationen der Drainage und was Sie tun:</b></p>
-<table><tr><th>Problem</th><th>Woran Sie es erkennen</th><th>Was Sie tun</th></tr>
-<tr><td>Blutung (Interkostalarterie, Lunge)</td><td>frisches Blut in der Sekretkammer, Kreislaufabfall</td><td>Oberarzt und Thoraxchirurgie sofort; Blutbild, Kreuzblut; über 1.500 ml sofort oder anhaltend über 200–250 ml/h → Thorakotomie erwägen</td></tr>
-<tr><td>Fehllage (in der Lunge, im Lappenspalt, unter der Haut, im Bauch)</td><td>kein Schwanken, keine Förderung, Pneumothorax unverändert, Schmerzen</td><td>Röntgen/CT, Drainage neu legen (nie einen herausgerutschten Schlauch zurückschieben – er ist nicht mehr steril)</td></tr>
-<tr><td>Verstopfung, Abknicken</td><td>kein Schwanken, zunehmende Atemnot oder Hautemphysem</td><td>Schlauch entlang prüfen, Knick lösen; bei Gerinnseln Spülung nach Hausstandard</td></tr>
-<tr><td>Anhaltendes Luftleck</td><td>Blasen über Tage</td><td>Sog, Thoraxchirurgie-Konsil (VATS), ggf. Eigenblut-Pleurodese</td></tr>
-<tr><td>Zunehmendes Hautemphysem</td><td>Knistern breitet sich bis Hals und Gesicht aus</td><td>Lage und Seitenlöcher prüfen, Sog erhöhen, ggf. neue Drainage; selten gefährlich, sieht aber dramatisch aus</td></tr>
-<tr><td>Infektion, Empyem</td><td>Fieber, Rötung, trübe Förderung</td><td>Abstrich und Kultur, Antibiose, Drainage-Indikation neu prüfen</td></tr>
-<tr><td>Drainage herausgerutscht</td><td>Schlauch liegt draußen, evtl. Zischen</td><td>Öffnung sofort mit steriler Kompresse luftdicht abdecken, Arzt rufen, Röntgen; ggf. neu legen</td></tr>
-<tr><td>System diskonnektiert oder umgefallen</td><td>Verbindung offen</td><td>Schlauch kurz patientennah abklemmen, sofort neues steriles System anschließen, Klemme wieder öffnen</td></tr></table>
-<p class="kt"><b>Merke:</b> Blut, Kreislaufabfall oder zunehmende Atemnot mit Drainage → sofort Oberarzt. Herausgerutscht → luftdicht abdecken, nie zurückschieben.</p>
-<p><b>Weitere Komplikationen des Pneumothorax:</b> Hämatopneumothorax (Blut und Luft, Spiegel im Röntgen), Rezidiv (auch auf der Gegenseite), beidseitiger Pneumothorax (immer stationär, Drainage), respiratorische Insuffizienz beim SSP (Blutgas, ggf. Intensivstation).</p>
-<p class="kt"><b>Merke:</b> Spiegel im Röntgen = Luft + Flüssigkeit, meist Blut → großlumige Drainage.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird das Thema geprüft:</b> Häufig als Fall („junger Raucher mit plötzlichem Thoraxschmerz“ oder „nach ZVK-Anlage fällt die Sättigung“), oft mit einem Röntgenbild, das Sie beschreiben sollen. Fast immer folgt die Frage nach der Thoraxdrainage oder der Aufklärung. Antworten Sie strukturiert und nennen Sie zuerst das Gefährlichste.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Was ist Ihre Verdachtsdiagnose, wie sichern Sie sie?“</td><td>Pneumothorax (Form nennen) → Vitalwerte, Spannung ausschließen → Untersuchungsbefund → Röntgen p. a. im Stehen in Einatmung oder Sono → EKG zur Abgrenzung</td></tr>
-<tr><td>„Beschreiben Sie das Röntgenbild.“</td><td>Art der Aufnahme → Pneulinie, fehlende Gefäßzeichnung, Seite, Breite in cm → Mediastinum, Zwerchfell, Rippen, Emphysem → Beurteilung</td></tr>
-<tr><td>„Wie behandeln Sie?“</td><td>Spannung? → Stabilität → PSP/SSP → Größe: konservativ, Aspiration oder Drainage; O₂, Analgesie, Rauchstopp</td></tr>
-<tr><td>„Wie legen Sie eine Thoraxdrainage?“</td><td>Indikation, Aufklärung, Vorbereitung, Lagerung, Ort, Lokalanästhesie, stumpfe Technik am Oberrand, Finger, ohne Trokar, Richtung, Wasserschloss, Annaht, Röntgen, Dokumentation</td></tr>
-<tr><td>„Wann operieren Sie?“</td><td>Rezidiv, Luftleck &gt; 3–5 Tage, keine Entfaltung, beidseitig, Spannung, Hämatopneumothorax, Risikoberuf</td></tr>
-<tr><td>„Was sagen Sie bei Entlassung?“</td><td>Rauchstopp, Rezidivrisiko, Flug- und Tauchverbot, Schonung, Warnzeichen, Kontrolle</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer erst die Spannung ausschließen – das ist der Satz, den der Prüfer hören will.</p>
-<p><b>Typische Prüfungsfallen:</b> beim Spannungspneumothorax zuerst ein Röntgen anfordern; am Unterrand der Rippe punktieren; einen Trokar verwenden; die Drainage abklemmen, obwohl sie blubbert; das System über Patientenniveau hängen; eine Bulla für einen Pneumothorax halten; beim COPD-Patienten Sauerstoff ohne Zielbereich geben; das Flug- und Tauchverbot vergessen; die Aufklärung zur Drainage ohne Alternativen.</p>
-<p><b>Aktiver Abruf – beantworten Sie laut, ohne nachzusehen:</b> Warum entsteht beim Spannungspneumothorax ein Schock? Wo genau liegt das sichere Dreieck? Was bedeutet es, wenn die Wassersäule nicht mehr schwankt? Wann ziehen Sie die Drainage und in welcher Atemphase? Was unterscheidet PSP und SSP in der Therapie?</p>
-<p class="kt"><b>Merke:</b> Wer den Unterdruck im Pleuraspalt und den Ventilmechanismus verstanden hat, kann Klinik, Röntgenbild und jede Drainage-Regel selbst herleiten.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Untersuchungsschema)</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>Ch</dt><dd>Charrière (Schlauchdurchmesser; 1 Ch = 1/3 mm)</dd><dt>CIRS</dt><dd>Critical Incident Reporting System (Meldesystem für kritische Ereignisse)</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ERC</dt><dd>European Resuscitation Council</dd><dt>G</dt><dd>Gauge (Kanülendurchmesser; je kleiner die Zahl, desto dicker)</dd><dt>ICD-10</dt><dd>Internationale Klassifikation der Krankheiten, 10. Revision</dd><dt>ICR</dt><dd>Interkostalraum</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>MCL</dt><dd>Medioklavikularlinie</dd><dt>MTS</dt><dd>Manchester-Triage-System</dd><dt>p. a.</dt><dd>posterior-anterior</dd><dt>paCO₂, paO₂</dt><dd>arterieller Kohlendioxid- bzw. Sauerstoffpartialdruck</dd><dt>PSP</dt><dd>primärer Spontanpneumothorax</dd><dt>PTT</dt><dd>partielle Thromboplastinzeit</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation (Übergabeschema)</dd><dt>SOP</dt><dd>Standard Operating Procedure (Arbeitsanweisung)</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>SSP</dt><dd>sekundärer Spontanpneumothorax</dd><dt>VATS</dt><dd>videoassistierte Thorakoskopie</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd><dt>ZVK</dt><dd>zentraler Venenkatheter</dd></dl>` }
+    { h: '1. Einführung', html: `<p>Beim <b>Pneumothorax</b> („Lungenkollaps“) dringt Luft in den <b>Pleuraspalt</b> zwischen Lunge und Brustwand. Die Lunge fällt ganz oder teilweise zusammen.</p>
+<p>Der <b>Spannungspneumothorax</b> führt in Minuten zum Kreislaufstillstand, ein kleiner Pneumothorax bleibt oft fast unbemerkt.</p>
+<p>Sie sehen ihn in Notaufnahme, Schockraum, unter Beatmung und nach Eingriffen, z. B. einem zentralen Venenkatheter (ZVK).</p>
+<p class="kt"><b>Merke:</b> Drei Dinge müssen Sie können: Spannung erkennen und entlasten, eine Thoraxdrainage erklären, darüber aufklären.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Lungenfell</b> (Pleura visceralis): liegt auf der Lunge, hat keine Schmerzfasern.</li>
+<li><b>Rippenfell</b> (Pleura parietalis): liegt innen an der Brustwand, ist sehr schmerzempfindlich.</li>
+<li><b>Unterdruck:</b> Die Lunge zieht nach innen, die Brustwand nach außen. Der Unterdruck im Spalt hält die Lunge offen. Kommt Luft hinein, kollabiert sie.</li>
+<li><b>Folge:</b> Die kollabierte Lunge wird durchblutet, aber kaum belüftet (Shunt). Der Sauerstoff im Blut sinkt.</li></ul>
+<p><b>Anatomie für Punktion und Drainage:</b></p>
+<ul><li><b>Oberrand der unteren Rippe:</b> Hier einstechen, weil Vene, Arterie und Nerv am Unterrand jeder Rippe laufen.</li>
+<li><b>Rippen zählen:</b> Am <b>Angulus sterni</b> (Knick am Brustbein) setzt die 2. Rippe an. Darunter liegt der 2. Interkostalraum (ICR).</li>
+<li><b>Sicheres Dreieck:</b> zwischen M. latissimus dorsi, M. pectoralis major und einer Linie auf Höhe der Brustwarze (4.–5. ICR). Dort liegen keine großen Gefäße.</li>
+<li><b>2. ICR:</b> nie medial der Medioklavikularlinie (MCL) stechen, weil neben dem Brustbein die A. thoracica interna läuft.</li></ul>
+<p class="kt"><b>Merke:</b> Immer am Oberrand der Rippe einstechen, Drainagen im sicheren Dreieck.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Form</th><th>Ursache</th><th>Bedeutung</th></tr>
+<tr><td><b>Primärer Spontanpneumothorax (PSP)</b></td><td>Kleine Blasen (Blebs, Bullae) an der Lungenspitze platzen; meist junger, großer, schlanker Raucher</td><td>Gute Reserve; Rezidiv bei 20–30 %</td></tr>
+<tr><td><b>Sekundärer Spontanpneumothorax (SSP)</b></td><td>Kranke Lunge: meist COPD, auch Mukoviszidose, Tuberkulose, Karzinom</td><td>Schwerer krank, wenig Reserve, höheres Rezidivrisiko</td></tr>
+<tr><td><b>Traumatisch</b></td><td>Rippenfraktur, Messerstich</td><td>An Blut, Leber, Milz denken</td></tr>
+<tr><td><b>Iatrogen</b></td><td>ZVK, Pleurapunktion, Lungenbiopsie, Schrittmacher, Beatmung</td><td>Nach jedem Eingriff danach suchen</td></tr></table>
+<ul><li><b>Offener Pneumothorax:</b> Loch in der Brustwand. Bei jeder Einatmung strömt Luft hinein, das Mediastinum pendelt.</li>
+<li>Der <b>katameniale Pneumothorax</b> tritt rund um die Regelblutung auf, Ursache ist eine Endometriose.</li></ul>
+<p><b>So entsteht der Spannungspneumothorax:</b></p>
+<ol><li>Das Leck wirkt wie ein <b>Ventil</b>: Luft kommt hinein, aber nicht hinaus.</li>
+<li>Der Druck steigt mit jedem Atemzug, die Lunge kollabiert vollständig.</li>
+<li>Das Mediastinum wird zur gesunden Seite geschoben und drückt auch die gesunde Lunge zusammen.</li>
+<li>Die Hohlvenen werden abgedrückt. Das Herz füllt sich kaum: <b>obstruktiver Schock</b>.</li></ol>
+<p>Besonders gefährdet sind Beatmete, weil das Gerät bei jedem Hub Luft durch das Leck presst.</p>
+<p class="kt"><b>Merke:</b> Ventil → Überdruck → abgedrückte Hohlvenen → Schock. Volumen allein hilft nicht, nur Entlastung.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td>Plötzlicher, einseitiger, stechender Schmerz beim Einatmen, oft in Ruhe</td><td>Gereiztes Rippenfell</td></tr>
+<tr><td>Atemnot, schnelle Atmung</td><td>Ein Teil der Lunge fällt aus</td></tr>
+<tr><td>Herzrasen, evtl. Zyanose</td><td>Sauerstoffmangel, Schmerz, Angst</td></tr>
+<tr><td>Knistern unter der Haut (Hautemphysem)</td><td>Luft tritt ins Unterhautgewebe</td></tr></table>
+<p>Die Reserve zählt mehr als die Größe: Beim SSP macht schon ein kleiner Pneumothorax oft schwere Atemnot.</p>
+<p><b>Alarmzeichen der Spannung:</b></p>
+<ul><li>schwerste Atemnot, Unruhe, Zyanose, fallende SpO₂</li>
+<li>Tachykardie und <b>Hypotonie</b> bis zum Schock</li>
+<li><b>gestaute Halsvenen</b> (können bei Blutverlust fehlen)</li>
+<li>einseitig fehlendes Atemgeräusch, hypersonorer Klopfschall</li>
+<li>Luftröhre zur gesunden Seite verschoben: ein <b>Spätzeichen</b>, nicht darauf warten</li>
+<li>unter Beatmung: plötzlich steigender Beatmungsdruck</li></ul>
+<p class="kt"><b>Merke:</b> Atemnot + Hypotonie + gestaute Halsvenen + einseitig kein Atemgeräusch = Spannung, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<p>Bei schwerer Atemnot nur das Nötigste fragen und zuerst handeln.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wann genau hat es angefangen? Was haben Sie gerade gemacht?“</td><td>Schlagartig: typisch. Über Tage: eher Erguss, Pneumonie</td></tr>
+<tr><td>„Wo tut es weh? Wird es beim tiefen Einatmen schlimmer?“</td><td>Atemabhängig: Pleura. Drückend, Arm oder Kiefer: Herz</td></tr>
+<tr><td>„Hatten Sie so etwas schon einmal? Auf welcher Seite?“</td><td>Rezidiv: Operation</td></tr>
+<tr><td>„Ist eine Lungenkrankheit bekannt?“</td><td>Ja: SSP</td></tr>
+<tr><td>„Rauchen Sie? Auch Cannabis?“</td><td>Hauptrisikofaktor</td></tr>
+<tr><td>„Hatten Sie einen Unfall, einen Katheter oder eine Punktion?“</td><td>Traumatisch, iatrogen</td></tr>
+<tr><td>„Fliegen oder tauchen Sie? Was arbeiten Sie?“</td><td>Pilot, Taucher: früh über Operation sprechen</td></tr>
+<tr><td>„Kommt es immer um die Regelblutung?“</td><td>Endometriose</td></tr>
+<tr><td>„Hatte jemand in der Familie einen Lungenkollaps?“</td><td>Marfan-Syndrom, Birt-Hogg-Dubé-Syndrom</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner? Haben Sie Allergien, z. B. gegen Betäubungsmittel?“</td><td>Risiko bei der Drainage</td></tr>
+<tr><td>„Ist ein Bein geschwollen? Haben Sie Fieber?“</td><td>Lungenembolie, Pneumonie</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer nach früheren Episoden, Lungenkrankheit, Eingriffen und Blutverdünnern fragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Zuerst Atemfrequenz, SpO₂, Puls und Blutdruck. Atemnot mit Hypotonie: sofort an Spannung denken. Dann den Thorax im Seitenvergleich:</p>
+<table><tr><th>Schritt</th><th>Befund</th><th>Warum?</th></tr>
+<tr><td><b>Ansehen</b></td><td>Kranke Seite bewegt sich weniger; Halsvenen, Einstichstellen prüfen</td><td>Lunge kollabiert</td></tr>
+<tr><td><b>Tasten</b> („neunundneunzig“)</td><td>Stimmfremitus ↓, evtl. Knistern</td><td>Luft leitet schlecht</td></tr>
+<tr><td><b>Klopfen</b></td><td><b>Hypersonor</b></td><td>Unter der Brustwand liegt Luft</td></tr>
+<tr><td><b>Abhören</b></td><td>Atemgeräusch ↓ oder fehlt</td><td>Kaum Belüftung</td></tr>
+<tr><td><b>Luftröhre</b> im Jugulum</td><td>Bei Spannung verschoben (spät)</td><td>Überdruck</td></tr></table>
+<p>Vergleich: <b>Erguss</b> oder Blut klingt gedämpft, Fremitus ↓. <b>Pneumonie</b> klingt gedämpft, Fremitus ↑.</p>
+<p>Notieren Sie auch: „Kein Hautemphysem, Trachea mittelständig, Halsvenen nicht gestaut.“</p>
+<p class="kt"><b>Merke:</b> Hypersonor = Luft, gedämpft = Flüssigkeit oder Infiltrat.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Spannung ist eine klinische Diagnose:</b> erst entlasten, dann Bildgebung. Bei allen anderen:</p>
+<table><tr><th>Untersuchung</th><th>Befund und Zweck</th></tr>
+<tr><td><b>Röntgen-Thorax</b> p. a. im Stehen, in Einatmung</td><td>Feine weiße Linie (Pneulinie), außerhalb keine Gefäße. Der Arzt mit Fachkunde stellt die rechtfertigende Indikation; Schwangerschaft erfragen</td></tr>
+<tr><td><b>Röntgen im Liegen</b></td><td>Übersieht leicht Luft. Achten auf tiefen, dunklen Rippen-Zwerchfell-Winkel („deep sulcus sign“)</td></tr>
+<tr><td><b>Sonographie</b></td><td>Normal: Pleuragleiten, im M-Mode Seashore-Zeichen. Pneumothorax: Gleiten und B-Linien fehlen. Beweis: <b>Lungenpunkt</b></td></tr>
+<tr><td><b>CT</b> ohne Kontrastmittel</td><td>Unklares Röntgen, Verdacht auf Bulla, SSP, Trauma, vor Operation</td></tr>
+<tr><td><b>EKG</b></td><td>Bei jedem akuten Thoraxschmerz: Herzinfarkt ausschließen</td></tr>
+<tr><td><b>Blutgasanalyse (BGA)</b></td><td>Bei SpO₂ &lt; 92 %, SSP, COPD. Steigendes paCO₂ = Erschöpfung: Oberarzt, Intensivstation erwägen</td></tr>
+<tr><td><b>Labor</b></td><td>Blutbild, Gerinnung (INR, PTT), Kreatinin vor jeder Drainage; im Notfall nicht darauf warten</td></tr></table>
+<ul><li><b>Zeichen der Spannung im Bild:</b> Mediastinum zur Gegenseite verschoben, Zwerchfell tief, Rippenzwischenräume weit.</li>
+<li><b>Größe:</b> Abstand Lunge–Brustwand in cm messen. „Groß“ heißt britisch ≥ 2 cm auf Hilushöhe, amerikanisch ≥ 3 cm an der Spitze.</li>
+<li><b>Falle Hautfalte:</b> Außerhalb der Linie sieht man noch Gefäße.</li>
+<li><b>Falle Bulla:</b> Ihre Grenze ist zur Brustwand hin konkav. Im Zweifel CT, denn eine Drainage in eine Bulla ist gefährlich.</li></ul>
+<p class="kt"><b>Merke:</b> Befund = Seite, Breite in cm, Mediastinum, Rippen, Emphysem, Erguss.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterschied zum Pneumothorax</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Lungenembolie</b></td><td>Lungenbefund meist normal, dickes Bein</td><td>D-Dimere, CT-Angiographie</td></tr>
+<tr><td><b>Akutes Koronarsyndrom</b></td><td>Druck, Ausstrahlung, nicht atemabhängig</td><td>EKG, Troponin</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>Reißend, wandert in den Rücken, Blutdruckdifferenz der Arme</td><td>CT-Angiographie</td></tr>
+<tr><td><b>Perikardtamponade</b></td><td>Schock, gestaute Halsvenen, aber Atemgeräusch <b>beidseits normal</b></td><td>Herzultraschall</td></tr>
+<tr><td><b>Pneumonie, Pleuritis</b></td><td>Fieber, langsamer Beginn, Pleurareiben</td><td>Röntgen</td></tr>
+<tr><td><b>Erguss, Hämatothorax</b></td><td>Klopfschall <b>gedämpft</b></td><td>Ultraschall</td></tr>
+<tr><td><b>Große Bulla</b></td><td>Keine Pneulinie parallel zur Brustwand</td><td>CT, <b>nicht</b> drainieren</td></tr>
+<tr><td><b>Rippenfraktur</b></td><td>Trauma, umschriebener Druckschmerz</td><td>Pneumothorax ausschließen</td></tr>
+<tr><td><b>Boerhaave-Syndrom</b> (Ösophagusruptur)</td><td>Nach heftigem Erbrechen, Mediastinalemphysem</td><td>CT mit oralem Kontrastmittel</td></tr>
+<tr><td><b>Panikattacke</b></td><td>Alle Befunde normal</td><td>Nur Ausschlussdiagnose</td></tr></table>
+<p class="kt"><b>Merke:</b> Spannung und Tamponade machen beide Schock und gestaute Halsvenen; das Atemgeräusch unterscheidet sie.</p>` },
+    { h: '9. Therapie', html: `<p><b>Reihenfolge der Entscheidung:</b> Spannung? → stabil? → PSP oder SSP? → Größe.</p>
+<p><b>Für alle:</b> Oberkörper hoch, Monitor, Zugang, Rauchstopp.</p>
+<ul><li><b>Sauerstoff:</b> Ziel-SpO₂ 92–96 %, bei Hyperkapnie-Risiko (COPD) 88–92 %.</li>
+<li><b>Metamizol</b> 1 g als Kurzinfusion bis 4×/d. Nicht bei früherer Agranulozytose, Knochenmarkstörung, Allergie.</li>
+<li><b>Ibuprofen</b> 400–600 mg bis 3×/d. Nicht bei Magengeschwür oder -blutung, schwerer Nieren- oder Herzinsuffizienz, im letzten Schwangerschaftsdrittel.</li>
+<li><b>Piritramid</b> 3,75–7,5 mg langsam i.v., z. B. vor der Drainage. Atmung überwachen, Gegenmittel Naloxon.</li></ul>
+<table><tr><th>Situation</th><th>Vorgehen</th></tr>
+<tr><td><b>Spannung</b></td><td>Sofort entlasten, dann Thoraxdrainage</td></tr>
+<tr><td><b>PSP, stabil, kaum Beschwerden</b></td><td>Beobachten, Röntgenkontrolle nach etwa 24 h: Die Luft wird resorbiert</td></tr>
+<tr><td><b>PSP mit Beschwerden</b></td><td>Nadelaspiration (16–18 G, bis etwa 2,5 l) oder kleine Drainage (≤ 14 Charrière, Ch)</td></tr>
+<tr><td><b>SSP</b></td><td>Immer stationär, in der Regel kleine Drainage</td></tr>
+<tr><td><b>Beatmung</b></td><td>Immer Drainage, sonst droht Spannung</td></tr>
+<tr><td><b>Trauma mit Blut</b></td><td>Große Drainage (24–28 Ch), damit Gerinnsel abfließen</td></tr>
+<tr><td><b>Iatrogen</b></td><td>Klein und stabil: beobachten; sonst Aspiration oder Drainage</td></tr>
+<tr><td><b>Offen</b></td><td>Ventilverband (Chest Seal), dann Drainage</td></tr></table>
+<p><b>Thoraxdrainage Schritt für Schritt:</b></p>
+<ol><li><b>Vorbereiten:</b> Oberarzt, Aufklärung, Gerinnung. Seite doppelt prüfen, Ort mit Ultraschall markieren.</li>
+<li><b>Lagern:</b> Oberkörper 30–45° hoch, Arm hinter den Kopf.</li>
+<li><b>Ort:</b> 4.–5. ICR, vordere bis mittlere Axillarlinie (Bülau-Position). Steril abdecken.</li>
+<li><b>Betäuben</b> bis zur Pleura parietalis, vorher aspirieren. Lidocain 1 % höchstens 20 ml (200 mg) ohne Adrenalin.</li>
+<li><b>Hautschnitt</b> 2–3 cm am Oberrand der unteren Rippe, dann <b>stumpf</b> bis in den Pleuraraum.</li>
+<li><b>Finger</b> eintasten: Verwachsungen? Zwerchfell zu nah?</li>
+<li><b>Schlauch ohne Trokar</b> (spitzer Metallstab) einführen: Luft nach vorn-oben, Flüssigkeit nach hinten-unten. Alle Löcher liegen im Thorax.</li>
+<li><b>Wasserschloss</b> anschließen, annähen, Tabaksbeutel- oder U-Naht vorlegen. Röntgen, Protokoll.</li></ol>
+<p>Kleine Drainagen (Seldinger-Technik über Draht) schmerzen weniger, verstopfen aber leichter.</p>
+<ul><li><b>Blasen</b> im Wasserschloss = Luftleck. <b>Schwankende Wassersäule</b> = Drainage offen.</li>
+<li><b>Kein Schwanken</b> = verstopft, geknickt, falsch gelegen oder Lunge entfaltet.</li>
+<li><b>Sog</b> (−10 bis −20 cmH₂O) oft erst bei anhaltendem Leck oder fehlender Entfaltung.</li>
+<li><b>System unter Brustkorbhöhe</b> halten, sonst läuft Flüssigkeit zurück.</li>
+<li><b>Nie abklemmen, solange es blubbert:</b> Es droht Spannung.</li>
+<li><b>Ziehen</b>, wenn die Lunge entfaltet ist und etwa 24 h kein Leck besteht (bei Flüssigkeit: Menge oft &lt; 200 ml/24 h). Der Patient atmet aus und presst (Valsalva-Manöver). Danach Röntgen.</li></ul>
+<p><b>Operation (VATS)</b> mit Entfernen der Blasen und Verkleben der Pleura (Pleurodese) bei: Rezidiv, Luftleck über 3–5 Tage, fehlender Entfaltung, beidseitigem Befund, Spannung, Hämatopneumothorax, Risikoberuf, oft schon beim ersten SSP.</p>
+<p>Nicht operabel: Pleurodese mit Talkum, bei anhaltendem Leck Eigenblut-Pleurodese.</p>
+<p class="kt"><b>Merke:</b> Kleiner stabiler PSP: abwarten. PSP mit Beschwerden: Aspiration oder kleine Drainage. SSP, Beatmung, Trauma: Drainage.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Zentrale Notaufnahme (ZNA):</b> Triage nach Manchester-System (MTS). Brustschmerz mit Atemnot: Arzt innerhalb von 10 Minuten, Schock: sofort.</li>
+<li><b>ABCDE</b>, Spannung ausschließen. Anordnen: Sauerstoff, Monitor, Zugang, Labor, EKG, Röntgen.</li>
+<li><b>Oberarzt anrufen</b> bei Spannung (parallel zur Entlastung), SSP, Beatmung, Blut, beidseitigem Befund, Komplikation und vor jeder Drainage.</li>
+<li><b>SBAR:</b> „23-jähriger Raucher, Pneumothorax rechts, 4 cm, keine Mediastinalverlagerung. Stabil, Sättigung 93 %, Atemnot. Ich würde eine kleine Drainage legen. Können Sie dazukommen?“</li>
+<li><b>Aufklären</b> (§ 630e BGB): mündlich durch einen Arzt, Kopie mitgeben, Alternativen nennen. Risiken: Blutung, Infektion, Organverletzung, Fehllage, Rezidiv.</li>
+<li><b>Einfache Worte:</b> „Zwischen Lunge und Brustwand ist Luft. Wir betäuben die Stelle und legen einen dünnen Schlauch zwischen zwei Rippen. Die Luft fließt ab, die Lunge entfaltet sich.“</li>
+<li><b>Anordnen:</b> „Wasserschloss ohne Sog, Menge und Luftleck 3× täglich notieren, nicht abklemmen, Röntgen morgen früh.“ Wer die Drainage legt, regelt die Hausanweisung (SOP).</li>
+<li><b>Visite:</b> täglich Atemnot, Leck, Menge, Wunde. Leck über 3–5 Tage: Konsil Thoraxchirurgie.</li>
+<li><b>Selbst verursacht?</b> Patienten offen informieren, Oberarzt anrufen, sachlich dokumentieren, evtl. CIRS-Meldung.</li>
+<li><b>Entlassen:</b> Rauchstopp. Nicht fliegen, bis das Röntgen die Ausheilung zeigt. Tauchen nur nach operativer Pleurodese. Bei Schmerz oder Atemnot sofort zurück.</li>
+<li><b>Arztbrief:</b> Seite, Form, Erstereignis oder Rezidiv, ICD-10 J93.1 (PSP), Drainage mit Datum, Kontrolle in 1–2 Wochen.</li></ol>
+<p class="kt"><b>Merke:</b> Drainage immer schriftlich anordnen: Sog, Dokumentation, nicht abklemmen, nächstes Röntgen.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Spannungspneumothorax – sofort:</b></p>
+<ol><li>Hilfe rufen, Sauerstoff hochdosiert, Monitor. <b>Kein Röntgen abwarten.</b> Es gilt die mutmaßliche Einwilligung.</li>
+<li><b>Nadel:</b> 14 G, mindestens 5 cm, besser 8 cm lang. Ort: 4./5. ICR, vordere bis mittlere Axillarlinie, oder 2. ICR MCL.</li>
+<li>Am Oberrand der unteren Rippe einstechen, bis Luft zischt. Metallnadel ziehen, Plastikkanüle lassen.</li>
+<li>Unter Beatmung oder Reanimation besser <b>Fingerthorakostomie</b>: Schnitt im sicheren Dreieck, mit Klemme und Finger öffnen.</li>
+<li>Blutdruck und SpO₂ prüfen. Dann <b>immer Thoraxdrainage</b>, weil die Kanüle leicht abknickt. Danach Röntgen.</li></ol>
+<p>Spannung ist eine behandelbare Ursache des Kreislaufstillstands (ERC). Nach Trauma werden dabei oft beide Seiten entlastet.</p>
+<table><tr><th>Problem</th><th>Sofort tun</th></tr>
+<tr><td><b>Blutung</b> über die Drainage</td><td>Oberarzt, Thoraxchirurgie, Kreuzblut. Über 1.500 ml sofort oder anhaltend 200–250 ml/h: Thorakotomie erwägen</td></tr>
+<tr><td><b>Reexpansionsödem:</b> Husten, Atemnot, schaumiger Auswurf nach schneller Entfaltung</td><td>Sauerstoff, evtl. nicht-invasive Beatmung. Vorbeugen: über 3 Tage kollabierte Lunge zuerst ohne Sog</td></tr>
+<tr><td><b>Schlauch herausgerutscht</b></td><td>Steril und luftdicht abdecken, Röntgen. Nie zurückschieben, er ist unsteril</td></tr>
+<tr><td><b>Verbindung offen</b></td><td>Kurz patientennah abklemmen, neues System anschließen, Klemme öffnen</td></tr>
+<tr><td><b>Hautemphysem nimmt zu</b></td><td>Knick, Lage und Seitenlöcher prüfen, Sog erhöhen, evtl. neue Drainage</td></tr>
+<tr><td><b>Fieber, trübe Förderung</b> (Empyem)</td><td>Kultur, Antibiotika</td></tr></table>
+<p class="kt"><b>Merke:</b> Hilfe – Sauerstoff – entlasten – Drainage – Röntgen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Verdacht → Spannung ausschließen → Untersuchung im Seitenvergleich → Röntgen oder Sonographie, EKG → PSP oder SSP → Beobachten, Aspiration oder Drainage → Rezidivschutz → Aufklärung.</p>
+<ul><li>„Wie legen Sie eine Drainage?“ – Aufklärung, Seite, sicheres Dreieck, Betäubung, Oberrand, stumpf, Finger, ohne Trokar, Wasserschloss, Röntgen.</li></ul>
+<p><b>Häufige Fehler:</b> Röntgen vor der Entlastung, Stich am Unterrand, blubbernde Drainage abklemmen, Bulla drainieren, Sauerstoff bei COPD ohne Ziel, Flug- und Tauchverbot vergessen.</p>
+<p class="kt"><b>Merke:</b> Immer zuerst die Spannung ausschließen und das laut sagen.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Untersuchungsschema)</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>Ch</dt><dd>Charrière (Schlauchdurchmesser; 1 Ch = 1/3 mm)</dd><dt>CIRS</dt><dd>Critical Incident Reporting System (Meldesystem für kritische Ereignisse)</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ERC</dt><dd>European Resuscitation Council</dd><dt>G</dt><dd>Gauge (Kanülendurchmesser; je kleiner die Zahl, desto dicker)</dd><dt>ICD-10</dt><dd>Internationale Klassifikation der Krankheiten, 10. Revision</dd><dt>ICR</dt><dd>Interkostalraum</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>MCL</dt><dd>Medioklavikularlinie</dd><dt>MTS</dt><dd>Manchester-Triage-System</dd><dt>p. a.</dt><dd>posterior-anterior</dd><dt>paCO₂</dt><dd>arterieller Kohlendioxidpartialdruck</dd><dt>PSP</dt><dd>primärer Spontanpneumothorax</dd><dt>PTT</dt><dd>partielle Thromboplastinzeit</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation (Übergabeschema)</dd><dt>SOP</dt><dd>Standard Operating Procedure (Arbeitsanweisung)</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>SSP</dt><dd>sekundärer Spontanpneumothorax</dd><dt>VATS</dt><dd>videoassistierte Thorakoskopie</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd><dt>ZVK</dt><dd>zentraler Venenkatheter</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [

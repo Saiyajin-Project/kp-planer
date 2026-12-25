@@ -14,194 +14,136 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 62–63', 'Lernkarten S. 194–195', 'Last Minute Pharmakologie S. 199'],
   lecture: [
-    {
-      h: '1. Einführung',
-      html: `<p><b>COVID-19</b> (Coronavirus-Krankheit 2019) ist eine Infektion mit dem Coronavirus <b>SARS-CoV-2</b>. Seit Ende 2019 hat sie sich weltweit verbreitet; heute ist sie eine wiederkehrende Atemwegsinfektion wie Influenza und RSV, mit Häufungen im Herbst und Winter. Die meisten Menschen haben durch Impfung und frühere Infektionen eine Grundimmunität, deshalb verläuft sie meist mild. Schwer krank werden vor allem alte und immungeschwächte Menschen.</p>
-<p class="kt"><b>Merke:</b> COVID-19 ist heute eine saisonale Atemwegsinfektion; gefährdet sind vor allem Ältere, Ungeimpfte und Immungeschwächte.</p>
-<p><b>Warum das Thema für Sie wichtig ist:</b> In der Notaufnahme und auf Station werden Sie im Winter täglich Patienten mit Fieber und Husten sehen. Dann müssen Sie entscheiden: <b>Muss der Patient isoliert werden?</b> <b>Wie krank ist er – braucht er Sauerstoff?</b> <b>Welche Therapie passt zu welchem Zeitpunkt?</b> Und Sie beraten zur <b>Impfung nach STIKO</b>. Der Prüfer fragt typischerweise nach dem richtigen Zeitpunkt für antivirale Mittel und Dexamethason, nach Hygienemaßnahmen und nach der aktuellen Impfempfehlung.</p>
-<p class="kt"><b>Merke:</b> Vier Kernfragen: Isolation? Schweregrad (Sauerstoffbedarf)? Therapie passend zur Krankheitsphase? Impfstatus und Impfempfehlung?</p>`
-    },
-    {
-      h: '2. Grundlagen',
-      html: `<p><b>Grundlagenwissen – das Virus:</b> SARS-CoV-2 ist ein behülltes RNA-Virus. Mit seinem Spike-Eiweiß bindet es an den <b>ACE2-Rezeptor</b>, der auf Zellen der Atemwege, der Lungenbläschen, der Gefäßwände, des Herzens, der Niere und des Darms sitzt; die Protease TMPRSS2 der Wirtszelle hilft beim Eindringen. Darum kann COVID-19 mehrere Organe betreffen. Weil die Fetthülle empfindlich ist, reichen für Hände und Flächen „begrenzt viruzide“ Desinfektionsmittel. Das Virus verändert sich ständig (Varianten, seit 2022 Omikron-Abkömmlinge); deshalb werden die Impfstoffe regelmäßig angepasst.</p>
-<p class="kt"><b>Merke:</b> Behülltes Virus → Händedesinfektion mit begrenzt viruzidem Mittel wirkt; ACE2 überall im Körper → mehrere Organe können betroffen sein.</p>
-<p><b>Übertragung:</b> vor allem über <b>Tröpfchen und Aerosole</b> (feinste Partikel in der Atemluft, die lange im Raum schweben, besonders in geschlossenen, schlecht gelüfteten Räumen), seltener über Hände und Flächen. Ansteckend ist man schon 1–2 Tage vor Symptombeginn und am stärksten in den ersten Tagen danach. Die Inkubationszeit beträgt bei heutigen Varianten meist 2–4 Tage (insgesamt 2–14 Tage).</p>
-<p class="kt"><b>Merke:</b> Aerosole sind der Hauptweg – deshalb FFP2-Maske und Lüften, nicht nur Händewaschen.</p>
-<p><b>Sauerstoff – was Sie verstehen müssen:</b> Die Sättigung (SpO₂) zeigt, wie viel Hämoglobin mit Sauerstoff beladen ist. Bei COVID-19 sinkt sie oft, bevor der Patient sich sehr krank fühlt („stille Hypoxämie“). Darum zählt der gemessene Wert, nicht das Gefühl des Patienten. Zielbereich unter Sauerstoff 92–96 % (bei COPD mit Hyperkapnie 88–92 %).</p>
-<p class="kt"><b>Merke:</b> Bei COVID-19 Sättigung und Atemfrequenz messen – der Patient kann trotz niedriger Sättigung wenig Atemnot spüren.</p>`
-    },
-    {
-      h: '3. Krankheitsverständnis',
-      html: `<p>Der Verlauf hat zwei Phasen, und das erklärt die ganze Therapie:</p>
-<table><tr><th>Phase</th><th>Was im Körper passiert</th><th>Was hilft</th></tr>
-<tr><td><b>1. Virusphase</b> (etwa die ersten 5–7 Tage)</td><td>Das Virus vermehrt sich in den Atemwegen und schädigt die Zellen direkt.</td><td>Antivirale Mittel (Nirmatrelvir/Ritonavir, Remdesivir) – nur früh sinnvoll</td></tr>
-<tr><td><b>2. Entzündungsphase</b> (meist ab der 2. Woche)</td><td>Bei manchen Patienten reagiert das Immunsystem überschießend (ähnlich einer Sepsis): Die Lungenbläschen entzünden sich, Flüssigkeit tritt aus, es entsteht eine virale Pneumonie bis zum ARDS. Die Gefäßinnenwand entzündet sich, das Blut gerinnt leichter.</td><td>Entzündung dämpfen (Dexamethason, Tocilizumab, Baricitinib), Thromboseprophylaxe, Sauerstoff</td></tr></table>
-<p class="kt"><b>Merke:</b> Früh gegen das Virus, später gegen die Entzündung – antivirale Mittel in den ersten 5 Tagen, Kortison erst bei Sauerstoffbedarf.</p>
-<p><b>Warum Kortison ohne Sauerstoffbedarf schadet:</b> In der Virusphase braucht der Körper seine Abwehr, um das Virus loszuwerden. Dexamethason würde sie bremsen; in Studien hatten Patienten ohne Sauerstoffbedarf eher Nachteile. Erst wenn die Entzündung die Lunge schädigt (erkennbar am Sauerstoffbedarf), überwiegt der Nutzen: Dexamethason senkt dann die Sterblichkeit.</p>
-<p class="kt"><b>Merke:</b> Dexamethason nur bei Sauerstoffbedarf – vorher schwächt es die Virusabwehr.</p>
-<p><b>Warum manche schwer erkranken:</b> Risikofaktoren sind höheres Alter (vor allem ab 60–70 Jahren), fehlende oder lange zurückliegende Impfung, Immunschwäche (Transplantation, Chemotherapie, hochdosiertes Kortison, Blutkrebs), chronische Erkrankungen von Herz, Lunge, Niere oder Leber, Diabetes, Adipositas, Trisomie 21 und Pflegebedürftigkeit. Immungeschwächte bilden nach der Impfung weniger Antikörper und scheiden das Virus oft wochenlang aus.</p>
-<p class="kt"><b>Merke:</b> Risikopatient = alt, immungeschwächt, chronisch krank oder ohne ausreichende Impfung – genau diese Patienten bekommen früh eine antivirale Therapie.</p>
-<p><b>Long- und Post-COVID:</b> Bei manchen Menschen bleiben Beschwerden über 4 Wochen (Long-COVID) bzw. über 12 Wochen (Post-COVID): Erschöpfung (Fatigue), Belastungsintoleranz mit Verschlechterung nach Anstrengung (PEM), Atemnot, Konzentrationsstörungen („Brain Fog“), Riech- und Schmeckstörungen. Die Ursachen sind nicht vollständig geklärt (anhaltende Entzündung, Autoimmunprozesse, Gefäßschäden). Die Impfung senkt das Risiko.</p>
-<p class="kt"><b>Merke:</b> Long-COVID über 4 Wochen, Post-COVID über 12 Wochen; bei PEM Pacing statt Trainingssteigerung.</p>`
-    },
-    {
-      h: '4. Klinik',
-      html: `<p>Das Spektrum reicht von beschwerdefrei bis zum Lungenversagen. Typisch ist heute eine Erkältung oder ein grippaler Infekt.</p>
-<table><tr><th>Schweregrad</th><th>Befunde</th><th>Was es bedeutet</th></tr>
-<tr><td>Mild</td><td>Halsschmerzen, Schnupfen, Husten, Fieber, Kopf- und Gliederschmerzen, Abgeschlagenheit; seltener Geruchs- und Geschmacksverlust, Durchfall, Bindehautentzündung</td><td>ambulant, symptomatisch; Risikopatienten antiviral</td></tr>
-<tr><td>Moderat</td><td>Pneumonie (Atemnot, Rasselgeräusche, Infiltrate), aber SpO₂ ≥ 94 % unter Raumluft</td><td>engmaschig kontrollieren, oft stationär bei Risiko</td></tr>
-<tr><td>Schwer</td><td>SpO₂ unter 94 % unter Raumluft (Grenzwerte je nach Leitlinie 92–94 %), Atemfrequenz über 22–30/min, Sauerstoffbedarf</td><td>stationär, Dexamethason</td></tr>
-<tr><td>Kritisch</td><td>respiratorisches Versagen (ARDS), Schock, Multiorganversagen</td><td>Intensivstation</td></tr></table>
-<p class="kt"><b>Merke:</b> Das wichtigste Warnzeichen ist Atemnot bzw. eine fallende Sättigung – oft in der 2. Krankheitswoche.</p>
-<p><b>Organbeteiligung und Komplikationen – warum sie entstehen:</b> Thrombosen und Lungenembolien (Gefäßentzündung, Immobilität), Myokarditis und Rhythmusstörungen (ACE2 im Herzen, Entzündung), akutes Nierenversagen, Verwirrtheit/Delir bei alten Menschen, Dekompensation von Vorerkrankungen (Herzinsuffizienz, Diabetes), bakterielle Superinfektion, bei Kindern selten ein Entzündungssyndrom mehrere Wochen nach der Infektion (PIMS). Alte Patienten zeigen oft nur Verwirrtheit, Stürze oder Schwäche, ohne Fieber.</p>
-<p class="kt"><b>Merke:</b> Beim alten Menschen kann COVID-19 sich nur als Verwirrtheit oder Sturz zeigen – Abstrich auch ohne Fieber und Husten.</p>`
-    },
-    {
-      h: '5. Anamnese',
-      html: `<p>Die Anamnese klärt: Wie lange ist der Patient krank (wichtig für die antivirale Therapie)? Gehört er zur Risikogruppe? Welche Medikamente nimmt er (Wechselwirkungen)? Wen hat er angesteckt oder wer ihn?</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„An welchem Tag haben die Beschwerden angefangen? Was kam zuerst?“</td><td>Symptombeginn ≤ 5 Tage → Nirmatrelvir/Ritonavir möglich; Woche 2 → Entzündungsphase</td></tr>
-<tr><td>Atemnot</td><td>„Bekommen Sie schlechter Luft als sonst? Schon in Ruhe oder beim Sprechen? Schaffen Sie noch eine Treppe?“</td><td>Atemnot = möglicher schwerer Verlauf</td></tr>
-<tr><td>Weitere Beschwerden</td><td>„Haben Sie Fieber, Husten, Halsschmerzen? Riechen und schmecken Sie normal? Haben Sie Durchfall? Schmerzen in der Brust? Schwindel?“</td><td>Brustschmerz → Lungenembolie, Myokarditis ausschließen</td></tr>
-<tr><td>Test und Kontakt</td><td>„Haben Sie einen Schnelltest gemacht? Wann war er positiv? Ist jemand in Ihrer Umgebung krank?“</td><td>Diagnose, Ausbreitung in Familie oder Pflegeheim</td></tr>
-<tr><td>Impfung und frühere Infektionen</td><td>„Wie oft sind Sie gegen Corona geimpft? Wann zuletzt? Hatten Sie schon einmal Corona?“</td><td>Basisimmunität, Abstand zur letzten Auffrischung</td></tr>
-<tr><td>Vorerkrankungen</td><td>„Welche Erkrankungen haben Sie – Herz, Lunge, Niere, Leber, Zucker? Haben Sie eine Krankheit oder Behandlung, die das Immunsystem schwächt, z. B. Transplantation, Chemotherapie, Kortison?“</td><td>Risikopatient, Auswahl des Medikaments</td></tr>
-<tr><td>Medikamente</td><td>„Bitte nennen Sie mir alle Medikamente, auch Blutverdünner, Cholesterinsenker, Herzmittel, Schlaf- oder Beruhigungsmittel und pflanzliche Mittel wie Johanniskraut.“</td><td>Ritonavir-Wechselwirkungen (CYP3A4)</td></tr>
-<tr><td>Wohnsituation und Beruf</td><td>„Wohnen Sie allein, mit Familie oder im Pflegeheim? Arbeiten Sie im Krankenhaus, in der Pflege oder mit Kindern?“</td><td>Häusliche Versorgung, Schutz gefährdeter Personen, Arbeitsfähigkeit</td></tr>
-<tr><td>Wünsche</td><td>„Gibt es eine Patientenverfügung? Was wäre Ihnen wichtig, wenn es Ihnen schlechter geht?“</td><td>bei sehr alten Patienten Therapieziel klären (Intensivstation?)</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer den genauen Tag des Symptombeginns, den Impfstatus und die vollständige Medikamentenliste erfragen – davon hängt die antivirale Therapie ab.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Dyspnoe“ → „Luftnot“; „Anosmie“ → „Sie riechen nichts mehr“; „Isolation“ → „Sie bleiben in einem Einzelzimmer, damit sich niemand ansteckt“; „antivirale Therapie“ → „Medikament gegen das Virus“. Dokumentation: „Symptombeginn am 12.11. (Tag 3) mit Fieber bis 38,6 °C, Halsschmerzen, trockenem Husten; keine Ruhedyspnoe. Antigen-Schnelltest positiv. 4 Impfungen, letzte 10/2024. Risikofaktoren: Alter, Diabetes mellitus Typ 2.“</p>
-<p class="kt"><b>Merke:</b> Den Krankheitstag immer mit Datum dokumentieren – „Tag 3 nach Symptombeginn“ ist eine Therapieentscheidung.</p>`
-    },
-    {
-      h: '6. Körperliche Untersuchung',
-      html: `<p>Die Untersuchung erfolgt in Schutzkleidung (Abschnitt 10). Sie beurteilen vor allem, <b>wie krank</b> der Patient ist.</p>
-<table><tr><th>Was</th><th>Wie</th><th>Bedeutung</th></tr>
-<tr><td>Vitalwerte</td><td>Atemfrequenz eine volle Minute selbst zählen, SpO₂ in Ruhe und ggf. nach kurzem Gehen, Blutdruck, Puls, Temperatur, Bewusstsein</td><td>Atemfrequenz über 22/min oder SpO₂ unter 94 % → schwerer Verlauf; Abfall der Sättigung beim Gehen zeigt eine verborgene Hypoxämie</td></tr>
-<tr><td>Atmung</td><td>Sprechdyspnoe, Einsatz der Atemhilfsmuskulatur, Zyanose</td><td>Erschöpfung droht → Intensivstation</td></tr>
-<tr><td>Lunge</td><td>Auskultation beidseits, auch hinten basal</td><td>oft wenig auffällig trotz ausgedehnter Infiltrate; feinblasige Rasselgeräusche</td></tr>
-<tr><td>Herz und Kreislauf</td><td>Herzrhythmus, Herzgeräusch, Ödeme, Halsvenen</td><td>Myokarditis, Dekompensation, Rhythmusstörung</td></tr>
-<tr><td>Beine</td><td>Umfang und Schmerz der Waden</td><td>tiefe Venenthrombose</td></tr>
-<tr><td>Flüssigkeit und Neurologie</td><td>Schleimhäute, Hautturgor, Orientierung</td><td>Austrocknung, Delir</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei COVID-19 sagt der Auskultationsbefund wenig über den Schweregrad – Atemfrequenz und Sättigung entscheiden.</p>`
-    },
-    {
-      h: '7. Diagnostik',
-      html: `<p><b>A. Erregernachweis</b></p>
-<table><tr><th>Test</th><th>Prinzip</th><th>Wann</th><th>Grenzen</th></tr>
-<tr><td>Antigen-Schnelltest</td><td>weist Virus-Eiweiß nach, Ergebnis nach ca. 15 min</td><td>schnelle Orientierung, Selbsttest</td><td>weniger empfindlich, vor allem früh und bei geringer Viruslast; negativer Test schließt nicht sicher aus</td></tr>
-<tr><td>RT-PCR (oft als Multiplex mit Influenza A/B und RSV)</td><td>weist Virus-Erbgut nach</td><td>Goldstandard; bei Aufnahme ins Krankenhaus mit Atemwegsbeschwerden nach Hausstandard</td><td>bleibt oft Tage bis Wochen nach der Ansteckungsfähigkeit positiv; ein hoher Ct-Wert (z. B. über 30) spricht für wenig Virus</td></tr></table>
-<p>Durchführung des Abstrichs: Tupfer tief durch die Nase entlang des Nasenbodens bis in den Nasenrachen (nicht nach oben), kurz drehen; Untersucher mit FFP2-Maske, Schutzbrille, Kittel und Handschuhen. Auf der Anforderung stehen Fragestellung und Station; das Labor meldet den Befund.</p>
-<p class="kt"><b>Merke:</b> PCR = Goldstandard; im Winter gleich Multiplex-PCR (SARS-CoV-2, Influenza, RSV), weil sich die Therapie unterscheidet.</p>
-<p><b>B. Labor bei stationären Patienten:</b> Blutbild (Lymphopenie ist typisch und ungünstig), CRP, PCT (niedrig → keine bakterielle Infektion, keine Antibiotika), Kreatinin und Elektrolyte, Leberwerte, LDH, D-Dimere (oft erhöht; sehr hohe Werte oder Anstieg → Lungenembolie bedenken), Troponin und NT-proBNP bei Brustschmerz oder Herzerkrankung, Blutzucker (besonders vor Dexamethason), Gerinnung, bei Atemnot BGA.</p>
-<p class="kt"><b>Merke:</b> CRP darf bei COVID-19 hoch sein; ein niedriges PCT spricht gegen eine bakterielle Superinfektion – dann keine Antibiotika.</p>
-<p><b>C. Bildgebung:</b> Ein <b>Röntgen-Thorax</b> bei Atemnot oder Sauerstoffbedarf zeigt beidseitige, eher periphere und basale Verdichtungen. Das <b>CT-Thorax</b> ist empfindlicher: beidseitige, subpleural betonte <b>Milchglastrübungen</b>, später Konsolidierungen; es wird gezielt eingesetzt, z. B. bei unklarer Verschlechterung, dann als CT-Angiographie zum Ausschluss einer Lungenembolie. Die <b>Lungensonographie</b> am Bett (B-Linien, verdickte Pleuralinie) eignet sich für den Verlauf. Das CT-Bild beweist COVID-19 nicht – den Erreger zeigt die PCR.</p>
-<p class="kt"><b>Merke:</b> Beidseitige, periphere Milchglastrübungen sind typisch, aber nicht beweisend; bei plötzlicher Verschlechterung an die Lungenembolie denken (CT-Angiographie).</p>
-<p><b>D. Weitere Diagnostik:</b> EKG (Rhythmus, Myokarditis-Zeichen; QT-Zeit vor QT-verlängernden Medikamenten), Blutkulturen bei Verdacht auf bakterielle Infektion, Echokardiographie bei Verdacht auf Myokarditis oder Herzinsuffizienz.</p>
-<p class="kt"><b>Merke:</b> Vor der Therapie gehören Nierenfunktion (Nirmatrelvir- und Baricitinib-Dosis), Leberwerte und Medikamentenliste geprüft.</p>`
-    },
-    {
-      h: '8. Differenzialdiagnosen – Nicht verwechseln',
-      html: `<p><b>Nicht verwechseln:</b> Fieber, Husten und Atemnot im Winter haben viele Ursachen, und eine positive PCR erklärt nicht automatisch alle Beschwerden.</p>
+    { h: '1. Einführung', html: `<p><b>COVID-19</b> ist eine Infektion mit dem Coronavirus <b>SARS-CoV-2</b>. Heute ist sie eine wiederkehrende Atemwegsinfektion wie Influenza und RSV, gehäuft im Herbst und Winter.</p>
+<p>Durch Impfung und frühere Infektionen verläuft sie meist mild. Schwer krank werden vor allem Alte und Immungeschwächte.</p>
+<p class="kt"><b>Merke:</b> Vier Kernfragen: Isolieren? Braucht der Patient Sauerstoff? Welche Therapie passt zum Krankheitstag? Ist er geimpft?</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Eintritt:</b> Das Spike-Eiweiß bindet an den <b>ACE2-Rezeptor</b>, die Protease TMPRSS2 hilft. ACE2 sitzt in Lunge, Gefäßen, Herz, Niere und Darm. Darum können viele Organe erkranken.</li>
+<li><b>Hülle:</b> Sie ist empfindlich. Darum reicht Desinfektion mit <b>begrenzt viruzidem</b> Mittel.</li>
+<li><b>Varianten:</b> Das Virus verändert sich ständig, deshalb werden Impfstoffe angepasst.</li>
+<li><b>Übertragung:</b> vor allem Tröpfchen und <b>Aerosole</b> (schwebende feinste Partikel), seltener Hände und Flächen.</li>
+<li><b>Ansteckend:</b> schon 1–2 Tage vor Symptombeginn, am stärksten in den ersten Tagen danach.</li>
+<li><b>Inkubationszeit:</b> meist 2–4 Tage, insgesamt 2–14 Tage.</li></ul>
+<p class="kt"><b>Merke:</b> Die Sättigung kann sinken, bevor der Patient Luftnot spürt („stille Hypoxämie“): immer messen.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Zwei Phasen erklären die ganze Therapie:</p>
+<table><tr><th>Phase</th><th>Was passiert?</th><th>Was hilft?</th></tr>
+<tr><td><b>1. Virusphase</b> (etwa die ersten 5–7 Tage)</td><td>Das Virus vermehrt sich und schädigt Zellen</td><td>Antivirale Mittel, nur früh</td></tr>
+<tr><td><b>2. Entzündungsphase</b> (meist ab der 2. Woche)</td><td>Das Immunsystem reagiert überschießend: Pneumonie bis zum ARDS, das Blut gerinnt leichter</td><td>Dexamethason, Tocilizumab oder Baricitinib, Thromboseprophylaxe, Sauerstoff</td></tr></table>
+<p><b>Warum kein Kortison ohne Sauerstoffbedarf?</b> Es bremst die Abwehr, die der Körper gegen das Virus braucht. Erst wenn die Entzündung die Lunge schädigt, senkt Dexamethason die Sterblichkeit.</p>
+<p><b>Risikofaktoren:</b> höheres Alter (vor allem ab 60–70 Jahren), fehlende Impfung, Immunschwäche, chronische Krankheit von Herz, Lunge, Niere oder Leber, Diabetes, Adipositas, Trisomie 21, Pflegebedürftigkeit.</p>
+<p><b>Danach:</b> Beschwerden über 4 Wochen heißen <b>Long-COVID</b>, über 12 Wochen <b>Post-COVID</b>. Typisch sind Erschöpfung, Verschlechterung nach Anstrengung (<b>PEM</b>), Atemnot, Konzentrations- und Riechstörungen.</p>
+<p class="kt"><b>Merke:</b> Früh gegen das Virus, später gegen die Entzündung.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Schweregrad</th><th>Befunde</th><th>Folge</th></tr>
+<tr><td><b>Mild</b></td><td>Halsschmerzen, Schnupfen, Husten, Fieber, Gliederschmerzen; seltener Riechverlust, Durchfall</td><td>Ambulant; Risikopatienten antiviral</td></tr>
+<tr><td><b>Moderat</b></td><td>Pneumonie, aber SpO₂ ≥ 94 % unter Raumluft</td><td>Engmaschig kontrollieren, bei Risiko oft stationär</td></tr>
+<tr><td><b>Schwer</b></td><td>SpO₂ &lt; 94 % (je nach Leitlinie 92–94 %), Atemfrequenz über 22–30/min, Sauerstoffbedarf</td><td>Stationär, Dexamethason</td></tr>
+<tr><td><b>Kritisch</b></td><td>ARDS, Schock, Multiorganversagen</td><td>Intensivstation</td></tr></table>
+<p><b>Warum andere Organe?</b> Entzündete Gefäße und Liegen führen zu Thrombose und Lungenembolie, ACE2 im Herzen zu Myokarditis. Dazu kommen Nierenversagen, bakterielle Superinfektion und bei Kindern selten <b>PIMS</b>, ein Entzündungssyndrom Wochen später.</p>
+<p><b>Alte Patienten</b> zeigen oft nur Verwirrtheit, Sturz oder Schwäche, ohne Fieber.</p>
+<p class="kt"><b>Merke:</b> Wichtigstes Warnzeichen ist Atemnot oder fallende Sättigung, oft in der 2. Woche.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„An welchem Tag haben die Beschwerden angefangen?“</td><td>≤ 5 Tage: antivirale Therapie möglich. Woche 2: Entzündungsphase</td></tr>
+<tr><td>„Bekommen Sie schlechter Luft? In Ruhe, beim Sprechen, auf der Treppe?“</td><td>Hinweis auf schweren Verlauf</td></tr>
+<tr><td>„Haben Sie Schmerzen in der Brust?“</td><td>Lungenembolie, Myokarditis</td></tr>
+<tr><td>„Haben Sie einen Test gemacht? Ist jemand in Ihrer Umgebung krank?“</td><td>Diagnose, Ausbreitung</td></tr>
+<tr><td>„Wie oft sind Sie geimpft, wann zuletzt? Hatten Sie schon Corona?“</td><td>Basisimmunität</td></tr>
+<tr><td>„Welche Krankheiten haben Sie? Transplantation, Chemotherapie, Kortison?“</td><td>Risikopatient, Wahl des Mittels</td></tr>
+<tr><td>„Welche Medikamente nehmen Sie? Auch Blutverdünner, Cholesterinsenker, Herzmittel, Johanniskraut?“</td><td>Wechselwirkungen mit Ritonavir</td></tr>
+<tr><td>„Wohnen Sie allein oder im Pflegeheim? Was arbeiten Sie?“</td><td>Versorgung, Schutz anderer</td></tr>
+<tr><td>„Gibt es eine Patientenverfügung?“</td><td>Therapieziel klären</td></tr></table>
+<p class="kt"><b>Merke:</b> Symptombeginn mit Datum, Impfstatus und alle Medikamente notieren: Davon hängt die Therapie ab.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>In Schutzkleidung. Die Hauptfrage lautet: <b>Wie krank ist der Patient?</b></p>
+<ol><li><b>Vitalwerte:</b> Atemfrequenz eine volle Minute zählen, SpO₂ in Ruhe und nach kurzem Gehen, Blutdruck, Puls, Temperatur, Bewusstsein.</li>
+<li><b>Atmung:</b> Kann er ganze Sätze sprechen? Atemhilfsmuskeln, Zyanose?</li>
+<li><b>Lunge:</b> oft wenig auffällig trotz großer Infiltrate; feinblasige Rasselgeräusche.</li>
+<li><b>Herz:</b> Rhythmus, Halsvenen, Ödeme.</li>
+<li><b>Waden:</b> Umfang und Schmerz (TVT).</li>
+<li><b>Schleimhäute und Orientierung:</b> Austrocknung, Delir.</li></ol>
+<p class="kt"><b>Merke:</b> Atemfrequenz über 22/min oder SpO₂ unter 94 % zeigt den schweren Verlauf, nicht das Stethoskop.</p>` },
+    { h: '7. Diagnostik', html: `<table><tr><th>Test</th><th>Stärke</th><th>Grenze</th></tr>
+<tr><td><b>Antigen-Schnelltest</b></td><td>Ergebnis nach ca. 15 min</td><td>Negativ schließt nicht sicher aus</td></tr>
+<tr><td><b>RT-PCR</b></td><td><b>Goldstandard</b>; im Winter als Multiplex mit Influenza und RSV</td><td>Bleibt lange positiv; hoher Ct-Wert (z. B. über 30) = wenig Virus</td></tr></table>
+<p><b>Abstrich:</b> Tupfer entlang des Nasenbodens bis in den Nasenrachen schieben, nicht nach oben, kurz drehen. Dabei FFP2-Maske, Schutzbrille, Kittel, Handschuhe tragen.</p>
+<table><tr><th>Bei stationären Patienten</th><th>Wozu?</th></tr>
+<tr><td>Blutbild, CRP, LDH</td><td>Lymphopenie ist typisch und ungünstig</td></tr>
+<tr><td>PCT</td><td>Niedrig: spricht gegen bakterielle Infektion, keine Antibiotika</td></tr>
+<tr><td>Kreatinin, Leberwerte, Elektrolyte</td><td>Dosis und Verträglichkeit der Medikamente</td></tr>
+<tr><td>D-Dimere, Gerinnung</td><td>Oft erhöht; sehr hoch oder steigend: Lungenembolie?</td></tr>
+<tr><td>Troponin, NT-proBNP</td><td>Bei Brustschmerz oder Herzkrankheit</td></tr>
+<tr><td>Blutzucker</td><td>Vor Dexamethason</td></tr>
+<tr><td>BGA</td><td>Bei Atemnot</td></tr>
+<tr><td>EKG</td><td>Rhythmus, Myokarditis, QT-Zeit</td></tr>
+<tr><td>Röntgen-Thorax</td><td>Bei Atemnot: beidseitige, periphere und basale Verdichtungen</td></tr>
+<tr><td>CT-Thorax</td><td>Gezielt: periphere <b>Milchglastrübungen</b>; bei Verschlechterung als CT-Angiographie</td></tr>
+<tr><td>Lungensonographie</td><td>Verlauf am Bett (B-Linien)</td></tr></table>
+<p>Zusätzlich bei Verdacht: Blutkulturen (bakterielle Infektion), Echokardiographie (Myokarditis, Herzinsuffizienz).</p>
+<p class="kt"><b>Merke:</b> Das CT ist typisch, aber nicht beweisend; den Erreger zeigt die PCR.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Eine positive PCR erklärt nicht automatisch alle Beschwerden.</p>
 <table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Influenza</td><td>plötzlicher Beginn mit hohem Fieber und starken Gliederschmerzen; Unterscheidung nur per PCR; Therapie Oseltamivir (Thema Influenza)</td></tr>
-<tr><td>RSV-Infektion</td><td>Giemen, Bronchiolitis bei Kleinkindern, Exazerbation bei alten Menschen mit COPD/Herzinsuffizienz; PCR</td></tr>
-<tr><td>Bakterielle Pneumonie</td><td>eitriger Auswurf, meist einseitiges Lappeninfiltrat, CRP und PCT deutlich erhöht; Antibiotika (Thema Pneumonie)</td></tr>
-<tr><td>Lungenembolie</td><td>plötzliche Atemnot, Tachykardie, atemabhängiger Schmerz, TVT-Zeichen; D-Dimer und CT-Angiographie – auch als Komplikation von COVID-19</td></tr>
-<tr><td>Kardiale Dekompensation</td><td>Orthopnoe, Beinödeme, Stauungszeichen, Pleuraergüsse beidseits, NT-proBNP stark erhöht; Infekte lösen sie oft aus</td></tr>
-<tr><td>Myokarditis</td><td>Brustschmerz, Rhythmusstörungen, Troponin ↑, EKG-Veränderungen; Echo/Kardio-MRT</td></tr>
-<tr><td>Pneumocystis-Pneumonie (PJP)</td><td>Immunschwäche (HIV, Transplantation), ebenfalls Milchglas im CT, LDH hoch; BAL bzw. PCR auf Pneumocystis</td></tr>
-<tr><td>Akute Bronchitis, Erkältung durch andere Viren</td><td>kein Infiltrat, Sättigung normal; nur symptomatisch</td></tr></table>
-<p class="kt"><b>Merke:</b> Positive SARS-CoV-2-PCR + Verschlechterung = nicht nur an COVID denken: Lungenembolie, bakterielle Superinfektion und kardiale Dekompensation aktiv ausschließen.</p>`
-    },
-    {
-      h: '9. Therapie',
-      html: `<p><b>Grundprinzip:</b> Die Therapie richtet sich nach dem <b>Sauerstoffbedarf</b> und dem <b>Zeitpunkt</b> im Verlauf (S3-Leitlinie COVID-19-Therapie). Die folgende Tabelle ist das Gerüst, das Sie in der Prüfung aufsagen sollten.</p>
+<tr><td><b>Influenza</b></td><td>Plötzlich hohes Fieber, starke Gliederschmerzen; nur PCR unterscheidet; Oseltamivir</td></tr>
+<tr><td><b>RSV-Infektion</b></td><td>Giemen, Bronchiolitis beim Kleinkind, Exazerbation bei COPD; PCR</td></tr>
+<tr><td><b>Bakterielle Pneumonie</b></td><td>Eitriger Auswurf, meist einseitiges Infiltrat, CRP und PCT hoch; Antibiotika</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Plötzliche Atemnot, Tachykardie, TVT-Zeichen; CT-Angiographie. Auch Komplikation von COVID-19</td></tr>
+<tr><td><b>Kardiale Dekompensation</b></td><td>Orthopnoe, Beinödeme, beidseitige Ergüsse, NT-proBNP stark erhöht</td></tr>
+<tr><td><b>Myokarditis</b></td><td>Brustschmerz, Troponin hoch, EKG verändert; Echo, Kardio-MRT</td></tr>
+<tr><td><b>Pneumocystis-Pneumonie (PJP)</b></td><td>Immunschwäche (HIV, Transplantation), Milchglas, LDH hoch; BAL</td></tr>
+<tr><td><b>Erkältung, Bronchitis</b></td><td>Kein Infiltrat, Sättigung normal</td></tr></table>
+<p class="kt"><b>Merke:</b> Positive PCR und Verschlechterung: Lungenembolie, Superinfektion und Herz aktiv ausschließen.</p>` },
+    { h: '9. Therapie', html: `<p><b>Sauerstoffbedarf</b> und <b>Krankheitstag</b> entscheiden:</p>
 <table><tr><th>Situation</th><th>Therapie</th></tr>
-<tr><td>Mild, ohne Risikofaktoren</td><td>symptomatisch: Paracetamol oder Ibuprofen, ausreichend trinken, Ruhe, zu Hause bleiben bis zur deutlichen Besserung</td></tr>
-<tr><td>Mild bis moderat, <b>mit Risikofaktoren</b>, ohne Sauerstoffbedarf, Symptombeginn ≤ 5 Tage</td><td><b>Nirmatrelvir/Ritonavir</b> p.o. für 5 Tage; Alternative bei Wechselwirkungen: <b>Remdesivir</b> i.v. für 3 Tage (innerhalb von 7 Tagen nach Symptombeginn)</td></tr>
-<tr><td>Stationär mit Sauerstoffbedarf (Nasenbrille/Maske)</td><td><b>Dexamethason</b> 6 mg 1×/Tag p.o. oder i.v. bis zu 10 Tage; Remdesivir (5 Tage) kann früh im Verlauf bei niedrigem Sauerstoffbedarf erwogen werden; Thromboseprophylaxe; Bauchlage beim wachen Patienten erwägen</td></tr>
-<tr><td>Rasch steigender Sauerstoffbedarf, High-Flow/NIV, hohe Entzündungswerte</td><td>zusätzlich zu Dexamethason <b>Tocilizumab</b> (einmalig) <b>oder Baricitinib</b> – nicht beide zusammen; Verlegung auf IMC/Intensivstation</td></tr>
-<tr><td>Invasive Beatmung</td><td>Dexamethason, ggf. Tocilizumab; lungenprotektive Beatmung und Bauchlage (Thema ARDS); Remdesivir nicht neu beginnen</td></tr></table>
-<p class="kt"><b>Merke:</b> Kein O₂ + Risiko + ≤ 5 Tage → antiviral; O₂-Bedarf → Dexamethason 6 mg; weiter steigend → plus Tocilizumab oder Baricitinib.</p>
-<p><b>Die Medikamente im Einzelnen</b> (Dosierungen für Erwachsene nach Fachinformation):</p>
-<table><tr><th>Wirkstoff</th><th>Dosis</th><th>Kontraindikation/Vorsicht</th><th>Nebenwirkungen</th><th>Überwachung</th></tr>
-<tr><td>Nirmatrelvir/Ritonavir</td><td>300 mg/100 mg (2 Tabletten Nirmatrelvir + 1 Ritonavir) 2×/Tag für 5 Tage; eGFR 30–60 ml/min: 150 mg/100 mg 2×/Tag</td><td>eGFR unter 30 ml/min, schwere Leberinsuffizienz; viele Wechselwirkungen: Ritonavir hemmt CYP3A4 stark → z. B. Amiodaron, Rivaroxaban, Ticagrelor, Simvastatin, bestimmte Antiarrhythmika, Sildenafil (bei pulmonaler Hypertonie), Tacrolimus/Ciclosporin; Johanniskraut, Rifampicin, Carbamazepin senken die Wirkung</td><td>Geschmacksstörung, Durchfall, Übelkeit</td><td>Medikationsliste vollständig mit einer Interaktionsdatenbank prüfen; Statin oft für die Therapiedauer pausieren; Apotheke/Oberarzt fragen</td></tr>
-<tr><td>Remdesivir</td><td>Tag 1: 200 mg i.v., danach 100 mg i.v. 1×/Tag (ambulant/früh 3 Tage, stationär bis 5 Tage)</td><td>schwere Leberwerterhöhung (ALT über 5-fach)</td><td>Leberwerterhöhung, Übelkeit, Bradykardie, Infusionsreaktion</td><td>Leber- und Nierenwerte, Puls</td></tr>
-<tr><td>Dexamethason</td><td>6 mg 1×/Tag p.o./i.v. bis zu 10 Tage (oder bis zur Entlassung)</td><td>kein Sauerstoffbedarf (kein Nutzen, eher Schaden)</td><td>Hyperglykämie, Infektionen, Delir, Magen-Darm-Blutung</td><td>Blutzucker mehrmals täglich (auch Nichtdiabetiker), ggf. Insulin; Magenschutz nach Risiko</td></tr>
-<tr><td>Tocilizumab (IL-6-Rezeptor-Antikörper)</td><td>einmalig 8 mg/kg i.v. (höchstens 800 mg)</td><td>unkontrollierte bakterielle oder Pilzinfektion, schwere Neutropenie oder Thrombopenie</td><td>Infektionen, Leberwerte ↑; CRP fällt unabhängig von Infekten (Infektzeichen werden verschleiert!)</td><td>Infektzeichen klinisch und mit PCT, Blutkulturen</td></tr>
-<tr><td>Baricitinib (JAK-Hemmer)</td><td>4 mg p.o. 1×/Tag bis 14 Tage (eGFR 30–60 ml/min: 2 mg)</td><td>eGFR unter 15 ml/min, schwere Neutropenie/Lymphopenie, aktive Thrombose</td><td>Infektionen, Thrombosen, Leberwerte ↑</td><td>Blutbild, Nierenwerte, Thromboseprophylaxe</td></tr>
-<tr><td>Niedermolekulares Heparin (z. B. Enoxaparin)</td><td>Prophylaxe 40 mg s.c. 1×/Tag (Dosis nach Gewicht und Niere)</td><td>aktive Blutung, HIT in der Vorgeschichte</td><td>Blutung, HIT</td><td>Thrombozyten; bei bestehender Antikoagulation (z. B. DOAK) keine zusätzliche Prophylaxe</td></tr></table>
-<p class="kt"><b>Merke:</b> Vor Nirmatrelvir/Ritonavir immer die Medikamentenliste prüfen; unter Dexamethason Blutzucker messen; nach Tocilizumab ist das CRP kein verlässlicher Infektmarker mehr.</p>
-<p><b>Was nicht empfohlen wird:</b> Dexamethason ohne Sauerstoffbedarf; Antibiotika ohne Hinweis auf bakterielle Infektion; (Hydroxy-)Chloroquin, Ivermectin, Azithromycin, Colchicin, Rekonvaleszentenplasma; eine therapeutische Antikoagulation bei Intensivpatienten ohne Thrombose. Monoklonale Antikörper gegen das Spike-Eiweiß wirken gegen die aktuellen Varianten meist nicht mehr. Eine therapeutische Heparin-Dosis bei nicht intensivpflichtigen Patienten mit hohem Thromboserisiko und geringem Blutungsrisiko wird in Leitlinien unterschiedlich bewertet – das entscheidet der Oberarzt im Einzelfall.</p>
-<p class="kt"><b>Merke:</b> Keine Antibiotika „zur Sicherheit“ und keine Wundermittel – nur leitliniengerechte Medikamente zum richtigen Zeitpunkt.</p>
-<p><b>Sauerstoff und Atemunterstützung – Stufen:</b> Nasenbrille (bis ca. 4–6 l/min) → Maske mit Reservoir → High-Flow-Sauerstoff über die Nase (HFNC, bis 60 l/min) oder NIV → Intubation und lungenprotektive Beatmung → ggf. ECMO. Ziel-SpO₂ 92–96 %. Wache Bauchlage (mehrere Stunden am Tag) kann die Oxygenierung verbessern. Die Eskalation über HFNC/NIV hinaus wird früh mit der Intensivmedizin besprochen, damit die Intubation nicht zu spät kommt.</p>
-<p class="kt"><b>Merke:</b> Steigender Sauerstoffbedarf ist ein Alarmsignal – früh Intensivmedizin hinzuziehen, nicht erst bei Erschöpfung.</p>
-<p><b>Long- und Post-COVID – Therapie:</b> organische Ursachen ausschließen (Lungenembolie, Myokarditis, Anämie, Schilddrüse, Depression), dann symptomorientiert und multimodal (S1-Leitlinie Long/Post-COVID); bei Belastungsintoleranz <b>Pacing</b> (Energie einteilen, unter der Belastungsgrenze bleiben), kein forciertes Training. Koordination meist über den Hausarzt.</p>
-<p class="kt"><b>Merke:</b> Post-COVID ist eine Ausschlussdiagnose; bei PEM schadet Trainingsdruck.</p>`
-    },
-    {
-      h: '10. Klinischer Ablauf in Deutschland',
-      html: `<p><b>Rechtlicher Rahmen heute:</b> <span class="tag new">NEU</span> Seit 2023 gibt es keine gesetzliche Isolationspflicht und keine Quarantäne für Kontaktpersonen mehr. Empfohlen wird: Wer akute Atemwegsbeschwerden hat, bleibt einige Tage zu Hause (in der Regel 3–5 Tage bzw. bis zur deutlichen Besserung) und meidet Kontakt zu gefährdeten Menschen. Im Krankenhaus gelten dagegen die Hygieneregeln des Hauses, die sich an den Empfehlungen von RKI und KRINKO orientieren – denn hier liegen viele Risikopatienten.</p>
-<p class="kt"><b>Merke:</b> Außerhalb der Klinik keine Isolationspflicht mehr; im Krankenhaus Isolation nach Hausstandard zum Schutz der anderen Patienten.</p>
-<p><b>Schritt 1 – Notaufnahme und Triage:</b> Patienten mit Fieber und Atemwegsbeschwerden bekommen schon am Eingang eine Maske und warten möglichst getrennt. Die Pflege triagiert nach dem Manchester-Triage-System (Dringlichkeit nach Sättigung, Atemfrequenz, Bewusstsein). Sie untersuchen mit FFP2-Maske, Schutzkittel, Handschuhen und Schutzbrille, nehmen den Abstrich (Antigentest, PCR) und Blut ab und ordnen z. B. an: „Bitte 2 Liter Sauerstoff über die Nasenbrille, Ziel 92 bis 96 Prozent, Monitor, und Multiplex-PCR auf SARS-CoV-2, Influenza und RSV.“</p>
-<p><b>Schritt 2 – Entscheidung ambulant oder stationär:</b> Entscheidend sind Sättigung, Atemfrequenz, Allgemeinzustand, Risikofaktoren, Krankheitstag und die Versorgung zu Hause. Ein Risikopatient ohne Sauerstoffbedarf kann mit Nirmatrelvir/Ritonavir nach Hause gehen – mit klaren Warnzeichen: „Wenn Sie in Ruhe schlecht Luft bekommen, Brustschmerzen haben, verwirrt sind oder das Fieber nach einigen Tagen wieder steigt, kommen Sie bitte sofort wieder oder rufen Sie die 112.“</p>
-<p class="kt"><b>Merke:</b> Bei ambulanter Behandlung die Warnzeichen konkret erklären und dokumentieren.</p>
-<p><b>Schritt 3 – Isolation auf Station (Beispiel eines Hausstandards):</b></p>
-<ul><li><b>Zimmer:</b> Einzelzimmer, möglichst mit eigener Toilette; Kohortierung (mehrere Patienten mit demselben Erreger in einem Zimmer) ist möglich. Tür geschlossen, Hinweisschild an der Tür, Isolation in der Kurve und im KIS vermerkt.</li>
-<li><b>Schutzausrüstung beim Betreten:</b> FFP2-Maske, Schutzkittel, Handschuhe; Schutzbrille bei engem Kontakt und bei Aerosol erzeugenden Maßnahmen (Absaugen, Intubation, Bronchoskopie, NIV). Anlegen vor dem Zimmer, Ablegen im Zimmer bzw. in der Schleuse – Handschuhe vor dem Kittel, danach Händedesinfektion.</li>
-<li><b>Basishygiene:</b> Händedesinfektion nach den 5 Momenten (vor Patientenkontakt, vor aseptischen Tätigkeiten, nach Kontakt mit Körperflüssigkeiten, nach Patientenkontakt, nach Kontakt mit der Patientenumgebung); patientenbezogene Geräte (Stethoskop, Blutdruckmanschette) im Zimmer lassen; Flächendesinfektion mit begrenzt viruzidem Mittel.</li>
-<li><b>Transporte</b> nur wenn nötig, Patient trägt eine Maske, die Zielabteilung (z. B. Radiologie) wird vorher informiert.</li>
-<li><b>Besucher</b> nach Hausregel, mit Maske und Händedesinfektion.</li>
-<li><b>Aufhebung der Isolation:</b> nach Hausstandard, z. B. frühestens nach 5 Tagen bei mindestens 48 h Beschwerdefreiheit bzw. deutlicher Besserung; bei immungeschwächten Patienten länger und oft erst nach negativer PCR oder hohem Ct-Wert. Fragen Sie im Zweifel die Hygienefachkraft.</li>
-<li><b>Mitarbeiter</b> mit Atemwegsinfekt arbeiten nicht ungeschützt mit Risikopatienten; Regeln stellt der Betriebsärztliche Dienst bzw. die Krankenhaushygiene auf.</li></ul>
-<p class="kt"><b>Merke:</b> Isolation = Einzelzimmer + Türschild + FFP2, Kittel, Handschuhe (Brille bei Aerosolen) + Händedesinfektion nach den 5 Momenten; Aufhebung nach Hausstandard.</p>
-<p><b>Schritt 4 – Aufnahme und Anordnungen:</b> Aufnahmebefund mit Krankheitstag, Impfstatus und Schweregrad; Anordnungen in der Kurve: Sauerstoff mit Zielbereich, Vitalzeichen (z. B. alle 4 Stunden, bei Verschlechterung häufiger, Frühwarnscore wie NEWS2), Dexamethason mit Start- und Enddatum, Blutzuckerkontrollen, Thromboseprophylaxe, Bilanz, Physiotherapie und Mobilisation. Die Hausmedikation wird auf Wechselwirkungen geprüft.</p>
-<p><b>Schritt 5 – Wann Sie den Oberarzt informieren:</b> wenn der Sauerstoffbedarf steigt (z. B. über 4–6 l/min) oder die Sättigung trotz Sauerstoff unter dem Ziel bleibt; bei Atemfrequenz über 30/min, Erschöpfung oder neuer Verwirrtheit; bei Blutdruckabfall; wenn Sie Tocilizumab oder Baricitinib erwägen; bei Verdacht auf Lungenembolie; bei unklarem Therapieziel (Patientenverfügung, Intensivstation ja oder nein). Am Telefon strukturiert: „Frau H., 74 Jahre, Tag 8 einer COVID-19-Pneumonie unter Dexamethason seit gestern. Der Sauerstoffbedarf ist von 2 auf 6 Liter gestiegen, Sättigung 91 Prozent, Atemfrequenz 28, CRP 140. Ich halte sie für IMC-pflichtig und würde Tocilizumab vorschlagen. Können Sie sie sich ansehen?“</p>
-<p class="kt"><b>Merke:</b> Steigender O₂-Bedarf, Atemfrequenz über 30, neue Verwirrtheit oder Hypotonie → Oberarzt sofort, strukturiert mit Zahlen.</p>
-<p><b>Schritt 6 – Meldepflicht:</b> Der direkte Erregernachweis von SARS-CoV-2 wird vom Labor namentlich gemeldet (§ 7 IfSG). Die Meldepflicht für Ärzte (§ 6 IfSG) wurde mehrfach angepasst; prüfen Sie den aktuellen Stand beim Gesundheitsamt (Grundlagen: Thema Meldepflicht). Häufungen (z. B. mehrere Fälle auf einer Station) meldet die Klinik als nosokomialen Ausbruch (§ 6 Abs. 3 IfSG) über die Krankenhaushygiene.</p>
-<p><b>Schritt 7 – Arztbrief und Entlassung:</b> Diagnose mit Schweregrad und ICD-10-Code, z. B. „COVID-19-Pneumonie mit respiratorischer Partialinsuffizienz (U07.1!, J12.8)“ – U07.1 steht für den Virusnachweis. Dazu Verlauf, Medikamente mit Enddatum (Dexamethason endet in der Regel mit der Entlassung bzw. spätestens nach 10 Tagen), Hinweis auf Blutzuckerverlauf unter Kortison, Empfehlung zur Kontrolle beim Hausarzt und die Impfempfehlung: „Wir empfehlen eine COVID-19-Auffrischimpfung im kommenden Herbst gemäß STIKO.“ Entlassen wird, wenn der Patient ohne Sauerstoff stabil ist (oder eine Sauerstoff-Heimversorgung organisiert ist) und die Versorgung steht; bei Rückverlegung ins Pflegeheim wird die Einrichtung über den Infektionsstatus informiert.</p>
-<p class="kt"><b>Merke:</b> Arztbrief = U07.1 + Schweregrad + Therapie mit Enddatum + Impfempfehlung nach STIKO + Information des Pflegeheims.</p>
-<p><b>Schritt 8 – Impfberatung nach STIKO (Stand 2025):</b></p>
-<ul><li><b>Basisimmunität</b> für alle Erwachsenen: mindestens 3 Antigenkontakte (Impfungen oder Infektionen), davon mindestens 1 Impfung. Gesunde Kinder und Jugendliche erhalten keine allgemeine Empfehlung.</li>
-<li><b>Jährliche Auffrischung im Herbst</b> mit einem an die aktuelle Variante angepassten Impfstoff (mRNA oder Protein) für: Personen ab 60 Jahren; Bewohner von Pflegeeinrichtungen; Menschen ab 6 Monaten mit Grunderkrankungen, die das Risiko erhöhen; Personal in Medizin und Pflege mit direktem Patientenkontakt; Familienangehörige und enge Kontaktpersonen von Menschen, die auf die Impfung nicht ausreichend ansprechen.</li>
-<li><b>Abstand</b> in der Regel 12 Monate zum letzten Antigenkontakt (Impfung oder Infektion); bei schwerer Immunschwäche zusätzliche Impfungen nach ärztlicher Entscheidung. <b>Schwangere</b> ohne Basisimmunität: Impfung ab dem 2. Trimenon. Gleichzeitige Gabe mit der Influenza-Impfung ist möglich (anderer Arm).</li>
-<li><b>Aufklärung und Nebenwirkungen:</b> Schmerz an der Einstichstelle, Abgeschlagenheit, Fieber für 1–2 Tage; selten Myokarditis (vor allem junge Männer, meist mild), sehr selten Anaphylaxie. Kontraindikation: Anaphylaxie auf einen Impfstoffbestandteil; bei akuter fieberhafter Erkrankung verschieben. Nach der Impfung ca. 15 Minuten nachbeobachten. Dokumentation im Impfausweis (Impfstoff, Chargennummer, Datum).</li></ul>
-<p class="kt"><b>Merke:</b> STIKO: Basisimmunität = 3 Antigenkontakte (mindestens 1 Impfung); jährlich im Herbst auffrischen ab 60, im Pflegeheim, bei Risiko-Grunderkrankung, im Gesundheitswesen und als enge Kontaktperson von Nicht-Ansprechern.</p>`
-    },
-    {
-      h: '11. Komplikationen und Notfälle',
-      html: `<table><tr><th>Situation</th><th>Erkennen</th><th>Sofort tun</th></tr>
-<tr><td><b>Respiratorische Verschlechterung / ARDS</b></td><td>steigender O₂-Bedarf, Atemfrequenz über 30, Erschöpfung, Bewusstseinstrübung</td><td>Oberarzt und Intensivmedizin, BGA, Eskalation HFNC/NIV, wache Bauchlage, rechtzeitige Intubation durch Erfahrene; Therapieziel klären</td></tr>
-<tr><td><b>Lungenembolie</b></td><td>plötzliche Atemnot, Tachykardie, Brustschmerz, Abfall der Sättigung</td><td>CT-Angiographie, therapeutische Antikoagulation; bei Schock Lyse (Thema Lungenembolie)</td></tr>
-<tr><td><b>Bakterielle Superinfektion</b></td><td>neues Fieber nach Besserung, eitriger Auswurf, PCT-Anstieg, neues Infiltrat</td><td>Blutkulturen, Antibiose nach Pneumonie-Leitlinie (im Krankenhaus als nosokomiale Pneumonie)</td></tr>
-<tr><td><b>Steroid-induzierte Hyperglykämie</b></td><td>Blutzucker über 200 mg/dl unter Dexamethason, vor allem nachmittags</td><td>Korrekturinsulin, ggf. Basalinsulin morgens; Diabetologie</td></tr>
-<tr><td><b>Myokarditis, Rhythmusstörung</b></td><td>Brustschmerz, Troponin ↑, Palpitationen, neues Vorhofflimmern</td><td>EKG, Echo, Monitor, Kardiologie</td></tr>
-<tr><td><b>Delir</b></td><td>akute Verwirrtheit, Unruhe, Tag-Nacht-Umkehr, besonders bei alten Patienten in Isolation</td><td>Ursachen behandeln (Hypoxie, Infekt, Exsikkose, Medikamente), Orientierungshilfen, Brille/Hörgerät, Angehörige einbinden, Bewegung; Medikamente nur zurückhaltend</td></tr>
-<tr><td><b>Akutes Nierenversagen</b></td><td>Kreatininanstieg, wenig Urin</td><td>Flüssigkeit und Medikamente anpassen (Nirmatrelvir, Baricitinib, Enoxaparin), Bilanz; Warnsignal für Multiorganversagen</td></tr></table>
-<p class="kt"><b>Merke:</b> Wer unter COVID-19 plötzlich schlechter wird, hat vielleicht etwas anderes zusätzlich: Lungenembolie, bakterielle Superinfektion oder Herzbeteiligung.</p>
-<p><b>Isolation hat Nebenwirkungen:</b> Alte Patienten werden im Einzelzimmer seltener mobilisiert, trinken weniger und werden leichter delirant. Achten Sie bei der Visite darauf, dass Physiotherapie, Essen, Trinken und Kontakt trotz Schutzkleidung stattfinden.</p>
-<p class="kt"><b>Merke:</b> Isolation schützt die anderen, darf aber den Patienten selbst nicht vernachlässigen – Mobilisation und Delirprävention gehören dazu.</p>`
-    },
-    {
-      h: '12. Kenntnisprüfung',
-      html: `<p><b>Wie das Thema geprüft wird:</b> Meist als Fall eines älteren Patienten mit positivem Test und Atemnot – oder als Frage zur Therapie nach Schweregrad, zur Hygiene oder zur Impfung. Antworten Sie in dieser Reihenfolge: Schweregrad (Sättigung, Atemfrequenz) → Isolation → Diagnostik → Therapie passend zur Phase → Überwachung → Impfung.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Wie behandeln Sie COVID-19?“</td><td>nach O₂-Bedarf: ohne O₂ symptomatisch, Risikopatient ≤ 5 Tage antiviral; mit O₂ Dexamethason 6 mg bis 10 Tage; steigend plus Tocilizumab/Baricitinib; alle stationären Thromboseprophylaxe</td></tr>
-<tr><td>„Wann geben Sie Dexamethason?“</td><td>erst bei Sauerstoffbedarf, mit Begründung (Entzündungsphase)</td></tr>
-<tr><td>„Worauf achten Sie bei Nirmatrelvir/Ritonavir?“</td><td>≤ 5 Tage, Nierenfunktion, CYP3A4-Wechselwirkungen</td></tr>
-<tr><td>„Welche Hygienemaßnahmen?“</td><td>Einzelzimmer/Kohorte, FFP2, Kittel, Handschuhe, Brille bei Aerosolen, Händedesinfektion, begrenzt viruzide Mittel, Aufhebung nach Hausstandard</td></tr>
-<tr><td>„Wem empfiehlt die STIKO eine Auffrischung?“</td><td>ab 60, Pflegeheim, Risiko-Grunderkrankung ab 6 Monaten, Personal, enge Kontakte von Nicht-Ansprechern; jährlich im Herbst</td></tr>
-<tr><td>„Was ist Post-COVID?“</td><td>Beschwerden über 12 Wochen, Ausschlussdiagnose, Pacing bei PEM</td></tr></table>
-<p class="kt"><b>Merke:</b> Die wichtigste Zahl ist der Sauerstoffbedarf, das wichtigste Datum der Symptombeginn.</p>
-<p><b>Typische Prüfungsfallen:</b> Dexamethason bei normaler Sättigung geben; Nirmatrelvir/Ritonavir ohne Blick auf die Medikamente verordnen (Statin, Amiodaron, Tacrolimus); Antibiotika routinemäßig geben; 14 Tage Quarantäne oder „AHA-Regeln“ als aktuelle Vorschrift nennen; die Grundimmunisierung mit „2 Dosen und halbjährlichem Booster“ angeben; bei Verschlechterung nicht an die Lungenembolie denken; das CRP nach Tocilizumab als Entwarnung werten.</p>
-<p><b>Aktiver Abruf:</b> Decken Sie die Tabellen ab: Welche zwei Krankheitsphasen gibt es und was hilft in welcher? Wie lange und wie hoch wird Dexamethason dosiert? Welche drei Medikamentengruppen sind bei Ritonavir gefährlich? Wie lautet die STIKO-Empfehlung für einen 65-jährigen Gesunden?</p>
-<p class="kt"><b>Merke:</b> Wer die zwei Phasen (Virus, dann Entzündung) verstanden hat, kann die ganze Therapie und jede Zeitpunktfrage herleiten.</p>`
-    },
-    {
-      h: 'Abkürzungen',
-      html: `<dl class="abbr"><dt>ACE2</dt><dd>Angiotensin-Converting-Enzym 2 (Eintrittsrezeptor des Virus)</dd><dt>ALT</dt><dd>Alanin-Aminotransferase (Leberwert)</dd><dt>ARDS</dt><dd>akutes Atemnotsyndrom (acute respiratory distress syndrome)</dd><dt>BAL</dt><dd>bronchoalveoläre Lavage</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>COVID-19</dt><dd>Coronavirus-Krankheit 2019</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>Ct-Wert</dt><dd>Zyklusschwellenwert der PCR (cycle threshold)</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CYP3A4</dt><dd>Cytochrom-P450-Enzym 3A4</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>ECMO</dt><dd>extrakorporale Membranoxygenierung</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>FFP2</dt><dd>partikelfiltrierende Halbmaske Klasse 2</dd><dt>HFNC</dt><dd>High-Flow-Sauerstoff über die Nase</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>ICD-10</dt><dd>Internationale Klassifikation der Krankheiten, 10. Revision</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>IL-6</dt><dd>Interleukin-6</dd><dt>IMC</dt><dd>Intermediate Care (Überwachungsstation)</dd><dt>JAK</dt><dd>Januskinase</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>KRINKO</dt><dd>Kommission für Krankenhaushygiene und Infektionsprävention</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>MNS</dt><dd>Mund-Nasen-Schutz</dd><dt>NEWS2</dt><dd>National Early Warning Score 2 (Frühwarnscore)</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NMH</dt><dd>niedermolekulares Heparin</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>PCT</dt><dd>Procalcitonin</dd><dt>PEM</dt><dd>post-exertionelle Malaise</dd><dt>PIMS</dt><dd>Pädiatrisches inflammatorisches Multisystemsyndrom</dd><dt>PJP</dt><dd>Pneumocystis-jirovecii-Pneumonie</dd><dt>RKI</dt><dd>Robert Koch-Institut</dd><dt>RSV</dt><dd>Respiratorisches Synzytial-Virus</dd><dt>RT-PCR</dt><dd>Reverse-Transkriptase-PCR</dd><dt>SARS-CoV-2</dt><dd>Severe Acute Respiratory Syndrome Coronavirus 2</dd><dt>SpO₂</dt><dd>pulsoxymetrisch gemessene Sauerstoffsättigung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TMPRSS2</dt><dd>transmembranäre Serinprotease 2</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>`
-    }
+<tr><td>Mild, kein Risiko</td><td>Paracetamol oder Ibuprofen, trinken, Ruhe</td></tr>
+<tr><td><b>Risikopatient ohne O₂-Bedarf</b>, Beginn ≤ 5 Tage</td><td><b>Nirmatrelvir/Ritonavir</b> für 5 Tage. Bei Wechselwirkungen <b>Remdesivir</b> für 3 Tage (Start innerhalb von 7 Tagen)</td></tr>
+<tr><td><b>O₂-Bedarf</b></td><td><b>Dexamethason</b>, Thromboseprophylaxe; Remdesivir (5 Tage) früh bei niedrigem Bedarf erwägen</td></tr>
+<tr><td><b>O₂-Bedarf steigt rasch</b>, High-Flow/NIV, hohe Entzündungswerte</td><td>Plus <b>Tocilizumab oder Baricitinib</b>, nicht beide; IMC/Intensivstation</td></tr>
+<tr><td><b>Invasive Beatmung</b></td><td>Dexamethason, ggf. Tocilizumab; lungenprotektiv, Bauchlage; Remdesivir nicht neu beginnen</td></tr></table>
+<table><tr><th>Mittel</th><th>Dosis</th><th>Nicht geben / Achtung</th></tr>
+<tr><td><b>Nirmatrelvir/ Ritonavir</b></td><td>300/100 mg p.o. 2×/Tag, 5 Tage. eGFR 30–60: 150/100 mg 2×/Tag</td><td>Nicht bei eGFR &lt; 30 oder schwerer Leberinsuffizienz. Wechselwirkungen, siehe unten</td></tr>
+<tr><td><b>Remdesivir</b></td><td>Tag 1: 200 mg i.v., dann 100 mg 1×/Tag</td><td>Nicht bei ALT über 5-fach. Bradykardie, Leberwerte</td></tr>
+<tr><td><b>Dexamethason</b></td><td>6 mg 1×/Tag p.o. oder i.v., bis zu 10 Tage oder bis zur Entlassung</td><td>Nicht ohne O₂-Bedarf. Blutzucker mehrmals täglich; Delir, Infektionen, Magenblutung (Magenschutz nach Risiko)</td></tr>
+<tr><td><b>Tocilizumab</b></td><td>Einmalig 8 mg/kg i.v., höchstens 800 mg</td><td>Nicht bei unkontrollierter bakterieller oder Pilzinfektion, schwerer Neutropenie, Thrombopenie. CRP fällt auch bei Infekt: PCT und Blutkulturen nutzen</td></tr>
+<tr><td><b>Baricitinib</b> (JAK-Hemmer)</td><td>4 mg p.o. 1×/Tag bis 14 Tage. eGFR 30–60: 2 mg</td><td>Nicht bei eGFR &lt; 15, aktiver Thrombose, schwerer Neutropenie oder Lymphopenie</td></tr>
+<tr><td><b>Enoxaparin</b> (NMH)</td><td>Prophylaxe 40 mg s.c. 1×/Tag, nach Gewicht und Niere</td><td>Nicht bei aktiver Blutung, früherer HIT oder zusätzlich zu einem DOAK</td></tr></table>
+<ul><li><b>Ritonavir hemmt CYP3A4.</b> Gefährlich hoch werden z. B. Amiodaron, Rivaroxaban, Ticagrelor, Simvastatin, Sildenafil (bei pulmonaler Hypertonie), Tacrolimus und Ciclosporin.</li>
+<li><b>Schwächer wirkt es</b> mit Johanniskraut, Rifampicin, Carbamazepin.</li>
+<li><b>Praktisch:</b> Interaktionsdatenbank prüfen, Statin oft pausieren, Apotheke oder Oberarzt fragen.</li></ul>
+<p><b>Sauerstoff-Stufen:</b> Nasenbrille (bis ca. 4–6 l/min) → Reservoirmaske → High-Flow (HFNC, bis 60 l/min) oder NIV → Intubation → ggf. ECMO.</p>
+<p><b>Ziel-SpO₂</b> 92–96 %, bei COPD mit Hyperkapnie 88–92 %. <b>Wache Bauchlage</b> kann helfen. Intensivmedizin früh rufen, damit die Intubation nicht zu spät kommt.</p>
+<p><b>Nicht empfohlen:</b> Antibiotika ohne bakteriellen Hinweis, Chloroquin, Ivermectin, Azithromycin, Colchicin, Rekonvaleszentenplasma, therapeutische Antikoagulation bei Intensivpatienten ohne Thrombose. Antikörper gegen das Spike-Eiweiß wirken meist nicht mehr.</p><p>Therapeutisches Heparin bei hohem Thrombose- und geringem Blutungsrisiko außerhalb der Intensivstation: Leitlinien uneinig, der Oberarzt entscheidet.</p>
+<p><b>Post-COVID:</b> zuerst andere Ursachen ausschließen (Lungenembolie, Myokarditis, Anämie, Schilddrüse, Depression), dann Symptome behandeln. Bei PEM <b>Pacing</b> (Energie einteilen), kein hartes Training.</p>
+<p class="kt"><b>Merke:</b> Kein O₂ + Risiko + ≤ 5 Tage: antiviral. O₂-Bedarf: Dexamethason 6 mg. Weiter steigend: plus Tocilizumab oder Baricitinib.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><span class="tag new">NEU</span> Seit 2023 gibt es keine gesetzliche Isolationspflicht mehr. Empfohlen: bei Atemwegsinfekt 3–5 Tage bzw. bis zur Besserung zu Hause bleiben. In der Klinik gilt der Hausstandard nach RKI und KRINKO.</p>
+<ol><li><b>Notaufnahme:</b> Maske für den Patienten, getrennt warten. Triage, Abstrich, Blut. Anordnung: „2 Liter Sauerstoff, Ziel 92 bis 96 Prozent, Monitor, Multiplex-PCR.“</li>
+<li><b>Ambulant oder stationär?</b> Sättigung, Atemfrequenz, Risiko, Krankheitstag und Versorgung zu Hause entscheiden.</li>
+<li><b>Aufklären:</b> „Bei Luftnot in Ruhe, Brustschmerzen, Verwirrtheit oder neuem Fieber kommen Sie sofort wieder oder rufen die 112.“</li>
+<li><b>Isolieren:</b> Einzelzimmer oder <b>Kohortierung</b> (gleicher Erreger, ein Zimmer), Türschild, Vermerk im KIS.</li>
+<li><b>Schutz:</b> FFP2, Kittel, Handschuhe; Brille bei engem Kontakt und Aerosolen (Absaugen, Intubation, NIV). Händedesinfektion nach den 5 Momenten.</li>
+<li><b>Anordnen:</b> Vitalzeichen z. B. alle 4 Stunden (NEWS2), Dexamethason mit Enddatum, Blutzucker, Thromboseprophylaxe, Mobilisation.</li>
+<li><b>Oberarzt anrufen</b> bei O₂ über 4–6 l/min, Sättigung unter Ziel, Atemfrequenz über 30/min, Verwirrtheit, Blutdruckabfall, Verdacht auf Lungenembolie, unklarem Therapieziel.</li>
+<li><b>Am Telefon:</b> „Frau H., 74 Jahre, Tag 8. Sauerstoff von 2 auf 6 Liter gestiegen, Sättigung 91 Prozent, Atemfrequenz 28. Ich würde Tocilizumab vorschlagen.“</li>
+<li><b>Isolation aufheben</b> nach Hausstandard, z. B. frühestens nach 5 Tagen und 48 h ohne Beschwerden. Immungeschwächte länger, oft bis zur negativen PCR.</li>
+<li><b>Melden:</b> Das Labor meldet den Nachweis namentlich (§ 7 IfSG). Arztmeldung (§ 6): aktuellen Stand prüfen. Häufungen meldet die Klinik als Ausbruch.</li>
+<li><b>Arztbrief:</b> Schweregrad, ICD-10-Code U07.1, Enddatum der Medikamente, Impfempfehlung. Pflegeheim über den Infektionsstatus informieren.</li></ol>
+<p><b>Impfung nach STIKO (Stand 2025):</b></p>
+<ul><li><b>Basisimmunität</b> für Erwachsene: mindestens 3 Antigenkontakte (Impfung oder Infektion), davon mindestens 1 Impfung.</li>
+<li><b>Jährlich im Herbst auffrischen:</b> ab 60 Jahren, im Pflegeheim, mit Risikokrankheit ab 6 Monaten, medizinisches Personal, enge Kontakte von Menschen, bei denen die Impfung schlecht wirkt.</li>
+<li><b>Abstand:</b> in der Regel 12 Monate zum letzten Antigenkontakt.</li>
+<li><b>Schwangere</b> ohne Basisimmunität: ab dem 2. Trimenon. Schwere Immunschwäche: zusätzliche Impfungen nach ärztlicher Entscheidung.</li>
+<li><b>Aufklären:</b> Armschmerz und Fieber für 1–2 Tage, selten Myokarditis, sehr selten Anaphylaxie. Nicht bei Anaphylaxie auf einen Bestandteil; bei akutem Fieber verschieben.</li></ul>
+<p class="kt"><b>Merke:</b> Isolation schützt andere, der Patient braucht trotzdem Bewegung, Trinken und Kontakt.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Erkennen</th><th>Sofort tun</th></tr>
+<tr><td><b>ARDS</b></td><td>O₂-Bedarf steigt, Atemfrequenz über 30, Erschöpfung</td><td>Oberarzt, Intensivmedizin, BGA, HFNC/NIV, rechtzeitig intubieren; Therapieziel klären</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Plötzliche Atemnot, Tachykardie, Brustschmerz</td><td>CT-Angiographie, therapeutische Antikoagulation; bei Schock Lyse</td></tr>
+<tr><td><b>Bakterielle Superinfektion</b></td><td>Neues Fieber nach Besserung, eitriger Auswurf, PCT steigt</td><td>Blutkulturen, Antibiotika</td></tr>
+<tr><td><b>Hyperglykämie</b> durch Dexamethason</td><td>Blutzucker über 200 mg/dl, vor allem nachmittags</td><td>Korrekturinsulin, ggf. Basalinsulin morgens</td></tr>
+<tr><td><b>Myokarditis</b></td><td>Brustschmerz, Troponin hoch, Vorhofflimmern</td><td>EKG, Echo, Monitor, Kardiologie</td></tr>
+<tr><td><b>Delir</b></td><td>Akut verwirrt, unruhig</td><td>Ursache behandeln (Hypoxie, Infekt, Austrocknung), Brille, Hörgerät, Angehörige</td></tr>
+<tr><td><b>Nierenversagen</b></td><td>Kreatinin steigt, wenig Urin</td><td>Flüssigkeit und Dosen anpassen</td></tr></table>
+<p class="kt"><b>Merke:</b> Wer plötzlich schlechter wird, hat vielleicht zusätzlich etwas anderes.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Schweregrad (Sättigung, Atemfrequenz) → Isolation → PCR, Labor, Bild → Therapie nach Phase → Überwachung → Impfung.</p>
+<ul><li>„Wann Dexamethason?“ – Erst bei Sauerstoffbedarf, also in der Entzündungsphase.</li>
+<li>„Worauf achten bei Nirmatrelvir/Ritonavir?“ – ≤ 5 Tage, Nierenfunktion, CYP3A4.</li></ul>
+<p><b>Häufige Fehler:</b> Dexamethason bei normaler Sättigung, Medikamentenliste vergessen, Antibiotika routinemäßig, alte Quarantäne- und AHA-Regeln nennen, CRP nach Tocilizumab als Entwarnung werten.</p>
+<p class="kt"><b>Merke:</b> Die wichtigste Zahl ist der Sauerstoffbedarf, das wichtigste Datum der Symptombeginn.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACE2</dt><dd>Angiotensin-Converting-Enzym 2 (Eintrittsrezeptor des Virus)</dd><dt>ALT</dt><dd>Alanin-Aminotransferase (Leberwert)</dd><dt>ARDS</dt><dd>akutes Atemnotsyndrom (acute respiratory distress syndrome)</dd><dt>BAL</dt><dd>bronchoalveoläre Lavage</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>COVID-19</dt><dd>Coronavirus-Krankheit 2019</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>Ct-Wert</dt><dd>Zyklusschwellenwert der PCR (cycle threshold)</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CYP3A4</dt><dd>Cytochrom-P450-Enzym 3A4</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>ECMO</dt><dd>extrakorporale Membranoxygenierung</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>FFP2</dt><dd>partikelfiltrierende Halbmaske Klasse 2</dd><dt>HFNC</dt><dd>High-Flow-Sauerstoff über die Nase</dd><dt>HIT</dt><dd>heparininduzierte Thrombozytopenie</dd><dt>ICD-10</dt><dd>Internationale Klassifikation der Krankheiten, 10. Revision</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>IMC</dt><dd>Intermediate Care (Überwachungsstation)</dd><dt>JAK</dt><dd>Januskinase</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>KRINKO</dt><dd>Kommission für Krankenhaushygiene und Infektionsprävention</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>NEWS2</dt><dd>National Early Warning Score 2 (Frühwarnscore)</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NMH</dt><dd>niedermolekulares Heparin</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>PCT</dt><dd>Procalcitonin</dd><dt>PEM</dt><dd>post-exertionelle Malaise</dd><dt>PIMS</dt><dd>Pädiatrisches inflammatorisches Multisystemsyndrom</dd><dt>PJP</dt><dd>Pneumocystis-jirovecii-Pneumonie</dd><dt>RKI</dt><dd>Robert Koch-Institut</dd><dt>RSV</dt><dd>Respiratorisches Synzytial-Virus</dd><dt>RT-PCR</dt><dd>Reverse-Transkriptase-PCR</dd><dt>SARS-CoV-2</dt><dd>Severe Acute Respiratory Syndrome Coronavirus 2</dd><dt>SpO₂</dt><dd>pulsoxymetrisch gemessene Sauerstoffsättigung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TMPRSS2</dt><dd>transmembranäre Serinprotease 2</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
   ],
   summary: [
     {

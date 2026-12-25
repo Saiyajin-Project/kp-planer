@@ -11,184 +11,152 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 109–111', '444 S. 46–47', '50 EKG-Fälle S. 203'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>Aorta</b> (Hauptschlagader) ist das größte Gefäß des Körpers. Bei einer <b>Aortendissektion</b> reißt ihre innerste Wandschicht ein. Das Blut drückt sich durch diesen Riss in die Wand hinein und spaltet sie der Länge nach auf (lateinisch dissecare = zerschneiden). Neben dem normalen Blutkanal entsteht so ein zweiter Kanal in der Wand.</p>
-<p>Die Erkrankung ist selten (etwa 3 Fälle pro 100.000 Einwohner und Jahr), aber sie tötet schnell: Die Wand kann ganz reißen, der Herzbeutel kann volllaufen, und jede Arterie, die aus der Aorta abgeht, kann verschlossen werden – zum Herzen, zum Gehirn, zum Darm, zu den Nieren oder zu den Beinen. Deshalb kann eine Dissektion wie ein Herzinfarkt, ein Schlaganfall, ein akutes Abdomen oder ein Beinarterienverschluss aussehen. Sie wird vor allem übersehen, weil niemand an sie denkt.</p>
-<p>Besonders tückisch: Die häufigste Verwechslung ist der Herzinfarkt. Dessen Behandlung (Gerinnungshemmung, im Extremfall Lyse) kann bei einer Dissektion zur tödlichen Blutung führen.</p>
-<p class="kt"><b>Merke:</b> Aortendissektion = Einriss der Innenschicht, Blut spaltet die Wand. Bei jedem schlagartigen, stärksten Brust- oder Rückenschmerz aktiv daran denken.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Der Weg der Aorta:</b> Sie entspringt aus der linken Herzkammer. Die Abschnitte und ihre Äste müssen Sie kennen, denn daraus ergeben sich alle Komplikationen:</p>
-<table><tr><th>Abschnitt</th><th>Was dort liegt oder abgeht</th><th>Folge, wenn die Dissektion dort ankommt</th></tr>
-<tr><td>Aortenwurzel und <b>Aorta ascendens</b> (aufsteigend)</td><td>Aortenklappe, beide Herzkranzarterien; der Anfangsteil liegt <b>im Herzbeutel</b></td><td>undichte Aortenklappe, Herzinfarkt, Herzbeuteltamponade</td></tr>
-<tr><td><b>Aortenbogen</b></td><td>Truncus brachiocephalicus (rechter Arm, rechte Kopfseite), A. carotis communis links, A. subclavia links</td><td>Schlaganfall, Synkope, Blutdruckunterschied der Arme</td></tr>
-<tr><td><b>Aorta descendens</b> (absteigend, im Brustkorb)</td><td>Interkostalarterien, Äste zum Rückenmark</td><td>Querschnittslähmung (Paraplegie), Blutung in den Pleuraraum</td></tr>
-<tr><td><b>Aorta abdominalis</b> und Beckenarterien</td><td>Truncus coeliacus, Mesenterialarterien, Nierenarterien, Aa. iliacae</td><td>Mesenterialischämie, Nierenversagen, kaltes Bein</td></tr></table>
-<p class="kt"><b>Merke:</b> Die Aorta ascendens liegt im Herzbeutel und gibt die Koronararterien ab – deshalb ist gerade ihre Dissektion lebensgefährlich.</p>
-<p><b>Aufbau der Wand:</b> Von innen nach außen gibt es drei Schichten. Die <b>Intima</b> ist die dünne, glatte Innenhaut. Die <b>Media</b> ist die dicke Mittelschicht aus elastischen Fasern, Kollagen und Muskelzellen; sie hält dem Druck stand. Die <b>Adventitia</b> ist die äußere Bindegewebshülle. Bei der Dissektion läuft das Blut in der Media. Dann trennt oft nur noch die dünne Außenhülle das Blut vom Brustkorb – so erklärt sich die Gefahr der Ruptur.</p>
-<p><b>Welche Kräfte wirken auf die Wand?</b> Zwei Dinge belasten sie: der <b>Druck</b> (vor allem systolisch) und die <b>Druckanstiegsgeschwindigkeit</b>, also wie ruckartig das Herz das Blut auswirft (Fachbegriff dP/dt), und das bei jedem Herzschlag neu. Außerdem steigt die Wandspannung mit dem Durchmesser: Je weiter und dünner die Aorta, desto größer die Spannung (Laplace-Gesetz). Daraus folgt die gesamte Akuttherapie: Schmerz lindern, Herzschlag langsamer und weicher machen, Druck senken.</p>
-<p class="kt"><b>Merke:</b> Wandstress = Blutdruck × Ruckartigkeit × Anzahl der Herzschläge. Der Betablocker senkt alle drei Größen – darum steht er an erster Stelle.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Wer bekommt eine Dissektion?</b> Fast immer trifft hoher Druck auf eine vorgeschädigte Wand.</p>
-<ul><li><b>Druck:</b> arterielle Hypertonie (wichtigster Risikofaktor, bei den meisten Patienten vorhanden), Kokain und Amphetamine (plötzliche Druckspitzen), schweres Pressen oder Gewichtheben.</li>
-<li><b>Geschwächte oder erweiterte Wand:</b> Aortenaneurysma, Atherosklerose, bikuspide Aortenklappe (zwei statt drei Taschen), Entzündung der Aorta (Takayasu-Arteriitis, Riesenzellarteriitis), Spätschwangerschaft und Wochenbett.</li>
-<li><b>Erbliche Bindegewebserkrankungen</b> – die wichtigste Ursache bei Jüngeren: Marfan-, Loeys-Dietz-, vaskuläres Ehlers-Danlos- und Turner-Syndrom. Beim <b>Marfan-Syndrom</b> achten Sie auf Hochwuchs mit sehr langen Armen und Beinen, lange schmale Finger (Arachnodaktylie), Wirbelsäulenverkrümmung (Skoliose), verschobene Augenlinse, Mitralklappenprolaps und spontanen Pneumothorax.</li>
-<li><b>Verletzung:</b> ärztlicher Eingriff (iatrogen: Herzkatheter, Herzoperation), Verkehrsunfall, Sturz aus großer Höhe.</li></ul>
-<p class="kt"><b>Merke:</b> Älterer Patient → Hypertonie. Junger Patient → Marfan und andere Bindegewebserkrankungen, bikuspide Klappe, Kokain, Schwangerschaft.</p>
-<p><b>Ablauf in vier Schritten:</b> (1) Die Intima reißt ein; die Eintrittsstelle heißt <b>Entry</b>. (2) Das Blut wühlt sich mit jedem Herzschlag in der Media weiter, nach unten (antegrad) oder zurück Richtung Herz (retrograd). (3) Es gibt nun ein <b>wahres Lumen</b> (der ursprüngliche Kanal) und ein <b>falsches Lumen</b> (der neue Kanal); dazwischen flattert die <b>Dissektionsmembran</b>. (4) Das falsche Lumen findet einen zweiten Riss zurück (<b>Re-Entry</b>), gerinnt oder reißt nach außen durch.</p>
-<p><b>Warum fallen Organe aus?</b> Diese Minderdurchblutung heißt <b>Malperfusion</b>. Sie entsteht auf zwei Wegen: Entweder schiebt sich die Membran bei jedem Herzschlag vor einen Gefäßabgang (dynamisch), oder die Dissektion setzt sich in die Arterie selbst fort und engt sie dauerhaft ein (statisch). Der Unterschied ist praktisch wichtig: Die dynamische Form bessert sich oft, sobald der Entry verschlossen ist; bei der statischen braucht das Gefäß manchmal einen eigenen Stent.</p>
-<p class="kt"><b>Merke:</b> Entry → falsches Lumen → drei Gefahren: Ruptur, Malperfusion, bei Beteiligung der Ascendens zusätzlich Tamponade und Klappeninsuffizienz.</p>
-<p><b>Einteilung – sie entscheidet über die Therapie:</b></p>
-<table><tr><th>System</th><th>Einteilung</th><th>Bedeutung</th></tr>
-<tr><td><b>Stanford</b> (im Alltag am wichtigsten)</td><td><b>Typ A:</b> Aorta ascendens beteiligt, egal wo der Riss beginnt (etwa zwei Drittel). <b>Typ B:</b> Aorta ascendens frei, meist Beginn hinter dem Abgang der linken A. subclavia (etwa ein Drittel).</td><td>A = sofort operieren; B = zunächst Medikamente, bei Komplikation Stentgraft</td></tr>
-<tr><td><b>DeBakey</b></td><td>I: Ascendens bis Descendens · II: nur Ascendens · III: nur Descendens</td><td>I und II entsprechen Stanford A, III entspricht Stanford B</td></tr>
-<tr><td><b>TEM</b> <span class="tag new">NEU</span></td><td><b>T</b>yp (A, B oder „Non-A-non-B“ = Bogen beteiligt, Ascendens frei), Ort des <b>E</b>ntry, <b>M</b>alperfusion</td><td>ergänzt Stanford, weil Entry und Malperfusion das Vorgehen mitbestimmen</td></tr>
-<tr><td><b>Zeit</b></td><td>hyperakut unter 24 h · akut 1–14 Tage · subakut 15–90 Tage · chronisch über 90 Tage</td><td>Die Gefahr ist am Anfang am größten; der Stentgraft beim unkomplizierten Typ B wird bevorzugt subakut geplant</td></tr></table>
-<p>Die Dissektion gehört zum <b>akuten Aortensyndrom</b>. Dazu zählen zwei verwandte Bilder mit gleichem Schmerz: das <b>intramurale Hämatom</b> (Blut in der Wand ohne sichtbaren Riss) und das <b>penetrierende Aortenulkus</b> (ein Plaquegeschwür gräbt sich in die Wand). Beide können in eine Dissektion oder Ruptur übergehen und werden nach denselben Grundsätzen behandelt: Ascendens → Chirurgie, Descendens → zunächst konservativ.</p>
-<p class="kt"><b>Merke:</b> A = Ascendens = akute Operation. B = beginnt (meist) hinter der linken A. subclavia = Betablocker, bei Komplikation Stentgraft.</p>` },
-    { h: '4. Klinik', html: `<p>Das Leitsymptom ist der Schmerz: Er beginnt <b>schlagartig</b> und ist <b>sofort maximal</b>. Viele Patienten nennen ihn reißend, schneidend oder „wie ein Messerstich“ (Vernichtungsschmerz mit Todesangst). Beim Herzinfarkt steigert er sich dagegen eher über Minuten. Der Ort zeigt, wo die Wand reißt: vorn hinter dem Brustbein bei der Ascendens, im Hals und Kiefer beim Bogen, zwischen den Schulterblättern bei der Descendens, im Bauch und unteren Rücken bei der Bauchaorta. Wandert der Schmerz, schreitet die Dissektion fort.</p>
-<p class="kt"><b>Merke:</b> Entscheidend ist der Beginn: schlagartig und sofort maximal. Ein wandernder Schmerz bedeutet, dass der Riss weiterläuft.</p>
-<p><b>Alle weiteren Zeichen folgen aus der Anatomie:</b></p>
-<table><tr><th>Befund</th><th>Was dahintersteckt</th></tr>
-<tr><td>Blutdruckdifferenz der Arme über 20 mmHg, fehlender Puls (Pulsdefizit)</td><td>Abgang der A. subclavia oder einer Beinarterie eingeengt</td></tr>
-<tr><td>Luftnot, neues diastolisches Geräusch</td><td>akute Aorteninsuffizienz: Der Klappenring ist ausgeweitet oder eine Klappentasche hat ihren Halt verloren; Blut fließt in die Kammer zurück → Lungenödem</td></tr>
-<tr><td>Hypotonie, gestaute Halsvenen, Pulsus paradoxus</td><td>Perikardtamponade: Blut im Herzbeutel verhindert, dass sich das Herz füllt</td></tr>
-<tr><td>ST-Hebung im EKG, Troponin erhöht</td><td>Koronarabgang verlegt, meist die rechte Koronararterie → Bild wie beim Hinterwandinfarkt</td></tr>
-<tr><td>Halbseitenlähmung, Sprachstörung, Synkope</td><td>Halsschlagader betroffen; eine Synkope kann auch das erste Zeichen einer Tamponade sein</td></tr>
-<tr><td>Lähmung beider Beine</td><td>Rückenmarksarterien verschlossen</td></tr>
-<tr><td>Starker Bauchschmerz bei weichem Bauch, Laktat steigt</td><td>Darm minderdurchblutet (Mesenterialischämie)</td></tr>
-<tr><td>Wenig Urin, Kreatinin steigt</td><td>Nierenarterie betroffen</td></tr>
-<tr><td>Kaltes, blasses, schmerzendes Bein</td><td>Beckenarterie betroffen</td></tr>
-<tr><td>Heiserkeit, hängendes Oberlid mit enger Pupille (Horner-Syndrom)</td><td>erweiterte Aorta drückt auf den N. laryngeus recurrens bzw. den Grenzstrang</td></tr></table>
-<p class="kt"><b>Merke:</b> Brustschmerz <b>plus</b> Ausfall an einer ganz anderen Stelle (Lähmung, kaltes Bein, Bauchschmerz) = Dissektion, bis das Gegenteil bewiesen ist.</p>
-<p><b>Blutdruck richtig deuten:</b> Viele Patienten kommen mit sehr hohem Blutdruck (häufig bei Typ B, durch Schmerz und Grunderkrankung). Ein <b>niedriger</b> Blutdruck ist ein Alarmzeichen: Tamponade, Ruptur, schwere Klappeninsuffizienz oder Infarkt. Er kann aber auch vorgetäuscht sein, wenn Sie gerade am minderdurchbluteten Arm messen. Ein kleiner Teil der Patienten hat keinen Schmerz und fällt nur durch Synkope, Schlaganfall oder Herzschwäche auf.</p>
-<p class="kt"><b>Merke:</b> Hypotonie bei Dissektion = Tamponade oder Ruptur, bis das Gegenteil bewiesen ist. Es gilt immer der Wert am Arm mit dem höheren Druck.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie haben wenig Zeit: Die Anamnese läuft <b>gleichzeitig</b> mit Monitor, Zugang und Untersuchung und dauert nur wenige Minuten. Drei Eigenschaften des Schmerzes müssen Sie immer erfragen – Beginn, Charakter, Wanderung. Fehlt eine davon in der Akte, wird die Diagnose leichter übersehen.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Was haben Sie genau in dem Moment gemacht, als der Schmerz kam? War er sofort am stärksten, oder hat er sich langsam gesteigert?“</td><td>Sekunden, sofort maximal → Dissektion; über Minuten zunehmend → eher Infarkt</td></tr>
-<tr><td>Charakter, Stärke</td><td>„Beschreiben Sie den Schmerz: drückend, stechend, reißend? Wie stark ist er von 0 bis 10?“</td><td>reißend, 10 von 10 → Dissektion</td></tr>
-<tr><td>Ort, Wanderung</td><td>„Wo hat es angefangen? Ist der Schmerz seitdem gewandert, zum Beispiel in den Rücken oder den Bauch?“</td><td>wandernd → Fortschreiten entlang der Aorta</td></tr>
-<tr><td>Organausfälle</td><td>„Waren Sie kurz bewusstlos? Hatten Sie eine Lähmung, Taubheit, Probleme beim Sprechen oder Sehen? Ist ein Arm oder Bein kalt oder schwach?“</td><td>Malperfusion</td></tr>
-<tr><td>Vorerkrankungen</td><td>„Haben Sie hohen Blutdruck? Nehmen Sie die Tabletten regelmäßig? Ist bei Ihnen eine Erweiterung der Hauptschlagader oder ein Herzklappenfehler bekannt? Wurden Sie am Herzen operiert oder hatten Sie kürzlich einen Herzkatheter?“</td><td>Hypertonie, abgesetzte Medikamente, Aneurysma, bikuspide Klappe, Eingriff</td></tr>
-<tr><td>Familie</td><td>„Ist jemand in Ihrer Familie jung oder plötzlich gestorben? Gab es Risse oder Aussackungen der Hauptschlagader? Ist eine Bindegewebserkrankung wie das Marfan-Syndrom bekannt?“</td><td>erbliche Aortenerkrankung</td></tr>
-<tr><td>Drogen</td><td>„Ich frage das alle Patienten, es ist wichtig für die Behandlung: Haben Sie Kokain oder Aufputschmittel genommen?“</td><td>Blutdruckspitze; Vorsicht mit Betablocker</td></tr>
-<tr><td>Schwangerschaft</td><td>„Könnten Sie schwanger sein, oder haben Sie kürzlich entbunden?“</td><td>Risiko und Strahlung</td></tr>
-<tr><td>Blutung, Operation</td><td>„Nehmen Sie Blutverdünner? Welche, und wann zuletzt? Haben Sie Allergien, auch gegen Kontrastmittel? Wann haben Sie zuletzt gegessen?“</td><td>Gerinnungshemmung aufheben, CT und Narkose vorbereiten</td></tr></table>
-<p class="kt"><b>Merke:</b> Die drei Pflichtfragen: Kam der Schmerz schlagartig? Wie fühlt er sich an? Ist er gewandert?</p>
-<p><b>Patientensprache und Fachsprache:</b> „Hauptschlagader“ statt Aorta, „Riss in der Innenwand“ statt Dissektion, „Blutverdünner“ statt Antikoagulanz. In die Akte schreiben Sie z. B.: „Seit 14:10 Uhr perakut einsetzender, reißender retrosternaler Schmerz, NRS 10/10, im Verlauf nach interskapulär wandernd. Keine Synkope, kein fokal-neurologisches Defizit. Bekannte arterielle Hypertonie, Ramipril seit 3 Wochen eigenmächtig abgesetzt. Keine Antikoagulation.“</p>
-<p class="kt"><b>Merke:</b> Uhrzeit des Schmerzbeginns und letzte Einnahme von Blutverdünnern gehören immer in die Dokumentation und in die Übergabe.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst ABCDE und Vitalwerte</b>, dann gezielt nach Folgen der Dissektion suchen. Alles in 3–5 Minuten am Monitor:</p>
-<table><tr><th>Schritt</th><th>So wird es gemacht</th><th>Bedeutung</th></tr>
-<tr><td><b>Blutdruck an beiden Armen</b></td><td>Passende Manschette, beide Arme direkt nacheinander, bei auffälligem Wert wiederholen; bei schwachen Leistenpulsen zusätzlich am Bein.</td><td>Differenz systolisch über 20 mmHg ist verdächtig. Behandelt wird nach dem <b>höheren</b> Wert. Eine Differenz kann auch durch eine ältere Subklaviastenose entstehen.</td></tr>
-<tr><td><b>Pulsstatus</b></td><td>A. carotis (nie beide Seiten gleichzeitig drücken), A. radialis, A. femoralis, Fußpulse, immer im Seitenvergleich</td><td>Seitenunterschied oder fehlender Puls = Pulsdefizit</td></tr>
-<tr><td><b>Halsvenen</b></td><td>Oberkörper 45° hoch, Kopf leicht zur Seite</td><td>gestaut + Hypotonie → Tamponade; flach + Hypotonie → Blutverlust</td></tr>
-<tr><td><b>Pulsus paradoxus</b></td><td>Manschette langsam ablassen und auf den Unterschied der Töne beim Ein- und Ausatmen achten</td><td>systolischer Abfall über 10 mmHg beim Einatmen → Tamponade</td></tr>
-<tr><td><b>Herz abhören</b></td><td>Patient möglichst vorgebeugt in Ausatmung, 3. Zwischenrippenraum links neben dem Brustbein (Erb-Punkt)</td><td>leises Diastolikum → Aorteninsuffizienz; leise Herztöne → Erguss</td></tr>
-<tr><td><b>Lunge</b></td><td>Klopfen und Abhören</td><td>feuchte Rasselgeräusche → Lungenödem; Dämpfung links → Blut im Pleuraraum (Hämatothorax)</td></tr>
-<tr><td><b>Bauch</b></td><td>vorsichtig abtasten</td><td>starker Schmerz bei weichem Bauch → Darmischämie</td></tr>
-<tr><td><b>Neurologie</b></td><td>Lächeln, beide Arme vorhalten, sprechen lassen; beide Beine heben, Gefühl prüfen; Pupillen</td><td>Schlaganfall, Paraplegie, Horner-Syndrom</td></tr>
-<tr><td><b>Gesamteindruck</b></td><td>Körperbau, Finger, Operationsnarben</td><td>Marfan-Zeichen, frühere Herzoperation</td></tr></table>
-<p class="kt"><b>Merke:</b> Beide Arme messen, alle Pulse tasten, auf ein neues Diastolikum hören, Arme und Beine bewegen lassen – das dauert drei Minuten und findet die meisten Hinweise.</p>
-<p>Ein normaler Befund schließt die Dissektion <b>nicht</b> aus: Viele Patienten haben weder Pulsdefizit noch Blutdruckdifferenz. Die Untersuchung kann den Verdacht erhöhen, aber nie allein beseitigen.</p>
-<p><b>So wird es dokumentiert:</b> „RR re. 178/72, li. 142/70 mmHg, HF 104/min, rhythmisch. A.-radialis-Puls li. abgeschwächt, Femoralispulse bds. kräftig. Leises Diastolikum über Erb. Keine Halsvenenstauung. Pulmo frei. Abdomen weich. Kein fokal-neurologisches Defizit.“</p>
-<p class="kt"><b>Merke:</b> Gleicher Blutdruck an beiden Armen schließt nichts aus. Auch normale Befunde (Pulse, Neurologie) aufschreiben – sie sind der Ausgangswert für den Verlauf.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Denkweg:</b> Erst schätzen Sie die klinische Wahrscheinlichkeit, dann wählen Sie den Test. Dafür dient der <b>ADD-Risk-Score</b>. In jeder der drei Gruppen gibt es höchstens 1 Punkt:</p>
-<table><tr><th>Gruppe (je 1 Punkt)</th><th>Beispiele</th></tr>
-<tr><td>Risikoerkrankung</td><td>Marfan-Syndrom oder andere Bindegewebserkrankung, Aortenerkrankung in der Familie, bekannte Aortenklappenerkrankung, bekanntes thorakales Aneurysma, kürzlicher Eingriff an der Aorta</td></tr>
-<tr><td>Schmerz</td><td>schlagartig, sehr stark oder reißend (Brust, Rücken, Bauch)</td></tr>
-<tr><td>Untersuchung</td><td>Pulsdefizit oder Blutdruckdifferenz, neurologischer Ausfall mit Schmerz, neues Diastolikum mit Schmerz, Schock</td></tr></table>
-<ul><li><b>0–1 Punkt:</b> D-Dimere bestimmen. Unter 500 ng/ml ist eine Dissektion sehr unwahrscheinlich, andere Ursache suchen. Darüber → CT-Angiographie.</li>
-<li><b>2–3 Punkte</b> oder instabiler Patient: sofort Bildgebung, nicht auf D-Dimere warten.</li></ul>
-<p>Warum nicht einfach D-Dimere bei allen? Sie sind sehr empfindlich, aber unspezifisch (auch erhöht bei Lungenembolie, Infektion, Tumor, Schwangerschaft, im Alter). Ein hoher Wert beweist also nichts. Ein niedriger Wert kann beim intramuralen Hämatom oder bei verschlossenem falschem Lumen täuschen. Beachten Sie außerdem: Die Hypertonie ist zwar der häufigste Risikofaktor, zählt im Score aber <b>nicht</b>.</p>
-<p class="kt"><b>Merke:</b> Score 0–1 + D-Dimere unter 500 ng/ml → sehr unwahrscheinlich. Score ab 2 → sofort CT-Angiographie, ohne Labor abzuwarten.</p>
-<p><b>Die CT-Angiographie (CTA) praktisch:</b> Sie ist die Methode der Wahl, weil sie überall rund um die Uhr verfügbar ist, wenige Minuten dauert und alles auf einmal zeigt.</p>
-<ul><li><b>Wer?</b> Der Arzt in der Notaufnahme fordert sie an und <b>ruft in der Radiologie an</b>: „Verdacht auf akute Aortendissektion, Thorax–Abdomen–Becken, bitte sofort und möglichst EKG-getriggert.“ EKG-getriggert heißt: Die Aufnahme wird an den Herzschlag gekoppelt, sonst verwackelt die Ascendens und täuscht eine Membran vor.</li>
-<li><b>Vorher:</b> großer Zugang (am besten rechter Arm), Schmerzmittel, Allergie, Schilddrüsenüberfunktion, Schwangerschaft. Auf das <b>Kreatinin wird nicht gewartet</b>, denn die Dissektion ist gefährlicher als das Kontrastmittel.</li>
-<li><b>Begleitung:</b> Ein Arzt fährt mit, dazu Monitor, Perfusor und Notfallkoffer.</li>
-<li><b>Erwarteter Befund:</b> zwei Lumina, getrennt durch eine feine Membran. Fragen an den Radiologen: Ascendens beteiligt? Wo ist der Entry? Welche Äste kommen aus dem falschen Lumen? Erguss im Herzbeutel oder Pleuraraum? Durchmesser?</li></ul>
-<p class="kt"><b>Merke:</b> CTA Thorax–Abdomen–Becken, EKG-getriggert, telefonisch angemeldet, mit Arztbegleitung – das Kreatinin wird nicht abgewartet.</p>
-<p><b>Die übrigen Untersuchungen:</b></p>
-<table><tr><th>Untersuchung</th><th>Warum und was Sie erwarten</th></tr>
-<tr><td><b>12-Kanal-EKG</b> (innerhalb von 10 Minuten)</td><td>Infarkt? Bei Dissektion oft normal oder unspezifisch. ST-Hebung schließt die Dissektion nicht aus.</td></tr>
-<tr><td><b>Transthorakale Echokardiographie (TTE)</b> am Bett</td><td>in 2–3 Minuten: Perikarderguss, undichte Aortenklappe, weite Aortenwurzel, flatternde Membran. Unauffälliger Befund schließt nichts aus, weil Bogen und Descendens schlecht zu sehen sind.</td></tr>
-<tr><td><b>Transösophageale Echokardiographie (TEE)</b></td><td>sehr genau; für Patienten, die zu instabil für das CT sind, und direkt im OP. Nachteil: Sedierung nötig, Würgen treibt den Blutdruck hoch.</td></tr>
-<tr><td><b>MRT</b></td><td>genau und ohne Strahlen, dauert aber zu lange für den Notfall; gut zur Nachsorge</td></tr>
-<tr><td><b>Röntgen-Thorax</b></td><td>breites Mediastinum, unscharfer Aortenknopf, Pleuraerguss links. Oft normal → keine Zeit dafür verlieren.</td></tr>
-<tr><td><b>Labor</b></td><td>Blutbild, Gerinnung, Kreatinin, Elektrolyte, Troponin, Leberwerte, CK, LDH, CRP, Glukose; <b>Laktat/BGA</b> (Malperfusion?); <b>Blutgruppe und Kreuzblut</b> (Operation!), ggf. Schwangerschaftstest</td></tr></table>
-<p class="kt"><b>Merke:</b> EKG, TTE am Bett und Labor laufen nebenbei. Keine dieser Untersuchungen darf die CTA verzögern, und keine schließt die Dissektion bei hohem Verdacht aus.</p>
-<p><b>Sonderfall ST-Hebung:</b> Ein Hebungsinfarkt muss sofort ins Katheterlabor, eine Dissektion sofort ins CT. Passen Schmerzbeginn, Blutdruckdifferenz, Diastolikum oder Neurologie nicht zum Infarkt, wird zuerst die Aortenwurzel geschallt und im Zweifel das CT gemacht. Das entscheidet der Oberarzt gemeinsam mit der Kardiologie; bis dahin kein Heparin, kein P2Y12-Hemmer (z. B. Ticagrelor), keine Lyse.</p>
-<p class="kt"><b>Merke:</b> ST-Hebung + Pulsdifferenz oder neurologischer Ausfall → erst die Aorta ansehen, dann Gerinnungshemmer.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Alle folgenden Krankheiten machen akuten Brust-, Rücken- oder Bauchschmerz. Die Tabelle zeigt, welches Merkmal trennt. (Das allgemeine Vorgehen beim Brustschmerz → Thema Thoraxschmerz.)</p>
-<table class="mix"><tr><th>Krankheit</th><th>Schmerz</th><th>Trennendes Merkmal</th><th>Test</th></tr>
-<tr><td><b>Aortendissektion</b></td><td>schlagartig maximal, reißend, wandernd</td><td>Pulsdefizit, RR-Differenz, neues Diastolikum, Ausfälle an mehreren Organen</td><td>CTA der gesamten Aorta</td></tr>
-<tr><td><b>Akutes Koronarsyndrom</b></td><td>drückend, über Minuten zunehmend, Ausstrahlung Arm/Kiefer</td><td>Pulse seitengleich, EKG- und Troponinverlauf passend</td><td>EKG, Troponin, Koronarangiographie</td></tr>
-<tr><td><b>Lungenembolie</b></td><td>plötzlich, oft atemabhängig</td><td>Atemnot und Hypoxie im Vordergrund, TVT-Zeichen, rechtes Herz belastet</td><td>D-Dimere, CT-Pulmonalisangiographie</td></tr>
-<tr><td><b>Spannungspneumothorax</b></td><td>plötzlich, einseitig</td><td>fehlendes Atemgeräusch, hypersonorer Klopfschall, gestaute Halsvenen</td><td>klinische Diagnose, sofort entlasten</td></tr>
-<tr><td><b>Perikarditis</b></td><td>stechend, besser im Vorbeugen</td><td>Perikardreiben, ST-Hebung in fast allen Ableitungen</td><td>EKG, Echo</td></tr>
-<tr><td><b>Ösophagusruptur (Boerhaave)</b></td><td>nach heftigem Erbrechen</td><td>Luft unter der Haut (Hautemphysem), Fieber</td><td>CT mit Kontrastmittel</td></tr>
-<tr><td><b>Rupturiertes Bauchaortenaneurysma</b></td><td>Bauch, Flanke, Rücken</td><td>pulsierender Tumor, Schock, meist älterer Raucher</td><td>Sonographie, CTA</td></tr>
-<tr><td><b>Schlaganfall</b> aus anderer Ursache</td><td>meist kein Schmerz</td><td>Schlaganfall <b>mit</b> Brust- oder Nackenschmerz oder Pulsdifferenz → Dissektion?</td><td>CT mit Gefäßdarstellung ab dem Aortenbogen</td></tr>
-<tr><td><b>Nierenkolik, Bandscheibe</b></td><td>wellenförmig bzw. bewegungsabhängig</td><td>Hämaturie bzw. Wurzelzeichen, stabiler Kreislauf</td><td>Sonographie, Klinik</td></tr></table>
-<p class="kt"><b>Merke:</b> Infarkt = drückend, zunehmend, Pulse gleich. Dissektion = schlagartig, reißend, Pulse ungleich. Vor einer Lyse (Infarkt oder Schlaganfall) immer kurz an die Aorta denken.</p>` },
-    { h: '9. Therapie', html: `<p><b>Das Ziel der ersten Minuten:</b> Der Riss soll nicht weiterlaufen. Dafür gibt es bei <b>jeder</b> Dissektion (A und B) dieselbe Sofortbehandlung, in dieser Reihenfolge: Schmerz → Herzfrequenz → Blutdruck. Sie läuft parallel zur Diagnostik und verzögert beim Typ A nie die Operation.</p>
-<table><tr><th>Schritt</th><th>Medikament und Dosis (Erwachsene)</th><th>Beachten</th></tr>
-<tr><td><b>1. Schmerz</b></td><td><b>Morphin</b> 2–5 mg i.v. langsam, alle 5–10 Minuten nach Wirkung wiederholen</td><td>Atemdepression, Übelkeit, Blutdruckabfall → Sättigung und Atmung überwachen, Naloxon bereithalten. Warum zuerst? Schmerz schüttet Adrenalin aus und treibt Puls und Druck.</td></tr>
-<tr><td><b>2. Frequenz</b></td><td><b>Esmolol</b> 0,5 mg/kg i.v. über 1 Minute, dann 50–200 µg/kg/min als Dauerinfusion; oder <b>Metoprolol</b> 5 mg langsam i.v., bei Bedarf wiederholen bis 15 mg</td><td>Esmolol wirkt nur wenige Minuten und ist deshalb gut steuerbar. Kontraindikationen: Bradykardie, AV-Block II.–III. Grades, kardiogener Schock, schweres Asthma. Vorsicht bei schwerer akuter Aorteninsuffizienz: Der schnelle Puls gleicht dort den Rückfluss aus.</td></tr>
-<tr><td>Ersatz bei Betablocker-Verbot</td><td><b>Verapamil</b> 2,5–5 mg langsam i.v. (oder Diltiazem)</td><td>nicht zusammen mit einem Betablocker (AV-Block, Herzstillstand), nicht bei schlechter Pumpfunktion</td></tr>
-<tr><td><b>3. Blutdruck</b>, erst wenn die Frequenz sinkt</td><td><b>Urapidil</b> 12,5–25 mg langsam i.v., wiederholbar, danach Perfusor (im Mittel etwa 9 mg/h); alternativ Nitroglycerin über Perfusor; auf der Intensivstation Nitroprussid</td><td>Nitroglycerin nicht nach Potenzmitteln (PDE-5-Hemmer); Nitroprussid kann Cyanid freisetzen. Nie ohne vorherigen Betablocker.</td></tr></table>
-<p><b>Zielwerte:</b> Herzfrequenz unter 60/min und systolischer Blutdruck 100–120 mmHg, möglichst in der ersten Stunde – solange Gehirn, Nieren und Beine ausreichend durchblutet sind. Die europäische herzchirurgische Leitlinie (EACTS/STS 2024) lässt 60–80/min zu; für die Prüfung nennen Sie „um oder unter 60“. Das ist eine Ausnahme: Beim üblichen hypertensiven Notfall senkt man den Druck langsamer, bei der Dissektion <b>schnell</b>, weil jeder Druckstoß den Riss verlängert.</p>
-<p class="kt"><b>Merke:</b> Reihenfolge Morphin → Betablocker → Vasodilatator. Ziel: Frequenz &lt; 60/min, systolisch 100–120 mmHg.</p>
-<p><b>Warum der Betablocker vor dem Vasodilatator?</b> Weitet man nur die Gefäße, meldet der Körper „Druck zu niedrig“ und das Herz schlägt schneller und kräftiger (Reflextachykardie). Der Druckanstieg wird steiler, und genau das reißt die Wand weiter auf.</p>
-<p><b>Was Sie weglassen:</b> Heparin, ASS, P2Y12-Hemmer und Lyse. Nimmt der Patient bereits Gerinnungshemmer, notieren Sie Substanz und letzte Einnahme und besprechen die Aufhebung der Wirkung mit Herzchirurgie, Anästhesie und Labor.</p>
-<p><b>Ist der Patient hypoton</b>, gilt alles umgekehrt: <b>keine</b> Betablocker. Suchen Sie sofort per Ultraschall nach Tamponade und Blutung, geben Sie vorsichtig Volumen, bestellen Sie Blutkonserven und alarmieren Sie das Operationsteam.</p>
-<p class="kt"><b>Merke:</b> Hoher Druck → senken. Niedriger Druck → Tamponade oder Ruptur suchen, Volumen und Blut, sofort in den OP.</p>
-<p><b>Stanford A – sofortige Operation:</b> Ohne Operation sterben in den ersten 48 Stunden etwa 0,5 % der Patienten pro Stunde; das ältere Lehrbuchwissen „1–2 % pro Stunde“ stammt aus früheren Jahrzehnten <span class="tag new">NEU</span>. Innerhalb von 30 Tagen sterben ohne Operation über die Hälfte, mit Operation unter 20 %. Der Brustkorb wird geöffnet und der Patient an die Herz-Lungen-Maschine angeschlossen. Der Chirurg entfernt den eingerissenen Abschnitt und ersetzt die Ascendens, bei Bedarf auch Teile des Bogens, durch eine <b>Kunststoffprothese</b>. Dabei wird der Körper abgekühlt und der Kreislauf kurz angehalten, das Gehirn aber weiter durchblutet. Die Aortenklappe wird erhalten, rekonstruiert oder ersetzt. Auch ein frischer Schlaganfall ist kein automatischer Ausschluss von der Operation; das entscheidet die Herzchirurgie. Ein Risikorechner aus dem deutschen Register (GERAADA-Score) hilft, die Operationssterblichkeit abzuschätzen.</p>
-<p class="kt"><b>Merke:</b> Typ A = Ersatz der Ascendens so schnell wie möglich. Kein Haus ohne Herzchirurgie behält diesen Patienten.</p>
-<p><b>Stanford B – drei Wege:</b></p>
-<table><tr><th>Situation</th><th>Vorgehen</th><th>Warum</th></tr>
-<tr><td><b>Kompliziert:</b> Ruptur, Malperfusion, nicht beherrschbarer Schmerz oder Blutdruck, rasche Größenzunahme</td><td><b>TEVAR</b> sofort bzw. dringlich; offene Operation nur, wenn die Anatomie nicht passt</td><td>der Stentgraft verschließt den Entry, das wahre Lumen öffnet sich wieder</td></tr>
-<tr><td><b>Unkompliziert mit Hochrisikomerkmalen:</b> z. B. Descendens über 40 mm, falsches Lumen über 22 mm, Entry über 10 mm oder an der Innenseite des Bogens</td><td>Medikamente, dazu TEVAR in der <b>subakuten</b> Phase (ab etwa Tag 14 bis 90) erwägen <span class="tag new">NEU</span></td><td>hohes Risiko eines späteren Aneurysmas; in der frischen Phase ist die Wand noch zu verletzlich</td></tr>
-<tr><td><b>Unkompliziert ohne diese Merkmale</b></td><td>Medikamente, Überwachung, Kontroll-CT</td><td>die Operation wäre gefährlicher als die Krankheit</td></tr></table>
-<p><b>TEVAR</b> bedeutet: Über die Leistenarterie wird unter Röntgenkontrolle eine zusammengefaltete Gefäßprothese (Stentgraft) eingeführt und über dem Einriss entfaltet. Wichtige Risiken für die Aufklärung: Querschnittslähmung (Rückenmarksarterien überdeckt), Schlaganfall, undichte Prothese (Endoleck), neuer Riss am Prothesenrand oder rückwärts in die Ascendens, Verletzung der Leistenarterie, Kontrastmittelschaden der Niere.</p>
-<p class="kt"><b>Merke:</b> Typ B: unkompliziert → Medikamente; Hochrisikomerkmale → TEVAR subakut erwägen; kompliziert → TEVAR sofort.</p>
-<p><b>Langzeitbehandlung (lebenslang, A und B):</b> Auch nach erfolgreicher Operation bleibt meist ein Teil der Aorta gespalten. Deshalb: Betablocker als Basis, dazu ACE-Hemmer/Sartan oder Kalziumantagonist; Ziel unter 130/80 mmHg (ESC 2024: systolisch 120–129 mmHg, wenn verträglich). Statin bei Atherosklerose, Rauchstopp, kein Kokain, kein schweres Heben mit Pressen. <b>Fluorchinolone</b> (z. B. Ciprofloxacin) meiden: Sie erhöhen das Risiko für Aneurysma und Dissektion (Rote-Hand-Brief 2018). Eine mechanische Aortenklappe braucht lebenslang Phenprocoumon.</p>
-<p class="kt"><b>Merke:</b> Dissektion ist nach der Akutphase eine chronische Krankheit: Betablocker, Blutdruck unter 130/80, Bildkontrollen – lebenslang.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft es ab, wenn ein Patient mit Verdacht auf Dissektion in ein Krankenhaus <b>ohne</b> eigene Herzchirurgie kommt – das ist der häufigste Fall für Berufsanfänger.</p>
-<p><b>Schritt 1 – Triage:</b> Die Pflegekraft der Zentralen Notaufnahme stuft den Patienten nach dem Manchester-Triage-System als rot (sofort) oder orange (binnen 10 Minuten) ein und bringt ihn in den Schockraum oder auf einen Monitorplatz.</p>
-<p><b>Schritt 2 – die ersten 10 Minuten:</b> Sie arbeiten nach ABCDE und verteilen die Aufgaben laut: „Bitte Monitor, 12-Kanal-EKG, zwei große Zugänge, Blutdruck an beiden Armen, Labor mit Gerinnung, Laktat und Kreuzblut. Fünf Milligramm Morphin aufziehen, ich gebe es fraktioniert.“ Die Pflege klebt das EKG und nimmt Blut ab, Sie befragen und untersuchen, dann schallen Sie kurz das Herz.</p>
-<p><b>Schritt 3 – Oberarzt anrufen, schon beim Verdacht:</b> Warten Sie nicht auf das CT. Beispiel nach dem SBAR-Schema (Situation, Hintergrund, Einschätzung, Empfehlung): „Hier ist … aus der Notaufnahme. Ich habe einen 61-jährigen Patienten mit Verdacht auf akute Aortendissektion: schlagartiger reißender Brustschmerz seit 40 Minuten, wandert in den Rücken. Bekannte Hypertonie, Tabletten abgesetzt. Blutdruck rechts 178, links 142 systolisch, neues Diastolikum, EKG ohne ST-Hebung. ADD-Risk-Score 2. Ich habe Morphin gegeben, Esmolol läuft an, das CT ist angemeldet. Bitte kommen Sie dazu.“</p>
-<p class="kt"><b>Merke:</b> Oberarzt sofort beim Verdacht rufen, nicht erst nach dem CT-Befund.</p>
-<p><b>Schritt 4 – CT mit Begleitung:</b> Sie fahren mit und schauen mit dem Radiologen direkt am Bildschirm. Der mündliche Befund „Ascendens beteiligt?“ genügt für den nächsten Anruf.</p>
-<p><b>Schritt 5 – Weiche:</b></p>
-<ul><li><b>Typ A:</b> Der Oberarzt ruft die nächste Herzchirurgie an, die CT-Bilder werden elektronisch übertragen. Die Leitstelle organisiert eine <b>Notfallverlegung mit Notarzt</b> (Rettungswagen oder Hubschrauber). Mitgegeben werden: Bilder, Arztbrief oder Verlegungsbericht, Labor, Blutgruppe, Uhrzeiten, laufende Medikamente mit Dosis, Telefonnummer der Angehörigen. Nichts nachuntersuchen, was die Abfahrt verzögert.</li>
-<li><b>Typ B:</b> Aufnahme auf die <b>Intensivstation</b>, Rücksprache mit einem Gefäß- oder Aortenzentrum. Dort: arterielle Blutdruckmessung über eine Kanüle in der A. radialis des Arms mit dem höheren Druck, Blasenkatheter mit stündlicher Urinmenge, regelmäßig Pulse, Bauch, Neurologie und Laktat kontrollieren. Nach Stabilisierung schrittweise Umstellung auf Tabletten, Kontroll-CT vor Entlassung und sofort bei neuem Schmerz.</li></ul>
-<p class="kt"><b>Merke:</b> Typ A → Verlegung in die Herzchirurgie mit Notarzt, Bilder vorausschicken. Typ B → Intensivstation und Kontakt zum Aortenzentrum.</p>
-<p><b>Schritt 6 – Gespräch und Einwilligung:</b> „Herr M., wir haben die Ursache Ihrer Schmerzen gefunden. In der Hauptschlagader ist die Innenwand eingerissen. Das ist lebensgefährlich und muss sofort operiert werden. Dafür bringen wir Sie mit dem Hubschrauber in eine Herzklinik. Sie bekommen weiter Schmerzmittel, und ein Arzt ist die ganze Zeit bei Ihnen. Sollen wir jemanden anrufen?“ Die Aufklärung über die Operation macht der Operateur. Im Notfall darf sie sehr kurz sein. Ist der Patient bewusstlos und kein Vertreter erreichbar, wird nach dem <b>mutmaßlichen Willen</b> gehandelt (§ 630d BGB); eine bekannte Patientenverfügung ist zu beachten.</p>
-<p><b>Schritt 7 – Dokumentation:</b> Schmerzbeginn, Ankunft, Blutdruck an beiden Armen, Pulse und Neurologie, Score, Zeitpunkt von EKG, CT und Befund, Medikamente mit Dosis und Uhrzeit, wer wann informiert wurde, Inhalt der Aufklärung.</p>
-<p><b>Schritt 8 – Arztbrief und Nachsorge:</b> „Akute Aortendissektion Stanford B, unkompliziert. Wir empfehlen: Metoprololsuccinat 95 mg 1-0-1, Ramipril 5 mg 1-0-0, Zielblutdruck systolisch 120–129 mmHg, häusliche Blutdruckmessung. CT- oder MRT-Kontrolle in der Gefäßambulanz nach 1, 6 und 12 Monaten, danach jährlich. Fluorchinolone meiden. Bei erneutem Schmerz sofort 112.“ Danach oft Anschlussrehabilitation. Bei Patienten unter etwa 60 Jahren, auffälliger Familie oder Marfan-Zeichen: genetische Beratung und Ultraschall der Aorta bei Verwandten ersten Grades.</p>
-<p class="kt"><b>Merke:</b> Entlassung nur mit Blutdruckziel, festen Bildterminen (1, 6, 12 Monate, dann jährlich), Notfallhinweis und – bei Jüngeren – Familienuntersuchung.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Woran Sie ihn erkennen</th><th>Was Sie tun</th></tr>
-<tr><td><b>Perikardtamponade</b> (Typ A)</td><td>Hypotonie, gestaute Halsvenen, leise Herztöne; im Echo Erguss mit eingedrückter rechter Kammer</td><td>sofort Operation. Eine Punktion ist nur eine <b>Notbrücke</b> bei drohendem Kreislaufstillstand: wenige Milliliter ablassen, bis der Kreislauf gerade reicht. Zu viel Entlastung lässt den Druck hochschnellen und die Blutung zunehmen.</td></tr>
-<tr><td><b>Ruptur</b></td><td>erneuter stärkster Schmerz, Schock, Hämoglobin fällt, Blut im Pleuraraum oder Bauch</td><td>Massivtransfusion, Typ A Operation, Typ B TEVAR</td></tr>
-<tr><td><b>Akute Aorteninsuffizienz</b> (Typ A)</td><td>Lungenödem, Diastolikum, niedriger Druck</td><td>Operation; Betablocker sehr vorsichtig oder gar nicht</td></tr>
-<tr><td><b>Myokardinfarkt</b> (Typ A)</td><td>ST-Hebung, Troponin</td><td>Operation mit Wiederherstellung der Koronardurchblutung, ggf. Bypass; keine Lyse</td></tr>
-<tr><td><b>Schlaganfall</b></td><td>Halbseitenzeichen, Bewusstseinsstörung</td><td>keine Lyse; rasche Operation nach Entscheidung der Herzchirurgie</td></tr>
-<tr><td><b>Mesenterialischämie</b></td><td>Bauchschmerz, Laktatanstieg</td><td>Entry verschließen, ggf. Gefäß stenten, Viszeralchirurgie hinzuziehen</td></tr>
-<tr><td><b>Nieren- oder Beinischämie</b></td><td>Urinmenge unter 0,5 ml/kg/h; kaltes, pulsloses Bein</td><td>Typ B gilt damit als kompliziert → TEVAR; Bein: Kompartmentsyndrom beachten</td></tr>
-<tr><td><b>Paraplegie</b> (Krankheit oder nach TEVAR)</td><td>Beine schwach oder taub</td><td>sofort melden: Blutdruck anheben, Liquordrainage (Hirnwasser ablassen senkt den Druck im Wirbelkanal), Neurologie</td></tr></table>
-<p class="kt"><b>Merke:</b> Neuer Schmerz, Blutdruckabfall oder ein neuer Ausfall bei bekannter Dissektion = Fortschreiten oder Ruptur → Oberarzt sofort, erneute Bildgebung, Eingriff.</p>
-<p><b>Spätfolgen:</b> Das falsche Lumen kann sich über Jahre zu einem Aneurysma ausweiten und reißen. Etwa 30–60 % der Patienten leben 10 Jahre nach einer akuten Dissektion. Darum sind Blutdruck und Bildkontrollen keine Formsache.</p>
-<p><b>Vorbeugen:</b> Blutdruck behandeln und ein bekanntes Ascendensaneurysma rechtzeitig operieren: in der Regel ab 55 mm, beim Marfan-Syndrom ab 50 mm, mit weiteren Risikofaktoren schon ab 45 mm. Beim Marfan-Syndrom bremsen Betablocker oder Sartane die Erweiterung. (Bauchaorta → Thema Aortenaneurysma.)</p>
-<p class="kt"><b>Merke:</b> Ascendens elektiv operieren ab 55 mm, bei Marfan ab 50 mm (mit Risikofaktoren 45 mm) – bevor sie reißt.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p>Das Thema kommt meist als Fall („plötzlicher Schmerz zwischen den Schulterblättern“) oder als Falle beim Brustschmerz („Und was müssen Sie vor Heparin ausschließen?“). Die Prüfer erwarten, dass Sie die Gefahr sofort nennen und in der richtigen Reihenfolge handeln.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Was ist eine Aortendissektion?“</td><td>Intimaeinriss → Blut in der Media → wahres und falsches Lumen → Ruptur, Malperfusion</td></tr>
-<tr><td>„Wie teilen Sie ein?“</td><td>Stanford A/B nach Beteiligung der Ascendens, DeBakey I–III, Zeit (14/90 Tage) – und was es für die Therapie heißt</td></tr>
-<tr><td>„Wie gehen Sie vor?“</td><td>ABCDE, Monitor, Zugänge → RR beidseits, Pulse, EKG, Echo → Morphin, Betablocker → CTA → Oberarzt/Herzchirurgie</td></tr>
-<tr><td>„Welche Zielwerte?“</td><td>Frequenz unter 60/min, systolisch 100–120 mmHg; Betablocker zuerst (Reflextachykardie!)</td></tr>
-<tr><td>„Therapie Typ A und Typ B?“</td><td>A: Notfall-OP. B: unkompliziert konservativ, Hochrisiko subakut TEVAR erwägen, kompliziert TEVAR</td></tr>
-<tr><td>„Unterschied zum Infarkt?“</td><td>Beginn, Pulse, Diastolikum; ST-Hebung beweist den Infarkt nicht</td></tr></table>
-<p class="kt"><b>Merke:</b> Drei Sätze retten die Prüfung: „Ich messe an beiden Armen.“ „Ich gebe den Betablocker vor dem Vasodilatator.“ „Typ A ist ein chirurgischer Notfall.“</p>
-<p><b>Typische Fehler:</b> Heparin oder ASS „wie beim Infarkt“ geben; auf D-Dimere oder Kreatinin warten, obwohl der Verdacht hoch ist; wegen normalem Röntgenbild oder gleicher Blutdruckwerte Entwarnung geben; mit Urapidil statt mit dem Betablocker beginnen; einen hypotonen Patienten mit Betablocker behandeln; TEVAR für Typ A nennen; die Nachsorge vergessen.</p>
-<p><b>Wissen aus anderen Fächern, das gern angehängt wird:</b> Herzbeuteltamponade (Innere), Kontraindikationen der Lyse (Neurologie, Kardiologie), Massivtransfusion (Anästhesie), Marfan-Syndrom (Genetik), Betablocker (Pharmakologie).</p>
-<p class="kt"><b>Merke:</b> Erst das Gefährlichste nennen, dann die Reihenfolge, dann die Einzelheiten.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Untersuchungsschema)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ADD-Risk-Score</dt><dd>Aortic Dissection Detection Risk Score</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>CT, CTA</dt><dd>Computertomographie, CT-Angiographie</dd><dt>EACTS/STS</dt><dd>europäische und US-amerikanische Fachgesellschaften für Herz- und Thoraxchirurgie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>GERAADA</dt><dd>deutsches Register für akute Aortendissektion Typ A</dd><dt>HF</dt><dd>Herzfrequenz</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NRS</dt><dd>numerische Rating-Skala (Schmerz 0–10)</dd><dt>RR</dt><dd>Blutdruck (nach Riva-Rocci)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TEE</dt><dd>transösophageale Echokardiographie</dd><dt>TEM</dt><dd>Typ, Entry, Malperfusion</dd><dt>TEVAR</dt><dd>thorakale endovaskuläre Aortenreparatur</dd><dt>TTE</dt><dd>transthorakale Echokardiographie</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
+    { h: '1. Einführung', html: `<p>Bei einer <b>Aortendissektion</b> reißt die innerste Wandschicht der Hauptschlagader (Aorta) ein. Blut dringt in die Wand und spaltet sie der Länge nach.</p>
+<p>Sie ist selten, tötet aber schnell: Die Wand reißt, der Herzbeutel läuft voll oder Arterien werden verschlossen.</p>
+<p><b>Falle:</b> Sie wird oft mit dem Herzinfarkt verwechselt. Dessen Gerinnungshemmung oder Lyse kann hier tödlich bluten.</p>
+<p class="kt"><b>Merke:</b> Bei jedem schlagartigen, stärksten Brust- oder Rückenschmerz an die Dissektion denken.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Abschnitt</th><th>Abgänge</th><th>Folge der Dissektion</th></tr>
+<tr><td><b>Aorta ascendens</b></td><td>Aortenklappe, Herzkranzarterien; liegt <b>im Herzbeutel</b></td><td>Undichte Klappe, Infarkt, Tamponade</td></tr>
+<tr><td><b>Aortenbogen</b></td><td>Truncus brachiocephalicus, A. carotis und A. subclavia links</td><td>Schlaganfall, Synkope, Blutdruckunterschied der Arme</td></tr>
+<tr><td><b>Aorta descendens</b></td><td>Äste zum Rückenmark</td><td>Paraplegie, Blut im Pleuraraum</td></tr>
+<tr><td><b>Aorta abdominalis</b></td><td>Darm-, Nieren-, Beckenarterien</td><td>Darmischämie, Nierenversagen, kaltes Bein</td></tr></table>
+<ul><li><b>Drei Wandschichten:</b> Intima (Innenhaut), Media (elastische Mittelschicht), Adventitia (Außenhülle).</li>
+<li>Das Blut läuft in der Media. Oft hält nur noch die Außenhülle, daher droht die Ruptur.</li>
+<li><b>Laplace-Gesetz:</b> Je weiter und dünner die Aorta, desto größer die Wandspannung.</li></ul>
+<p class="kt"><b>Merke:</b> Wandstress = Druck × Ruckartigkeit (dP/dt) × Zahl der Herzschläge. Der Betablocker senkt alle drei, darum kommt er vor dem Vasodilatator.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Meist trifft hoher Druck auf eine vorgeschädigte Wand:</p>
+<ul><li><b>Druck:</b> Hypertonie (wichtigster Risikofaktor), Kokain, schweres Pressen.</li>
+<li><b>Schwache Wand:</b> Aneurysma, bikuspide Aortenklappe, Entzündung der Aorta, Spätschwangerschaft und Wochenbett.</li>
+<li><b>Erblich, bei Jüngeren:</b> Marfan-, Loeys-Dietz-, vaskuläres Ehlers-Danlos-, Turner-Syndrom. Marfan-Zeichen: Hochwuchs, lange Arme, Arachnodaktylie, Skoliose, verschobene Augenlinse.</li>
+<li><b>Verletzung:</b> Herzkatheter, Herzoperation, Unfall.</li></ul>
+<p><b>Ablauf:</b></p>
+<ol><li>Die Intima reißt ein (<b>Entry</b>).</li>
+<li>Das Blut wühlt sich in der Media weiter.</li>
+<li>Es gibt ein <b>wahres</b> und ein <b>falsches Lumen</b>, dazwischen die Dissektionsmembran.</li>
+<li>Das falsche Lumen findet zurück (<b>Re-Entry</b>), gerinnt oder reißt nach außen.</li></ol>
+<p><b>Malperfusion</b> heißt: Organe bekommen zu wenig Blut, weil die Membran den Gefäßabgang verlegt (dynamisch) oder die Dissektion in die Arterie hineinläuft (statisch).</p>
+<table><tr><th>Einteilung</th><th>Bedeutung</th></tr>
+<tr><td><b>Stanford A</b> (etwa zwei Drittel)</td><td>Ascendens beteiligt, egal wo der Riss beginnt: sofort operieren</td></tr>
+<tr><td><b>Stanford B</b> (etwa ein Drittel)</td><td>Ascendens frei: zunächst Medikamente, bei Komplikation Stentgraft</td></tr>
+<tr><td><b>DeBakey</b></td><td>I: Ascendens bis Descendens; II: nur Ascendens; III: nur Descendens. I und II = A, III = B</td></tr>
+<tr><td><b>TEM</b> <span class="tag new">NEU</span></td><td>Typ (A, B, Non-A-non-B = Bogen beteiligt, Ascendens frei), Entry, Malperfusion</td></tr>
+<tr><td><b>Zeit</b></td><td>Hyperakut &lt; 24 h, akut 1–14 Tage, subakut 15–90 Tage, chronisch &gt; 90 Tage</td></tr></table>
+<p><b>Akutes Aortensyndrom:</b> Dazu gehören auch das <b>intramurale Hämatom</b> (Blut in der Wand ohne sichtbaren Riss) und das <b>penetrierende Aortenulkus</b>. Behandelt wird nach denselben Grundsätzen.</p>
+<p class="kt"><b>Merke:</b> A = Ascendens = akute Operation. B = Betablocker, bei Komplikation Stentgraft.</p>` },
+    { h: '4. Klinik', html: `<p>Der Schmerz beginnt <b>schlagartig</b>, ist <b>sofort maximal</b> und reißend, „wie ein Messerstich“. Beim Infarkt steigert er sich eher über Minuten.</p>
+<p><b>Ort:</b> hinter dem Brustbein (Ascendens), Hals und Kiefer (Bogen), zwischen den Schulterblättern (Descendens), Bauch (Bauchaorta). Wandert der Schmerz, läuft der Riss weiter.</p>
+<table><tr><th>Zeichen</th><th>Warum?</th></tr>
+<tr><td>Blutdruckdifferenz der Arme &gt; 20 mmHg, fehlender Puls</td><td>Arterienabgang eingeengt</td></tr>
+<tr><td>Luftnot, neues Diastolikum</td><td>Akute Aorteninsuffizienz, Lungenödem</td></tr>
+<tr><td>Hypotonie, gestaute Halsvenen, Pulsus paradoxus</td><td>Perikardtamponade</td></tr>
+<tr><td>ST-Hebung, Troponin hoch</td><td>Koronarabgang verlegt, meist rechts</td></tr>
+<tr><td>Halbseitenlähmung, Synkope</td><td>Halsschlagader betroffen; Synkope auch bei Tamponade</td></tr>
+<tr><td>Beide Beine gelähmt</td><td>Rückenmarksarterien zu</td></tr>
+<tr><td>Starker Bauchschmerz, weicher Bauch, Laktat hoch</td><td>Darmischämie</td></tr>
+<tr><td>Wenig Urin; kaltes Bein</td><td>Nieren- oder Beckenarterie zu</td></tr>
+<tr><td>Heiserkeit, Horner-Syndrom</td><td>Aorta drückt auf Nerven</td></tr></table>
+<p>Oft ist der Blutdruck sehr hoch. Ein <b>niedriger</b> Wert ist ein Alarmzeichen, kann aber täuschen, wenn Sie am schlecht durchbluteten Arm messen. Selten fehlt Schmerz.</p>
+<p class="kt"><b>Merke:</b> Brustschmerz <b>plus</b> Ausfall an anderer Stelle = Dissektion, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<p>Fragen Sie <b>gleichzeitig</b> mit Monitor, Zugang und Untersuchung.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Was haben Sie gemacht, als der Schmerz kam? War er sofort am stärksten?“</td><td>Sofort maximal: Dissektion. Zunehmend: eher Infarkt</td></tr>
+<tr><td>„Drückend, stechend oder reißend? Wie stark von 0 bis 10?“</td><td>Reißend, 10 von 10</td></tr>
+<tr><td>„Ist der Schmerz gewandert?“</td><td>Riss läuft weiter</td></tr>
+<tr><td>„Waren Sie bewusstlos? Lähmung, Sprachprobleme? Arm oder Bein kalt?“</td><td>Malperfusion</td></tr>
+<tr><td>„Hoher Blutdruck? Tabletten abgesetzt? Erweiterte Hauptschlagader, Klappenfehler, Herzkatheter?“</td><td>Risikofaktoren</td></tr>
+<tr><td>„Ist in der Familie jemand jung oder plötzlich gestorben? Marfan-Syndrom?“</td><td>Erbliche Krankheit</td></tr>
+<tr><td>„Ich frage das alle: Haben Sie Kokain genommen?“</td><td>Druckspitze; Vorsicht mit Betablocker</td></tr>
+<tr><td>„Schwanger oder kürzlich entbunden?“</td><td>Risiko, Strahlung</td></tr>
+<tr><td>„Blutverdünner? Welche, wann zuletzt? Allergie? Letzte Mahlzeit?“</td><td>CT und Operation vorbereiten</td></tr></table>
+<p><b>In die Akte:</b> „Seit 14:10 Uhr perakuter, reißender retrosternaler Schmerz, NRS 10/10, nach interskapulär wandernd.“</p>
+<p class="kt"><b>Merke:</b> Drei Pflichtfragen: Schlagartig? Wie fühlt er sich an? Gewandert?</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Zuerst ABCDE und Vitalwerte, dann in 3–5 Minuten am Monitor:</p>
+<ol><li><b>Blutdruck an beiden Armen</b> direkt nacheinander. Über 20 mmHg systolisch Unterschied ist verdächtig. Behandelt wird nach dem <b>höheren</b> Wert.</li>
+<li><b>Pulse</b> im Seitenvergleich: A. carotis (nie beidseits gleichzeitig), A. radialis, A. femoralis, Füße.</li>
+<li><b>Halsvenen</b> bei 45°: gestaut und Hypotonie = Tamponade; flach und Hypotonie = Blutverlust.</li>
+<li><b>Pulsus paradoxus:</b> Systolischer Abfall über 10 mmHg beim Einatmen spricht für Tamponade.</li>
+<li><b>Herz</b> vorgebeugt in Ausatmung am Erb-Punkt: leises Diastolikum = Aorteninsuffizienz, leise Töne = Erguss.</li>
+<li><b>Lunge und Bauch:</b> Rasseln = Lungenödem, Dämpfung links = Hämatothorax, starker Schmerz bei weichem Bauch = Darmischämie.</li>
+<li><b>Neurologie:</b> Lächeln, Arme vorhalten, sprechen, Beine heben, Pupillen.</li>
+<li><b>Körperbau und Narben:</b> Marfan-Zeichen, frühere Herzoperation.</li></ol>
+<p class="kt"><b>Merke:</b> Ein normaler Befund schließt die Dissektion <b>nicht</b> aus.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – ADD-Risk-Score</b>, je Gruppe höchstens 1 Punkt:</p>
+<table><tr><th>Gruppe</th><th>Beispiele</th></tr>
+<tr><td><b>Risikoerkrankung</b> (1)</td><td>Marfan-Syndrom, Aortenerkrankung in der Familie, Aortenklappenerkrankung, thorakales Aneurysma, kürzlicher Eingriff an der Aorta</td></tr>
+<tr><td><b>Schmerz</b> (1)</td><td>Schlagartig, sehr stark oder reißend</td></tr>
+<tr><td><b>Untersuchung</b> (1)</td><td>Pulsdefizit, Blutdruckdifferenz, neurologischer Ausfall oder neues Diastolikum mit Schmerz, Schock</td></tr></table>
+<ul><li><b>0–1 Punkt:</b> D-Dimere. Unter 500 ng/ml ist eine Dissektion sehr unwahrscheinlich, darüber CT-Angiographie.</li>
+<li><b>2–3 Punkte oder instabil:</b> sofort Bildgebung, nicht auf D-Dimere warten.</li>
+<li><b>Grenzen:</b> D-Dimere sind auch bei Embolie, Infekt, Tumor hoch und können beim intramuralen Hämatom falsch niedrig sein. Hypertonie zählt im Score <b>nicht</b>.</li></ul>
+<p><b>Schritt 2 – CT-Angiographie (CTA)</b>, Methode der Wahl, weil sie schnell alles zeigt:</p>
+<ul><li><b>In der Radiologie anrufen:</b> „Verdacht auf akute Aortendissektion, Thorax–Abdomen–Becken, sofort, EKG-getriggert.“ Sonst verwackelt die Ascendens und täuscht eine Membran vor.</li>
+<li><b>Vorher:</b> großer Zugang (am besten rechter Arm), Allergie, Schilddrüse, Schwangerschaft erfragen. <b>Nicht auf das Kreatinin warten.</b></li>
+<li><b>Begleitung:</b> Arzt, Monitor, Perfusor, Notfallkoffer.</li>
+<li><b>Befund:</b> zwei Lumina mit Membran. Fragen: Ascendens beteiligt? Entry? Welche Äste aus dem falschen Lumen? Erguss? Durchmesser?</li></ul>
+<table><tr><th>Daneben</th><th>Was es zeigt</th></tr>
+<tr><td><b>12-Kanal-EKG</b> (in 10 Minuten)</td><td>Infarkt? ST-Hebung schließt Dissektion nicht aus</td></tr>
+<tr><td><b>TTE</b> am Bett</td><td>Erguss, undichte Klappe, weite Wurzel. Normal schließt nichts aus</td></tr>
+<tr><td><b>TEE</b></td><td>Sehr genau; wenn zu instabil fürs CT, und im OP</td></tr>
+<tr><td><b>MRT</b></td><td>Dauert zu lange; für die Nachsorge</td></tr>
+<tr><td><b>Röntgen-Thorax</b></td><td>Breites Mediastinum, oft normal; keine Zeit verlieren</td></tr>
+<tr><td><b>Labor</b></td><td>Blutbild, Gerinnung, Kreatinin, Troponin, CK, LDH, CRP, Laktat/BGA, <b>Kreuzblut</b></td></tr></table>
+<p><b>ST-Hebung plus Pulsdifferenz oder neurologischer Ausfall:</b> erst die Aorta ansehen. Bis dahin kein Heparin, kein P2Y12-Hemmer, keine Lyse. Der Oberarzt entscheidet mit der Kardiologie.</p>
+<p class="kt"><b>Merke:</b> Score ab 2 = sofort CTA. Keine andere Untersuchung darf sie verzögern.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Schmerz</th><th>Merkmal</th><th>Test</th></tr>
+<tr><td><b>Aortendissektion</b></td><td>Schlagartig, reißend, wandernd</td><td>Pulsdefizit, RR-Differenz, Diastolikum</td><td>CTA</td></tr>
+<tr><td><b>Akutes Koronarsyndrom</b></td><td>Drückend, zunehmend, Arm/Kiefer</td><td>Pulse seitengleich</td><td>EKG, Troponin</td></tr>
+<tr><td><b>Lungenembolie</b></td><td>Plötzlich, oft atemabhängig</td><td>Hypoxie, TVT-Zeichen</td><td>D-Dimere, CT</td></tr>
+<tr><td><b>Spannungspneumothorax</b></td><td>Plötzlich, einseitig</td><td>Kein Atemgeräusch, gestaute Halsvenen</td><td>Klinisch, sofort entlasten</td></tr>
+<tr><td><b>Perikarditis</b></td><td>Stechend, besser im Vorbeugen</td><td>Reiben, ST-Hebung fast überall</td><td>EKG, Echo</td></tr>
+<tr><td><b>Ösophagusruptur</b></td><td>Nach heftigem Erbrechen</td><td>Hautemphysem, Fieber</td><td>CT</td></tr>
+<tr><td><b>Rupturiertes Bauchaortenaneurysma</b></td><td>Bauch, Flanke, Rücken</td><td>Pulsierender Tumor, Schock</td><td>Sonographie, CTA</td></tr>
+<tr><td><b>Schlaganfall</b></td><td>Meist keiner</td><td><b>Mit</b> Brust- oder Nackenschmerz: Dissektion?</td><td>CT mit Gefäßen ab Aortenbogen</td></tr></table>
+<p class="kt"><b>Merke:</b> Vor jeder Lyse (Infarkt oder Schlaganfall) kurz an die Aorta denken.</p>` },
+    { h: '9. Therapie', html: `<p><b>Sofort bei A und B</b>, in dieser Reihenfolge und parallel zur Diagnostik. Beim Typ A verzögert sie nie die Operation.</p>
+<table><tr><th>Schritt</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>1. Schmerz:</b> Morphin</td><td>2–5 mg i.v. langsam, alle 5–10 Minuten wiederholbar</td><td>Atemdepression: Naloxon bereithalten</td></tr>
+<tr><td><b>2. Frequenz:</b> Esmolol <i>oder</i> Metoprolol</td><td>Esmolol 0,5 mg/kg i.v. über 1 Minute, dann 50–200 µg/kg/min; Metoprolol 5 mg langsam i.v., bis 15 mg</td><td>Nicht bei Bradykardie, AV-Block II.–III. Grades, kardiogenem Schock, schwerem Asthma. Vorsicht bei schwerer Aorteninsuffizienz</td></tr>
+<tr><td><b>Ersatz bei Betablocker-Verbot:</b> Verapamil</td><td>2,5–5 mg langsam i.v.</td><td><b>Nicht</b> mit Betablocker, nicht bei schlechter Pumpfunktion</td></tr>
+<tr><td><b>3. Blutdruck:</b> Urapidil, erst wenn die Frequenz sinkt</td><td>12,5–25 mg langsam i.v., dann Perfusor (etwa 9 mg/h)</td><td>Nie ohne vorherigen Betablocker. Alternative Nitroglycerin: nicht nach PDE-5-Hemmern</td></tr></table>
+<ul><li><b>Ziel:</b> Frequenz &lt; 60/min, systolisch 100–120 mmHg, möglichst in der ersten Stunde, solange die Organe durchblutet sind. (EACTS/STS 2024: 60–80/min erlaubt.)</li>
+<li><b>Warum Betablocker zuerst?</b> Weite Gefäße lösen eine Reflextachykardie aus, und der steilere Druckanstieg reißt die Wand weiter auf.</li>
+<li><b>Verboten:</b> Heparin, ASS, P2Y12-Hemmer, Lyse. Nimmt der Patient Gerinnungshemmer, die Aufhebung mit Herzchirurgie und Anästhesie besprechen.</li>
+<li><b>Hypotonie: keine Betablocker.</b> Tamponade und Blutung im Ultraschall suchen, vorsichtig Volumen, Blutkonserven, Operationsteam.</li></ul>
+<p><b>Stanford A: sofortige Operation.</b> Ohne sie sterben anfangs etwa 0,5 % der Patienten pro Stunde <span class="tag new">NEU</span>. An der Herz-Lungen-Maschine wird die Ascendens durch eine Prothese ersetzt, die Klappe erhalten oder ersetzt. Der GERAADA-Score schätzt das Operationsrisiko.</p>
+<table><tr><th>Stanford B</th><th>Vorgehen</th></tr>
+<tr><td><b>Kompliziert:</b> Ruptur, Malperfusion, nicht beherrschbarer Schmerz oder Blutdruck, rasches Wachstum</td><td><b>TEVAR</b> sofort: Der Stentgraft verschließt den Entry</td></tr>
+<tr><td><b>Hochrisiko:</b> Descendens &gt; 40 mm, falsches Lumen &gt; 22 mm, Entry &gt; 10 mm oder innen am Bogen</td><td>Medikamente, TEVAR subakut (etwa Tag 14 bis 90) erwägen <span class="tag new">NEU</span></td></tr>
+<tr><td><b>Unkompliziert</b></td><td>Medikamente, Überwachung, Kontroll-CT</td></tr></table>
+<p><b>TEVAR</b> ist eine Gefäßprothese über die Leistenarterie. Risiken: Querschnittslähmung, Schlaganfall, Endoleck (undichte Prothese), neuer Riss, Nierenschaden.</p>
+<p><b>Lebenslang:</b> Betablocker, dazu ACE-Hemmer/Sartan oder Kalziumantagonist, Ziel &lt; 130/80 mmHg (ESC 2024: systolisch 120–129). Rauchstopp, kein schweres Pressen, <b>keine Fluorchinolone</b>. Mechanische Klappe: Phenprocoumon.</p>
+<p class="kt"><b>Merke:</b> Morphin → Betablocker → Vasodilatator. Frequenz &lt; 60/min, systolisch 100–120 mmHg.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage</b> rot oder orange: Schockraum oder Monitorplatz.</li>
+<li><b>Erste 10 Minuten:</b> „Monitor, EKG, zwei große Zugänge, Blutdruck an beiden Armen, Labor mit Gerinnung, Laktat, Kreuzblut. Morphin aufziehen.“ Dann kurz das Herz schallen.</li>
+<li><b>Oberarzt schon beim Verdacht anrufen</b> (SBAR): „61-jähriger Patient, reißender Brustschmerz seit 40 Minuten, wandernd. RR rechts 178, links 142, neues Diastolikum, ADD-Risk-Score 2. Esmolol läuft, CT angemeldet. Bitte kommen Sie.“</li>
+<li><b>CT begleiten</b> und gleich fragen: „Ascendens beteiligt?“</li>
+<li><b>Typ A:</b> Herzchirurgie anrufen, Bilder senden, <b>Notfallverlegung mit Notarzt</b>. Befunde, Uhrzeiten, Medikamente mit Dosis mitgeben. Nichts darf die Abfahrt verzögern.</li>
+<li><b>Typ B:</b> Intensivstation, Kontakt zum Aortenzentrum. Arterielle Druckmessung, stündliche Urinmenge, Pulse, Bauch, Neurologie, Laktat. Sofort CT bei neuem Schmerz.</li>
+<li><b>Aufklären:</b> „In der Hauptschlagader ist die Innenwand eingerissen. Das ist lebensgefährlich und muss sofort operiert werden. Ein Arzt bleibt bei Ihnen.“</li>
+<li><b>Einwilligung:</b> Der Operateur klärt auf. Bei Bewusstlosen ohne Vertreter handelt man nach dem mutmaßlichen Willen (§ 630d BGB); Patientenverfügung beachten.</li>
+<li><b>Arztbrief:</b> Blutdruckziel, CT oder MRT nach 1, 6 und 12 Monaten, dann jährlich. Bei Schmerz 112. Unter etwa 60 Jahren oder bei Marfan-Zeichen: Genetik und Aorten-Ultraschall bei Verwandten ersten Grades.</li></ol>
+<p class="kt"><b>Merke:</b> Oberarzt beim Verdacht rufen, nicht erst nach dem CT.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Erkennen</th><th>Tun</th></tr>
+<tr><td><b>Perikardtamponade</b> (A)</td><td>Hypotonie, gestaute Halsvenen, leise Herztöne</td><td>Sofort Operation. Punktion nur als Notbrücke bei drohendem Kreislaufstillstand, wenige Milliliter: Zu viel Entlastung verstärkt die Blutung</td></tr>
+<tr><td><b>Ruptur</b></td><td>Neuer stärkster Schmerz, Schock, Hämoglobin fällt</td><td>Massivtransfusion; A Operation, B TEVAR</td></tr>
+<tr><td><b>Akute Aorteninsuffizienz</b> (A)</td><td>Lungenödem, Diastolikum</td><td>Operation; Betablocker sehr vorsichtig oder gar nicht</td></tr>
+<tr><td><b>Infarkt</b> (A)</td><td>ST-Hebung, Troponin</td><td>Operation, ggf. Bypass; <b>keine Lyse</b></td></tr>
+<tr><td><b>Schlaganfall</b></td><td>Halbseitenzeichen</td><td><b>Keine Lyse</b>; Herzchirurgie entscheidet</td></tr>
+<tr><td><b>Darmischämie</b></td><td>Bauchschmerz, Laktat steigt</td><td>Entry verschließen, Viszeralchirurgie</td></tr>
+<tr><td><b>Nieren- oder Beinischämie</b></td><td>Urin &lt; 0,5 ml/kg/h; pulsloses Bein</td><td>Typ B ist damit kompliziert: TEVAR</td></tr>
+<tr><td><b>Paraplegie</b></td><td>Beine schwach oder taub</td><td>Blutdruck anheben, Liquordrainage, Neurologie</td></tr></table>
+<p><b>Spätfolge:</b> Das falsche Lumen kann zum Aneurysma werden. <b>Vorbeugen:</b> Ascendensaneurysma operieren ab 55 mm, bei Marfan ab 50 mm (mit weiteren Risikofaktoren ab 45 mm).</p>
+<p class="kt"><b>Merke:</b> Neuer Schmerz, Blutdruckabfall oder neuer Ausfall = Oberarzt sofort, neue Bildgebung.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> ABCDE, Monitor, Zugänge → RR beidseits, Pulse, EKG, Echo → Morphin, Betablocker → CTA → Oberarzt und Herzchirurgie → Typ A Operation, Typ B Medikamente oder TEVAR → Nachsorge.</p>
+<ul><li>„Definition?“ – Intimaeinriss, Blut in der Media, wahres und falsches Lumen.</li>
+<li>„Unterschied zum Infarkt?“ – Beginn, Pulse, Diastolikum. ST-Hebung beweist den Infarkt nicht.</li></ul>
+<p><b>Häufige Fehler:</b> Heparin oder ASS geben, bei hohem Verdacht auf D-Dimere oder Kreatinin warten, Urapidil vor dem Betablocker, Betablocker bei Hypotonie, TEVAR für Typ A.</p>
+<p class="kt"><b>Merke:</b> „Ich messe an beiden Armen. Ich gebe den Betablocker vor dem Vasodilatator. Typ A ist ein chirurgischer Notfall.“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Untersuchungsschema)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ADD-Risk-Score</dt><dd>Aortic Dissection Detection Risk Score</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>CT, CTA</dt><dd>Computertomographie, CT-Angiographie</dd><dt>EACTS/STS</dt><dd>europäische und US-amerikanische Fachgesellschaften für Herz- und Thoraxchirurgie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>GERAADA</dt><dd>deutsches Register für akute Aortendissektion Typ A</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NRS</dt><dd>numerische Rating-Skala (Schmerz 0–10)</dd><dt>RR</dt><dd>Blutdruck (nach Riva-Rocci)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TEE</dt><dd>transösophageale Echokardiographie</dd><dt>TEM</dt><dd>Typ, Entry, Malperfusion</dd><dt>TEVAR</dt><dd>thorakale endovaskuläre Aortenreparatur</dd><dt>TTE</dt><dd>transthorakale Echokardiographie</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Ursachen', points: [

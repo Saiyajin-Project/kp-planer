@@ -14,195 +14,174 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 101–102', '444 S. 166', 'EKG-Kurs S. 121–127', 'Radiologie und Strahlenschutz S. 18', '50 EKG-Fälle S. 45–48, 116–118, 143, 167, 176–179, 196–199'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Ein <b>Herzschrittmacher</b> ist ein kleines, batteriebetriebenes Gerät, das unter die Haut unterhalb des Schlüsselbeins eingesetzt wird und über eine oder mehrere <b>Sonden</b> (Elektroden, „Kabel“) mit dem Herzen verbunden ist. Er tut zwei Dinge: Er <b>hört</b> ständig zu, ob das Herz selbst schlägt (Wahrnehmung, englisch <i>Sensing</i>), und er <b>gibt einen elektrischen Impuls ab</b>, wenn das Herz zu langsam ist oder eine Pause macht (Stimulation, englisch <i>Pacing</i>). Der klassische Schrittmacher behandelt also <b>zu langsame</b> Herzrhythmen (Bradykardien).</p>
-<p class="kt"><b>Merke:</b> Ein Schrittmacher nimmt wahr und stimuliert nur bei Bedarf – er ist die Therapie der symptomatischen, nicht behebbaren Bradykardie.</p>
-<p>Zur selben Gerätefamilie gehören der <b>implantierbare Kardioverter-Defibrillator (ICD)</b>, der lebensgefährlich <b>schnelle</b> Kammerrhythmen erkennt und beendet, und die <b>kardiale Resynchronisationstherapie (CRT)</b>, die bei schwacher linker Kammer mit Linksschenkelblock beide Kammern wieder gleichzeitig schlagen lässt. Oberbegriff in Arztbriefen: „kardiales implantierbares elektronisches Gerät“ (englisch <i>CIED</i>).</p>
-<p><b>Warum das Thema für Sie wichtig ist:</b> In Deutschland werden jedes Jahr rund 75.000 Schrittmacher und über 20.000 ICD neu eingesetzt; viele Patienten auf jeder internistischen, chirurgischen oder geriatrischen Station tragen eines dieser Geräte. Sie selbst implantieren nicht – das macht der Kardiologe oder Herzchirurg. Aber Sie müssen <b>erkennen, wann ein Patient einen Schrittmacher braucht</b>, ein <b>Schrittmacher-EKG lesen</b>, <b>Gerätekomplikationen bemerken</b> und wissen, was vor einer <b>Operation, einer MRT oder einer Reanimation</b> zu beachten ist. Genau danach fragt der Prüfer.</p>
-<p class="kt"><b>Merke:</b> Schrittmacher (gegen zu langsam), ICD (gegen lebensgefährlich schnell), CRT (gegen ungleichzeitige Kammern bei Herzschwäche).</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Das Reizleitungssystem in einem Satz:</b> Der Sinusknoten im rechten Vorhof gibt den Takt vor (normal 60–100/min), die Erregung läuft über die Vorhöfe zum AV-Knoten, wird dort kurz verzögert (damit die Vorhöfe die Kammern erst füllen), dann über His-Bündel, rechten und linken Tawara-Schenkel und Purkinje-Fasern schnell und gleichzeitig in beide Kammern geleitet. Fällt der Sinusknoten aus, springen tiefere Zentren als <b>Ersatzrhythmus</b> ein – je tiefer, desto langsamer und unzuverlässiger (AV-Knoten etwa 40–60/min mit schmalem QRS, Kammer etwa 20–40/min mit breitem QRS).</p>
-<p class="kt"><b>Merke:</b> Je tiefer der Ersatzrhythmus, desto langsamer, breiter und gefährlicher.</p>
-<p><b>Aufbau eines Schrittmachers:</b> Das <b>Aggregat</b> (Batterie plus Elektronik, etwa so groß wie eine Streichholzschachtel) liegt in einer Hauttasche links oder rechts unter dem Schlüsselbein. Die Sonden werden über eine Vene (V. cephalica, V. axillaris oder V. subclavia) unter Röntgendurchleuchtung zum Herzen vorgeschoben: in das rechte Herzohr (Vorhofsonde) und/oder an die Spitze bzw. das Septum der rechten Kammer (Kammersonde). Bei CRT kommt eine dritte Sonde über den <b>Koronarsinus</b> an die Seitenwand der linken Kammer. Die Batterie hält meist 8–12 Jahre; dann wird nur das Aggregat getauscht, die Sonden bleiben.</p>
-<p><b>Der Schrittmachercode</b> – die drei Buchstaben, die in jedem Schrittmacherausweis stehen:</p>
-<table><tr><th>Position</th><th>Bedeutung</th><th>Mögliche Buchstaben</th></tr>
-<tr><td>1.</td><td>Wo wird <b>stimuliert</b>?</td><td>A = Atrium (Vorhof), V = Ventrikel (Kammer), D = beide (dual)</td></tr>
-<tr><td>2.</td><td>Wo wird <b>wahrgenommen</b>?</td><td>A, V, D, 0 = nirgends</td></tr>
-<tr><td>3.</td><td>Wie <b>reagiert</b> das Gerät auf eine Eigenaktion?</td><td>I = Inhibierung (Impuls wird unterdrückt), T = Triggerung (Impuls wird ausgelöst), D = beides, 0 = keine Reaktion</td></tr>
-<tr><td>4. (optional)</td><td>Frequenzanpassung</td><td>R = <i>rate response</i>: ein Bewegungssensor erhöht die Frequenz bei Belastung</td></tr></table>
-<p>Ein Tipp aus der Praxis: Lesen Sie den Code <b>von hinten</b>. „VVI“ heißt: Das Gerät wird <b>gehemmt</b> (I), wenn es in der <b>Kammer</b> (V) eine Eigenaktion hört, und stimuliert sonst die <b>Kammer</b> (V). „DDD“ heißt: Es hört in Vorhof und Kammer, stimuliert in beiden und kann hemmen oder – nach einer wahrgenommenen Vorhofaktion – die Kammer nach einer eingestellten Überleitungszeit (AV-Intervall) triggern. So übernimmt es die Aufgabe des AV-Knotens.</p>
-<p class="kt"><b>Merke:</b> Code von hinten lesen: Reaktion – Wahrnehmungsort – Stimulationsort.</p>
+    { h: '1. Einführung', html: `<p>Ein <b>Herzschrittmacher</b> ist ein batteriebetriebenes Gerät unter der Haut am Schlüsselbein. <b>Sonden</b> („Kabel“) verbinden es mit dem Herzen. Er nimmt Eigenaktionen wahr (<i>Sensing</i>) und stimuliert bei zu langsamem Rhythmus oder Pausen (<i>Pacing</i>).</p>
+<p>Oberbegriff im Arztbrief: kardiales implantierbares elektronisches Gerät (<b>CIED</b>).</p>
+<p class="kt"><b>Merke:</b> Schrittmacher gegen zu langsam, Defibrillator (ICD) gegen lebensgefährlich schnell, Resynchronisation (CRT) gegen ungleichzeitige Kammern bei Herzschwäche.</p>` },
+    { h: '2. Grundlagen', html: `<p><b>Reizleitung:</b> Sinusknoten (60–100/min) → AV-Knoten → His-Bündel → Tawara-Schenkel → Purkinje-Fasern. Fällt der Sinusknoten aus, springt ein <b>Ersatzrhythmus</b> ein: AV-Knoten etwa 40–60/min, QRS schmal; Kammer etwa 20–40/min, QRS breit.</p>
+<p><b>Aufbau:</b> Das <b>Aggregat</b> liegt in einer Hauttasche. Die Sonden laufen über eine Vene ins rechte Herzohr und in die rechte Kammer. Die Batterie hält meist 8–12 Jahre, dann wird nur das Aggregat getauscht.</p>
+<table><tr><th>Buchstabe im Code</th><th>Bedeutung</th><th>Möglich</th></tr>
+<tr><td>1.</td><td>Wo <b>stimuliert</b>?</td><td>A = Vorhof, V = Kammer, D = beide</td></tr>
+<tr><td>2.</td><td>Wo <b>wahrgenommen</b>?</td><td>A, V, D, 0 = nirgends</td></tr>
+<tr><td>3.</td><td>Wie <b>reagiert</b> es auf Eigenaktionen?</td><td>I = Inhibierung, T = Triggerung, D = beides, 0 = keine</td></tr>
+<tr><td>4.</td><td>Frequenzanpassung</td><td>R = schneller bei Belastung</td></tr></table>
+<p><b>VVI:</b> stimuliert die Kammer, außer es nimmt dort eine Eigenaktion wahr. <b>DDD:</b> arbeitet in Vorhof und Kammer und ersetzt den AV-Knoten.</p>
 <table><tr><th>System</th><th>Sonden</th><th>Typische Indikation</th></tr>
-<tr><td>VVI(R) – Einkammer, Kammer</td><td>1 Sonde rechte Kammer</td><td>Permanentes Vorhofflimmern mit langsamer Überleitung (Vorhof kann man nicht sinnvoll stimulieren)</td></tr>
-<tr><td>AAI(R) – Einkammer, Vorhof</td><td>1 Sonde rechtes Herzohr</td><td>Reiner Sinusknotendefekt bei sicher intakter AV-Leitung; heute selten</td></tr>
-<tr><td>DDD(R) – Zweikammer</td><td>Vorhof + Kammer</td><td>AV-Block im Sinusrhythmus, Sinusknotensyndrom (Standard)</td></tr>
-<tr><td>VDD – Einsondensystem</td><td>1 Kammersonde mit Ringen im Vorhof</td><td>AV-Block bei gesundem Sinusknoten; selten</td></tr>
-<tr><td>CRT-P / CRT-D</td><td>Vorhof + rechte Kammer + Koronarsinus</td><td>Herzinsuffizienz mit LVEF ≤ 35 % und breitem Linksschenkelblock; „D“ = mit Defibrillator</td></tr>
-<tr><td>ICD (Ein-/Zweikammer)</td><td>Kammersonde mit Schockwendel</td><td>Schutz vor plötzlichem Herztod</td></tr>
-<tr><td>Subkutaner ICD</td><td>Elektrode unter der Haut neben dem Brustbein</td><td>Junge Patienten ohne Bedarf an Schrittmacherfunktion</td></tr>
-<tr><td>Sondenloser Schrittmacher</td><td>keine; Kapsel in der rechten Kammer</td><td>VVI-Indikation, v. a. bei hohem Infektionsrisiko oder schwierigem Venenzugang</td></tr></table>
-<p class="kt"><b>Merke:</b> Vorhofflimmern dauerhaft → VVI; AV-Block oder Sinusknotensyndrom im Sinusrhythmus → DDD.</p>
-<p><b>Neue Verfahren:</b> Beim <b>Conduction-System-Pacing</b> sitzt die Kammersonde im His-Bündel oder im linken Tawara-Schenkel. Dadurch läuft die Erregung über das natürliche Leitungssystem, der QRS-Komplex bleibt schmal. Es wird zunehmend als Alternative zur klassischen rechtsventrikulären Stimulation und zur CRT eingesetzt (ESC 2021 und Konsensuspapiere seit 2023).</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Warum ein Herz einen Schrittmacher braucht:</b> Das Herzzeitvolumen ist Schlagvolumen mal Herzfrequenz. Wird das Herz sehr langsam oder macht es Pausen, sinkt das Herzzeitvolumen, und das Gehirn bekommt zu wenig Blut. Ab etwa 5–10 Sekunden Asystolie wird der Patient bewusstlos (<b>Adams-Stokes-Anfall</b>). Bei länger bestehender Bradykardie entstehen Belastungsschwäche, Schwindel, Herzinsuffizienz und Verwirrtheit.</p>
-<p><b>Die drei häufigsten Ursachen einer Schrittmacherindikation:</b></p>
-<ul><li><b>Sinusknotensyndrom</b> (<i>Sick-Sinus-Syndrom</i>): Der Sinusknoten feuert zu langsam, macht Pausen (SA-Block, Sinusarrest) oder wechselt mit Vorhofflimmern ab (<b>Bradykardie-Tachykardie-Syndrom</b>). Meist degenerativ im Alter.</li>
-<li><b>AV-Block</b>: Die Überleitung vom Vorhof zur Kammer ist gestört. Gefährlich sind AV-Block II° Typ Mobitz und AV-Block III°, weil der Block unterhalb des AV-Knotens liegt und plötzlich in eine Asystolie übergehen kann (Einzelheiten → Thema Bradykardie).</li>
-<li><b>Bradykardes Vorhofflimmern</b>: Die Vorhöfe flimmern, der AV-Knoten leitet aber zu selten über.</li></ul>
-<p class="kt"><b>Merke:</b> Sinusknotensyndrom, höhergradiger AV-Block und bradykardes Vorhofflimmern sind die drei großen Schrittmacher-Indikationen.</p>
-<p><b>Erst nach behebbaren Ursachen suchen:</b> Eine Bradykardie ist nicht automatisch eine Schrittmacherindikation. Vorher müssen Ursachen ausgeschlossen werden, die von selbst oder mit Behandlung verschwinden: Medikamente (Betablocker, Verapamil/Diltiazem, Digitalis, Amiodaron, Ivabradin), Hyperkaliämie, Hypothyreose, Hypothermie, akuter Hinterwandinfarkt (die rechte Kranzarterie versorgt meist den AV-Knoten; der Block bildet sich oft innerhalb von Tagen zurück), Lyme-Borreliose, erhöhter Hirndruck, Schlafapnoe. Nach Herzoperationen und nach kathetergestütztem Aortenklappenersatz (TAVI) entstehen AV-Blöcke durch Schwellung am Leitungssystem; hier wartet man einige Tage ab.</p>
-<p class="kt"><b>Merke:</b> Vor jedem Schrittmacher fragen: Medikament? Kalium? Schilddrüse? Infarkt? Borreliose?</p>
-<p><b>Warum der ICD vor plötzlichem Herztod schützt:</b> In Narben nach Infarkt oder in krankem Herzmuskel (Kardiomyopathie) können kreisende Erregungen entstehen, die eine ventrikuläre Tachykardie (VT) oder Kammerflimmern (VF) auslösen. Ohne Behandlung ist der Patient in wenigen Minuten tot. Der ICD erkennt die hohe Frequenz und beendet sie innerhalb von Sekunden – zuerst schmerzlos durch schnelle Überstimulation (ATP), sonst durch einen Schock.</p>
-<p><b>Warum CRT hilft:</b> Bei einem Linksschenkelblock wird die linke Kammer verspätet und in sich ungleichzeitig erregt: Das Septum zieht sich zuerst zusammen, die Seitenwand später. Ein Teil der Kraft verpufft. Die CRT stimuliert beide Kammern gleichzeitig und verbessert so Pumpleistung, Beschwerden und Überleben.</p>
-<p><b>Warum zu viel rechtsventrikuläre Stimulation schadet:</b> Eine Sonde in der rechten Kammer erregt das Herz von rechts nach links – wie ein künstlicher Linksschenkelblock. Wird die Kammer fast ständig so stimuliert, kann die linke Kammer über Monate schwächer werden (<b>schrittmacherinduzierte Kardiomyopathie</b>). Deshalb programmiert man normale Schrittmacher so, dass sie möglichst wenig in der Kammer stimulieren, und setzt bei schon eingeschränkter Pumpfunktion eher CRT oder Conduction-System-Pacing ein.</p>
-<p class="kt"><b>Merke:</b> Normaler Schrittmacher: so wenig Kammerstimulation wie möglich. CRT: so viel wie möglich (über 90 %).</p>` },
-    { h: '4. Klinik', html: `<p><b>Beschwerden, die zu einem Schrittmacher führen</b>, folgen alle aus dem zu niedrigen Herzzeitvolumen:</p>
-<ul><li><b>Synkope</b> (kurze Bewusstlosigkeit), oft ohne Vorwarnung, im Sitzen oder Liegen, mit Sturz und Verletzung – typisch für eine rhythmogene Ursache.</li>
-<li><b>Schwindel, „Schwarzwerden vor Augen“</b> (Präsynkope).</li>
-<li><b>Belastungsschwäche und Luftnot</b>, weil die Herzfrequenz bei Belastung nicht ansteigt (<b>chronotrope Inkompetenz</b>).</li>
-<li><b>Herzinsuffizienzzeichen</b>, Verwirrtheit, Müdigkeit beim alten Menschen.</li>
-<li>Beim Bradykardie-Tachykardie-Syndrom zusätzlich <b>Herzrasen</b>, nach dessen Ende eine lange Pause mit Synkope folgen kann.</li></ul>
-<p class="kt"><b>Merke:</b> Synkope ohne Vorboten, auch im Sitzen oder Liegen, ist rhythmogen, bis das Gegenteil bewiesen ist.</p>
-<p><b>Beschwerden bei Patienten, die schon ein Gerät haben</b> – darauf müssen Sie achten:</p>
-<ul><li>Rötung, Schwellung, Schmerz oder Fistel an der Aggregattasche → Hämatom oder Infektion.</li>
-<li>Fieber ohne klaren Fokus → an Sondenendokarditis denken.</li>
-<li>Wiederkehrender Schwindel oder Synkope → Gerätefehlfunktion oder Schrittmachersyndrom.</li>
-<li><b>Schluckauf</b> oder Muskelzucken im Takt des Pulses → Stimulation von Zwerchfellnerv bzw. Brustmuskel (Sondenlage, Perforation).</li>
-<li>Pulsierende Halsvenen, Druck im Hals, Luftnot unter VVI-Stimulation → Schrittmachersyndrom.</li>
-<li>Geschwollener Arm auf der Implantationsseite → Venenthrombose.</li>
-<li>Ein oder mehrere <b>ICD-Schocks</b> → Rhythmusstörung oder Fehlschock (siehe Abschnitt 11).</li></ul>
-<p class="kt"><b>Merke:</b> Bei jedem Geräteträger mit Fieber, Taschenrötung oder neuer Synkope an eine Gerätekomplikation denken.</p>` },
-    { h: '5. Anamnese', html: `<p>Bei Bradykardie oder Synkope klären Sie, ob die Beschwerden wirklich vom Rhythmus kommen. Bei Patienten mit Gerät klären Sie, welches Gerät, warum und ob es funktioniert. Sprechen Sie einfach: „Herzschrittmacher“, „Kabel“, „Kontrolle“ – nicht „Aggregat“ oder „Sensing“.</p>
-<p><b>Fragen bei Verdacht auf Bradykardie:</b></p>
-<ul><li>„Sind Sie schon einmal ohnmächtig geworden? Wo waren Sie da – im Stehen, Sitzen oder Liegen?“ (im Liegen spricht gegen eine Kreislaufreaktion)</li>
-<li>„Hat sich das angekündigt, zum Beispiel mit Übelkeit, Schwitzen oder Schwarzwerden vor den Augen – oder kam es ganz plötzlich?“</li>
-<li>„Wie lange waren Sie weg? Hat jemand gesehen, wie Sie aussahen? Haben Sie gezuckt, sich auf die Zunge gebissen, eingenässt?“ (Abgrenzung Krampfanfall)</li>
-<li>„Hatten Sie vorher Herzrasen oder Herzstolpern?“ (Bradykardie-Tachykardie-Syndrom)</li>
-<li>„Haben Sie sich dabei verletzt?“ (fehlende Schutzreflexe sprechen für eine plötzliche Asystolie)</li>
-<li>„Werden Sie bei Belastung schneller müde oder luftnötig als früher?“</li>
-<li>„Welche Medikamente nehmen Sie genau? Auch Augentropfen?“ (Betablocker-Augentropfen bei Glaukom können bradykard machen)</li>
-<li>„Hatten Sie in den letzten Wochen einen Zeckenstich oder eine Wanderröte?“</li>
-<li>„Schnarchen Sie, haben Sie nächtliche Atemaussetzer?“</li></ul>
-<p class="kt"><b>Merke:</b> Plötzlichkeit, Körperlage, Vorboten, Verletzung und Medikamente entscheiden über rhythmogen oder nicht.</p>
-<p><b>Fragen an einen Patienten mit Gerät</b> (bei jeder Aufnahme und vor jeder Operation):</p>
-<ul><li>„Haben Sie einen Herzschrittmacher oder einen Defibrillator? Haben Sie den Ausweis dabei?“</li>
-<li>„Wann und warum wurde er eingesetzt?“</li>
-<li>„Wann war die letzte Kontrolle, und wo wird er kontrolliert?“</li>
-<li>„Haben Sie schon einmal einen Schock gespürt? Wann zuletzt, und was haben Sie da gemacht?“</li>
-<li>„Ist die Stelle über dem Gerät in letzter Zeit rot, warm, geschwollen oder schmerzhaft geworden?“</li>
-<li>„Haben Sie eine Patientenverfügung, und haben wir über die Schockfunktion am Lebensende gesprochen?“ (bei schwer kranken ICD-Trägern)</li></ul>
-<p class="kt"><b>Merke:</b> Schrittmacherausweis immer fotografieren bzw. kopieren und in die Akte – darauf stehen Hersteller, Modell, Modus, Sonden und MRT-Tauglichkeit.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Vitalzeichen:</b> Puls selbst eine volle Minute tasten (Pausen, Unregelmäßigkeit), Blutdruck, Sättigung, Bewusstsein. Ein Puls von genau 60 oder 70/min, der sich nicht verändert, kann der programmierten Grundfrequenz entsprechen.</p>
-<p><b>Aggregattasche ansehen und vorsichtig tasten:</b> Rötung, Überwärmung, Schwellung, Fluktuation (Flüssigkeit), sehr dünne glänzende Haut über dem Gerät (drohende Perforation), Fistel oder sichtbares Metall. <b>Eine Schwellung an der Tasche wird nie punktiert</b>, weil man so Keime in die Tasche bringt und eine Systeminfektion auslösen kann.</p>
-<p class="kt"><b>Merke:</b> Taschenschwellung nie punktieren – erst Kardiologie fragen.</p>
-<p><b>Halsvenen:</b> Große „Kanonenwellen“ entstehen, wenn sich der Vorhof gegen die geschlossene Trikuspidalklappe zusammenzieht – bei AV-Block III° (AV-Dissoziation) und beim Schrittmachersyndrom.</p>
-<p><b>Herz und Lunge:</b> Herztöne (leise bei Perikarderguss), Perikardreiben (Perforation, Perikarditis nach Implantation), Zeichen der Herzinsuffizienz (Rasselgeräusche, Ödeme). Abgeschwächtes Atemgeräusch und hypersonorer Klopfschall auf der Implantationsseite in den ersten Tagen → Pneumothorax durch die Venenpunktion.</p>
-<p><b>Arm auf der Implantationsseite:</b> Umfang, Farbe, Venenzeichnung (Thrombose der V. subclavia). <b>Zeichen einer Endokarditis</b> bei Fieber: neues Herzgeräusch, Splinter-Blutungen unter den Nägeln, Milzvergrößerung (→ Thema Endokarditis).</p>
-<p class="kt"><b>Merke:</b> Tasche, Halsvenen, Herzbeutel, Lunge und Arm – das ist die Geräte-Untersuchung in einem Satz.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Vor der Implantation – die Indikation sichern.</b> Die Bradykardie muss <b>dokumentiert</b> und mit den Beschwerden in Zusammenhang gebracht sein:</p>
-<ul><li><b>12-Kanal-EKG</b> sofort; bei Bewusstlosigkeit oder Instabilität sofort Monitor.</li>
-<li><b>Langzeit-EKG</b> (24–72 h) bei häufigen Beschwerden; <b>Ereignisrekorder</b> (implantierbarer Loop-Recorder, unter der Haut, zeichnet bis zu 3 Jahre auf) bei seltenen, unklaren Synkopen.</li>
-<li><b>Belastungs-EKG</b> bei Verdacht auf chronotrope Inkompetenz.</li>
-<li><b>Labor:</b> Kalium, Kreatinin, TSH, Troponin bei Infarktverdacht, Digoxinspiegel unter Digitalis, ggf. Borrelien-Serologie.</li>
-<li><b>Echokardiographie:</b> Pumpfunktion (LVEF) – sie entscheidet, ob ein normaler Schrittmacher, eine CRT oder ein ICD sinnvoll ist.</li>
-<li><b>Karotissinusmassage</b> (nur unter Monitor, nach Ausschluss eines Strömungsgeräuschs über der Karotis): Pause ≥ 3 s mit Synkope → kardioinhibitorisches Karotissinussyndrom.</li></ul>
-<p class="kt"><b>Merke:</b> Erst Rhythmus dokumentieren, dann Ursache ausschließen, dann Pumpfunktion messen – dann über das Gerät entscheiden.</p>
-<p><b>Das Schrittmacher-EKG richtig lesen:</b> Der Impuls erscheint als schmaler senkrechter Strich, der <b>Spike</b>. Bei modernen, bipolaren Sonden ist er oft winzig und leicht zu übersehen.</p>
-<table><tr><th>Befund</th><th>Bedeutung</th></tr>
-<tr><td>Spike → P-Welle → normaler, schmaler QRS</td><td>Vorhofstimulation (AAI oder DDD mit eigener Überleitung)</td></tr>
-<tr><td>Spike → breiter QRS mit Linksschenkelblock-Bild</td><td>Kammerstimulation von der rechten Kammerspitze (VVI oder DDD)</td></tr>
-<tr><td>Zwei Spikes: einer vor P, einer vor QRS</td><td>AV-sequenzielle Stimulation (DDD)</td></tr>
-<tr><td>Eigene P-Welle → Spike → breiter QRS</td><td>DDD „vorhofgesteuert“: Sinusknoten gesund, AV-Block wird überbrückt</td></tr>
-<tr><td>Gar keine Spikes, normales EKG</td><td>Normal, wenn die Eigenfrequenz über der Grundfrequenz liegt – der Schrittmacher wartet nur</td></tr>
-<tr><td>Spike ohne folgenden QRS bzw. ohne P</td><td><b>Exit-Block</b> (Stimulationsverlust): Sondendislokation, gestiegene Reizschwelle, Sondenbruch</td></tr>
-<tr><td>Spikes mitten in eigene Komplexe hinein</td><td><b>Undersensing</b>: Eigenaktionen werden übersehen</td></tr>
-<tr><td>Lange Pausen unter der Grundfrequenz ohne Spike</td><td><b>Oversensing</b> (z. B. Muskelpotenziale), Sondenbruch oder leere Batterie</td></tr>
-<tr><td>Frequenz fällt langsam unter den programmierten Wert</td><td>Batterie fast erschöpft (Austauschzeitpunkt)</td></tr></table>
-<p class="kt"><b>Merke:</b> Spike ohne Antwort = Exit-Block; Pause ohne Spike = Oversensing oder Defekt; Spike in eigene Aktion = Undersensing.</p>
-<p><b>Infarkt im Schrittmacher-EKG:</b> Bei Kammerstimulation sind ST-Strecke und T-Welle normalerweise <b>diskordant</b>, also entgegengesetzt zum QRS-Hauptausschlag. Sind sie gleichgerichtet (konkordant) oder deutlich stärker als sonst verändert, spricht das für eine Ischämie (modifizierte Sgarbossa-Kriterien). Hilfreich ist der Vergleich mit Vor-EKGs. Laut ESC 2023 wird ein Patient mit Schrittmacherrhythmus, typischen Beschwerden und Verdacht auf Infarkt wie ein STEMI behandelt, wenn Zweifel bleiben. Ein Abschalten des Schrittmachers hilft nicht weiter, weil die Kammer nach langer Stimulation verändert repolarisiert („Herzgedächtnis“).</p>
-<p class="kt"><b>Merke:</b> Unter Kammerstimulation ist Diskordanz normal, Konkordanz verdächtig – im Zweifel wie STEMI behandeln.</p>
-<p><b>Röntgen-Thorax nach der Implantation</b> (am selben oder nächsten Tag, in zwei Ebenen): Ist ein Pneumothorax ausgeschlossen? Liegen die Sondenspitzen richtig – Vorhofsonde im rechten Herzohr, Kammersonde in der rechten Kammer, CRT-Sonde im Koronarsinus? Gibt es einen Sondenbruch oder eine Dislokation im Vergleich zu älteren Bildern? Verwechslungsgefahr: Ein Ereignisrekorder ist ein kleiner Stab unter der Haut links neben dem Brustbein ohne Sonden.</p>
-<p><b>Geräteabfrage:</b> Die Kardiologie (oder der Hersteller-Techniker) hält ein Programmiergerät über das Aggregat und liest aus: Batteriezustand, Reizschwelle, Wahrnehmung, Sondenwiderstand, Anteil der Stimulation und gespeicherte Rhythmusereignisse (z. B. Vorhofflimmern-Episoden, beim ICD die Schocks mit EKG). Viele Geräte senden diese Daten zusätzlich nachts per <b>Telemonitoring</b> an die Klinik.</p>
-<p class="kt"><b>Merke:</b> Bei jeder Unklarheit am Gerät: Abfrage durch die Kardiologie anfordern – das Gerät speichert, was passiert ist.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Bei Geräteträgern verwechselt man leicht ein Problem des Geräts mit einer anderen Erkrankung – und umgekehrt. Die Tabelle zeigt typische Paare.</p>
-<table class="mix"><tr><th>Situation</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Kammerstimulation vs. echter Linksschenkelblock</td><td>Stimulation: Spike vor jedem breiten QRS; echter LSB: kein Spike, oft bekannte Herzerkrankung.</td></tr>
-<tr><td>Kammerstimulation vs. ventrikuläre Tachykardie</td><td>VT: schnell, kein Spike, AV-Dissoziation; schrittmachervermittelte Tachykardie: Spike vor jedem QRS, Frequenz an der oberen Grenzfrequenz, endet mit Magnet.</td></tr>
-<tr><td>Exit-Block vs. Undersensing</td><td>Exit-Block: Spike ohne Antwort; Undersensing: Spike trotz eigener Aktion an falscher Stelle.</td></tr>
-<tr><td>Schrittmachersyndrom vs. Gerätefehlfunktion</td><td>Syndrom: Gerät arbeitet korrekt (meist VVI im Sinusrhythmus), Kanonenwellen, Blutdruckabfall bei Stimulation; Fehlfunktion: auffälliges EKG bzw. Abfrage.</td></tr>
-<tr><td>Taschenhämatom vs. Tascheninfektion</td><td>Hämatom: früh (Tage), prall, bläulich, unter Gerinnungshemmern, kein Fieber; Infektion: Rötung, Wärme, Schmerz, später, Fieber, CRP ↑, Fistel.</td></tr>
-<tr><td>Sondenendokarditis vs. andere Sepsis</td><td>Positive Blutkulturen (oft Staphylokokken) bei Geräteträger ohne anderen Fokus; Vegetation an der Sonde im TEE.</td></tr>
-<tr><td>Synkope bei Schrittmacherträger: Gerät vs. andere Ursache</td><td>Gerätedefekt, aber auch orthostatische Hypotonie, Tachyarrhythmie (VHF), Aortenstenose oder Reflexsynkope – Schrittmacher schützt nur vor Bradykardie.</td></tr>
-<tr><td>Gerät im Röntgen: Schrittmacher, ICD, CRT, Ereignisrekorder, Port</td><td>ICD: dicke Schockwendel an der Kammersonde; CRT: Sonde über Koronarsinus nach links; Ereignisrekorder: Stab ohne Sonden; Port: Kammer mit Katheter in die obere Hohlvene.</td></tr>
-<tr><td>Luftnot nach Implantation: Pneumothorax vs. Perikarderguss</td><td>Pneumothorax: Atemgeräusch einseitig leise, Röntgen; Erguss/Tamponade: Hypotonie, gestaute Halsvenen, leise Herztöne, Echo.</td></tr></table>
-<p class="kt"><b>Merke:</b> Ein Schrittmacher verhindert nur Bradykardien – Synkopen anderer Ursache sind weiterhin möglich.</p>` },
-    { h: '9. Therapie', html: `<p><b>A. Akuttherapie der instabilen Bradykardie</b> (Einzelheiten → Thema Bradykardie): Instabil heißt Schock, Synkope, Myokardischämie oder akute Herzinsuffizienz. Dann der Reihe nach:</p>
-<ol><li>Monitor, Zugang, Sauerstoff nur bei SpO₂ unter 94 %, Defibrillator mit Pacing-Funktion und Klebeelektroden bereit, Oberarzt informieren.</li>
-<li><b>Atropin 0,5 mg i.v.</b>, alle 3–5 Minuten wiederholbar bis 3 mg. Wirkt über Hemmung des Vagus am Sinus- und AV-Knoten, daher <b>kaum</b> bei AV-Block mit breitem Ersatzrhythmus und gar nicht nach Herztransplantation. Kontraindikation relativ: Engwinkelglaukom; Nebenwirkungen: Mundtrockenheit, Harnverhalt, Verwirrtheit.</li>
-<li>Bei fehlender Wirkung: <b>Adrenalin 2–10 µg/min</b> als Perfusor oder Isoprenalin 5 µg/min (unter Monitor; Gefahr von Tachyarrhythmie und Ischämie).</li>
-<li><b>Transkutanes Pacing</b> über die Klebeelektroden: Modus „Demand“, Frequenz etwa 70/min, Stromstärke steigern, bis jeder Spike einen breiten QRS auslöst (elektrisches Capture), dann <b>Puls an der Leiste tasten</b> (mechanisches Capture – am Hals täuschen die Muskelzuckungen). Es ist schmerzhaft, deshalb Analgosedierung, z. B. Fentanyl oder Morphin plus Midazolam in kleinen Dosen.</li>
-<li><b>Passagerer transvenöser Schrittmacher</b> über die V. jugularis interna oder V. femoralis auf der Intensivstation, bis die Ursache behoben ist oder das endgültige Gerät eingesetzt wird.</li></ol>
-<p class="kt"><b>Merke:</b> Atropin → Adrenalin → transkutanes Pacing → transvenöser Schrittmacher; bei breitem Ersatzrhythmus früh pacen.</p>
-<p><b>B. Indikation zum permanenten Schrittmacher</b> (ESC 2021), wenn keine behebbare Ursache vorliegt:</p>
+<tr><td>VVI(R)</td><td>Rechte Kammer</td><td>Permanentes Vorhofflimmern mit langsamer Überleitung</td></tr>
+<tr><td>AAI(R)</td><td>Rechtes Herzohr</td><td>Sinusknotendefekt, AV-Leitung sicher intakt; selten</td></tr>
+<tr><td>DDD(R)</td><td>Vorhof und Kammer</td><td>AV-Block im Sinusrhythmus, Sinusknotensyndrom</td></tr>
+<tr><td>VDD</td><td>Kammersonde mit Ringen im Vorhof</td><td>AV-Block, Sinusknoten gesund; selten</td></tr>
+<tr><td>CRT-P / CRT-D</td><td>Zusätzlich über Koronarsinus zur linken Kammer</td><td>LVEF ≤ 35 % und breiter Linksschenkelblock; D = mit Defibrillator</td></tr>
+<tr><td>ICD</td><td>Kammersonde mit Schockwendel</td><td>Schutz vor plötzlichem Herztod</td></tr>
+<tr><td>Subkutaner ICD</td><td>Neben dem Brustbein</td><td>Junge Patienten ohne Schrittmacherbedarf</td></tr>
+<tr><td>Sondenloser Schrittmacher</td><td>Keine; Kapsel in rechter Kammer</td><td>VVI-Indikation, hohes Infektionsrisiko</td></tr></table>
+<p><b>Conduction-System-Pacing:</b> Die Sonde sitzt im His-Bündel oder linken Tawara-Schenkel. Der QRS bleibt schmal, weil die Erregung natürlich läuft.</p>
+<p class="kt"><b>Merke:</b> Dauerhaftes Vorhofflimmern → VVI; AV-Block oder Sinusknotensyndrom im Sinusrhythmus → DDD.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Ist das Herz zu langsam, bekommt das Gehirn zu wenig Blut. Ab etwa 5–10 Sekunden Asystolie folgt Bewusstlosigkeit (<b>Adams-Stokes-Anfall</b>).</p>
+<ul><li><b>Sinusknotensyndrom:</b> zu langsam, Pausen (SA-Block, Sinusarrest) oder Wechsel mit Vorhofflimmern (<b>Bradykardie-Tachykardie-Syndrom</b>).</li>
+<li><b>AV-Block II° Typ Mobitz und III°:</b> gefährlich, weil der Block unterhalb des AV-Knotens liegt und plötzlich Asystolie droht.</li>
+<li><b>Bradykardes Vorhofflimmern:</b> Der AV-Knoten leitet zu selten über.</li></ul>
+<p><b>Zuerst Behebbares suchen:</b></p>
+<ul><li><b>Medikamente:</b> Betablocker, Verapamil/Diltiazem, Digitalis, Amiodaron, Ivabradin</li>
+<li><b>Stoffwechsel:</b> Hyperkaliämie, Hypothyreose, Hypothermie</li>
+<li><b>Akuter Hinterwandinfarkt:</b> Der Block bildet sich oft in Tagen zurück.</li>
+<li>Lyme-Borreliose, erhöhter Hirndruck, Schlafapnoe</li>
+<li><b>Nach Herzoperation oder TAVI:</b> einige Tage abwarten, weil Schwellung den Block verursacht.</li></ul>
+<p><b>Geräte verstehen:</b></p>
+<ul><li><b>ICD:</b> Narben oder kranker Herzmuskel lösen ventrikuläre Tachykardien (VT) oder Kammerflimmern (VF) aus. Der ICD überstimuliert (ATP) oder schockt.</li>
+<li><b>CRT:</b> Beim Linksschenkelblock arbeitet die linke Kammer ungleichzeitig. CRT stimuliert beide Kammern gleichzeitig.</li>
+<li><b>Schrittmacherinduzierte Kardiomyopathie:</b> Dauernde Stimulation der rechten Kammer wirkt wie ein Linksschenkelblock und schwächt die linke Kammer.</li></ul>
+<p class="kt"><b>Merke:</b> Normaler Schrittmacher: so wenig Kammerstimulation wie möglich; CRT: über 90 %.</p>` },
+    { h: '4. Klinik', html: `<p><b>Vor dem Gerät</b> (zu niedriges Herzzeitvolumen):</p>
+<ul><li><b>Synkope</b> ohne Vorwarnung, auch im Sitzen oder Liegen, oft mit Verletzung; oder nur Schwindel</li>
+<li><b>Belastungsschwäche, Luftnot</b>, weil die Frequenz nicht ansteigt (<b>chronotrope Inkompetenz</b>)</li>
+<li>Herzinsuffizienz, Müdigkeit, Verwirrtheit im Alter</li>
+<li>Herzrasen, danach lange Pause mit Synkope (Bradykardie-Tachykardie-Syndrom)</li></ul>
+<table><tr><th>Beschwerde mit Gerät</th><th>Denken an</th></tr>
+<tr><td>Rote, geschwollene Tasche</td><td>Hämatom, Infektion</td></tr>
+<tr><td>Fieber ohne Fokus</td><td>Sondenendokarditis</td></tr>
+<tr><td>Schwindel, Synkope</td><td>Fehlfunktion, Schrittmachersyndrom</td></tr>
+<tr><td>Schluckauf, Muskelzucken im Pulstakt</td><td>Falsche Sondenlage, Perforation</td></tr>
+<tr><td>Pulsierende Halsvenen, Luftnot unter VVI</td><td>Schrittmachersyndrom</td></tr>
+<tr><td>Dicker Arm auf der Geräteseite</td><td>Venenthrombose</td></tr>
+<tr><td>ICD-Schock</td><td>Rhythmusstörung, Fehlschock</td></tr></table>
+<p class="kt"><b>Merke:</b> Synkope ohne Vorboten, auch im Sitzen oder Liegen, ist rhythmogen, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Waren Sie ohnmächtig? Im Stehen, Sitzen oder Liegen?“</td><td>Liegen spricht gegen Kreislaufreaktion</td></tr>
+<tr><td>„Kam es plötzlich oder mit Übelkeit, Schwitzen, Schwarzsehen?“</td><td>Plötzlich: rhythmogen</td></tr>
+<tr><td>„Haben Sie gezuckt, sich auf die Zunge gebissen, eingenässt?“</td><td>Krampfanfall</td></tr>
+<tr><td>„Hatten Sie vorher Herzrasen?“</td><td>Bradykardie-Tachykardie-Syndrom</td></tr>
+<tr><td>„Haben Sie sich verletzt?“</td><td>Keine Schutzreflexe: plötzliche Asystolie</td></tr>
+<tr><td>„Welche Medikamente nehmen Sie? Auch Augentropfen?“</td><td>Betablocker, auch bei Glaukom</td></tr>
+<tr><td>„Zeckenstich? Schnarchen, Atemaussetzer?“</td><td>Borreliose, Schlafapnoe</td></tr>
+<tr><td>„Haben Sie Schrittmacher oder Defibrillator? Den Ausweis dabei?“</td><td>Hersteller, Modell, Modus, MRT-Tauglichkeit</td></tr>
+<tr><td>„Wann und warum eingesetzt? Letzte Kontrolle?“</td><td>Vor jeder Operation klären</td></tr>
+<tr><td>„Haben Sie einen Schock gespürt?“</td><td>Abfrage nötig</td></tr>
+<tr><td>„Ist die Stelle rot, warm, geschwollen?“</td><td>Tascheninfektion</td></tr></table>
+<p class="kt"><b>Merke:</b> Den Schrittmacherausweis immer kopieren und in die Akte legen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalzeichen:</b> Puls eine volle Minute tasten, Blutdruck, Sättigung, Bewusstsein.</li>
+<li><b>Tasche:</b> Rötung, Wärme, Schwellung, Fistel, dünne glänzende Haut (drohende Perforation).</li>
+<li><b>Halsvenen:</b> „Kanonenwellen“ bei AV-Block III° und Schrittmachersyndrom, weil der Vorhof gegen die geschlossene Trikuspidalklappe pumpt.</li>
+<li><b>Herz:</b> leise Töne (Perikarderguss), Reiben (Perforation, Perikarditis), neues Geräusch (Endokarditis).</li>
+<li><b>Lunge:</b> einseitig leises Atemgeräusch und hypersonorer Klopfschall: Pneumothorax.</li>
+<li><b>Arm der Geräteseite:</b> Umfang, Farbe, Venen (Thrombose).</li></ol>
+<p class="kt"><b>Merke:</b> Eine Taschenschwellung nie punktieren, weil Keime in die Tasche gelangen; erst Kardiologie fragen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Vor der Implantation</b> muss die Bradykardie dokumentiert sein und zu den Beschwerden passen:</p>
+<ul><li><b>12-Kanal-EKG</b> sofort; instabil: Monitor.</li>
+<li><b>Langzeit-EKG</b> (24–72 h) bei häufigen, implantierbarer <b>Ereignisrekorder</b> (bis 3 Jahre) bei seltenen Beschwerden.</li>
+<li><b>Belastungs-EKG</b> bei chronotroper Inkompetenz.</li>
+<li><b>Labor:</b> Kalium, Kreatinin, TSH; je nach Verdacht Troponin, Digoxinspiegel, Borrelien-Serologie.</li>
+<li><b>Echokardiographie:</b> Die LVEF entscheidet zwischen Schrittmacher, CRT und ICD.</li>
+<li><b>Karotissinusmassage:</b> nur am Monitor und ohne Strömungsgeräusch. Pause ≥ 3 s mit Synkope: Karotissinussyndrom.</li></ul>
+<table><tr><th>Schrittmacher-EKG (Impuls = Spike)</th><th>Bedeutung</th></tr>
+<tr><td>Spike → P-Welle → schmaler QRS</td><td>Vorhofstimulation</td></tr>
+<tr><td>Spike → breiter QRS wie Linksschenkelblock</td><td>Kammerstimulation rechts</td></tr>
+<tr><td>Spike vor P und vor QRS</td><td>DDD, beide stimuliert</td></tr>
+<tr><td>Eigene P-Welle → Spike → breiter QRS</td><td>DDD überbrückt AV-Block</td></tr>
+<tr><td>Keine Spikes, normales EKG</td><td>Normal, Eigenfrequenz reicht</td></tr>
+<tr><td>Spike ohne Antwort</td><td><b>Exit-Block:</b> Sondendislokation, Reizschwelle hoch, Sondenbruch</td></tr>
+<tr><td>Spikes in eigene Komplexe</td><td><b>Undersensing:</b> Eigenaktionen übersehen</td></tr>
+<tr><td>Pausen ohne Spike</td><td><b>Oversensing</b> (z. B. Muskelpotenziale), Sondenbruch, leere Batterie</td></tr>
+<tr><td>Frequenz sinkt langsam</td><td>Batterie fast leer</td></tr></table>
+<ul><li><b>Infarkt:</b> Bei Kammerstimulation sind ST-Strecke und T-Welle normal <b>diskordant</b> (entgegengesetzt zum QRS). Konkordanz spricht für Ischämie (modifizierte Sgarbossa-Kriterien).</li>
+<li>Vor-EKGs vergleichen; bei typischen Beschwerden im Zweifel wie STEMI behandeln (ESC 2023).</li>
+<li><b>Röntgen-Thorax</b> in zwei Ebenen nach Implantation: Pneumothorax? Sondenlage? Bruch?</li>
+<li><b>Geräteabfrage</b> durch die Kardiologie: Batterie, Reizschwelle, Wahrnehmung, Sondenwiderstand, Rhythmusereignisse; auch per <b>Telemonitoring</b>.</li></ul>
+<p class="kt"><b>Merke:</b> Rhythmus dokumentieren, Ursache ausschließen, Pumpfunktion messen, dann über das Gerät entscheiden.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Situation</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>Kammerstimulation oder Linksschenkelblock (LSB)</td><td>Stimulation: Spike vor breitem QRS. LSB: kein Spike</td></tr>
+<tr><td>VT oder schrittmachervermittelte Tachykardie</td><td>VT: kein Spike, AV-Dissoziation. Schrittmacher: Spike vor jedem QRS, endet mit Magnet</td></tr>
+<tr><td>Schrittmachersyndrom oder Fehlfunktion</td><td>Syndrom: Gerät korrekt, meist VVI, Kanonenwellen. Fehlfunktion: EKG oder Abfrage auffällig</td></tr>
+<tr><td>Taschenhämatom oder Infektion</td><td>Hämatom: früh, prall, bläulich, kein Fieber. Infektion: später, rot, warm, Fieber, CRP ↑, Fistel</td></tr>
+<tr><td>Sondenendokarditis oder andere Sepsis</td><td>Positive Blutkulturen ohne anderen Fokus, Vegetation im TEE</td></tr>
+<tr><td>Synkope trotz Schrittmacher</td><td>Defekt, Orthostase, Tachyarrhythmie, Aortenstenose, Reflexsynkope</td></tr>
+<tr><td>Gerät im Röntgen</td><td>ICD: dicke Schockwendel. CRT: Sonde über Koronarsinus. Ereignisrekorder: Stab ohne Sonden</td></tr>
+<tr><td>Luftnot nach Implantation</td><td>Pneumothorax: einseitig leise. Tamponade: Hypotonie, gestaute Halsvenen, leise Herztöne</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein Schrittmacher verhindert nur Bradykardien, keine Synkopen anderer Ursache.</p>` },
+    { h: '9. Therapie', html: `<p><b>A. Instabile Bradykardie</b> (Schock, Synkope, Myokardischämie, akute Herzinsuffizienz):</p>
+<ol><li>Monitor, Zugang, Sauerstoff nur bei SpO₂ unter 94 %, Klebeelektroden, Oberarzt.</li>
+<li><b>Atropin 0,5 mg i.v.</b>, alle 3–5 Minuten bis 3 mg. Wirkt <b>kaum</b> bei breitem Ersatzrhythmus, gar nicht nach Herztransplantation. Vorsicht bei Engwinkelglaukom.</li>
+<li>Ohne Wirkung: <b>Adrenalin 2–10 µg/min</b> als Perfusor oder Isoprenalin 5 µg/min (Gefahr: Tachyarrhythmie, Ischämie).</li>
+<li><b>Transkutanes Pacing:</b> „Demand“, etwa 70/min, Strom steigern, bis jeder Spike einen breiten QRS auslöst. <b>Puls an der Leiste</b> prüfen, weil am Hals Muskelzucken täuscht.</li>
+<li>Pacing schmerzt: z. B. Fentanyl oder Morphin plus Midazolam in kleinen Dosen.</li>
+<li><b>Passagerer transvenöser Schrittmacher</b> auf der Intensivstation.</li></ol>
+<p><b>B. Permanenter Schrittmacher</b> (ESC 2021), wenn keine behebbare Ursache vorliegt:</p>
 <table><tr><th>Befund</th><th>Schrittmacher?</th></tr>
-<tr><td>AV-Block III°, AV-Block II° Mobitz, 2:1- oder höhergradiger Block</td><td><b>Ja, auch ohne Beschwerden</b> (Asystolie-Gefahr)</td></tr>
-<tr><td>AV-Block II° Wenckebach (Mobitz I)</td><td>Nur bei Beschwerden oder wenn der Block unterhalb des His-Bündels liegt</td></tr>
+<tr><td>AV-Block III°, II° Mobitz, 2:1- oder höhergradig</td><td><b>Ja, auch ohne Beschwerden</b> (Asystolie-Gefahr)</td></tr>
+<tr><td>AV-Block II° Wenckebach (Mobitz I)</td><td>Nur bei Beschwerden oder Block unterhalb des His-Bündels</td></tr>
 <tr><td>AV-Block I°</td><td>In der Regel nein</td></tr>
-<tr><td>Sinusknotensyndrom</td><td>Bei Beschwerden, die eindeutig der Bradykardie zuzuordnen sind</td></tr>
-<tr><td>Bradykardie-Tachykardie-Syndrom</td><td>Ja, wenn Pausen Beschwerden machen oder frequenzsenkende Medikamente sonst nicht möglich sind</td></tr>
-<tr><td>Bradykardes Vorhofflimmern</td><td>Bei Beschwerden</td></tr>
-<tr><td>Kardioinhibitorisches Karotissinussyndrom, wiederholte Reflexsynkopen mit dokumentierter Asystolie (ab etwa 40 Jahren)</td><td>Ja</td></tr>
-<tr><td>Bleibender AV-Block nach TAVI oder Herzoperation</td><td>Ja, nach kurzer Beobachtungszeit</td></tr>
-<tr><td>AV-Block beim akuten Infarkt, bei Borreliose, Medikamenten, Hyperkaliämie</td><td>Zunächst nein – Ursache behandeln, ggf. passager stimulieren</td></tr></table>
-<p class="kt"><b>Merke:</b> Mobitz II, 2:1 und III° → Schrittmacher unabhängig von Beschwerden; alles andere nur bei Symptomen.</p>
-<p><b>C. ICD und CRT</b> (vgl. Kurzfassung; Herzinsuffizienz-Therapie → Thema Herzinsuffizienz): Sekundärprophylaxe nach überlebtem Kammerflimmern oder instabiler VT ohne behebbare Ursache (nicht in den ersten 48 Stunden eines akuten Infarkts, weil dort die Ursache behandelbar ist). Primärprophylaxe vor allem bei ischämischer Kardiomyopathie mit LVEF ≤ 35 % trotz mindestens 3 Monaten optimaler Medikamente und frühestens 40 Tage nach Infarkt – vorher bessert sich die Pumpfunktion oft noch. Zur Überbrückung kann eine Defibrillatorweste dienen. CRT bei LVEF ≤ 35 %, Sinusrhythmus und Linksschenkelblock mit QRS ≥ 150 ms (bei 130–149 ms erwägen).</p>
-<p class="kt"><b>Merke:</b> ICD frühestens 40 Tage nach Infarkt und nach 3 Monaten optimaler Therapie – außer nach überlebtem Kammerflimmern.</p>
-<p><b>D. Die Implantation – was vorher, währenddessen und danach geschieht:</b></p>
-<ul><li><b>Aufklärung</b> durch den Arzt (§ 630e BGB) rechtzeitig, bei geplantem Eingriff in der Regel am Vortag: Nutzen, Ablauf in örtlicher Betäubung, Risiken (Pneumothorax 1–2 %, Taschenhämatom, Sondendislokation, Infektion etwa 1 %, Perikarderguss, selten Tamponade), Alternativen, Verhalten danach.</li>
-<li><b>Gerinnung:</b> Vitamin-K-Antagonisten werden meist mit INR im unteren therapeutischen Bereich weitergegeben, DOAK 24–48 h vorher pausiert (je nach Nierenfunktion). <b>Kein Bridging mit Heparin</b> – es vervielfacht das Risiko eines Taschenhämatoms. Duale Plättchenhemmung erhöht das Blutungsrisiko ebenfalls; mit der Kardiologie besprechen.</li>
-<li><b>Antibiotikaprophylaxe</b> innerhalb einer Stunde vor dem Hautschnitt, meist Cefazolin 2 g i.v. (bei Allergie Vancomycin). Nüchtern etwa 6 Stunden, Labor (Blutbild, Gerinnung, Kalium, Kreatinin), Zugang auf der Gegenseite.</li>
-<li><b>Danach:</b> Druckverband, Röntgen-Thorax, Wundkontrolle, Geräteabfrage vor Entlassung, Arm auf der Implantationsseite einige Wochen nicht über Schulterhöhe heben und nicht schwer tragen (Sondendislokation), Fäden nach 7–10 Tagen, erste Nachsorge nach 4–12 Wochen, dann alle 6–12 Monate (ICD häufiger oder per Telemonitoring).</li>
-<li><b>Schrittmacherausweis</b> aushändigen. Autofahren (Begutachtungsleitlinien zur Kraftfahreignung): nach Schrittmacher etwa 1 Woche Pause; nach sekundärprophylaktischem ICD und nach einem berechtigten Schock in der Regel 3 Monate; Berufskraftfahrer strenger.</li></ul>
-<p class="kt"><b>Merke:</b> Vor Implantation: Aufklärung, Antikoagulation planen (kein Heparin-Bridging), Antibiotikum 1 h vorher; danach Röntgen, Abfrage, Ausweis.</p>
-<p><b>E. Alltag mit Gerät – was Sie dem Patienten sagen:</b> Handy etwa 15 cm vom Gerät entfernt halten (nicht in die Brusttasche), an Sicherheitsschleusen zügig durchgehen und den Ausweis zeigen, keine Induktionsherde direkt über dem Gerät, Schweißgeräte und starke Magnete meiden. Haushaltsgeräte sind sonst unbedenklich.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Szenario 1 – Patient mit Synkope und AV-Block III° in der Notaufnahme:</b> Die Triage-Pflege stuft ihn bei Herzfrequenz 35/min und Hypotonie rot oder orange ein. Sie beurteilen nach dem ABCDE-Schema und ordnen an: „Bitte Monitor und Defi-Klebeelektroden anlegen, zwei Zugänge, Blutentnahme mit Kalium, Troponin, TSH, Kreatinin, 12-Kanal-EKG.“ Sie informieren sofort den <b>Oberarzt</b> und den <b>kardiologischen Dienst</b> (in kleineren Häusern ohne Kardiologie: Verlegung in ein Zentrum organisieren). Sie dokumentieren EKG-Befund, Uhrzeit, Medikamente und die Reaktion darauf. Instabile Patienten kommen auf die Intensivstation (passagerer Schrittmacher); stabile mit ausreichendem Ersatzrhythmus auf die Überwachungsstation (Intermediate Care, IMC) mit Monitor, bis zur Implantation meist am selben oder nächsten Tag.</p>
-<p class="kt"><b>Merke:</b> Höhergradiger AV-Block = Monitor, Klebeelektroden, Oberarzt und Kardiologie – sofort, nicht erst nach der Visite.</p>
-<p><b>Szenario 2 – Geplante Implantation:</b> Der Patient kommt mit Einweisung vom Hausarzt oder Kardiologen. Stationsarzt (meist Assistenzarzt): Aufnahmeuntersuchung, Medikamentenplan, Antikoagulation nach Hausstandard pausieren, Labor, Aufklärung (wenn Sie dazu eingeteilt sind – sonst durch den Operateur) mit Unterschrift auf dem Aufklärungsbogen; die Pflege bereitet vor (Nüchternheit, Rasur, Zugang links/rechts). Nach dem Eingriff: Röntgen-Thorax anfordern mit Fragestellung „Sondenlage? Pneumothorax?“, Druckverband nach Anordnung, Wunde am nächsten Tag ansehen, Geräteabfrage, Antikoagulation nach Rücksprache wieder ansetzen (meist nach 24–48 h).</p>
-<p><b>Was in den Arztbrief gehört:</b> Indikation (z. B. „symptomatischer AV-Block III°“), Datum, System (Hersteller, Modell, Modus, z. B. „DDD-R, Grundfrequenz 60/min“), Sondenlage, MRT-Tauglichkeit des Gesamtsystems, Röntgenbefund, Abfragewerte, Empfehlungen (Fadenzug am 7.–10. Tag, Armschonung, nächste Kontrolle in der Schrittmacherambulanz mit Datum, Wiederbeginn der Antikoagulation, Fahrpause).</p>
-<p class="kt"><b>Merke:</b> Im Arztbrief stehen immer Modus, Grundfrequenz, MRT-Tauglichkeit und der nächste Kontrolltermin.</p>
-<p><b>Szenario 3 – Geräteträger soll operiert werden:</b> In der Prämedikation bzw. im Aufnahmegespräch Ausweis und letzte Kontrolle erfragen. Fragen Sie sich: Ist der Patient <b>schrittmacherabhängig</b> (kein eigener Rhythmus)? Liegt das OP-Gebiet nahe am Gerät? Wird mit monopolarem Strom koaguliert? Dann vorher Kardiologie-Konsil: Abfrage, beim ICD Abschalten der Schockfunktion (Programmierung oder Magnet, dann externe Defibrillator-Klebeelektroden und Monitor), bei Abhängigkeit asynchrone Programmierung. Wenn möglich bipolare Koagulation, Neutralelektrode so kleben, dass der Strom nicht durch das Gerät fließt. <b>Nach der Operation muss ein abgeschalteter ICD wieder eingeschaltet und das Gerät geprüft werden</b> – das ist eine klassische Fehlerquelle bei der Übergabe.</p>
-<p class="kt"><b>Merke:</b> ICD vor der OP aus, nach der OP wieder an – bis dahin Monitor und Klebeelektroden.</p>
-<p><b>Szenario 4 – MRT bei Geräteträger:</b> Erlaubt, wenn das <b>gesamte System</b> (Aggregat und alle Sonden) MR-tauglich ist und die Implantation mindestens etwa 6 Wochen zurückliegt. Ablauf: Anmeldung mit Angabe des Geräts, Umprogrammierung in den MRT-Modus durch die Kardiologie, Überwachung während der Untersuchung, danach Rückprogrammierung. Bei nicht zugelassenen Systemen nur in Ausnahmefällen in erfahrenen Zentren (DGK/DRG 2017).</p>
-<p><b>Szenario 5 – Lebensende:</b> Bei sterbenden ICD-Trägern sollte die Schockfunktion besprochen und – wenn der Patient es wünscht (Patientenverfügung, mutmaßlicher Wille) – abgeschaltet werden, damit keine schmerzhaften Schocks in der Sterbephase auftreten. Die Schrittmacherfunktion verlängert das Leben in der Regel nicht und kann bleiben. Im Notfall kann ein aufgelegter Magnet die Schockabgabe sofort stoppen. Vor einer Feuerbestattung muss ein batteriebetriebenes Implantat entfernt werden; vermerken Sie es bei der Leichenschau.</p>
-<p class="kt"><b>Merke:</b> Am Lebensende frühzeitig über das Abschalten der ICD-Schockfunktion sprechen.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Frühkomplikationen (Stunden bis Wochen):</b></p>
-<ul><li><b>Pneumothorax</b> nach Punktion der V. subclavia: Luftnot, Brustschmerz, einseitig leises Atemgeräusch → Röntgen; kleiner Pneumothorax beobachten, großer Drainage (→ Thema Pneumothorax).</li>
-<li><b>Taschenhämatom</b>, vor allem unter Antikoagulation oder Plättchenhemmung: Kompression, Gerinnungshemmer kurz pausieren, nicht punktieren; operative Ausräumung nur bei praller, schmerzhafter Schwellung oder drohender Wunddehiszenz.</li>
-<li><b>Sondendislokation</b> (meist in den ersten Wochen): Exit-Block oder Wahrnehmungsstörung im EKG, Abfrage, Revision.</li>
-<li><b>Perforation</b> der dünnen Wand von Vorhof oder rechter Kammer: Brustschmerz, Hypotonie, Zwerchfellzucken, Perikarderguss. Bei Tamponade (gestaute Halsvenen, leise Herztöne, Blutdruckabfall) sofort Echo und <b>Perikardpunktion</b>.</li></ul>
-<p class="kt"><b>Merke:</b> Blutdruckabfall nach Implantation: an Tamponade denken – Echo sofort.</p>
-<p><b>Spätkomplikationen:</b></p>
-<ul><li><b>Tascheninfektion und Sondenendokarditis</b> (oft Staphylococcus aureus oder Koagulase-negative Staphylokokken): mindestens zwei, besser drei Blutkulturpaare <b>vor</b> dem Antibiotikum, transösophageale Echokardiographie (TEE). Fast immer muss das <b>gesamte System entfernt</b> werden (Sondenextraktion in einem Zentrum), weil Bakterien auf dem Fremdmaterial einen Biofilm bilden, den Antibiotika nicht erreichen. Neues Gerät erst nach Sanierung, oft auf der Gegenseite.</li>
-<li><b>Sondenbruch, Isolationsdefekt, Exit-Block, Batterieerschöpfung</b> – erkennbar im EKG und in der Abfrage.</li>
-<li><b>Schrittmachersyndrom</b>: Unter VVI-Stimulation bei erhaltenem Sinusrhythmus ziehen sich Vorhof und Kammer gleichzeitig zusammen, der Vorhof pumpt gegen die geschlossene Klappe zurück in die Venen. Folgen: Schwindel, Blutdruckabfall, Luftnot, pulsierende Halsvenen. Behandlung: Aufrüsten auf DDD oder Umprogrammieren.</li>
-<li><b>Schrittmachervermittelte Tachykardie</b> (DDD): Eine rückwärts zum Vorhof geleitete Kammeraktion wird als Vorhofaktion wahrgenommen und erneut auf die Kammer übertragen – ein Kreislauf mit hoher Kammerfrequenz. Ein <b>Magnet</b> beendet sie sofort; danach umprogrammieren.</li>
-<li>Bei Vorhofflimmern unter DDD sollte das Gerät automatisch in einen Modus ohne Vorhofsteuerung wechseln (<b>Mode switch</b>), sonst überträgt es die schnellen Vorhofsignale auf die Kammer.</li>
-<li><b>Schrittmacherinduzierte Kardiomyopathie</b> bei hohem Anteil rechtsventrikulärer Stimulation → Aufrüstung auf CRT oder Conduction-System-Pacing.</li></ul>
-<p class="kt"><b>Merke:</b> Geräteinfektion = Blutkulturen, TEE, Systemexplantation – Antibiotika allein reichen nicht.</p>
-<p><b>Der Magnet – Wirkung und Grenzen:</b></p>
-<table><tr><th>Gerät</th><th>Magnet bewirkt</th><th>Wozu</th></tr>
-<tr><td>Schrittmacher</td><td>Starre, asynchrone Stimulation (V00 bzw. D00) mit Magnetfrequenz (je nach Hersteller etwa 85–100/min)</td><td>Schutz vor Störsignalen bei der OP, Beenden einer schrittmachervermittelten Tachykardie</td></tr>
-<tr><td>ICD</td><td>Nur Tachykardieerkennung und Schock aus; Schrittmacherfunktion unverändert, <b>nicht</b> asynchron</td><td>Fehlschocks stoppen, Lebensende, OP</td></tr></table>
-<p class="kt"><b>Merke:</b> Magnet macht den Schrittmacher starr, beim ICD schaltet er nur die Schocks ab.</p>
-<p><b>ICD-Schock – was tun?</b> Ein einzelner Schock, danach geht es dem Patienten gut: zeitnah (innerhalb weniger Tage) Abfrage in der ICD-Ambulanz. <b>Mehrere Schocks, Schock mit Beschwerden oder Synkope: Notaufnahme</b>, Monitor, Klebeelektroden, Elektrolyte (Kalium, Magnesium), Troponin, Abfrage. Ein <b>elektrischer Sturm</b> (drei oder mehr VT/VF-Episoden in 24 Stunden) ist lebensgefährlich: Oberarzt, Intensivstation, Sedierung (Stress verstärkt die Rhythmusstörung), Betablocker, Amiodaron, ggf. Ablation. <b>Fehlschocks</b> (inadäquate Schocks, z. B. bei schnellem Vorhofflimmern oder Sondenbruch) bei wachem Patienten: Magnet auflegen und Gerät umprogrammieren lassen.</p>
-<p><b>Reanimation bei Geräteträgern:</b> Wenn der ICD nicht schockt oder nicht wirkt, ganz normal reanimieren und extern defibrillieren. Klebeelektroden mindestens 8 cm vom Aggregat entfernt (oder vorn-hinten) aufkleben. Ein Schock des ICD während der Herzdruckmassage ist für den Helfer ungefährlich. Nach jeder externen Defibrillation muss das Gerät abgefragt werden.</p>
-<p class="kt"><b>Merke:</b> Bei Reanimation zählt der ALS-Algorithmus – Elektroden ≥ 8 cm vom Gerät, danach Geräteabfrage.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> Meist über ein EKG („Was sehen Sie?“), einen Patienten mit Synkope und AV-Block oder einen Schrittmacherträger, der operiert werden soll oder in die MRT muss. Antworten Sie strukturiert: zuerst die Gefahr (instabil? schrittmacherabhängig?), dann Diagnostik, dann Therapie, dann Organisation.</p>
-<ul><li><b>„Erklären Sie den Code DDD.“</b> – Stimulation in Vorhof und Kammer, Wahrnehmung in Vorhof und Kammer, Reaktion Hemmung und Triggerung; erhält die AV-Synchronität; Standard bei AV-Block und Sinusknotensyndrom.</li>
-<li><b>„Wann braucht ein Patient einen Schrittmacher?“</b> – Grundsatz: symptomatische, nicht behebbare Bradykardie; Ausnahme AV-Block II° Mobitz und III° auch ohne Beschwerden. Immer zuerst Medikamente, Kalium, Schilddrüse, Infarkt, Borreliose ausschließen.</li>
-<li><b>„Sie sehen ein EKG mit Spikes und breiten QRS-Komplexen – was ist das?“</b> – Rechtsventrikuläre Stimulation mit Linksschenkelblock-Bild; dann prüfen, ob jeder Spike eine Antwort hat (Capture) und ob Eigenaktionen richtig erkannt werden (Sensing).</li>
-<li><b>„Was machen Sie vor einer OP bei einem ICD-Träger?“</b> – Ausweis, letzte Kontrolle, Kardiologie-Konsil, Schockfunktion aus, Monitor und externe Klebeelektroden, bipolare Koagulation, danach wieder einschalten und abfragen.</li>
-<li><b>„Was bewirkt ein Magnet?“</b> – Schrittmacher asynchron, ICD nur Schocks aus.</li>
-<li><b>„Darf ein Schrittmacherträger ins MRT?“</b> – Nur mit vollständig MR-tauglichem System, nach Umprogrammierung und unter Überwachung.</li></ul>
-<p class="kt"><b>Merke:</b> Prüfungsformel: symptomatisch + nicht reversibel = Schrittmacher; Mobitz II und III° = immer.</p>
-<p><b>Typische Fallen:</b> Ein normales EKG ohne Spikes bei Schrittmacherträger ist kein Defekt. Atropin hilft beim breiten Ersatzrhythmus kaum. Der Magnet macht einen ICD nicht zum asynchronen Schrittmacher. Die CRT-Indikation hängt an der QRS-Breite und am Linksschenkelblock, nicht nur an der EF.</p>` },
+<tr><td>Sinusknotensyndrom, bradykardes Vorhofflimmern</td><td>Bei Beschwerden durch die Bradykardie</td></tr>
+<tr><td>Bradykardie-Tachykardie-Syndrom</td><td>Bei Beschwerden durch Pausen oder wenn frequenzsenkende Mittel sonst nicht möglich sind</td></tr>
+<tr><td>Karotissinussyndrom, wiederholte Reflexsynkopen mit Asystolie (ab etwa 40 Jahren)</td><td>Ja</td></tr>
+<tr><td>Bleibender AV-Block nach TAVI, Herzoperation</td><td>Ja, nach kurzer Beobachtung</td></tr>
+<tr><td>Infarkt, Borreliose, Medikamente, Hyperkaliämie</td><td>Zunächst nein: Ursache behandeln, ggf. passager</td></tr></table>
+<p><b>C. ICD und CRT:</b></p>
+<ul><li><b>ICD sekundär:</b> nach überlebtem Kammerflimmern oder instabiler VT ohne behebbare Ursache, nicht in den ersten 48 Stunden eines Infarkts.</li>
+<li><b>ICD primär:</b> vor allem ischämische Kardiomyopathie, LVEF ≤ 35 % trotz mindestens 3 Monaten optimaler Medikamente, frühestens 40 Tage nach Infarkt, weil sich die Pumpfunktion oft erholt. Überbrückung: Defibrillatorweste.</li>
+<li><b>CRT:</b> LVEF ≤ 35 %, Sinusrhythmus, Linksschenkelblock mit QRS ≥ 150 ms (130–149 ms erwägen).</li></ul>
+<p><b>D. Implantation:</b></p>
+<ul><li><b>Aufklärung</b> (§ 630e BGB), in der Regel am Vortag: Pneumothorax 1–2 %, Infektion etwa 1 %, Hämatom, Sondendislokation, Perikarderguss, selten Tamponade.</li>
+<li><b>Gerinnung:</b> Vitamin-K-Antagonist meist weiter, INR im unteren Zielbereich. DOAK 24–48 h pausieren. <b>Kein Bridging mit Heparin</b>, weil es Taschenhämatome vervielfacht.</li>
+<li><b>Antibiotikum</b> innerhalb einer Stunde vor dem Schnitt: Cefazolin 2 g i.v., bei Allergie Vancomycin.</li>
+<li><b>Danach:</b> Röntgen, Abfrage, Ausweis. Arm einige Wochen nicht über Schulterhöhe. Nachsorge nach 4–12 Wochen, dann alle 6–12 Monate.</li>
+<li><b>Fahrpause:</b> Schrittmacher etwa 1 Woche; sekundärprophylaktischer ICD oder berechtigter Schock in der Regel 3 Monate; Berufskraftfahrer strenger.</li>
+<li><b>Alltag:</b> Handy etwa 15 cm entfernt halten; Induktionsherd, Schweißgerät und starke Magnete meiden.</li></ul>
+<p class="kt"><b>Merke:</b> Atropin → Adrenalin → transkutanes Pacing → transvenöser Schrittmacher; bei breitem Ersatzrhythmus früh pacen.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Synkope mit AV-Block III°:</b> ABCDE-Schema, Monitor, Klebeelektroden, zwei Zugänge, Labor, 12-Kanal-EKG.</li>
+<li><b>Sofort Oberarzt und Kardiologie anrufen.</b> Ohne Kardiologie im Haus: Verlegung organisieren.</li>
+<li><b>Station:</b> instabil auf die Intensivstation, stabil auf die Überwachungsstation (IMC). Implantation meist am selben oder nächsten Tag.</li>
+<li><b>Aufklären:</b> „Ihr Herz schlägt zu langsam. Wir setzen unter örtlicher Betäubung ein kleines Gerät unter die Haut. Es hilft, wenn das Herz eine Pause macht.“</li>
+<li><b>Nach dem Eingriff:</b> Röntgen („Sondenlage? Pneumothorax?“), Wunde, Abfrage. Pausierte Antikoagulation nach Rücksprache wieder ansetzen, meist nach 24–48 h.</li>
+<li><b>Arztbrief:</b> Indikation, Hersteller, Modell, Modus, Grundfrequenz, MRT-Tauglichkeit, Abfragewerte, Fadenzug am 7.–10. Tag, nächste Kontrolle, Fahrpause.</li></ol>
+<table><tr><th>Situation</th><th>Vorgehen</th></tr>
+<tr><td><b>Operation</b></td><td>Ausweis, Kardiologie-Konsil. ICD-Schocks aus, Monitor und Klebeelektroden. Schrittmacherabhängig: asynchron programmieren. Bipolare Koagulation. <b>Danach ICD wieder einschalten, Gerät prüfen</b></td></tr>
+<tr><td><b>MRT</b> (DGK/DRG 2017)</td><td>Gesamtes System MR-tauglich, Implantation mindestens etwa 6 Wochen her. MRT-Modus, Überwachung, zurückprogrammieren</td></tr>
+<tr><td><b>Lebensende</b></td><td>ICD-Schocks nach Patientenwillen abschalten, Schrittmacherfunktion kann bleiben. Vor Feuerbestattung Gerät entfernen</td></tr></table>
+<p class="kt"><b>Merke:</b> ICD vor der OP aus, nach der OP wieder an; bis dahin Monitor und Klebeelektroden.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Vorgehen</th></tr>
+<tr><td><b>Pneumothorax</b></td><td>Röntgen; klein beobachten, groß Drainage</td></tr>
+<tr><td><b>Taschenhämatom</b></td><td>Kompression, Gerinnungshemmer kurz pausieren, nicht punktieren; Operation nur bei praller, schmerzhafter Schwellung oder drohender Wunddehiszenz</td></tr>
+<tr><td><b>Sondendislokation</b></td><td>Abfrage, Revision</td></tr>
+<tr><td><b>Perforation, Tamponade</b></td><td>Blutdruckabfall, gestaute Halsvenen, leise Herztöne: sofort Echo, <b>Perikardpunktion</b></td></tr>
+<tr><td><b>Geräteinfektion</b></td><td>2–3 Blutkulturpaare <b>vor</b> Antibiotikum, TEE, fast immer <b>gesamtes System entfernen</b>, weil Antibiotika den Biofilm nicht erreichen</td></tr>
+<tr><td><b>Schrittmachersyndrom</b> (VVI bei Sinusrhythmus)</td><td>Auf DDD aufrüsten oder umprogrammieren</td></tr>
+<tr><td><b>Schrittmachervermittelte Tachykardie</b> (DDD)</td><td><b>Magnet</b>, dann umprogrammieren</td></tr>
+<tr><td><b>Vorhofflimmern unter DDD</b></td><td><b>Mode switch</b>: Modus ohne Vorhofsteuerung</td></tr></table>
+<table><tr><th>Gerät</th><th>Magnet bewirkt</th></tr>
+<tr><td>Schrittmacher</td><td>Starre, asynchrone Stimulation (V00 bzw. D00), etwa 85–100/min</td></tr>
+<tr><td>ICD</td><td>Nur Schocks aus; Schrittmacherfunktion unverändert, <b>nicht</b> asynchron</td></tr></table>
+<p><b>ICD-Schock:</b></p>
+<ul><li><b>Einmal, Patient beschwerdefrei:</b> Abfrage innerhalb weniger Tage.</li>
+<li><b>Mehrere Schocks, Beschwerden oder Synkope:</b> Notaufnahme, Monitor, Klebeelektroden, Kalium, Magnesium, Troponin, Abfrage.</li>
+<li><b>Drei oder mehr VT/VF-Episoden in 24 Stunden</b> (elektrischer Sturm, lebensgefährlich): Oberarzt, Intensivstation, Sedierung, Betablocker, Amiodaron, ggf. Ablation.</li>
+<li><b>Fehlschocks</b> beim wachen Patienten: Magnet auflegen, umprogrammieren.</li></ul>
+<p><b>Reanimation:</b> normal nach ALS-Algorithmus, extern defibrillieren. Elektroden mindestens 8 cm vom Aggregat entfernt. Ein ICD-Schock ist für Helfer ungefährlich. Danach Geräteabfrage.</p>
+<p class="kt"><b>Merke:</b> Blutdruckabfall nach Implantation: an Tamponade denken, sofort Echo.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Gefahr (instabil? schrittmacherabhängig?) → Diagnostik → behebbare Ursachen → Therapie → Organisation.</p>
+<ul><li>„Code DDD?“ – Stimulation und Wahrnehmung in Vorhof und Kammer, Hemmung und Triggerung.</li>
+<li>„Wann Schrittmacher?“ – Symptomatische, nicht behebbare Bradykardie; Mobitz II und III° auch ohne Beschwerden.</li>
+<li>„Spikes und breite QRS?“ – Kammerstimulation; prüfen, ob jeder Spike eine Antwort hat.</li></ul>
+<p><b>Häufige Fehler:</b> EKG ohne Spikes für einen Defekt halten, Atropin bei breitem Ersatzrhythmus vertrauen, ICD nach der OP nicht einschalten.</p>
+<p class="kt"><b>Merke:</b> Symptomatisch und nicht reversibel = Schrittmacher; Mobitz II und III° = immer.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AAI</dt><dd>Vorhofstimulation, Vorhofwahrnehmung, Inhibierung</dd><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ALS</dt><dd>Advanced Life Support (erweiterte Reanimation)</dd><dt>ATP</dt><dd>antitachykardes Pacing</dd><dt>AV</dt><dd>atrioventrikulär</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>CIED</dt><dd>kardiales implantierbares elektronisches Gerät (cardiac implantable electronic device)</dd><dt>CRT</dt><dd>kardiale Resynchronisationstherapie (-P mit Pacing, -D mit Defibrillator)</dd><dt>DDD</dt><dd>Zweikammerschrittmacher: Stimulation und Wahrnehmung in Vorhof und Kammer, Inhibierung und Triggerung</dd><dt>DGK</dt><dd>Deutsche Gesellschaft für Kardiologie</dd><dt>DOAK</dt><dd>direkte orale Antikoagulanzien</dd><dt>DRG</dt><dd>Deutsche Röntgengesellschaft</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>IMC</dt><dd>Intermediate Care (Überwachungsstation)</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>LSB</dt><dd>Linksschenkelblock</dd><dt>LVEF</dt><dd>linksventrikuläre Ejektionsfraktion</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>TAVI</dt><dd>kathetergestützter Aortenklappenersatz (transcatheter aortic valve implantation)</dd><dt>TEE</dt><dd>transösophageale Echokardiographie</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>VDD</dt><dd>Kammerstimulation, Wahrnehmung in Vorhof und Kammer</dd><dt>VF</dt><dd>Kammerflimmern</dd><dt>VT</dt><dd>ventrikuläre Tachykardie</dd><dt>VVI</dt><dd>Kammerstimulation, Kammerwahrnehmung, Inhibierung</dd></dl>` }
   ],
   summary: [

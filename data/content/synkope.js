@@ -10,149 +10,145 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 236–237', 'Lernkarten S. 369–374', '444 S. 145–152 (inkl. Notizen zu Schwindel)', '50 EKG-Fälle S. 175', 'EKG-Kurs S. 68, 270'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Eine <b>Synkope</b> ist eine kurze Ohnmacht: Der Patient verliert plötzlich das Bewusstsein und die Muskelspannung, sinkt zusammen und ist nach Sekunden von selbst wieder ganz wach. Die Ursache ist immer dieselbe: <b>Das ganze Gehirn bekommt für einen Moment zu wenig Blut.</b> Vier Merkmale gehören zur Definition: plötzlicher Beginn, kurze Dauer, spontane Erholung, vollständige Erholung. Fehlt eines davon, ist es wahrscheinlich keine Synkope. Bei der <b>Präsynkope</b> spürt der Patient nur die Vorboten (Schwarzwerden vor Augen, Schwindel, Schwitzen), wird aber nicht bewusstlos.</p>
-<p class="kt"><b>Merke:</b> Synkope = kurze globale Minderdurchblutung des Gehirns mit rascher, spontaner und vollständiger Erholung.</p>
-<p><b>Warum das Thema wichtig ist:</b> Etwa jeder dritte Mensch wird im Leben mindestens einmal ohnmächtig. Meist ist es harmlos. Hinter wenigen Fällen steckt aber eine Herzkrankheit, die beim nächsten Mal tödlich sein kann. Ihre Aufgabe in der Notaufnahme ist deshalb nicht, sofort die exakte Diagnose zu finden. Sie beantworten drei Fragen: <b>War es überhaupt eine Synkope?</b> <b>Welche Art ist wahrscheinlich?</b> <b>Ist das Risiko hoch, darf der Patient nach Hause?</b></p>
-<p class="kt"><b>Merke:</b> Drei Kernfragen: Synkope oder etwas anderes? Welche Form? Hohes oder niedriges Risiko?</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Das Gehirn hat keinen Vorrat.</b> Es braucht ständig Sauerstoff und Glukose. Steht die Durchblutung etwa 6–8 Sekunden still oder fällt der systolische Blutdruck unter etwa 60 mmHg, schaltet die Hirnrinde ab. Sobald der Mensch liegt, muss das Blut nicht mehr bergauf fließen, die Durchblutung kehrt zurück, und er wacht auf. Der Sturz ist also gewissermaßen die eingebaute Behandlung.</p>
-<p class="kt"><b>Merke:</b> Hinlegen und Beine hoch wirkt, weil das Blut zurück zu Herz und Gehirn fließt. Ohnmächtige nie aufrecht halten.</p>
-<p><b>Der Blutdruck hängt von zwei Größen ab:</b> Blutdruck = Herzzeitvolumen × Gefäßwiderstand. Das Herzzeitvolumen ist Pulsfrequenz mal Schlagvolumen. Daraus folgen alle Ursachen der Synkope: Das Herz schlägt zu langsam, zu schnell oder wirft zu wenig aus; es fehlt Blutvolumen; oder die Gefäße sind zu weit.</p>
-<p><b>Was beim Aufstehen passiert:</b> Rund ein halber bis ein Liter Blut sackt in Beine und Bauch. Druckfühler (Barorezeptoren) in Halsschlagader und Aortenbogen bemerken den Abfall. Der Sympathikus verengt die Gefäße und beschleunigt den Puls leicht. So bleibt der Blutdruck stabil. Funktioniert dieser Reflex nicht oder fehlt Volumen, fällt der Druck.</p>
-<p class="kt"><b>Merke:</b> Blutdruck = Herzzeitvolumen × Widerstand. Fragen Sie bei jeder Synkope: Pumpe, Volumen oder Gefäße?</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Es gibt drei große Gruppen. Sie unterscheiden sich im Mechanismus und vor allem in der Gefahr.</p>
-<table><tr><th>Form</th><th>Was passiert im Körper?</th><th>Typische Auslöser und Ursachen</th><th>Gefahr</th></tr>
-<tr><td><b>Reflexsynkope</b> (häufigste)</td><td>Ein Reflex aktiviert den Vagus und bremst den Sympathikus: Puls fällt, Gefäße weiten sich, der Blutdruck bricht ein</td><td><b>Vasovagal:</b> Schmerz, Angst, Blutsehen, langes Stehen, Hitze. <b>Situativ:</b> Wasserlassen, Stuhlgang, Husten, Schlucken, Lachen, nach Belastung. <b>Karotissinussyndrom:</b> Kopfdrehen, Rasieren, enger Kragen, meist ältere Männer</td><td>Gering; Verletzung beim Sturz</td></tr>
-<tr><td><b>Orthostatische Synkope</b></td><td>Beim Aufstehen fehlt Volumen oder die Gefäße verengen sich nicht</td><td><b>Nicht-neurogen:</b> Durchfall, Erbrechen, Blutung, wenig Trinken; Antihypertensiva, Diuretika, Nitrate, Alphablocker, Antidepressiva. <b>Neurogen:</b> Parkinson, Multisystematrophie, diabetische Neuropathie, MS</td><td>Abhängig von der Ursache: Eine Blutung ist gefährlich</td></tr>
-<tr><td><b>Kardiale Synkope</b></td><td>Das Herz wirft plötzlich zu wenig aus</td><td><b>Arrhythmogen:</b> AV-Block, Sinusknotenerkrankung, VT, Long-QT, Brugada, WPW. <b>Strukturell:</b> Aortenklappenstenose, HOCM, Infarkt, Vorhofmyxom, Lungenembolie, Aortendissektion, pulmonale Hypertonie, Perikardtamponade</td><td>Hoch: plötzlicher Herztod möglich</td></tr></table>
-<p class="kt"><b>Merke:</b> Reflex = häufig und gutartig. Orthostatisch = Volumen, Medikamente oder Nerven. Kardial = selten, aber gefährlich.</p>
-<p><b>Warum wird man bei Aortenstenose gerade unter Belastung ohnmächtig?</b> Die Muskeln fordern mehr Blut, ihre Gefäße weiten sich. Ein gesundes Herz erhöht den Auswurf. Bei einer engen Klappe geht das nicht: Der Widerstand sinkt, der Auswurf bleibt gleich, der Druck fällt. Zusätzlich können Rhythmusstörungen auftreten. Bei der HOCM verengt sich der Ausflusstrakt bei kräftigem Herzschlag sogar noch mehr.</p>
-<p class="kt"><b>Merke:</b> Synkope <i>während</i> der Belastung: kardial, bis das Gegenteil bewiesen ist. Synkope kurz <i>nach</i> der Belastung: häufiger ein Reflex.</p>` },
-    { h: '4. Klinik', html: `<p><b>Drei Zeitabschnitte beschreiben:</b> vorher, während, danach. Genau so fragen Sie später auch.</p>
-<table><tr><th>Phase</th><th>Reflexsynkope</th><th>Orthostatisch</th><th>Kardial</th></tr>
-<tr><td>Vorher</td><td>Auslöser; Übelkeit, Wärmegefühl, Schwitzen, Blässe, Schwarzwerden vor Augen</td><td>Sekunden bis Minuten nach dem Aufstehen, Schwindel, Verschwommensehen</td><td>Oft <b>keine Vorboten</b>; manchmal Herzrasen, Brustschmerz, Luftnot; auch im Liegen oder unter Belastung</td></tr>
-<tr><td>Während</td><td>Blass, schwitzig, langsamer Puls, wenige Sekunden</td><td>Blass, Puls je nach Ursache schnell oder unverändert</td><td>Blass, Puls sehr langsam, sehr schnell oder nicht tastbar</td></tr>
-<tr><td>Danach</td><td>Schnell orientiert, oft noch müde und übel</td><td>Im Liegen rasch besser, beim Aufstehen wieder Schwindel</td><td>Schnell klar, manchmal Hautrötung; oft Verletzung, weil Warnung und Abstützen fehlen</td></tr></table>
-<p class="kt"><b>Merke:</b> Vorboten und Auslöser sprechen für gutartig. Ohne Vorboten, im Liegen, bei Belastung oder nach Herzrasen: gefährlich.</p>
-<p><b>Zuckungen beweisen keine Epilepsie:</b> Bekommt das Gehirn zu wenig Sauerstoff, können kurze, unregelmäßige Myoklonien auftreten (<b>konvulsive Synkope</b>). Sie beginnen erst <i>nach</i> dem Hinfallen und dauern nur Sekunden. Auch Einnässen kommt bei Synkopen vor. Ältere Patienten erinnern sich nach einer Synkope manchmal nicht an die Ohnmacht und berichten nur von einem „Sturz“.</p>
+    { h: '1. Einführung', html: `<p>Eine <b>Synkope</b> ist eine kurze Ohnmacht, weil <b>das ganze Gehirn</b> für einen Moment zu wenig Blut bekommt.</p>
+<p>Vier Merkmale gehören dazu: plötzlicher Beginn, kurze Dauer, spontane Erholung, vollständige Erholung. Bei der <b>Präsynkope</b> gibt es nur Vorboten, der Patient bleibt wach.</p>
+<p>Etwa jeder dritte Mensch erlebt eine Synkope. Meist ist sie harmlos, selten steckt eine tödliche Herzkrankheit dahinter.</p>
+<p class="kt"><b>Merke:</b> Drei Fragen: War es eine Synkope? Welche Form? Ist das Risiko hoch?</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Das Gehirn hat keinen Vorrat:</b> Nach etwa 6–8 Sekunden ohne Durchblutung oder unter etwa 60 mmHg systolisch wird man bewusstlos.</li>
+<li><b>Im Liegen</b> fließt das Blut leichter zum Gehirn, deshalb wacht der Patient auf.</li>
+<li><b>Blutdruck = Herzzeitvolumen × Gefäßwiderstand.</b> Herzzeitvolumen = Puls × Schlagvolumen.</li>
+<li><b>Beim Aufstehen</b> sackt ein halber bis ein Liter Blut in Beine und Bauch.</li>
+<li><b>Barorezeptoren</b> in Halsschlagader und Aortenbogen bemerken das. Der Sympathikus verengt die Gefäße und beschleunigt den Puls.</li></ul>
+<p class="kt"><b>Merke:</b> Bei jeder Synkope fragen: Pumpe, Volumen oder Gefäße?</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th>Form</th><th>Warum?</th><th>Ursachen</th><th>Gefahr</th></tr>
+<tr><td><b>Reflexsynkope</b> (häufigste)</td><td>Vagus aktiv, Sympathikus gebremst: Puls fällt, Gefäße werden weit</td><td><b>Vasovagal:</b> Schmerz, Angst, Blutsehen, langes Stehen, Hitze. <b>Situativ:</b> Wasserlassen, Husten. <b>Karotissinussyndrom:</b> Kopfdrehen, Rasieren</td><td>Gering; Sturzverletzung</td></tr>
+<tr><td><b>Orthostatisch</b></td><td>Volumen fehlt oder Gefäße verengen sich nicht</td><td><b>Nicht-neurogen:</b> Durchfall, Blutung, Antihypertensiva, Diuretika, Nitrate, Alphablocker. <b>Neurogen:</b> Parkinson, diabetische Neuropathie, MS</td><td>Je nach Ursache; Blutung gefährlich</td></tr>
+<tr><td><b>Kardial</b></td><td>Herz wirft plötzlich zu wenig aus</td><td><b>Rhythmus:</b> AV-Block, VT, Long-QT, Brugada, WPW. <b>Struktur:</b> Aortenstenose, HOCM, Infarkt, Lungenembolie, Dissektion, Tamponade</td><td><b>Hoch:</b> plötzlicher Herztod</td></tr></table>
+<p><b>Warum bei Aortenstenose unter Belastung?</b> Die Muskelgefäße werden weit, aber die enge Klappe lässt nicht mehr Blut durch. Deshalb fällt der Druck.</p>
+<p class="kt"><b>Merke:</b> Synkope <i>während</i> der Belastung ist kardial, bis das Gegenteil bewiesen ist. Kurz <i>danach</i> ist es häufiger ein Reflex.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Phase</th><th>Reflex</th><th>Orthostatisch</th><th>Kardial</th></tr>
+<tr><td><b>Vorher</b></td><td>Auslöser, Übelkeit, Wärme, Schwitzen, Schwarzsehen</td><td>Kurz nach dem Aufstehen, Schwindel</td><td>Oft <b>keine Vorboten</b>; Herzrasen, Brustschmerz; auch im Liegen, unter Belastung</td></tr>
+<tr><td><b>Während</b></td><td>Blass, schwitzig, Puls langsam</td><td>Blass, Puls schnell oder unverändert</td><td>Puls sehr langsam, sehr schnell oder nicht tastbar</td></tr>
+<tr><td><b>Danach</b></td><td>Schnell orientiert, müde</td><td>Im Liegen rasch besser</td><td>Schnell klar, oft verletzt</td></tr></table>
+<ul><li><b>Konvulsive Synkope:</b> Kurze Zuckungen (Myoklonien) <i>nach</i> dem Hinfallen kommen vom Sauerstoffmangel. Sie beweisen keine Epilepsie.</li>
+<li><b>Ältere Patienten</b> erinnern sich oft nicht und berichten nur von einem „Sturz“.</li></ul>
 <p class="kt"><b>Merke:</b> Jeder ungeklärte Sturz im Alter kann eine Synkope gewesen sein.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese ist die wichtigste Untersuchung. Zusammen mit Untersuchung, EKG und Stehtest klärt sie bereits etwa die Hälfte der Fälle. Sprechen Sie auch mit <b>Zeugen</b> (Fremdanamnese), denn der Patient hat den entscheidenden Moment nicht erlebt. Rufen Sie sie an oder fragen Sie den Rettungsdienst nach dem ersten Puls, Blutdruck, Blutzucker und Rhythmusstreifen.</p>
-<table><tr><th>Phase</th><th>Wörtliche Frage</th><th>Warum?</th></tr>
-<tr><td>Situation</td><td>„Was haben Sie genau gemacht, als es passierte? Haben Sie gestanden, gesessen, gelegen oder sich angestrengt?“</td><td>Liegen oder Belastung: kardialer Verdacht. Langes Stehen: vasovagal. Aufstehen: orthostatisch</td></tr>
-<tr><td>Vorboten</td><td>„Haben Sie gemerkt, dass etwas kommt? War Ihnen übel, heiß, schwarz vor Augen?“</td><td>Fehlen sie, steigt das Risiko</td></tr>
-<tr><td>Herz</td><td>„Hatten Sie direkt vorher Herzrasen, Brustschmerzen oder Luftnot?“</td><td>Arrhythmie, Infarkt, Lungenembolie</td></tr>
-<tr><td>Zeugen: während</td><td>„Wie lange war er weg? Waren die Augen offen? Hat er gezuckt, und wann fing das an? Wie sah das Gesicht aus?“</td><td>Zuckungen von Beginn an, blaues Gesicht: Epilepsie. Augen fest geschlossen, minutenlang: psychogen</td></tr>
-<tr><td>Zeugen: danach</td><td>„Wusste er sofort wieder, wo er ist?“</td><td>Verwirrt über viele Minuten: epileptischer Anfall</td></tr>
-<tr><td>Verletzung</td><td>„Haben Sie sich verletzt oder auf die Zunge gebissen? Haben Sie sich den Kopf gestoßen?“</td><td>Seitlicher Zungenbiss: Epilepsie. Kopftreffer unter Blutverdünner: CT</td></tr>
-<tr><td>Blutung, Volumen</td><td>„War Ihr Stuhl schwarz oder blutig? Hatten Sie Durchfall, Erbrechen? Wie viel trinken Sie?“</td><td>Gastrointestinale Blutung, Volumenmangel</td></tr>
-<tr><td>Medikamente</td><td>„Welche Tabletten nehmen Sie, und wurde zuletzt etwas geändert?“</td><td>Blutdrucksenker, Diuretika, Alphablocker, QT-verlängernde Mittel</td></tr>
-<tr><td>Vorgeschichte</td><td>„Ist das schon einmal passiert? Haben Sie eine Herzkrankheit, Diabetes oder Parkinson?“</td><td>Herzkrankheit ist der wichtigste Risikofaktor</td></tr>
-<tr><td>Familie</td><td>„Ist jemand in Ihrer Familie jung und plötzlich gestorben?“</td><td>Long-QT, Brugada, HOCM</td></tr>
-<tr><td>Alltag</td><td>„Fahren Sie Auto? Beruflich? Arbeiten Sie auf Leitern oder an Maschinen?“</td><td>Beratung und Dokumentation</td></tr></table>
-<p class="kt"><b>Merke:</b> Vorher – während – danach, dazu Herzkrankheit, Medikamente, Blutung und Familie. Immer einen Zeugen fragen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>1. Vitalwerte und Blutzucker:</b> Puls (regelmäßig? < 40 oder > 120?), Blutdruck an beiden Armen (Differenz: Dissektion), Atemfrequenz, SpO₂, Temperatur, Blutzucker aus der Fingerbeere. Unterzucker kann man in einer Minute erkennen und behandeln.</p>
-<p><b>2. Herz und Gefäße:</b> Ein raues Systolikum über dem 2. Interkostalraum rechts mit Fortleitung in den Hals passt zur Aortenstenose. Ein Systolikum am linken Sternalrand, das beim Pressen lauter wird, passt zur HOCM. Suchen Sie nach gestauten Halsvenen, Ödemen und einem geschwollenen Bein. <b>3. Volumen und Blutung:</b> blasse Bindehäute, trockene Zunge, Bauchschmerz; bei Verdacht rektale Untersuchung auf Teerstuhl. <b>4. Nervensystem:</b> Lähmung, Sprache, Pupillen, Zunge. Ausfälle passen nicht zur einfachen Synkope. <b>5. Verletzungen:</b> Kopf, Halswirbelsäule, Handgelenke, Hüfte.</p>
-<p class="kt"><b>Merke:</b> Systolikum, Teerstuhl, neurologische Ausfälle und Kopfverletzung aktiv suchen. Sie ändern sofort das Vorgehen.</p>
-<p><b>6. Orthostase-Test Schritt für Schritt</b> (macht oft die Pflege auf Ihre Anordnung, auch „Schellong-Test“ genannt):</p>
-<ol><li>Der Patient liegt mindestens 5 Minuten ruhig. Blutdruck und Puls messen.</li>
-<li>Er steht zügig auf. Eine Person steht daneben, damit er nicht stürzt; ein Stuhl steht bereit.</li>
-<li>Blutdruck und Puls sofort und dann nach 1, 2 und 3 Minuten messen; nach Beschwerden fragen.</li>
-<li>Bei drohender Ohnmacht sofort hinlegen und den Test als Befund dokumentieren.</li></ol>
-<p><b>Auswertung:</b> Auffällig ist ein Abfall systolisch ≥ 20 mmHg oder diastolisch ≥ 10 mmHg oder ein systolischer Wert < 90 mmHg. Dann sehen Sie auf den Puls. <b>Steigt er stark an</b>, arbeitet der Reflex, aber Volumen fehlt. <b>Bleibt er fast gleich</b>, ist das autonome Nervensystem gestört. Steigt dagegen nur der Puls um ≥ 30/min ohne Blutdruckabfall, denkt man an ein posturales Tachykardiesyndrom (POTS), meist bei jungen Frauen. Die Lernkarten beschreiben 10 Minuten Liegen und Stehen; die Leitlinie verlangt 3 Minuten Stehen.</p>
+    { h: '5. Anamnese', html: `<p>Fragen Sie auch <b>Zeugen</b> und den Rettungsdienst, denn der Patient hat den wichtigsten Moment nicht erlebt.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Was haben Sie gemacht? Gestanden, gelegen, sich angestrengt?“</td><td>Liegen, Belastung: kardial. Langes Stehen: vasovagal</td></tr>
+<tr><td>„War Ihnen vorher übel, heiß, schwarz vor Augen?“</td><td>Ohne Vorboten steigt das Risiko</td></tr>
+<tr><td>„Hatten Sie Herzrasen, Brustschmerzen, Luftnot?“</td><td>Arrhythmie, Infarkt, Lungenembolie</td></tr>
+<tr><td>Zeuge: „Wie lange war er weg? Waren die Augen offen? Wann begann das Zucken?“</td><td>Zucken von Beginn an: Epilepsie. Augen fest zu: psychogen</td></tr>
+<tr><td>Zeuge: „Wusste er sofort, wo er ist?“</td><td>Lange verwirrt: epileptischer Anfall</td></tr>
+<tr><td>„Zunge gebissen? Kopf gestoßen?“</td><td>Seitlicher Biss: Epilepsie. Kopfstoß unter Blutverdünner: cCT</td></tr>
+<tr><td>„War der Stuhl schwarz oder blutig? Durchfall, Erbrechen?“</td><td>Blutung, Volumenmangel</td></tr>
+<tr><td>„Welche Tabletten? Wurde etwas geändert?“</td><td>Blutdrucksenker, QT-verlängernde Mittel</td></tr>
+<tr><td>„Herzkrankheit? Jung und plötzlich Verstorbene in der Familie?“</td><td>Wichtigster Risikofaktor; Long-QT, Brugada, HOCM</td></tr>
+<tr><td>„Fahren Sie Auto, auch beruflich?“</td><td>Beratung</td></tr></table>
+<p class="kt"><b>Merke:</b> Vorher – während – danach, und immer einen Zeugen fragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte und Blutzucker:</b> Puls &lt; 40 oder &gt; 120? Blutdruck an beiden Armen; eine Differenz spricht für Dissektion. Auch Atemfrequenz, SpO₂ und Temperatur.</li>
+<li><b>Herz:</b> Raues Systolikum rechts im 2. Interkostalraum, in den Hals fortgeleitet: Aortenstenose. Am linken Sternalrand, beim Pressen lauter: HOCM.</li>
+<li><b>Volumen und Blutung:</b> blasse Bindehäute, trockene Zunge; bei Verdacht rektal auf Teerstuhl untersuchen.</li>
+<li><b>Nervensystem:</b> Ausfälle passen nicht zur einfachen Synkope.</li>
+<li><b>Verletzungen:</b> Kopf, Halswirbelsäule, Handgelenke, Hüfte.</li></ol>
+<p><b>Orthostase-Test (Schellong-Test):</b></p>
+<ol><li>Mindestens 5 Minuten liegen, dann Blutdruck und Puls messen.</li>
+<li>Aufstehen; eine Person sichert den Patienten.</li>
+<li>Sofort und nach 1, 2 und 3 Minuten messen.</li>
+<li>Bei drohender Ohnmacht hinlegen und dokumentieren.</li></ol>
+<table><tr><th>Ergebnis</th><th>Bedeutung</th></tr>
+<tr><td>Abfall systolisch ≥ 20 oder diastolisch ≥ 10 mmHg oder systolisch &lt; 90 mmHg</td><td><b>Auffällig</b></td></tr>
+<tr><td>Dabei Puls stark erhöht</td><td>Volumenmangel, Reflex arbeitet</td></tr>
+<tr><td>Dabei Puls fast gleich</td><td>Neurogen, Reflex gestört</td></tr>
+<tr><td>Nur Puls ≥ 30/min höher, Blutdruck stabil</td><td>Posturales Tachykardiesyndrom (POTS)</td></tr></table>
 <p class="kt"><b>Merke:</b> 20/10/90 in 3 Minuten. Puls hoch = Volumenmangel, Puls gleich = neurogen.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Basisdiagnostik für jeden:</b> Anamnese, Untersuchung, Orthostase-Test und <b>12-Kanal-EKG</b>. Das EKG ist billig, dauert zwei Minuten und findet die gefährlichen Ursachen. Lesen Sie es gezielt mit der Frage: „Kann dieses Herz stehen bleiben oder rasen?“</p>
-<table><tr><th>EKG-Befund</th><th>Warum gefährlich?</th></tr>
-<tr><td>AV-Block II° Typ Mobitz II, AV-Block III°</td><td>Kammern können plötzlich pausieren</td></tr>
-<tr><td>Sinusbradykardie < 40/min oder Pausen > 3 s im Wachzustand</td><td>Kein Auswurf während der Pause</td></tr>
-<tr><td>Bifaszikulärer Block (z. B. Rechtsschenkelblock plus linksanteriorer Hemiblock)</td><td>Nur noch ein Leitungsweg übrig; zeitweiser kompletter Block möglich</td></tr>
-<tr><td>QTc > 460 ms oder ≤ 340 ms</td><td>Torsade-de-pointes-Tachykardie bzw. Kammerflimmern</td></tr>
-<tr><td>Dachförmige ST-Hebung in V1–V2 (Brugada Typ 1)</td><td>Erbliches Risiko für Kammerflimmern</td></tr>
-<tr><td>Kurze PQ-Zeit mit Delta-Welle (WPW)</td><td>Sehr schnelle Überleitung bei Vorhofflimmern</td></tr>
+    { h: '7. Diagnostik', html: `<p><b>Für jeden:</b> Anamnese, Untersuchung, Orthostase-Test und <b>12-Kanal-EKG</b>. Prüfen Sie im EKG PQ, QRS, QTc, Pausen, V1–V2 und ST.</p>
+<table><tr><th>Hochrisiko-EKG</th><th>Warum gefährlich?</th></tr>
+<tr><td>AV-Block II° Typ Mobitz II, AV-Block III°</td><td>Kammern können pausieren</td></tr>
+<tr><td>Sinusbradykardie &lt; 40/min oder Pausen &gt; 3 s im Wachzustand</td><td>Kein Auswurf in der Pause</td></tr>
+<tr><td>Bifaszikulärer Block (Rechtsschenkelblock plus linksanteriorer Hemiblock)</td><td>Nur ein Leitungsweg übrig</td></tr>
+<tr><td>QTc &gt; 460 ms oder ≤ 340 ms</td><td>Torsade-de-pointes-Tachykardie, Kammerflimmern</td></tr>
+<tr><td>Dachförmige ST-Hebung in V1–V2 (Brugada Typ 1)</td><td>Kammerflimmern</td></tr>
+<tr><td>Kurze PQ-Zeit, Delta-Welle (WPW)</td><td>Sehr schnelle Überleitung bei Vorhofflimmern</td></tr>
 <tr><td>Kammertachykardie, neue ST-Veränderung, Q-Zacken</td><td>Infarkt oder Narbe</td></tr>
-<tr><td>Linkshypertrophie mit tiefen negativen T-Wellen</td><td>HOCM oder schwere Aortenstenose</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei Synkope im EKG prüfen: PQ, QRS, QTc, Pausen, V1–V2, Delta-Welle, ST.</p>
-<p><b>Labor gezielt, nicht als Schrotschuss:</b> Blutbild (Blutung – der Hb kann in den ersten Stunden noch normal sein), Elektrolyte, Kreatinin, Glukose; Troponin bei Brustschmerz oder EKG-Veränderung; D-Dimer nur bei Verdacht auf Lungenembolie; CK und Laktat, wenn ein Krampfanfall möglich ist. <b>Nicht routinemäßig:</b> cCT, EEG und Karotis-Duplex. Der Grund: Eine einseitige Karotisstenose macht Lähmungen, aber keine Ohnmacht; das CT ist bei typischer Synkope fast immer normal. Ein cCT brauchen Sie bei Kopfverletzung (besonders unter Blutverdünnern), neuen Ausfällen oder starkem Kopfschmerz.</p>
-<p class="kt"><b>Merke:</b> Kein cCT ohne Kopfverletzung oder neurologischen Befund. Es klärt die Synkope nicht.</p>
-<p><b>Risiko einschätzen (Kern der Notaufnahme):</b></p>
-<table><tr><th>Hohes Risiko – aufnehmen, Monitor</th><th>Niedriges Risiko – Entlassung möglich</th></tr>
-<tr><td>Während Belastung oder im Liegen; plötzliches Herzrasen direkt davor; neuer Brustschmerz, Luftnot, Bauch- oder Kopfschmerz; bekannte schwere Herzkrankheit; RR systolisch < 90 mmHg ungeklärt; Hinweis auf Darmblutung; Puls < 40/min im Wachzustand; unbekanntes Systolikum; Hochrisiko-EKG</td><td>Typische Vorboten; klarer Auslöser (Schmerz, Hitze, langes Stehen, Husten, Wasserlassen); Aufstehen aus dem Liegen; seit Jahren gleichartige Ereignisse; keine Herzkrankheit; normales EKG</td></tr></table>
-<p>Keine oder sehr kurze Vorboten, Synkope im Sitzen und plötzlicher Herztod in der Familie zählen nach ESC als hohes Risiko, wenn zugleich eine Herzkrankheit oder ein auffälliges EKG vorliegt. Weder hoch noch niedrig? Dann Überwachung in der Notaufnahme oder auf einer Kurzliegerstation und Rücksprache mit dem Oberarzt.</p>
-<p class="kt"><b>Merke:</b> Ein einziges klares Hochrisikozeichen genügt für Aufnahme und Monitor.</p>
-<p><b>Erweiterte Diagnostik nach Verdacht:</b></p>
-<table><tr><th>Untersuchung</th><th>Wann?</th><th>Was ist auffällig, worauf achten?</th></tr>
-<tr><td>Echokardiographie</td><td>Systolikum, Herzkrankheit, auffälliges EKG</td><td>Aortenstenose, HOCM, schlechte Pumpfunktion, Rechtsherzbelastung</td></tr>
-<tr><td>Ergometrie</td><td>Synkope bei oder kurz nach Belastung</td><td>Erst nach dem Echo! Bei symptomatischer hochgradiger Aortenstenose verboten</td></tr>
-<tr><td>Langzeit-EKG (24–72 h)</td><td>Ereignisse mindestens wöchentlich</td><td>Nur beweisend, wenn Rhythmusstörung und Beschwerden zusammenfallen</td></tr>
-<tr><td>Implantierbarer Loop-Recorder</td><td>Seltene, wiederholte, ungeklärte Synkopen</td><td>Kleiner Speicher unter der Haut, bis etwa 3 Jahre; Einwilligung nötig</td></tr>
-<tr><td>Kipptischuntersuchung</td><td>Verdacht auf Reflexsynkope oder verzögerte Hypotonie</td><td>Abfall erst nach langem Stehen: vasovagal; sofort: orthostatisch. Nüchtern, Zugang, Monitor</td></tr>
-<tr><td>Karotissinusmassage</td><td>Über 40 Jahre, ungeklärte Synkope</td><td>10 s je Seite, nie beide gleichzeitig, liegend und stehend, mit EKG und Blutdruck. Positiv: Pause > 3 s oder Abfall > 50 mmHg <i>mit</i> Beschwerden. Vorher Karotis auskultieren, nach TIA/Schlaganfall in 3 Monaten nicht</td></tr>
-<tr><td>Elektrophysiologische Untersuchung</td><td>Alter Infarkt, bifaszikulärer Block, vorher Herzrasen</td><td>Kathetertest der Leitung; durch Kardiologen, mit Aufklärung am Vortag</td></tr></table>
-<p class="kt"><b>Merke:</b> Häufige Ereignisse → Langzeit-EKG; seltene → Loop-Recorder; bei Belastung → zuerst Echo, dann Ergometrie.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Nicht jede kurze Bewusstlosigkeit ist eine Synkope. Entscheidend sind Reihenfolge, Dauer und der Zustand danach.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Beginn und Dauer</th><th>Unterscheidendes Merkmal</th><th>Beweis oder nächster Schritt</th></tr>
-<tr><td><b>Synkope</b></td><td>Sekunden, meist < 20 s</td><td>Blass; Zuckungen erst nach dem Hinfallen; sofort klar</td><td>EKG, Orthostase-Test</td></tr>
-<tr><td><b>Epileptischer Anfall</b></td><td>Meist 1–2 min</td><td>Zuckungen von Beginn an, Augen offen, bläuliches Gesicht, seitlicher Zungenbiss, danach verwirrt, evtl. Aura</td><td>CK und Laktat ↑, EEG, MRT</td></tr>
-<tr><td><b>Hypoglykämie</b></td><td>Minuten bis Stunden</td><td>Schwitzen, Zittern, keine spontane Erholung; Diabetes mit Insulin oder Sulfonylharnstoff</td><td>Blutzucker sofort; Glukose bessert</td></tr>
-<tr><td><b>TIA im hinteren Stromgebiet</b></td><td>Minuten</td><td>Doppelbilder, Schwindel, Lähmung, Sprechstörung; Bewusstlosigkeit selten</td><td>Stroke-Unit, Bildgebung</td></tr>
-<tr><td><b>Psychogene Pseudosynkope</b></td><td>Oft viele Minuten, häufig</td><td>Augen fest geschlossen, normaler Puls und Blutdruck im Ereignis</td><td>Kipptisch mit Messung</td></tr>
-<tr><td><b>Sturz ohne Ohnmacht</b></td><td>–</td><td>Patient erinnert sich lückenlos an Fallen und Aufprall</td><td>Sturzabklärung</td></tr>
-<tr><td><b>Subarachnoidalblutung</b></td><td>Plötzlich</td><td>Vernichtungskopfschmerz, Meningismus</td><td>cCT sofort</td></tr>
+<tr><td>Linkshypertrophie, tiefe negative T-Wellen</td><td>HOCM, schwere Aortenstenose</td></tr></table>
+<ul><li><b>Labor gezielt:</b> Blutbild (Hb anfangs trotz Blutung oft normal), Elektrolyte, Kreatinin, Glukose. Troponin bei Brustschmerz oder EKG-Veränderung, D-Dimer nur bei Verdacht auf Lungenembolie.</li>
+<li><b>cCT nur</b> bei Kopfverletzung, neuen Ausfällen oder starkem Kopfschmerz. EEG und Karotis-Duplex nicht routinemäßig.</li></ul>
+<table><tr><th>Hohes Risiko: aufnehmen, Monitor</th><th>Niedriges Risiko: Entlassung möglich</th></tr>
+<tr><td>Während Belastung oder im Liegen; Herzrasen direkt davor</td><td>Typische Vorboten, klarer Auslöser</td></tr>
+<tr><td>Neuer Brust-, Bauch- oder Kopfschmerz, Luftnot</td><td>Nach dem Aufstehen</td></tr>
+<tr><td>Schwere Herzkrankheit, unbekanntes Systolikum, Hochrisiko-EKG</td><td>Keine Herzkrankheit, EKG normal</td></tr>
+<tr><td>Systolisch &lt; 90 mmHg ungeklärt, Puls &lt; 40/min wach, Darmblutung</td><td>Seit Jahren gleiche Ereignisse</td></tr></table>
+<p>Fehlende Vorboten, Synkope im Sitzen oder plötzlicher Herztod in der Familie zählen als hoch, wenn Herzkrankheit oder auffälliges EKG dazukommt (ESC). Dazwischen: überwachen, Oberarzt fragen.</p>
+<table><tr><th>Untersuchung</th><th>Wann?</th><th>Achtung</th></tr>
+<tr><td><b>Echokardiographie</b></td><td>Systolikum, Herzkrankheit, auffälliges EKG</td><td>Vor der Ergometrie</td></tr>
+<tr><td><b>Ergometrie</b></td><td>Synkope bei oder nach Belastung</td><td>Verboten bei symptomatischer hochgradiger Aortenstenose</td></tr>
+<tr><td><b>Langzeit-EKG</b></td><td>Mindestens wöchentlich</td><td>Beweist nur bei gleichzeitigen Beschwerden</td></tr>
+<tr><td><b>Loop-Recorder</b></td><td>Selten, wiederholt, ungeklärt</td><td>Implantat, bis etwa 3 Jahre</td></tr>
+<tr><td><b>Kipptisch</b></td><td>Verdacht auf Reflexsynkope</td><td>Nüchtern, Zugang, Monitor</td></tr>
+<tr><td><b>Karotissinusmassage</b></td><td>Über 40 Jahre, ungeklärt</td><td>Vorher Karotis auskultieren. 10 s je Seite, nie beide gleichzeitig, mit EKG und Blutdruck. Nicht in 3 Monaten nach TIA/Schlaganfall. Positiv: Pause &gt; 3 s oder Abfall &gt; 50 mmHg mit Beschwerden</td></tr>
+<tr><td><b>Elektrophysiologische Untersuchung</b></td><td>Alter Infarkt, bifaszikulärer Block</td><td>Durch Kardiologen</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein einziges klares Hochrisikozeichen genügt für Aufnahme und Monitor.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Dauer</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Synkope</b></td><td>Meist &lt; 20 s</td><td>Blass, sofort klar</td><td>EKG, Orthostase-Test</td></tr>
+<tr><td><b>Epileptischer Anfall</b></td><td>Meist 1–2 min</td><td>Zuckt von Beginn an, bläulich, seitlicher Zungenbiss, danach verwirrt</td><td>CK, Laktat, EEG, MRT</td></tr>
+<tr><td><b>Hypoglykämie</b></td><td>Minuten bis Stunden</td><td>Schwitzt, zittert, erholt sich nicht spontan</td><td>Blutzucker, Glukose</td></tr>
+<tr><td><b>TIA im hinteren Stromgebiet</b></td><td>Minuten</td><td>Doppelbilder, Lähmung; selten bewusstlos</td><td>Stroke-Unit</td></tr>
+<tr><td><b>Psychogene Pseudosynkope</b></td><td>Oft viele Minuten</td><td>Augen fest zu, Puls und Blutdruck normal</td><td>Kipptisch</td></tr>
+<tr><td><b>Sturz ohne Ohnmacht</b></td><td>–</td><td>Lückenlose Erinnerung</td><td>Sturzabklärung</td></tr>
+<tr><td><b>Subarachnoidalblutung</b></td><td>Plötzlich</td><td>Vernichtungskopfschmerz</td><td>Sofort cCT</td></tr>
 <tr><td><b>Kreislaufstillstand</b></td><td>Bleibt bewusstlos</td><td>Keine normale Atmung</td><td>Reanimation</td></tr></table>
-<p class="kt"><b>Merke:</b> Seitlicher Zungenbiss und lange Verwirrtheit = Anfall. Einnässen hilft nicht bei der Unterscheidung.</p>
-<p><b>Schwindel ist keine Synkope:</b> Drehschwindel kommt meist aus Gleichgewichtsorgan oder Gehirn und führt nicht zur Ohnmacht (Paket „Schwindel“). „Schwarz vor Augen“ beim Aufstehen ist dagegen eine Präsynkope und wird wie eine Synkope abgeklärt.</p>
-<p class="kt"><b>Merke:</b> Fragen Sie bei „Schwindel“ immer: „Dreht sich alles, oder wird Ihnen schwarz vor Augen?“</p>` },
-    { h: '9. Therapie', html: `<p><b>Akut, wenn jemand vor Ihnen ohnmächtig wird:</b> flach hinlegen, Beine hoch, Atmung und Puls prüfen. Normale Atmung: Puls, Blutdruck, Blutzucker, EKG. Keine normale Atmung: Reanimation. Nach dem Aufwachen nicht sofort aufstehen lassen.</p>
-<p><b>Reflexsynkope:</b> Die wichtigste Behandlung ist das Gespräch. Der Patient lernt: Es ist gutartig, welche Auslöser er meidet, und was er bei Vorboten tut. <b>Gegenmanöver:</b> Beine überkreuzen und Gesäß anspannen, Hände verhaken und auseinanderziehen, Faust ballen; am sichersten sofort hinlegen. Warum das wirkt: Die Muskeln pressen Blut zum Herzen, der Druck steigt. Dazu 2–3 Liter trinken und salzreich essen, wenn Herz und Blutdruck es erlauben; blutdrucksenkende Mittel prüfen. Männer mit nächtlicher Miktionssynkope sollen im Sitzen Wasser lassen. Betablocker helfen nicht und werden nicht empfohlen.</p>
-<p class="kt"><b>Merke:</b> Reflexsynkope: aufklären, Auslöser meiden, Gegenmanöver, trinken. Tabletten sind die Ausnahme.</p>
-<p><b>Orthostatische Hypotonie</b> – Stufen: (1) Ursache suchen: Blutung, Flüssigkeitsmangel, Medikamente. (2) Auslösende Mittel mit dem Oberarzt oder Hausarzt senken, nie eigenmächtig alles absetzen. (3) Langsam in zwei Schritten aufstehen, 2–3 Liter Flüssigkeit und etwa 10 g Kochsalz täglich, Bauchbinde oder Kompressionsstrümpfe, Kopfteil des Bettes erhöht. Bei Herzinsuffizienz, Hypertonie oder Nierenschwäche kein zusätzliches Salz und Wasser. (4) Medikament, wenn das nicht reicht:</p>
-<table><tr><th>Medikament</th><th>Dosis</th><th>Nicht geben bei</th><th>Nebenwirkungen, Überwachung</th></tr>
-<tr><td><b>Midodrin</b> (α1-Agonist, verengt Gefäße)</td><td>Beginn 2,5 mg 2–3×/d, bis 10 mg 3×/d; letzte Dosis mindestens 4 h vor dem Hinlegen</td><td>Schwerer Herzkrankheit, unbehandelter Hypertonie, Phäochromozytom, Hyperthyreose, Harnverhalt, Engwinkelglaukom, schwerer Niereninsuffizienz</td><td>Hoher Blutdruck im Liegen, Gänsehaut, Kribbeln der Kopfhaut, Harnverhalt; Blutdruck im Liegen und Stehen messen</td></tr>
-<tr><td><b>Fludrocortison</b> (hält Salz und Wasser zurück)</td><td>0,1–0,3 mg 1×/d</td><td>Herzinsuffizienz, Hypertonie, Hypokaliämie</td><td>Ödeme, Kaliumabfall, Hypertonie; Kalium und Gewicht kontrollieren</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst Ursache und Medikamentenliste, dann Verhalten, dann Midodrin oder Fludrocortison.</p>
-<p><b>Kardiale Synkope – immer die Ursache behandeln:</b></p>
-<ul><li><b>Bradykardie, AV-Block Mobitz II oder III°:</b> Schrittmacher. Akut bei Instabilität Atropin, Adrenalin oder externe Stimulation (Dosen im Paket „Bradykardie“).</li>
-<li><b>Karotissinussyndrom mit Asystolie oder Reflexsynkope mit dokumentierten langen Pausen:</b> Schrittmacher bei Patienten über 40 Jahren mit häufigen, schweren Rückfällen (dokumentiert: Pause > 3 s mit Synkope oder > 6 s ohne Beschwerden).</li>
-<li><b>Tachykardie:</b> Katheterablation, bei WPW und Kammertachykardie; ICD bei hohem Risiko für plötzlichen Herztod, z. B. überlebtem Kammerflimmern oder schwer eingeschränkter Pumpfunktion.</li>
-<li><b>Long-QT:</b> QT-verlängernde Medikamente absetzen, Kalium und Magnesium ausgleichen; angeboren: Betablocker, evtl. ICD.</li>
-<li><b>Aortenstenose:</b> Klappenersatz (TAVI oder SAVR). <b>Lungenembolie, Dissektion, Infarkt:</b> Notfalltherapie der jeweiligen Krankheit.</li></ul>
+<p>Fragen Sie bei „Schwindel“: „Dreht sich alles, oder wird Ihnen schwarz vor Augen?“ Schwarzsehen ist eine Präsynkope.</p>
+<p class="kt"><b>Merke:</b> Seitlicher Zungenbiss und lange Verwirrtheit = Anfall. Einnässen hilft nicht.</p>` },
+    { h: '9. Therapie', html: `<p><b>Akut:</b> flach hinlegen, Beine hoch, Atmung und Puls prüfen. Keine normale Atmung: Reanimation. Sonst Blutdruck, Blutzucker, EKG.</p>
+<ul><li><b>Reflexsynkope:</b> aufklären, Auslöser meiden, 2–3 Liter trinken, wenn Herz und Blutdruck es erlauben. Betablocker helfen nicht.</li>
+<li><b>Gegenmanöver bei Vorboten:</b> Beine kreuzen, Gesäß anspannen, Hände auseinanderziehen. Muskeln pressen Blut zum Herzen. Am sichersten: hinlegen.</li>
+<li><b>Ohnmacht beim nächtlichen Wasserlassen:</b> Männer sollen dabei sitzen.</li></ul>
+<p><b>Orthostatische Hypotonie:</b></p>
+<ol><li>Ursache suchen: Blutung, Flüssigkeitsmangel, Medikamente.</li>
+<li>Auslösende Mittel nur nach Rücksprache senken.</li>
+<li>Langsam aufstehen, 2–3 Liter Flüssigkeit und etwa 10 g Kochsalz täglich, Kompressionsstrümpfe.</li>
+<li>Kein zusätzliches Salz und Wasser bei Herzinsuffizienz, Hypertonie oder Nierenschwäche.</li>
+<li>Reicht das nicht: Medikament.</li></ol>
+<table><tr><th>Medikament</th><th>Dosis</th><th>Nicht bei</th><th>Achtung</th></tr>
+<tr><td><b>Midodrin</b></td><td>2,5 mg 2–3×/d, bis 10 mg 3×/d; letzte Dosis mindestens 4 h vor dem Hinlegen</td><td>Schwerer Herzkrankheit, unbehandelter Hypertonie, Phäochromozytom, Hyperthyreose, Harnverhalt, Engwinkelglaukom, schwerer Niereninsuffizienz</td><td>Hoher Blutdruck im Liegen</td></tr>
+<tr><td><b>Fludrocortison</b></td><td>0,1–0,3 mg 1×/d</td><td>Herzinsuffizienz, Hypertonie, Hypokaliämie</td><td>Ödeme, Kalium ↓</td></tr></table>
+<table><tr><th>Kardiale Ursache</th><th>Therapie</th></tr>
+<tr><td>AV-Block Mobitz II oder III°, Bradykardie</td><td>Schrittmacher</td></tr>
+<tr><td>Karotissinussyndrom oder Reflexsynkope mit langen Pausen</td><td>Schrittmacher über 40 Jahre bei häufigen, schweren Rückfällen (Pause &gt; 3 s mit Synkope oder &gt; 6 s ohne Beschwerden)</td></tr>
+<tr><td>WPW, Kammertachykardie</td><td>Ablation; ICD bei hohem Risiko für Herztod</td></tr>
+<tr><td>Long-QT</td><td>QT-verlängernde Mittel absetzen, Kalium und Magnesium ausgleichen; angeboren: Betablocker, evtl. ICD</td></tr>
+<tr><td>Aortenstenose</td><td>Klappenersatz (TAVI oder SAVR)</td></tr>
+<tr><td>Lungenembolie, Dissektion, Infarkt</td><td>Notfalltherapie der jeweiligen Krankheit</td></tr></table>
 <p class="kt"><b>Merke:</b> Schrittmacher gegen zu langsam, Ablation oder ICD gegen zu schnell, Klappenersatz gegen zu eng.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Schritt 1 – Triage und erste 10 Minuten:</b> Die Pflege misst Vitalwerte und Blutzucker, schreibt ein 12-Kanal-EKG und legt den Patienten an den Monitor. Sie sehen das EKG sofort an. Der Patient steht nicht allein auf, bis das Risiko klar ist (Sturzgefahr).</p>
-<p><b>Schritt 2 – Anamnese mit Zeugen, Untersuchung, Orthostase-Test.</b> Bei instabilem Kreislauf entfällt der Stehtest: Er wäre gefährlich und bringt nichts Neues.</p>
-<p><b>Schritt 3 – Entscheiden</b> nach dem Muster Befund → Interpretation → Handlung. Beispiele: „Ohnmacht beim Blutabnehmen, blass, sofort klar, EKG normal → vasovagal, niedriges Risiko → Aufklärung, nach Hause.“ „Ohnmacht im Sitzen ohne Vorboten, bifaszikulärer Block → Verdacht auf zeitweisen AV-Block → Monitorstation.“</p>
-<p class="kt"><b>Merke:</b> EKG zuerst, dann Geschichte, Stehtest, Risikogruppe. Die Risikogruppe bestimmt den Ort: Zuhause, Beobachtung oder Monitorstation.</p>
-<p><b>Schritt 4 – Oberarzt informieren:</b> sofort bei Hochrisiko-EKG, Schock, Brustschmerz, Verdacht auf Blutung, Lungenembolie oder Dissektion; außerdem vor jeder Entlassung, wenn Sie unsicher sind. Beispiel nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung): „Ich rufe an wegen einer 76-jährigen Patientin nach Synkope im Sitzen ohne Vorboten. Sie hatte vor Jahren einen Infarkt. Im EKG Rechtsschenkelblock mit linksanteriorem Hemiblock, Puls 58, Blutdruck 140 zu 80. Ich denke an einen intermittierenden AV-Block. Ich möchte sie auf die Monitorstation aufnehmen und ein Echo anmelden.“</p>
-<p><b>Schritt 5 – Anordnungen bei Aufnahme:</b> Telemetrie, Bettruhe bzw. Aufstehen nur mit Hilfe, Sturzprophylaxe, Vitalzeichen, venöser Zugang, Echo, Medikamente prüfen (Blutdrucksenker, QT-verlängernde Mittel). Die Pflege soll bei Pausen > 3 s, Puls < 40 oder neuer Ohnmacht sofort anrufen und einen EKG-Streifen ausdrucken.</p>
-<p><b>Schritt 6 – Visite:</b> „Frau K., Tag 2 nach unklarer Synkope, am Monitor nachts eine Pause von 5 Sekunden mit Schwindel, Echo ohne Klappenfehler. Diagnose: intermittierender AV-Block III°. Wir melden sie heute zur Schrittmacherimplantation an.“</p>
-<p class="kt"><b>Merke:</b> Beweis ist die Rhythmusstörung <i>während</i> der Beschwerden. Streifen ausdrucken und abheften.</p>
-<p><b>Schritt 7 – Gespräch bei harmloser Synkope:</b> „Sie sind ohnmächtig geworden, weil Ihr Blutdruck kurz abgefallen ist. Das ist unangenehm, aber nicht gefährlich. Ihr Herz ist nach den Untersuchungen unauffällig. Wenn Ihnen wieder warm, übel oder schwarz vor Augen wird, legen Sie sich sofort hin. Kommen Sie wieder, wenn es beim Sport, im Liegen oder mit Herzrasen passiert.“</p>
-<p><b>Schritt 8 – Fahreignung:</b> Sie müssen darüber aufklären und das Gespräch dokumentieren (Sicherungsaufklärung, § 630c BGB). Nach den Begutachtungsleitlinien gilt:</p>
-<table><tr><th>Situation</th><th>Pkw, Motorrad (Gruppe 1)</th><th>Lkw, Bus, Personenbeförderung (Gruppe 2)</th></tr>
-<tr><td>Erste Synkope</td><td>Keine Einschränkung, außer bei sehr hohem Rezidivrisiko (z. B. hochgradige Aortenstenose)</td><td>Ebenso, wenn kein Hinweis auf hohes Rezidivrisiko besteht</td></tr>
-<tr><td>Wiederholte ungeklärte Synkope</td><td>Neue Abklärung, frühestens nach 6 Monaten wieder; Einzelfall</td><td>In der Regel nicht geeignet; Einzelfall</td></tr>
-<tr><td>Ursache behandelt (z. B. Schrittmacher)</td><td colspan="2">Es gelten die Regeln der jeweiligen Krankheit</td></tr></table>
-<p>Bis die Abklärung einer Hochrisiko-Synkope abgeschlossen ist, raten Sie vom Fahren ab. Sie melden den Patienten nicht automatisch bei der Behörde, denn die Schweigepflicht gilt weiter. Nur bei akuter Gefahr für andere und fehlender Einsicht kommt nach Rücksprache mit dem Oberarzt eine Offenbarung in Betracht (§ 34 StGB).</p>
-<p class="kt"><b>Merke:</b> Fahreignung ansprechen, aufschreiben, vom Patienten bestätigen lassen. Wiederholt und ungeklärt: mindestens 6 Monate nicht fahren.</p>
-<p><b>Schritt 9 – Arztbrief:</b> Diagnose (R55 Synkope und Kollaps, besser die Ursache), Ablauf mit Zeugenaussage, EKG, Orthostase-Werte, Risikoeinschätzung, geänderte Medikamente mit Begründung, Fahrberatung, noch offene Untersuchungen (z. B. Langzeit-EKG) und Warnzeichen.</p>
-<p class="kt"><b>Merke:</b> „Unklare Synkope“ im Brief braucht immer einen Plan: Wer untersucht was bis wann?</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Sturzverletzungen</b> (etwa 30 %): Schädel-Hirn-Trauma, Radius- und Hüftfraktur. Unter Blutverdünnern nach Kopfanprall großzügig cCT, weil eine Blutung verzögert auftreten kann.</li>
-<li><b>Rückfall</b> (etwa 30 %): seltener nach guter Aufklärung.</li>
-<li><b>Plötzlicher Herztod</b> bei kardialer Ursache: Deshalb kommen Hochrisikopatienten an den Monitor.</li></ul>
-<p><b>Notfall 1 – Patient am Monitor wird bewusstlos, breite Komplexe:</b> Puls und Atmung prüfen. Kein Puls: Reanimation und sofort Defibrillation. Bei Torsade-de-pointes zusätzlich Magnesiumsulfat 2 g i.v. und QT-verlängernde Mittel stoppen.</p>
-<p><b>Notfall 2 – Puls 30, Blutdruck 70 systolisch:</b> Atropin 0,5–1 mg i.v., wiederholbar bis 3 mg; ohne Wirkung externe Schrittmacherstimulation oder Adrenalin, Oberarzt und Intensivteam rufen.</p>
-<p><b>Notfall 3 – Synkope und Teerstuhl oder Blutdruckabfall:</b> Blutung, bis das Gegenteil bewiesen ist: zwei große Zugänge, Volumen, Blutgruppe und Kreuzprobe, Endoskopie anmelden.</p>
-<p><b>Notfall 4 – Synkope mit Luftnot, gestauten Halsvenen oder reißendem Schmerz:</b> Lungenembolie, Tamponade und Aortendissektion mit Echo und CT-Angiographie suchen.</p>
-<p class="kt"><b>Merke:</b> Gefährliche Synkopen erkennen: Rhythmus, Klappe, Lungenembolie, Dissektion, Blutung.</p>
-<p><b>Prognose:</b> Bei Reflexsynkope ist die Lebenserwartung normal. Bei kardialer Synkope ist die Sterblichkeit deutlich erhöht, solange die Ursache nicht behandelt ist.</p>
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Erste 10 Minuten:</b> Vitalwerte, Blutzucker, EKG, Monitor. Sie sehen das EKG sofort an. Der Patient steht nicht allein auf.</li>
+<li><b>Anamnese, Zeugen, Untersuchung, Orthostase-Test.</b> Kein Stehtest bei instabilem Kreislauf.</li>
+<li><b>Risiko festlegen:</b> nach Hause, Beobachtung oder Monitorstation.</li>
+<li><b>Oberarzt anrufen</b> bei Hochrisiko-EKG, Schock, Brustschmerz, Blutung oder Unsicherheit. SBAR: „76-Jährige, Synkope im Sitzen ohne Vorboten, früher Infarkt, bifaszikulärer Block. Ich möchte sie an den Monitor nehmen.“</li>
+<li><b>Anordnen:</b> Telemetrie, Aufstehen nur mit Hilfe, Zugang, Echo. Pflege ruft bei Pausen &gt; 3 s, Puls &lt; 40 oder neuer Ohnmacht sofort an.</li>
+<li><b>Aufklären bei harmloser Synkope:</b> „Ihr Blutdruck ist kurz abgefallen. Legen Sie sich bei Vorboten sofort hin. Kommen Sie wieder, wenn es beim Sport, im Liegen oder mit Herzrasen passiert.“</li>
+<li><b>Arztbrief:</b> Ablauf, Zeugen, EKG, Orthostase-Werte, Risiko, geänderte Medikamente, Fahrberatung, offene Untersuchungen.</li></ol>
+<p><b>Fahreignung</b> ansprechen und dokumentieren (Sicherungsaufklärung, § 630c BGB):</p>
+<table><tr><th>Situation</th><th>Pkw, Motorrad</th><th>Lkw, Bus, Personenbeförderung</th></tr>
+<tr><td>Erste Synkope</td><td>Erlaubt, außer bei sehr hohem Rückfallrisiko</td><td>Ebenso ohne Hinweis auf hohes Risiko</td></tr>
+<tr><td>Wiederholt, ungeklärt</td><td>Frühestens nach 6 Monaten, Einzelfall</td><td>In der Regel nicht geeignet, Einzelfall</td></tr>
+<tr><td>Ursache behandelt, z. B. Schrittmacher</td><td>Regeln der jeweiligen Krankheit</td><td>Regeln der jeweiligen Krankheit</td></tr></table>
+<p>Bei einer Hochrisiko-Synkope bis zur Klärung vom Fahren abraten. Keine automatische Meldung, die Schweigepflicht gilt. Ausnahme nur bei akuter Gefahr und fehlender Einsicht, mit Oberarzt (§ 34 StGB).</p>
+<p class="kt"><b>Merke:</b> Beweis ist die Rhythmusstörung <i>während</i> der Beschwerden. EKG-Streifen ausdrucken.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p>Etwa 30 % verletzen sich, etwa 30 % haben einen Rückfall. Bei kardialer Ursache droht plötzlicher Herztod.</p>
+<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Bewusstlos am Monitor, breite Komplexe</b></td><td>Puls und Atmung prüfen. Kein Puls: Reanimation, sofort Defibrillation. Torsade-de-pointes: zusätzlich Magnesiumsulfat 2 g i.v., QT-verlängernde Mittel stoppen</td></tr>
+<tr><td><b>Puls 30, systolisch 70</b></td><td>Atropin 0,5–1 mg i.v., bis 3 mg. Ohne Wirkung externe Stimulation oder Adrenalin. Oberarzt, Intensivteam</td></tr>
+<tr><td><b>Teerstuhl oder Blutdruckabfall</b></td><td>Zwei große Zugänge, Volumen, Blutgruppe, Kreuzprobe, Endoskopie anmelden</td></tr>
+<tr><td><b>Luftnot, gestaute Halsvenen, reißender Schmerz</b></td><td>Echo und CT-Angiographie: Lungenembolie, Tamponade, Dissektion?</td></tr></table>
 <p class="kt"><b>Merke:</b> Nicht die Ohnmacht bestimmt die Prognose, sondern die Herzkrankheit dahinter.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So bauen Sie Ihre Antwort auf:</b> Definition mit den vier Merkmalen → drei Gruppen → Anamnese „vorher, während, danach“ mit Zeugen → Basisdiagnostik (Untersuchung, Orthostase-Test, EKG) → Risiko → gezielte Diagnostik → Therapie nach Ursache → Fahreignung. Ein guter Eröffnungssatz: „Zuerst kläre ich, ob es wirklich eine Synkope war, und dann, ob ein Hochrisikozeichen vorliegt.“</p>
-<p><b>Beliebte Nachfragen und kurze Antworten:</b></p>
-<ul><li>„Welche Synkope ist am häufigsten, welche am gefährlichsten?“ – Die Reflexsynkope; die kardiale.</li>
-<li>„Brauchen Sie ein CT des Kopfes?“ – Nein, außer bei Kopfverletzung, neurologischen Ausfällen oder starkem Kopfschmerz.</li>
-<li>„Warum fällt beim Volumenmangel der Blutdruck, obwohl der Puls steigt?“ – Der Reflex funktioniert, aber das Schlagvolumen ist zu klein.</li>
-<li>„Junger Mann, Ohnmacht beim Fußball?“ – HOCM, Long-QT, WPW, Kanalerkrankung, Myokarditis: Sportverbot, EKG, Echo, Aufnahme.</li>
-<li>„Welche Herzklappe?“ – Aortenstenose; Leitsymptome Synkope, Angina pectoris und Belastungsdyspnoe.</li></ul>
-<p><b>Häufige Fehler:</b> sofort cCT und EEG fordern; EKG vergessen; Zeugen nicht befragen; Zuckungen mit Epilepsie gleichsetzen; Belastungs-EKG vor dem Echo; Teerstuhl nicht erfragen; Fahreignung nicht erwähnen.</p>
-<p class="kt"><b>Merke:</b> Geschichte, Stehtest, EKG – dann entscheiden. Belastung, Liegen, Herzrasen, Herzkrankheit oder Blutung heißt: aufnehmen.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>AV</dt><dd>atrioventrikulär</dd><dt>cCT</dt><dd>craniale Computertomographie</dd><dt>CK</dt><dd>Kreatinkinase</dd><dt>EEG</dt><dd>Elektroenzephalogramm</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>Europäische Gesellschaft für Kardiologie</dd><dt>GI</dt><dd>gastrointestinal</dd><dt>HOCM</dt><dd>hypertrophe obstruktive Kardiomyopathie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>MS</dt><dd>multiple Sklerose</dd><dt>POTS</dt><dd>posturales Tachykardiesyndrom</dd><dt>QTc</dt><dd>frequenzkorrigierte QT-Zeit</dd><dt>SAVR</dt><dd>chirurgischer Aortenklappenersatz</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TAVI</dt><dd>Transkatheter-Aortenklappenimplantation</dd><dt>TIA</dt><dd>transitorische ischämische Attacke</dd><dt>VT</dt><dd>ventrikuläre Tachykardie</dd><dt>WPW</dt><dd>Wolff-Parkinson-White-Syndrom</dd></dl>` }
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → drei Gruppen → vorher, während, danach mit Zeugen → Untersuchung, Orthostase-Test, EKG → Risiko → gezielte Diagnostik → Therapie nach Ursache → Fahreignung.</p>
+<ul><li>„Brauchen Sie ein CT des Kopfes?“ – Nur bei Kopfverletzung, Ausfällen oder starkem Kopfschmerz.</li>
+<li>„Junger Mann, Ohnmacht beim Fußball?“ – HOCM, Long-QT, WPW, Myokarditis: Sportverbot, EKG, Echo, Aufnahme.</li>
+<li>„Welche Herzklappe?“ – Aortenstenose: Synkope, Angina pectoris, Belastungsdyspnoe.</li></ul>
+<p><b>Häufige Fehler:</b> EKG vergessen, Zeugen nicht befragen, Zuckungen für Epilepsie halten, Belastungs-EKG vor dem Echo, Teerstuhl oder Fahreignung vergessen.</p>
+<p class="kt"><b>Merke:</b> Belastung, Liegen, Herzrasen, Herzkrankheit oder Blutung heißt: aufnehmen.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AV</dt><dd>atrioventrikulär</dd><dt>cCT</dt><dd>craniale Computertomographie</dd><dt>CK</dt><dd>Kreatinkinase</dd><dt>EEG</dt><dd>Elektroenzephalogramm</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>Europäische Gesellschaft für Kardiologie</dd><dt>HOCM</dt><dd>hypertrophe obstruktive Kardiomyopathie</dd><dt>ICD</dt><dd>implantierbarer Kardioverter-Defibrillator</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>MS</dt><dd>multiple Sklerose</dd><dt>POTS</dt><dd>posturales Tachykardiesyndrom</dd><dt>QTc</dt><dd>frequenzkorrigierte QT-Zeit</dd><dt>SAVR</dt><dd>chirurgischer Aortenklappenersatz</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>TAVI</dt><dd>Transkatheter-Aortenklappenimplantation</dd><dt>TIA</dt><dd>transitorische ischämische Attacke</dd><dt>VT</dt><dd>ventrikuläre Tachykardie</dd><dt>WPW</dt><dd>Wolff-Parkinson-White-Syndrom</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [

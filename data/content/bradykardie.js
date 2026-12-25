@@ -9,145 +9,148 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 85–88', '444 S. 78–80 (S. 81–82 betreffen Vorhofflimmern)', 'Last Minute Pharmakologie S. 64', 'Medikamentenprofile S. 10, 12, 15–16', 'EKG-Kurs S. 40–48', '50 EKG-Fälle S. 16–21, 94, 103, 114–115, 142–143, 166–167'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Von einer <b>Bradykardie</b> spricht man, wenn das Herz langsamer als 60-mal pro Minute schlägt. Das allein ist noch keine Krankheit: Ein trainierter Ausdauersportler hat in Ruhe oft 45/min, nachts im Schlaf sind bei Gesunden auch 40/min normal. Krankhaft wird eine Bradykardie, wenn sie <b>Beschwerden macht</b> (Schwindel, Leistungsknick, Ohnmacht) oder wenn sie auf einer <b>Leitungsstörung beruht, die jederzeit in einen Herzstillstand übergehen kann</b>.</p>
-<p class="kt"><b>Merke:</b> Bradykardie = Herzfrequenz unter 60/min. Entscheidend sind nicht die Zahl, sondern die Symptome und der Ort der Störung.</p>
-<p><b>Warum das Thema für Sie wichtig ist:</b> Auf Station werden Sie oft angerufen: „Herr Meier hat nur noch 42 Puls.“ In der Notaufnahme kommen ältere Patienten nach einem Sturz oder einer Ohnmacht, und im EKG sehen Sie einen AV-Block. Sie müssen dann drei Fragen beantworten: <b>Ist der Patient instabil?</b> (dann sofort handeln), <b>Gibt es eine reversible Ursache?</b> (Medikamente, Kalium, Infarkt) und <b>Braucht er einen Herzschrittmacher?</b> Genau diese Fragen stellt auch der Prüfer.</p>
-<p class="kt"><b>Merke:</b> Drei Kernfragen: instabil? reversibel? Schrittmacher nötig?</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Das Erregungsleitungssystem</b> (siehe Abbildung): Jeder Herzschlag beginnt im <b>Sinusknoten</b> im rechten Vorhof, dem natürlichen Taktgeber (60–100/min). Die Erregung breitet sich über beide Vorhöfe aus (P-Welle im EKG) und erreicht den <b>AV-Knoten</b> (Atrioventrikularknoten) – die einzige elektrische Verbindung zwischen Vorhöfen und Kammern. Der AV-Knoten bremst die Erregung absichtlich kurz ab, damit die Vorhöfe ihr Blut noch in die Kammern pressen können (PQ-Zeit im EKG, normal 120–200 ms). Danach läuft die Erregung schnell über das <b>His-Bündel</b>, die beiden <b>Tawara-Schenkel</b> (rechts und links, der linke mit einem vorderen und einem hinteren Faszikel) und die <b>Purkinje-Fasern</b> in die Kammermuskulatur (QRS-Komplex).</p>
-<p class="kt"><b>Merke:</b> Sinusknoten → Vorhöfe → AV-Knoten (Verzögerung) → His-Bündel → Tawara-Schenkel → Purkinje-Fasern.</p>
-<p><b>Die Ersatzzentren – warum „je tiefer, desto gefährlicher“:</b> Jede Station des Systems kann selbst Impulse bilden, aber umso langsamer, je tiefer sie liegt. Fällt der Sinusknoten aus, springt der Bereich um den AV-Knoten ein (<b>junktionaler Ersatzrhythmus</b>, 40–60/min, schmaler QRS-Komplex, weil die Erregung noch den normalen Weg in die Kammern nimmt). Liegt die Störung unterhalb des His-Bündels, bleibt nur die Kammermuskulatur selbst (<b>ventrikulärer Ersatzrhythmus</b>, 20–40/min, breiter QRS-Komplex, weil sich die Erregung langsam von Muskelzelle zu Muskelzelle ausbreitet). Diese tiefen Zentren sind unzuverlässig: Sie springen oft erst nach mehreren Sekunden an oder fallen ganz aus.</p>
-<p class="kt"><b>Merke:</b> Je tiefer der Block, desto langsamer und unzuverlässiger der Ersatzrhythmus und desto breiter der QRS-Komplex – und desto gefährlicher für den Patienten.</p>
-<p><b>Vegetative Steuerung:</b> Der Parasympathikus (Nervus vagus) verlangsamt den Sinusknoten und die Überleitung im AV-Knoten; der Sympathikus beschleunigt beide. Wichtig: Der Vagus wirkt fast nur auf Sinus- und AV-Knoten, nicht auf His-Bündel und Tawara-Schenkel. Deshalb kann <b>Atropin</b>, das den Vagus hemmt, einen Block im AV-Knoten bessern, aber einen Block unterhalb davon kaum.</p>
-<p class="kt"><b>Merke:</b> Atropin wirkt nur dort, wo der Vagus wirkt – am Sinus- und AV-Knoten, nicht unterhalb des His-Bündels.</p>
-<p><b>Blutversorgung:</b> Die rechte Koronararterie versorgt meist den Sinusknoten und fast immer den AV-Knoten. Darum führt ein Hinterwandinfarkt häufig zu Bradykardie und AV-Block im Knoten, der sich nach Wiedereröffnung des Gefäßes oft zurückbildet. Das Leitungssystem unterhalb des AV-Knotens wird überwiegend aus der linken Koronararterie versorgt; ein AV-Block beim Vorderwandinfarkt liegt daher meist tiefer, ist ein Zeichen eines großen Infarkts und hat eine schlechte Prognose.</p>
-<p class="kt"><b>Merke:</b> Hinterwandinfarkt → AV-Block im Knoten, oft vorübergehend; Vorderwandinfarkt → AV-Block unterhalb des Knotens, prognostisch ungünstig.</p>
-<p><b>Warum eine langsame Frequenz Beschwerden macht:</b> Das Herzzeitvolumen ist Schlagvolumen mal Herzfrequenz. Ein gesundes Herz kann eine niedrige Frequenz eine Zeit lang durch ein größeres Schlagvolumen ausgleichen. Ein altes, steifes oder vorgeschädigtes Herz kann das nicht: Das Herzzeitvolumen fällt, und zuerst leiden Gehirn (Schwindel, Verwirrtheit, Synkope), Herzmuskel (Angina pectoris) und Kreislauf (Herzinsuffizienz, Hypotonie).</p>
-<p class="kt"><b>Merke:</b> Herzzeitvolumen = Schlagvolumen × Frequenz; ein krankes Herz kann eine niedrige Frequenz nicht ausgleichen.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Eine Bradykardie entsteht auf zwei Wegen: Entweder <b>bildet</b> der Sinusknoten zu wenige Impulse (Bildungsstörung), oder die Impulse werden auf dem Weg zur Kammer <b>blockiert</b> (Leitungsstörung).</p>
-<ul><li><b>Sinusknotendysfunktion (Sick-Sinus-Syndrom, Sinusknotensyndrom):</b> Der Sinusknoten arbeitet unzuverlässig. Formen: Sinusbradykardie, Sinusarrest (der Sinusknoten setzt aus), SA-Block (der Impuls erreicht den Vorhof nicht), chronotrope Inkompetenz (die Frequenz steigt unter Belastung nicht an) und das Bradykardie-Tachykardie-Syndrom (Wechsel von Vorhofflimmern und langen Pausen, typisch direkt nach Ende des Flimmerns).</li>
-<li><b>AV-Block:</b> Die Überleitung vom Vorhof zur Kammer ist verzögert (I. Grad), wird teilweise unterbrochen (II. Grad) oder ist ganz unterbrochen (III. Grad).</li>
-<li><b>Bradykardes Vorhofflimmern:</b> Die Vorhöfe flimmern, der kranke AV-Knoten leitet aber nur wenige Impulse über.</li></ul>
-<p class="kt"><b>Merke:</b> Bildungsstörung (Sinusknoten) oder Leitungsstörung (SA-, AV-Block) – höhergradige AV-Blöcke sind gefährlicher als ein kranker Sinusknoten.</p>
-<p><b>Ursachen – zuerst die reversiblen suchen:</b> Die häufigste Ursache ist eine altersbedingte Vernarbung (Fibrose) des Leitungssystems; sie ist nicht heilbar. Bevor Sie das annehmen, müssen Sie jedoch die behandelbaren Ursachen ausschließen, weil der Patient sonst einen Schrittmacher bekommt, den er nicht braucht:</p>
-<table><tr><th>Gruppe</th><th>Beispiele</th><th>Was tun?</th></tr>
-<tr><td>Medikamente</td><td>Betablocker, Verapamil/Diltiazem, Digitalis, Amiodaron, Ivabradin, Clonidin, Lithium, Acetylcholinesterasehemmer (z. B. Donepezil bei Demenz)</td><td>absetzen oder reduzieren, Spiegel bestimmen</td></tr>
-<tr><td>Elektrolyte / Stoffwechsel</td><td>Hyperkaliämie, Hypothyreose, Hypothermie</td><td>ausgleichen, Schilddrüsenhormon, wärmen</td></tr>
-<tr><td>Herz</td><td>Hinterwandinfarkt, Myokarditis, Lyme-Karditis (Borreliose), nach Herzoperation, TAVI oder Ablation</td><td>Reperfusion, Antibiotika, abwarten mit vorübergehendem Schrittmacher</td></tr>
-<tr><td>Vagus / andere</td><td>Ausdauersport, Schlaf, Erbrechen, Schmerz, Schlafapnoe, erhöhter Hirndruck (Cushing-Reflex)</td><td>Ursache behandeln; Hirndruck ist ein Notfall</td></tr></table>
-<p class="kt"><b>Merke:</b> Vor dem Schrittmacher immer reversible Ursachen prüfen: Medikamente, Kalium, Schilddrüse, Temperatur, Infarkt, Borreliose.</p>
-<p><b>Ein besonders häufiger Fall auf Station:</b> Ein älterer Patient nimmt einen Betablocker und zusätzlich Verapamil oder Diltiazem. Beide bremsen Sinus- und AV-Knoten, und ihre Wirkung addiert sich. Kommt eine Nierenverschlechterung mit Hyperkaliämie oder einer Anreicherung von Medikamenten hinzu, entsteht eine schwere Bradykardie.</p>
-<p class="kt"><b>Merke:</b> Betablocker plus Verapamil/Diltiazem ist eine gefährliche Kombination – typische Prüfungsfalle.</p>` },
-    { h: '4. Klinik', html: `<p>Die Beschwerden entstehen durch die <b>Minderdurchblutung</b> von Gehirn, Herz und Körper. Wie stark sie sind, hängt von zwei Dingen ab: wie langsam der Rhythmus ist und wie lang die Pausen sind.</p>
-<ul><li><b>Dauerhaft langsame Frequenz:</b> Müdigkeit, Leistungsknick, Belastungsdyspnoe, Herzinsuffizienz mit Ödemen, Konzentrationsstörung, bei Älteren Verwirrtheit.</li>
-<li><b>Pausen:</b> Nach etwa 2–5 Sekunden Herzstillstand wird dem Patienten schwindelig oder schwarz vor Augen, nach etwa 5–15 Sekunden verliert er das Bewusstsein, nach längerer Pause kann es zu Krampfanfällen kommen. Eine solche Ohnmacht durch eine Rhythmusstörung heißt <b>Adams-Stokes-Anfall</b>: plötzlich, ohne Vorwarnung, oft mit Verletzung beim Sturz, und der Patient ist danach rasch wieder klar.</li>
-<li><b>Bei Belastung:</b> Bei chronotroper Inkompetenz steigt die Frequenz nicht an; der Patient wird beim Treppensteigen schnell müde und kurzatmig.</li>
-<li><b>Warnzeichen der Instabilität</b> (ERC 2021): Schock (Hypotonie, Blässe, Kaltschweißigkeit, Verwirrtheit), Synkope, myokardiale Ischämie (Brustschmerz, EKG-Veränderungen) und schwere Herzinsuffizienz.</li></ul>
-<p class="kt"><b>Merke:</b> Instabil = Schock, Synkope, Ischämie oder schwere Herzinsuffizienz. Dann sofort behandeln, ohne auf eine vollständige EKG-Diagnose zu warten.</p>
-<p><b>Unterschied zur vasovagalen Ohnmacht:</b> Die vasovagale Synkope hat meist Auslöser (langes Stehen, Schmerz, Blutabnahme) und Vorboten (Übelkeit, Schwitzen, Gähnen). Die rhythmogene Synkope kommt dagegen ohne Vorboten, auch im Liegen oder bei Belastung, und ist gefährlich, weil die nächste Pause tödlich sein kann (Details im Paket Synkope).</p>
-<p class="kt"><b>Merke:</b> Synkope ohne Vorboten, im Liegen oder bei Belastung = an eine Rhythmusstörung denken.</p>` },
-    { h: '5. Anamnese', html: `<p><b>Wörtliche Fragen:</b></p>
-<ul><li>„Was ist genau passiert? Waren Sie bewusstlos? Wie lange ungefähr? Hat jemand etwas beobachtet?“ (Fremdanamnese: Zuckungen, Gesichtsfarbe, Dauer)</li>
-<li>„Hatten Sie vorher etwas gespürt – Schwindel, Übelkeit, Schwitzen, Herzstolpern, Brustschmerz? Oder kam es ganz plötzlich, aus heiterem Himmel?“</li>
-<li>„In welcher Situation war das – im Stehen, im Sitzen, im Liegen, bei Anstrengung?“</li>
-<li>„Fühlen Sie sich in letzter Zeit schneller erschöpft? Bekommen Sie beim Treppensteigen schneller Luftnot als früher?“</li>
-<li>„Welche Medikamente nehmen Sie, auch Augentropfen und pflanzliche Mittel? Wurde in letzter Zeit etwas neu angesetzt oder die Dosis erhöht?“ – Betablocker-Augentropfen (Timolol bei Glaukom) können ebenfalls bremsen.</li>
-<li>„Haben Sie eine Herzkrankheit, wurden Sie am Herzen operiert oder hatten Sie einen Katheter-Eingriff?“</li>
-<li>„Haben Sie in den letzten Wochen einen Zeckenstich bemerkt oder einen roten Ring auf der Haut?“ (Borreliose, besonders bei jüngeren Patienten mit AV-Block)</li>
-<li>„Frieren Sie leicht, haben Sie zugenommen, ist die Haut trocken?“ (Hypothyreose) – „Schnarchen Sie stark, setzt die Atmung nachts aus?“ (Schlafapnoe)</li>
-<li>„Haben Sie eine Nierenerkrankung?“ (Hyperkaliämie, Anreicherung von Digitalis)</li>
-<li>„Treiben Sie viel Ausdauersport?“ (physiologische Bradykardie)</li></ul>
-<p class="kt"><b>Merke:</b> Die Medikamentenanamnese steht bei jeder Bradykardie an erster Stelle – inklusive Augentropfen und neuer Dosisänderungen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Puls selbst zählen</b>, eine volle Minute lang, und gleichzeitig das Herz abhören. Ist die am Herzen gehörte Frequenz höher als die am Handgelenk getastete (<b>Pulsdefizit</b>), erreichen manche Schläge die Peripherie nicht – zum Beispiel bei Extrasystolen im Bigeminus. Der Monitor zeigt dann eine normale, der Puls eine bradykarde Frequenz.</li>
-<li><b>Blutdruck, Bewusstsein, Hautfarbe, Rekapillarisierung:</b> Zeichen des Schocks?</li>
-<li><b>Halsvenen:</b> Beim AV-Block III. Grades ziehen sich Vorhof und Kammer manchmal gleichzeitig zusammen; der Vorhof pumpt dann gegen die geschlossene Trikuspidalklappe, und man sieht große Pulswellen in den Halsvenen (<b>Kanonenwellen</b>).</li>
-<li><b>Herzauskultation:</b> Beim AV-Block III. Grades wechselt die Lautstärke des ersten Herztons von Schlag zu Schlag, weil die Klappen je nach zeitlichem Abstand von Vorhof und Kammer unterschiedlich weit offen stehen. Herzgeräusche (z. B. Aortenstenose) weisen auf eine strukturelle Ursache hin.</li>
-<li><b>Lunge und Beine:</b> Rasselgeräusche, Ödeme → Herzinsuffizienz.</li>
-<li><b>Hinweise auf Ursachen:</b> Unterkühlung (Temperatur messen), Zeichen der Hypothyreose (trockene Haut, teigige Schwellungen, langsame Reflexe), Erythema migrans (Borreliose), Sturzverletzungen.</li>
-<li><b>Karotissinusmassage</b> (Druck auf die Halsschlagader in Höhe des Schildknorpels, 5–10 Sekunden einseitig): Sie wird nur unter Monitor- und Reanimationsbereitschaft durchgeführt, um ein Karotissinussyndrom zu suchen (Pause über 3 Sekunden). Nicht bei Strömungsgeräusch über der Karotis oder Schlaganfall in den letzten Monaten.</li></ul>
-<p class="kt"><b>Merke:</b> Puls eine Minute zählen und gleichzeitig abhören (Pulsdefizit); Kanonenwellen und wechselnd lauter erster Herzton sprechen für einen AV-Block III. Grades.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>12-Kanal-EKG – immer zuerst und immer mit Ausdruck.</b> Der Monitor zeigt nur eine Ableitung und reicht für die Diagnose nicht. Gehen Sie das EKG mit drei Fragen durch: <b>1. Gibt es P-Wellen, und sind sie regelmäßig?</b> <b>2. Folgt auf jede P-Welle ein QRS-Komplex, und wie lang ist die PQ-Zeit?</b> <b>3. Ist der QRS-Komplex schmal oder breit?</b></p>
-<p><b>SA-Block</b> (Impuls des Sinusknotens erreicht den Vorhof nicht): I. Grad im EKG nicht sichtbar. II. Grad Typ Wenckebach: Die PP-Abstände werden kürzer, bis eine P-Welle samt QRS ausfällt. II. Grad Typ Mobitz: Plötzlich fehlt eine P-Welle, die Pause ist genau doppelt (oder mehrfach) so lang wie ein normales PP-Intervall. III. Grad: keine P-Welle, ein Ersatzrhythmus übernimmt (im Oberflächen-EKG nicht vom Sinusarrest zu unterscheiden).</p>
-<p><b>AV-Block</b> (siehe Abbildung):</p>
-<ul><li><b>I. Grad:</b> PQ-Zeit über 200 ms, aber jede P-Welle wird übergeleitet. Meist harmlos.</li>
-<li><b>II. Grad Typ Wenckebach (Mobitz I):</b> Die PQ-Zeit wird von Schlag zu Schlag länger, bis eine P-Welle nicht übergeleitet wird; danach ist die PQ-Zeit wieder kurz. Ort meist im AV-Knoten, oft vagal (Sportler, nachts), gute Prognose.</li>
-<li><b>II. Grad Typ Mobitz (Mobitz II):</b> Die PQ-Zeit bleibt konstant, und plötzlich fällt ein QRS-Komplex aus („alles oder nichts“). Ort meist unterhalb des His-Bündels, Gefahr des plötzlichen Übergangs in einen AV-Block III. Grades.</li>
-<li><b>2:1-Block:</b> Jede zweite P-Welle wird blockiert. Im einzelnen EKG lässt sich nicht sicher sagen, ob Wenckebach oder Mobitz dahintersteckt; ein breiter QRS spricht für einen tiefen (gefährlichen) Block. <b>Höhergradiger Block:</b> zwei oder mehr P-Wellen hintereinander werden blockiert (3:1, 4:1).</li>
-<li><b>III. Grad (totaler AV-Block):</b> Vorhöfe und Kammern schlagen völlig unabhängig voneinander (AV-Dissoziation). Die P-Wellen „wandern“ regelmäßig durch das EKG, die QRS-Komplexe kommen in ihrem eigenen, langsamen Takt. Schmaler QRS mit 40–60/min → junktionaler Ersatzrhythmus; breiter QRS mit 20–40/min → ventrikulärer Ersatzrhythmus, gefährlich.</li></ul>
-<p class="kt"><b>Merke:</b> Wenckebach: PQ wird länger bis zum Ausfall. Mobitz: PQ konstant, plötzlicher Ausfall. III. Grad: P und QRS ohne Beziehung. Breiter QRS = tiefer, gefährlicher Block.</p>
-<p><b>Wenckebach oder Mobitz – wenn es unklar ist:</b> Unter Belastung oder nach Atropin bessert sich ein Wenckebach-Block, weil der Vagus gehemmt wird. Ein Mobitz-Block kann sich dagegen verschlechtern: Der Sinusknoten wird schneller, das kranke tiefe Leitungssystem kommt nicht mit, und aus einem 2:1- wird ein 3:1-Block. Eine sichere Zuordnung gelingt manchmal nur mit der elektrophysiologischen Untersuchung (EPU), die die Leitungszeit im His-Bündel misst.</p>
-<p class="kt"><b>Merke:</b> Belastung oder Atropin bessern Wenckebach, können Mobitz aber verschlechtern.</p>
-<p><b>Schenkelblöcke</b> (siehe Abbildung) verursachen selbst keine Bradykardie, zeigen aber ein krankes Leitungssystem. Kompletter Schenkelblock: QRS ≥ 120 ms. Rechtsschenkelblock (RSB): M-förmiges rSR‘ in V1/V2, breites S in I und V6. Linksschenkelblock (LSB): breites, plumpes, oft gekerbtes R in I, aVL, V5/V6, tiefes S in V1. Sind zwei der drei Faszikel blockiert (bifaszikulärer Block, z. B. RSB plus linksanteriorer Hemiblock) und hat der Patient Synkopen, muss man an einen zeitweise auftretenden AV-Block III. Grades denken. Ein neuer LSB mit Brustschmerz wird wie ein STEMI behandelt.</p>
-<p class="kt"><b>Merke:</b> Bifaszikulärer Block plus Synkope = Verdacht auf intermittierenden totalen AV-Block.</p>
-<p><b>Weitere Untersuchungen – was, warum, wer:</b></p>
-<ul><li><b>Labor</b> (Assistenzarzt ordnet an, sofort): Kalium, Natrium, Kreatinin, Troponin (Infarkt?), TSH (Hypothyreose?), Blutzucker, bei Digitalistherapie Digoxin- oder Digitoxinspiegel; bei jüngeren Patienten ohne Erklärung Borrelien-Serologie.</li>
-<li><b>Langzeit-EKG</b> (24 bis 72 Stunden, wird von der Kardiologie angelegt und ausgewertet): Pausen, nächtliche Blockierungen, Zusammenhang zwischen Symptomen und Rhythmus. Der Patient führt dazu ein Symptomtagebuch.</li>
-<li><b>Monitor/Telemetrie auf Station:</b> kontinuierliche Überwachung mit Alarmgrenzen; Pausen werden gespeichert.</li>
-<li><b>Belastungs-EKG:</b> Steigt die Frequenz angemessen an (chronotrope Kompetenz)? Bessert sich der Block (spricht für Wenckebach) oder wird er schlechter (spricht für einen tiefen Block)?</li>
-<li><b>Event-Rekorder oder implantierbarer Loop-Rekorder:</b> bei seltenen Synkopen, die im Langzeit-EKG nicht erfasst werden.</li>
-<li><b>Echokardiographie:</b> Pumpfunktion, Klappen, Hinweise auf Kardiomyopathie oder Amyloidose; ggf. Kardio-MRT bei Verdacht auf Myokarditis oder Sarkoidose.</li>
-<li><b>EPU:</b> nur in Einzelfällen, wenn der Ort des Blocks unklar ist und davon die Schrittmacherentscheidung abhängt.</li></ul>
-<p class="kt"><b>Merke:</b> Symptom-Rhythmus-Korrelation ist das Ziel: Erst wenn Beschwerden und Bradykardie zeitgleich dokumentiert sind, ist ein Schrittmacher bei Sinusknotendysfunktion sicher begründet.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Viele Befunde sehen auf den ersten Blick wie eine gefährliche Bradykardie aus. Die Tabelle zeigt, woran Sie sie unterscheiden.</p>
-<table class="mix"><tr><th>Befund</th><th>Unterscheidendes Merkmal</th><th>Bedeutung</th></tr>
-<tr><td>Physiologische Sinusbradykardie</td><td>junger Sportler oder Schlaf, beschwerdefrei, Frequenz steigt unter Belastung normal an</td><td>keine Therapie</td></tr>
-<tr><td>Sick-Sinus-Syndrom</td><td>Pausen ohne P-Welle, fehlender Frequenzanstieg, Wechsel mit Vorhofflimmern</td><td>Schrittmacher nur bei Symptomen</td></tr>
-<tr><td>AV-Block I. Grades</td><td>PQ über 200 ms, jede P-Welle übergeleitet</td><td>meist harmlos</td></tr>
-<tr><td>AV-Block II. Grades Wenckebach</td><td>PQ zunehmend länger bis zum Ausfall</td><td>Schrittmacher nur bei Symptomen</td></tr>
-<tr><td>AV-Block II. Grades Mobitz</td><td>PQ konstant, plötzlicher Ausfall</td><td>Schrittmacher auch ohne Symptome</td></tr>
-<tr><td>AV-Block III. Grades</td><td>P-Wellen ohne Beziehung zum QRS</td><td>Schrittmacher auch ohne Symptome</td></tr>
-<tr><td>Blockierte supraventrikuläre Extrasystolen</td><td>vorzeitige, oft in der T-Welle versteckte P-Welle; das PP-Intervall ist dabei verkürzt, nicht konstant</td><td>meist harmlos – kein AV-Block!</td></tr>
-<tr><td>Bradykardes Vorhofflimmern</td><td>keine P-Wellen, unregelmäßige RR-Abstände; regelmäßig langsam bei Vorhofflimmern = Hinweis auf AV-Block III. Grades</td><td>Medikamente prüfen, ggf. VVI-Schrittmacher</td></tr>
-<tr><td>Pulsdefizit (z. B. Bigeminus)</td><td>Monitor zeigt normale Frequenz, getasteter Puls ist langsam</td><td>keine echte Bradykardie; Extrasystolen abklären</td></tr>
-<tr><td>Hyperkaliämie</td><td>hohe spitze T-Wellen, breite QRS, flache P-Wellen</td><td>Notfall: Kalzium, Insulin-Glukose</td></tr>
-<tr><td>Hypothermie</td><td>niedrige Körpertemperatur, Osborn-Welle (J-Welle)</td><td>wärmen; nicht schrittmachen</td></tr></table>
-<p class="kt"><b>Merke:</b> Bevor Sie „AV-Block“ sagen, prüfen Sie, ob die P-Welle pünktlich kam – eine vorzeitige blockierte P-Welle ist eine Extrasystole, kein Block.</p>` },
-    { h: '9. Therapie', html: `<p><b>Grundsatz:</b> Behandelt wird der Patient, nicht die Zahl. Eine beschwerdefreie Frequenz von 45/min bei einem Sportler braucht nichts; ein Patient mit 45/min im Schock braucht sofortige Hilfe.</p>
-<p class="kt"><b>Merke:</b> Asymptomatische Sinusbradykardie wird nicht behandelt.</p>
-<p><b>Akuttherapie bei instabiler Bradykardie (ERC 2021) – in dieser Reihenfolge:</b></p>
-<ol><li><b>ABCDE, Monitor mit Defibrillator und Pacing-Funktion, venöser Zugang, 12-Kanal-EKG.</b> Sauerstoff nur bei niedriger Sättigung (Ziel 94–98 %). Pacing-Elektroden (Pads) gleich aufkleben, damit Sie bei Verschlechterung keine Zeit verlieren.</li>
-<li><b>Atropin 0,5 mg i. v.</b>, alle 3–5 Minuten wiederholbar bis maximal 3 mg. Es hemmt den Vagus und beschleunigt Sinus- und AV-Knoten. Nebenwirkungen: Mundtrockenheit, Harnverhalt, Sehstörungen, Verwirrtheit bei älteren Menschen, Tachykardie. Relative Kontraindikationen: Engwinkelglaukom, Prostatahyperplasie mit Harnverhalt – im lebensbedrohlichen Notfall geht die Kreislaufstabilisierung vor. Atropin wirkt kaum bei Blockierungen unterhalb des His-Bündels (Mobitz II, AV-Block III. Grades mit breitem Ersatzrhythmus) und nach Herztransplantation (das Spenderherz hat keine Vagusfasern). Hier nicht lange mit Atropin warten, sondern früh zu Katecholaminen oder Pacing übergehen. <span class="tag new">NEU</span> Notiz aus 444: „Atropin kontraindiziert bei infrahisärem Block“ – laut ERC 2021 darf es versucht werden, ist dort aber oft wirkungslos; deshalb rasch zur nächsten Stufe.</li>
-<li><b>Wenn Atropin nicht wirkt:</b> <b>Adrenalin</b> als Dauerinfusion 2–10 µg/min i. v. (über Perfusor, Dosis nach Wirkung) oder <b>Isoprenalin</b> 5 µg/min; Alternative Dopamin. Nebenwirkungen: Tachyarrhythmien, Ischämie, Blutdruckanstieg; deshalb nur unter Monitor. Bei Bradykardie nach Hinterwandinfarkt, nach Herztransplantation oder bei Rückenmarksverletzung kann <b>Aminophyllin</b> (100–200 mg langsam i. v.) erwogen werden.</li>
-<li><b>Transkutanes Pacing</b> (Stimulation über Klebeelektroden des Defibrillators), wenn Medikamente nicht ausreichen oder bei Mobitz II/AV-Block III. Grades mit breitem QRS: Pads vorne–hinten oder vorne–seitlich, Modus „Demand“, Frequenz 60–70/min, Stromstärke schrittweise steigern, bis jedem Stimulationsimpuls ein breiter QRS-Komplex folgt (elektrischer „Capture“), und dann den <b>Puls an der Leiste tasten</b> (mechanischer Capture) – an der Halsschlagader täuschen die Muskelzuckungen leicht einen Puls vor. Das Verfahren ist schmerzhaft: Analgosedierung (z. B. Morphin oder Fentanyl in kleinen Dosen plus Midazolam 1–2 mg i. v.), wenn der Patient wach ist.</li>
-<li><b>Transvenöser passagerer Schrittmacher:</b> Über eine Halsvene (V. jugularis interna) oder Leistenvene wird eine Elektrode in die rechte Kammer gelegt, meist auf der Intensivstation oder im Herzkatheterlabor durch die Kardiologie. Er überbrückt die Zeit bis zur Klärung reversibler Ursachen oder bis zur Implantation eines dauerhaften Schrittmachers.</li></ol>
-<p class="kt"><b>Merke:</b> Atropin 0,5 mg (bis 3 mg) → Adrenalin 2–10 µg/min oder transkutanes Pacing → transvenöser Schrittmacher. Bei breitem Ersatzrhythmus früh pacen.</p>
-<p><b>Reversible Ursachen gezielt behandeln:</b></p>
-<ul><li><b>Hyperkaliämie:</b> Kalziumglukonat 10 % 30 ml i. v. (stabilisiert die Membran innerhalb von Minuten, senkt Kalium nicht), dann Insulin 10 IE in 25 g Glukose i. v. (verschiebt Kalium in die Zellen; Blutzucker kontrollieren), ggf. Salbutamol inhalativ, Ursache beseitigen (Medikamente, Nierenersatz).</li>
-<li><b>Betablocker- oder Kalziumantagonisten-Vergiftung:</b> Glukagon i. v. (z. B. 5–10 mg als Bolus, dann Infusion), Hochdosis-Insulin unter Glukosekontrolle, Kalzium; Dosierung mit dem Giftinformationszentrum absprechen.</li>
-<li><b>Digitalis-Intoxikation:</b> Digitalis absetzen, Kalium normalisieren; bei lebensbedrohlicher Rhythmusstörung Digitalis-Antikörper (Digoxin-Fab-Fragmente).</li>
-<li><b>Hinterwandinfarkt:</b> Herzkatheter mit Wiedereröffnung – der Block bildet sich oft zurück.</li>
-<li><b>Lyme-Karditis:</b> Ceftriaxon 2 g 1 × täglich i. v.; vorübergehend Schrittmacher, ein dauerhafter ist meist nicht nötig.</li>
-<li><b>Hypothyreose:</b> Levothyroxin, bei älteren und herzkranken Patienten langsam einschleichen.</li></ul>
-<p class="kt"><b>Merke:</b> Kalzium bei Hyperkaliämie, Glukagon bei Betablocker-Vergiftung, Antikörper bei Digitalis, Katheter beim Infarkt.</p>
-<p><b>Dauerhafter Herzschrittmacher (ESC 2021):</b></p>
-<ul><li><b>Auch ohne Beschwerden:</b> AV-Block III. Grades, AV-Block II. Grades Typ Mobitz, 2:1-Block mit tiefem Ort und höhergradiger AV-Block, wenn keine reversible Ursache vorliegt. Grund: Die Prognose ist ohne Schrittmacher schlecht (Gefahr plötzlicher Asystolie).</li>
-<li><b>Nur mit Beschwerden:</b> Sinusknotendysfunktion (wenn Symptome und Bradykardie zusammenhängen), AV-Block II. Grades Wenckebach, AV-Block I. Grades mit deutlichen Beschwerden.</li>
-<li><b>Weitere:</b> alternierender Schenkelblock; bifaszikulärer Block mit Synkope, wenn eine EPU einen tiefen Block zeigt.</li>
-<li><b>Kein Schrittmacher:</b> asymptomatische Sinusbradykardie, asymptomatischer AV-Block I. Grades oder Wenckebach, Bradykardie durch eine reversible Ursache.</li>
-<li><b>Welcher Modus:</b> Zweikammerschrittmacher (DDD) bei AV-Block mit erhaltenem Sinusrhythmus, weil die Abfolge Vorhof–Kammer erhalten bleibt; Einkammerschrittmacher in der Kammer (VVI) bei permanentem Vorhofflimmern. Beim Bradykardie-Tachykardie-Syndrom erlaubt der Schrittmacher, die schnellen Phasen mit Betablockern zu behandeln, ohne dass die Pausen gefährlich werden. Code, Kontrolle und Komplikationen stehen im Paket Herzschrittmacher.</li></ul>
-<p class="kt"><b>Merke:</b> Mobitz II und AV-Block III. Grades = Schrittmacher auch ohne Symptome; Sinusknotensyndrom und Wenckebach = Schrittmacher nur mit Symptomen.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Anruf von der Pflege in der Nacht:</b> „Frau S. hat am Monitor 38/min.“ Ihre ersten Fragen am Telefon: „Ist die Patientin wach und ansprechbar? Wie ist der Blutdruck? Hat sie Brustschmerzen oder Atemnot?“ Ist sie instabil, sagen Sie: „Ich komme sofort. Bitte den Notfallwagen mit Defibrillator an das Bett bringen, Pads aufkleben und einen Zugang prüfen.“ Bei Bewusstlosigkeit ohne Puls: Reanimationsteam alarmieren.</p>
-<p class="kt"><b>Merke:</b> Am Telefon zuerst klären: wach? Blutdruck? Brustschmerz/Atemnot? Bei Instabilität sofort hingehen und den Notfallwagen bestellen.</p>
-<p><b>Am Bett:</b> ABCDE, 12-Kanal-EKG, Medikamentenplan durchsehen (in der elektronischen Kurve), Blutentnahme (Kalium, Kreatinin, Troponin, TSH), Blutzucker. Bei instabiler Patientin Atropin geben und den <b>Oberarzt bzw. diensthabenden Kardiologen sofort informieren</b> – spätestens dann, wenn Atropin nicht wirkt, ein Mobitz-Block oder ein AV-Block III. Grades vorliegt oder ein Pacing nötig ist. Die Verlegung auf die Intensivstation oder IMC wird mit dem Intensivarzt abgesprochen.</p>
-<p><b>Ist die Patientin stabil:</b> Auslösende Medikamente pausieren (z. B. „Bisoprolol und Verapamil ab sofort pausiert wegen Bradykardie 38/min“), Telemetrie, Elektrolyte ausgleichen, Kontroll-EKG. Bei der nächsten Visite wird mit dem Oberarzt entschieden, ob ein Langzeit-EKG, eine Echokardiographie oder ein Kardiologie-Konsil nötig ist.</p>
-<p><b>Schrittmacherimplantation – was passiert:</b> Die Kardiologie stellt die Indikation. Der Patient wird mindestens am Vortag aufgeklärt (Ablauf, Risiken: Infektion, Blutung/Hämatom, Pneumothorax, Sondendislokation, Taschenschmerz) und unterschreibt die Einwilligung; im Notfall reicht eine dokumentierte mündliche Aufklärung. Vorher: Gerinnung, Blutbild, Antikoagulation besprechen (meist wird der Eingriff unter laufender oraler Antikoagulation oder nach kurzer Pause gemacht, Heparin-Überbrückung wird wegen des Blutungsrisikos vermieden). Nach der Implantation: Röntgen-Thorax (Lage der Sonden, Pneumothorax?), Kontrolle der Wunde, Schrittmacherabfrage vor Entlassung, Schrittmacherausweis.</p>
-<p class="kt"><b>Merke:</b> Vor der Schrittmacher-OP: Aufklärung (mindestens am Vortag), Gerinnung, Plan für die Antikoagulation; danach Röntgen-Thorax und Schrittmacherausweis.</p>
-<p><b>Dokumentation und Arztbrief:</b> In der Kurve stehen Uhrzeit, Frequenz, Blutdruck, Symptome, EKG-Befund, gegebene Medikamente mit Dosis und Wirkung, informierte Ärzte und pausierte Medikamente. Im Arztbrief: Diagnose (z. B. „Symptomatischer AV-Block III. Grades, Implantation eines DDD-Schrittmachers am …“), Ursache bzw. Ausschluss reversibler Ursachen, Medikamentenänderungen mit Begründung, Termin für die erste Schrittmacherkontrolle und Hinweise zur Wundpflege und zur Fahreignung.</p>
-<p class="kt"><b>Merke:</b> Im Arztbrief jede abgesetzte Bremse (Betablocker, Verapamil, Digitalis) mit Begründung nennen – sonst setzt der Hausarzt sie wieder an.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Asystolie:</b> Pausen werden immer länger, bis kein Ersatzrhythmus mehr einspringt. Bei Bewusstlosigkeit ohne Puls: Reanimation mit Herzdruckmassage und Adrenalin 1 mg i. v. alle 3–5 Minuten (Asystolie ist nicht schockbar). Sichtbare P-Wellen ohne QRS (P-Wellen-Asystolie) können auf Pacing ansprechen.</li>
-<li><b>Torsade-de-pointes-Tachykardie:</b> Bei langsamer Frequenz verlängert sich die QT-Zeit; vor allem mit QT-verlängernden Medikamenten oder Hypokaliämie kann eine gefährliche Kammertachykardie entstehen. Therapie: Magnesium 2 g i. v., Frequenz anheben (Pacing).</li>
-<li><b>Herzinsuffizienz und Lungenödem</b> durch die zu niedrige Frequenz.</li>
-<li><b>Sturzverletzungen</b> nach Adams-Stokes-Anfall: Schädel-Hirn-Trauma, Hüftfraktur – bei jedem gestürzten älteren Patienten auch an die Rhythmusursache denken.</li>
-<li><b>Komplikationen des Pacings:</b> fehlender mechanischer Capture trotz Stimulationszacken, Schmerzen, beim transvenösen Schrittmacher Perforation, Pneumothorax, Infektion und Dislokation der Sonde.</li></ul>
-<p class="kt"><b>Merke:</b> Bradykardie kann in Asystolie oder – über eine lange QT-Zeit – in Torsade de pointes übergehen; Pacing hilft bei beidem.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p>Typische Prüferfragen und die Struktur der Antwort:</p>
-<ul><li>„Ein Patient hat eine Herzfrequenz von 35/min. Was tun Sie?“ – Stabil oder instabil? ERC-Algorithmus (Atropin, Adrenalin, Pacing), 12-Kanal-EKG, reversible Ursachen, Schrittmacherindikation.</li>
-<li>„Erklären Sie die AV-Blockierungen.“ – I., II. (Wenckebach, Mobitz), III. Grad, jeweils EKG-Kriterium, Ort und Konsequenz.</li>
-<li>„Wann braucht ein Patient einen Schrittmacher?“ – Mobitz II und III. Grad auch ohne Symptome; Sinusknotensyndrom und Wenckebach nur mit Symptomen; vorher reversible Ursachen ausschließen.</li>
-<li>„Warum wirkt Atropin beim AV-Block III. Grades mit breitem QRS schlecht?“ – Block unterhalb des His-Bündels, dort keine Vaguswirkung.</li>
-<li>„Welche Medikamente verursachen Bradykardien?“ – Betablocker, Verapamil/Diltiazem, Digitalis, Amiodaron, Ivabradin, Clonidin, Donepezil.</li>
-<li>„Wie führen Sie ein transkutanes Pacing durch?“ – Pads, Demand-Modus, Frequenz, Strom steigern bis Capture, Leistenpuls tasten, Analgosedierung.</li></ul>
-<p class="kt"><b>Merke:</b> In der Prüfung immer mit „stabil oder instabil?“ beginnen und mit „reversible Ursachen und Schrittmacherindikation“ enden.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AV</dt><dd>atrioventrikulär</dd><dt>DDD</dt><dd>Zweikammerschrittmacher (Stimulation und Wahrnehmung in Vorhof und Kammer)</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>EPU</dt><dd>Elektrophysiologische Untersuchung</dd><dt>ERC</dt><dd>European Resuscitation Council</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>IMC</dt><dd>Intermediate Care</dd><dt>KHK</dt><dd>Koronare Herzkrankheit</dd><dt>LSB</dt><dd>Linksschenkelblock</dd><dt>PP</dt><dd>Abstand zweier P-Wellen</dd><dt>PQ</dt><dd>PQ-Zeit (Überleitungszeit)</dd><dt>QRS</dt><dd>Kammerkomplex im EKG</dd><dt>RSB</dt><dd>Rechtsschenkelblock</dd><dt>SA</dt><dd>sinuatrial</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>TAVI</dt><dd>Transkatheter-Aortenklappenimplantation</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>VVI</dt><dd>Einkammerschrittmacher in der Kammer</dd></dl>` }
+    { h: '1. Einführung', html: `<p><b>Bradykardie</b> heißt: Das Herz schlägt langsamer als 60-mal pro Minute. Das allein ist keine Krankheit. Sportler haben in Ruhe oft 45/min, Gesunde im Schlaf auch 40/min.</p>
+<p>Krankhaft ist sie, wenn sie <b>Beschwerden</b> macht oder auf einer <b>Leitungsstörung</b> beruht, die in einen Herzstillstand übergehen kann.</p>
+<p class="kt"><b>Merke:</b> Drei Kernfragen: Instabil? Reversible Ursache? Schrittmacher nötig?</p>` },
+    { h: '2. Grundlagen', html: `<p><b>Weg der Erregung:</b> Sinusknoten (60–100/min) → Vorhöfe (P-Welle) → AV-Knoten → His-Bündel → Tawara-Schenkel → <b>Purkinje-Fasern</b> → Kammern (QRS-Komplex).</p>
+<ul><li><b>AV-Knoten:</b> Er bremst kurz, damit die Vorhöfe die Kammern füllen können. Das ist die PQ-Zeit, normal 120–200 ms.</li>
+<li><b>Herzzeitvolumen</b> = Schlagvolumen × Frequenz. Ein krankes Herz kann eine langsame Frequenz nicht ausgleichen. Dann leiden Gehirn, Herzmuskel und Kreislauf.</li>
+<li><b>Vagus:</b> Er bremst fast nur Sinus- und AV-Knoten. Darum hilft <b>Atropin</b>, das den Vagus hemmt, unterhalb des His-Bündels kaum.</li></ul>
+<table><tr><th>Ersatzrhythmus</th><th>Frequenz</th><th>QRS</th><th>Warum?</th></tr>
+<tr><td><b>Junktional</b> (um den AV-Knoten)</td><td>40–60/min</td><td>Schmal</td><td>Normaler Weg in die Kammern</td></tr>
+<tr><td><b>Ventrikulär</b> (Kammermuskel)</td><td>20–40/min</td><td>Breit</td><td>Erregung läuft langsam von Zelle zu Zelle; fällt leicht aus</td></tr></table>
+<table><tr><th>Infarkt</th><th>Ort des AV-Blocks</th><th>Prognose</th></tr>
+<tr><td><b>Hinterwand</b> (meist rechte Koronararterie)</td><td>Im AV-Knoten</td><td>Bildet sich oft zurück</td></tr>
+<tr><td><b>Vorderwand</b> (linke Koronararterie)</td><td>Unterhalb des Knotens</td><td>Schlecht, großer Infarkt</td></tr></table>
+<p class="kt"><b>Merke:</b> Je tiefer der Block, desto langsamer der Ersatzrhythmus, desto breiter der QRS und desto größer die Gefahr.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Entweder <b>bildet</b> der Sinusknoten zu wenige Impulse, oder die Impulse werden auf dem Weg <b>blockiert</b>:</p>
+<ul><li><b>Sinusknotendysfunktion (Sick-Sinus-Syndrom):</b> Sinusbradykardie, Sinusarrest oder SA-Block.</li>
+<li><b>Chronotrope Inkompetenz:</b> Die Frequenz steigt bei Belastung nicht an.</li>
+<li><b>Bradykardie-Tachykardie-Syndrom:</b> Vorhofflimmern wechselt mit langen Pausen.</li>
+<li><b>AV-Block:</b> Überleitung verzögert (I. Grad), teilweise (II. Grad) oder ganz unterbrochen (III. Grad).</li>
+<li><b>Bradykardes Vorhofflimmern:</b> Der kranke AV-Knoten leitet nur wenige Impulse weiter.</li></ul>
+<p>Häufigste Ursache ist die altersbedingte Vernarbung (Fibrose). Sie ist nicht heilbar. Vorher immer <b>reversible Ursachen</b> suchen, sonst bekommt der Patient einen unnötigen Schrittmacher:</p>
+<table><tr><th>Gruppe</th><th>Beispiele</th></tr>
+<tr><td><b>Medikamente</b></td><td>Betablocker, Verapamil, Diltiazem, Digitalis, Amiodaron, Ivabradin, Clonidin, Lithium, Donepezil</td></tr>
+<tr><td><b>Stoffwechsel</b></td><td>Hyperkaliämie, Hypothyreose, Hypothermie</td></tr>
+<tr><td><b>Herz</b></td><td>Hinterwandinfarkt, Myokarditis, Lyme-Karditis (Borreliose), nach Herzoperation, TAVI oder Ablation</td></tr>
+<tr><td><b>Vagus, andere</b></td><td>Sport, Schlaf, Erbrechen, Schmerz, Schlafapnoe; <b>Hirndruck</b> (Cushing-Reflex) = Notfall</td></tr></table>
+<p class="kt"><b>Merke:</b> Betablocker plus Verapamil oder Diltiazem ist gefährlich, weil sich die Bremswirkung addiert.</p>` },
+    { h: '4. Klinik', html: `<ul><li><b>Dauerhaft langsam:</b> Müdigkeit, Leistungsknick, Luftnot bei Belastung, Ödeme, bei Älteren Verwirrtheit.</li>
+<li><b>Pause von etwa 2–5 Sekunden:</b> Schwindel, schwarz vor Augen.</li>
+<li><b>Pause von etwa 5–15 Sekunden:</b> Bewusstlosigkeit, bei längerer Pause auch Krampfanfall.</li>
+<li><b>Adams-Stokes-Anfall:</b> Ohnmacht durch Rhythmusstörung, plötzlich, oft mit Verletzung. Danach ist der Patient rasch wieder klar.</li></ul>
+<table><tr><th>Vasovagale Ohnmacht</th><th>Rhythmogene Ohnmacht</th></tr>
+<tr><td>Auslöser: langes Stehen, Schmerz, Blutabnahme</td><td>Auch im Liegen oder bei Belastung</td></tr>
+<tr><td>Vorboten: Übelkeit, Schwitzen, Gähnen</td><td>Keine Vorboten</td></tr>
+</table><p>Die rhythmogene Ohnmacht ist gefährlich: Die nächste Pause kann tödlich sein.</p>
+<p class="kt"><b>Merke:</b> Instabil = Schock, Synkope, Ischämie (Brustschmerz, EKG) oder schwere Herzinsuffizienz: sofort behandeln, nicht auf die genaue Diagnose warten.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Was ist passiert? Waren Sie bewusstlos? Hat es jemand gesehen?“</td><td>Fremdanamnese: Dauer, Zuckungen, Gesichtsfarbe</td></tr>
+<tr><td>„Haben Sie vorher etwas gespürt oder kam es ganz plötzlich?“</td><td>Ohne Vorboten: Rhythmusstörung</td></tr>
+<tr><td>„War das im Stehen, im Liegen oder bei Anstrengung?“</td><td>Liegen, Belastung: gefährlich</td></tr>
+<tr><td>„Sind Sie schneller erschöpft als früher?“</td><td>Chronotrope Inkompetenz, Herzinsuffizienz</td></tr>
+<tr><td>„Welche Medikamente nehmen Sie, auch Augentropfen? Wurde etwas geändert?“</td><td>Auch Timolol-Augentropfen (Betablocker) bremsen das Herz</td></tr>
+<tr><td>„Haben Sie eine Herzkrankheit? Herzoperation oder Katheter?“</td><td>Verletztes oder krankes Leitungssystem</td></tr>
+<tr><td>„Hatten Sie einen Zeckenstich oder roten Ring auf der Haut?“</td><td>Borreliose, vor allem bei Jüngeren</td></tr>
+<tr><td>„Frieren Sie leicht, haben Sie zugenommen?“</td><td>Hypothyreose</td></tr>
+<tr><td>„Setzt nachts die Atmung aus? Nierenkrankheit? Ausdauersport?“</td><td>Schlafapnoe; Hyperkaliämie, Digitalis-Anreicherung; normale Bradykardie</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei jeder Bradykardie zuerst nach Medikamenten fragen, auch nach Augentropfen und neuen Dosen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Schock?</b> Blutdruck, Bewusstsein, Hautfarbe, Rekapillarisierung.</li>
+<li><b>Puls eine volle Minute zählen</b> und dabei das Herz abhören. Kommen nicht alle Schläge am Handgelenk an, heißt das <b>Pulsdefizit</b>, z. B. bei Extrasystolen.</li>
+<li><b>Halsvenen:</b> Beim AV-Block III. Grades pumpt der Vorhof manchmal gegen die geschlossene Klappe: <b>Kanonenwellen</b>.</li>
+<li><b>Herz:</b> wechselnd lauter erster Herzton beim AV-Block III. Grades; Geräusche, z. B. Aortenstenose.</li>
+<li><b>Lunge, Beine:</b> Rasselgeräusche, Ödeme (Herzinsuffizienz).</li>
+<li><b>Ursache und Folgen:</b> Temperatur, trockene teigige Haut, Erythema migrans, Sturzverletzungen.</li></ol>
+<p><b>Karotissinusmassage:</b> 5–10 Sekunden, nur einseitig, nur am Monitor und mit Reanimationsbereitschaft. Pause über 3 Sekunden = Karotissinussyndrom. <b>Nicht</b> bei Strömungsgeräusch der Karotis oder Schlaganfall in den letzten Monaten.</p>
+<p class="kt"><b>Merke:</b> Kanonenwellen und wechselnd lauter erster Herzton sprechen für einen AV-Block III. Grades.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Immer zuerst ein 12-Kanal-EKG mit Ausdruck</b>, der Monitor reicht nicht. Drei Fragen:</p>
+<ol><li>Gibt es P-Wellen, und sind sie regelmäßig?</li>
+<li>Folgt auf jede P-Welle ein QRS? Wie lang ist die PQ-Zeit?</li>
+<li>Ist der QRS schmal oder breit?</li></ol>
+<table><tr><th>AV-Block</th><th>EKG</th><th>Ort und Gefahr</th></tr>
+<tr><td><b>I. Grad</b></td><td>PQ über 200 ms, jede P-Welle übergeleitet</td><td>Meist harmlos</td></tr>
+<tr><td><b>II. Grad Wenckebach</b> (Mobitz I)</td><td>PQ wird länger, bis ein QRS ausfällt</td><td>Meist AV-Knoten, oft vagal, gute Prognose</td></tr>
+<tr><td><b>II. Grad Mobitz</b> (Mobitz II)</td><td>PQ konstant, plötzlich fehlt ein QRS</td><td>Meist unterhalb des His-Bündels; kann plötzlich zum III. Grad werden</td></tr>
+<tr><td><b>2:1-Block</b></td><td>Jede zweite P-Welle blockiert</td><td>Typ unklar; breiter QRS spricht für tiefen Block</td></tr>
+<tr><td><b>Höhergradig</b></td><td>Zwei oder mehr P-Wellen nacheinander blockiert (3:1, 4:1)</td><td>Gefährlich</td></tr>
+<tr><td><b>III. Grad</b></td><td>P und QRS völlig unabhängig (AV-Dissoziation)</td><td>Schmal 40–60/min; breit 20–40/min = gefährlich</td></tr></table>
+<ul><li><b>Wenckebach oder Mobitz?</b> Belastung oder Atropin bessern Wenckebach, können Mobitz aber verschlechtern. Sicher klärt es manchmal nur die elektrophysiologische Untersuchung (EPU).</li>
+<li><b>SA-Block:</b> Eine ganze P-Welle samt QRS fehlt. Beim Typ Mobitz ist die Pause genau doppelt so lang wie ein normaler PP-Abstand, oder ein Mehrfaches.</li></ul>
+<table><tr><th>Schenkelblock (QRS ≥ 120 ms)</th><th>EKG</th></tr>
+<tr><td><b>Rechts (RSB)</b></td><td>M-Form in V1/V2, breites S in I und V6</td></tr>
+<tr><td><b>Links (LSB)</b></td><td>Breites, gekerbtes R in I, aVL, V5/V6; tiefes S in V1. <b>Neu mit Brustschmerz: wie STEMI behandeln</b></td></tr>
+<tr><td><b>Bifaszikulär</b></td><td>Z. B. RSB plus linksanteriorer Hemiblock; mit Synkope: zeitweiser AV-Block III. Grades?</td></tr></table>
+<table><tr><th>Untersuchung</th><th>Wozu?</th></tr>
+<tr><td><b>Labor sofort</b></td><td>Kalium, Natrium, Kreatinin, Troponin, TSH, Blutzucker, Digitalisspiegel; bei Jüngeren Borrelien-Serologie</td></tr>
+<tr><td><b>Telemetrie, Langzeit-EKG</b> (24 bis 72 Stunden)</td><td>Pausen finden; Patient führt Symptomtagebuch</td></tr>
+<tr><td><b>Belastungs-EKG</b></td><td>Steigt die Frequenz? Wird der Block besser?</td></tr>
+<tr><td><b>Loop-Rekorder</b></td><td>Seltene Synkopen</td></tr>
+<tr><td><b>Echokardiographie</b></td><td>Pumpfunktion, Klappen; ggf. Kardio-MRT</td></tr></table>
+<p class="kt"><b>Merke:</b> Ziel ist die <b>Symptom-Rhythmus-Korrelation</b>: Beschwerden und Bradykardie sind gleichzeitig dokumentiert.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Befund</th><th>Merkmal</th><th>Folge</th></tr>
+<tr><td><b>Normale Sinusbradykardie</b></td><td>Sportler, Schlaf, beschwerdefrei, Frequenz steigt bei Belastung</td><td>Keine Therapie</td></tr>
+<tr><td><b>Sick-Sinus-Syndrom</b></td><td>Pausen ohne P-Welle, Wechsel mit Vorhofflimmern</td><td>Schrittmacher nur bei Symptomen</td></tr>
+<tr><td><b>Blockierte Extrasystole</b></td><td>P-Welle kommt zu früh, oft in der T-Welle versteckt</td><td>Meist harmlos, kein AV-Block</td></tr>
+<tr><td><b>Bradykardes Vorhofflimmern</b></td><td>Keine P-Wellen, unregelmäßig. Regelmäßig langsam: AV-Block III. Grades</td><td>Medikamente prüfen, ggf. VVI</td></tr>
+<tr><td><b>Pulsdefizit</b></td><td>Monitor normal, getasteter Puls langsam</td><td>Extrasystolen abklären</td></tr>
+<tr><td><b>Hyperkaliämie</b></td><td>Hohe spitze T-Wellen, breiter QRS, flache P-Wellen</td><td>Notfall: Kalzium, Insulin-Glukose</td></tr>
+<tr><td><b>Hypothermie</b></td><td><b>Osborn-Welle</b> (J-Welle)</td><td>Wärmen, nicht schrittmachen</td></tr></table>
+<p class="kt"><b>Merke:</b> Vor der Diagnose „AV-Block“ prüfen: Kam die P-Welle pünktlich?</p>` },
+    { h: '9. Therapie', html: `<p>Behandelt wird der Patient, nicht die Zahl. <b>Instabile Bradykardie (ERC 2021), in dieser Reihenfolge:</b></p>
+<ol><li><b>ABCDE,</b> Monitor mit Defibrillator, Zugang, 12-Kanal-EKG. Klebeelektroden (Pads) gleich aufkleben. Sauerstoff nur bei niedriger Sättigung (Ziel 94–98 %).</li>
+<li><b>Atropin 0,5 mg i. v.</b>, alle 3–5 Minuten, maximal 3 mg.</li>
+<li><b>Wirkt das nicht: Adrenalin 2–10 µg/min i. v.</b> über Perfusor, oder Isoprenalin 5 µg/min, alternativ Dopamin. Nur am Monitor, weil Tachyarrhythmien und Ischämie drohen.</li>
+<li><b>Transkutanes Pacing</b>, wenn Medikamente nicht reichen, oder früh bei Mobitz II und AV-Block III. Grades mit breitem QRS.</li>
+<li><b>Transvenöser Schrittmacher</b> über Hals- oder Leistenvene. Er überbrückt die Zeit bis zur Klärung oder Implantation.</li></ol>
+<p><b>Atropin – Achtung:</b></p>
+<ul><li>Es wirkt kaum bei Block unterhalb des His-Bündels und nach Herztransplantation. Dann rasch zur nächsten Stufe.</li>
+<li><span class="tag new">NEU</span> „Kontraindiziert bei infrahisärem Block“ stimmt laut ERC 2021 nicht: Ein Versuch ist erlaubt.</li>
+<li>Relative Kontraindikationen: Engwinkelglaukom, Prostatahyperplasie mit Harnverhalt. In Lebensgefahr geht der Kreislauf vor.</li>
+<li>Nebenwirkungen: Mundtrockenheit, Harnverhalt, Sehstörung, Verwirrtheit, Tachykardie.</li>
+<li><b>Aminophyllin</b> 100–200 mg langsam i. v. kann man erwägen nach Hinterwandinfarkt, Herztransplantation oder Rückenmarksverletzung.</li></ul>
+<p><b>So geht transkutanes Pacing:</b></p>
+<ol><li>Pads vorne–hinten oder vorne–seitlich kleben.</li>
+<li>Wacher Patient: Schmerzmittel und Sedierung (Analgosedierung), z. B. Morphin oder Fentanyl in kleinen Dosen plus Midazolam 1–2 mg i. v.</li>
+<li>Modus „Demand“, Frequenz 60–70/min.</li>
+<li>Strom steigern, bis jedem Impuls ein breiter QRS folgt (elektrischer <b>Capture</b>).</li>
+<li>Puls an der <b>Leiste</b> tasten (mechanischer Capture). Am Hals täuschen Muskelzuckungen.</li></ol>
+<table><tr><th>Ursache</th><th>Behandlung</th></tr>
+<tr><td><b>Hyperkaliämie</b></td><td>Kalziumglukonat 10 % 30 ml i. v. (schützt das Herz, senkt Kalium nicht), dann Insulin 10 IE in 25 g Glukose i. v., Blutzucker kontrollieren; ggf. Salbutamol inhalativ</td></tr>
+<tr><td><b>Betablocker-, Kalziumantagonisten-Vergiftung</b></td><td>Glukagon i. v., z. B. 5–10 mg als Bolus, dann Infusion; Hochdosis-Insulin mit Glukosekontrolle, Kalzium; Giftinformationszentrum anrufen</td></tr>
+<tr><td><b>Digitalis-Vergiftung</b></td><td>Absetzen, Kalium normalisieren; bei Lebensgefahr Digitalis-Antikörper</td></tr>
+<tr><td><b>Hinterwandinfarkt</b></td><td>Herzkatheter</td></tr>
+<tr><td><b>Lyme-Karditis</b></td><td>Ceftriaxon 2 g i. v. 1×/Tag; Schrittmacher meist nur vorübergehend</td></tr>
+<tr><td><b>Hypothyreose</b></td><td>Levothyroxin, bei Alten und Herzkranken langsam steigern</td></tr></table>
+<table><tr><th>Dauerhafter Schrittmacher (ESC 2021)</th><th>Wann?</th></tr>
+<tr><td><b>Auch ohne Symptome</b></td><td>AV-Block III. Grades, Mobitz II, tiefer 2:1- und höhergradiger Block ohne reversible Ursache, weil plötzlich eine Asystolie droht</td></tr>
+<tr><td><b>Nur mit Symptomen</b></td><td>Sinusknotendysfunktion, Wenckebach, AV-Block I. Grades</td></tr>
+<tr><td><b>Weitere</b></td><td>Alternierender Schenkelblock; bifaszikulärer Block mit Synkope und tiefem Block in der EPU</td></tr>
+<tr><td><b>Nicht</b></td><td>Beschwerdefreie Sinusbradykardie, reversible Ursache</td></tr></table>
+<p><b>Modus:</b> DDD (Vorhof und Kammer) bei AV-Block mit Sinusrhythmus. VVI (nur Kammer) bei permanentem Vorhofflimmern.</p>
+<p class="kt"><b>Merke:</b> Atropin 0,5 mg (bis 3 mg) → Adrenalin 2–10 µg/min oder transkutanes Pacing → transvenöser Schrittmacher.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Anruf der Pflege:</b> „Frau S. hat 38/min.“ Sie fragen: „Ist sie wach? Blutdruck? Brustschmerzen, Atemnot?“</li>
+<li><b>Instabil:</b> „Ich komme sofort. Bitte Notfallwagen mit Defibrillator ans Bett, Pads aufkleben, Zugang prüfen.“ Ohne Puls: Reanimationsteam.</li>
+<li><b>Am Bett:</b> ABCDE, EKG, Medikamentenplan, Labor.</li>
+<li><b>Oberarzt oder Kardiologen sofort anrufen</b> bei Instabilität, erst recht bei Mobitz II, AV-Block III. Grades, Atropin ohne Wirkung oder nötigem Pacing. Verlegung auf Intensivstation oder IMC.</li>
+<li><b>Stabil:</b> bremsende Medikamente pausieren, Telemetrie, Elektrolyte ausgleichen, Kontroll-EKG.</li>
+<li><b>Aufklären vor dem Schrittmacher</b>, mindestens am Vortag: „Ein kleines Gerät gibt Ihrem Herzen den Takt, wenn es zu langsam schlägt.“ Risiken: Infektion, Blutung, Pneumothorax, verrutschte Sonde.</li><li><b>Einwilligung</b> unterschreiben lassen. Im Notfall reicht mündliche Aufklärung mit Dokumentation.</li>
+<li><b>Vorher:</b> Gerinnung, Blutbild, Antikoagulation planen: meist weitergeben oder nur kurz pausieren. Heparin-Überbrückung vermeiden, weil sie Blutungen fördert.</li>
+<li><b>Nachher:</b> Röntgen-Thorax, Wunde, Schrittmacherabfrage, Schrittmacherausweis.</li>
+<li><b>Arztbrief:</b> Diagnose, Ursache, Kontrolltermin, Wundpflege, Fahreignung.</li></ol>
+<p class="kt"><b>Merke:</b> Jedes abgesetzte Bremsmittel im Arztbrief begründen, sonst setzt der Hausarzt es wieder an.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
+<tr><td><b>Asystolie</b>, bewusstlos ohne Puls</td><td>Herzdruckmassage, Adrenalin 1 mg i. v. alle 3–5 Minuten; <b>nicht schockbar</b>. P-Wellen ohne QRS: Pacing kann helfen</td></tr>
+<tr><td><b>Torsade-de-pointes-Tachykardie</b>: langsame Frequenz verlängert die QT-Zeit, vor allem bei Hypokaliämie oder QT-verlängernden Medikamenten</td><td>Magnesium 2 g i. v., Frequenz durch Pacing anheben</td></tr>
+<tr><td><b>Lungenödem</b></td><td>Instabil: Algorithmus wie oben</td></tr>
+<tr><td><b>Sturz nach Adams-Stokes-Anfall</b></td><td>Schädel-Hirn-Trauma und Hüftfraktur suchen</td></tr>
+<tr><td><b>Pacing-Probleme</b></td><td>Fehlender mechanischer Capture, Schmerzen; transvenös Perforation, Pneumothorax, Infektion, Dislokation</td></tr></table>
+<p class="kt"><b>Merke:</b> Bradykardie kann in Asystolie oder Torsade de pointes übergehen; Pacing hilft bei beidem.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Stabil oder instabil? → 12-Kanal-EKG → Atropin → Adrenalin oder Pacing → reversible Ursachen → Schrittmacherindikation.</p>
+<ul><li>„Warum wirkt Atropin beim AV-Block III. Grades mit breitem QRS schlecht?“ – Der Block liegt unterhalb des His-Bündels, dort wirkt der Vagus nicht.</li>
+<li>„Wann ein Schrittmacher?“ – Mobitz II und III. Grad auch ohne Symptome, Wenckebach und Sinusknoten nur mit Symptomen.</li></ul>
+<p class="kt"><b>Merke:</b> Mit „stabil oder instabil?“ beginnen, mit reversiblen Ursachen und Schrittmacherindikation enden.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AV</dt><dd>atrioventrikulär</dd><dt>DDD</dt><dd>Zweikammerschrittmacher (Stimulation und Wahrnehmung in Vorhof und Kammer)</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>EPU</dt><dd>Elektrophysiologische Untersuchung</dd><dt>ERC</dt><dd>European Resuscitation Council</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>IE</dt><dd>Internationale Einheiten</dd><dt>IMC</dt><dd>Intermediate Care</dd><dt>LSB</dt><dd>Linksschenkelblock</dd><dt>PP</dt><dd>Abstand zweier P-Wellen</dd><dt>PQ</dt><dd>PQ-Zeit (Überleitungszeit)</dd><dt>QRS</dt><dd>Kammerkomplex im EKG</dd><dt>RSB</dt><dd>Rechtsschenkelblock</dd><dt>SA</dt><dd>sinuatrial</dd><dt>STEMI</dt><dd>ST-Hebungsinfarkt</dd><dt>TAVI</dt><dd>Transkatheter-Aortenklappenimplantation</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>VVI</dt><dd>Einkammerschrittmacher in der Kammer</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Ursachen', points: [

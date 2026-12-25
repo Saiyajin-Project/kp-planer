@@ -13,191 +13,180 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 103–108', 'Lernkarten S. 116–120', '444 S. 110–114', 'Lehrbuch KP Medizin S. 24, 155–156', 'Innere Medizin in Frage und Antwort S. 75, 95–96', 'Last Minute Pharmakologie S. 52–58', 'Medikamente kurz S. 8', '50 EKG-Fälle S. 68'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>arterielle Hypertonie</b> (Bluthochdruck) ist ein dauerhaft erhöhter Druck in den Arterien. Sie liegt vor, wenn bei wiederholter, korrekter Messung in der Praxis der systolische Wert <b>≥ 140 mmHg</b> und/oder der diastolische Wert <b>≥ 90 mmHg</b> beträgt. Etwa jeder dritte Erwachsene in Deutschland ist betroffen, ab 65 Jahren mehr als jeder zweite. Ein großer Teil weiß es nicht, weil Hochdruck lange <b>keine Beschwerden</b> macht.</p>
-<p class="kt"><b>Merke:</b> Hypertonie = wiederholt ≥ 140/90 mmHg in der Praxis; meist ohne Beschwerden.</p>
-<p><b>Warum das Thema so wichtig ist:</b> Hochdruck ist der wichtigste beeinflussbare Risikofaktor für Schlaganfall, Herzinfarkt, Herzinsuffizienz, Vorhofflimmern, chronische Nierenerkrankung und vaskuläre Demenz. Jede Senkung um 10 mmHg systolisch verringert schwere Herz-Kreislauf-Ereignisse um etwa ein Fünftel. Auf jeder Station sind viele Ihrer Patienten Hypertoniker; Sie werden täglich Blutdruckmedikamente ansetzen, pausieren und anpassen – und regelmäßig nachts von der Pflege gerufen, weil ein Wert „zu hoch“ ist.</p>
-<p><b>Zwei Seiten des Themas:</b> Die <b>chronische Hypertonie</b> (Diagnose sichern, Ursache suchen, Organschäden erkennen, langfristig senken) und der <b>hypertensive Notfall</b> (sehr hoher Druck mit akutem Organschaden – sofort, aber kontrolliert senken). In der Kenntnisprüfung kommen beide vor; der Prüfer will vor allem sehen, dass Sie Entgleisung und Notfall sicher unterscheiden.</p>
+    { h: '1. Einführung', html: `<p><b>Arterielle Hypertonie</b> (Bluthochdruck) heißt: in der Praxis wiederholt und korrekt gemessen <b>≥ 140 mmHg</b> systolisch und/oder <b>≥ 90 mmHg</b> diastolisch. Etwa jeder dritte Erwachsene ist betroffen.</p>
+<p>Sie ist der wichtigste beeinflussbare Risikofaktor für Schlaganfall, Herzinfarkt, Herzinsuffizienz und Nierenschaden. Meist macht sie lange <b>keine Beschwerden</b>.</p>
 <p class="kt"><b>Merke:</b> Nicht die Zahl, sondern der akute Organschaden macht aus hohem Blutdruck einen Notfall.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Was den Blutdruck bestimmt:</b> Blutdruck = Herzzeitvolumen × peripherer Gefäßwiderstand. Das Herzzeitvolumen hängt von Herzfrequenz und Schlagvolumen (also auch vom Blutvolumen) ab, der Widerstand vor allem von der Weite der kleinen Arterien (Arteriolen). Jedes Blutdruckmedikament greift an einem dieser Punkte an: Diuretika verringern das Volumen, Calciumantagonisten und Alpha-Blocker weiten die Arteriolen, Betablocker senken die Herzfrequenz, ACE-Hemmer und Sartane hemmen das Renin-Angiotensin-Aldosteron-System (RAAS), das Gefäße verengt und Salz zurückhält (→ Thema RAAS).</p>
-<p class="kt"><b>Merke:</b> Druck = Fluss × Widerstand – Medikamente senken das Volumen, den Widerstand oder die Herzarbeit.</p>
-<p><b>Regelkreise:</b> Kurzfristig regeln die Barorezeptoren in Karotissinus und Aortenbogen (Sekunden), mittelfristig das RAAS (Stunden), langfristig die Niere über die Natriumausscheidung (Tage). Bei Dauerhochdruck stellen sich die Barorezeptoren auf den höheren Wert ein – deshalb fühlt sich ein Hypertoniker mit 160 mmHg oft wohl und mit plötzlich 120 mmHg schwindelig.</p>
-<p><b>Systolisch, diastolisch, mittlerer Druck:</b> Der systolische Wert entsteht beim Auswurf, der diastolische in der Füllungsphase. Der mittlere arterielle Druck (MAP) ist etwa diastolisch plus ein Drittel der Differenz; er bestimmt die Durchblutung der Organe. Mit dem Alter werden die großen Arterien steifer: Der systolische Wert steigt, der diastolische fällt eher – deshalb haben ältere Menschen häufig eine <b>isolierte systolische Hypertonie</b>.</p>
-<p><b>Einteilung (Praxismessung, ESH 2023):</b></p>
-<table><tr><th>Kategorie</th><th>Systolisch (mmHg)</th><th></th><th>Diastolisch (mmHg)</th></tr>
-<tr><td>Optimal</td><td>&lt; 120</td><td>und</td><td>&lt; 80</td></tr>
-<tr><td>Normal</td><td>120–129</td><td>und/oder</td><td>80–84</td></tr>
-<tr><td>Hochnormal</td><td>130–139</td><td>und/oder</td><td>85–89</td></tr>
-<tr><td>Hypertonie Grad 1</td><td>140–159</td><td>und/oder</td><td>90–99</td></tr>
-<tr><td>Hypertonie Grad 2</td><td>160–179</td><td>und/oder</td><td>100–109</td></tr>
-<tr><td>Hypertonie Grad 3</td><td>≥ 180</td><td>und/oder</td><td>≥ 110</td></tr>
-<tr><td>Isolierte systolische Hypertonie</td><td>≥ 140</td><td>und</td><td>&lt; 90</td></tr></table>
-<p>Die ESC 2024 vereinfacht in drei Gruppen: nicht erhöht (&lt; 120/70), erhöht (120–139/70–89) und Hypertonie (≥ 140/90). Beide Leitlinien gelten in Deutschland; in der Prüfung sind beide Antworten richtig, wenn Sie die Quelle nennen. Außerhalb der Praxis liegen die Grenzwerte niedriger, weil dort der Aufregungseffekt fehlt: Selbstmessung ≥ 135/85, Langzeitmessung 24-h-Mittel ≥ 130/80 (Tag ≥ 135/85, Nacht ≥ 120/70).</p>
-<p class="kt"><b>Merke:</b> Praxis 140/90 – zu Hause 135/85 – 24-Stunden-Mittel 130/80.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Primäre (essenzielle) Hypertonie – etwa 90 %:</b> Es gibt keine einzelne Ursache, sondern viele Faktoren, die zusammenwirken: erbliche Veranlagung, hohe Salzaufnahme (viele Menschen sind „salzempfindlich“), Übergewicht mit Insulinresistenz (aktiviert Sympathikus und RAAS), Bewegungsmangel, Alkohol, Rauchen, Stress, Schlafmangel und das Alter. Primäre Hypertonie ist eine <b>Ausschlussdiagnose</b>: Man stellt sie, nachdem man an sekundäre Formen gedacht hat.</p>
-<p><b>Sekundäre Hypertonie – etwa 10 %</b>, bei jungen Patienten und bei schwer einstellbarem Hochdruck viel häufiger. Wichtig, weil man die Ursache oft heilen kann:</p>
-<ul><li><b>Schlafapnoe</b> (sehr häufig; → Thema Schlafapnoe)</li>
-<li><b>Nierenerkrankungen</b> (renoparenchymatös: chronische Nierenerkrankung, Glomerulonephritis, Zystennieren)</li>
-<li><b>Nierenarterienstenose</b> (renovaskulär): Die minderdurchblutete Niere „glaubt“, der Blutdruck sei zu niedrig, schüttet Renin aus und treibt so den Druck in die Höhe. Bei Älteren meist Arteriosklerose, bei jungen Frauen fibromuskuläre Dysplasie.</li>
-<li><b>Endokrin:</b> primärer Hyperaldosteronismus (häufigste endokrine Ursache, → Thema Conn-Syndrom), Phäochromozytom (→ Thema Phäochromozytom), Cushing-Syndrom, Hyperthyreose, Hyperparathyreoidismus, Akromegalie</li>
-<li><b>Aortenisthmusstenose</b> (angeborene Engstelle der Aorta; hoher Druck an den Armen, niedriger an den Beinen)</li>
-<li><b>Medikamente und Substanzen:</b> NSAR, Glukokortikoide, Östrogene/„Pille“, Sympathomimetika (abschwellende Nasentropfen), Ciclosporin, Erythropoetin, manche Antidepressiva, Lakritz, Kokain, Amphetamine, viel Alkohol</li></ul>
-<p class="kt"><b>Merke:</b> Bei jedem neuen Hypertoniker nach Schnarchen, Niere, Kalium, Medikamenten und Lakritz fragen.</p>
-<p><b>Wie Hochdruck die Organe schädigt</b> (hypertensive Endorganschäden): Der dauernd erhöhte Druck belastet die linke Kammer, die mit einer Wandverdickung reagiert (<b>linksventrikuläre Hypertrophie</b>). Die dicke Kammer wird steif, füllt sich schlecht (diastolische Funktionsstörung) und braucht mehr Sauerstoff – am Ende stehen Herzinsuffizienz mit erhaltener Pumpfunktion (HFpEF), später auch eine Dilatation. Der gedehnte linke Vorhof begünstigt <b>Vorhofflimmern</b>. In den großen Arterien beschleunigt Hochdruck die <b>Arteriosklerose</b> (KHK, Schlaganfall, pAVK, Karotisstenose) und schwächt die Aortenwand (<b>Aneurysma, Dissektion</b>). In den kleinen Gefäßen von Gehirn, Niere und Netzhaut verdicken sich die Wände (Arteriolosklerose): lakunäre Infarkte, Hirnblutungen, vaskuläre Demenz, <b>Nephrosklerose</b> mit Albuminurie bis zur chronischen Niereninsuffizienz und <b>hypertensive Retinopathie</b>.</p>
-<p class="kt"><b>Merke:</b> Hochdruck trifft Herz, Gehirn, Niere, Augen und große Gefäße – bei Erstdiagnose gezielt nach diesen Schäden suchen.</p>
-<p><b>Warum man im Notfall nicht zu schnell senken darf:</b> Gehirn, Herz und Niere halten ihre Durchblutung über einen weiten Druckbereich konstant (Autoregulation). Beim langjährigen Hypertoniker ist dieser Bereich zu höheren Werten verschoben. Senkt man den Druck plötzlich auf „normale“ Werte, liegt er für diese Organe schon unterhalb ihrer Autoregulation – es drohen Schlaganfall, Herzinfarkt und Nierenversagen durch Minderdurchblutung. Deshalb gilt im Notfall: den mittleren Druck in den ersten Stunden um höchstens etwa 25 % senken (Ausnahmen in Abschnitt 11).</p>
-<p class="kt"><b>Merke:</b> Die Autoregulation des chronischen Hypertonikers ist nach oben verschoben – zu schnelle Senkung macht Ischämie.</p>` },
-    { h: '4. Klinik', html: `<p>Die meisten Patienten haben <b>keine Beschwerden</b>; die Hypertonie wird zufällig bei einer Routinemessung entdeckt oder erst durch eine Komplikation (Schlaganfall, Infarkt). Deshalb soll jeder Erwachsene regelmäßig gemessen werden (Check-up beim Hausarzt).</p>
-<p><b>Mögliche Beschwerden</b>, vor allem bei hohen Werten: Kopfschmerzen (typisch morgens, am Hinterkopf), Schwindel, Ohrensausen, Nasenbluten, Herzklopfen, Unruhe, Schlafstörungen, nächtliches Wasserlassen. Diese Zeichen sind unspezifisch – viele Menschen mit Kopfschmerzen haben aus Schmerz einen hohen Blutdruck, nicht umgekehrt.</p>
-<p class="kt"><b>Merke:</b> Hypertonie macht meist keine Beschwerden – „stiller Killer“.</p>
-<p><b>Hinweise auf eine sekundäre Ursache</b> in Beschwerden und Befunden:</p>
-<ul><li>Muskelschwäche, Wadenkrämpfe, viel Durst und Wasserlassen → <b>Hypokaliämie</b> bei Hyperaldosteronismus.</li>
-<li>Anfälle mit Kopfschmerz, Schwitzen und Herzrasen, dazwischen oft normale Werte → <b>Phäochromozytom</b>.</li>
-<li>Lautes Schnarchen, Atemaussetzer, Tagesmüdigkeit, Hochdruck vor allem nachts → <b>Schlafapnoe</b>.</li>
-<li>Gewichtszunahme am Rumpf, Vollmondgesicht, rötliche Dehnungsstreifen → <b>Cushing-Syndrom</b>.</li>
-<li>Kalte Füße, Wadenschmerz beim Gehen bei jungen Menschen, schwache Leistenpulse → <b>Aortenisthmusstenose</b>.</li>
-<li>Plötzliches Lungenödem bei normaler Pumpfunktion, Kreatininanstieg nach Beginn eines ACE-Hemmers → <b>Nierenarterienstenose</b>.</li></ul>
-<p><b>Beschwerden der Organschäden:</b> Atemnot und Ödeme (Herzinsuffizienz), Brustenge (KHK), Herzstolpern (Vorhofflimmern), Lähmung, Sprachstörung (Schlaganfall), Sehstörung (Retinopathie), Schaum im Urin (Albuminurie), Claudicatio (pAVK).</p>
-<p><b>Beim hypertensiven Notfall</b> stehen die Zeichen des akuten Organschadens im Vordergrund: starke Kopfschmerzen mit Übelkeit, Verwirrtheit, Krampfanfall, Sehstörungen (<b>hypertensive Enzephalopathie</b>); Halbseitenzeichen (Schlaganfall, Hirnblutung); Brustschmerz (ACS) oder reißender Rücken-Brust-Schmerz (Aortendissektion); Atemnot mit Rasselgeräuschen (Lungenödem); wenig Urin (Nierenversagen).</p>
-<p class="kt"><b>Merke:</b> Hoher Blutdruck plus neurologisches Defizit, Brustschmerz, Atemnot oder Sehstörung = Notfall, bis das Gegenteil bewiesen ist.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese klärt vier Fragen: Seit wann und wie hoch? Gibt es Hinweise auf eine sekundäre Ursache? Gibt es schon Organschäden? Welche weiteren Risikofaktoren bestehen? Fragen Sie in Alltagssprache („Bluthochdruck“, „Wassertablette“), und schreiben Sie in die Akte die Fachbegriffe.</p>
-<ul><li>„Seit wann ist Ihr Blutdruck erhöht? Welche Werte messen Sie zu Hause, und mit welchem Gerät – am Oberarm oder am Handgelenk?“</li>
-<li>„Welche Blutdrucktabletten nehmen Sie, in welcher Dosis, und nehmen Sie sie wirklich jeden Tag? Haben Sie Tabletten wegen Nebenwirkungen weggelassen?“ (offen fragen, ohne Vorwurf – Einnahmetreue ist der häufigste Grund für schlechte Werte)</li>
-<li>„Nehmen Sie Schmerzmittel wie Ibuprofen oder Diclofenac, Kortison, die Pille, Nasenspray, Johanniskraut oder pflanzliche Mittel? Essen Sie viel Lakritz? Trinken Sie Alkohol – wie viel? Nehmen Sie Drogen wie Kokain oder Amphetamine?“</li>
-<li>„Schnarchen Sie? Hat Ihr Partner Atemaussetzer bemerkt? Sind Sie tagsüber müde oder schlafen Sie ungewollt ein?“</li>
-<li>„Haben Sie Anfälle mit Herzrasen, Schwitzen und Kopfschmerz?“ – „Haben Sie Muskelschwäche oder Wadenkrämpfe?“</li>
-<li>„Haben Sie Atemnot bei Belastung, geschwollene Beine, Brustschmerz, Herzstolpern? Hatten Sie schon einen Schlaganfall, einen Herzinfarkt, Nierenprobleme?“</li>
-<li>„Haben Sie Diabetes, erhöhtes Cholesterin? Rauchen Sie?“ (kardiovaskuläres Gesamtrisiko)</li>
-<li>„Hatten Ihre Eltern oder Geschwister früh Bluthochdruck, einen Herzinfarkt oder Schlaganfall?“</li>
-<li>Bei Frauen: „Sind Sie schwanger oder planen Sie eine Schwangerschaft?“ (ACE-Hemmer und Sartane schädigen das Kind)</li></ul>
-<p class="kt"><b>Merke:</b> Einnahmetreue, Medikamente (NSAR, Pille, Kortison), Schnarchen und Familienanamnese gehören in jede Hypertonie-Anamnese.</p>
-<p><b>Bei sehr hohem Blutdruck in der Notaufnahme</b> fragen Sie gezielt nach Organschaden: „Haben Sie Kopfschmerzen, Übelkeit, Sehstörungen? Ist ein Arm oder Bein schwach, ist das Sprechen schwer? Haben Sie Schmerzen in der Brust oder im Rücken? Bekommen Sie schlecht Luft, besonders im Liegen? Lassen Sie weniger Wasser? Haben Sie heute Ihre Tabletten genommen? Haben Sie Drogen genommen?“ und bei Schwangeren bzw. kurz nach der Geburt: „Haben Sie Oberbauchschmerzen, Augenflimmern, Wassereinlagerungen?“</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Die richtige Blutdruckmessung</b> ist die wichtigste Untersuchung – und die häufigste Fehlerquelle:</p>
-<ol><li>Patient sitzt 5 Minuten ruhig, Rücken angelehnt, Beine nicht übereinandergeschlagen, nicht sprechen; Blase möglichst leer; 30 Minuten vorher nicht rauchen und keinen Kaffee.</li>
-<li>Arm entblößt, auf <b>Herzhöhe</b> gelagert. Manschette passend wählen: Die Gummiblase soll etwa 80 % des Oberarmumfangs umfassen; ab etwa 32 cm Armumfang eine große Manschette. <b>Zu kleine Manschetten messen falsch hoch</b>.</li>
-<li>Auskultatorisch (Riva-Rocci/Korotkow): Manschette etwa 30 mmHg über den Wert aufpumpen, bei dem der Radialispuls verschwindet, dann langsam ablassen (2–3 mmHg pro Sekunde). Das erste Klopfgeräusch über der A. brachialis ist der systolische, das Verschwinden der Geräusche der diastolische Wert.</li>
-<li>Drei Messungen im Abstand von 1–2 Minuten; gewertet wird der Mittelwert der letzten beiden.</li>
-<li>Beim ersten Kontakt an <b>beiden Armen</b> messen. Eine Differenz über 10 mmHg ist auffällig (Subclaviastenose, Aortenisthmusstenose, Dissektion); später immer am Arm mit dem höheren Wert messen.</li>
-<li>Bei Älteren, Diabetikern und Schwindel zusätzlich nach 1 und 3 Minuten im <b>Stehen</b>: Abfall um ≥ 20 mmHg systolisch oder ≥ 10 mmHg diastolisch = orthostatische Hypotonie (wichtig für die Dosierung).</li></ol>
-<p class="kt"><b>Merke:</b> Ruhe, Herzhöhe, passende Manschette, beide Arme, mehrfach messen – sonst ist jeder Wert wertlos.</p>
-<p><b>Weitere Untersuchung – gezielt nach Ursache und Organschaden:</b></p>
-<ul><li><b>Puls</b>: Frequenz, Rhythmus (Vorhofflimmern?); <b>alle Pulse</b> tasten, Radialis und Femoralis gleichzeitig: abgeschwächte, verspätete Leistenpulse → Aortenisthmusstenose.</li>
-<li><b>Herz</b>: hebender, verlagerter Herzspitzenstoß (Hypertrophie), vierter Herzton, Systolikum (Aortenstenose, Aortenisthmusstenose zwischen den Schulterblättern).</li>
-<li><b>Gefäße</b>: Strömungsgeräusch über den Karotiden, <b>paraumbilikal und an den Flanken</b> (Nierenarterienstenose).</li>
-<li><b>Lunge und Beine</b>: Rasselgeräusche, Ödeme (Herzinsuffizienz; Ödeme auch als Nebenwirkung von Amlodipin).</li>
-<li><b>Körperbau</b>: Gewicht, Größe, BMI, Taillenumfang; Cushing-Zeichen; Schilddrüse; Hals- und Rachenbefund bei Schnarchern.</li>
-<li><b>Neurologischer Kurzstatus</b> bei hohen Werten (Pupillen, Sprache, Kraft, Gesichtsfeld).</li>
-<li><b>Augenhintergrund</b>: Die Fundoskopie macht in der Klinik meist der Augenarzt (Konsil) – bei Grad 2–3, Diabetes und jedem Verdacht auf Notfall. Stadien nach Keith-Wagener: I enge Arteriolen, II Kreuzungszeichen, III Blutungen, Cotton-wool-Herde und harte Exsudate, IV zusätzlich Papillenödem.</li></ul>
-<p class="kt"><b>Merke:</b> Leistenpulse, Bauchgeräusch und Augenhintergrund werden bei Hypertonie am häufigsten vergessen.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Diagnose sichern:</b> Ein einzelner hoher Praxiswert reicht nicht (Ausnahme: Grad 3 oder schon sichtbarer Organschaden). Bestätigt wird mit</p>
-<ul><li><b>Blutdruckselbstmessung</b> am Oberarm: 7 Tage (mindestens 3), morgens und abends je 2 Messungen nach 5 Minuten Ruhe, aufschreiben; der erste Tag wird nicht gewertet. Gut für Langzeitkontrolle und Einnahmetreue.</li>
-<li><b>24-Stunden-Blutdruckmessung</b> (Langzeit-RR): Manschette misst tagsüber alle 15–30, nachts alle 30–60 Minuten. Erfasst Weißkittel- und maskierte Hypertonie, nächtliche Hypertonie und das <b>Dipping</b> (normal sinkt der Druck nachts um 10–20 %; fehlt das – „Non-Dipper“ –, spricht das für Schlafapnoe, Nierenerkrankung oder sekundäre Ursache und für ein höheres Risiko).</li></ul>
-<p class="kt"><b>Merke:</b> Diagnose immer außerhalb der Praxis bestätigen – Selbstmessung oder Langzeit-RR.</p>
-<p><b>Schritt 2 – Basisdiagnostik bei jedem Hypertoniker</b> (meist ambulant beim Hausarzt, im Krankenhaus bei Aufnahme):</p>
-<table><tr><th>Untersuchung</th><th>Warum</th></tr>
-<tr><td>Natrium, Kalium</td><td>Niedriges Kalium → Hyperaldosteronismus, Diuretikum; Ausgangswert vor ACE-Hemmer/Diuretikum</td></tr>
-<tr><td>Kreatinin mit eGFR</td><td>Nierenschaden; Dosierung</td></tr>
-<tr><td>Urinstatus, <b>Albumin-Kreatinin-Quotient</b> im Spontanurin</td><td>Früher Nierenschaden; ab 30 mg/g Hinweis auf Organschaden und Grund für ACE-Hemmer/Sartan</td></tr>
-<tr><td>Nüchternglukose oder HbA1c, Lipidprofil, Harnsäure</td><td>Gesamtrisiko, Diabetes, Gicht (Diuretika erhöhen Harnsäure)</td></tr>
-<tr><td>TSH</td><td>Schilddrüsenüberfunktion</td></tr>
-<tr><td>12-Kanal-EKG</td><td>Linksherzhypertrophie (z. B. Sokolow-Lyon-Index &gt; 3,5 mV), Vorhofflimmern, alter Infarkt</td></tr>
-<tr><td>Echokardiographie (bei EKG-Auffälligkeit, Beschwerden, Grad 2–3)</td><td>Wanddicke, Pumpfunktion, Füllungsstörung, Klappen</td></tr>
-<tr><td>Fundoskopie (Grad 2–3, Diabetes)</td><td>Retinopathie</td></tr>
-<tr><td>Nierensonographie, ggf. Karotis-Duplex</td><td>Nierengröße/-struktur, Plaques</td></tr></table>
-<p>Aus Blutdruck, Alter, Geschlecht, Rauchen, Cholesterin und Organschäden schätzt man das <b>kardiovaskuläre Gesamtrisiko</b> (ESC: SCORE2 bzw. SCORE2-OP für über 70-Jährige). Es entscheidet mit, wie schnell und wie stark behandelt wird.</p>
-<p class="kt"><b>Merke:</b> Basisdiagnostik = Kalium, Kreatinin, Urin-Albumin, Zucker, Lipide, EKG – und das Gesamtrisiko berechnen.</p>
-<p><b>Schritt 3 – Wann nach sekundärer Hypertonie suchen?</b> Bei Beginn vor dem 40. Lebensjahr (besonders unter 30), plötzlichem Beginn oder plötzlicher Verschlechterung, resistenter Hypertonie, Grad 3 oder hypertensivem Notfall, spontaner oder durch Diuretika ausgeprägter Hypokaliämie, Non-Dipping, ausgeprägten Organschäden im Verhältnis zur Dauer, klinischen Hinweisen (Abschnitt 4). Suchtests in Kürze: <b>Aldosteron-Renin-Quotient</b> (Conn; möglichst bei normalem Kalium, Spironolacton vorher absetzen, andere Medikamente beeinflussen ihn ebenfalls), <b>freie Metanephrine im Plasma</b> (Phäochromozytom), Polygraphie (Schlafapnoe), <b>Duplexsonographie der Nierenarterien</b> bzw. CT- oder MR-Angiographie, Dexamethason-Hemmtest (Cushing), Blutdruck an Armen und Beinen (Aortenisthmusstenose). Die Bestätigungstests und Behandlung stehen in den jeweiligen Themen.</p>
-<p class="kt"><b>Merke:</b> Jung, plötzlich, resistent oder hypokaliämisch → sekundäre Hypertonie suchen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Nicht jeder hohe Wert ist eine behandlungsbedürftige Hypertonie, und nicht jede Hypertonie ist „essenziell“. Die Tabelle zeigt, was Sie abgrenzen müssen.</p>
-<table class="mix"><tr><th>Situation</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Weißkittelhypertonie</td><td>Nur in der Praxis erhöht, zu Hause und im Langzeit-RR normal; Lebensstil und Kontrollen, meist keine Medikamente.</td></tr>
-<tr><td>Maskierte Hypertonie</td><td>Praxis normal, außerhalb erhöht; Organschäden trotz „guter“ Praxiswerte – behandeln wie manifeste Hypertonie.</td></tr>
-<tr><td>Messfehler / Pseudohypertonie</td><td>Zu kleine Manschette, Arm unter Herzhöhe, Sprechen, keine Ruhe; bei sehr verkalkten Arterien Älterer falsch hohe Werte.</td></tr>
-<tr><td>Reaktiver Blutdruckanstieg</td><td>Schmerz, Angst, volle Blase/Harnverhalt, Atemnot, Alkohol- oder Benzodiazepinentzug, Hypoglykämie – Ursache behandeln, nicht den Wert.</td></tr>
-<tr><td>Hypertensive Entgleisung</td><td>Sehr hoher Wert (oft ≥ 180/110) <b>ohne</b> akuten Organschaden; orale Therapie, langsam senken, ambulante Kontrolle.</td></tr>
-<tr><td>Hypertensiver Notfall</td><td>Hoher Wert <b>mit</b> akutem Organschaden (Gehirn, Herz, Aorta, Niere, Netzhaut, Schwangerschaft); Intensiv-/Überwachungsstation, i.v.-Therapie.</td></tr>
-<tr><td>Präeklampsie</td><td>Neue Hypertonie ab der 20. Schwangerschaftswoche mit Proteinurie oder Organbeteiligung (Thrombozyten ↓, Leberwerte ↑, Oberbauchschmerz, Kopfschmerz, Sehstörung); auch bis Wochen nach der Geburt.</td></tr>
-<tr><td>Primärer Hyperaldosteronismus</td><td>Hypertonie oft mit Hypokaliämie und metabolischer Alkalose; Aldosteron-Renin-Quotient ↑.</td></tr>
-<tr><td>Phäochromozytom</td><td>Anfallsartige Krisen mit Kopfschmerz, Schwitzen, Herzrasen, Blässe; Metanephrine im Plasma ↑.</td></tr>
-<tr><td>Nierenarterienstenose</td><td>Paraumbilikales Strömungsgeräusch, Kreatininanstieg &gt; 30 % unter ACE-Hemmer, Flash-Lungenödem, seitendifferente Nierengröße; Duplexsonographie.</td></tr>
-<tr><td>Aortenisthmusstenose</td><td>Junge Patienten, Arm-Bein-Differenz, schwache verspätete Leistenpulse, Rippenusuren im Röntgen.</td></tr>
-<tr><td>Medikamentös / Substanzen</td><td>Zeitlicher Zusammenhang mit NSAR, Kortison, Pille, Nasentropfen, Lakritz, Kokain.</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst richtig messen und reaktive Ursachen behandeln, dann Entgleisung und Notfall trennen, dann an sekundäre Formen denken.</p>` },
-    { h: '9. Therapie', html: `<p><b>Wann behandeln? (ESH 2023)</b> Lebensstiländerung bei allen. Medikamente <b>sofort</b> bei Grad 2 und 3 und bei Grad 1 mit hohem Risiko (Organschaden, KHK, Diabetes, chronische Nierenerkrankung, hohes SCORE2). Bei Grad 1 mit niedrigem Risiko zunächst 3–6 Monate Lebensstil, dann Medikamente, wenn der Wert nicht sinkt. Bei hochnormalem Druck nur bei sehr hohem Risiko (z. B. KHK) erwägen. Die ESC 2024 empfiehlt Medikamente auch schon ab 130/80 bei hohem Risiko, wenn der Druck nach 3 Monaten Lebensstil erhöht bleibt.</p>
-<p><b>Zielwerte:</b> Zuerst &lt; 140/90 mmHg bei allen, dann bei guter Verträglichkeit &lt; 130/80 (ESH; ESC 2024: systolisch 120–129, wenn vertragen). Bei über 80-Jährigen und Gebrechlichen individuell, systolisch etwa 140–150; nicht unter 120/70 senken. Ziel innerhalb von etwa 3 Monaten erreichen.</p>
-<p class="kt"><b>Merke:</b> Zuerst unter 140/90, dann – wenn vertragen – unter 130/80; Ältere individuell.</p>
-<p><b>Lebensstil</b> – mit grober Wirkung, damit Sie den Patienten motivieren können: Kochsalz unter 5 g am Tag (etwa 5 mmHg systolisch), Gewichtsabnahme (etwa 1 mmHg pro kg), regelmäßiger Ausdauersport 30 Minuten an 5–7 Tagen (5–8 mmHg), Alkohol reduzieren, Rauchstopp (senkt nicht den Druck, aber das Risiko), Kost nach DASH bzw. mediterran mit viel Gemüse und Obst, kaliumreich bei gesunder Niere.</p>
-<p><b>Medikamente – der Stufenplan (ESH 2023):</b></p>
-<ol><li><b>Start mit Zweierkombination</b> in niedriger Dosis, möglichst als eine Tablette (Fixkombination, verbessert die Einnahmetreue): ACE-Hemmer <b>oder</b> Sartan plus Calciumantagonist <b>oder</b> Thiazid(-artiges) Diuretikum. Monotherapie nur bei Grad 1 mit niedrigem Risiko, hochnormalem Druck mit sehr hohem Risiko, über 80-Jährigen oder Gebrechlichen.</li>
-<li><b>Dreierkombination</b>: ACE-Hemmer/Sartan + Calciumantagonist + Diuretikum.</li>
-<li><b>Resistente Hypertonie</b>: zusätzlich <b>Spironolacton</b> 12,5–50 mg; alternativ Betablocker, Alpha-Blocker (Doxazosin), zentral wirksame Mittel (Moxonidin, Clonidin). Als Verfahren kommt in erfahrenen Zentren die <b>renale Denervation</b> infrage (Verödung der Nierennerven über einen Katheter).</li></ol>
-<p><b>Betablocker</b> gelten wieder als Hauptklasse, aber vor allem bei Zusatzindikation: KHK, nach Infarkt, Herzinsuffizienz, Vorhofflimmern zur Frequenzkontrolle, junge Frauen mit Kinderwunsch. Sie dürfen auf jeder Stufe dazukommen – aber <b>nie mit Verapamil oder Diltiazem</b> (Gefahr von AV-Block und Asystolie).</p>
-<table><tr><th>Wirkstoff (Beispiel)</th><th>Dosis</th><th>Wichtige Nebenwirkungen</th><th>Kontraindikationen / Vorsicht</th></tr>
-<tr><td>Ramipril (ACE-Hemmer)</td><td>1,25–2,5 mg 1×/d, bis 10 mg</td><td>Reizhusten (bis 10 %), Angioödem, Hyperkaliämie, Kreatininanstieg</td><td>Schwangerschaft, Angioödem in der Vorgeschichte, beidseitige Nierenarterienstenose (nur unter enger Kontrolle), Hyperkaliämie</td></tr>
-<tr><td>Candesartan / Valsartan (Sartan)</td><td>8–32 mg / 80–320 mg 1×/d</td><td>Hyperkaliämie, Kreatininanstieg, kaum Husten</td><td>Schwangerschaft; nie mit ACE-Hemmer kombinieren</td></tr>
-<tr><td>Amlodipin (Calciumantagonist, Dihydropyridin)</td><td>5 mg 1×/d, bis 10 mg</td><td>Knöchelödeme (wirken nicht auf Diuretika), Flush, Kopfschmerz, Zahnfleischwucherung</td><td>Schwere Aortenstenose, kardiogener Schock, instabile Angina</td></tr>
-<tr><td>Hydrochlorothiazid / Chlortalidon / Indapamid</td><td>12,5–25 mg / 12,5–25 mg / 1,5 mg retard</td><td>Hypokaliämie, Hyponatriämie (v. a. alte Frauen), Hyperurikämie, Glukoseanstieg; HCT: weißer Hautkrebs bei Langzeitgabe (Rote-Hand-Brief 2018)</td><td>Gicht, schwere Hyponatriämie; bei eGFR &lt; 30 schwächer wirksam (dann Schleifendiuretikum)</td></tr>
-<tr><td>Bisoprolol / Metoprololsuccinat (Betablocker)</td><td>2,5–10 mg / 47,5–190 mg 1×/d</td><td>Bradykardie, Müdigkeit, Kältegefühl, Potenzstörung, verschleiert Unterzuckerung</td><td>AV-Block II°/III°, schweres Asthma, Kombination mit Verapamil/Diltiazem</td></tr>
-<tr><td>Spironolacton</td><td>12,5–50 mg 1×/d</td><td>Hyperkaliämie, Gynäkomastie</td><td>eGFR &lt; 30 bzw. Kalium &gt; 4,5–5,0 mmol/l mit Vorsicht</td></tr>
-<tr><td>Doxazosin (Alpha-1-Blocker)</td><td>1–8 mg 1×/d</td><td>Orthostatische Hypotonie (erste Dosis abends)</td><td>Herzinsuffizienz</td></tr>
-<tr><td>Moxonidin / Clonidin (zentral)</td><td>0,2–0,4 mg / 0,075–0,3 mg</td><td>Müdigkeit, Mundtrockenheit; Clonidin: Rebound bei plötzlichem Absetzen</td><td>Bradykardie; Moxonidin nicht bei Herzinsuffizienz</td></tr></table>
-<p class="kt"><b>Merke:</b> Erstlinie A + C oder A + D (A = ACE-Hemmer/Sartan, C = Calciumantagonist, D = Diuretikum); dann A + C + D; dann Spironolacton. Nie ACE-Hemmer plus Sartan.</p>
-<p><b>Überwachung – was Sie anordnen:</b> 1–2 Wochen nach Beginn oder Dosiserhöhung eines ACE-Hemmers, Sartans, Diuretikums oder Spironolactons <b>Kalium und Kreatinin</b> kontrollieren. Ein Kreatininanstieg bis etwa 30 % ist durch die Drucksenkung in den Glomeruli erklärbar und kein Grund zum Absetzen; mehr als 30 % → Dosis reduzieren und an Nierenarterienstenose denken. Unter Thiaziden bei Älteren Natrium prüfen. Blutdruck nach 2–4 Wochen beurteilen (Selbstmessprotokoll), danach Dosis steigern. Nach Erreichen des Ziels Kontrollen alle 3–12 Monate.</p>
-<p><b>Besondere Situationen:</b></p>
-<ul><li><b>Diabetes, chronische Nierenerkrankung mit Albuminurie:</b> ACE-Hemmer oder Sartan bevorzugt (senken die Eiweißausscheidung); zusätzlich SGLT2-Hemmer zum Nierenschutz nach Nierenfunktion.</li>
-<li><b>KHK, nach Infarkt, Herzinsuffizienz mit reduzierter Pumpfunktion:</b> Betablocker und ACE-Hemmer/Sartan bzw. ARNI; keine Nicht-Dihydropyridine, kein Moxonidin, kein Doxazosin bei Herzinsuffizienz.</li>
-<li><b>Schwangerschaft:</b> α-Methyldopa, Nifedipin retard oder Labetalol (in Deutschland nicht im Handel, nur über Import); Metoprolol möglich. <b>ACE-Hemmer, Sartane, Renininhibitoren sind kontraindiziert</b> (Nierenschäden beim Kind), Diuretika nicht zur Dauertherapie.</li>
-<li><b>Ältere:</b> langsam steigern, orthostatische Hypotonie und Stürze beachten, Natrium unter Thiaziden.</li>
-<li><b>Interaktion „Triple Whammy“:</b> ACE-Hemmer/Sartan + Diuretikum + NSAR führt leicht zum akuten Nierenversagen – NSAR bei Hypertonikern möglichst meiden.</li>
-<li><b>„Sick-Day-Regel“:</b> Bei Erbrechen, Durchfall, Fieber mit wenig Trinken ACE-Hemmer, Sartan, Diuretika (und Metformin, SGLT2-Hemmer) kurz pausieren – sonst droht Nierenversagen.</li></ul>
-<p class="kt"><b>Merke:</b> Nach Start von ACE-Hemmer/Sartan/Diuretikum Kalium und Kreatinin nach 1–2 Wochen – bis 30 % Kreatininanstieg ist akzeptabel.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Wer behandelt was?</b> Die chronische Hypertonie wird fast immer <b>ambulant</b> diagnostiziert und eingestellt (Hausarzt, bei schwieriger Einstellung Internist/Kardiologe/Nephrologe, Hypertoniezentrum). Ins Krankenhaus kommen Patienten mit hypertensivem Notfall, mit Verdacht auf behandelbare sekundäre Ursache, die stationär abgeklärt werden muss, oder mit Hypertonie als Nebendiagnose. Im Krankenhaus ist es Ihre Aufgabe, die Hausmedikation sinnvoll fortzuführen und im Arztbrief klare Empfehlungen zu geben.</p>
-<p><b>Szenario 1 – Patient mit 200/115 mmHg in der Notaufnahme:</b></p>
-<ol><li><b>Triage</b> (Manchester-Triage-System): hoher Druck mit neurologischen Zeichen, Brustschmerz oder Atemnot → rot/orange; ohne Beschwerden meist gelb oder grün.</li>
-<li><b>Nachmessen</b>: beide Arme, passende Manschette, nach Ruhe. Schmerz, Angst, volle Blase, Entzug als Ursache ausschließen.</li>
-<li><b>Organschaden suchen</b>: neurologischer Status, Herz und Lunge, Pulse; <b>12-Kanal-EKG</b>, Labor mit Blutbild (Fragmentozyten bei maligner Hypertonie), Kreatinin, Elektrolyte, <b>Troponin</b>, LDH, Urinstatus (Eiweiß, Blut), bei Schwangeren Thrombozyten, Leberwerte, Proteinurie; Röntgen-Thorax bei Atemnot; <b>CT des Kopfes</b> bei neurologischen Zeichen; CT-Angiographie bei Verdacht auf Dissektion; Fundoskopie (augenärztliches Konsil) bei Sehstörung.</li>
-<li><b>Entscheidung:</b> Kein Organschaden → hypertensive Entgleisung: ruhig lagern, Hausmedikation geben bzw. die nächste Dosis vorziehen, Wiederholungsmessung nach 30–60 Minuten; oft sinkt der Druck schon in Ruhe deutlich. Entlassung mit Termin beim Hausarzt in 1–3 Tagen und Selbstmessprotokoll. Organschaden → <b>hypertensiver Notfall</b>: Oberarzt informieren, Aufnahme auf Überwachungs- oder Intensivstation, i.v.-Therapie (Abschnitt 11).</li>
-<li><b>Dokumentation:</b> Messwerte mit Uhrzeit und Arm, gesuchte und ausgeschlossene Organschäden, gegebene Medikamente mit Dosis und Zeit, Kontrollwerte, Entlassungsempfehlung.</li></ol>
-<p class="kt"><b>Merke:</b> Nachmessen – Ursache des Anstiegs suchen – Organschaden ausschließen – erst dann entscheiden.</p>
-<p><b>Szenario 2 – Anruf der Pflege im Nachtdienst:</b> „Frau S. hat 190/100.“ Fragen Sie am Telefon: „Hat sie Beschwerden – Kopfschmerz, Brustschmerz, Luftnot, Lähmung, Sehstörung? Wie sind Puls und Sättigung? Hat sie ihre Abendtabletten bekommen? Hat sie Schmerzen, muss sie Wasser lassen, ist sie unruhig?“ Ohne Beschwerden: Bitte um Nachmessung nach 15–30 Minuten Ruhe, Schmerztherapie, Blase prüfen (Harnverhalt!), ggf. die verordnete Bedarfsmedikation. <b>Keine i.v.-Senkung ohne Organschaden</b> – sie schadet mehr, als sie nützt. Mit Beschwerden: selbst hingehen, untersuchen, EKG, und den Oberarzt bzw. Hintergrund informieren. Dokumentieren Sie den Anruf, Ihre Anordnung und das Ergebnis der Nachmessung.</p>
-<p class="kt"><b>Merke:</b> Hoher Wert ohne Beschwerden auf Station: Ursache suchen und nachmessen – nicht i.v. senken.</p>
-<p><b>Szenario 3 – Hausmedikation bei Aufnahme und Operation:</b> Betablocker weitergeben (Absetzen kann Tachykardie und Ischämie auslösen); ACE-Hemmer und Sartane werden am OP-Tag nach Hausstandard oft pausiert (Blutdruckabfall in Narkose); Diuretika bei Exsikkose pausieren; Clonidin nicht abrupt absetzen. Bei Patienten mit Erbrechen, Durchfall oder akutem Nierenversagen ACE-Hemmer/Sartan/Diuretika pausieren und das im Arztbrief begründen.</p>
-<p><b>Was in den Arztbrief gehört:</b> Diagnose mit Grad bzw. „hypertensiver Notfall mit …“, bekannte Organschäden, durchgeführte Abklärung, Entlassmedikation mit Dosis und Begründung jeder Änderung, Zielwerte, Kontrollempfehlungen (z. B. „Kalium und Kreatinin in 1 Woche beim Hausarzt“, „24-h-Blutdruckmessung in 4 Wochen“), noch ausstehende Befunde (z. B. Aldosteron-Renin-Quotient).</p>
-<p><b>Oberarzt informieren</b> bei jedem hypertensiven Notfall, bei Verdacht auf Aortendissektion, Schlaganfall, Präeklampsie, bei Blutdruck, der trotz i.v.-Therapie nicht sinkt oder zu stark fällt, und bei unklarer Entscheidung zwischen Entgleisung und Notfall.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Chronische Komplikationen</b> (siehe Abschnitt 3): hypertensive Herzkrankheit bis Herzinsuffizienz, KHK, Vorhofflimmern, Schlaganfall und Hirnblutung, vaskuläre Demenz, Nephrosklerose bis zur Dialyse, Aortenaneurysma und -dissektion, pAVK, Retinopathie.</p>
-<p><b>Hypertensive Entgleisung</b> (früher auch „hypertensive Krise“ oder „Dringlichkeit“): stark erhöhter Druck ohne akuten Organschaden. Beschwerden wie Kopfschmerz, Unruhe, Nasenbluten sind möglich. Behandlung: Ruhe, orale Therapie anpassen, Senkung über Stunden bis Tage, ambulante Kontrolle. Falls nach Ruhe nötig, z. B. eine Dosis der eigenen Medikation vorziehen oder Captopril 12,5–25 mg p.o. (Wirkung nach etwa 30 Minuten). <b>Kein</b> schnell wirkendes Nifedipin (Zerbeißkapsel), weil der Druck unkontrolliert abstürzt und Schlaganfall oder Infarkt auslösen kann.</p>
-<p class="kt"><b>Merke:</b> Entgleisung = oral und langsam; Notfall = intravenös, kontrolliert, auf der Überwachungsstation.</p>
-<p><b>Hypertensiver Notfall:</b> stark erhöhter Druck (meist ≥ 180/110 mmHg) <b>mit akutem Organschaden</b>. Behandlung auf der Intensiv- oder Überwachungsstation mit engmaschiger, bei Perfusoren am besten <b>arterieller (blutiger) Messung</b>. Grundregel: mittleren arteriellen Druck in den ersten Stunden um <b>höchstens etwa 25 %</b> senken, danach über 24–48 Stunden weiter in Richtung 160/100. Ausnahmen mit eigenen Zielen:</p>
-<table><tr><th>Organschaden</th><th>Ziel und Zeit</th><th>Mittel der Wahl</th></tr>
-<tr><td>Akute Aortendissektion</td><td>Systolisch &lt; 120 mmHg, Herzfrequenz &lt; 60/min, innerhalb 1 Stunde</td><td>Erst Betablocker i.v. (Esmolol, Metoprolol), dann Urapidil oder Nitroglycerin – nie Gefäßerweiterer allein (Reflextachykardie zerrt an der Aortenwand)</td></tr>
-<tr><td>Akutes Koronarsyndrom</td><td>Systolisch &lt; 140 mmHg sofort</td><td>Nitroglycerin, Betablocker</td></tr>
-<tr><td>Akutes Lungenödem</td><td>Systolisch &lt; 140 mmHg sofort</td><td>Nitroglycerin (Vor- und Nachlast ↓), Furosemid 20–40 mg i.v., Urapidil; NIV</td></tr>
-<tr><td>Ischämischer Schlaganfall, Lyse/Thrombektomie geplant</td><td>Vorher &lt; 185/110, danach 24 h &lt; 180/105</td><td>Urapidil fraktioniert</td></tr>
-<tr><td>Ischämischer Schlaganfall ohne Rekanalisation</td><td>Nur senken bei &gt; 220/120, um etwa 15 % in 24 h</td><td>Urapidil – Hirn braucht Druck für die Randzone (Penumbra)</td></tr>
-<tr><td>Intrazerebrale Blutung</td><td>Systolisch etwa 140 mmHg (nicht unter ca. 110), zügig</td><td>Urapidil (→ Thema ICB)</td></tr>
-<tr><td>Hypertensive Enzephalopathie, maligne Hypertonie</td><td>MAP um 20–25 % über einige Stunden</td><td>Urapidil, ggf. Nitroprussid auf der Intensivstation</td></tr>
-<tr><td>Präeklampsie/Eklampsie</td><td>&lt; 160/110, Ziel etwa 140–150/90–100</td><td>Urapidil i.v., Nifedipin p.o. (nicht sublingual), Labetalol; <b>Magnesium</b> gegen Krampfanfälle; Entbindung planen (Geburtshilfe)</td></tr>
-<tr><td>Phäochromozytom, Kokain/Amphetamine</td><td>MAP um 20–25 %</td><td>Alpha-Blockade zuerst (Phentolamin, Urapidil); bei Kokain Benzodiazepine, Nitroglycerin; <b>kein Betablocker vorweg</b> (ungehemmte Alpha-Wirkung → Krise)</td></tr></table>
-<p class="kt"><b>Merke:</b> Dissektion: schnell und tief (unter 120, Puls unter 60). Schlaganfall ohne Lyse: kaum senken. Sonst: höchstens 25 % in den ersten Stunden.</p>
-<p><b>Notfallmedikamente mit Dosis:</b></p>
-<ul><li><b>Urapidil</b> (Alpha-1-Blocker mit zentraler Wirkung): 10–25 mg langsam i.v. (fraktioniert, nach 5–10 Minuten wiederholbar, bis etwa 50 mg), dann Perfusor etwa 5–30 mg/h. Gut steuerbar, kaum Reflextachykardie, auch in der Schwangerschaft möglich. Nebenwirkung: zu starker Blutdruckabfall, Schwindel.</li>
-<li><b>Glyceroltrinitrat</b>: 0,4–0,8 mg sublingual (1–2 Hübe Spray), i.v. etwa 1–6 mg/h. Erste Wahl bei Lungenödem und ACS. Kontraindiziert nach PDE-5-Hemmern (Sildenafil in den letzten 24 h, Tadalafil 48 h), bei schwerer Aortenstenose, Rechtsherzinfarkt, Hypotonie.</li>
-<li><b>Clonidin</b>: 0,075–0,15 mg langsam i.v. oder s.c. Macht müde (erschwert die neurologische Beurteilung) und bradykard.</li>
-<li><b>Esmolol</b> (kurz wirksamer Betablocker): Bolus 0,5 mg/kg, dann 50–200 µg/kg/min; <b>Metoprolol</b> 2,5–5 mg i.v. fraktioniert. Nicht bei Bradykardie, AV-Block, akuter dekompensierter Herzinsuffizienz.</li>
-<li><b>Furosemid</b> 20–40 mg i.v. bei Lungenödem bzw. Überwässerung (nicht bei Exsikkose).</li>
-<li><b>Dihydralazin</b> 6,25–12,5 mg langsam i.v.: nur noch Reserve in der Schwangerschaft (Reflextachykardie, Kopfschmerz, Blutdruckabfall beim Kind).</li>
-<li><b>Nitroprussid-Natrium</b>: stärkstes Mittel, nur auf der Intensivstation mit arterieller Messung, lichtgeschützt; bei längerer Gabe Cyanidvergiftung (deshalb mit Natriumthiosulfat).</li></ul>
-<p class="kt"><b>Merke:</b> Urapidil ist das Standardmittel; Nitro bei Herz/Lunge; Betablocker zuerst bei Dissektion; nie Nifedipin-Zerbeißkapsel.</p>
-<p><b>Maligne Hypertonie</b>: schwere Hypertonie mit Retinopathie III–IV (Blutungen, Cotton-wool-Herde, Papillenödem), oft mit thrombotischer Mikroangiopathie (Fragmentozyten, LDH ↑, Thrombozyten ↓) und akutem Nierenversagen. Unbehandelt sterben viele innerhalb eines Jahres. Behandlung wie hypertensiver Notfall; danach immer sekundäre Ursache suchen.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird geprüft:</b> Häufig ein Patient mit Zufallsbefund „Blutdruck 165/100“ (Vorgehen, Diagnostik, Therapie) oder ein Notfall mit 220/120 und Kopfschmerz, Brustschmerz oder Atemnot. Beginnen Sie mit der Sicherheit: <b>„Zuerst prüfe ich, ob ein akuter Organschaden vorliegt.“</b> Dann strukturiert: Messung bestätigen → Ursache/sekundäre Formen → Organschäden und Risiko → Therapie mit Ziel → Kontrolle.</p>
-<ul><li><b>„Ab wann spricht man von Hypertonie?“</b> – Praxis ≥ 140/90 wiederholt; Selbstmessung ≥ 135/85; 24-h-Mittel ≥ 130/80.</li>
-<li><b>„Womit beginnen Sie die Therapie?“</b> – Lebensstil plus meist Zweierkombination als Fixkombination: ACE-Hemmer oder Sartan plus Amlodipin oder Thiazid.</li>
-<li><b>„Was unterscheidet Entgleisung und Notfall?“</b> – Der akute Organschaden; danach richten sich Ort (ambulant vs. Intensiv), Weg (oral vs. i.v.) und Tempo.</li>
-<li><b>„Wie schnell senken Sie im Notfall?“</b> – Mittleren Druck in den ersten Stunden um höchstens etwa 25 %; Ausnahme Aortendissektion (systolisch &lt; 120 binnen 1 h), Lungenödem/ACS (&lt; 140), Schlaganfall (eigene Grenzen).</li>
-<li><b>„Wann denken Sie an eine sekundäre Hypertonie?“</b> – Jung, plötzlich, resistent, Hypokaliämie, Non-Dipping, Notfall; Schlafapnoe, Niere, Conn, Phäochromozytom, Nierenarterienstenose, Medikamente.</li>
-<li><b>„Was ist eine resistente Hypertonie?“</b> – Ziel trotz drei Medikamenten inklusive Diuretikum in maximal verträglicher Dosis verfehlt, nach Ausschluss von Pseudoresistenz (Einnahme, Messfehler, Weißkittel, NSAR); dann Spironolacton.</li></ul>
-<p class="kt"><b>Merke:</b> In jeder Hypertonie-Antwort zuerst den Organschaden ansprechen – das ist der Satz, den der Prüfer hören will.</p>
-<p><b>Typische Fallen:</b> ACE-Hemmer plus Sartan kombinieren; Betablocker mit Verapamil; ACE-Hemmer in der Schwangerschaft; Nifedipin-Zerbeißkapsel; Senkung „auf normal“ in einer Stunde; einen hohen Wert ohne Beschwerden auf Station i.v. behandeln; beim Phäochromozytom zuerst Betablocker geben.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>ARB</dt><dd>Angiotensin-Rezeptor-Blocker (Sartan)</dd><dt>ARNI</dt><dd>Angiotensin-Rezeptor-Neprilysin-Inhibitor</dd><dt>AT1</dt><dd>Angiotensin-II-Rezeptor Typ 1</dd><dt>AWMF</dt><dd>Arbeitsgemeinschaft der Wissenschaftlichen Medizinischen Fachgesellschaften</dd><dt>BMI</dt><dd>Body-Mass-Index</dd><dt>CCB</dt><dd>Calciumantagonist (calcium channel blocker)</dd><dt>CKD</dt><dd>chronische Nierenerkrankung</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DASH</dt><dd>Dietary Approaches to Stop Hypertension</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>ESH</dt><dd>European Society of Hypertension</dd><dt>HbA1c</dt><dd>glykiertes Hämoglobin</dd><dt>HCT</dt><dd>Hydrochlorothiazid</dd><dt>HFpEF</dt><dd>Herzinsuffizienz mit erhaltener Ejektionsfraktion</dd><dt>ICB</dt><dd>intrazerebrale Blutung</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>LVH</dt><dd>linksventrikuläre Hypertrophie</dd><dt>MAP</dt><dd>mittlerer arterieller Druck</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NAST</dt><dd>Nierenarterienstenose</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NVL</dt><dd>Nationale VersorgungsLeitlinie</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>PDE-5</dt><dd>Phosphodiesterase 5</dd><dt>PTA</dt><dd>perkutane transluminale Angioplastie</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>RR</dt><dd>Blutdruck nach Riva-Rocci</dd><dt>SCORE2</dt><dd>europäischer Rechner des 10-Jahres-Risikos für Herz-Kreislauf-Ereignisse (SCORE2-OP ab 70 Jahren)</dd><dt>SGLT2</dt><dd>Natrium-Glukose-Cotransporter 2</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>VHF</dt><dd>Vorhofflimmern</dd></dl>` }
+    { h: '2. Grundlagen', html: `<p><b>Blutdruck = Herzzeitvolumen × Gefäßwiderstand.</b> Jedes Medikament greift an einer Stelle an:</p>
+<table><tr><th>Medikament</th><th>Wirkung</th></tr>
+<tr><td>Diuretika</td><td>Weniger Volumen</td></tr>
+<tr><td>Calciumantagonisten, Alpha-Blocker</td><td>Weite Arteriolen</td></tr>
+<tr><td>Betablocker</td><td>Niedrigere Herzfrequenz</td></tr>
+<tr><td>ACE-Hemmer, Sartane</td><td>Hemmen das <b>RAAS</b>, das Gefäße verengt und Salz zurückhält</td></tr></table>
+<p><b>Mittlerer Druck (MAP)</b> = diastolisch plus ein Drittel der Differenz. Er bestimmt die Durchblutung der Organe.</p>
+<table><tr><th>Praxiswert (ESH 2023)</th><th>Systolisch</th><th>Diastolisch</th></tr>
+<tr><td>Optimal</td><td>&lt; 120</td><td>und &lt; 80</td></tr>
+<tr><td>Normal</td><td>120–129</td><td>und/oder 80–84</td></tr>
+<tr><td>Hochnormal</td><td>130–139</td><td>und/oder 85–89</td></tr>
+<tr><td>Grad 1</td><td>140–159</td><td>und/oder 90–99</td></tr>
+<tr><td>Grad 2</td><td>160–179</td><td>und/oder 100–109</td></tr>
+<tr><td>Grad 3</td><td>≥ 180</td><td>und/oder ≥ 110</td></tr>
+<tr><td>Isolierte systolische Hypertonie</td><td>≥ 140</td><td>und &lt; 90</td></tr></table>
+<p>Die isolierte systolische Form ist im Alter häufig, weil große Arterien steif werden. Die ESC 2024 nennt schon 120–139/70–89 „erhöht“.</p>
+<p class="kt"><b>Merke:</b> Praxis 140/90, zu Hause 135/85, 24-Stunden-Mittel 130/80. Außerhalb fehlt die Aufregung, darum niedrigere Grenzen.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Primäre (essenzielle) Hypertonie</b>, etwa 90 %: Veranlagung, Salz, Übergewicht, Bewegungsmangel, Alkohol, Stress und Alter wirken zusammen. Sie ist eine Ausschlussdiagnose.</p>
+<p><b>Sekundäre Hypertonie</b>, etwa 10 %, oft heilbar:</p>
+<ul><li><b>Schlafapnoe</b> (sehr häufig)</li>
+<li><b>Nierenerkrankungen</b></li>
+<li><b>Nierenarterienstenose:</b> Die schlecht durchblutete Niere schüttet Renin aus. Ältere: Arteriosklerose; junge Frauen: fibromuskuläre Dysplasie</li>
+<li><b>Hormone:</b> primärer Hyperaldosteronismus (Conn, häufigste endokrine Ursache), Phäochromozytom, Cushing, Hyperthyreose</li>
+<li><b>Aortenisthmusstenose:</b> Druck an Armen hoch, an Beinen niedrig</li>
+<li><b>Substanzen:</b> NSAR, Kortison, Pille, Nasentropfen, Lakritz, Kokain, Alkohol</li></ul>
+<table><tr><th>Organ</th><th>Schaden durch Dauerdruck</th></tr>
+<tr><td>Herz</td><td>Linksherzhypertrophie, Herzinsuffizienz, Vorhofflimmern, KHK</td></tr>
+<tr><td>Gehirn</td><td>Schlaganfall, Hirnblutung, vaskuläre Demenz</td></tr>
+<tr><td>Niere</td><td>Nephrosklerose, Albuminurie</td></tr>
+<tr><td>Auge</td><td>Hypertensive Retinopathie</td></tr>
+<tr><td>Große Gefäße</td><td>Aneurysma, Dissektion, pAVK</td></tr></table>
+<p><b>Autoregulation:</b> Organe halten ihre Durchblutung über einen weiten Druckbereich konstant. Beim Hypertoniker liegt dieser Bereich höher.</p>
+<p class="kt"><b>Merke:</b> Zu schnelle Senkung macht Ischämie: Schlaganfall, Herzinfarkt, Nierenversagen.</p>` },
+    { h: '4. Klinik', html: `<p>Die meisten Patienten spüren nichts. Möglich sind morgendlicher Kopfschmerz am Hinterkopf, Schwindel, Ohrensausen, Nasenbluten und Herzklopfen.</p>
+<table><tr><th>Hinweis</th><th>Denken Sie an</th></tr>
+<tr><td>Muskelschwäche, Krämpfe, viel Durst (Kalium ↓)</td><td>Hyperaldosteronismus</td></tr>
+<tr><td>Anfälle: Kopfschmerz, Schwitzen, Herzrasen</td><td>Phäochromozytom</td></tr>
+<tr><td>Schnarchen, Atemaussetzer, Tagesmüdigkeit</td><td>Schlafapnoe</td></tr>
+<tr><td>Vollmondgesicht, rötliche Dehnungsstreifen</td><td>Cushing-Syndrom</td></tr>
+<tr><td>Jung, schwache Leistenpulse</td><td>Aortenisthmusstenose</td></tr>
+<tr><td>Plötzliches Lungenödem; Kreatinin steigt unter ACE-Hemmer</td><td>Nierenarterienstenose</td></tr></table>
+<p><b>Zeichen des Notfalls:</b></p>
+<ul><li><b>Gehirn:</b> starker Kopfschmerz, Verwirrtheit, Krampfanfall, Sehstörung (<b>hypertensive Enzephalopathie</b>), Halbseitenzeichen</li>
+<li><b>Herz und Aorta:</b> Brustschmerz, Luftnot, reißender Rückenschmerz</li>
+<li><b>Niere:</b> wenig Urin</li></ul>
+<p class="kt"><b>Merke:</b> Hoher Druck plus Lähmung, Brustschmerz, Atemnot oder Sehstörung = Notfall bis zum Beweis des Gegenteils.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann ist der Blutdruck erhöht? Welche Werte messen Sie zu Hause?“</td><td>Dauer, Schweregrad</td></tr>
+<tr><td>„Nehmen Sie Ihre Tabletten wirklich jeden Tag? Haben Sie welche weggelassen?“</td><td>Häufigster Grund für schlechte Werte; ohne Vorwurf fragen</td></tr>
+<tr><td>„Nehmen Sie Ibuprofen, Kortison, die Pille, Nasenspray? Lakritz, Alkohol, Drogen?“</td><td>Substanzen als Ursache</td></tr>
+<tr><td>„Schnarchen Sie? Sind Sie tagsüber müde?“</td><td>Schlafapnoe</td></tr>
+<tr><td>„Haben Sie Anfälle mit Herzrasen, Schwitzen und Kopfschmerz?“</td><td>Phäochromozytom</td></tr>
+<tr><td>„Hatten Sie Schlaganfall, Herzinfarkt, Nierenprobleme? Diabetes? Rauchen Sie?“</td><td>Organschäden, Gesamtrisiko</td></tr>
+<tr><td>„Hatten Eltern oder Geschwister früh Bluthochdruck?“</td><td>Familie</td></tr>
+<tr><td>„Sind Sie schwanger oder planen Sie es?“</td><td>ACE-Hemmer und Sartane schädigen das Kind</td></tr>
+<tr><td><b>Bei sehr hohem Wert:</b> „Kopfschmerz? Sehstörung? Schwäche in Arm oder Bein? Brust- oder Rückenschmerz? Luftnot?“</td><td>Akuter Organschaden</td></tr></table>
+<p class="kt"><b>Merke:</b> Einnahmetreue, Medikamente, Schnarchen und Familie gehören in jede Hypertonie-Anamnese.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Blutdruck richtig messen:</b></p>
+<ol><li>5 Minuten ruhig sitzen, angelehnt, nicht sprechen. 30 Minuten vorher kein Kaffee, keine Zigarette.</li>
+<li>Arm auf <b>Herzhöhe</b>. Ab etwa 32 cm Umfang große Manschette, denn <b>zu kleine messen falsch hoch</b>.</li>
+<li>30 mmHg über das Verschwinden des Radialispulses aufpumpen, langsam ablassen. Erster Ton = systolisch, letzter = diastolisch.</li>
+<li>Drei Messungen, Mittelwert der letzten beiden.</li>
+<li>Erstes Mal an <b>beiden Armen</b>. Über 10 mmHg Differenz: Stenose oder Dissektion?</li>
+<li>Ältere und Diabetiker auch im Stehen nach 1 und 3 Minuten. Abfall ≥ 20 systolisch oder ≥ 10 diastolisch = <b>orthostatische Hypotonie</b>.</li></ol>
+<p><b>Dann Ursache und Organschaden suchen:</b></p>
+<ul><li><b>Pulse:</b> Rhythmus; Arm und Leiste gleichzeitig tasten. Verspätete Leistenpulse: Aortenisthmusstenose.</li>
+<li><b>Herz:</b> hebender Spitzenstoß bei Hypertrophie.</li>
+<li><b>Strömungsgeräusch:</b> neben dem Nabel und an den Flanken (Nierenarterie), am Hals (Karotis).</li>
+<li><b>Lunge, Beine, Körperbau:</b> Rasselgeräusche, Ödeme, BMI, Cushing-Zeichen.</li>
+<li><b>Neurologischer Kurzstatus</b> bei hohen Werten.</li>
+<li><b>Augenhintergrund</b> (Augenarzt): III Blutungen, Cotton-wool-Herde; IV zusätzlich Papillenödem.</li></ul>
+<p class="kt"><b>Merke:</b> Ruhe, Herzhöhe, passende Manschette, beide Arme, mehrfach messen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Diagnose außerhalb der Praxis sichern</b> (Ausnahme: Grad 3 oder Organschaden):</p>
+<ul><li><b>Selbstmessung:</b> 7 Tage, morgens und abends je 2 Werte am Oberarm. Der erste Tag zählt nicht. Grenze 135/85.</li>
+<li><b>24-Stunden-Messung:</b> Mittel ≥ 130/80, Tag ≥ 135/85, Nacht ≥ 120/70. Normal sinkt der Druck nachts um 10–20 % (<b>Dipping</b>). Fehlt das: Schlafapnoe, Niere, sekundäre Ursache?</li></ul>
+<p><b>Schritt 2 – Basisdiagnostik bei jedem:</b></p>
+<table><tr><th>Untersuchung</th><th>Warum?</th></tr>
+<tr><td>Kalium, Natrium</td><td>Kalium ↓: Hyperaldosteronismus; Ausgangswert vor Therapie</td></tr>
+<tr><td>Kreatinin mit eGFR</td><td>Nierenschaden, Dosierung</td></tr>
+<tr><td>Urin: Albumin-Kreatinin-Quotient</td><td>Ab 30 mg/g Nierenschaden, spricht für ACE-Hemmer/Sartan</td></tr>
+<tr><td>Glukose oder HbA1c, Lipide, Harnsäure</td><td>Gesamtrisiko, Gicht</td></tr>
+<tr><td>TSH</td><td>Hyperthyreose</td></tr>
+<tr><td>12-Kanal-EKG</td><td>Hypertrophie (Sokolow-Lyon-Index &gt; 3,5 mV), Vorhofflimmern</td></tr>
+<tr><td>Echo, Augenhintergrund</td><td>Vor allem bei Grad 2–3</td></tr>
+<tr><td>Nierensonographie</td><td>Größe, Struktur</td></tr></table>
+<p><b>Gesamtrisiko</b> mit SCORE2 schätzen (über 70 Jahre: SCORE2-OP). Es bestimmt, wie schnell behandelt wird.</p>
+<p><b>Schritt 3 – Sekundäre Ursache suchen</b> bei Beginn vor 40, plötzlichem Beginn, resistenter Hypertonie, Grad 3, Notfall, Hypokaliämie oder fehlendem Dipping:</p>
+<table><tr><th>Verdacht</th><th>Suchtest</th></tr>
+<tr><td>Conn</td><td>Aldosteron-Renin-Quotient (Kalium normal, Spironolacton vorher absetzen)</td></tr>
+<tr><td>Phäochromozytom</td><td>Freie Metanephrine im Plasma</td></tr>
+<tr><td>Schlafapnoe</td><td>Polygraphie</td></tr>
+<tr><td>Nierenarterienstenose</td><td>Duplexsonographie</td></tr>
+<tr><td>Cushing</td><td>Dexamethason-Hemmtest</td></tr></table>
+<p class="kt"><b>Merke:</b> Jung, plötzlich, resistent oder hypokaliämisch: sekundäre Hypertonie suchen.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Situation</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td><b>Weißkittelhypertonie</b></td><td>Nur in der Praxis hoch; meist keine Medikamente</td></tr>
+<tr><td><b>Maskierte Hypertonie</b></td><td>Praxis normal, außerhalb hoch; behandeln</td></tr>
+<tr><td><b>Messfehler, Pseudohypertonie</b></td><td>Kleine Manschette; stark verkalkte Arterien</td></tr>
+<tr><td><b>Reaktiver Anstieg</b></td><td>Schmerz, Angst, volle Blase, Entzug: Ursache behandeln</td></tr>
+<tr><td><b>Entgleisung</b></td><td>Oft ≥ 180/110 <b>ohne</b> akuten Organschaden; oral, langsam</td></tr>
+<tr><td><b>Notfall</b></td><td>Hoher Wert <b>mit</b> akutem Organschaden; i.v., Überwachung</td></tr>
+<tr><td><b>Präeklampsie</b></td><td>Neu ab 20. Schwangerschaftswoche mit Proteinurie oder Organbeteiligung; auch Wochen nach Geburt</td></tr>
+<tr><td><b>Conn</b></td><td>Oft Kalium ↓, Alkalose</td></tr>
+<tr><td><b>Phäochromozytom</b></td><td>Anfälle, Blässe; Metanephrine ↑</td></tr>
+<tr><td><b>Nierenarterienstenose</b></td><td>Kreatinin steigt &gt; 30 % unter ACE-Hemmer</td></tr></table>
+<p class="kt"><b>Merke:</b> Richtig messen → reaktive Ursache → Entgleisung oder Notfall → sekundäre Formen.</p>` },
+    { h: '9. Therapie', html: `<p><b>Wann Medikamente (ESH 2023)?</b> Sofort bei Grad 2–3 und bei Grad 1 mit hohem Risiko (Organschaden, KHK, Diabetes, Nierenkrankheit). Bei Grad 1 mit niedrigem Risiko erst 3–6 Monate Lebensstil.</p>
+<p><b>Ziel:</b> zuerst &lt; 140/90, dann bei guter Verträglichkeit &lt; 130/80. Über 80 Jahre oder gebrechlich: systolisch etwa 140–150. Nicht unter 120/70. ESC 2024: systolisch 120–129, wenn vertragen.</p>
+<p><b>Lebensstil für alle:</b> Salz unter 5 g/d, abnehmen, 30 Minuten Ausdauersport an 5–7 Tagen, weniger Alkohol, Rauchstopp, mediterrane Kost.</p>
+<ol><li><b>Start: zwei Mittel in einer Tablette</b> (bessere Einnahmetreue): ACE-Hemmer <b>oder</b> Sartan plus Calciumantagonist <b>oder</b> Thiazid. Nur ein Mittel bei Grad 1 mit niedrigem Risiko, über 80 oder gebrechlich.</li>
+<li><b>Drei Mittel:</b> ACE-Hemmer/Sartan + Calciumantagonist + Diuretikum.</li>
+<li><b>Resistent:</b> plus Spironolacton; alternativ Betablocker, Doxazosin, Moxonidin. In Zentren renale Denervation (Verödung der Nierennerven).</li></ol>
+<p><b>Betablocker</b> vor allem bei KHK, nach Infarkt, Herzinsuffizienz, Vorhofflimmern. <b>Nie mit Verapamil oder Diltiazem</b>, weil AV-Block und Asystolie drohen.</p>
+<table><tr><th>Mittel, Dosis 1×/d</th><th>Nebenwirkungen</th><th>Nicht bei / Vorsicht</th></tr>
+<tr><td><b>Ramipril</b> 1,25–2,5 mg, bis 10 mg</td><td>Reizhusten, Angioödem, Kalium ↑</td><td>Schwangerschaft, früheres Angioödem, beidseitige Nierenarterienstenose, Hyperkaliämie</td></tr>
+<tr><td><b>Candesartan</b> 8–32 mg</td><td>Kalium ↑, kaum Husten</td><td>Schwangerschaft; <b>nie mit ACE-Hemmer</b></td></tr>
+<tr><td><b>Amlodipin</b> 5 mg, bis 10 mg</td><td>Knöchelödeme, Flush</td><td>Schwere Aortenstenose, kardiogener Schock, instabile Angina</td></tr>
+<tr><td><b>HCT</b> oder <b>Chlortalidon</b> 12,5–25 mg</td><td>Kalium ↓, Natrium ↓, Harnsäure ↑; HCT: weißer Hautkrebs</td><td>Gicht, schwere Hyponatriämie; eGFR &lt; 30: schwächer, Schleifendiuretikum</td></tr>
+<tr><td><b>Bisoprolol</b> 2,5–10 mg</td><td>Bradykardie, verschleiert Unterzuckerung</td><td>AV-Block II°/III°, schweres Asthma</td></tr>
+<tr><td><b>Spironolacton</b> 12,5–50 mg</td><td>Kalium ↑, Gynäkomastie</td><td>eGFR &lt; 30 oder Kalium &gt; 4,5–5,0 mmol/l</td></tr>
+<tr><td><b>Doxazosin</b> 1–8 mg</td><td>Orthostase, erste Dosis abends</td><td>Herzinsuffizienz</td></tr></table>
+<ul><li><b>Kontrolle:</b> Kalium und Kreatinin 1–2 Wochen nach Beginn von ACE-Hemmer, Sartan, Diuretikum oder Spironolacton. Blutdruck nach 2–4 Wochen.</li>
+<li><b>Kreatinin steigt bis 30 %:</b> akzeptabel, weil der Druck in der Niere sinkt. Darüber: Dosis senken, Nierenarterienstenose suchen.</li>
+<li><b>Diabetes, Albuminurie:</b> ACE-Hemmer oder Sartan, zusätzlich SGLT2-Hemmer.</li>
+<li><b>Herzinsuffizienz:</b> Betablocker plus ACE-Hemmer/Sartan bzw. ARNI; kein Verapamil, Diltiazem, Moxonidin, Doxazosin.</li>
+<li><b>Schwangerschaft:</b> α-Methyldopa, Nifedipin retard oder Labetalol.</li>
+<li><b>Triple Whammy:</b> ACE-Hemmer/Sartan + Diuretikum + NSAR führt leicht zum Nierenversagen.</li>
+<li><b>Erbrechen, Durchfall, Fieber:</b> ACE-Hemmer, Sartan, Diuretikum, Metformin und SGLT2-Hemmer kurz pausieren.</li></ul>
+<p class="kt"><b>Merke:</b> A + C oder A + D, dann A + C + D, dann Spironolacton (A = ACE-Hemmer/Sartan, C = Calciumantagonist, D = Diuretikum).</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Die chronische Hypertonie behandelt meist der Hausarzt. <b>Notaufnahme, 200/115 mmHg:</b></p>
+<ol><li><b>Triage:</b> Neurologische Zeichen, Brustschmerz oder Atemnot: rot/orange.</li>
+<li><b>Nachmessen</b> an beiden Armen nach Ruhe. Schmerz, Angst, volle Blase, Entzug?</li>
+<li><b>Organschaden suchen:</b> Neurologie, Herz, Lunge, Pulse; EKG, Troponin, Kreatinin, Elektrolyte, Blutbild, LDH, Urin.</li>
+<li><b>Gezielt:</b> CT des Kopfes bei neurologischen Zeichen, CT-Angiographie bei Dissektionsverdacht, Röntgen bei Atemnot, Augenarzt bei Sehstörung.</li>
+<li><b>Kein Organschaden:</b> ruhig lagern, Hausmedikation geben, nach 30–60 Minuten messen. Hausarzt in 1–3 Tagen.</li>
+<li><b>Organschaden:</b> Oberarzt anrufen, Überwachungs- oder Intensivstation, i.v.-Therapie.</li></ol>
+<p><b>Nachts ruft die Pflege: „Frau S. hat 190/100.“</b> Fragen Sie nach Beschwerden, Puls, Sättigung, Abendtabletten, Schmerz und Harndrang.</p>
+<ul><li><b>Ohne Beschwerden:</b> nach 15–30 Minuten Ruhe nachmessen, Ursache behandeln. <b>Nicht i.v. senken</b>, das schadet mehr als es nützt.</li>
+<li><b>Mit Beschwerden:</b> hingehen, untersuchen, EKG, Oberarzt.</li></ul>
+<p><b>Immer:</b></p>
+<ul><li><b>Oberarzt anrufen</b> bei Notfall, Verdacht auf Dissektion, Schlaganfall oder Präeklampsie, wenn der Druck unter i.v.-Therapie nicht oder zu stark sinkt, oder bei Unsicherheit.</li>
+<li><b>Vor einer Operation:</b> Betablocker weitergeben, Clonidin nicht abrupt absetzen. ACE-Hemmer/Sartan am OP-Tag nach Hausstandard oft pausieren.</li>
+<li><b>Aufklären:</b> „Sie spüren den Bluthochdruck nicht. Er schädigt aber Herz, Gehirn und Nieren. Nehmen Sie die Tabletten jeden Tag.“</li>
+<li><b>Arztbrief:</b> Grad, Organschäden, Änderungen mit Grund, Zielwert, „Kalium und Kreatinin in 1 Woche beim Hausarzt“.</li></ul>
+<p class="kt"><b>Merke:</b> Nachmessen, Ursache suchen, Organschaden ausschließen, erst dann entscheiden.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Entgleisung</b> (kein Organschaden): Ruhe, orale Therapie, Senkung über Stunden bis Tage. Bei Bedarf Captopril 12,5–25 mg p.o. <b>Kein</b> Nifedipin zum Zerbeißen, weil der Druck abstürzt.</p>
+<p><b>Notfall</b> (meist ≥ 180/110 mit Organschaden): MAP in den ersten Stunden um <b>höchstens etwa 25 %</b> senken, dann über 24–48 h Richtung 160/100. Druck möglichst arteriell messen. Ausnahmen:</p>
+<table><tr><th>Organschaden</th><th>Ziel</th><th>Mittel</th></tr>
+<tr><td><b>Aortendissektion</b></td><td>&lt; 120 systolisch, Puls &lt; 60, in 1 h</td><td>Zuerst Betablocker (Esmolol, Metoprolol), dann Urapidil; Gefäßerweiterer allein macht Reflextachykardie</td></tr>
+<tr><td><b>ACS</b></td><td>&lt; 140 systolisch sofort</td><td>Nitroglycerin, Betablocker</td></tr>
+<tr><td><b>Lungenödem</b></td><td>&lt; 140 systolisch sofort</td><td>Nitroglycerin, Furosemid 20–40 mg i.v., Urapidil, NIV</td></tr>
+<tr><td><b>Hirninfarkt mit Lyse/Thrombektomie</b></td><td>Vorher &lt; 185/110, danach 24 h &lt; 180/105</td><td>Urapidil</td></tr>
+<tr><td><b>Hirninfarkt ohne Rekanalisation</b></td><td>Nur bei &gt; 220/120: etwa 15 % in 24 h</td><td>Urapidil; die Penumbra (Randzone) braucht Druck</td></tr>
+<tr><td><b>Hirnblutung</b></td><td>Etwa 140 systolisch, nicht unter 110</td><td>Urapidil</td></tr>
+<tr><td><b>Enzephalopathie</b></td><td>MAP um 20–25 % über Stunden</td><td>Urapidil</td></tr>
+<tr><td><b>Präeklampsie</b></td><td>&lt; 160/110</td><td>Urapidil i.v., Nifedipin p.o., Magnesium gegen Krämpfe, Geburtshilfe</td></tr>
+<tr><td><b>Phäochromozytom, Kokain</b></td><td>MAP um 20–25 %</td><td>Zuerst Alpha-Blocker (Phentolamin, Urapidil); bei Kokain Benzodiazepine, Nitroglycerin; <b>kein Betablocker vorweg</b></td></tr></table>
+<table><tr><th>Notfallmittel</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Urapidil</b></td><td>10–25 mg langsam i.v., nach 5–10 Minuten wiederholbar, bis etwa 50 mg; dann 5–30 mg/h</td><td>Zu starker Abfall</td></tr>
+<tr><td><b>Nitroglycerin</b></td><td>0,4–0,8 mg sublingual, i.v. 1–6 mg/h</td><td>Nicht nach PDE-5-Hemmern (Sildenafil 24 h, Tadalafil 48 h), bei schwerer Aortenstenose, Rechtsherzinfarkt, Hypotonie</td></tr>
+<tr><td><b>Esmolol</b></td><td>0,5 mg/kg, dann 50–200 µg/kg/min</td><td>Nicht bei Bradykardie, AV-Block, akuter dekompensierter Herzinsuffizienz</td></tr>
+<tr><td><b>Metoprolol</b></td><td>2,5–5 mg i.v. fraktioniert</td><td>Wie Esmolol</td></tr>
+<tr><td><b>Clonidin</b></td><td>0,075–0,15 mg langsam i.v.</td><td>Macht müde und bradykard</td></tr></table>
+<p><b>Maligne Hypertonie:</b> Retinopathie III–IV, oft Fragmentozyten, Thrombozyten ↓ und Nierenversagen. Wie einen Notfall behandeln, dann Ursache suchen.</p>
+<p class="kt"><b>Merke:</b> Dissektion: schnell und tief. Schlaganfall ohne Lyse: kaum senken. Sonst höchstens 25 %.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> „Zuerst prüfe ich, ob ein akuter Organschaden vorliegt.“ → Messung bestätigen → Ursache → Organschäden und Risiko → Therapie mit Ziel → Kontrolle.</p>
+<ul><li>„Entgleisung oder Notfall?“ – Der akute Organschaden bestimmt Ort, Weg und Tempo.</li>
+<li>„Resistente Hypertonie?“ – Ziel verfehlt trotz drei Mitteln inklusive Diuretikum, nach Ausschluss von Messfehler und fehlender Einnahme.</li></ul>
+<p><b>Häufige Fehler:</b> ACE-Hemmer plus Sartan, Betablocker plus Verapamil, ACE-Hemmer in der Schwangerschaft, Senkung „auf normal“ in einer Stunde.</p>
+<p class="kt"><b>Merke:</b> In jeder Antwort zuerst den Organschaden ansprechen.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ACS</dt><dd>akutes Koronarsyndrom</dd><dt>ARNI</dt><dd>Angiotensin-Rezeptor-Neprilysin-Inhibitor</dd><dt>CT</dt><dd>Computertomographie</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC</dt><dd>European Society of Cardiology</dd><dt>ESH</dt><dd>European Society of Hypertension</dd><dt>HbA1c</dt><dd>glykiertes Hämoglobin</dd><dt>HCT</dt><dd>Hydrochlorothiazid</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>MAP</dt><dd>mittlerer arterieller Druck</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>PDE-5</dt><dd>Phosphodiesterase 5</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SCORE2</dt><dd>europäischer Rechner des 10-Jahres-Risikos für Herz-Kreislauf-Ereignisse (SCORE2-OP ab 70 Jahren)</dd><dt>SGLT2</dt><dd>Natrium-Glukose-Cotransporter 2</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [

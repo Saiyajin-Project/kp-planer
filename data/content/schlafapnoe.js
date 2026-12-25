@@ -13,140 +13,150 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 55–56'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Beim <b>Schlafapnoe-Syndrom</b> setzt die Atmung im Schlaf immer wieder für mindestens 10 Sekunden aus (Apnoe) oder wird deutlich flacher (Hypopnoe), und der Patient hat dadurch Beschwerden oder gesundheitliche Folgen. Weit über 90 % der Fälle sind eine <b>obstruktive Schlafapnoe</b> (OSA): Der Rachen fällt im Schlaf zusammen, obwohl Brust und Bauch weiter zu atmen versuchen. Viel seltener ist die <b>zentrale Schlafapnoe</b>, bei der das Gehirn kurzzeitig kein Signal zum Atmen schickt. Die OSA ist sehr häufig – bei Männern mittleren Alters hat ein großer Teil zumindest eine leichte Form – und bleibt oft jahrelang unerkannt.</p>
-<p class="kt"><b>Merke:</b> Schlafapnoe = wiederholte Atemaussetzer im Schlaf mit Folgen; meist obstruktiv (Rachen fällt zu), selten zentral (Atemantrieb fehlt).</p>
-<p><b>Warum das Thema für Sie wichtig ist:</b> Sie werden die Schlafapnoe selten als Hauptdiagnose behandeln, aber ständig als Begleiterkrankung sehen: beim Patienten mit schwer einstellbarem Bluthochdruck, mit Vorhofflimmern, mit Herzinsuffizienz, beim stark übergewichtigen Patienten vor einer Narkose oder beim Patienten, der sein CPAP-Gerät mit ins Krankenhaus bringt. Sie müssen erkennen, wann der Verdacht besteht, wie die Diagnostik in Deutschland abläuft, wie CPAP funktioniert – und dass ein schläfriger Berufskraftfahrer eine ärztliche Aufklärung über seine Fahreignung braucht.</p>
+    { h: '1. Einführung', html: `<p>Beim <b>Schlafapnoe-Syndrom</b> setzt die Atmung im Schlaf immer wieder aus, und der Patient hat dadurch Beschwerden oder Folgen.</p>
+<ul><li><b>Obstruktive Schlafapnoe (OSA)</b>, über 90 %: Der Rachen fällt zu, obwohl Brust und Bauch weiter atmen wollen.</li>
+<li><b>Zentrale Schlafapnoe</b>, selten: Das Gehirn schickt kurz kein Signal zum Atmen.</li></ul>
+<p>In der Klinik begegnet sie Ihnen meist als Begleitkrankheit, die oft jahrelang niemand erkannt hat.</p>
 <p class="kt"><b>Merke:</b> An Schlafapnoe denken bei therapieresistenter Hypertonie, Vorhofflimmern, Tagesschläfrigkeit, Adipositas und vor Narkosen.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Der Rachen ist ein weicher Schlauch:</b> Zwischen Nase und Kehlkopf hat der obere Atemweg kein knöchernes oder knorpeliges Gerüst. Offen gehalten wird er im Wachzustand durch die Spannung der Rachen- und Zungenmuskeln (vor allem des M. genioglossus, der die Zunge nach vorn zieht). Beim Einatmen entsteht im Rachen ein Unterdruck, der den Schlauch eher zusammensaugt; die Muskeln halten dagegen. Im Schlaf – besonders im Traumschlaf (REM-Schlaf) – erschlaffen diese Muskeln. Ist der Rachen ohnehin eng (Fettgewebe am Hals, große Mandeln, zurückliegender Unterkiefer, große Zunge), fällt er dann zusammen.</p>
-<p class="kt"><b>Merke:</b> Im Schlaf erschlafft die Rachenmuskulatur; ein enger Rachen kollabiert dann beim Einatmen.</p>
-<p><b>Wie die Atmung gesteuert wird:</b> Das Atemzentrum im Hirnstamm misst vor allem das CO₂ (über den pH) und weniger den Sauerstoff. Im Schlaf reagiert es träger. Fällt das CO₂ unter eine bestimmte Schwelle (Apnoeschwelle), hört das Gehirn kurz auf, Atemsignale zu senden – das ist der Mechanismus der <b>zentralen</b> Apnoe. Bei Herzinsuffizienz ist die Regelung „zu scharf eingestellt“ und zugleich verzögert, weil das Blut langsam von der Lunge zum Gehirn fließt; daraus entsteht ein Pendeln zwischen zu tiefer und fehlender Atmung.</p>
-<p class="kt"><b>Merke:</b> Obstruktiv = Weg zu (Anstrengung ohne Luftfluss); zentral = Befehl fehlt (weder Luftfluss noch Anstrengung).</p>
-<p><b>Die wichtigsten Messgrößen:</b> Eine <b>Apnoe</b> ist ein Atemflussstillstand von mindestens 10 Sekunden. Eine <b>Hypopnoe</b> ist eine Flussminderung um mindestens 30 % für mindestens 10 Sekunden, verbunden mit einem Sättigungsabfall um mindestens 3 % oder einer kurzen Weckreaktion im Gehirn (<b>Arousal</b>). Der <b>Apnoe-Hypopnoe-Index (AHI)</b> zählt beides pro Stunde Schlaf. Schweregrad: leicht 5–14/h, mittelgradig 15–29/h, schwer ≥ 30/h. Die Diagnose OSA wird gestellt bei AHI ≥ 15/h oder bei AHI ≥ 5/h mit typischen Beschwerden oder Begleiterkrankungen.</p>
-<p class="kt"><b>Merke:</b> Apnoe ≥ 10 s; AHI = Ereignisse pro Stunde Schlaf; 5–14 leicht, 15–29 mittel, ≥ 30 schwer.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Was in einer einzigen Apnoe passiert</b> – Schritt für Schritt:</p>
-<ol><li>Der Patient schläft ein, die Rachenmuskeln erschlaffen, der Rachen fällt zu. Oft hört man vorher lautes Schnarchen (die Weichteile flattern im engen Atemweg).</li>
-<li>Brust und Bauch atmen weiter, sogar immer kräftiger, aber es fließt keine Luft. Im Brustkorb entsteht ein starker Unterdruck.</li>
-<li>Der Sauerstoff im Blut sinkt, das CO₂ steigt.</li>
-<li>Das Gehirn schlägt Alarm: eine kurze Weckreaktion (Arousal), meist ohne dass der Patient richtig aufwacht. Die Muskeln spannen sich, der Rachen öffnet sich mit einem lauten „Schnarcher“, der Patient atmet tief durch.</li>
-<li>Er schläft wieder ein – und alles beginnt von vorn, bei schwerer OSA mehr als 30-mal pro Stunde.</li></ol>
-<p class="kt"><b>Merke:</b> Kollaps → frustrane Atemanstrengung → Sauerstoffabfall → Arousal → Öffnung mit Schnarchen → erneuter Kollaps.</p>
-<p><b>Warum daraus Krankheiten entstehen:</b> Jede Weckreaktion zerstückelt den Schlaf; Tiefschlaf und Traumschlaf fehlen, der Patient ist tagsüber müde. Jede Entsättigung und jedes Arousal aktivieren den <b>Sympathikus</b> (Stressnerv): Puls und Blutdruck schießen in die Höhe, und auf Dauer bleibt der Blutdruck auch nachts und tagsüber erhöht. Der starke Unterdruck im Brustkorb zerrt am Herzen und an den Vorhöfen, was Vorhofflimmern begünstigt und die Vorhöfe ein harntreibendes Hormon (ANP) ausschütten lässt – deshalb müssen viele Patienten nachts Wasser lassen (<b>Nykturie</b>). Die wiederholte Hypoxie fördert Entzündung, Gefäßschäden und Insulinresistenz.</p>
-<p class="kt"><b>Merke:</b> Arousals → Tagesschläfrigkeit; Sympathikus → Hypertonie und Rhythmusstörungen; Unterdruck im Thorax → Vorhofflimmern und Nykturie.</p>
-<p><b>Die anderen Formen:</b></p>
-<table><tr><th>Form</th><th>Mechanismus</th><th>Typische Patienten</th></tr>
-<tr><td><b>Obstruktive Schlafapnoe (OSA)</b></td><td>Rachen kollabiert trotz Atemanstrengung</td><td>Übergewicht, großer Halsumfang, Männer, höheres Alter, große Mandeln, zurückliegender Unterkiefer, behinderte Nasenatmung; verstärkt durch Alkohol, Beruhigungsmittel, Rückenlage</td></tr>
-<tr><td><b>Zentrale Schlafapnoe</b>, oft als <b>Cheyne-Stokes-Atmung</b></td><td>Atemantrieb setzt aus; bei Cheyne-Stokes an- und abschwellende Atemtiefe mit Pausen</td><td>Herzinsuffizienz, Schlaganfall, Opioide, große Höhe</td></tr>
-<tr><td><b>Obesitas-Hypoventilationssyndrom</b></td><td>das Übergewicht behindert die Atempumpe; das CO₂ bleibt auch tagsüber erhöht</td><td>BMI ≥ 30 kg/m², paCO₂ am Tag &gt; 45 mmHg ohne andere Ursache; meist zusätzlich OSA</td></tr></table>
-<p class="kt"><b>Merke:</b> Zentrale Apnoe mit Cheyne-Stokes-Atmung → an Herzinsuffizienz denken; Adipositas mit Tages-Hyperkapnie → Obesitas-Hypoventilationssyndrom.</p>` },
-    { h: '4. Klinik', html: `<p>Der Patient selbst merkt die Atempausen nicht – deshalb ist die <b>Fremdanamnese</b> (Bettpartner) so wichtig. Die Beschwerden lassen sich aus dem Mechanismus ableiten:</p>
-<table><tr><th>Beschwerde</th><th>Warum</th></tr>
-<tr><td>Lautes, unregelmäßiges Schnarchen mit beobachteten Atempausen und „Schnarchern“ danach</td><td>flatternde Weichteile im engen Rachen; Wiedereröffnung nach der Apnoe</td></tr>
-<tr><td>Ausgeprägte Tagesschläfrigkeit, Einschlafen beim Fernsehen oder Lesen, <b>Sekundenschlaf</b> am Steuer</td><td>zerstückelter Schlaf durch Arousals</td></tr>
-<tr><td>Morgendliche Kopfschmerzen, Mundtrockenheit</td><td>nächtlicher CO₂-Anstieg erweitert Hirngefäße; Mundatmung</td></tr>
-<tr><td>Konzentrations- und Gedächtnisstörung, Gereiztheit, depressive Verstimmung</td><td>Schlafmangel</td></tr>
-<tr><td>Nächtliches Wasserlassen (Nykturie)</td><td>ANP-Ausschüttung durch Dehnung der Vorhöfe</td></tr>
-<tr><td>Nächtliches Erwachen mit Erstickungsgefühl, nächtliches Schwitzen</td><td>Arousal mit Sympathikusaktivierung</td></tr>
-<tr><td>Libido- und Potenzstörungen</td><td>Schlafmangel, hormonelle Veränderungen</td></tr></table>
-<p>Bei der <b>zentralen</b> Form fehlt das Schnarchen meist, Tagesschläfrigkeit ist seltener; im Vordergrund stehen die Beschwerden der Grunderkrankung (z. B. Luftnot bei Herzinsuffizienz). Wichtig: Nicht jeder OSA-Patient ist müde; gerade Patienten mit Herzerkrankungen haben oft kaum Tagesschläfrigkeit und werden nur über Begleiterkrankungen entdeckt.</p>
-<p class="kt"><b>Merke:</b> Leitsymptome der OSA: Schnarchen mit fremdbeobachteten Atempausen + Tagesschläfrigkeit. Zentrale Form: kaum Schnarchen, Grunderkrankung im Vordergrund.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese klärt: Passt es zur Schlafapnoe? Wie stark beeinträchtigt sie den Alltag (und die Sicherheit beim Fahren)? Gibt es Begleit- und Folgeerkrankungen? Gibt es Hinweise auf eine andere Ursache der Müdigkeit? Fragen Sie, wenn möglich, auch den Bettpartner.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Schnarchen, Atempausen</td><td>(an den Partner) „Schnarcht Ihr Mann laut? Haben Sie beobachtet, dass er nachts aufhört zu atmen und dann laut nach Luft schnappt?“</td><td>fremdbeobachtete Apnoen sind ein starker Hinweis</td></tr>
-<tr><td>Tagesschläfrigkeit</td><td>„Schlafen Sie tagsüber ungewollt ein, zum Beispiel beim Fernsehen, beim Lesen oder als Beifahrer? Ist Ihnen schon einmal am Steuer fast die Augen zugefallen?“</td><td>Epworth-Fragebogen; Sekundenschlaf = Gefahr im Straßenverkehr</td></tr>
-<tr><td>Schlaf</td><td>„Wann gehen Sie ins Bett, wann stehen Sie auf? Fühlen Sie sich morgens erholt? Wachen Sie nachts auf, mit Luftnot oder Herzrasen? Wie oft müssen Sie nachts zur Toilette?“</td><td>zu kurzer Schlaf und Schichtarbeit als andere Ursachen; Nykturie</td></tr>
-<tr><td>Morgen und Tag</td><td>„Haben Sie morgens Kopfschmerzen oder einen trockenen Mund? Fällt es Ihnen schwer, sich zu konzentrieren?“</td><td>Hyperkapnie, Schlafmangel</td></tr>
-<tr><td>Beruf und Fahren</td><td>„Was arbeiten Sie? Fahren Sie beruflich, zum Beispiel Lkw, Bus oder Taxi? Bedienen Sie Maschinen? Arbeiten Sie im Schichtdienst?“</td><td>Fahrerlaubnis der Gruppe 2 (Lkw, Bus) unterliegt strengeren Regeln</td></tr>
-<tr><td>Begleiterkrankungen</td><td>„Haben Sie Bluthochdruck – und wie viele Tabletten brauchen Sie dafür? Herzrhythmusstörungen? Herzschwäche? Zucker? Hatten Sie einen Schlaganfall?“</td><td>therapieresistente Hypertonie und Vorhofflimmern sind typische Folgen</td></tr>
-<tr><td>Begünstigende Faktoren</td><td>„Wie viel Alkohol trinken Sie, auch abends? Nehmen Sie Schlaf- oder Beruhigungsmittel oder starke Schmerzmittel? Rauchen Sie? Wie hat sich Ihr Gewicht entwickelt? Bekommen Sie schlecht Luft durch die Nase?“</td><td>Alkohol, Sedativa und Opioide verstärken Apnoen; Opioide → zentrale Apnoe</td></tr>
-<tr><td>Abgrenzung</td><td>„Haben Sie abends unruhige, kribbelnde Beine? Sind Sie schon einmal plötzlich vor Lachen oder Schreck in sich zusammengesackt? Wie ist Ihre Stimmung?“</td><td>Restless-Legs-Syndrom, Narkolepsie, Depression</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer erfragen: Fremdbeobachtete Atempausen, Einschlafneigung (Epworth), Sekundenschlaf am Steuer und Beruf, Blutdruck, Alkohol und Sedativa.</p>
-<p><b>Die Epworth-Schläfrigkeitsskala</b> (Epworth Sleepiness Scale) fragt nach acht Alltagssituationen, wie wahrscheinlich man dabei einnickt (je 0–3 Punkte, maximal 24); mehr als 10 Punkte gelten als erhöhte Tagesschläfrigkeit. Vor Operationen nutzen Anästhesisten oft den <b>STOP-Bang-Fragebogen</b>: Snoring (lautes Schnarchen), Tired (Tagesmüdigkeit), Observed (beobachtete Atempausen), Pressure (Hypertonie), BMI über 35 kg/m², Age (Alter über 50), Neck (Halsumfang über 40 cm), Gender (männlich). Ab 3 Punkten besteht ein erhöhtes, ab 5 ein hohes Risiko für eine OSA.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Apnoe“ → „Atemaussetzer“; „Tagesschläfrigkeit“ → „ungewolltes Einschlafen am Tag“; „Nykturie“ → „nachts zur Toilette müssen“; „CPAP-Therapie“ → „ein Gerät, das nachts über eine Maske leichten Luftdruck gibt und den Rachen offen hält“. Dokumentiert wird z. B. „Fremdanamnestisch Apnoen, ESS 15 Punkte, Sekundenschlaf beim Autofahren vor 2 Wochen“.</p>
-<p class="kt"><b>Merke:</b> Epworth &gt; 10 = erhöhte Tagesschläfrigkeit; STOP-Bang ≥ 3 vor einer Narkose = an OSA denken.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Die Untersuchung sucht nach Ursachen der Enge, nach Folgen und nach Hinweisen auf andere Diagnosen.</p>
-<table><tr><th>Was</th><th>Wie</th><th>Bedeutung</th></tr>
-<tr><td>Gewicht, Größe, BMI, Halsumfang</td><td>Halsumfang in Höhe des Kehlkopfs mit dem Maßband</td><td>BMI ≥ 30 kg/m² und Halsumfang über etwa 40 cm (Männer) erhöhen das Risiko deutlich</td></tr>
-<tr><td>Blutdruck</td><td>beidseits messen, Wert mit Medikamentenzahl vergleichen</td><td>schwer einstellbare Hypertonie</td></tr>
-<tr><td>Mund und Rachen</td><td>Mund weit öffnen lassen, Zunge nicht herausstrecken; Mandeln, Gaumensegel, Zäpfchen, Zungengröße beurteilen (Mallampati-Einteilung)</td><td>große Mandeln, tief hängendes Gaumensegel, große Zunge → enger Rachen; schlechte Sicht auf den Rachen = auch schwierige Intubation möglich</td></tr>
-<tr><td>Kiefer und Gesicht</td><td>Profil ansehen</td><td>zurückliegender Unterkiefer (Retrognathie), kleiner Unterkiefer</td></tr>
-<tr><td>Nase</td><td>Nasenatmung einzeln prüfen, äußere Form</td><td>Septumdeviation, Polypen – behinderte Nasenatmung erschwert CPAP</td></tr>
-<tr><td>Herz und Lunge</td><td>Auskultation, Puls (regelmäßig?), Halsvenen, Ödeme</td><td>Vorhofflimmern, Herzinsuffizienz (zentrale Apnoe), Cor pulmonale</td></tr>
-<tr><td>Schilddrüse, neurologischer Status</td><td>Tasten; orientierende Neurologie</td><td>Hypothyreose (Müdigkeit, große Zunge), neuromuskuläre Erkrankungen</td></tr></table>
-<p class="kt"><b>Merke:</b> Untersuchung bei OSA-Verdacht = BMI, Halsumfang, Blutdruck, Rachen (Mandeln, Zunge, Gaumen), Kiefer, Nase, Herz.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Weg zur Diagnose in Deutschland</b> ist gestuft (geregelt in einer Richtlinie des Gemeinsamen Bundesausschusses, G-BA): Zuerst Anamnese, Fragebögen und Untersuchung (Hausarzt oder Facharzt), dann eine <b>ambulante Polygraphie</b> durch einen dafür qualifizierten Facharzt (z. B. Pneumologie, HNO, Innere Medizin mit Zusatzweiterbildung Schlafmedizin), bei unklarem Ergebnis oder vor bestimmten Therapien die <b>Polysomnographie</b> im Schlaflabor.</p>
-<p><b>Polygraphie (zu Hause):</b> Der Patient bekommt ein kleines Gerät mit nach Hause und legt es abends selbst an. Es misst Atemfluss (Nasenbrille), Atembewegungen von Brustkorb und Bauch (zwei Gurte), Sauerstoffsättigung und Puls (Fingerclip), Schnarchgeräusche und Körperlage. Ergebnis: AHI und Art der Ereignisse. <b>Obstruktiv:</b> kein Fluss, aber Brust und Bauch bewegen sich weiter (oft gegenläufig). <b>Zentral:</b> kein Fluss und keine Atembewegung. Die Polygraphie misst keine Hirnströme und kann deshalb die tatsächliche Schlafzeit nicht bestimmen – sie unterschätzt den AHI eher.</p>
-<p class="kt"><b>Merke:</b> Polygraphie = Suchtest zu Hause (Fluss, Gurte, Sättigung, Lage); obstruktiv = Gurte bewegen sich, zentral = Gurte still.</p>
-<p><b>Polysomnographie (Schlaflabor) = Goldstandard:</b> Der Patient schläft eine oder zwei Nächte im Schlaflabor. Zusätzlich zur Polygraphie werden Hirnströme (EEG), Augenbewegungen (EOG), Muskelaktivität an Kinn und Beinen (EMG) und das EKG abgeleitet, dazu meist Video. So kennt man die echte Schlafzeit, die Schlafstadien und die Arousals und erkennt andere Schlafstörungen (z. B. periodische Beinbewegungen, Narkolepsie-Hinweise). Im Schlaflabor wird auch die CPAP-Therapie eingestellt.</p>
-<p class="kt"><b>Merke:</b> Polysomnographie = Polygraphie + EEG/EOG/EMG/EKG + Video; Goldstandard und Ort der CPAP-Einstellung.</p>
-<p><b>Weitere Untersuchungen und warum:</b></p>
-<ul><li><b>24-Stunden-Blutdruckmessung:</b> Normalerweise fällt der Blutdruck nachts um 10–20 %. Bei OSA fehlt dieser Abfall oft (<b>Non-Dipper</b>) – ein Hinweis, der bei jedem Hypertoniker an die Schlafapnoe denken lassen sollte.</li>
-<li><b>Labor:</b> Blutbild (Polyglobulie bei chronischer Hypoxie), TSH (Hypothyreose als Ursache von Müdigkeit und Schnarchen), Blutzucker und HbA1c (Diabetes).</li>
-<li><b>BGA bzw. Bikarbonat</b> bei Verdacht auf Hypoventilation (sehr adipöse Patienten, morgendliche Kopfschmerzen, Ödeme): paCO₂ am Tag &gt; 45 mmHg beweist eine Hypoventilation; ein erhöhtes Bikarbonat (≥ 27 mmol/l) ist ein guter Suchhinweis.</li>
-<li><b>Echokardiographie</b> bei zentraler Schlafapnoe (Pumpfunktion, Herzinsuffizienz?) und bei Verdacht auf pulmonale Hypertonie; <b>EKG</b> (Vorhofflimmern, nächtliche Bradykardien während der Apnoen).</li>
-<li><b>HNO-Untersuchung</b> (Nase, Rachen, ggf. Schlafendoskopie unter Medikamentenschlaf) vor einer Operation, Schiene oder Zungennerv-Stimulation.</li></ul>
-<p class="kt"><b>Merke:</b> Bei OSA-Verdacht zusätzlich: 24-h-Blutdruck (Non-Dipper), TSH, Blutbild, bei Adipositas BGA/Bikarbonat, bei zentraler Apnoe Echo.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Müdigkeit und Schnarchen sind häufig – nicht jeder müde Schnarcher hat eine Schlafapnoe. Die wichtigsten Abgrenzungen:</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Was sie unterscheidet</th></tr>
-<tr><td>Obstruktive Schlafapnoe</td><td>Schnarchen mit fremdbeobachteten Apnoen, Adipositas; Polygraphie: Apnoen mit erhaltener Atemanstrengung</td></tr>
-<tr><td>Zentrale Schlafapnoe / Cheyne-Stokes-Atmung</td><td>kaum Schnarchen, Herzinsuffizienz, Schlaganfall oder Opioide; Polygraphie: Apnoen ohne Atemanstrengung, an- und abschwellendes Muster</td></tr>
-<tr><td>Obesitas-Hypoventilationssyndrom</td><td>sehr adipös, paCO₂ auch tagsüber &gt; 45 mmHg, oft Ödeme und Polyglobulie; braucht häufig eine NIV statt CPAP</td></tr>
-<tr><td>Einfaches (primäres) Schnarchen</td><td>Schnarchen ohne Apnoen und ohne Tagesschläfrigkeit; AHI &lt; 5/h</td></tr>
-<tr><td>Zu wenig Schlaf, Schichtarbeit</td><td>kurze Schlafzeit, besser an freien Tagen; Schlaftagebuch</td></tr>
-<tr><td>Narkolepsie</td><td>junge Patienten, Einschlafattacken, plötzlicher Tonusverlust bei Emotionen (Kataplexie), Schlaflähmung; Diagnose im Schlaflabor mit Tagestest</td></tr>
-<tr><td>Restless-Legs-Syndrom, periodische Beinbewegungen</td><td>abends Bewegungsdrang und Missempfindungen der Beine, besser durch Bewegung; Eisenmangel prüfen</td></tr>
-<tr><td>Depression, Hypothyreose, Medikamente</td><td>Antriebslosigkeit und Stimmung im Vordergrund; TSH; Sedativa, Antihistaminika, Opioide</td></tr>
-<tr><td>Nächtliche Luftnot anderer Ursache</td><td>Asthma (Giemen, Husten), Herzinsuffizienz (Orthopnoe, Ödeme), Reflux (Sodbrennen, Husten), Panikattacken</td></tr></table>
-<p class="kt"><b>Merke:</b> Müde + Schnarchen + beobachtete Apnoen → OSA; müde ohne Schnarchen → an Schlafmangel, Narkolepsie, RLS, Depression, Hypothyreose und Medikamente denken. Tages-Hyperkapnie → Hypoventilationssyndrom.</p>` },
-    { h: '9. Therapie', html: `<p><b>Ziel der Behandlung</b> ist, die Atemwege nachts offen zu halten, damit Atemaussetzer, Tagesschläfrigkeit und Unfallrisiko verschwinden und der Blutdruck sinkt. Die Wahl hängt von Schweregrad, Beschwerden, Anatomie und Begleiterkrankungen ab (S3-Leitlinie der Deutschen Gesellschaft für Schlafforschung und Schlafmedizin).</p>
-<p><b>A. Allgemeinmaßnahmen – bei jedem Patienten:</b> Gewichtsabnahme (schon 10 % weniger Gewicht senkt den AHI deutlich), kein Alkohol am Abend, keine Beruhigungs- und Schlafmittel (Benzodiazepine) und möglichst keine Opioide, Rauchstopp, ausreichend und regelmäßig schlafen, behinderte Nasenatmung behandeln. Bei <b>lageabhängiger</b> OSA (Apnoen fast nur in Rückenlage) hilft eine <b>Lagetherapie</b>: Rückenlage verhindern, z. B. mit einer Weste oder einem Gerät, das bei Rückenlage vibriert.</p>
-<p class="kt"><b>Merke:</b> Gewicht runter, abends kein Alkohol, keine Sedativa, Rückenlage meiden – das gehört zu jeder Therapie.</p>
-<p><b>B. CPAP – Therapie der Wahl bei mittel- bis schwergradiger OSA:</b> CPAP (continuous positive airway pressure) bläst über eine Maske ständig Raumluft mit leichtem Überdruck in die Atemwege. Dieser Druck wirkt wie eine <b>„pneumatische Schiene“</b>: Er drückt den Rachen von innen auf, sodass er beim Einatmen nicht kollabieren kann. Das Gerät beatmet nicht, der Patient atmet selbst.</p>
-<ul><li><b>Indikation:</b> AHI ≥ 15/h, oder leichtere OSA mit deutlichen Beschwerden (Tagesschläfrigkeit) bzw. Begleiterkrankungen.</li>
-<li><b>Einstellung:</b> Der nötige Druck (oft zwischen etwa 6 und 12 cmH₂O, Spannbreite etwa 4–20 cmH₂O) wird im Schlaflabor in einer Titrationsnacht ermittelt oder mit einem selbstregelnden Gerät (<b>APAP</b>, das den Druck nachts automatisch anpasst) eingestellt und anschließend kontrolliert.</li>
-<li><b>Masken:</b> Nasenmaske oder Nasenpolster (für Nasenatmer), Mund-Nasen-Maske (für Mundatmer oder bei verstopfter Nase). Eine gut sitzende Maske entscheidet über den Erfolg – im Schlaflabor werden verschiedene Masken ausprobiert.</li>
-<li><b>Häufige Probleme und Lösungen:</b> trockene Nase oder Mund → beheizter Atemluftbefeuchter; Leckage, Druckstellen → andere Maskengröße oder -form; Druck wird als unangenehm empfunden → Rampenfunktion (Druck steigt nach dem Einschlafen langsam an) oder APAP; Platzangst → Gewöhnung tagsüber, Nasenpolster; Luftschlucken mit Blähungen → Druck überprüfen.</li>
-<li><b>Adhärenz:</b> CPAP wirkt nur, wenn es benutzt wird – als ausreichend gelten mindestens 4 Stunden pro Nacht an mindestens 70 % der Nächte, besser die ganze Nacht. Moderne Geräte speichern Nutzungsdauer, Leckage und Rest-AHI; der Schlafmediziner liest sie bei Kontrollen aus. Die erste Kontrolle erfolgt meist nach einigen Wochen, danach regelmäßig.</li>
-<li><b>Verordnung:</b> Das Gerät ist ein Hilfsmittel; es wird nach der Diagnose vom Schlafmediziner verordnet, die Krankenkasse übernimmt die Kosten, ein Fachhändler weist den Patienten ein und betreut ihn.</li></ul>
-<p class="kt"><b>Merke:</b> CPAP = Luftdruck als Schiene für den Rachen; Therapie der Wahl bei AHI ≥ 15/h oder Beschwerden. Wirkung nur bei Nutzung ≥ 4 h/Nacht – Gerät auslesen.</p>
-<p><b>C. Alternativen bei leichter bis mittelgradiger OSA oder wenn CPAP nicht vertragen wird:</b></p>
-<table><tr><th>Verfahren</th><th>Wie es wirkt</th><th>Für wen</th></tr>
-<tr><td><b>Unterkieferprotrusionsschiene</b> (vom Zahnarzt angepasst)</td><td>schiebt den Unterkiefer und damit die Zunge im Schlaf nach vorn</td><td>leichte bis mittelgradige OSA, CPAP-Unverträglichkeit; ausreichend eigene Zähne nötig; Nebenwirkungen: Kiefergelenk- und Zahnbeschwerden</td></tr>
-<tr><td><b>Hypoglossusnerv-Stimulation</b> (implantierter Stimulator)</td><td>reizt im Schlaf den Zungennerv, die Zunge wird nach vorn gespannt</td><td>mittel- bis schwergradige OSA mit CPAP-Versagen, BMI nicht zu hoch, kein ringförmiger Kollaps in der Schlafendoskopie</td></tr>
-<tr><td><b>Operationen</b> (HNO, Kieferchirurgie)</td><td>Entfernung großer Mandeln, Nasenscheidewand-Korrektur, Vorverlagerung von Ober- und Unterkiefer</td><td>bei klarer anatomischer Ursache (z. B. große Mandeln); Nasen-OP verbessert vor allem die CPAP-Verträglichkeit</td></tr>
-<tr><td><b>Medikamente gegen Rest-Schläfrigkeit</b> (Solriamfetol, Pitolisant)</td><td>wachmachend; behandeln nicht die Apnoen</td><td>nur bei anhaltender Tagesschläfrigkeit trotz gut genutzter CPAP-Therapie, durch Schlafmediziner</td></tr></table>
-<p class="kt"><b>Merke:</b> Alternativen zu CPAP: Unterkieferschiene (leicht–mittel), Zungennerv-Stimulation (CPAP-Versagen), Operation bei anatomischer Ursache. Wachmacher ersetzen nie die Behandlung der Apnoen.</p>
-<p><b>D. Zentrale Schlafapnoe und Hypoventilation:</b> Bei zentraler Apnoe steht die Behandlung der Ursache an erster Stelle (Herzinsuffizienz leitliniengerecht einstellen, Opioide reduzieren). Danach kommen CPAP, nächtlicher Sauerstoff oder eine adaptive Servoventilation (<b>ASV</b>, ein Gerät, das die Atmung gleichmäßig macht) infrage. <b>Achtung:</b> Bei Herzinsuffizienz mit eingeschränkter Pumpfunktion (EF ≤ 45 %) und überwiegend zentraler Apnoe ist die ASV <b>kontraindiziert</b>, weil sie in einer großen Studie die Sterblichkeit erhöht hat. Beim <b>Obesitas-Hypoventilationssyndrom</b> reicht CPAP, wenn eine schwere OSA im Vordergrund steht; bleibt das CO₂ hoch, braucht der Patient eine nächtliche <b>NIV</b> (Bilevel-Gerät mit zwei Druckstufen, das beim Einatmen zusätzlich unterstützt und so das CO₂ senkt) – dazu konsequente Gewichtsabnahme.</p>
-<p class="kt"><b>Merke:</b> Zentrale Apnoe → Grunderkrankung behandeln; ASV bei EF ≤ 45 % verboten. Hypoventilationssyndrom mit hohem CO₂ → NIV statt CPAP.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Situation 1 – Verdacht in der Hausarztpraxis oder Ambulanz:</b> Ein Patient mit Bluthochdruck unter drei Medikamenten erzählt nebenbei, dass er beim Fernsehen ständig einschläft; seine Frau berichtet von Atempausen. Sie erheben Anamnese und Fremdanamnese, lassen den Epworth-Fragebogen ausfüllen, untersuchen (BMI, Halsumfang, Rachen, Blutdruck), veranlassen eine 24-Stunden-Blutdruckmessung, Labor (Blutbild, TSH, HbA1c) und überweisen zur Polygraphie an einen schlafmedizinisch qualifizierten Facharzt. Je nach Ergebnis folgt die Polysomnographie im Schlaflabor und dort die CPAP-Einstellung. Dokumentieren Sie den Verdacht und die Aufklärung.</p>
-<p class="kt"><b>Merke:</b> Ablauf: Verdacht (Anamnese, Epworth, Untersuchung) → Polygraphie beim Facharzt → ggf. Polysomnographie im Schlaflabor → CPAP-Einstellung → Kontrolle mit Geräteauslesung.</p>
-<p><b>Situation 2 – Aufklärung über die Fahreignung:</b> Nach der Fahrerlaubnis-Verordnung (Anlage 4, Abschnitt Tagesschläfrigkeit) darf jemand mit ausgeprägter Tagesschläfrigkeit bei mittel- oder schwergradiger Schlafapnoe kein Fahrzeug führen, bis die Behandlung wirkt und regelmäßig genutzt wird; Berufskraftfahrer (Fahrerlaubnis-Gruppe 2: Lkw, Bus) werden strenger und häufiger kontrolliert. Ihre Pflicht ist es, den Patienten verständlich aufzuklären und das <b>schriftlich zu dokumentieren</b>, z. B.: „Herr B., bei Ihnen besteht eine schwere Schlafapnoe mit Sekundenschlaf. Bis die Behandlung mit dem Gerät wirkt, dürfen Sie nicht Auto oder Lkw fahren, weil Sie am Steuer einschlafen und sich und andere gefährden können. Das gilt auch für den Weg zur Arbeit.“ Die ärztliche Schweigepflicht gilt weiter; eine Meldung an die Behörde ohne Einwilligung kommt nur ausnahmsweise in Betracht, wenn ein uneinsichtiger Patient trotz Aufklärung weiterfährt und andere akut gefährdet (rechtfertigender Notstand, § 34 StGB; → Thema Schweigepflicht).</p>
-<p class="kt"><b>Merke:</b> Bei OSA mit Tagesschläfrigkeit über die Fahreignung aufklären und dokumentieren; die Schweigepflicht bleibt – Ausnahme nur bei akuter Gefahr für andere.</p>
-<p><b>Situation 3 – Der Patient mit CPAP im Krankenhaus:</b> Bringt ein Patient sein CPAP-Gerät mit, soll er es auch in der Klinik jede Nacht benutzen – das wird in der Kurve angeordnet („Eigenes CPAP-Gerät nachts, Druck laut Ausweis“). Patienten mit bekannter oder vermuteter OSA sind nach einer Narkose und unter Opioiden gefährdet (Atemstillstand, Sättigungsabfälle). Vor Operationen gehören deshalb in die Prämedikation: STOP-Bang-Fragebogen, Hinweis an die Anästhesie (mögliche schwierige Maskenbeatmung und Intubation), CPAP-Gerät mitbringen lassen, nach der OP Überwachung mit Pulsoxymetrie, Oberkörperhochlage, opioidsparende Schmerztherapie. Wird ein Patient mit OSA nachts zunehmend schläfrig, entsättigt er trotz Sauerstoff oder steigt die Atemfrequenz, informieren Sie den Oberarzt und nehmen eine BGA ab (Hyperkapnie?).</p>
-<p class="kt"><b>Merke:</b> OSA-Patient in der Klinik: eigenes CPAP nachts weiter nutzen, Anästhesie informieren, Opioide sparsam, Überwachung nach der Narkose.</p>
-<p><b>Situation 4 – Arztbrief:</b> Diagnose z. B. „Schweres obstruktives Schlafapnoe-Syndrom (AHI 42/h, ESS 15 Punkte), ICD-10-GM G47.31“, Befunde der Polygraphie bzw. Polysomnographie, eingestellter CPAP-Druck und Maske, Nutzungsempfehlung („CPAP jede Nacht, die ganze Schlafzeit“), Aufklärung über die Fahreignung mit Datum, Empfehlungen (Gewichtsreduktion, Alkoholkarenz, Blutdruckkontrolle unter CPAP – oft können Medikamente reduziert werden) und Kontrolltermin im Schlaflabor.</p>
-<p class="kt"><b>Merke:</b> Arztbrief bei OSA: AHI und Schweregrad, Gerät und Druck, Nutzungsempfehlung, Aufklärung zur Fahreignung, Kontrolltermin.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Herz und Kreislauf:</b> Die unbehandelte OSA ist eine der häufigsten Ursachen einer sekundären, oft therapieresistenten Hypertonie. Sie erhöht das Risiko für Vorhofflimmern (und für dessen Wiederkehr nach Kardioversion oder Ablation), nächtliche Bradykardien und AV-Blockierungen während der Apnoen, koronare Herzkrankheit und Herzinfarkt, Herzinsuffizienz, Schlaganfall und plötzlichen Herztod. Langfristig können eine pulmonale Hypertonie und ein Cor pulmonale entstehen, außerdem Polyglobulie, Insulinresistenz und ein erhöhtes Demenzrisiko.</p>
-<p class="kt"><b>Merke:</b> Nächtliche Bradykardien und AV-Blockierungen nur im Schlaf → zuerst an Schlafapnoe denken, bevor ein Schrittmacher diskutiert wird.</p>
-<p><b>Unfälle:</b> Die Tagesschläfrigkeit erhöht das Risiko für Verkehrs- und Arbeitsunfälle um ein Mehrfaches; mit wirksamer CPAP-Therapie sinkt es wieder.</p>
-<p><b>Gefährliche Situationen in der Klinik:</b></p>
-<ul><li><b>Nach Narkose und unter Opioiden oder Sedativa:</b> verstärkte Apnoen bis zum Atemstillstand – Überwachung, eigenes CPAP, sparsame Opioide.</li>
-<li><b>Schwierige Maskenbeatmung und Intubation</b> wegen engem Rachen und kurzem, dickem Hals – die Anästhesie muss vorbereitet sein.</li>
-<li><b>Akut-auf-chronisch hyperkapnisches Versagen</b> beim Obesitas-Hypoventilationssyndrom, z. B. bei einem Infekt oder nach zu viel Sauerstoff: schläfriger, sehr adipöser Patient, BGA mit pH ↓ und CO₂ ↑ → Sauerstoff auf Ziel 88–92 %, Oberarzt, NIV (→ Thema COPD und Beatmung).</li></ul>
-<p class="kt"><b>Merke:</b> Sehr adipöser, schläfriger Patient mit hohem CO₂ → an Obesitas-Hypoventilationssyndrom denken: Sauerstoff nach Ziel, NIV.</p>
-<p><b>Prognose:</b> Unbehandelt ist die Sterblichkeit durch Herz-Kreislauf-Erkrankungen erhöht. Eine regelmäßig genutzte CPAP-Therapie beseitigt Tagesschläfrigkeit und Unfallrisiko und senkt den Blutdruck; ob sie auch Herzinfarkte und Schlaganfälle verhindert, ist in Studien nicht eindeutig belegt – wahrscheinlich nur bei ausreichend langer nächtlicher Nutzung.</p>
-<p class="kt"><b>Merke:</b> CPAP beseitigt sicher Müdigkeit und Unfallrisiko und senkt den Blutdruck – aber nur, wenn es jede Nacht lange genug genutzt wird.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> Typisch ist ein übergewichtiger Mann mit Müdigkeit und schwer einstellbarem Blutdruck, oft ein Berufskraftfahrer. Der Prüfer will hören, dass Sie an die Schlafapnoe denken, die Diagnostik in der richtigen Reihenfolge kennen, CPAP erklären können und die Fahreignung ansprechen.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Woran denken Sie bei Müdigkeit und Schnarchen?“</td><td>OSA; DD Schlafmangel, Narkolepsie, RLS, Depression, Hypothyreose, Medikamente</td></tr>
-<tr><td>„Wie gehen Sie diagnostisch vor?“</td><td>Anamnese mit Fremdanamnese, Epworth → Untersuchung (BMI, Hals, Rachen, Blutdruck) → Polygraphie → ggf. Polysomnographie; 24-h-Blutdruck, TSH, Blutbild, ggf. BGA</td></tr>
-<tr><td>„Was ist der AHI?“</td><td>Apnoen + Hypopnoen pro Stunde Schlaf; 5–14 leicht, 15–29 mittel, ≥ 30 schwer</td></tr>
-<tr><td>„Wie wirkt CPAP?“</td><td>Überdruck als pneumatische Schiene für den Rachen; Nutzung ≥ 4 h/Nacht</td></tr>
-<tr><td>„Darf der Patient Auto fahren?“</td><td>bei ausgeprägter Tagesschläfrigkeit nicht bis zur wirksamen Therapie; Aufklärung dokumentieren; Gruppe 2 strenger</td></tr>
-<tr><td>„Obstruktiv oder zentral – wie unterscheiden Sie?“</td><td>Polygraphie: Atemanstrengung erhalten (obstruktiv) oder fehlend (zentral); zentral → Herzinsuffizienz, Opioide, Schlaganfall</td></tr></table>
-<p class="kt"><b>Merke:</b> Gedankengang: Befund (Müdigkeit, Schnarchen, Hypertonie) → Verdacht OSA → Differenzialdiagnosen → Polygraphie/Polysomnographie → CPAP + Allgemeinmaßnahmen → Kontrolle von Nutzung, Blutdruck und Fahreignung.</p>
-<p><b>Typische Prüfungsfallen:</b> einem schnarchenden, müden Patienten ein Schlafmittel verschreiben; die Fahreignung nicht ansprechen; bei therapieresistenter Hypertonie die Schlafapnoe vergessen; ASV bei zentraler Apnoe und schwacher Pumpfunktion empfehlen; das Obesitas-Hypoventilationssyndrom übersehen (BGA vergessen); nächtliche Bradykardien sofort mit einem Schrittmacher behandeln wollen.</p>
-<p><b>Aktiver Abruf:</b> Beantworten Sie laut: Welche Kanäle misst die Polygraphie, welche zusätzlich die Polysomnographie? Wie sieht eine obstruktive, wie eine zentrale Apnoe in der Polygraphie aus? Welche drei Alternativen gibt es zu CPAP? Was sagen Sie einem Lkw-Fahrer mit schwerer OSA?</p>
-<p class="kt"><b>Merke:</b> Wer den Kollaps des weichen Rachens im Schlaf verstanden hat, kann Schnarchen, Arousal, Tagesmüdigkeit, Hypertonie und die Wirkung von CPAP selbst herleiten.</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Weicher Schlauch:</b> Der Rachen hat kein Gerüst aus Knochen oder Knorpel. Nur Muskeln halten ihn offen, vor allem der M. genioglossus (Zunge nach vorn).</li>
+<li><b>Im Schlaf</b>, besonders im REM-Schlaf, erschlaffen diese Muskeln. Beim Einatmen saugt der Unterdruck einen engen Rachen zu.</li>
+<li><b>Atemantrieb:</b> Das Atemzentrum misst vor allem CO₂. Fällt es unter die Apnoeschwelle, stoppt das Signal: zentrale Apnoe.</li>
+<li><b>Herzinsuffizienz:</b> Das Blut kommt verzögert im Gehirn an, die Atmung pendelt zwischen zu tief und Pause.</li></ul>
+<table><tr><th>Begriff</th><th>Bedeutung</th></tr>
+<tr><td><b>Apnoe</b></td><td>Kein Atemfluss für mindestens 10 Sekunden</td></tr>
+<tr><td><b>Hypopnoe</b></td><td>Fluss mindestens 30 % weniger für mindestens 10 Sekunden, mit Sättigungsabfall um mindestens 3 % oder Arousal</td></tr>
+<tr><td><b>Arousal</b></td><td>Kurze Weckreaktion im Gehirn</td></tr>
+<tr><td><b>AHI</b> (Apnoe-Hypopnoe-Index)</td><td>Apnoen und Hypopnoen pro Stunde Schlaf</td></tr>
+<tr><td><b>Schweregrad</b></td><td>AHI 5–14 leicht, 15–29 mittelgradig, ≥ 30 schwer</td></tr></table>
+<p><b>OSA liegt vor</b> bei AHI ≥ 15/h oder bei AHI ≥ 5/h mit typischen Beschwerden oder Begleitkrankheiten.</p>
+<p class="kt"><b>Merke:</b> Obstruktiv = Weg zu, zentral = Befehl fehlt.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Eine Apnoe Schritt für Schritt:</b></p>
+<ol><li>Die Muskeln erschlaffen, der Rachen flattert (Schnarchen) und fällt zu.</li>
+<li>Brust und Bauch ziehen immer stärker, aber es fließt keine Luft.</li>
+<li>Der Sauerstoff sinkt, das CO₂ steigt.</li>
+<li>Arousal: Der Rachen öffnet sich mit lautem Schnarcher, der Patient atmet tief durch.</li>
+<li>Er schläft weiter, alles beginnt von vorn, bei schwerer OSA mehr als 30-mal pro Stunde.</li></ol>
+<table><tr><th>Folge</th><th>Warum?</th></tr>
+<tr><td>Müdigkeit am Tag</td><td>Arousals zerstückeln den Schlaf</td></tr>
+<tr><td>Hypertonie</td><td>Jede Apnoe aktiviert den Sympathikus</td></tr>
+<tr><td>Vorhofflimmern</td><td>Unterdruck im Brustkorb zerrt an den Vorhöfen</td></tr>
+<tr><td>Nykturie</td><td>Gedehnte Vorhöfe schütten ANP aus, das Harn treibt</td></tr>
+<tr><td>Gefäßschäden, Insulinresistenz</td><td>Wiederholte Hypoxie, Entzündung</td></tr></table>
+<table><tr><th>Form</th><th>Typische Patienten</th></tr>
+<tr><td><b>OSA</b></td><td>Übergewicht, dicker Hals, Männer, höheres Alter, große Mandeln, zurückliegender Unterkiefer; schlimmer durch Alkohol, Beruhigungsmittel, Rückenlage</td></tr>
+<tr><td><b>Zentral</b>, oft <b>Cheyne-Stokes-Atmung</b> (an- und abschwellend mit Pausen)</td><td>Herzinsuffizienz, Schlaganfall, Opioide, große Höhe</td></tr>
+<tr><td><b>Obesitas-Hypoventilationssyndrom</b></td><td>BMI ≥ 30 kg/m² und paCO₂ am Tag &gt; 45 mmHg ohne andere Ursache, weil das Gewicht die Atempumpe behindert</td></tr></table>
+<p class="kt"><b>Merke:</b> Cheyne-Stokes: an Herzinsuffizienz denken. Adipositas mit hohem CO₂ am Tag: Obesitas-Hypoventilationssyndrom.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Warum?</th></tr>
+<tr><td>Lautes Schnarchen mit beobachteten Atempausen</td><td>Weichteile flattern, Rachen öffnet sich wieder</td></tr>
+<tr><td>Einschlafen am Tag, <b>Sekundenschlaf</b> am Steuer</td><td>Zerstückelter Schlaf</td></tr>
+<tr><td>Kopfschmerz am Morgen</td><td>CO₂ erweitert Hirngefäße</td></tr>
+<tr><td>Trockener Mund</td><td>Mundatmung</td></tr>
+<tr><td>Schlechte Konzentration, gereizt, depressiv, Potenzstörung</td><td>Schlafmangel</td></tr>
+<tr><td>Nykturie</td><td>ANP aus den Vorhöfen</td></tr>
+<tr><td>Aufwachen mit Erstickungsgefühl, Schwitzen</td><td>Sympathikus</td></tr></table>
+<ul><li><b>Zentrale Form:</b> kaum Schnarchen, seltener müde. Die Grundkrankheit steht im Vordergrund, z. B. Luftnot bei Herzinsuffizienz.</li>
+<li><b>Nicht jeder ist müde:</b> Herzkranke haben oft kaum Tagesschläfrigkeit.</li></ul>
+<p class="kt"><b>Merke:</b> Der Patient merkt die Atempausen nicht selbst, darum immer den Bettpartner fragen.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>An den Partner: „Schnarcht er laut? Hört er nachts auf zu atmen und schnappt dann nach Luft?“</td><td>Starker Hinweis auf OSA</td></tr>
+<tr><td>„Schlafen Sie tagsüber ungewollt ein, beim Fernsehen oder Lesen? Sind Ihnen am Steuer schon die Augen zugefallen?“</td><td>Tagesschläfrigkeit, Unfallgefahr</td></tr>
+<tr><td>„Wann gehen Sie ins Bett, wann stehen Sie auf? Sind Sie morgens erholt?“</td><td>Zu wenig Schlaf</td></tr>
+<tr><td>„Wie oft müssen Sie nachts zur Toilette? Haben Sie morgens Kopfschmerzen?“</td><td>Nykturie, hohes CO₂</td></tr>
+<tr><td>„Was arbeiten Sie? Fahren Sie Lkw, Bus oder Taxi? Schichtdienst?“</td><td>Fahreignung; andere Ursache</td></tr>
+<tr><td>„Haben Sie Bluthochdruck? Wie viele Tabletten? Herzrhythmusstörung, Herzschwäche, Zucker, Schlaganfall?“</td><td>Folgen und Ursachen</td></tr>
+<tr><td>„Trinken Sie abends Alkohol? Nehmen Sie Schlafmittel oder starke Schmerzmittel?“</td><td>Verstärken Apnoen; Opioide: zentrale Apnoe</td></tr>
+<tr><td>„Haben Sie abends kribbelnde Beine? Sind Sie vor Lachen schon zusammengesackt? Wie ist die Stimmung?“</td><td>RLS, Narkolepsie, Depression</td></tr></table>
+<ul><li><b>Epworth-Skala (ESS):</b> acht Alltagssituationen, je 0–3 Punkte, maximal 24. Über 10 Punkte: erhöhte Tagesschläfrigkeit.</li>
+<li><b>STOP-Bang</b> (vor Operationen), je ein Punkt: Schnarchen, müde, beobachtete Pausen, Hypertonie, BMI über 35 kg/m², Alter über 50, Halsumfang über 40 cm, männlich.</li>
+<li><b>Auswertung STOP-Bang:</b> ab 3 Punkten erhöhtes, ab 5 hohes OSA-Risiko.</li></ul>
+<p class="kt"><b>Merke:</b> Immer nach Sekundenschlaf am Steuer und nach dem Beruf fragen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<table><tr><th>Was?</th><th>Worauf achten?</th></tr>
+<tr><td><b>BMI, Halsumfang</b></td><td>Risiko steigt ab BMI ≥ 30 kg/m² und über etwa 40 cm (Männer), gemessen auf Höhe des Kehlkopfs</td></tr>
+<tr><td><b>Blutdruck</b></td><td>Beidseits; hoch trotz vieler Medikamente?</td></tr>
+<tr><td><b>Rachen</b></td><td>Mund weit auf, Zunge drin lassen (Mallampati-Einteilung): große Mandeln, große Zunge, tiefes Gaumensegel. Schlechte Sicht: Intubation evtl. schwierig</td></tr>
+<tr><td><b>Kiefer</b></td><td>Im Profil: Unterkiefer klein oder zurückliegend</td></tr>
+<tr><td><b>Nase</b></td><td>Schiefe Scheidewand, Polypen; erschweren CPAP</td></tr>
+<tr><td><b>Herz, Lunge</b></td><td>Vorhofflimmern, gestaute Halsvenen, Ödeme</td></tr>
+<tr><td><b>Schilddrüse, Neurologie</b></td><td>Hypothyreose macht müde und die Zunge groß; neuromuskuläre Krankheit</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein enger Rachen verrät die Ursache und warnt zugleich die Anästhesie.</p>` },
+    { h: '7. Diagnostik', html: `<p>Die Reihenfolge regelt in Deutschland eine Richtlinie des G-BA:</p>
+<ol><li><b>Verdacht:</b> Anamnese, Epworth-Fragebogen, Untersuchung.</li>
+<li><b>Polygraphie zu Hause</b> durch einen qualifizierten Facharzt.</li>
+<li><b>Polysomnographie im Schlaflabor</b>, wenn das Ergebnis unklar ist oder vor bestimmten Therapien.</li></ol>
+<table><tr><th></th><th>Polygraphie</th><th>Polysomnographie (Goldstandard)</th></tr>
+<tr><td><b>Misst</b></td><td>Atemfluss, Gurte an Brust und Bauch, Sättigung, Puls, Schnarchen, Körperlage</td><td>Zusätzlich EEG, EOG, EMG, EKG, meist Video</td></tr>
+<tr><td><b>Zeigt</b></td><td>AHI, obstruktiv oder zentral</td><td>Echte Schlafzeit, Schlafstadien, Arousals, andere Schlafstörungen</td></tr>
+<tr><td><b>Beachten</b></td><td>Kennt die Schlafzeit nicht, unterschätzt den AHI eher</td><td>Hier wird auch CPAP eingestellt</td></tr></table>
+<ul><li><b>Obstruktiv:</b> kein Fluss, aber die Gurte bewegen sich, oft gegenläufig.</li>
+<li><b>Zentral:</b> kein Fluss, die Gurte sind still.</li></ul>
+<p><b>Weitere Tests:</b></p>
+<ul><li><b>24-Stunden-Blutdruck:</b> Normal fällt er nachts um 10–20 %. Bei OSA fehlt das oft (<b>Non-Dipper</b>).</li>
+<li><b>Labor:</b> Blutbild (Polyglobulie durch Hypoxie), TSH, Blutzucker, HbA1c.</li>
+<li><b>BGA oder Bikarbonat</b> bei starker Adipositas, Morgenkopfschmerz, Ödemen: Bikarbonat ≥ 27 mmol/l ist ein Suchhinweis, paCO₂ am Tag &gt; 45 mmHg beweist die Hypoventilation.</li>
+<li><b>EKG</b> für Vorhofflimmern. <b>Echo</b> bei zentraler Apnoe oder Verdacht auf pulmonale Hypertonie.</li>
+<li><b>HNO</b>, ggf. mit Schlafendoskopie, vor Operation, Schiene oder Zungennerv-Stimulation.</li></ul>
+<p class="kt"><b>Merke:</b> Bei starker Adipositas und Schläfrigkeit die BGA nicht vergessen, sonst übersehen Sie die Hypoventilation.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>OSA</b></td><td>Schnarchen, beobachtete Apnoen, Adipositas</td><td>Polygraphie: Atemanstrengung erhalten</td></tr>
+<tr><td><b>Zentrale Apnoe</b></td><td>Kaum Schnarchen; Herzinsuffizienz, Schlaganfall, Opioide</td><td>Polygraphie: keine Anstrengung; Echo</td></tr>
+<tr><td><b>Obesitas-Hypoventilation</b></td><td>Sehr adipös, Ödeme, Polyglobulie</td><td>BGA am Tag</td></tr>
+<tr><td><b>Einfaches Schnarchen</b></td><td>Keine Apnoen, nicht müde</td><td>AHI &lt; 5/h</td></tr>
+<tr><td><b>Schlafmangel, Schichtarbeit</b></td><td>Besser an freien Tagen</td><td>Schlaftagebuch</td></tr>
+<tr><td><b>Narkolepsie</b></td><td>Jung, Einschlafattacken, Tonusverlust bei Emotionen (Kataplexie)</td><td>Schlaflabor mit Tagestest</td></tr>
+<tr><td><b>Restless-Legs-Syndrom (RLS)</b></td><td>Abends Bewegungsdrang, besser durch Bewegung</td><td>Eisenmangel prüfen</td></tr>
+<tr><td><b>Depression, Hypothyreose, Medikamente</b></td><td>Antrieb und Stimmung gestört; Sedativa, Antihistaminika, Opioide</td><td>TSH, Medikamentenliste</td></tr>
+<tr><td><b>Andere nächtliche Luftnot</b></td><td>Giemen (Asthma), Orthopnoe (Herzinsuffizienz), Sodbrennen (Reflux), Panik</td><td>Nach Ursache</td></tr></table>
+<p class="kt"><b>Merke:</b> Müde und Schnarchen mit Apnoen: OSA. Müde ohne Schnarchen: andere Ursache suchen.</p>` },
+    { h: '9. Therapie', html: `<p><b>Für jeden Patienten:</b> abnehmen (schon 10 % weniger Gewicht senkt den AHI deutlich), abends kein Alkohol, keine Schlafmittel, möglichst keine Opioide, Rauchstopp, regelmäßig schlafen. Bei Apnoen fast nur in Rückenlage: <b>Lagetherapie</b>, z. B. mit Weste.</p>
+<p><b>CPAP – Therapie der Wahl</b> bei mittel- bis schwergradiger OSA. Das Gerät bläst Raumluft mit leichtem Überdruck über eine Maske. Der Druck hält den Rachen offen wie eine <b>pneumatische Schiene</b>. Es beatmet nicht.</p>
+<ul><li><b>Indikation:</b> AHI ≥ 15/h oder leichtere OSA mit deutlichen Beschwerden oder Begleitkrankheiten.</li>
+<li><b>Druck:</b> oft etwa 6–12 cmH₂O (Spannbreite etwa 4–20), eingestellt im Schlaflabor oder mit <b>APAP</b>, das den Druck selbst anpasst.</li>
+<li><b>Maske:</b> Nasenmaske; bei Mundatmung oder verstopfter Nase Mund-Nasen-Maske.</li>
+<li><b>Nutzung:</b> mindestens 4 Stunden pro Nacht an mindestens 70 % der Nächte, besser die ganze Nacht. Bei Kontrollen Nutzung, Leck und Rest-AHI auslesen.</li></ul>
+<table><tr><th>Problem mit CPAP</th><th>Lösung</th></tr>
+<tr><td>Trockene Nase, trockener Mund</td><td>Beheizter Befeuchter</td></tr>
+<tr><td>Leck, Druckstellen</td><td>Andere Maske</td></tr>
+<tr><td>Druck stört</td><td>Rampe (Druck steigt langsam) oder APAP</td></tr>
+<tr><td>Platzangst</td><td>Tagsüber üben, Nasenpolster</td></tr>
+<tr><td>Luftschlucken, Blähungen</td><td>Druck überprüfen</td></tr></table>
+<p><b>Alternativen:</b></p>
+<table><tr><th>Verfahren</th><th>Für wen?</th><th>Beachten</th></tr>
+<tr><td><b>Unterkieferprotrusionsschiene</b></td><td>Leichte bis mittelgradige OSA, CPAP nicht vertragen</td><td>Zieht die Zunge nach vorn; braucht eigene Zähne; Kiefergelenkschmerz</td></tr>
+<tr><td><b>Hypoglossusnerv-Stimulation</b></td><td>Mittel- bis schwergradige OSA mit CPAP-Versagen</td><td>Nicht bei zu hohem BMI oder ringförmigem Kollaps</td></tr>
+<tr><td><b>Operation</b></td><td>Klare Engstelle, z. B. große Mandeln</td><td>Nasen-Operation verbessert vor allem die CPAP-Verträglichkeit</td></tr>
+<tr><td><b>Solriamfetol, Pitolisant</b></td><td>Müde trotz gut genutztem CPAP</td><td>Machen wach, behandeln aber keine Apnoen; nur durch Schlafmediziner</td></tr></table>
+<p><b>Andere Formen:</b></p>
+<ul><li><b>Zentrale Apnoe:</b> zuerst die Ursache behandeln (Herzinsuffizienz, Opioide reduzieren). Danach CPAP, nächtlicher Sauerstoff oder adaptive Servoventilation (<b>ASV</b>).</li>
+<li><b>ASV verboten</b> bei Herzinsuffizienz mit EF ≤ 45 % und überwiegend zentraler Apnoe, weil sie die Sterblichkeit erhöht hat.</li>
+<li><b>Obesitas-Hypoventilation:</b> CPAP, wenn eine schwere OSA im Vordergrund steht. Bleibt das CO₂ hoch: nächtliche <b>NIV</b>, sie unterstützt das Einatmen und senkt CO₂. Dazu konsequent abnehmen.</li></ul>
+<p class="kt"><b>Merke:</b> CPAP hilft nur, wenn es genutzt wird. Wachmacher ersetzen es nie.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Hausarzt:</b> Verdacht, Epworth, Untersuchung, 24-Stunden-Blutdruck, Labor. Überweisung zur Polygraphie, danach ggf. Schlaflabor.</li>
+<li><b>CPAP verordnen:</b> Der Schlafmediziner verschreibt es, die Krankenkasse zahlt, ein Fachhändler weist ein. Erste Kontrolle meist nach einigen Wochen.</li>
+<li><b>Fahreignung:</b> Bei ausgeprägter Tagesschläfrigkeit und mittel- oder schwergradiger Schlafapnoe nicht fahren, bis die Behandlung wirkt und regelmäßig genutzt wird. Für Lkw und Bus (Gruppe 2) gelten strengere Kontrollen.</li>
+<li><b>Aufklären und schriftlich dokumentieren:</b> „Bis das Gerät wirkt, dürfen Sie nicht Auto oder Lkw fahren, auch nicht zur Arbeit. Sie können am Steuer einschlafen und sich und andere gefährden.“</li>
+<li><b>Schweigepflicht gilt.</b> Meldung nur ausnahmsweise, wenn der Patient trotz Aufklärung weiterfährt und andere akut gefährdet (§ 34 StGB).</li>
+<li><b>CPAP-Patient auf Station</b> – in die Kurve: „Eigenes CPAP-Gerät nachts, Druck laut Ausweis.“</li>
+<li><b>Vor einer OP:</b> STOP-Bang, Anästhesie informieren, CPAP mitbringen lassen. Danach Pulsoxymetrie, Oberkörper hoch, wenig Opioide.</li>
+<li><b>Oberarzt anrufen und BGA</b> bei zunehmender Schläfrigkeit, Sättigungsabfall trotz Sauerstoff oder steigender Atemfrequenz.</li>
+<li><b>Arztbrief:</b> „Schweres obstruktives Schlafapnoe-Syndrom (AHI 42/h, ESS 15), ICD-10-GM G47.31“; dazu Druck, Maske, Nutzung, Aufklärung zur Fahreignung mit Datum, Blutdruck- und Schlaflabor-Kontrolle.</li></ol>
+<p class="kt"><b>Merke:</b> Das eigene CPAP läuft in der Klinik jede Nacht weiter.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Herz und Gefäße:</b> therapieresistente Hypertonie, Vorhofflimmern (auch Rückfall nach Kardioversion), Herzinfarkt, Herzinsuffizienz, Schlaganfall, plötzlicher Herztod.</li>
+<li><b>Lunge und Blut:</b> pulmonale Hypertonie, Cor pulmonale, Polyglobulie.</li>
+<li><b>Unfälle</b> im Verkehr und bei der Arbeit sind mehrfach häufiger; wirksames CPAP senkt das Risiko wieder.</li>
+<li><b>Prognose:</b> CPAP senkt den Blutdruck. Ob es Infarkt und Schlaganfall verhindert, ist nicht eindeutig belegt.</li></ul>
+<table><tr><th>Gefahr in der Klinik</th><th>Was tun?</th></tr>
+<tr><td><b>Atemstillstand</b> nach Narkose, unter Opioiden oder Sedativa</td><td>Überwachen, eigenes CPAP, sparsam Opioide</td></tr>
+<tr><td><b>Schwierige Maskenbeatmung und Intubation</b></td><td>Anästhesie vorher warnen</td></tr>
+<tr><td><b>Hyperkapnisches Versagen</b>: sehr adipös, schläfrig, pH ↓, CO₂ ↑, z. B. nach Infekt oder zu viel Sauerstoff</td><td>Sauerstoff auf Ziel 88–92 %, Oberarzt, NIV (→ Thema COPD)</td></tr></table>
+<p class="kt"><b>Merke:</b> Bradykardie oder AV-Block nur im Schlaf: zuerst an Schlafapnoe denken, nicht an den Schrittmacher.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p>Typischer Fall: übergewichtiger Mann, müde, Blutdruck schwer einstellbar, oft Berufskraftfahrer.</p>
+<p><b>Antwortgerüst:</b> Verdacht → Fremdanamnese, Epworth → BMI, Hals, Rachen, Blutdruck → DD → Polygraphie → ggf. Polysomnographie → Allgemeinmaßnahmen und CPAP → Kontrolle → Fahreignung.</p>
+<ul><li>„Wie wirkt CPAP?“ – Überdruck schient den Rachen von innen.</li>
+<li>„Obstruktiv oder zentral?“ – Atemanstrengung erhalten oder fehlend.</li>
+<li>„Darf er Auto fahren?“ – Nicht bei ausgeprägter Tagesschläfrigkeit, bis die Therapie wirkt.</li></ul>
+<p><b>Häufige Fehler:</b> Schlafmittel verschreiben, Fahreignung vergessen, bei resistenter Hypertonie nicht an OSA denken, ASV bei schwacher Pumpfunktion, BGA vergessen.</p>
+<p class="kt"><b>Merke:</b> Rachen kollabiert → Arousal → müde und Hypertonie → CPAP hält ihn offen.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AHI</dt><dd>Apnoe-Hypopnoe-Index</dd><dt>ANP</dt><dd>atriales natriuretisches Peptid</dd><dt>APAP</dt><dd>automatisch regelndes CPAP</dd><dt>ASV</dt><dd>adaptive Servoventilation</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BMI</dt><dd>Body-Mass-Index</dd><dt>CPAP</dt><dd>kontinuierlicher positiver Atemwegsdruck (continuous positive airway pressure)</dd><dt>EEG / EOG / EMG</dt><dd>Elektroenzephalo-, Elektrookulo-, Elektromyogramm</dd><dt>EF</dt><dd>Ejektionsfraktion</dd><dt>ESS</dt><dd>Epworth Sleepiness Scale</dd><dt>G-BA</dt><dd>Gemeinsamer Bundesausschuss</dd><dt>HbA1c</dt><dd>Langzeit-Blutzuckerwert</dd><dt>HNO</dt><dd>Hals-Nasen-Ohren-Heilkunde</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>OSA</dt><dd>obstruktive Schlafapnoe</dd><dt>REM</dt><dd>rapid eye movement (Traumschlaf)</dd><dt>RLS</dt><dd>Restless-Legs-Syndrom</dd><dt>StGB</dt><dd>Strafgesetzbuch</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
   ],
   summary: [

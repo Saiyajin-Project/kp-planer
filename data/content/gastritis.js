@@ -11,191 +11,175 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 150–151', '444 S. 276–278 (inkl. akute Gastritis, Ulkuskrankheit, MALT-Lymphom)', 'Innere Medizin in Frage und Antwort S. 17', 'Lehrbuch KP Medizin S. 36, 178'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Gastritis</b> bedeutet Entzündung der Magenschleimhaut (griechisch „gaster“ = Magen). Im Alltag sagen Patienten bei jedem Magendruck: „Ich habe eine Gastritis.“ Medizinisch ist das ungenau: Die Diagnose stellt der Pathologe am Gewebe. Viele Menschen haben eine Entzündung und spüren nichts; andere haben starke Beschwerden und eine gesunde Schleimhaut. Für Beschwerden ohne gesicherte Ursache gibt es das Wort <b>Dyspepsie</b> („Verdauungsbeschwerden im Oberbauch“).</p>
-<p class="kt"><b>Merke:</b> Gastritis = Befund im Mikroskop. Dyspepsie = Beschwerden. Das eine beweist das andere nicht.</p>
-<p><b>Warum das Thema wichtig ist:</b> Die häufigste Ursache ist ein Bakterium, <b>Helicobacter pylori</b> (H. pylori). Es ist heilbar, aber unbehandelt kann es zu Geschwür, Blutung, Magenkarzinom und Magenlymphom führen. Eine zweite Form, die Autoimmungastritis, verrät sich nicht durch den Magen, sondern durch Blutarmut und Kribbeln in den Füßen. Und hinter „nur einer Gastritis“ kann sich ein <b>Herzinfarkt</b> verstecken. Diese drei Punkte prüfen die Prüfer gern.</p>
-<p class="kt"><b>Merke:</b> Bei Oberbauchschmerz erst das Gefährliche ausschließen (Herzinfarkt, Perforation, Blutung), dann an Gastritis denken.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Der Aufbau des Magens:</b> Von oben nach unten liegen Kardia (Eingang), Fundus (Kuppel), Korpus (Körper), Antrum (Vorraum) und Pylorus (Pförtner, Ausgang). Für die Gastritis zählt vor allem die Zweiteilung: <b>Korpus und Fundus machen Säure, das Antrum steuert sie.</b></p>
-<table><tr><th>Zelle</th><th>Ort</th><th>Produkt</th><th>Wenn sie fehlt oder gehemmt ist</th></tr>
-<tr><td><b>Belegzelle</b> (Parietalzelle)</td><td>Korpus, Fundus</td><td>Salzsäure <b>und</b> Intrinsic-Faktor</td><td>keine Säure, kein Vitamin B12</td></tr>
-<tr><td>Hauptzelle</td><td>Korpus, Fundus</td><td>Pepsinogen → Pepsin, spaltet Eiweiß</td><td>kaum klinische Folgen</td></tr>
-<tr><td>Nebenzelle</td><td>überall</td><td>Schleim und Bikarbonat</td><td>Säure greift die Wand an</td></tr>
-<tr><td><b>G-Zelle</b></td><td>Antrum</td><td>Gastrin = „Mach Säure!“</td><td>weniger Säure</td></tr>
-<tr><td>ECL-Zelle</td><td>Korpus</td><td>Histamin, treibt die Belegzelle an</td><td>–</td></tr></table>
-<p class="kt"><b>Merke:</b> Belegzelle = Säure + Intrinsic-Faktor. Geht sie verloren, fehlen beide. Das erklärt die ganze Typ-A-Gastritis.</p>
-<p><b>Angriff und Schutz:</b> Der Magen verdaut sich nicht selbst, weil Schleim, Bikarbonat, gute Durchblutung und schneller Zellersatz die Säure abhalten. Die Botenstoffe hinter diesem Schutz sind <b>Prostaglandine</b>. Eine Gastritis entsteht, wenn der Schutz schwächer oder der Angriff stärker wird. Schmerzmittel wie Ibuprofen (nichtsteroidale Antirheumatika, NSAR) und Acetylsalicylsäure (ASS) hemmen das Enzym Cyclooxygenase, das Prostaglandine herstellt – sie nehmen dem Magen also den Schutz. Das wirkt über das Blut: Auch ein Zäpfchen oder eine Spritze schadet dem Magen.</p>
-<p class="kt"><b>Merke:</b> NSAR → weniger Prostaglandine → weniger Schleim und Durchblutung → Erosion. Der Weg der Gabe spielt keine Rolle.</p>
-<p><b>Erosion oder Ulkus?</b> Die Schleimhaut wird nach unten von einer dünnen Muskelschicht begrenzt, der Muscularis mucosae. Eine <b>Erosion</b> bleibt darüber und heilt ohne Narbe. Ein <b>Ulkus</b> geht hindurch, kann größere Gefäße treffen und perforieren (→ Thema Ulkuskrankheit).</p>
-<p class="kt"><b>Merke:</b> Grenze ist die Muscularis mucosae: darüber Erosion, darunter Ulkus.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Akute Gastritis</b> – plötzlicher Schaden, meist mit bekanntem Auslöser: viel Alkohol, NSAR oder ASS, Verätzung durch Säuren und Laugen, Infektion im Rahmen eines Magen-Darm-Infekts. Eine eigene Form ist die <b>Stressgastritis</b> bei Schwerkranken (Schock, Sepsis, Polytrauma, große Operation, Verbrennung): Der Körper leitet Blut zu Herz und Gehirn, die Magenschleimhaut bekommt zu wenig Sauerstoff, und viele flache Erosionen entstehen. „Stress“ meint hier körperlichen Stress, nicht Prüfungsangst. Mit dem Ende des Auslösers heilt die akute Gastritis meist in Tagen.</p>
-<p class="kt"><b>Merke:</b> Akute Gastritis: Alkohol, NSAR/ASS, Infekt, schwere Krankheit. Auslöser weg → Heilung.</p>
-<p><b>Chronische Gastritis – das ABC:</b></p>
+    { h: '1. Einführung', html: `<p><b>Gastritis</b> ist eine Entzündung der Magenschleimhaut. Die Diagnose stellt der Pathologe am Gewebe. Beschwerden im Oberbauch heißen <b>Dyspepsie</b>. Viele Menschen haben das eine ohne das andere.</p>
+<ul><li><b>Helicobacter pylori</b> (H. pylori) ist die häufigste Ursache. Unbehandelt drohen Geschwür, Blutung, Karzinom und Lymphom.</li>
+<li>Die <b>Autoimmungastritis</b> zeigt sich durch Blutarmut und Kribbeln in den Füßen.</li>
+<li>Hinter „nur einer Gastritis“ kann ein <b>Herzinfarkt</b> stecken.</li></ul>
+<p class="kt"><b>Merke:</b> Bei Oberbauchschmerz erst Herzinfarkt, Perforation und Blutung ausschließen, dann an Gastritis denken.</p>` },
+    { h: '2. Grundlagen', html: `<p>Korpus und Fundus machen die Säure, das Antrum (vor dem Ausgang) steuert sie.</p>
+<table><tr><th>Zelle</th><th>Ort</th><th>Produkt</th></tr>
+<tr><td><b>Belegzelle</b></td><td>Korpus, Fundus</td><td>Salzsäure <b>und</b> Intrinsic-Faktor (für Vitamin B12)</td></tr>
+<tr><td><b>G-Zelle</b></td><td>Antrum</td><td>Gastrin = „Mach Säure!“</td></tr>
+<tr><td>ECL-Zelle</td><td>Korpus</td><td>Histamin, treibt die Belegzelle an</td></tr>
+<tr><td>Nebenzelle</td><td>Überall</td><td>Schleim und Bikarbonat</td></tr></table>
+<ul><li><b>Prostaglandine</b> schützen den Magen: Sie sorgen für Schleim, Bikarbonat und Durchblutung.</li>
+<li><b>NSAR und ASS</b> hemmen die Prostaglandine. Das wirkt über das Blut: Auch Zäpfchen und Spritzen schaden.</li>
+<li><b>Erosion</b> bleibt über der Muscularis mucosae und heilt ohne Narbe.</li>
+<li><b>Ulkus</b> geht hindurch, kann stark bluten und perforieren.</li></ul>
+<p class="kt"><b>Merke:</b> Belegzelle = Säure + Intrinsic-Faktor. Geht sie verloren, fehlen beide.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Akute Gastritis:</b> Auslöser sind viel Alkohol, NSAR oder ASS, Infekt und Verätzung. Ohne Auslöser heilt sie meist in Tagen.</p>
+<p><b>Stressgastritis</b> trifft Schwerkranke, z. B. mit Schock oder Sepsis. Die Schleimhaut bekommt zu wenig Blut, es entstehen viele Erosionen.</p>
+<p><b>Chronische Gastritis:</b></p>
 <table><tr><th></th><th>Typ A</th><th>Typ B</th><th>Typ C</th></tr>
-<tr><td>Ursache</td><td><b>A</b>utoimmun</td><td><b>B</b>akteriell: H. pylori</td><td><b>C</b>hemisch: NSAR, Galle</td></tr>
-<tr><td>Häufigkeit</td><td>etwa 5 %</td><td>am häufigsten (je nach Quelle 60–90 %)</td><td>etwa 10–30 %</td></tr>
-<tr><td>Ort</td><td>Korpus und Fundus</td><td>beginnt im Antrum, steigt auf</td><td>vor allem Antrum</td></tr>
-<tr><td>Säure</td><td><b>keine</b></td><td>erst eher viel, später wenig</td><td>normal</td></tr>
-<tr><td>Folgen</td><td>B12-Mangel, neuroendokrine Tumoren, Karzinom; <b>keine Ulzera</b></td><td>Ulkus, Karzinom, MALT-Lymphom</td><td>Erosion, Ulkus, Blutung</td></tr></table>
-<p class="kt"><b>Merke:</b> A = autoimmun, oben, keine Säure. B = Bakterium, unten, Ulkus. C = Chemie.</p>
-<p><b>Typ A Schritt für Schritt:</b> Das Immunsystem zerstört die Belegzellen → <b>keine Säure</b> (Achlorhydrie) → das Antrum bemerkt das und schüttet immer mehr Gastrin aus (<b>Hypergastrinämie</b>) → Gastrin lässt die ECL-Zellen wachsen → kleine <b>neuroendokrine Tumoren</b> (NET). Gleichzeitig fehlt der <b>Intrinsic-Faktor</b> → Vitamin B12 wird im letzten Dünndarmabschnitt nicht mehr aufgenommen → <b>perniziöse Anämie</b> und Nervenschäden. Weil die Leber B12 für mehrere Jahre speichert, dauert das lange. Ohne Säure wird auch pflanzliches Eisen schlecht gelöst: Jüngere Patienten fallen oft zuerst durch <b>Eisenmangel</b> auf. Typisch sind weitere Autoimmunkrankheiten: Hashimoto-Thyreoiditis, Typ-1-Diabetes, Vitiligo.</p>
-<p class="kt"><b>Merke:</b> Kette Typ A: Belegzelle weg → Säure weg → Gastrin hoch → NET; Intrinsic-Faktor weg → B12 weg → Anämie und Nerven.</p>
-<p><b>Typ B Schritt für Schritt:</b> H. pylori ist ein gebogenes, gramnegatives Stäbchen mit Geißeln. Man steckt sich meist als Kind in der Familie an, vermutlich von Mund zu Mund oder über den Stuhl. Das Bakterium schwimmt durch den Schleim und schützt sich mit dem Enzym <b>Urease</b>: Es spaltet Harnstoff in Ammoniak und Kohlendioxid, das Ammoniak neutralisiert die Säure ringsum. Von selbst verschwindet es fast nie. Danach gibt es zwei Wege:</p>
-<ul><li><b>Entzündung bleibt im Antrum:</b> Die Bremse der G-Zellen fällt aus → mehr Gastrin → mehr Säure fließt ins Duodenum → <b>Ulcus duodeni</b>.</li>
-<li><b>Entzündung wandert in den Korpus:</b> Belegzellen gehen unter → weniger Säure → <b>Atrophie → intestinale Metaplasie → Dysplasie → Magenkarzinom</b> (Correa-Kaskade), über Jahrzehnte.</li></ul>
-<p>Nur ein kleiner Teil der Infizierten bekommt ein Geschwür (etwa 10–15 %) und noch weniger ein Karzinom (etwa 1 %). Die Dauerentzündung kann außerdem Lymphgewebe im Magen entstehen lassen, das dort normal nicht vorkommt; daraus entwickelt sich selten das <b>MALT-Lymphom</b>.</p>
-<p class="kt"><b>Merke:</b> Antrum-Typ → viel Säure → Ulcus duodeni. Korpus-Typ → wenig Säure → Karzinomrisiko.</p>
-<p><b>Typ C:</b> NSAR, ASS oder Galle, die nach einer Magenoperation zurückfließt, reizen die Schleimhaut direkt. Im Gewebe findet man wenig Entzündungszellen; deshalb heißt sie auch „reaktive Gastropathie“. <b>Seltene Formen:</b> lymphozytär (auch bei Zöliakie), eosinophil (Allergie) und granulomatös (Morbus Crohn, Sarkoidose).</p>
-<p class="kt"><b>Merke:</b> Granulome im Magen → an Morbus Crohn denken.</p>` },
-    { h: '4. Klinik', html: `<p>Die meisten chronischen Gastritiden machen <b>keine Beschwerden</b>. Wenn doch, klagen die Patienten über Druck oder Brennen in der Magengrube (Epigastrium), Völlegefühl, schnelle Sättigung, Übelkeit, Aufstoßen und wenig Appetit. Diese Beschwerden sind bei A, B und C gleich und erlauben keine Zuordnung.</p>
-<table><tr><th>Form</th><th>Hinweise</th><th>Warum</th></tr>
-<tr><td>Akute Gastritis</td><td>plötzlicher Schmerz, Erbrechen nach Alkohol oder Tabletten</td><td>frischer Schaden der Schleimhaut</td></tr>
-<tr><td>Erosive Gastritis</td><td>Kaffeesatzerbrechen, Teerstuhl, Blutarmut</td><td>viele kleine Defekte bluten; Säure färbt Blut schwarz</td></tr>
-<tr><td>Typ A</td><td>Müdigkeit, Blässe, glatte brennende Zunge (Hunter-Glossitis), Kribbeln in den Füßen, unsicherer Gang im Dunkeln</td><td>B12 fehlt für Blutbildung, Schleimhaut und Nervenhüllen (funikuläre Myelose)</td></tr>
-<tr><td>Typ B mit Ulkus</td><td>Nüchternschmerz, nachts, besser durch Essen (Duodenum) oder Schmerz nach dem Essen (Magen)</td><td>Säure trifft auf das offene Geschwür</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei Typ A sprechen Blut und Nerven, nicht der Magen. Kribbeln + große rote Zellen → B12 und an Typ A denken.</p>
-<p><b>Alarmzeichen</b> – bei ihnen wartet man nicht ab, sondern spiegelt zügig:</p>
-<ul><li>Schluckstörung oder schmerzhaftes Schlucken</li><li>ungewollter Gewichtsverlust</li><li>Blutarmut, Teerstuhl, Bluterbrechen</li><li>wiederholtes Erbrechen</li><li>tastbarer Tumor im Oberbauch, vergrößerter Lymphknoten über dem linken Schlüsselbein</li><li>neu aufgetretene Beschwerden ab etwa 50–55 Jahren</li><li>Magenkarzinom bei Eltern oder Geschwistern</li></ul>
-<p class="kt"><b>Merke:</b> Schlucken, Gewicht, Blut, Erbrechen, Tumor, Alter, Familie – ein Alarmzeichen genügt für die Magenspiegelung.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie klären drei Dinge: Ist es gefährlich? Gibt es einen Auslöser? Gibt es Zeichen einer Komplikation?</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Schmerz</td><td>„Wo genau tut es weh? Zeigen Sie es mir bitte mit einem Finger. Seit wann? Kam es plötzlich oder langsam? Ist es ein Druck, ein Brennen oder ein Krampf?“</td><td>plötzlich und vernichtend → Perforation</td></tr>
-<tr><td>Ausstrahlung</td><td>„Zieht der Schmerz in Brust, Arm, Kiefer, Rücken oder rechte Schulter? Wird er bei Belastung stärker? Haben Sie Luftnot oder schwitzen Sie?“</td><td>Herzinfarkt; Pankreatitis (Rücken); Galle (rechte Schulter)</td></tr>
-<tr><td>Essen</td><td>„Wird es durch Essen besser oder schlechter? Wachen Sie nachts davon auf?“</td><td>Ulkus</td></tr>
-<tr><td><b>Medikamente</b></td><td>„Nehmen Sie Schmerzmittel, auch ohne Rezept – Ibuprofen, Diclofenac, Aspirin? Wie viele, wie lange? Kortison, Blutverdünner, Antidepressiva?“</td><td>Typ C, Blutungsrisiko</td></tr>
-<tr><td>Genussmittel</td><td>„Wie viel Alkohol trinken Sie? Rauchen Sie?“</td><td>Auslöser; Rauchen verschlechtert die Eradikation</td></tr>
-<tr><td>Alarmzeichen</td><td>„Haben Sie ungewollt abgenommen? Bleibt Essen stecken? War der Stuhl schwarz wie Teer? Haben Sie Blut erbrochen?“</td><td>Karzinom, Blutung</td></tr>
-<tr><td>B12-Zeichen</td><td>„Kribbeln die Füße? Sind Sie im Dunkeln unsicher auf den Beinen? Brennt die Zunge?“</td><td>Typ A</td></tr>
-<tr><td>Vorgeschichte, Familie</td><td>„Hatten Sie schon ein Magengeschwür oder das Bakterium Helicobacter? Haben Sie eine Schilddrüsenkrankheit oder Diabetes? Gab es Magenkrebs in der Familie?“</td><td>Rezidiv, Typ A, Karzinomrisiko</td></tr>
-<tr><td>Vor dem Helicobacter-Test</td><td>„Haben Sie in den letzten vier Wochen Antibiotika oder in den letzten zwei Wochen einen Magensäureblocker genommen?“</td><td>falsch negativer Test</td></tr>
-<tr><td>Vor der Eradikation</td><td>„Welche Antibiotika hatten Sie schon? Haben Sie eine Penicillinallergie? Könnten Sie schwanger sein?“</td><td>Resistenz, Auswahl der Mittel</td></tr></table>
-<p class="kt"><b>Merke:</b> Pflichtfragen: Herzzeichen, NSAR/ASS, Alarmzeichen, Säureblocker und Antibiotika vor dem Test.</p>
-<p><b>Patientensprache:</b> „Epigastrium“ → „Magengrube“; „Gastroskopie“ → „Magenspiegelung“; „Eradikation“ → „das Bakterium vollständig entfernen“; „Protonenpumpenhemmer“ → „Magensäureblocker“. <b>In der Akte:</b> „Seit 3 Wochen brennender epigastrischer Schmerz ohne Ausstrahlung, keine Belastungsabhängigkeit. Ibuprofen 600 mg 3×/Tag seit 1 Monat. Kein Gewichtsverlust, keine Dysphagie, keine Meläna.“</p>
-<p class="kt"><b>Merke:</b> Nicht „Nehmen Sie Medikamente?“ fragen, sondern nach Schmerztabletten ohne Rezept – sonst fehlt der Auslöser in der Akte.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p>Bei der Gastritis selbst finden Sie oft nur einen leichten Druckschmerz. Sie untersuchen vor allem, um <b>etwas anderes</b> nicht zu übersehen.</p>
-<table><tr><th>Was</th><th>Wie</th><th>Bedeutung</th></tr>
-<tr><td>Vitalwerte</td><td>Puls, Blutdruck, Temperatur, Sättigung</td><td>schneller Puls, niedriger Blutdruck → Blutung oder Perforation</td></tr>
-<tr><td>Bindehaut, Haut, Zunge</td><td>Unterlid herabziehen, Zunge zeigen lassen</td><td>blass = Anämie; glatt und rot = B12-Mangel; weiße Flecken = Vitiligo</td></tr>
-<tr><td>Bauch abtasten</td><td>Patient flach, Knie angewinkelt; fern vom Schmerz beginnen, Magengrube zuletzt</td><td>weich mit Druckschmerz passt zur Gastritis; <b>bretthart</b> = Perforation → sofort Chirurgie</td></tr>
-<tr><td>Murphy-Zeichen</td><td>Druck unter dem rechten Rippenbogen, tief einatmen lassen</td><td>Schmerzstopp = Gallenblasenentzündung</td></tr>
-<tr><td>Lymphknoten</td><td>über dem linken Schlüsselbein tasten</td><td>Virchow-Knoten → Magenkarzinom</td></tr>
-<tr><td>Herz und Lunge</td><td>abhören</td><td>Infarkt, Pneumonie des Unterlappens</td></tr>
-<tr><td>Nerven bei Verdacht auf Typ A</td><td>Stimmgabel 128 Hz auf den Innenknöchel; Zehenstellung mit geschlossenen Augen; Romberg-Versuch; Reflexe</td><td>Vibration und Lagesinn gestört = Hinterstränge betroffen</td></tr>
-<tr><td>Rektale Untersuchung</td><td>nach Aufklärung, mit Handschuh; Farbe am Finger ansehen</td><td>Teerstuhl → obere Blutung</td></tr></table>
-<p class="kt"><b>Merke:</b> Weicher Bauch + Druckschmerz = passt zur Gastritis. Harter Bauch = keine Gastritis, sondern Notfall.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Gefährliches ausschließen.</b> Jeder Erwachsene mit akutem Oberbauchschmerz bekommt ein <b>EKG innerhalb von 10 Minuten</b>, bei Risiko auch Troponin. Der Hinterwandinfarkt liegt direkt auf dem Zwerchfell und tut im Magen weh. Das Labor umfasst Blutbild (Anämie, MCV), CRP, <b>Lipase</b> (Pankreatitis), Leberwerte und Bilirubin (Galle), Kreatinin und Elektrolyte; bei Frauen im gebärfähigen Alter einen Schwangerschaftstest. Eine Sonographie zeigt Gallensteine.</p>
-<p class="kt"><b>Merke:</b> Oberbauchschmerz: EKG vor Magentabletten.</p>
-<p><b>Schritt 2 – Spiegeln oder nur testen?</b> Ist die Patientin jung, ohne Alarmzeichen und ohne NSAR, genügt ein nicht invasiver H.-pylori-Test („test and treat“). Mit Alarmzeichen, im höheren Alter, bei anhaltenden Beschwerden oder Verdacht auf Typ A braucht man die <b>Ösophagogastroduodenoskopie (ÖGD)</b>. Dauern die Beschwerden erst wenige Tage und ist der Auslöser klar, darf man abwarten.</p>
-<p><b>ÖGD praktisch:</b></p>
-<ul><li><b>Wer veranlasst sie?</b> Der Stationsarzt oder Hausarzt; durchgeführt wird sie in der Endoskopie der Gastroenterologie.</li>
-<li><b>Vorher:</b> 6 Stunden nichts essen, klare Flüssigkeit bis 2 Stunden vorher. Aufklärung und schriftliche Einwilligung (Blutung, Perforation, Aspiration, Sedierung). Blutverdünner erfragen: Biopsien sind unter ASS erlaubt; direkte orale Antikoagulanzien lässt man nach Absprache meist nur am Morgen der Untersuchung weg.</li>
-<li><b>Währenddessen:</b> meist kurze Sedierung mit Propofol unter Überwachung, Dauer etwa 10 Minuten.</li>
-<li><b>Danach:</b> nüchtern bis zum vollen Wachsein; am selben Tag kein Auto fahren und keine Verträge unterschreiben; Begleitperson.</li></ul>
-<p class="kt"><b>Merke:</b> Vor der ÖGD: nüchtern, aufgeklärt, Blutverdünner geklärt, Begleitperson organisiert.</p>
-<p><b>Biopsien nach dem Sydney-System:</b> je zwei Proben aus Antrum und Korpus, dazu eine vom Angulus (dem Knick an der kleinen Kurvatur). Sie werden in <b>getrennt beschrifteten</b> Röhrchen verschickt, weil erst die Verteilung den Typ verrät. Dazu kommt je eine Probe aus Antrum und Korpus für den Urease-Schnelltest. Man biopsiert auch, wenn die Schleimhaut normal aussieht. Bei einem Magenulkus nimmt man mindestens acht Proben aus Rand und Grund.</p>
-<p class="kt"><b>Merke:</b> Immer Antrum <b>und</b> Korpus, getrennt beschriftet. Ohne Gewebe keine Diagnose „Gastritis“.</p>
-<p><b>H.-pylori-Tests im Vergleich:</b></p>
-<table><tr><th>Test</th><th>Prinzip</th><th>Wofür?</th></tr>
-<tr><td>Histologie</td><td>Bakterien nach Spezialfärbung im Gewebe sehen</td><td>bei jeder ÖGD; zeigt zugleich Atrophie, Metaplasie, Tumor</td></tr>
-<tr><td>Urease-Schnelltest</td><td>Urease der Probe färbt ein Röhrchen um</td><td>Ergebnis nach Minuten bis 24 Stunden</td></tr>
-<tr><td>Kultur oder PCR</td><td>Bakterien anzüchten bzw. Resistenzgene suchen</td><td>nach Therapieversagen</td></tr>
-<tr><td><b>13C-Harnstoff-Atemtest</b></td><td>markierter Harnstoff wird gespalten, markiertes CO₂ ausgeatmet; nicht radioaktiv</td><td>Erstnachweis und <b>Erfolgskontrolle</b></td></tr>
-<tr><td><b>Stuhlantigentest</b></td><td>Bakterieneiweiß im Stuhl (monoklonale Antikörper)</td><td>Erstnachweis und <b>Erfolgskontrolle</b></td></tr>
-<tr><td>IgG-Serologie</td><td>Antikörper im Blut</td><td>zeigt nur früheren Kontakt; <b>nie</b> zur Erfolgskontrolle. Hilfreich nur, wenn andere Tests durch Blutung oder PPI unsicher sind</td></tr></table>
-<p><b>Falsch negativ</b> werden die Tests, wenn wenig Bakterien da sind: Protonenpumpenhemmer (PPI) mindestens 2 Wochen und Antibiotika mindestens 4 Wochen vorher weglassen; auch eine frische Blutung stört. <b>Wie viele Tests?</b> Ideal sind zwei verschiedene positive Tests. Bei Ulcus duodeni oder bei Bakterien in der Histologie mit chronisch-aktiver Gastritis reicht einer.</p>
-<p class="kt"><b>Merke:</b> PPI 2 Wochen, Antibiotika 4 Wochen Pause. Kontrolle mit Atem- oder Stuhltest, nie mit Antikörpern.</p>
-<p><b>Verdacht auf Typ A:</b> Blutbild (MCV hoch, bei Eisenmangel auch normal oder niedrig), Vitamin B12, im Graubereich Holotranscobalamin ↓ und Methylmalonsäure ↑, Ferritin, Gastrin ↑ (nüchtern, ohne PPI), <b>Parietalzell-Antikörper</b> (bei etwa 90 % positiv, aber unspezifisch) und <b>Intrinsic-Faktor-Antikörper</b> (seltener, dafür fast beweisend), TSH wegen der Schilddrüse. Eine ÖGD gehört zur Erstdiagnose dazu.</p>
-<p class="kt"><b>Merke:</b> Parietalzell-Antikörper = empfindlich. Intrinsic-Faktor-Antikörper = beweisend.</p>
-<p><b>Den Befund lesen:</b> „Chronisch-aktive, antrumbetonte Gastritis mit H. pylori“ bedeutet: Lymphozyten und Plasmazellen (chronisch) plus Neutrophile (aktiv) – das ist Typ B. „Korpusbetonte Atrophie mit ECL-Zell-Hyperplasie“ ist Typ A. <b>OLGA</b> (Atrophie) und <b>OLGIM</b> (intestinale Metaplasie) geben das Krebsrisiko in Stufen von 0 bis IV an.</p>
-<p class="kt"><b>Merke:</b> Chronisch = Lymphozyten, aktiv = Neutrophile. OLGA/OLGIM III und IV = Risikogruppe mit Kontrollen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Schmerz in der Magengrube hat Ursachen im Magen, daneben und darüber. Ordnen Sie zuerst nach Gefahr, dann nach Häufigkeit.</p>
-<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td><b>Gastritis</b></td><td>Druck oder Brennen, weicher Bauch, Auslöser wie NSAR; Beweis nur durch Biopsie</td></tr>
-<tr><td><b>Hinterwandinfarkt</b></td><td>Schwitzen, Luftnot, Belastung, Diabetes; ST-Hebung in II, III, aVF, Troponin ↑</td></tr>
-<tr><td><b>Ulkus mit Perforation</b></td><td>schlagartiger Schmerz, brettharter Bauch, freie Luft im CT</td></tr>
-<tr><td>Unkompliziertes Ulkus</td><td>rhythmischer Schmerz (nüchtern oder nach dem Essen); nur in der ÖGD von Gastritis zu trennen</td></tr>
-<tr><td>Akute Pankreatitis</td><td>gürtelförmig in den Rücken, Erbrechen, Lipase über dem Dreifachen der Norm</td></tr>
-<tr><td>Gallenkolik, Cholezystitis</td><td>rechter Oberbauch, wellenförmig, nach fettem Essen; Murphy positiv, Sonographie mit Steinen</td></tr>
-<tr><td>Refluxkrankheit</td><td>Sodbrennen, saures Aufstoßen, schlimmer im Liegen und beim Bücken</td></tr>
-<tr><td><b>Magenkarzinom</b></td><td>Gewichtsverlust, Anämie, Ekel vor Fleisch, frühe Sättigung; Biopsie</td></tr>
-<tr><td>Funktionelle Dyspepsie</td><td>Beschwerden seit Monaten, ÖGD und Labor ohne erklärenden Befund</td></tr>
-<tr><td>Mesenterialischämie</td><td>Vorhofflimmern, stärkster Schmerz bei weichem Bauch, Laktat ↑</td></tr></table>
-<p class="kt"><b>Merke:</b> Übersehen darf man nicht: Infarkt, Perforation, Pankreatitis, Mesenterialischämie, Karzinom.</p>
-<p><b>Typ A oder Typ B?</b> – die beliebteste Abgrenzung in der Prüfung:</p>
+<tr><td>Ursache</td><td><b>A</b>utoimmun</td><td><b>B</b>akteriell: H. pylori</td><td><b>C</b>hemisch: NSAR, ASS, Galle</td></tr>
+<tr><td>Häufigkeit</td><td>Etwa 5 %</td><td>Am häufigsten (60–90 %)</td><td>Etwa 10–30 %</td></tr>
+<tr><td>Ort</td><td>Korpus, Fundus</td><td>Beginnt im Antrum, steigt auf</td><td>Vor allem Antrum</td></tr>
+<tr><td>Säure</td><td><b>Keine</b></td><td>Erst eher viel, später wenig</td><td>Normal</td></tr>
+<tr><td>Folgen</td><td>B12-Mangel, NET, Karzinom; <b>keine Ulzera</b></td><td>Ulkus, Karzinom, MALT-Lymphom</td><td>Erosion, Ulkus, Blutung</td></tr></table>
+<p><b>Typ A – die Kette:</b></p>
+<ol><li>Das Immunsystem zerstört die Belegzellen, die Säure fehlt.</li>
+<li>Das Antrum schüttet deshalb immer mehr Gastrin aus (Hypergastrinämie).</li>
+<li>Gastrin lässt ECL-Zellen wachsen: Es entstehen kleine <b>neuroendokrine Tumoren (NET)</b>.</li>
+<li>Ohne Intrinsic-Faktor wird B12 nicht aufgenommen: <b>perniziöse Anämie</b> und Nervenschäden, wegen des Leberspeichers erst nach Jahren.</li>
+<li>Ohne Säure fehlt auch Eisen, bei Jüngeren oft das erste Zeichen.</li></ol>
+<p>Oft dabei: Hashimoto-Thyreoiditis, Typ-1-Diabetes, Vitiligo.</p>
+<p><b>Typ B:</b> Man steckt sich meist als Kind in der Familie an. Das Enzym <b>Urease</b> macht Ammoniak, das die Säure um das Bakterium neutralisiert. Zwei Wege:</p>
+<ul><li><b>Antrum entzündet:</b> mehr Gastrin → mehr Säure → <b>Ulcus duodeni</b>.</li>
+<li><b>Korpus entzündet:</b> weniger Säure → Atrophie → intestinale Metaplasie → Dysplasie → <b>Magenkarzinom</b> (Correa-Kaskade, über Jahrzehnte).</li></ul>
+<p>Etwa 10–15 % der Infizierten bekommen ein Geschwür, etwa 1 % ein Karzinom.</p>
+<p class="kt"><b>Merke:</b> A = autoimmun, oben, keine Säure. B = Bakterium, unten, Ulkus. C = Chemie.</p>` },
+    { h: '4. Klinik', html: `<p>Meist macht chronische Gastritis <b>keine Beschwerden</b>. Sonst: Druck oder Brennen in der Magengrube (Epigastrium), Völlegefühl, frühe Sättigung, Übelkeit. Das ist bei A, B und C gleich.</p>
+<table><tr><th>Form</th><th>Hinweis</th><th>Warum?</th></tr>
+<tr><td>Akut</td><td>Plötzlicher Schmerz, Erbrechen nach Alkohol oder Tabletten</td><td>Frischer Schaden</td></tr>
+<tr><td>Erosiv</td><td>Kaffeesatzerbrechen, Teerstuhl, Blutarmut</td><td>Säure färbt Blut schwarz</td></tr>
+<tr><td>Typ A</td><td>Blässe, glatte brennende Zunge, Kribbeln in den Füßen, unsicherer Gang im Dunkeln</td><td>B12 fehlt für Blut und Nerven (funikuläre Myelose)</td></tr>
+<tr><td>Typ B mit Ulkus</td><td>Schmerz nüchtern und nachts (Duodenum) oder nach dem Essen (Magen)</td><td>Säure trifft das Geschwür</td></tr></table>
+<p><b>Alarmzeichen:</b></p>
+<ul><li>Schluckstörung oder Schmerz beim Schlucken</li>
+<li>ungewollter Gewichtsverlust</li>
+<li>Blutarmut, Teerstuhl, Bluterbrechen</li>
+<li>wiederholtes Erbrechen</li>
+<li>tastbarer Tumor, Lymphknoten über dem linken Schlüsselbein</li>
+<li>neue Beschwerden ab etwa 50–55 Jahren</li>
+<li>Magenkarzinom bei Eltern oder Geschwistern</li></ul>
+<p class="kt"><b>Merke:</b> Ein einziges Alarmzeichen genügt für eine zügige Magenspiegelung.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wo genau tut es weh? Seit wann? Plötzlich oder langsam?“</td><td>Plötzlich und vernichtend: Perforation</td></tr>
+<tr><td>„Zieht der Schmerz in Brust, Arm, Kiefer, Rücken oder Schulter? Luftnot, Schwitzen?“</td><td>Herzinfarkt; Rücken: Pankreatitis; rechte Schulter: Galle</td></tr>
+<tr><td>„Wird es durch Essen besser oder schlechter? Wachen Sie nachts auf?“</td><td>Ulkus</td></tr>
+<tr><td>„Nehmen Sie Schmerzmittel, <b>auch ohne Rezept</b>, z. B. Ibuprofen, Aspirin? Kortison, Blutverdünner?“</td><td>Typ C, Blutungsrisiko</td></tr>
+<tr><td>„Trinken Sie Alkohol? Rauchen Sie?“</td><td>Auslöser; Rauchen verschlechtert die Eradikation</td></tr>
+<tr><td>„Abgenommen? Bleibt Essen stecken? War der Stuhl schwarz wie Teer? Blut erbrochen?“</td><td>Karzinom, Blutung</td></tr>
+<tr><td>„Kribbeln die Füße? Sind Sie im Dunkeln unsicher? Brennt die Zunge?“</td><td>Typ A</td></tr>
+<tr><td>„Hatten Sie schon ein Geschwür oder Helicobacter? Schilddrüsenkrankheit? Magenkrebs in der Familie?“</td><td>Rückfall, Typ A, Karzinomrisiko</td></tr>
+<tr><td>„Antibiotika in den letzten vier Wochen? Magensäureblocker in den letzten zwei Wochen?“</td><td>Test falsch negativ</td></tr>
+<tr><td>„Penicillinallergie? Schwanger? Welche Antibiotika hatten Sie schon?“</td><td>Wahl der Mittel, Resistenz</td></tr></table>
+<p class="kt"><b>Merke:</b> Gezielt nach Schmerztabletten ohne Rezept fragen, sonst fehlt der Auslöser.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Schneller Puls und niedriger Blutdruck sprechen für Blutung oder Perforation.</li>
+<li><b>Ansehen:</b> blasse Bindehaut = Anämie, glatte rote Zunge = B12-Mangel, weiße Hautflecken = Vitiligo.</li>
+<li><b>Bauch:</b> Knie anwinkeln, fern vom Schmerz beginnen. Weich passt zur Gastritis, <b>bretthart</b> heißt Perforation.</li>
+<li><b>Murphy-Zeichen:</b> Schmerzstopp beim Einatmen unter Druck rechts = Gallenblasenentzündung.</li>
+<li><b>Lymphknoten</b> über dem linken Schlüsselbein: Virchow-Knoten = Magenkarzinom.</li>
+<li><b>Herz und Lunge</b> abhören: Infarkt? Pneumonie?</li>
+<li><b>Bei Verdacht auf Typ A:</b> Stimmgabel (128 Hz) am Innenknöchel, Lagesinn, Romberg-Versuch, Reflexe.</li>
+<li><b>Rektal</b> nach Aufklärung: Teerstuhl = obere Blutung.</li></ol>
+<p class="kt"><b>Merke:</b> Ein harter Bauch ist keine Gastritis, sondern ein Notfall.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Gefährliches ausschließen:</b></p>
+<ul><li><b>EKG innerhalb von 10 Minuten</b>, bei Risiko Troponin. Der Hinterwandinfarkt liegt auf dem Zwerchfell und schmerzt im Oberbauch.</li>
+<li><b>Labor:</b> Blutbild mit MCV, CRP, Lipase, Leberwerte, Bilirubin, Kreatinin, Elektrolyte, ggf. Schwangerschaftstest.</li>
+<li><b>Sonographie:</b> Gallensteine?</li></ul>
+<p><b>Schritt 2 – Testen oder spiegeln?</b></p>
+<table><tr><th>Situation</th><th>Vorgehen</th></tr>
+<tr><td>Wenige Tage, klarer Auslöser</td><td>Abwarten erlaubt</td></tr>
+<tr><td>Jung, keine Alarmzeichen, keine NSAR</td><td>Nicht invasiver H.-pylori-Test („test and treat“)</td></tr>
+<tr><td>Alarmzeichen, höheres Alter, anhaltende Beschwerden, Verdacht auf Typ A</td><td><b>Ösophagogastroduodenoskopie (ÖGD)</b></td></tr></table>
+<ul><li><b>Vor der ÖGD:</b> 6 Stunden nichts essen, klare Flüssigkeit bis 2 Stunden vorher, schriftliche Einwilligung. ASS darf weiterlaufen, andere Blutverdünner absprechen.</li>
+<li><b>Danach:</b> am selben Tag kein Auto fahren, Begleitperson.</li>
+<li><b>Biopsien (Sydney-System):</b> je zwei aus Antrum und Korpus, eine vom Angulus, <b>getrennt beschriftet</b>. Die Verteilung zeigt den Typ. Auch bei normaler Schleimhaut biopsieren.</li>
+<li><b>Magenulkus:</b> mindestens acht Proben aus Rand und Grund.</li></ul>
+<table><tr><th>H.-pylori-Test</th><th>Wofür?</th></tr>
+<tr><td>Histologie</td><td>Bei jeder ÖGD; zeigt auch Atrophie, Metaplasie, Tumor</td></tr>
+<tr><td>Urease-Schnelltest (Biopsie)</td><td>Ergebnis nach Minuten bis 24 Stunden</td></tr>
+<tr><td>Kultur, PCR</td><td>Resistenz nach Therapieversagen</td></tr>
+<tr><td><b>13C-Harnstoff-Atemtest</b> (misst CO₂), <b>Stuhlantigentest</b></td><td>Erstnachweis und <b>Erfolgskontrolle</b></td></tr>
+<tr><td>IgG-Serologie</td><td>Zeigt nur früheren Kontakt; <b>nie</b> zur Erfolgskontrolle</td></tr></table>
+<p><b>Falsch negativ</b> bei wenigen Bakterien: PPI mindestens 2 Wochen, Antibiotika mindestens 4 Wochen vorher weglassen. Auch eine frische Blutung stört.</p>
+<p><b>Wie viele Tests?</b> Ideal sind zwei verschiedene positive. Einer reicht bei Ulcus duodeni oder Bakterien in der Histologie mit chronisch-aktiver Gastritis.</p>
+<p><b>Verdacht auf Typ A:</b> MCV, B12, Ferritin, Gastrin (↑), TSH und ÖGD. Parietalzell-Antikörper sind empfindlich (etwa 90 %), Intrinsic-Faktor-Antikörper fast beweisend.</p>
+<p><b>Befund lesen:</b> chronisch = Lymphozyten, aktiv = Neutrophile. <b>OLGA</b> (Atrophie) und <b>OLGIM</b> (Metaplasie) geben das Krebsrisiko an: Stufe 0 bis IV.</p>
+<p class="kt"><b>Merke:</b> EKG vor Magentabletten. Biopsien immer aus Antrum <b>und</b> Korpus.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th></tr>
+<tr><td><b>Gastritis</b></td><td>Druck, Brennen, weicher Bauch; Beweis nur durch Biopsie</td></tr>
+<tr><td><b>Hinterwandinfarkt</b></td><td>Schwitzen, Luftnot, Diabetes; ST-Hebung in II, III, aVF, Troponin ↑</td></tr>
+<tr><td><b>Perforation</b></td><td>Schlagartiger Schmerz, brettharter Bauch, freie Luft im CT</td></tr>
+<tr><td><b>Akute Pankreatitis</b></td><td>Gürtelförmig in den Rücken, Lipase über dem Dreifachen der Norm</td></tr>
+<tr><td><b>Mesenterialischämie</b></td><td>Vorhofflimmern, stärkster Schmerz bei weichem Bauch, Laktat ↑</td></tr>
+<tr><td><b>Magenkarzinom</b></td><td>Gewichtsverlust, Anämie, frühe Sättigung</td></tr>
+<tr><td>Ulkus</td><td>Schmerz nüchtern oder nach dem Essen; ÖGD</td></tr>
+<tr><td>Gallenkolik, Cholezystitis</td><td>Rechter Oberbauch, nach fettem Essen; Sonographie</td></tr>
+<tr><td>Refluxkrankheit</td><td>Sodbrennen im Liegen</td></tr>
+<tr><td>Funktionelle Dyspepsie</td><td>Seit Monaten, ÖGD und Labor ohne erklärenden Befund</td></tr></table>
 <table class="mix"><tr><th>Merkmal</th><th>Typ A</th><th>Typ B</th></tr>
-<tr><td>Ort</td><td>Korpus/Fundus, Antrum frei</td><td>Antrum, später aufsteigend</td></tr>
-<tr><td>Gastrin</td><td>stark ↑</td><td>normal oder leicht ↑</td></tr>
-<tr><td>Ulkus</td><td>nein („ohne Säure kein Ulkus“)</td><td>ja</td></tr>
-<tr><td>Anämie</td><td>makrozytär (B12), auch Eisenmangel</td><td>mikrozytär durch Blutung oder Eisenmangel</td></tr>
-<tr><td>Tumor</td><td>NET Typ 1, Karzinom</td><td>Karzinom, MALT-Lymphom</td></tr>
+<tr><td>Gastrin</td><td>Stark ↑</td><td>Normal oder leicht ↑</td></tr>
+<tr><td>Ulkus</td><td>Nein</td><td>Ja</td></tr>
+<tr><td>Anämie</td><td>Makrozytär (B12), auch Eisenmangel</td><td>Mikrozytär (Blutung, Eisenmangel)</td></tr>
 <tr><td>Therapie</td><td>B12 lebenslang</td><td>Eradikation</td></tr></table>
-<p class="kt"><b>Merke:</b> Typ A: Gastrin hoch, B12 niedrig, kein Ulkus. Typ B: Bakterium, Ulkus, heilbar.</p>` },
-    { h: '9. Therapie', html: `<p><b>Akute Gastritis:</b> Entscheidend ist, den Auslöser zu stoppen: kein Alkohol, kein Nikotin, NSAR absetzen. Kurz nüchtern bleiben oder leichte Kost, solange Übelkeit besteht, Flüssigkeit ersetzen. Gegen die Säure hilft ein <b>Protonenpumpenhemmer (PPI)</b>, zum Beispiel Pantoprazol 40 mg 1×/Tag, etwa 30 Minuten vor dem Frühstück, für etwa 2 (bis 4) Wochen. Warum vor dem Essen? PPI blockieren nur Pumpen, die gerade arbeiten, und die Mahlzeit schaltet sie ein. Bei leichten Beschwerden genügt ein Antazidum bei Bedarf. Gegen Schmerzen eignet sich Paracetamol, höchstens 4 × 1 g am Tag und nicht bei schwerer Leberkrankheit.</p>
-<p class="kt"><b>Merke:</b> Auslöser weg, PPI 30 Minuten vor dem Frühstück, und ein festes Enddatum für den PPI aufschreiben.</p>
-<p><b>Typ B – die Eradikation:</b> H. pylori sitzt geschützt im Schleim und wird schnell resistent. Deshalb braucht man mehrere Mittel gleichzeitig. Der PPI ist dabei mehr als ein Magenschutz: In weniger saurer Umgebung wirken die Antibiotika besser. Weil in Deutschland mindestens jeder zehnte Stamm gegen Clarithromycin resistent ist, gilt die alte Dreifachtherapie nicht mehr als erste Wahl.</p>
-<table><tr><th>Schema</th><th>Dosis</th><th>Dauer</th><th>Stellenwert</th></tr>
-<tr><td><b>Bismut-Quadrupeltherapie</b></td><td>Kombinationskapsel (Bismut 140 mg, Metronidazol 125 mg, Tetracyclin 125 mg): <b>3 Kapseln 4×/Tag</b> nach den Mahlzeiten und zur Nacht + Omeprazol 20 mg 2×/Tag</td><td>mindestens 10 Tage</td><td><b>bevorzugte Erstlinie</b> <span class="tag new">NEU</span></td></tr>
-<tr><td>Concomitant-Therapie</td><td>PPI + Amoxicillin 1 g + Clarithromycin 500 mg + Metronidazol 500 mg, alles 2×/Tag</td><td>14 Tage</td><td>Ausweichschema, wenn Bismut nicht möglich ist</td></tr>
-<tr><td>Standard-Tripeltherapie</td><td>PPI + Clarithromycin 500 mg + Amoxicillin 1 g, alles 2×/Tag</td><td>14 Tage</td><td>nur bei nachgewiesener Empfindlichkeit; Zweitlinie</td></tr>
-<tr><td>Levofloxacin-Tripeltherapie</td><td>PPI + Levofloxacin + Amoxicillin</td><td>14 Tage</td><td>Zweitlinie, möglichst nach Resistenztest</td></tr></table>
-<p class="kt"><b>Merke:</b> Erstlinie: PPI + Bismut + Metronidazol + Tetracyclin, mindestens 10 Tage. Tripeltherapie nur, wenn der Keim nachweislich empfindlich ist.</p>
-<p><b>Sicherheit – was vor dem Rezept geprüft wird:</b></p>
-<table><tr><th>Mittel</th><th>Nicht geben bei</th><th>Nebenwirkung und Beratung</th></tr>
-<tr><td>Bismut</td><td>schwerer Nierenschwäche, Schwangerschaft</td><td>Stuhl und Zunge werden <b>schwarz</b> – harmlos, vorher sagen</td></tr>
-<tr><td>Tetracyclin</td><td>Schwangerschaft, Stillzeit, Kindern (Zähne und Knochen), schwerer Leberkrankheit</td><td>Sonnenschutz; nicht zusammen mit Milch, Eisen oder Antazida, die es binden; im Sitzen mit viel Wasser schlucken</td></tr>
-<tr><td>Metronidazol</td><td>erstes Trimenon; Vorsicht bei Nervenkrankheit</td><td>metallischer Geschmack; <b>kein Alkohol</b> während der Therapie und einige Tage danach; verstärkt Phenprocoumon → INR kontrollieren</td></tr>
-<tr><td>Clarithromycin</td><td><b>Simvastatin</b> (Muskelzerfall), langer QT-Zeit</td><td>hemmt Leberenzyme: höhere Spiegel vieler Mittel, auch direkter Antikoagulanzien</td></tr>
+<p class="kt"><b>Merke:</b> Nie übersehen: Infarkt, Perforation, Pankreatitis, Mesenterialischämie, Karzinom.</p>` },
+    { h: '9. Therapie', html: `<p><b>Akute Gastritis:</b></p>
+<ul><li>Auslöser stoppen: kein Alkohol, kein Nikotin, keine NSAR.</li>
+<li><b>Pantoprazol 40 mg 1×/d</b>, 30 Minuten vor dem Frühstück, etwa 2 (bis 4) Wochen. PPI blockieren nur arbeitende Pumpen, und Essen schaltet sie ein.</li>
+<li>Leichte Beschwerden: Antazidum bei Bedarf.</li>
+<li>Schmerz: Paracetamol, höchstens 4 × 1 g am Tag, nicht bei schwerer Leberkrankheit.</li></ul>
+<p><b>Typ B – Eradikation:</b> Mehrere Mittel zusammen, weil H. pylori schnell resistent wird. Der PPI hilft mit, denn bei weniger Säure wirken Antibiotika besser.</p>
+<table><tr><th>Schema</th><th>Dosis</th><th>Dauer</th></tr>
+<tr><td><b>Bismut-Quadrupeltherapie</b> – Erstlinie <span class="tag new">NEU</span></td><td>Kapsel (Bismut 140 mg, Metronidazol 125 mg, Tetracyclin 125 mg): <b>3 Kapseln 4×/d</b> nach dem Essen und zur Nacht + Omeprazol 20 mg 2×/d</td><td>≥ 10 Tage</td></tr>
+<tr><td><b>Concomitant-Therapie</b> – wenn Bismut nicht geht</td><td>PPI + Amoxicillin 1 g + Clarithromycin 500 mg + Metronidazol 500 mg, alles 2×/d</td><td>14 Tage</td></tr>
+<tr><td><b>Tripeltherapie</b> – nur bei nachgewiesener Empfindlichkeit</td><td>PPI + Clarithromycin 500 mg + Amoxicillin 1 g, alles 2×/d</td><td>14 Tage</td></tr>
+<tr><td><b>Levofloxacin-Tripeltherapie</b> – Zweitlinie</td><td>PPI + Levofloxacin + Amoxicillin, möglichst nach Resistenztest</td><td>14 Tage</td></tr></table>
+<table><tr><th>Mittel</th><th>Nicht geben bei</th><th>Beachten</th></tr>
+<tr><td>Bismut</td><td>Schwerer Nierenschwäche, Schwangerschaft</td><td>Stuhl und Zunge werden schwarz</td></tr>
+<tr><td>Tetracyclin</td><td>Schwangerschaft, Stillzeit, Kindern, schwerer Leberkrankheit</td><td>Sonnenschutz; nicht mit Milch, Eisen, Antazida</td></tr>
+<tr><td>Metronidazol</td><td>Erstem Trimenon; Vorsicht bei Nervenkrankheit</td><td>Kein Alkohol, auch einige Tage danach; verstärkt Phenprocoumon: INR kontrollieren</td></tr>
+<tr><td>Clarithromycin</td><td>Simvastatin (Muskelzerfall), langer QT-Zeit</td><td>Erhöht Spiegel vieler Mittel, auch direkter Antikoagulanzien</td></tr>
 <tr><td>Amoxicillin</td><td>Penicillinallergie</td><td>Ausschlag, Durchfall</td></tr>
 <tr><td>Levofloxacin</td><td>Sehnenkrankheit, Epilepsie, Aortenaneurysma, langer QT-Zeit</td><td>Sehnenriss, Verwirrtheit</td></tr></table>
-<p>Der häufigste Grund für ein Scheitern neben der Resistenz ist die unvollständige Einnahme: Zwölf Kapseln am Tag sind viel. Ein Tablettenplan und das Gespräch vorher sind deshalb Teil der Therapie.</p>
-<p class="kt"><b>Merke:</b> Vor der Eradikation: Schwangerschaft, Penicillinallergie, Niere, Leber, Statin, Blutverdünner. Schwarzen Stuhl ankündigen.</p>
-<p><b>Wer wird getestet und behandelt?</b> Jedem Infizierten kann man die Behandlung anbieten. Besonders wichtig ist sie bei Ulkus, MALT-Lymphom (unabhängig vom Stadium immer zuerst Eradikation), nach Entfernung eines Magenfrühkarzinoms, bei Magenkarzinom in der Familie, vor Dauertherapie mit ASS oder NSAR bei erhöhtem Ulkusrisiko, bei Immunthrombozytopenie (ITP), ungeklärtem Eisenmangel und Dyspepsie.</p>
-<p><b>Erfolg kontrollieren:</b> frühestens <b>4 Wochen</b> nach dem letzten Antibiotikum und mindestens <b>2 Wochen</b> ohne PPI, mit Atem- oder Stuhltest. Ist ohnehin eine Kontroll-ÖGD nötig (Magenulkus, MALT-Lymphom, blutendes Ulkus), geschieht es per Biopsie. Versagt die erste Therapie, folgt ein Resistenztest; nach zwei Fehlschlägen übernimmt ein Spezialist.</p>
-<p class="kt"><b>Merke:</b> 4 und 2: vier Wochen nach Antibiotikum, zwei Wochen ohne PPI. Ohne Kontrolle ist die Eradikation nicht abgeschlossen.</p>
-<p><b>Typ A:</b> Die Zellen wachsen nicht nach, man ersetzt, was fehlt: <b>Vitamin B12 lebenslang</b>. Bei Nervenzeichen immer als Spritze und sofort, z. B. Hydroxocobalamin 1000 µg i. m., anfangs täglich, dann in größeren Abständen, zuletzt etwa alle 3 Monate (Schema → Thema Vitamin-B12-Mangel). Am Anfang Kalium kontrollieren, weil neue Blutzellen es verbrauchen. Ohne neurologische Zeichen ist auch hoch dosiertes B12 als Tablette möglich. Eisen bei Mangel, H. pylori mitbehandeln. <b>Einen PPI braucht dieser Patient nicht</b> – sein Magen macht keine Säure.</p>
-<p class="kt"><b>Merke:</b> Typ A: B12 lebenslang, bei Nervenzeichen sofort als Spritze. Säureblocker sind sinnlos.</p>
-<p><b>Typ C:</b> NSAR absetzen. Geht das nicht, PPI dazu, sobald ein weiterer Risikofaktor besteht (früheres Ulkus, Blutverdünner, ASS, schwere Begleiterkrankung). Bei Gallereflux versucht man Colestyramin oder Prokinetika; der Nutzen ist begrenzt.</p>
-<p><b>Stressulkusprophylaxe:</b> PPI nur bei Intensivpatienten mit hohem Risiko – Beatmung über 48 Stunden, Gerinnungsstörung, Schock. Auf der Normalstation gibt es dafür keinen Grund. Auf Station sehen Sie viele Patienten, die „zum Schutz“ dauerhaft PPI bekommen: Fragen Sie bei jeder Entlassung, ob das noch nötig ist. Nach langer Einnahme schleicht man aus, weil die Säure sonst vorübergehend überschießt.</p>
-<p class="kt"><b>Merke:</b> Jeder PPI braucht einen Grund und ein Ende.</p>
-<p><b>Kontrollspiegelungen:</b> Bei fortgeschrittener Atrophie oder Metaplasie (OLGA/OLGIM III/IV) alle 3 Jahre; bei Autoimmungastritis etwa alle 3–5 Jahre. Geringe Veränderungen nur im Antrum brauchen ohne weitere Risiken keine Kontrolle.</p>
-<p class="kt"><b>Merke:</b> Nicht jede Gastritis wird nachgespiegelt – nur die Risikogruppe, etwa alle 3 Jahre.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Wer behandelt wo?</b> Die meisten Patienten bleiben beim <b>Hausarzt</b>; er testet, behandelt und überweist zur ambulanten ÖGD beim Gastroenterologen. In die Klinik gehören Patienten mit Blutung, starken Schmerzen, anhaltendem Erbrechen oder schwerer Anämie.</p>
-<p class="kt"><b>Merke:</b> Unkomplizierte Gastritis = ambulant. Blutung, harter Bauch, Kreislauf instabil = Klinik.</p>
-<p><b>Schritt 1 – Triage in der Notaufnahme:</b> „Magenschmerzen“ werden wie Brustschmerz behandelt, bis das EKG vorliegt. Sie lassen es innerhalb von 10 Minuten schreiben und schauen es selbst an.</p>
-<p><b>Schritt 2 – Zugang, Labor, Schmerz:</b> Sie ordnen Blutbild, Lipase, Leberwerte, CRP, Kreatinin und Troponin an. Metamizol 1 g als Kurzinfusion über 15 Minuten lindert auch Krämpfe; vorher nach Allergie und Blutbildstörung fragen, weil es selten eine Agranulozytose und bei schneller Gabe einen Blutdruckabfall auslöst. Schmerzmittel verschleiern die Diagnose nicht. NSAR sind hier tabu.</p>
-<p><b>Schritt 3 – Entscheidung:</b></p>
+<ul><li><b>Wen behandeln?</b> Jedem Infizierten anbieten. Besonders bei Ulkus, MALT-Lymphom, nach Magenfrühkarzinom, Magenkarzinom in der Familie, vor Dauertherapie mit ASS oder NSAR, bei ITP und ungeklärtem Eisenmangel.</li>
+<li><b>Erfolg prüfen:</b> frühestens <b>4 Wochen</b> nach dem Antibiotikum und <b>2 Wochen</b> ohne PPI, mit Atem- oder Stuhltest.</li>
+<li><b>Versagen:</b> Resistenztest; nach zwei Fehlschlägen zum Spezialisten.</li></ul>
+<p><b>Typ A:</b> Vitamin B12 <b>lebenslang</b>. Bei Nervenzeichen sofort als Spritze: Hydroxocobalamin 1000 µg i. m., anfangs täglich, zuletzt etwa alle 3 Monate. Anfangs Kalium kontrollieren. PPI sind sinnlos: Es gibt keine Säure.</p>
+<p><b>Typ C:</b> NSAR absetzen. Geht das nicht, bei weiterem Risikofaktor (früheres Ulkus, Blutverdünner, ASS, schwere Krankheit) PPI dazugeben.</p>
+<p><b>Stressulkusprophylaxe:</b> nur auf der Intensivstation bei hohem Risiko: Beatmung über 48 Stunden, Gerinnungsstörung, Schock.</p>
+<p><b>Kontroll-ÖGD:</b> OLGA/OLGIM III/IV alle 3 Jahre, Typ A etwa alle 3–5 Jahre.</p>
+<p class="kt"><b>Merke:</b> Jeder PPI braucht einen Grund und ein Ende.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Unkomplizierte Fälle behandelt der <b>Hausarzt</b>. In die Klinik gehören Blutung, starke Schmerzen, anhaltendes Erbrechen und schwere Anämie.</p>
+<ol><li><b>Triage:</b> EKG in 10 Minuten schreiben und selbst ansehen.</li>
+<li><b>Zugang, Labor, Schmerz:</b> Metamizol 1 g als Kurzinfusion über 15 Minuten. Vorher nach Allergie und Blutbildstörung fragen (selten Agranulozytose). Keine NSAR.</li>
+<li><b>Oberarzt sofort anrufen</b> bei Infarktverdacht, hartem Bauch, Blutung oder Kreislaufproblem.</li>
+<li><b>ÖGD aufklären:</b> „Wir schauen mit einem dünnen Schlauch mit Kamera in Ihren Magen und nehmen Proben. Selten gibt es Blutungen, Verletzungen oder Atemprobleme.“</li>
+<li><b>Eradikation erklären:</b> „Nehmen Sie alle Kapseln, auch wenn es Ihnen besser geht. Der Stuhl wird schwarz, das ist normal. Bei Schwindel oder Bluterbrechen kommen Sie sofort.“</li>
+<li><b>Histologie</b> kommt nach Tagen. Wer die Probe veranlasst, sorgt dafür, dass der Befund gelesen und mitgeteilt wird.</li>
+<li><b>Arztbrief:</b> Befund, Schema mit Enddatum, Datum der Erfolgskontrolle, PPI-Pause, NSAR meiden.</li></ol>
 <table><tr><th>Befund</th><th>Vorgehen</th></tr>
-<tr><td>EKG und Labor normal, Bauch weich, keine Alarmzeichen</td><td>nach Hause mit PPI, Hausarzt in 1–2 Wochen, H.-pylori-Test (<b>vor</b> dem PPI-Start abnehmen, wenn möglich)</td></tr>
-<tr><td>Alarmzeichen, aber stabil</td><td>ÖGD in den nächsten Tagen, ambulant oder stationär</td></tr>
-<tr><td>Teerstuhl, Bluterbrechen, Hb-Abfall</td><td>stationär, Oberarzt sofort, ÖGD nach Risiko (→ Thema GI-Blutung)</td></tr>
-<tr><td>harter Bauch</td><td>nüchtern, CT, Chirurgie sofort</td></tr></table>
-<p class="kt"><b>Merke:</b> Oberarzt sofort anrufen bei: Infarktverdacht, hartem Bauch, Blutung, Kreislaufproblem.</p>
-<p><b>Schritt 4 – Aufklärung zur Magenspiegelung:</b> „Wir möchten mit einem dünnen, biegsamen Schlauch mit Kamera in Ihren Magen schauen und kleine Proben nehmen. Das tut nicht weh, und Sie bekommen ein Schlafmittel. Selten kommt es zu einer Blutung, einer Verletzung der Wand, einer Lungenentzündung durch Verschlucken oder zu Problemen mit der Atmung. Bitte essen Sie sechs Stunden vorher nichts. Danach dürfen Sie heute nicht mehr Auto fahren. Haben Sie Fragen?“ Sie notieren Gespräch, Risiken, Fragen und Unterschrift; der Patient bekommt eine Kopie.</p>
-<p><b>Schritt 5 – Beratung zur Eradikation:</b> „In Ihrem Magen lebt ein Bakterium. Wir entfernen es mit mehreren Medikamenten über zehn Tage. Bitte nehmen Sie alle Kapseln, auch wenn es Ihnen besser geht – sonst wird das Bakterium widerstandsfähig. Der Stuhl wird schwarz, das ist normal. Bitte trinken Sie keinen Alkohol. Wenn Ihnen schwindlig wird oder Sie Blut erbrechen, kommen Sie sofort.“ Warum der letzte Satz? Schwarz durch Bismut und schwarz durch Blut sehen ähnlich aus; Schwindel und Schwäche machen den Unterschied.</p>
-<p class="kt"><b>Merke:</b> Schwarzer Stuhl unter Bismut ist normal – schwarzer Stuhl mit Schwindel ist eine Blutung, bis das Gegenteil bewiesen ist.</p>
-<p><b>Schritt 6 – Histologie nachverfolgen:</b> Das Ergebnis kommt erst nach einigen Tagen, wenn der Patient schon zu Hause ist. Wer die Probe veranlasst, muss dafür sorgen, dass der Befund gelesen und mitgeteilt wird. Im vorläufigen Arztbrief steht „Histologie ausstehend“; der endgültige Brief geht nach.</p>
-<p><b>Schritt 7 – Arztbrief:</b> „ÖGD vom 14.12.: erosive Antrumgastritis, Urease-Test positiv, Histologie: chronisch-aktive H.-pylori-Gastritis, keine Atrophie. Bismut-Quadrupeltherapie über 10 Tage begonnen. Wir bitten um Stuhlantigentest frühestens 4 Wochen nach Therapieende, PPI 2 Wochen vorher pausieren. NSAR meiden.“</p>
-<p class="kt"><b>Merke:</b> In den Brief gehören: Befund, Schema mit Enddatum, Datum der Erfolgskontrolle, PPI-Pause, NSAR-Verbot.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Woran Sie sie erkennen</th><th>Was Sie tun</th></tr>
-<tr><td><b>Blutung</b> aus Erosionen oder Ulkus</td><td>Kaffeesatzerbrechen, Teerstuhl, schneller Puls, später Hb ↓</td><td>ABCDE, zwei Zugänge, Kreuzblut, PPI i. v., Oberarzt, ÖGD (→ Thema GI-Blutung)</td></tr>
-<tr><td><b>Perforation</b></td><td>schlagartiger Schmerz, harter Bauch, freie Luft</td><td>nüchtern, Volumen, Antibiotikum, Chirurgie (→ Thema Ulkuskrankheit)</td></tr>
-<tr><td><b>Funikuläre Myelose</b> bei Typ A</td><td>Kribbeln, Gangunsicherheit, gestörtes Vibrationsempfinden, auch <b>ohne</b> Anämie</td><td>noch am selben Tag Blut abnehmen und B12 spritzen; nach Monaten bleibt der Schaden</td></tr>
+<tr><td>EKG und Labor normal, Bauch weich, keine Alarmzeichen</td><td>Heim mit PPI, H.-pylori-Test möglichst <b>vorher</b>, Hausarzt in 1–2 Wochen</td></tr>
+<tr><td>Alarmzeichen, stabil</td><td>ÖGD in den nächsten Tagen</td></tr>
+<tr><td>Teerstuhl, Bluterbrechen, Hb-Abfall</td><td>Stationär, Oberarzt sofort, ÖGD nach Risiko</td></tr>
+<tr><td>Harter Bauch</td><td>Nüchtern, CT, Chirurgie sofort</td></tr></table>
+<p class="kt"><b>Merke:</b> Schwarzer Stuhl unter Bismut ist normal. Mit Schwindel ist er eine Blutung, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Erkennen</th><th>Tun</th></tr>
+<tr><td><b>Blutung</b></td><td>Kaffeesatzerbrechen, Teerstuhl, schneller Puls, später Hb ↓</td><td>ABCDE, zwei Zugänge, Kreuzblut, PPI i. v., Oberarzt, ÖGD</td></tr>
+<tr><td><b>Perforation</b></td><td>Schlagartiger Schmerz, harter Bauch</td><td>Nüchtern, Volumen, Antibiotikum, Chirurgie</td></tr>
+<tr><td><b>Funikuläre Myelose</b></td><td>Kribbeln, Gangunsicherheit, auch <b>ohne</b> Anämie</td><td>Am selben Tag Blut abnehmen und B12 spritzen, sonst bleibt der Schaden</td></tr>
+<tr><td><b>Verätzung</b></td><td>Säure oder Lauge getrunken</td><td><b>Kein Erbrechen auslösen, nicht neutralisieren</b>; Atemweg, Giftnotruf, CT, frühe ÖGD</td></tr>
 <tr><td>Magenkarzinom</td><td>Alarmzeichen</td><td>ÖGD mit Biopsien, Staging, Tumorkonferenz</td></tr>
-<tr><td>MALT-Lymphom</td><td>Zufallsbefund, Schmerz, Anämie</td><td>Eradikation; Kontroll-ÖGD; bei ausbleibender Rückbildung Bestrahlung oder Systemtherapie</td></tr>
-<tr><td>NET Typ 1 bei Typ A</td><td>kleine Polypen im Korpus</td><td>endoskopisch entfernen oder kontrollieren; meist gutartiger Verlauf</td></tr>
-<tr><td>Verätzung</td><td>Säure oder Lauge getrunken, Schmerz in Mund und Brust</td><td><b>kein Erbrechen auslösen, nicht neutralisieren</b>; Atemweg sichern, Giftnotruf, CT und frühe ÖGD</td></tr></table>
-<p class="kt"><b>Merke:</b> Folsäure nie allein geben, solange B12-Mangel möglich ist: Das Blutbild wird besser, die Nerven werden schlechter.</p>
-<p><b>Ein Fallstrick auf Station:</b> Ein Patient unter Bismut hat schwarzen Stuhl und einen stabilen Hb – das ist harmlos. Derselbe Stuhl mit Tachykardie, Schwindel oder steigendem Harnstoff ist eine Blutung. Prüfen Sie Puls, Blutdruck und Hb, statt sich auf die Farbe zu verlassen.</p>
-<p class="kt"><b>Merke:</b> Nicht die Farbe allein, sondern Kreislauf und Hb entscheiden.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b></p>
-<ol><li><b>Definition:</b> histologisch gesicherte Entzündung der Magenschleimhaut.</li>
-<li><b>Einteilung:</b> akut und chronisch; chronisch nach ABC mit Ursache, Ort und Folge.</li>
-<li><b>Klinik:</b> oft stumm, sonst Dyspepsie; Alarmzeichen nennen.</li>
-<li><b>Diagnostik:</b> Infarkt ausschließen, ÖGD mit Biopsien aus Antrum und Korpus, H.-pylori-Test; bei Typ A B12 und Antikörper.</li>
-<li><b>Therapie:</b> Auslöser weg; B eradizieren und kontrollieren; A mit B12 behandeln; C Noxe meiden.</li>
-<li><b>Komplikationen</b> und Kontrollen.</li></ol>
-<p><b>Beliebte Nachfragen:</b> „Warum ist das Gastrin bei Typ A hoch?“ – ohne Säure fehlt die Bremse. „Warum kein Ulkus bei Typ A?“ – ohne Säure kein Ulkus. „Wie überlebt H. pylori im Magen?“ – Urease macht Ammoniak. „Wieso nicht einfach Clarithromycin?“ – Resistenzen. „Wann kontrollieren Sie?“ – frühestens nach 4 Wochen, 2 Wochen ohne PPI. „Welches Lymphom heilt durch Antibiotika?“ – das MALT-Lymphom im Frühstadium.</p>
-<p><b>Typische Fehler:</b> Gastritis allein nach den Beschwerden diagnostizieren; das EKG vergessen; Biopsien nur aus dem Antrum; Serologie zur Kontrolle; die französische Dreifachtherapie als Standard nennen; Typ A mit PPI behandeln.</p>
-<p class="kt"><b>Merke:</b> Erster Satz bei Magenschmerzen: „Zuerst schließe ich mit einem EKG einen Herzinfarkt aus und untersuche den Bauch auf Abwehrspannung.“</p>` },
+<tr><td>MALT-Lymphom</td><td>Zufallsbefund, Schmerz, Anämie</td><td>Zuerst Eradikation; bleibt es, Bestrahlung oder Systemtherapie</td></tr>
+<tr><td>NET Typ 1</td><td>Kleine Polypen im Korpus</td><td>Endoskopisch entfernen oder kontrollieren</td></tr></table>
+<p class="kt"><b>Merke:</b> Folsäure nie allein geben, solange B12-Mangel möglich ist: Das Blutbild wird besser, die Nerven werden schlechter.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition (histologisch) → akut oder chronisch, ABC → Klinik und Alarmzeichen → Infarkt ausschließen → ÖGD mit Biopsien, H.-pylori-Test → Therapie nach Typ → Erfolgskontrolle → Komplikationen.</p>
+<ul><li>„Warum ist Gastrin bei Typ A hoch?“ – Ohne Säure fehlt die Bremse.</li>
+<li>„Warum nicht einfach Clarithromycin?“ – In Deutschland ist mindestens jeder zehnte Stamm resistent.</li>
+</ul>
+<p><b>Häufige Fehler:</b> EKG vergessen, nur Antrum biopsieren, Serologie zur Kontrolle, Tripeltherapie als Standard, Typ A mit PPI behandeln.</p>
+<p class="kt"><b>Merke:</b> Erster Satz: „Zuerst schließe ich mit einem EKG einen Herzinfarkt aus und taste den Bauch auf Abwehrspannung ab.“</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>ECL</dt><dd>enterochromaffin-ähnlich (enterochromaffin-like)</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IgG</dt><dd>Immunglobulin G</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>ITP</dt><dd>Immunthrombozytopenie</dd><dt>MALT</dt><dd>Mukosa-assoziiertes lymphatisches Gewebe</dd><dt>MCV</dt><dd>mittleres Erythrozytenvolumen</dd><dt>NET</dt><dd>neuroendokriner Tumor</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>OLGA / OLGIM</dt><dd>Stadien der Atrophie / der intestinalen Metaplasie</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
   ],
   summary: [

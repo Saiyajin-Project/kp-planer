@@ -10,175 +10,173 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 133', '444 S. 403–407 (Diarrhö allgemein, Gastroenteritis, Norovirus)', 'Last Minute Pharmakologie S. 100'],
   lecture: [
-{ h: '1. Einführung', html: `<p>Eine <b>akute Gastroenteritis</b> („Magen-Darm-Grippe“) ist eine meist infektiöse Entzündung der Schleimhaut von Magen und Darm. Der Patient hat plötzlich Durchfall (Diarrhö), oft mit Übelkeit, Erbrechen und Bauchkrämpfen. Der häufigste Auslöser beim Erwachsenen ist das <b>Norovirus</b>. Mit der echten Grippe (Influenza) hat die Krankheit trotz des Namens nichts zu tun.</p>
-<p class="kt"><b>Merke:</b> Akute Gastroenteritis = plötzlicher Durchfall, oft mit Erbrechen; häufigste Ursache beim Erwachsenen ist das Norovirus.</p>
-<p><b>Warum das Thema wichtig ist:</b> Für einen jungen, gesunden Menschen ist die Infektion unangenehm, aber nach ein bis drei Tagen vorbei. Gefährlich ist sie aus zwei Gründen. Erstens verlieren alte Menschen, Säuglinge und chronisch Kranke schnell so viel Flüssigkeit, dass Kreislauf und Nieren versagen. Zweitens ist das Virus extrem ansteckend: Ein einziger nicht isolierter Patient kann eine ganze Station lahmlegen. Als Assistenzarzt beantworten Sie deshalb vier Fragen: <b>Wie ausgetrocknet ist der Patient? Gibt es Warnzeichen für etwas anderes als eine harmlose Infektion? Muss ich isolieren? Muss ich melden?</b></p>
-<p class="kt"><b>Merke:</b> Vier Kernfragen bei akutem Durchfall: Flüssigkeitsmangel? Warnzeichen? Isolierung? Meldung?</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Was ist Durchfall?</b> Von Diarrhö spricht man bei drei oder mehr ungeformten Stühlen pro Tag und/oder bei mehr als 200–250 g Stuhl täglich mit zu viel Wasser. Nach der Dauer unterscheidet man <b>akut</b> (bis 14 Tage, fast immer Infektion, Lebensmittelgift oder Medikament), <b>persistierend</b> (2–4 Wochen) und <b>chronisch</b> (über 4 Wochen, z. B. Reizdarm, chronisch-entzündliche Darmerkrankung, Tumor, Laktoseintoleranz). Die Dauer ist die erste Weiche, weil dahinter völlig verschiedene Krankheiten stehen.</p>
-<p class="kt"><b>Merke:</b> Bis 14 Tage = akut, meist Infektion; über 4 Wochen = chronisch, dann nach Entzündung, Malabsorption und Tumor suchen.</p>
-<p><b>Zwei Täuschungen:</b> Bei der <b>Pseudodiarrhö</b> geht der Patient oft zur Toilette, die Stuhlmenge ist aber normal (Reizdarm, Entzündung des Enddarms, Inkontinenz). Bei der <b>paradoxen Diarrhö</b> verengt ein Tumor oder ein harter Kotballen den unteren Darm; nur verflüssigter Stuhl kommt vorbei. Wer hier ein stopfendes Mittel gibt, verschlimmert die Verstopfung. Deshalb gehört beim alten Menschen die Untersuchung des Enddarms mit dem Finger dazu.</p>
-<p class="kt"><b>Merke:</b> Flüssige Stühle bei kleiner Gesamtmenge können ein Hindernis bedeuten (Karzinom, Kotballen).</p>
-<p><b>Wie der Darm Wasser aufnimmt:</b> Täglich fließen etwa 8–9 Liter in den Darm (Getränke, Speichel, Magensaft, Galle, Pankreassaft). Fast alles wird wieder aufgenommen, nur 100–200 ml verlassen den Körper. Wasser folgt dabei immer dem Salz: Die Darmzelle nimmt <b>Natrium zusammen mit Glukose</b> über ein gemeinsames Transporteiweiß auf, und das Wasser zieht hinterher. Dieser Transporter arbeitet auch während eines Durchfalls weiter. Genau darauf beruht die Trinklösung aus Zucker und Salz, mit der man Durchfall behandelt.</p>
-<p class="kt"><b>Merke:</b> Natrium und Glukose werden gemeinsam aufgenommen, Wasser folgt – darum wirkt die Zucker-Salz-Lösung auch bei Durchfall.</p>
-<p><b>Fünf Mechanismen, die Durchfall erzeugen:</b></p>
-<table><tr><th>Mechanismus</th><th>Was passiert</th><th>Beispiele</th><th>Hinweis</th></tr>
-<tr><td>sekretorisch</td><td>Die Darmwand pumpt Salz und Wasser aktiv in den Darm.</td><td>Toxine von ETEC (enterotoxische E. coli), Cholera, Staphylococcus aureus</td><td>läuft auch beim Fasten weiter</td></tr>
-<tr><td>osmotisch</td><td>Nicht aufgenommene Stoffe halten Wasser im Darm fest.</td><td>Laktoseintoleranz, Abführmittel wie Macrogol</td><td>hört beim Fasten auf</td></tr>
-<tr><td>exsudativ-entzündlich</td><td>Die verletzte Schleimhaut verliert Blut, Schleim und Eiweiß.</td><td>Campylobacter, Shigellen, Colitis ulcerosa, ischämische Kolitis</td><td>Blut, Fieber, Tenesmen</td></tr>
-<tr><td>malabsorptiv</td><td>Nährstoffe werden nicht verdaut oder nicht aufgenommen.</td><td>Zöliakie, Pankreasinsuffizienz, Kurzdarm</td><td>fettige, große Stühle, Gewichtsverlust</td></tr>
-<tr><td>hypermotil</td><td>Der Darminhalt läuft zu schnell durch.</td><td>Hyperthyreose, Reizdarm</td><td>häufige kleine Stühle</td></tr></table>
-<p class="kt"><b>Merke:</b> Fastentest: Sekretorischer Durchfall bleibt, osmotischer hört auf. Blut, Fieber und Tenesmen sprechen für eine Entzündung der Darmwand.</p>
-<p><b>Das Norovirus:</b> Es ist ein kleines, <b>unbehülltes RNA-Virus</b> aus der Familie der Caliciviridae. „Unbehüllt“ heißt: Ihm fehlt die äußere Fetthülle. Alkohol tötet viele Viren, indem er diese Hülle auflöst; hier gibt es nichts aufzulösen. Darum übersteht das Virus viele Händedesinfektionsmittel und bleibt auf Türklinken und Toiletten tagelang ansteckend.</p>
-<p class="kt"><b>Merke:</b> Unbehüllt = widerstandsfähig. Aus dieser einen Eigenschaft folgen alle Hygieneregeln.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Wie man sich ansteckt:</b> Der Mensch ist das einzige bedeutsame Reservoir. Das Virus wird <b>fäkal-oral</b> übertragen: Virus aus Stuhl oder Erbrochenem gelangt über Hände, Flächen, Lebensmittel oder Wasser in den Mund. Beim schwallartigen Erbrechen entstehen feine Tröpfchen in der Luft, die Umstehende verschlucken können – ein Grund für den Mundschutz. Es genügen etwa 10–100 Viruspartikel, während ein Gramm Stuhl Millionen davon enthält. Die Infektion hinterlässt nur eine kurze, unvollständige Immunität, und es gibt viele Virustypen. Man kann also immer wieder erkranken.</p>
-<p class="kt"><b>Merke:</b> Wenige Partikel genügen, Hände und Flächen übertragen, keine dauerhafte Immunität – das erklärt die Ausbrüche in Klinik, Pflegeheim und Kita.</p>
-<p><b>Was im Körper passiert:</b> Das Virus befällt Zellen der <b>Dünndarmschleimhaut</b>. Die Zotten werden vorübergehend kürzer, und die Enzyme an ihrer Oberfläche fehlen. Der Darm nimmt weniger Wasser, Fett und Zucker auf, der Rest zieht zusätzlich Wasser an: Es entsteht wässriger Durchfall. Gleichzeitig entleert sich der Magen langsamer, was Übelkeit und Erbrechen auslöst. Das Virus zerstört die Darmwand aber nicht tief. <b>Deshalb fehlen Blut im Stuhl und hohes Fieber</b> – sind sie da, passt die Diagnose nicht. Nach wenigen Tagen haben sich die Zellen erneuert.</p>
-<p class="kt"><b>Merke:</b> Norovirus stört den Dünndarm, dringt aber nicht tief ein: viel Wasser, kein Blut. Blut heißt: Diagnose überdenken.</p>
-<p><b>Warum der Flüssigkeitsverlust gefährlich wird:</b> Mit Stuhl und Erbrochenem gehen Wasser, Natrium, Kalium und Säure oder Base verloren. Das Blutvolumen sinkt, das Herz schlägt schneller, die Haut wird schlechter durchblutet. Die Niere bekommt zu wenig Blut und filtert weniger: <b>prärenales akutes Nierenversagen</b>. Es ist umkehrbar, wenn Sie rechtzeitig Flüssigkeit geben. Beim Durchfall geht Bicarbonat verloren (metabolische Azidose), beim starken Erbrechen Magensäure (metabolische Alkalose); Kalium fehlt in beiden Fällen.</p>
-<p class="kt"><b>Merke:</b> Nicht das Virus tötet, sondern der Volumenmangel: Tachykardie → Blutdruckabfall → prärenales Nierenversagen. Kaliummangel bedroht den Herzrhythmus.</p>
-<p><b>Wer gefährdet ist:</b> Alte Menschen spüren weniger Durst und haben kleinere Wasserreserven. Viele nehmen entwässernde Mittel, ACE-Hemmer oder Sartane; damit kann die Niere einen Volumenmangel schlechter ausgleichen. Säuglinge haben im Verhältnis zum Gewicht einen hohen Wasserumsatz. Immunsupprimierte sind oft wochenlang krank und scheiden das Virus lange aus.</p>
-<p class="kt"><b>Merke:</b> Alt + Diuretikum + ACE-Hemmer + Durchfall = hohes Risiko für akutes Nierenversagen.</p>` },
-    { h: '4. Klinik', html: `<p>Nach einer Inkubationszeit (Zeit von der Ansteckung bis zum ersten Symptom) von <b>6–50 Stunden</b> beginnt die Krankheit schlagartig. Oft kann der Patient die Uhrzeit nennen.</p>
-<table><tr><th>Symptom</th><th>Warum es entsteht</th></tr>
-<tr><td>Übelkeit, schwallartiges Erbrechen</td><td>Der Magen entleert sich langsamer; Signale aus dem Darm reizen das Brechzentrum.</td></tr>
-<tr><td>massive wässrige Diarrhö ohne Blut</td><td>Geschädigte Zotten nehmen Wasser nicht auf, die Wand bleibt aber intakt.</td></tr>
-<tr><td>Bauchkrämpfe</td><td>Der gedehnte Darm zieht sich kräftig zusammen; der Schmerz kommt in Wellen.</td></tr>
-<tr><td>Kopf- und Gliederschmerzen, Abgeschlagenheit</td><td>Botenstoffe der Immunabwehr und Wassermangel.</td></tr>
-<tr><td>kein oder nur leichtes Fieber</td><td>Die Entzündung bleibt oberflächlich.</td></tr>
-<tr><td>Schwindel beim Aufstehen, Wadenkrämpfe, wenig dunkler Urin</td><td>Volumen- und Elektrolytmangel.</td></tr></table>
-<p>Die Beschwerden klingen meist nach <b>12–48 Stunden</b> von selbst ab. Am ansteckendsten ist der Patient in der akuten Phase. Das Virus ist danach meist noch 7–14 Tage im Stuhl, manchmal viel länger.</p>
-<p class="kt"><b>Merke:</b> Schlagartig, schwallartig, wässrig, kurz: 6–50 h Inkubation, 12–48 h krank – aber noch 1–2 Wochen Virus im Stuhl.</p>
-<p><b>Warnzeichen</b>, bei denen Sie nicht mehr von einer harmlosen Infektion ausgehen: Blut im Stuhl, hohes Fieber, starke anhaltende Bauchschmerzen oder harter Bauch, Verwirrtheit oder Benommenheit, Kreislaufschwäche, kaum Urin, Alter über 70, Immunsuppression, Antibiotika in den letzten drei Monaten, Tropenreise, Dauer über eine Woche.</p>
-<p class="kt"><b>Merke:</b> Blut, hohes Fieber, starker Dauerschmerz oder Kreislaufschwäche → Labor, Stuhldiagnostik, meist stationäre Aufnahme.</p>` },
-    { h: '5. Anamnese', html: `<p>Sie wollen vier Dinge wissen: Ist es akut? Entzündlich oder wässrig? Wie viel Flüssigkeit fehlt? Woher kommt es, und wer ist noch gefährdet?</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Wann genau hat es angefangen? Kam es plötzlich? Womit ging es los, mit Erbrechen oder mit Durchfall?“</td><td>schlagartig mit Erbrechen → Norovirus; über Wochen → chronische Diarrhö</td></tr>
-<tr><td>Stuhl</td><td>„Wie oft waren Sie heute auf der Toilette? Ist der Stuhl wie Wasser oder breiig? Haben Sie Blut oder Schleim gesehen? War er schwarz?“</td><td>Blut/Schleim → Dysenterie, Darmentzündung, Durchblutungsstörung; schwarz → Blutung im oberen Magen-Darm-Trakt</td></tr>
-<tr><td>Schmerz, Fieber</td><td>„Wo tut der Bauch weh? Kommt der Schmerz in Wellen oder ist er ständig da? Haben Sie Fieber gemessen?“</td><td>Dauerschmerz rechts unten → Appendizitis; stärkster Schmerz beim Gefäßkranken → Mesenterialischämie</td></tr>
-<tr><td>Flüssigkeit</td><td>„Was konnten Sie trinken, und bleibt es drin? Wann waren Sie zuletzt Wasser lassen? Ist Ihnen beim Aufstehen schwindelig? Was wiegen Sie sonst?“</td><td>Trinken möglich? → oral oder Infusion; Gewichtsverlust = fehlendes Wasser</td></tr>
-<tr><td>Essen</td><td>„Was haben Sie in den letzten zwei Tagen gegessen? Eier, Geflügel, rohes Fleisch? Sind Mitesser auch krank?“</td><td>Beginn 1–6 h nach dem Essen → Lebensmittelgift (S. aureus, B. cereus)</td></tr>
-<tr><td>Umgebung</td><td>„Ist zu Hause, in der Kita oder im Heim noch jemand krank?“</td><td>weitere Fälle → Ausbruch, Meldung</td></tr>
-<tr><td>Beruf</td><td>„Was arbeiten Sie? Haben Sie mit Lebensmitteln, Kindern oder Patienten zu tun?“</td><td>Meldepflicht, Tätigkeitsverbot</td></tr>
-<tr><td>Reise</td><td>„Waren Sie in den letzten Wochen im Ausland?“</td><td>Reisediarrhö (ETEC), Amöben; bei Fieber nach Tropenreise immer Malaria ausschließen</td></tr>
-<tr><td>Medikamente</td><td>„Haben Sie in den letzten drei Monaten Antibiotika genommen? Nehmen Sie Wassertabletten, Blutdruck- oder Zuckermedikamente?“</td><td>Antibiotika → C. difficile; Diuretika, ACE-Hemmer, Metformin → pausieren?</td></tr>
-<tr><td>Vorerkrankungen</td><td>„Haben Sie eine Herz-, Nieren- oder Darmkrankheit? Ist Ihr Immunsystem geschwächt? Könnten Sie schwanger sein?“</td><td>bestimmt Infusionsmenge, Diagnostik und Medikamente</td></tr></table>
-<p class="kt"><b>Merke:</b> Nie vergessen: Blut im Stuhl? Antibiotika? Beruf? Weitere Erkrankte? Trinkmenge und letzter Urin?</p>
-<p><b>Fach- und Patientensprache:</b> „Diarrhö“ → „Durchfall“; „Emesis“ → „Erbrechen“; „Tenesmen“ → „schmerzhafter Stuhldrang, obwohl kaum etwas kommt“; „Exsikkose“ → „Sie sind ausgetrocknet“; „Miktion“ → „Wasser lassen“. In die Akte schreiben Sie z. B.: „Seit gestern 22 Uhr plötzlich 8 × nicht blutiges Erbrechen und ca. 10 wässrige Stühle, kein Blut, kein Fieber. Trinkmenge heute ca. 300 ml, letzte Miktion vor 12 h. Keine Antibiotika in den letzten 3 Monaten.“</p>
-<p class="kt"><b>Merke:</b> Einfach fragen, in Fachsprache und mit Zahlen dokumentieren.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Vorher:</b> Kittel und Handschuhe anziehen, bei Erbrechen auch Mund-Nasen-Schutz. Die Untersuchung beantwortet zwei Fragen: Wie viel Flüssigkeit fehlt? Und ist der Bauch chirurgisch unauffällig?</p>
-<table><tr><th>Untersuchen</th><th>So wird es gemacht</th><th>Bedeutung</th></tr>
-<tr><td>Vitalwerte</td><td>Blutdruck, Puls, Atemfrequenz, Temperatur, Sauerstoffsättigung</td><td>Puls &gt; 100/min ist das frühe, niedriger Blutdruck das späte Zeichen des Volumenmangels. Unter einem Betablocker kann die Tachykardie fehlen.</td></tr>
-<tr><td>Bewusstsein</td><td>Name, Ort, Datum fragen</td><td>neue Verwirrtheit = schwerer Mangel oder Elektrolytstörung</td></tr>
-<tr><td>Schleimhäute</td><td>Mund öffnen lassen, Zunge und Wangentasche ansehen</td><td>trockene, rissige Zunge = Exsikkose</td></tr>
-<tr><td>Hautturgor</td><td>Hautfalte über Brustbein oder Stirn anheben und loslassen</td><td>stehende Falte = Exsikkose; am Handrücken alter Menschen unzuverlässig</td></tr>
-<tr><td>Rekapillarisierung</td><td>5 Sekunden auf das Nagelbett drücken, loslassen</td><td>&gt; 2 Sekunden = schlechte Durchblutung</td></tr>
-<tr><td>Halsvenen</td><td>flach liegend beurteilen</td><td>leere Halsvenen sprechen für Volumenmangel</td></tr>
-<tr><td>Gewicht</td><td>wiegen, mit dem üblichen Gewicht vergleichen</td><td>1 kg weniger ≈ 1 Liter Defizit; mehr als 9 % = schwere Dehydratation</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst Puls, Blutdruck, Bewusstsein, Schleimhäute und Urin – so schätzen Sie den Flüssigkeitsmangel. Tachykardie kommt vor dem Blutdruckabfall.</p>
-<p><b>Bauch:</b> Reihenfolge Ansehen → Abhören → Abklopfen → Abtasten; abgehört wird vor dem Tasten, weil Drücken die Darmgeräusche verändert. Typisch für die Gastroenteritis: weicher Bauch, leichter Druckschmerz ohne feste Stelle, <b>lebhafte Darmgeräusche</b>. Nicht dazu passen Abwehrspannung (die Bauchdecke wird beim Tasten unwillkürlich hart), Loslassschmerz, fester Schmerzpunkt oder fehlende Darmgeräusche. Dann an Appendizitis, Divertikulitis, Ileus oder Perforation denken. Eine <b>digital-rektale Untersuchung</b> (Austasten des Enddarms) machen Sie bei Blut, Tumorverdacht oder Kotballen; vorher erklären und Einverständnis einholen.</p>
-<p>Dokumentation: „AZ reduziert, Zunge trocken, Hautfalte über Sternum verstrichen nach 3 s. Abdomen weich, diffuser leichter Druckschmerz, keine Abwehrspannung, Darmgeräusche lebhaft.“ (AZ = Allgemeinzustand.)</p>
-<p class="kt"><b>Merke:</b> Weicher Bauch mit lebhaften Darmgeräuschen passt; Abwehrspannung oder Totenstille im Bauch passt nicht → Chirurgie.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Regelfall braucht keinen Test.</b> Ist der Patient sonst gesund, nicht ausgetrocknet und ohne Warnzeichen, stellen Sie die Diagnose aus Anamnese und Untersuchung. Der Erregername würde nichts ändern: Die Behandlung bleibt Flüssigkeit, und die Krankheit ist oft vorbei, bevor das Ergebnis kommt.</p>
-<p class="kt"><b>Merke:</b> Nur testen, wenn das Ergebnis Therapie, Isolierung oder Meldung verändert.</p>
-<p><b>Wann Sie Stuhl einsenden:</b> schwerer Verlauf (Fieber, Blut, Exsikkose); Immunsuppression oder schwere Grunderkrankung; <b>jeder Krankenhauspatient mit neuem Durchfall</b>; Verdacht auf einen Ausbruch; Beschäftigte mit Lebensmitteln oder in Gemeinschaftseinrichtungen; Tropenrückkehrer; Dauer über 7 Tage; Antibiotika in den letzten drei Monaten.</p>
-<table><tr><th>Test</th><th>Wozu</th><th>Praktisch</th></tr>
-<tr><td>Norovirus-PCR (Erbgutnachweis)</td><td>Methode der Wahl, sehr empfindlich</td><td>frische ungeformte Stuhlprobe, erbsen- bis walnussgroß bzw. einige Milliliter; Ergebnis oft am selben oder nächsten Tag</td></tr>
-<tr><td>Norovirus-Antigen (EIA)</td><td>schnell, aber weniger empfindlich</td><td>ein negativer Test schließt nicht sicher aus</td></tr>
-<tr><td>Rotavirus, Campylobacter, Salmonellen</td><td>gehören zur Basisdiagnostik</td><td>Kultur dauert 2–3 Tage; bei Blut im Stuhl zusätzlich Shigellen und Shiga-Toxin (EHEC)</td></tr>
-<tr><td>C.-difficile-Test</td><td>nach Antibiotika oder im Krankenhaus</td><td>eigene Anforderung, siehe Thema Clostridioides-difficile-Infektion</td></tr></table>
-<p>Eine positive PCR allein beweist noch keine akute Erkrankung, denn das Virus bleibt lange im Stuhl nachweisbar. Umgekehrt gilt im Ausbruch: Ist das Norovirus bei einigen Fällen bestätigt, dürfen Sie es bei weiteren Kranken mit denselben Beschwerden klinisch diagnostizieren.</p>
-<p class="kt"><b>Merke:</b> Norovirus = PCR aus dem Stuhl. Bei jedem Durchfall im Krankenhaus früh an Norovirus und C. difficile denken.</p>
-<p><b>Blut und Zusatzuntersuchungen</b> brauchen Sie bei schwerem Verlauf oder gefährdeten Patienten:</p>
-<table><tr><th>Untersuchung</th><th>Warum</th><th>Was Sie erwarten</th></tr>
-<tr><td>Natrium, Kalium</td><td>Verluste, Rhythmusgefahr</td><td>Kalium oft niedrig; Natrium niedrig oder hoch</td></tr>
-<tr><td>Kreatinin, Harnstoff</td><td>Nierenfunktion</td><td>Harnstoff steigt stärker als Kreatinin = prärenal</td></tr>
-<tr><td>Blutbild, CRP</td><td>Entzündung, Eindickung</td><td>Hämatokrit hoch durch Wassermangel; hohes CRP spricht eher für Bakterien</td></tr>
-<tr><td>Blutzucker</td><td>Diabetes entgleist, Kinder unterzuckern</td><td>je nach Lage</td></tr>
-<tr><td>Blutgasanalyse (BGA) mit Laktat</td><td>bei Schock, Verwirrtheit, starken Schmerzen</td><td>Azidose; hohes Laktat = Minderdurchblutung, auch an Mesenterialischämie denken</td></tr>
-<tr><td>EKG</td><td>bei Kaliumstörung oder Herzkrankheit</td><td>flache T-Welle, U-Welle, Extrasystolen bei Kaliummangel</td></tr>
-<tr><td>Sonographie, CT</td><td>nur bei unklarem Bauch</td><td>flüssigkeitsgefüllte Darmschlingen; Ausschluss Appendizitis, Ileus</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei gefährdeten Patienten immer Natrium, Kalium, Kreatinin. Kaliummangel → EKG.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Inkubationszeit, Blut, Fieber und Begleitumstände führen Sie meist schon ohne Labor zur richtigen Gruppe.</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th><th>Nachweis / Folge</th></tr>
-<tr><td><b>Norovirus</b></td><td>schlagartiges Erbrechen + wässriger Durchfall, 6–50 h Inkubation, Mitbetroffene, Winter</td><td>PCR aus dem Stuhl; Flüssigkeit, Isolierung</td></tr>
-<tr><td>Rotavirus</td><td>vor allem Säuglinge und Kleinkinder, 1–3 Tage Inkubation, oft Fieber, länger krank</td><td>Antigen/PCR; Schluckimpfung nach STIKO</td></tr>
-<tr><td>Lebensmittelintoxikation (S. aureus, B. cereus)</td><td>Beginn schon 1–6 h nach dem Essen, alle Mitesser, nach 24 h vorbei</td><td>Anamnese; Gift, keine Infektion → keine Antibiotika</td></tr>
-<tr><td>Campylobacter, Salmonellen</td><td>Geflügel bzw. Eier; Fieber, stärkere Bauchschmerzen, teils Blut</td><td>Stuhlkultur; Antibiotika nur bei schwerem Verlauf</td></tr>
-<tr><td>EHEC (enterohämorrhagische E. coli)</td><td>blutiger Durchfall, wenig Fieber; danach Blässe, wenig Urin, Hautblutungen = HUS</td><td>Shiga-Toxin; keine Antibiotika, kein Loperamid</td></tr>
-<tr><td>Clostridioides difficile</td><td>Antibiotika oder Krankenhaus in den letzten Wochen, hohe Leukozyten</td><td>Suchtest + Toxin; Fidaxomicin oder Vancomycin oral</td></tr>
-<tr><td>Giardia (Lamblien)</td><td>Wochen dauernd, fettige Stühle, Blähungen, Reise oder Bachwasser</td><td>Antigen/Mikroskopie; Metronidazol</td></tr>
-<tr><td>Appendizitis</td><td>Schmerz <b>vor</b> dem Erbrechen, wandert nach rechts unten, wenig Durchfall</td><td>Sonographie; Chirurgie</td></tr>
-<tr><td>Mesenterialischämie</td><td>alter Patient mit Vorhofflimmern, vernichtender Schmerz bei anfangs weichem Bauch, später blutiger Stuhl</td><td>CT-Angiographie sofort; Notfall</td></tr>
-<tr><td>Schub einer CED (Morbus Crohn, Colitis ulcerosa)</td><td>Wochen, Blut und Schleim, Gewichtsverlust, nächtlicher Stuhlgang</td><td>Calprotectin, Koloskopie</td></tr>
-<tr><td>Diabetische Ketoazidose</td><td>Erbrechen ohne viel Durchfall, Durst, tiefe Atmung</td><td>Blutzucker, Ketone, BGA</td></tr>
-<tr><td>Medikamente</td><td>zeitlicher Zusammenhang: Metformin, Antibiotika, Magnesium, Colchicin, Abführmittel</td><td>Anamnese, Absetzversuch</td></tr></table>
-<p class="kt"><b>Merke:</b> Erbrechen <b>ohne</b> Durchfall ist nicht automatisch eine Gastroenteritis: an Ileus, Ketoazidose, Herzinfarkt, Hirndruck und Schwangerschaft denken.</p>` },
-    { h: '9. Therapie', html: `<p>Gegen das Norovirus gibt es kein spezifisches Medikament. Sie ersetzen, was der Körper verliert, und überbrücken die ein bis drei Tage bis zur Heilung.</p>
-<p><b>1. Flüssigkeit zuerst – trinken, wenn es geht.</b> Orale Flüssigkeit ist auch im Krankenhaus der Infusion vorzuziehen: Sie wirkt genauso gut und braucht keinen Venenzugang. Geeignet ist die <b>orale Rehydratationslösung</b> der WHO aus der Apotheke (Glukose und Natrium je 75 mmol/l, dazu Kalium und Citrat). Bei Übelkeit in kleinen Schlucken alle paar Minuten, so bleibt sie am ehesten drin. Bei deutlichem Mangel sind für Erwachsene in den ersten vier Stunden bis zu 4 Liter möglich, wenn das Herz gesund ist; danach wird jeder Durchfall zusätzlich ersetzt. Cola und Salzstangen sind kein guter Ersatz: zu viel Zucker, zu wenig Salz und Kalium; der Zucker zieht sogar Wasser in den Darm.</p>
-<p class="kt"><b>Merke:</b> Wer trinken kann, trinkt: orale Rehydratationslösung in kleinen Schlucken. Cola mit Salzstangen ersetzt sie nicht.</p>
-<p><b>2. Infusion</b> bei schwerer Exsikkose (über 9–10 % Gewichtsverlust), Schock, Bewusstseinsstörung, unstillbarem Erbrechen, Ileus oder wenn das Trinken scheitert. Sie nehmen eine <b>balancierte Vollelektrolytlösung</b>, z. B. 500–1000 ml in der ersten Stunde, im Schock schneller; bei Herz- oder Niereninsuffizienz in Portionen von 250 ml mit Kontrolle nach jeder Portion (Blutdruck, Puls, Rasselgeräusche über der Lunge). <b>Ziel:</b> Puls unter 100/min, wacher Patient, Urin mindestens 0,5 ml/kg/h. Kalium ersetzen Sie nach Laborwert: über eine periphere Vene höchstens etwa 10 mmol pro Stunde und immer verdünnt, denn zu schnell gegebenes Kalium kann das Herz stoppen. Ein lange bestehender Natriummangel darf nur langsam steigen (höchstens 8–10 mmol/l in 24 h), sonst drohen Hirnschäden.</p>
-<p class="kt"><b>Merke:</b> Infusion bei Schock, Benommenheit, Dauererbrechen oder Scheitern des Trinkens. Kalium nie als Bolus.</p>
-<p><b>3. Hausmedikamente prüfen („Pausenregel“):</b> Vorübergehend pausieren: <b>Diuretika</b> (verstärken den Verlust), <b>ACE-Hemmer und Sartane</b> (die Niere kann den Filterdruck nicht halten), <b>nichtsteroidale Antirheumatika</b> wie Ibuprofen (drosseln die Nierendurchblutung), <b>Metformin</b> (Laktatazidose bei Nierenversagen) und <b>SGLT2-Hemmer</b> (Ketoazidose, Flüssigkeitsverlust). Insulin wird nie einfach abgesetzt, sondern nach Blutzucker angepasst. Schreiben Sie dazu, wann wieder begonnen wird: wenn der Patient isst und trinkt und das Kreatinin wieder beim Ausgangswert liegt.</p>
-<p class="kt"><b>Merke:</b> Bei Durchfall mit Exsikkose Diuretikum, ACE-Hemmer/Sartan, NSAR, Metformin und SGLT2-Hemmer pausieren – und das Wiederansetzen festlegen.</p>
-<p><b>4. Medikamente gegen die Beschwerden:</b></p>
-<table><tr><th>Medikament</th><th>Dosis (Erwachsene)</th><th>Nicht geben bei</th><th>Achten auf</th></tr>
-<tr><td><b>Dimenhydrinat</b> (H1-Blocker, gegen Erbrechen)</td><td>50–100 mg oral, 150 mg als Zäpfchen oder 62 mg langsam i. v.; höchstens 400 mg/Tag</td><td>Engwinkelglaukom, Epilepsie, akuter Asthmaanfall, Harnverhalt bei Prostatavergrößerung</td><td>Müdigkeit, Verwirrtheit und Stürze im Alter</td></tr>
-<tr><td><b>Metoclopramid</b> (Dopamin-Blocker)</td><td>10 mg bis 3 ×/Tag, höchstens 5 Tage</td><td>Ileus, Perforation, Blutung, Parkinson, Epilepsie</td><td>plötzliche Muskelkrämpfe (Dyskinesien), vor allem bei Jungen; Gegenmittel Biperiden</td></tr>
-<tr><td><b>Ondansetron</b> (5-HT3-Blocker)</td><td>4–8 mg oral oder i. v.; bei Kindern Einzeldosis nach Gewicht</td><td>angeborenes langes QT-Syndrom</td><td>QT-Zeit, Kopfschmerz; bei Gastroenteritis nicht zugelassen (Off-Label: vorher darüber aufklären)</td></tr>
-<tr><td><b>Loperamid</b> (Opioid, wirkt nur am Darm)</td><td>zuerst 4 mg, dann 2 mg nach jedem ungeformten Stuhl; Selbstbehandlung höchstens 12 mg/Tag und 2 Tage</td><td>Fieber, Blut im Stuhl, Verdacht auf C. difficile oder EHEC, Ileus; Kinder</td><td>Verstopfung, toxisches Megakolon; Überdosis macht Herzrhythmusstörungen</td></tr>
-<tr><td><b>Racecadotril</b> (hemmt die Wasserabgabe)</td><td>100 mg 3 ×/Tag, höchstens wenige Tage</td><td>Fieber, Blut im Stuhl</td><td>Angioödem, vor allem zusammen mit ACE-Hemmer</td></tr>
-<tr><td><b>Paracetamol</b> (Schmerz, Fieber)</td><td>500–1000 mg, höchstens 4 g/Tag; bei Untergewicht oder Alkohol weniger</td><td>schwere Leberschädigung</td><td>statt Ibuprofen, das die Niere belastet</td></tr></table>
-<p>Beim Norovirus ist Loperamid selten nötig, weil der Durchfall kurz dauert. Es behandelt nur das Symptom: Das Wasser bleibt sonst im gelähmten Darm und fehlt dem Kreislauf trotzdem.</p>
-<p class="kt"><b>Merke:</b> Loperamid nur beim Erwachsenen ohne Fieber und ohne Blut, höchstens 48 Stunden. Es ersetzt keine Flüssigkeit.</p>
-<p><b>5. Keine Antibiotika:</b> Sie wirken nicht gegen Viren, schädigen aber die Darmflora. Ohne Erregernachweis kommen sie nur bei schwerem bakteriellem Bild infrage (hohes Fieber mit blutigem Durchfall, Sepsis, Immunsuppression), z. B. Azithromycin 500 mg 1 ×/Tag über 3 Tage. Bei Verdacht auf EHEC lassen Sie sie weg, weil mehr Toxin frei werden und ein HUS (hämolytisch-urämisches Syndrom) auslösen kann.</p>
-<p><b>6. Essen:</b> Früh wieder leichte Kost, sobald der Patient möchte (Reis, Banane, Zwieback, Suppe); wenig Fett, vorübergehend wenig Milch, weil das milchzuckerspaltende Enzym fehlt. Säuglinge werden weiter gestillt.</p>
-<p class="kt"><b>Merke:</b> Virale Gastroenteritis: Flüssigkeit ja, Antibiotika nein, Fasten nicht nötig.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft es praktisch, wenn eine alte Patientin mit Brechdurchfall in die Notaufnahme kommt. Details regelt der Hygieneplan Ihres Hauses.</p>
-<p><b>Schritt 1 – Triage und Isolierung (sofort, vor jedem Test):</b> In der Triage schätzt eine Pflegekraft die Dringlichkeit ein. Schon der <b>Verdacht</b> genügt für die Isolierung: Einzelzimmer mit eigener Toilette, Schild an der Tür. Warten auf die PCR wäre falsch, denn in dieser Zeit steckt die Patientin andere an. Sagen Sie ihr den Grund: „Wahrscheinlich haben Sie einen sehr ansteckenden Magen-Darm-Virus. Deshalb bekommen Sie ein eigenes Zimmer, und wir tragen Schutzkleidung. Das ist zum Schutz der anderen und hat nichts mit Ihnen persönlich zu tun.“</p>
-<p><b>Schritt 2 – Einschätzen und anordnen:</b> Vitalwerte, Exsikkosezeichen, Bauch. Sie legen einen Venenzugang und nehmen dabei Blut ab. Die Anordnung an die Pflege ist schriftlich und genau: „500 ml Vollelektrolytlösung über 30 Minuten, dann Blutdruck- und Pulskontrolle; Stuhlprobe für Norovirus-PCR, C. difficile und Bakterien; Ein- und Ausfuhr bilanzieren.“ <b>Bilanzieren</b> heißt: alles aufschreiben, was hinein- und herausgeht.</p>
-<p><b>Schritt 3 – Nach Hause oder stationär?</b> Nach Hause kann, wer trinkt, stabil ist, keine Warnzeichen hat und versorgt ist. Aufnehmen: schwere Dehydratation (über 9 %), Schock, Benommenheit, unstillbares Erbrechen, gescheitertes Trinken, akutes Nierenversagen, schwere Begleiterkrankung oder allein lebender hilfloser Mensch. Denken Sie auch an die Gegenseite: Ein stabiler Pflegeheimbewohner bringt das Virus ins Krankenhaus und ist im Heim oft besser aufgehoben.</p>
-<p class="kt"><b>Merke:</b> Verdacht genügt: erst isolieren, dann testen. Aufnahme bei schwerem Mangel, Kreislauf-, Bewusstseins- oder Nierenproblem.</p>
-<p><b>Schritt 4 – Hygiene bei jedem Kontakt:</b></p>
-<table><tr><th>Maßnahme</th><th>Warum</th></tr>
-<tr><td>Einzelzimmer oder Kohortenisolierung (mehrere <b>bestätigte</b> Fälle zusammen)</td><td>unterbricht die Übertragung</td></tr>
-<tr><td>Schutzkittel und Handschuhe, Mund-Nasen-Schutz bei Erbrechen</td><td>Stuhl und Tröpfchen des Erbrochenen sind hoch ansteckend</td></tr>
-<tr><td>Händedesinfektion mit „begrenzt viruzid PLUS“ oder „viruzid“, Einwirkzeit beachten</td><td>„begrenzt viruzid“ erfasst nur behüllte Viren</td></tr>
-<tr><td>viruzide Flächendesinfektion (Toilette, Klinken, Nachttisch)</td><td>das Virus überlebt tagelang</td></tr>
-<tr><td>eigenes Stethoskop, eigene Blutdruckmanschette</td><td>Geräte tragen das Virus ins nächste Zimmer</td></tr>
-<tr><td>Isolierung bis mindestens 48 h nach dem letzten Durchfall oder Erbrechen</td><td>danach sinkt die Ansteckungsgefahr deutlich; bei Immunsupprimierten länger, mit der Hygiene absprechen</td></tr></table>
-<p><b>Kranke Mitarbeiter</b> gehen sofort nach Hause und kommen frühestens 48 Stunden nach dem letzten Symptom zurück. Das gilt auch für Sie: Mit Durchfall zu arbeiten ist kein Zeichen von Einsatz, sondern gefährdet Patienten.</p>
-<p class="kt"><b>Merke:</b> Die 48-Stunden-Regel gilt für Isolierung, Personal und kleine Kinder in der Kita.</p>
-<p><b>Schritt 5 – Oberarzt und Übergabe:</b> Den Oberarzt rufen Sie sofort bei Schock, Bewusstseinsstörung, Abwehrspannung, Kalium unter 3,0 mmol/l, Natrium unter 125 mmol/l, deutlichem Nierenversagen oder <b>zwei zusammenhängenden Fällen</b>. Beispiel: „Frau K., 82, wahrscheinlich Norovirus, Blutdruck 92/55, Puls 112, Kreatinin 1,9 bei sonst 1,0. Ich habe isoliert, 500 ml laufen, Ramipril und Diuretikum sind pausiert. Ich möchte sie auf die Überwachungsstation nehmen – einverstanden?“ Bei jeder Verlegung oder Fahrt zum Röntgen informieren Sie die Zielstelle vorher.</p>
-<p><b>Schritt 6 – Meldung nach dem Infektionsschutzgesetz (IfSG):</b></p>
-<table><tr><th>Paragraf</th><th>Wer meldet</th><th>Was</th></tr>
-<tr><td>§ 6 Abs. 1</td><td>Arzt</td><td>Verdacht oder Erkrankung an akuter infektiöser Gastroenteritis, <b>wenn</b> der Betroffene mit Lebensmitteln arbeitet (§ 42) <b>oder</b> zwei oder mehr gleichartige Fälle wahrscheinlich zusammenhängen</td></tr>
-<tr><td>§ 6 Abs. 3</td><td>Krankenhaus/Arzt</td><td>zwei oder mehr im Krankenhaus erworbene Infektionen mit vermutetem Zusammenhang (Ausbruch)</td></tr>
-<tr><td>§ 7</td><td>Labor</td><td>Nachweis des Norovirus, namentlich</td></tr>
-<tr><td>§ 34</td><td>Leitung der Kita</td><td>Kinder unter 6 Jahren mit (Verdacht auf) infektiöse Gastroenteritis dürfen nicht kommen; wieder erlaubt meist 48 h nach Ende der Beschwerden</td></tr>
-<tr><td>§ 42</td><td>–</td><td>Tätigkeitsverbot im Lebensmittelbereich</td></tr></table>
-<p>Frist: unverzüglich, <b>spätestens 24 Stunden</b> nach Kenntnis, an das Gesundheitsamt. Ein einzelner Fall bei einem Büroangestellten ist für den Arzt nicht meldepflichtig. Die ärztliche Schweigepflicht steht der Meldung nicht entgegen, weil das Gesetz sie vorschreibt.</p>
-<p class="kt"><b>Merke:</b> Arzt meldet bei Lebensmittelberuf oder ab zwei zusammenhängenden Fällen; das Labor meldet jeden Nachweis; Frist 24 Stunden.</p>
-<p><b>Schritt 7 – Ausbruch auf Station:</b> Bei mehreren Fällen informieren Sie Oberarzt, Stationsleitung und <b>Krankenhaushygiene</b>. Diese legt Maßnahmen fest: Fälle zusammenlegen, festes Personal pro Gruppe, Liste aller Erkrankten mit Beginn (Linienliste), häufigere Desinfektion, Besuche und Verlegungen begrenzen, notfalls Aufnahmestopp.</p>
-<p><b>Schritt 8 – Entlassung:</b> Der Patient geht nach Hause, wenn er trinkt und isst, stabil ist und die Nierenwerte sinken. Im Arztbrief stehen Diagnose, Verlauf der Nierenwerte, pausierte Medikamente mit Datum zum Wiederbeginn und Laborkontrolle beim Hausarzt in 2–3 Tagen. Dem Patienten sagen Sie: „Waschen Sie sich nach jedem Toilettengang gründlich die Hände, bereiten Sie zwei Tage lang kein Essen für andere zu und benutzen Sie möglichst eine eigene Toilette. Kommen Sie wieder, wenn Sie nichts bei sich behalten, kaum Wasser lassen, Blut im Stuhl sehen oder verwirrt werden.“ Berufstätige erhalten eine Arbeitsunfähigkeitsbescheinigung.</p>
-<p class="kt"><b>Merke:</b> Im Brief müssen stehen: pausierte Medikamente mit Wiederbeginn und Kontrolle von Kreatinin und Kalium.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Hypovolämischer Schock</b> (zu wenig Blutvolumen): blasse kühle Haut, Puls über 100/min, systolischer Blutdruck unter 90 mmHg, Verwirrtheit, kaum Urin. <b>Vorgehen:</b> ABCDE-Schema, flach lagern und Beine hoch, Sauerstoff bei niedriger Sättigung, zwei großlumige Venenzugänge, 500 ml Vollelektrolytlösung im Druckbeutel, neu beurteilen, wiederholen; BGA mit Laktat, Oberarzt und Intensivstation rufen. Bessert sich der Kreislauf nach 1–2 Litern nicht, stimmt die Diagnose vielleicht nicht: Sepsis, Blutung oder Mesenterialischämie suchen.</p>
-<p class="kt"><b>Merke:</b> Schock bei Durchfall: Volumen, Volumen, neu beurteilen – und bei fehlender Besserung die Diagnose anzweifeln.</p>
+    { h: '1. Einführung', html: `<p>Eine <b>akute Gastroenteritis</b> („Magen-Darm-Grippe“) ist eine meist infektiöse Entzündung von Magen und Darm. Häufigster Auslöser bei Erwachsenen ist das <b>Norovirus</b>.</p>
+<p>Bei jungen, gesunden Menschen ist sie nach ein bis drei Tagen vorbei. Gefährlich ist sie aus zwei Gründen:</p>
+<ul><li>Alte Menschen, Säuglinge und chronisch Kranke verlieren schnell zu viel Flüssigkeit.</li>
+<li>Das Virus ist extrem ansteckend. Ein Patient ohne Isolierung kann eine ganze Station lahmlegen.</li></ul>
+<p class="kt"><b>Merke:</b> Vier Fragen bei akutem Durchfall: Flüssigkeitsmangel? Warnzeichen? Isolieren? Melden?</p>` },
+    { h: '2. Grundlagen', html: `<p><b>Diarrhö</b> heißt: drei oder mehr ungeformte Stühle pro Tag und/oder mehr als 200–250 g wässriger Stuhl täglich.</p>
+<ul><li><b>Akut</b> (bis 14 Tage): fast immer Infektion, Lebensmittelgift oder Medikament.</li>
+
+<li><b>Chronisch</b> (über 4 Wochen): Reizdarm, Darmentzündung, Tumor, Laktoseintoleranz.</li>
+<li><b>Paradoxe Diarrhö:</b> Tumor oder Kotballen verengt den Darm, nur flüssiger Stuhl kommt vorbei. Stopfende Mittel schaden hier.</li></ul>
+<p><b>Warum hilft eine Zucker-Salz-Lösung?</b> Die Darmzelle nimmt Natrium zusammen mit Glukose auf, das Wasser folgt. Dieser Transporter arbeitet auch bei Durchfall.</p>
+<table><tr><th>Mechanismus</th><th>Was passiert</th><th>Beispiele</th></tr>
+<tr><td><b>Sekretorisch</b></td><td>Darm pumpt Salz und Wasser hinaus, auch beim Fasten</td><td>Toxine von ETEC, Cholera</td></tr>
+<tr><td><b>Osmotisch</b></td><td>Stoffe halten Wasser fest, Fasten hilft</td><td>Laktoseintoleranz, Macrogol</td></tr>
+<tr><td><b>Entzündlich</b></td><td>Verletzte Schleimhaut: Blut, Fieber, Tenesmen</td><td>Campylobacter, Shigellen, Colitis ulcerosa</td></tr>
+<tr><td><b>Malabsorptiv</b></td><td>Nährstoffe bleiben im Darm, Stuhl fettig</td><td>Zöliakie, Pankreasinsuffizienz</td></tr>
+<tr><td><b>Hypermotil</b></td><td>Inhalt läuft zu schnell durch</td><td>Hyperthyreose, Reizdarm</td></tr></table>
+<p><b>Norovirus</b> ist ein <b>unbehülltes RNA-Virus</b>. Alkohol löst bei vielen Viren die Fetthülle auf. Hier fehlt sie, deshalb übersteht das Virus viele Desinfektionsmittel und bleibt auf Klinken tagelang ansteckend.</p>
+<p class="kt"><b>Merke:</b> Unbehüllt heißt widerstandsfähig. Daraus folgen alle Hygieneregeln.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Ansteckung:</b> fäkal-oral über Hände, Flächen, Essen, Wasser. Auch Tröpfchen beim Erbrechen stecken an.</li>
+<li><b>Menge:</b> etwa 10–100 Viruspartikel.</li>
+<li><b>Immunität:</b> kurz und unvollständig, man erkrankt immer wieder.</li></ul>
+<p><b>Im Dünndarm</b> werden die Zotten vorübergehend kürzer. Der Darm nimmt weniger Wasser, Fett und Zucker auf: wässriger Durchfall. Der Magen entleert sich langsamer: Übelkeit und Erbrechen.</p>
+<p>Das Virus dringt nicht tief ein. <b>Deshalb fehlen Blut und hohes Fieber.</b></p>
+<ol><li>Wasser, Natrium und Kalium gehen verloren, das Blutvolumen sinkt.</li>
+<li>Das Herz schlägt schneller, später fällt der Blutdruck.</li>
+<li>Die Niere bekommt zu wenig Blut: <b>prärenales akutes Nierenversagen</b>. Es ist umkehrbar, wenn Sie früh Flüssigkeit geben.</li></ol>
+<ul><li><b>Durchfall</b> verliert Bicarbonat: metabolische Azidose.</li>
+<li><b>Erbrechen</b> verliert Magensäure: metabolische Alkalose.</li>
+<li><b>Kalium</b> fehlt bei beiden und gefährdet den Herzrhythmus.</li></ul>
+<p><b>Besonders gefährdet:</b> alte Menschen (wenig Durst), Patienten mit Diuretika, ACE-Hemmern oder Sartanen, Säuglinge, Immunsupprimierte.</p>
+<p class="kt"><b>Merke:</b> Nicht das Virus tötet, sondern der Volumenmangel.</p>` },
+    { h: '4. Klinik', html: `<p>Nach <b>6–50 Stunden</b> Inkubation beginnt es schlagartig. Meist ist es nach <b>12–48 Stunden</b> vorbei. Das Virus bleibt meist noch 7–14 Tage im Stuhl.</p>
+<table><tr><th>Symptom</th><th>Warum?</th></tr>
+<tr><td>Übelkeit, schwallartiges Erbrechen</td><td>Magen entleert sich langsam, Brechzentrum gereizt</td></tr>
+<tr><td>Wässriger Durchfall ohne Blut</td><td>Zotten geschädigt, Darmwand intakt</td></tr>
+<tr><td>Bauchkrämpfe in Wellen</td><td>Der gedehnte Darm zieht sich zusammen</td></tr>
+<tr><td>Kein oder leichtes Fieber</td><td>Entzündung bleibt oberflächlich</td></tr>
+<tr><td>Schwindel, Wadenkrämpfe, wenig dunkler Urin</td><td>Wasser und Elektrolyte fehlen</td></tr></table>
+<p><b>Warnzeichen am Patienten:</b> Blut im Stuhl, hohes Fieber, starker Dauerschmerz, harter Bauch, Verwirrtheit, Kreislaufschwäche, kaum Urin.</p>
+<p><b>Warnzeichen in der Vorgeschichte:</b> Alter über 70, Immunsuppression, Antibiotika in den letzten drei Monaten, Tropenreise, Dauer über eine Woche.</p>
+<p class="kt"><b>Merke:</b> Blut oder hohes Fieber passt nicht zum Norovirus. Bei Warnzeichen: Labor, Stuhldiagnostik, meist Aufnahme.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wann genau hat es angefangen? Mit Erbrechen oder Durchfall?“</td><td>Schlagartig mit Erbrechen: Norovirus</td></tr>
+<tr><td>„Wie oft waren Sie auf der Toilette? Haben Sie Blut gesehen? War der Stuhl schwarz?“</td><td>Blut: Entzündung, Durchblutungsstörung. Schwarz: Blutung oben</td></tr>
+<tr><td>„Wo tut es weh? In Wellen oder ständig? Haben Sie Fieber?“</td><td>Dauerschmerz rechts unten: Appendizitis</td></tr>
+<tr><td>„Bleibt das Trinken drin? Wann haben Sie zuletzt Wasser gelassen? Was wiegen Sie sonst?“</td><td>Trinken oder Infusion? Gewichtsverlust ist fehlendes Wasser</td></tr>
+<tr><td>„Was haben Sie gegessen? Sind Mitesser krank?“</td><td>Beginn 1–6 h nach dem Essen: Lebensmittelgift</td></tr>
+<tr><td>„Ist zu Hause oder im Heim noch jemand krank?“</td><td>Ausbruch, Meldung</td></tr>
+<tr><td>„Arbeiten Sie mit Lebensmitteln, Kindern oder Patienten?“</td><td>Meldung, Tätigkeitsverbot</td></tr>
+<tr><td>„Waren Sie im Ausland?“</td><td>Reisediarrhö; Fieber nach Tropenreise: Malaria ausschließen</td></tr>
+<tr><td>„Haben Sie in den letzten drei Monaten Antibiotika genommen?“</td><td>C. difficile</td></tr>
+<tr><td>„Welche Tabletten nehmen Sie? Herz- oder Nierenkrankheit? Schwanger?“</td><td>Medikamente pausieren, Infusionsmenge</td></tr></table>
+<p class="kt"><b>Merke:</b> Nie vergessen: Blut, Antibiotika, Beruf, weitere Kranke, letzter Urin.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Vorher</b> Kittel und Handschuhe anziehen, bei Erbrechen auch Mund-Nasen-Schutz.</p>
+<table><tr><th>Prüfen</th><th>Zeichen für Volumenmangel</th></tr>
+<tr><td><b>Puls, Blutdruck</b></td><td>Früh: Puls &gt; 100/min. Spät: niedriger Blutdruck. Unter Betablocker kann die Tachykardie fehlen</td></tr>
+<tr><td><b>Bewusstsein</b></td><td>Neue Verwirrtheit: schwerer Mangel</td></tr>
+<tr><td><b>Mund</b></td><td>Trockene, rissige Zunge</td></tr>
+<tr><td><b>Hautturgor</b></td><td>Falte über Brustbein oder Stirn bleibt stehen; am Handrücken alter Menschen unzuverlässig</td></tr>
+<tr><td><b>Rekapillarisierung</b></td><td>Nagelbett 5 Sekunden drücken: länger als 2 Sekunden blass</td></tr>
+<tr><td><b>Halsvenen</b></td><td>Im Liegen leer</td></tr>
+<tr><td><b>Gewicht</b></td><td>1 kg weniger ≈ 1 Liter; mehr als 9 %: schwere Dehydratation</td></tr></table>
+<ul><li><b>Bauch:</b> ansehen, abhören, abklopfen, abtasten. Drücken verändert die Darmgeräusche.</li>
+<li><b>Passt:</b> weicher Bauch, leichter diffuser Druckschmerz, lebhafte Darmgeräusche.</li>
+<li><b>Passt nicht:</b> Abwehrspannung, Loslassschmerz, fester Schmerzpunkt, keine Darmgeräusche. Dann Chirurgie rufen.</li>
+<li><b>Rektal untersuchen</b> bei Blut, Tumorverdacht oder Kotballen, nach Einverständnis.</li></ul>
+<p><b>Akte:</b> „AZ reduziert, Zunge trocken, Abdomen weich, keine Abwehrspannung.“</p>
+<p class="kt"><b>Merke:</b> Die Tachykardie kommt vor dem Blutdruckabfall.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Der Regelfall braucht keinen Test.</b> Die Behandlung bleibt Flüssigkeit, und die Krankheit ist oft vor dem Ergebnis vorbei.</p>
+<p><b>Stuhl einsenden bei:</b></p>
+<ul><li>Fieber, Blut, Exsikkose oder Dauer über 7 Tage</li>
+<li>Immunsuppression oder schwerer Grundkrankheit</li>
+<li><b>jedem Krankenhauspatienten mit neuem Durchfall</b></li>
+<li>Verdacht auf Ausbruch, Arbeit mit Lebensmitteln oder in Gemeinschaftseinrichtungen</li>
+<li>Tropenreise oder Antibiotika in den letzten drei Monaten</li></ul>
+<table><tr><th>Test</th><th>Wozu?</th></tr>
+<tr><td><b>Norovirus-PCR</b></td><td>Methode der Wahl. Bleibt lange positiv, beweist allein keine akute Krankheit</td></tr>
+<tr><td><b>Norovirus-Antigen</b> (EIA)</td><td>Schnell, aber negativ schließt nicht aus</td></tr>
+<tr><td><b>Rotavirus, Campylobacter, Salmonellen</b></td><td>Basisdiagnostik; bei Blut zusätzlich Shigellen und Shiga-Toxin (EHEC)</td></tr>
+<tr><td><b>C.-difficile-Test</b></td><td>Nach Antibiotika oder im Krankenhaus</td></tr>
+<tr><td><b>Natrium, Kalium</b></td><td>Kalium oft niedrig: dann EKG (flache T-Welle, U-Welle, Extrasystolen)</td></tr>
+<tr><td><b>Kreatinin, Harnstoff</b></td><td>Harnstoff steigt stärker: prärenal</td></tr>
+<tr><td><b>Blutbild, CRP, Blutzucker</b></td><td>Hämatokrit hoch: Wassermangel. CRP hoch: eher Bakterien</td></tr>
+<tr><td><b>BGA mit Laktat</b></td><td>Bei Schock, Verwirrtheit, starkem Schmerz; Laktat hoch: an Mesenterialischämie denken</td></tr>
+<tr><td><b>Sonographie, CT</b></td><td>Nur bei unklarem Bauch</td></tr></table>
+<p class="kt"><b>Merke:</b> Nur testen, wenn das Ergebnis Therapie, Isolierung oder Meldung ändert.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Norovirus</b></td><td>Schlagartig, wässrig, Mitbetroffene, Winter</td><td>Flüssigkeit, Isolierung</td></tr>
+<tr><td><b>Rotavirus</b></td><td>Kleinkinder, oft Fieber, länger krank</td><td>Antigen/PCR; Schluckimpfung nach STIKO</td></tr>
+<tr><td><b>Lebensmittelgift</b> (S. aureus, B. cereus)</td><td>1–6 h nach dem Essen, nach 24 h vorbei</td><td>Keine Antibiotika</td></tr>
+<tr><td><b>Campylobacter, Salmonellen</b></td><td>Geflügel, Eier; Fieber, Schmerz, teils Blut</td><td>Kultur; Antibiotika nur bei schwerem Verlauf</td></tr>
+<tr><td><b>EHEC</b></td><td>Blutig, wenig Fieber; danach blass, wenig Urin: HUS</td><td>Shiga-Toxin; <b>keine</b> Antibiotika, <b>kein</b> Loperamid</td></tr>
+<tr><td><b>C. difficile</b></td><td>Antibiotika oder Krankenhaus, hohe Leukozyten</td><td>Suchtest und Toxin; Fidaxomicin oder Vancomycin oral</td></tr>
+<tr><td><b>Giardia</b></td><td>Wochen, fettige Stühle, Reise</td><td>Antigen; Metronidazol</td></tr>
+<tr><td><b>Appendizitis</b></td><td>Schmerz <b>vor</b> dem Erbrechen, wandert nach rechts unten</td><td>Sonographie, Chirurgie</td></tr>
+<tr><td><b>Mesenterialischämie</b></td><td>Vorhofflimmern, vernichtender Schmerz, Bauch anfangs weich</td><td>Sofort CT-Angiographie</td></tr>
+<tr><td><b>CED-Schub</b></td><td>Wochen, Blut, Schleim, Gewichtsverlust</td><td>Calprotectin, Koloskopie</td></tr>
+<tr><td><b>Ketoazidose</b></td><td>Erbrechen, Durst, tiefe Atmung</td><td>Blutzucker, Ketone, BGA</td></tr></table>
+<p class="kt"><b>Merke:</b> Erbrechen <b>ohne</b> Durchfall: an Ileus, Ketoazidose, Herzinfarkt, Hirndruck und Schwangerschaft denken.</p>` },
+    { h: '9. Therapie', html: `<p>Gegen das Norovirus gibt es kein Medikament. Sie ersetzen Flüssigkeit.</p>
+<ol><li><b>Trinken:</b> orale Rehydratationslösung (WHO) in kleinen Schlucken. Bei deutlichem Mangel bis zu 4 Liter in vier Stunden, wenn das Herz gesund ist.</li>
+<li><b>Cola und Salzstangen</b> ersetzen sie nicht: zu viel Zucker, zu wenig Salz und Kalium.</li>
+<li><b>Infusion</b> bei über 9–10 % Gewichtsverlust, Schock, Benommenheit, unstillbarem Erbrechen, Ileus oder wenn Trinken scheitert.</li>
+<li><b>Menge:</b> <b>balancierte Vollelektrolytlösung</b> 500–1000 ml in der ersten Stunde, im Schock schneller. Bei Herz- oder Niereninsuffizienz je 250 ml, danach Kreislauf und Lunge prüfen.</li>
+<li><b>Ziel:</b> Puls unter 100/min, wach, Urin mindestens 0,5 ml/kg/h.</li>
+<li><b>Kalium:</b> über eine periphere Vene höchstens etwa 10 mmol pro Stunde, verdünnt, <b>nie als Bolus</b>: Das Herz kann stehen bleiben.</li>
+<li><b>Lange bestehender Natriummangel:</b> höchstens 8–10 mmol/l Anstieg in 24 h, sonst droht Hirnschaden.</li></ol>
+<p><b>Vorübergehend pausieren:</b></p>
+<table><tr><th>Mittel</th><th>Warum?</th></tr>
+<tr><td>Diuretika</td><td>Verstärken den Verlust</td></tr>
+<tr><td>ACE-Hemmer, Sartane</td><td>Niere hält den Filterdruck nicht</td></tr>
+<tr><td>NSAR wie Ibuprofen</td><td>Drosseln die Nierendurchblutung</td></tr>
+<tr><td>Metformin</td><td>Laktatazidose bei Nierenversagen</td></tr>
+<tr><td>SGLT2-Hemmer</td><td>Ketoazidose, Flüssigkeitsverlust</td></tr></table>
+<p><b>Insulin nie einfach absetzen</b>, sondern nach Blutzucker anpassen. Wiederbeginn festlegen: wenn der Patient isst und trinkt und das Kreatinin beim Ausgangswert liegt.</p>
+<table><tr><th>Medikament</th><th>Dosis (Erwachsene)</th><th>Achtung</th></tr>
+<tr><td><b>Dimenhydrinat</b> (H1-Blocker)</td><td>50–100 mg oral, 150 mg rektal oder 62 mg langsam i. v.; max. 400 mg/Tag</td><td>Nicht bei Engwinkelglaukom, Epilepsie, Asthmaanfall, Harnverhalt bei großer Prostata. Stürze im Alter</td></tr>
+<tr><td><b>Metoclopramid</b></td><td>10 mg bis 3×/Tag, max. 5 Tage</td><td>Nicht bei Ileus, Perforation, Blutung, Parkinson, Epilepsie. Dyskinesien: Biperiden</td></tr>
+<tr><td><b>Ondansetron</b> (5-HT3-Blocker)</td><td>4–8 mg oral oder i. v.</td><td>Nicht bei angeborenem langem QT-Syndrom. Off-Label: vorher aufklären</td></tr>
+<tr><td><b>Loperamid</b></td><td>4 mg, dann 2 mg nach jedem ungeformten Stuhl; Selbstbehandlung max. 12 mg/Tag, 2 Tage</td><td>Nicht bei Fieber, Blut, Verdacht auf C. difficile oder EHEC, Ileus, Kindern</td></tr>
+<tr><td><b>Racecadotril</b></td><td>100 mg 3×/Tag, wenige Tage</td><td>Nicht bei Fieber, Blut. Angioödem, vor allem mit ACE-Hemmer</td></tr>
+<tr><td><b>Paracetamol</b></td><td>500–1000 mg, max. 4 g/Tag; bei Untergewicht oder Alkohol weniger</td><td>Nicht bei schwerer Leberschädigung</td></tr></table>
+<ul><li><b>Keine Antibiotika:</b> Sie wirken nicht gegen Viren und schädigen die Darmflora.</li>
+<li><b>Ausnahme:</b> schweres bakterielles Bild (hohes Fieber mit Blut, Sepsis, Immunsuppression), z. B. Azithromycin 500 mg 1×/Tag für 3 Tage. Nicht bei EHEC-Verdacht: Mehr Toxin kann ein HUS auslösen.</li>
+<li><b>Essen:</b> früh leichte Kost, wenig Fett und Milch. Säuglinge weiter stillen.</li></ul>
+<p class="kt"><b>Merke:</b> Flüssigkeit ja, Antibiotika nein, Fasten nicht nötig.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>In der Triage sofort isolieren</b>, schon bei Verdacht: Einzelzimmer, eigene Toilette. Nicht auf die PCR warten, sonst stecken sich andere an.</li>
+<li><b>Erklären:</b> „Sie haben wahrscheinlich einen sehr ansteckenden Magen-Darm-Virus. Deshalb bekommen Sie ein eigenes Zimmer, und wir tragen Schutzkleidung.“</li>
+<li><b>Anordnen:</b> „500 ml Vollelektrolytlösung über 30 Minuten, dann Blutdruck und Puls. Stuhl für Norovirus-PCR.“ <b>Bilanzieren</b> heißt: Ein- und Ausfuhr aufschreiben.</li>
+<li><b>Nach Hause,</b> wenn der Patient trinkt, stabil, versorgt und ohne Warnzeichen ist.</li>
+<li><b>Aufnehmen</b> bei schwerem Mangel, Schock, Benommenheit, Dauererbrechen, Nierenversagen, schwerer Begleitkrankheit oder ohne Hilfe zu Hause.</li>
+<li><b>Oberarzt anrufen</b> bei Schock, Benommenheit, Abwehrspannung, Kalium unter 3,0 oder Natrium unter 125 mmol/l, Nierenversagen, zwei zusammenhängenden Fällen.</li>
+<li><b>So berichten:</b> „Frau K., 82, wahrscheinlich Norovirus, Blutdruck 92/55, Puls 112. Isoliert, 500 ml laufen, Ramipril pausiert. Überwachungsstation?“</li>
+<li><b>Ausbruch:</b> Krankenhaushygiene informieren, bestätigte Fälle zusammenlegen, festes Personal, <b>Linienliste</b> aller Kranken führen.</li>
+<li><b>Entlassen:</b> Im Brief stehen pausierte Medikamente mit Wiederbeginn und Laborkontrolle in 2–3 Tagen. Berufstätige bekommen eine Arbeitsunfähigkeitsbescheinigung.</li>
+<li><b>Aufklären:</b> „Hände gründlich waschen, zwei Tage nicht für andere kochen. Kommen Sie wieder bei Blut im Stuhl, kaum Urin oder wenn nichts drin bleibt.“</li></ol>
+<table><tr><th>Hygiene</th><th>Warum?</th></tr>
+
+<tr><td>Hände: „begrenzt viruzid PLUS“ oder „viruzid“. Flächen: viruzid</td><td>„Begrenzt viruzid“ erfasst nur behüllte Viren</td></tr>
+<tr><td>Eigenes Stethoskop, eigene Manschette</td><td>Geräte tragen das Virus weiter</td></tr>
+<tr><td>Isolieren bis mindestens <b>48 h</b> nach dem letzten Symptom</td><td>Dann sinkt die Ansteckung; bei Immunsupprimierten länger</td></tr>
+<tr><td>Krankes Personal: frühestens nach 48 h zurück</td><td>Gilt auch für Sie</td></tr></table>
+<table><tr><th>IfSG</th><th>Wer meldet was?</th></tr>
+<tr><td><b>§ 6</b></td><td>Arzt: Verdacht oder Erkrankung bei Lebensmittelberuf (§ 42) <b>oder</b> ab zwei zusammenhängenden Fällen, auch im Krankenhaus</td></tr>
+<tr><td><b>§ 7</b></td><td>Labor: jeden Nachweis, namentlich</td></tr>
+<tr><td><b>§ 34</b></td><td>Kita-Leitung: Kinder unter 6 Jahren bleiben zu Hause, meist bis 48 h nach Ende der Beschwerden</td></tr></table>
+<p class="kt"><b>Merke:</b> Melden unverzüglich, spätestens nach 24 Stunden, an das Gesundheitsamt.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Hypovolämischer Schock:</b> blass, kühl, Puls über 100/min, systolisch unter 90 mmHg, verwirrt, kaum Urin.</p>
+<ol><li>ABCDE, flach lagern, Beine hoch, Sauerstoff bei niedriger Sättigung.</li>
+<li>Zwei großlumige Zugänge, 500 ml Vollelektrolytlösung im Druckbeutel, neu beurteilen, wiederholen.</li>
+<li>BGA mit Laktat, Oberarzt und Intensivstation rufen.</li>
+<li>Nach 1–2 Litern nicht besser: Diagnose anzweifeln, Sepsis, Blutung oder Mesenterialischämie suchen.</li></ol>
 <table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td>Akutes Nierenversagen (prärenal)</td><td>Kreatinin steigt, Urin unter 0,5 ml/kg/h</td><td>Volumen, schädliche Medikamente pausieren, täglich Kreatinin</td></tr>
-<tr><td>Hypokaliämie</td><td>Muskelschwäche, Extrasystolen, U-Welle im EKG</td><td>Kalium oral oder langsam i. v., Magnesium prüfen, Monitor unter 3,0 mmol/l</td></tr>
-<tr><td>Hypo- oder Hypernatriämie</td><td>Kopfschmerz, Verwirrtheit, Krampfanfall</td><td>langsam ausgleichen, engmaschig messen</td></tr>
-<tr><td>Aspiration</td><td>benommener Patient erbricht, danach Husten, Sättigungsabfall</td><td>Seitenlage, absaugen, Sauerstoff</td></tr>
-<tr><td>Mallory-Weiss-Einriss</td><td>nach heftigem Erbrechen hellrotes Blut</td><td>Kreislauf sichern, Endoskopie</td></tr>
-<tr><td>Medikamentenversagen</td><td>„Pille“, Antiepileptika oder Gerinnungshemmer erbrochen</td><td>Einnahme und Spiegel bzw. Gerinnung prüfen, zusätzlich verhüten</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei alten Menschen täglich Kreatinin und Kalium kontrollieren, solange der Durchfall anhält.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> selten als langer Hauptfall, häufig als Zusatzfrage zu Hygiene, Meldepflicht oder akutem Durchfall. Prüfer achten darauf, ob Sie <b>Exsikkose erkennen</b>, <b>nicht unnötig testen</b>, <b>keine Antibiotika</b> geben und <b>sofort isolieren</b>.</p>
-<p><b>Gerüst für jede Antwort zu akutem Durchfall:</b></p>
-<ol><li>Vitalwerte und Flüssigkeitsmangel einschätzen.</li><li>Wässrig oder blutig? Fieber? Dauer?</li><li>Auslöser: Essen, Reise, Antibiotika, Kontaktpersonen, Beruf.</li><li>Warnzeichen → Labor und Stuhldiagnostik, sonst keine Tests.</li><li>Flüssigkeit oral vor intravenös, Medikamente pausieren.</li><li>Isolierung, Meldung, Aufklärung.</li></ol>
-<p class="kt"><b>Merke:</b> Kreislauf → Charakter → Ursache → Tests nur bei Warnzeichen → Flüssigkeit → Hygiene und Meldung.</p>
-<p><b>Beispielsatz:</b> „Bei dem plötzlichen, schwallartigen Erbrechen mit wässrigem Durchfall ohne Blut und ohne Fieber gehe ich am ehesten von einer viralen Gastroenteritis durch Noroviren aus. Entscheidend ist der Volumenstatus. Der Patient ist tachykard und hat trockene Schleimhäute, deshalb …“</p>
-<p><b>Typische Fallen:</b></p>
-<ul><li>„Welches Antibiotikum geben Sie?“ → Keines.</li><li>„Reicht normales Händedesinfektionsmittel?“ → Nur mit „begrenzt viruzid PLUS“ oder „viruzid“.</li><li>„Muss jeder Fall gemeldet werden?“ → Vom Arzt nein, vom Labor der Nachweis ja.</li><li>„Der Patient bekommt Loperamid, oder?“ → Nicht bei Fieber, Blut, Verdacht auf C. difficile oder EHEC, nicht bei Kindern.</li><li>„Wann heben Sie die Isolierung auf?“ → 48 Stunden nach Symptomende; keine Kontroll-PCR, weil sie lange positiv bleibt.</li></ul>
-<p class="kt"><b>Merke:</b> Keine Antibiotika, richtiges Desinfektionsmittel, 48 Stunden, Meldung ab zwei zusammenhängenden Fällen – diese vier Punkte werden gefragt.</p>` },
+<tr><td><b>Nierenversagen</b></td><td>Kreatinin steigt, Urin unter 0,5 ml/kg/h</td><td>Volumen, Medikamente pausieren, täglich Kreatinin</td></tr>
+<tr><td><b>Hypokaliämie</b></td><td>Muskelschwäche, Extrasystolen, U-Welle</td><td>Kalium oral oder langsam i. v., Magnesium prüfen, Monitor unter 3,0 mmol/l</td></tr>
+<tr><td><b>Natriumstörung</b></td><td>Verwirrtheit, Krampfanfall</td><td>Langsam ausgleichen</td></tr>
+<tr><td><b>Aspiration</b></td><td>Husten, Sättigung fällt nach Erbrechen</td><td>Seitenlage, absaugen, Sauerstoff</td></tr>
+<tr><td><b>Mallory-Weiss-Einriss</b></td><td>Hellrotes Blut nach heftigem Erbrechen</td><td>Kreislauf sichern, Endoskopie</td></tr>
+<tr><td><b>Tabletten erbrochen</b></td><td>„Pille“, Antiepileptika, Gerinnungshemmer</td><td>Spiegel oder Gerinnung prüfen, zusätzlich verhüten</td></tr></table>
+<p class="kt"><b>Merke:</b> Schock bei Durchfall: Volumen geben und neu beurteilen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Kreislauf → wässrig oder blutig, Fieber, Dauer → Auslöser und Beruf → Tests nur bei Warnzeichen → Trinken vor Infusion, Medikamente pausieren → Isolierung, Meldung, Aufklärung.</p>
+<ul>
+<li>„Reicht normales Händedesinfektionsmittel?“ – Nein, nur „begrenzt viruzid PLUS“ oder „viruzid“.</li>
+<li>„Muss jeder Fall gemeldet werden?“ – Vom Arzt nein, vom Labor ja.</li>
+<li>„Wann endet die Isolierung?“ – 48 Stunden nach Symptomende, ohne Kontroll-PCR.</li></ul>
+<p class="kt"><b>Merke:</b> Nicht unnötig testen, keine Antibiotika, sofort isolieren.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>AZ</dt><dd>Allgemeinzustand</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EHEC</dt><dd>enterohämorrhagische Escherichia coli</dd><dt>EIA</dt><dd>Enzymimmunoassay</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ETEC</dt><dd>enterotoxische Escherichia coli</dd><dt>HUS</dt><dd>hämolytisch-urämisches Syndrom</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>RNA</dt><dd>Ribonukleinsäure</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>WHO</dt><dd>Weltgesundheitsorganisation</dd></dl>` }
   ],
   summary: [

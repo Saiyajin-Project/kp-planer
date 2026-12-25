@@ -12,165 +12,155 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 60–61'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Die <b>Influenza</b> („echte Grippe“) ist eine akute Infektion der Atemwege durch <b>Influenzaviren A und B</b>. Sie kommt in Deutschland jeden Winter als Welle (Grippesaison, meist von Dezember/Januar bis März/April). Je nach Saison erkranken etwa 5–20 % der Bevölkerung. Die meisten Erkrankten sind nach einer Woche wieder gesund; bei alten Menschen, Schwangeren, Säuglingen und chronisch Kranken führt sie aber jedes Jahr zu vielen Tausend Krankenhausaufnahmen und, in starken Saisons, zu über 10.000 zusätzlichen Todesfällen.</p>
-<p class="kt"><b>Merke:</b> Influenza = echte Grippe durch Influenza A/B, jährlich als Winterwelle; gefährlich vor allem für Ältere, Schwangere und chronisch Kranke.</p>
-<p><b>Warum das Thema für Sie so wichtig ist:</b> Im Winter sehen Sie in der Notaufnahme täglich Patienten mit Fieber und Husten. Sie müssen dann entscheiden: Ist es eine Influenza (oder COVID-19, RSV)? Braucht der Patient ein antivirales Medikament – und zwar schnell? Hat sich eine bakterielle Pneumonie daraufgesetzt? Wie verhindere ich, dass er Mitpatienten und Personal ansteckt? Außerdem gehört zur Influenza ein Stück Recht und Prävention: Meldepflicht nach dem Infektionsschutzgesetz (IfSG) und die Impfempfehlungen der Ständigen Impfkommission (STIKO). Und nicht zuletzt: Die Grippeimpfung betrifft Sie selbst als Teil des Personals.</p>
-<p><b>Sprache:</b> Patienten sagen „Grippe“ oft für jede Erkältung. Fachlich ist die Influenza etwas anderes als der <b>grippale Infekt</b> (Erkältung durch andere Viren). Fragen Sie genau nach, was gemeint ist.</p>
-<p class="kt"><b>Merke:</b> „Grippe“ (Influenza) ≠ „grippaler Infekt“ (Erkältung) – das unterscheidet der Prüfer genau.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Das Virus:</b> Influenzaviren gehören zu den Orthomyxoviren. Ihr Erbgut besteht aus RNA und liegt in <b>acht getrennten Stücken</b> (Segmenten) vor. Auf der Hülle sitzen zwei Eiweiße, nach denen Influenza-A-Viren benannt werden (z. B. H1N1, H3N2):</p>
-<ul><li><b>Hämagglutinin (H)</b> – der „Schlüssel“: bindet an Zuckerreste (Sialinsäure) auf den Zellen der Atemwegsschleimhaut, damit das Virus in die Zelle gelangt.</li>
-<li><b>Neuraminidase (N)</b> – die „Schere“: schneidet die neuen Viren von der Zelloberfläche ab, damit sie die Zelle verlassen und weitere Zellen befallen können. Genau hier wirken die Grippemittel Oseltamivir und Zanamivir: Sie blockieren die Schere, die neuen Viren bleiben an der Zelle hängen.</li></ul>
-<p>Antikörper nach Infektion oder Impfung richten sich vor allem gegen Hämagglutinin.</p>
-<p class="kt"><b>Merke:</b> Hämagglutinin = Eintritt, Neuraminidase = Austritt; Neuraminidasehemmer verhindern die Ausbreitung von Zelle zu Zelle.</p>
-<p><b>Die Typen:</b> <b>Influenza A</b> befällt Menschen und Tiere (Vögel, Schweine), hat viele Subtypen (18 H- und 11 N-Varianten bekannt) und verursacht Epidemien und Pandemien. <b>Influenza B</b> kommt nur beim Menschen vor, hat keine Subtypen, sondern Linien (Victoria; die Yamagata-Linie zirkuliert seit 2020 nicht mehr) und verursacht nur Epidemien. Influenza C ist klinisch unbedeutend.</p>
-<p><b>Warum man jedes Jahr neu impfen muss – Drift und Shift:</b> Beim Kopieren der RNA macht das Virus ständig kleine Fehler. Dadurch verändert sich das Hämagglutinin von Jahr zu Jahr ein wenig (<b>Antigendrift</b>, bei A und B). Die Antikörper vom Vorjahr passen dann nur noch teilweise – darum gibt es jeden Winter eine neue Welle, und der Impfstoff wird jährlich an die erwarteten Stämme angepasst. Infizieren dagegen zwei verschiedene A-Viren (z. B. ein Vogel- und ein Menschenvirus, oft im Schwein als „Mischgefäß“) dieselbe Zelle, können sie ganze Segmente austauschen (<b>Antigenshift</b>, Reassortment, nur bei A). Es entsteht ein völlig neuer Subtyp, gegen den kaum jemand Antikörper hat – eine <b>Pandemie</b> droht (zuletzt 2009 durch H1N1pdm09).</p>
-<p class="kt"><b>Merke:</b> Drift = kleine Änderungen → jährliche Epidemien und jährliche Impfung; Shift = Segmenttausch (nur A) → Pandemie.</p>
-<p><b>Übertragung:</b> Vor allem über <b>Tröpfchen</b> beim Husten, Niesen und Sprechen (Reichweite etwa 1–2 m), in geschlossenen Räumen auch über kleinere Aerosole, außerdem über Hände und Oberflächen (Schmierinfektion). Die <b>Inkubationszeit</b> ist kurz: meist 1–2 Tage. Ansteckend ist man schon etwa einen Tag <b>vor</b> den ersten Beschwerden bis etwa 4–7 Tage danach; Kinder und Immungeschwächte scheiden das Virus länger aus. Weil man vor Krankheitsbeginn schon ansteckend ist, breitet sich die Grippe so schnell aus – und schützt die Impfung des Personals die Patienten.</p>
-<p class="kt"><b>Merke:</b> Inkubation 1–2 Tage; ansteckend von 1 Tag vor bis etwa 5–7 Tage nach Symptombeginn; Übertragung über Tröpfchen und Hände.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Was im Körper passiert:</b> Das Virus vermehrt sich in den Epithelzellen von Nase, Rachen, Luftröhre und Bronchien. Die befallenen Zellen sterben ab; die Schleimhaut verliert ihre <b>Flimmerhärchen</b> und damit ihre Selbstreinigung. Gleichzeitig schüttet das Immunsystem große Mengen Botenstoffe (Zytokine wie Interleukin-6, TNF-α, Interferone) aus. Diese Zytokine – nicht das Virus selbst – erklären das schwere Krankheitsgefühl: Fieber, Schüttelfrost, Muskel- und Kopfschmerzen.</p>
-<p class="kt"><b>Merke:</b> Viruszerstörung der Schleimhaut → Husten und Halsschmerz; Zytokinsturm im Körper → Fieber, Gliederschmerz, Erschöpfung.</p>
-<p><b>Warum nach einer Grippe so oft Bakterien folgen:</b> Die zerstörte Schleimhaut ohne Flimmerhärchen ist eine offene Tür. Bakterien aus dem Rachen – vor allem <b>Staphylococcus aureus</b>, Pneumokokken und Haemophilus influenzae – haften an der freiliegenden Basalmembran, und die durch das Virus geschwächte Abwehr (Makrophagen, Granulozyten) hält sie schlechter auf. So entsteht die <b>sekundäre bakterielle Pneumonie</b>, typischerweise nach einigen Tagen scheinbarer Besserung („zweiter Fiebergipfel“). Sie ist für einen großen Teil der Grippetodesfälle verantwortlich.</p>
-<p class="kt"><b>Merke:</b> Erst besser, dann wieder Fieber und eitriger Auswurf → bakterielle Superinfektion, besonders an S. aureus denken.</p>
-<p><b>Die primäre Influenzapneumonie</b> ist etwas anderes: Hier befällt das Virus selbst die Alveolen, schon in den ersten 1–3 Tagen. Die Alveolen werden durchlässig, es entsteht eine beidseitige, interstitielle Entzündung bis zum akuten Lungenversagen (ARDS). Sie betrifft vor allem Menschen mit Herz- oder Lungenvorerkrankung und Schwangere, aber auch junge Gesunde bei neuen Virusvarianten.</p>
-<p><b>Warum bestimmte Menschen gefährdet sind:</b> Im Alter ist die Abwehr schwächer und die Reserve von Herz und Lunge klein; bei Herzinsuffizienz oder COPD reicht das Fieber mit erhöhtem Sauerstoffbedarf, um eine Dekompensation auszulösen. Die Entzündung erhöht außerdem die Gerinnungsneigung und belastet die Gefäße: In der ersten Woche nach einer Influenza steigt das Risiko für Herzinfarkt und Schlaganfall deutlich. In der Schwangerschaft sind Lungenvolumen und Immunantwort verändert, deshalb verläuft die Grippe dort schwerer.</p>
-<p class="kt"><b>Merke:</b> Risikogruppen: ≥ 60 Jahre, chronisch Kranke (Herz, Lunge, Niere, Leber, Diabetes, Immunschwäche, neurologische Erkrankungen), Schwangere, Pflegeheimbewohner, starke Adipositas, kleine Kinder.</p>` },
-    { h: '4. Klinik', html: `<p><b>Typisch ist der plötzliche Beginn</b> – Patienten können oft die Stunde nennen, in der es anfing („Gestern um drei Uhr war ich plötzlich krank“). Etwa ein Drittel der Infizierten hat aber gar keine Beschwerden, ein weiteres Drittel nur eine leichte Erkältung; nur etwa ein Drittel zeigt das klassische Bild.</p>
-<table><tr><th>Beschwerde</th><th>Warum sie entsteht</th></tr>
-<tr><td>Plötzliches hohes Fieber (≥ 38,5 °C), Schüttelfrost</td><td>Zytokine verstellen den Temperatur-Sollwert im Hypothalamus.</td></tr>
-<tr><td>Starke Muskel-, Glieder- und Kopfschmerzen, Erschöpfung</td><td>Zytokinwirkung auf Muskeln und Nervensystem; selten echte Muskelentzündung (Myositis).</td></tr>
-<tr><td>Trockener Reizhusten, Halsschmerzen, Brennen hinter dem Brustbein</td><td>Zerstörung der Schleimhaut von Rachen, Luftröhre und Bronchien.</td></tr>
-<tr><td>Schnupfen (eher wenig), Augenbrennen</td><td>Befall der oberen Atemwege und Bindehaut.</td></tr>
-<tr><td>Übelkeit, Durchfall (vor allem bei Kindern)</td><td>Allgemeine Zytokinwirkung.</td></tr></table>
-<p>Das Fieber dauert meist 3–5 Tage, die Krankheit etwa 5–7 Tage; Husten und Müdigkeit können aber noch Wochen bestehen. <b>Ältere Menschen</b> haben oft kein hohes Fieber, sondern nur Schwäche, Verwirrtheit, Stürze oder eine Verschlechterung ihrer Grunderkrankung (z. B. zunehmende Atemnot bei Herzinsuffizienz).</p>
-<p class="kt"><b>Merke:</b> Plötzlicher Beginn + hohes Fieber + trockener Husten + starke Gliederschmerzen in der Grippesaison = Influenza, bis das Gegenteil bewiesen ist.</p>
-<p><b>Warnzeichen für einen schweren Verlauf</b> (Patient braucht ärztliche Beurteilung, oft stationär): Atemnot, Atemfrequenz ≥ 30/min, Sauerstoffsättigung &lt; 92 %, Brustschmerz, niedriger Blutdruck, neue Verwirrtheit oder starke Schläfrigkeit, Krampfanfall, kaum Urin, erneuter Fieberanstieg nach Besserung, eitriger Auswurf, Verschlechterung einer Grunderkrankung.</p>
-<p class="kt"><b>Merke:</b> Atemnot, Sättigung &lt; 92 %, Verwirrtheit oder zweiter Fiebergipfel → schwerer Verlauf oder Superinfektion: stationär abklären.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese soll klären: Passt es zur Influenza (plötzlicher Beginn, Saison, Kontakte)? Gehört der Patient zu einer Risikogruppe (dann antivirale Therapie)? Gibt es Zeichen einer Komplikation? Und – für die Hygiene – wo hat er sich angesteckt und wen könnte er anstecken?</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn</td><td>„Wann genau ging es los? Kam das ganz plötzlich, oder hat es sich über Tage langsam entwickelt?“</td><td>schlagartig → Influenza; langsam mit Schnupfen → grippaler Infekt</td></tr>
-<tr><td>Fieber und Schmerzen</td><td>„Wie hoch war das Fieber? Hatten Sie Schüttelfrost? Tun Ihnen die Muskeln und Glieder weh, als hätten Sie Sport gemacht?“</td><td>hohes Fieber und Gliederschmerzen typisch</td></tr>
-<tr><td>Atemwege</td><td>„Husten Sie? Kommt Schleim hoch, welche Farbe? Bekommen Sie schlecht Luft – auch in Ruhe?“</td><td>eitriger Auswurf oder Atemnot → Pneumonie?</td></tr>
-<tr><td>Verlauf</td><td>„Ging es Ihnen zwischendurch schon besser, und dann kam das Fieber wieder?“</td><td>zweiter Fiebergipfel → bakterielle Superinfektion</td></tr>
-<tr><td>Warnzeichen</td><td>„Haben Sie Schmerzen in der Brust? Herzrasen? Ist Ihnen schwindelig? Müssen Sie weniger Wasser lassen?“</td><td>Myokarditis, Herzinfarkt, Flüssigkeitsmangel, Sepsis</td></tr>
-<tr><td>Kontakte</td><td>„Ist in Ihrer Familie, bei der Arbeit oder im Heim gerade jemand mit Fieber und Husten krank?“</td><td>Häufung → Ausbruch; Hinweis für die Hygiene</td></tr>
-<tr><td>Risikofaktoren</td><td>„Welche Erkrankungen haben Sie – Herz, Lunge, Nieren, Zucker? Nehmen Sie Medikamente, die das Immunsystem bremsen? Sind Sie schwanger? Wohnen Sie im Pflegeheim?“</td><td>Risikogruppe → antivirale Therapie, eher stationär</td></tr>
-<tr><td>Impfstatus</td><td>„Haben Sie sich in diesem Herbst gegen Grippe impfen lassen? Und gegen Corona und Pneumokokken?“</td><td>Impfung schließt Grippe nicht aus, macht schwere Verläufe seltener; Impflücken später schließen</td></tr>
-<tr><td>Reisen, Tiere</td><td>„Waren Sie in den letzten Wochen im Ausland, etwa in den Tropen? Hatten Sie Kontakt zu krankem oder totem Geflügel oder Wildvögeln?“</td><td>Fieber nach Tropenreise → Malaria ausschließen; Vogelkontakt → zoonotische Influenza (meldepflichtig bei Verdacht)</td></tr>
-<tr><td>Medikamente</td><td>„Was haben Sie gegen das Fieber genommen, wie viel? Nehmen Sie Blutverdünner? Haben Sie eine Allergie?“</td><td>Paracetamol-Überdosierung, Wechselwirkungen, Nierenfunktion</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jedem Grippeverdacht fragen: Wann plötzlich begonnen? Risikogruppe? Zweiter Fiebergipfel? Vogelkontakt oder Tropenreise?</p>
-<p><b>Fachsprache und Patientensprache:</b> Sie fragen nach „Gliederschmerzen“ und dokumentieren „Myalgien und Arthralgien“; „plötzlich krank“ wird zu „akuter Krankheitsbeginn“. Beispiel einer Dokumentation: „Akuter Beginn gestern Nachmittag mit Fieber bis 39,6 °C, Schüttelfrost, ausgeprägten Myalgien, Kopfschmerzen und trockenem Reizhusten. Keine Dyspnoe, kein Thoraxschmerz. Ehemann seit 3 Tagen ähnlich erkrankt. Keine Influenza-Impfung in dieser Saison.“</p>
-<p class="kt"><b>Merke:</b> Uhrzeit des Beginns dokumentieren – die 48-Stunden-Grenze für die antivirale Therapie hängt daran.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Eigenschutz vorweg:</b> Bei Verdacht tragen Sie mindestens einen Mund-Nasen-Schutz, Schutzkittel und Handschuhe; der Patient trägt ebenfalls einen Mund-Nasen-Schutz, solange er nicht untersucht wird. Hände vor und nach dem Kontakt desinfizieren.</p>
-<p><b>Vitalparameter</b> zuerst: Temperatur, Atemfrequenz (selbst zählen), Sauerstoffsättigung, Puls, Blutdruck, Bewusstsein. Bei Pneumonieverdacht berechnen Sie daraus den CRB-65-Score (→ Thema Pneumonie). Tachykardie, die nicht zur Fieberhöhe passt, oder Rhythmusstörungen lassen an eine Myokarditis denken.</p>
-<p><b>Was Sie untersuchen und was es bedeutet:</b></p>
-<table><tr><th>Untersuchung</th><th>Typischer Befund bei Influenza</th><th>Hinweis auf Komplikation</th></tr>
-<tr><td>Rachen, Augen</td><td>geröteter Rachen, gerötete Bindehaut</td><td>eitrige Beläge → eher bakterielle Angina; ein- oder beidseitige Lymphknoten mit Milzvergrößerung → Mononukleose</td></tr>
-<tr><td>Lunge (Perkussion, Auskultation)</td><td>meist <b>unauffällig</b>, evtl. vereinzelt trockene Geräusche</td><td>Dämpfung, klingende Rasselgeräusche → Pneumonie; Giemen → Asthma-/COPD-Exazerbation</td></tr>
-<tr><td>Herz</td><td>Tachykardie passend zum Fieber</td><td>Herzgeräusch, Perikardreiben, Rhythmusstörung, Zeichen der Herzinsuffizienz → Myokarditis, Dekompensation</td></tr>
-<tr><td>Muskeln</td><td>diffuse Druckschmerzhaftigkeit</td><td>stark druckschmerzhafte Waden, dunkler Urin → Myositis, Rhabdomyolyse</td></tr>
-<tr><td>Nervensystem</td><td>wach, orientiert</td><td>Nackensteife → Meningitis ausschließen; Verwirrtheit, Krampfanfall → Enzephalitis</td></tr>
-<tr><td>Hautturgor, Schleimhäute</td><td>evtl. trocken</td><td>Exsikkose, besonders bei alten Menschen</td></tr>
-<tr><td>Ohren (Kinder)</td><td>–</td><td>gerötetes, vorgewölbtes Trommelfell → Otitis media</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei unkomplizierter Influenza ist die Lunge meist frei; ein Herd- oder Herzbefund weist auf eine Komplikation hin.</p>
-<p><b>So wird es dokumentiert:</b> „Patientin wach, orientiert, deutlich krank wirkend. T 39,2 °C, AF 20/min, SpO₂ 95 % RL, HF 108/min, RR 128/76 mmHg. Rachen gerötet, keine Beläge. Pulmo: vesikuläres AG beidseits, keine RG. Cor: rhythmisch, keine Geräusche. Kein Meningismus. Keine Ödeme.“</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Braucht man überhaupt einen Test?</b> Während einer Grippewelle ist die Diagnose bei einem ansonsten gesunden, ambulanten Patienten oft <b>klinisch</b> – ein Test ändert dann nichts. Getestet wird, wenn das Ergebnis das Vorgehen ändert: bei stationärer Aufnahme (Isolierung, Kohortierung!), bei Risikopatienten (antivirale Therapie), bei schwerem Verlauf, bei Ausbrüchen in Pflegeheim oder Krankenhaus und außerhalb der Saison.</p>
-<p class="kt"><b>Merke:</b> Testen, wenn es Therapie oder Hygiene verändert – im Krankenhaus fast immer.</p>
-<p><b>Der Abstrich praktisch:</b> Meist entnimmt die Pflege den Abstrich auf ärztliche Anordnung, in der Notaufnahme oft schon nach Triage. Mit Mund-Nasen-Schutz bzw. FFP2-Maske, Schutzbrille, Kittel und Handschuhen wird ein <b>Nasen-Rachen-Abstrich</b> genommen (Tupfer durch ein Nasenloch waagerecht bis in den Nasenrachen, einige Sekunden drehen; ggf. zusätzlich Rachenhinterwand). Der Tupfer kommt in das Transportröhrchen des Labors, beschriftet, mit Anforderung im KIS („Influenza-PCR (A und B), SARS-CoV-2, RSV“).</p>
-<table><tr><th>Test</th><th>Ergebnis nach</th><th>Aussage</th><th>Grenzen</th></tr>
-<tr><td><b>RT-PCR</b> (oft als Multiplex-PCR mit SARS-CoV-2 und RSV)</td><td>1–24 Stunden, als Schnell-PCR unter 1 Stunde</td><td><b>Goldstandard</b>: hoch empfindlich und spezifisch, unterscheidet A und B</td><td>positiv auch noch einige Tage nach der Ansteckungsphase</td></tr>
-<tr><td><b>Antigen-Schnelltest</b></td><td>15 Minuten</td><td>positiver Test macht Influenza sehr wahrscheinlich</td><td>wenig empfindlich – ein <b>negativer</b> Schnelltest schließt Influenza <b>nicht</b> aus; bei Verdacht PCR</td></tr></table>
-<p class="kt"><b>Merke:</b> PCR = Goldstandard; negativer Antigen-Schnelltest schließt Influenza nicht aus.</p>
-<p><b>Weitere Untersuchungen bei stationären oder schwer kranken Patienten – und warum:</b></p>
-<ul><li><b>Blutbild</b>: bei reiner Virusinfektion oft normale oder <b>niedrige</b> Leukozyten (Lymphopenie); deutliche Leukozytose mit Linksverschiebung → Bakterien?</li>
-<li><b>CRP und Procalcitonin (PCT)</b>: bei Influenza meist nur mäßig erhöht. Stark erhöhte Werte, besonders ein PCT &gt; 0,5 ng/ml, sprechen für eine <b>bakterielle Superinfektion</b> und damit für ein Antibiotikum.</li>
-<li><b>Kreatinin</b>: Nierenfunktion für die Oseltamivir-Dosis; Elektrolyte, Harnstoff bei Exsikkose.</li>
-<li><b>CK</b> (Kreatinkinase) bei Muskelschmerzen und dunklem Urin (Rhabdomyolyse); <b>Troponin und EKG</b> bei Brustschmerz, Herzrasen oder Rhythmusstörung (Myokarditis, Herzinfarkt).</li>
-<li><b>Blutgasanalyse</b> bei Atemnot oder Sättigung &lt; 92 %; <b>Laktat</b> bei Sepsis-Verdacht.</li>
-<li><b>Röntgen-Thorax</b> bei Atemnot, auffälligem Lungenbefund, niedriger Sättigung oder Verdacht auf Pneumonie: Die primäre Influenzapneumonie zeigt beidseitige, interstitielle bzw. milchglasartige Verschattungen; die bakterielle Superinfektion eher ein lappenbegrenztes Infiltrat, manchmal mit Einschmelzungen (S. aureus).</li>
-<li>Bei bakterieller Superinfektion: <b>Blutkulturen</b> und Sputum vor der ersten Antibiotikagabe (→ Thema Pneumonie).</li></ul>
-<p>Wie das Ergebnis das Vorgehen ändert: PCR positiv → Isolierung bzw. Kohortierung mit anderen Influenza-Patienten, Oseltamivir bei Indikation, Meldung erfolgt durch das Labor. PCR negativ bei fortbestehendem Verdacht → an andere Erreger denken (SARS-CoV-2, RSV, Bakterien), ggf. Wiederholung aus tieferem Material (z. B. Trachealsekret bei Beatmeten). Neues Infiltrat mit hohem PCT → Antibiose nach Pneumonie-Leitlinie.</p>
-<p class="kt"><b>Merke:</b> Bei Influenza ist das PCT meist niedrig – steigt es deutlich, an eine bakterielle Superinfektion denken.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p><b>Nicht verwechseln:</b> Fieber mit Husten im Winter hat viele Ursachen. Die Tabelle zeigt, woran Sie unterscheiden. Sicher geht es meist nur mit Erregernachweis.</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>Grippaler Infekt (Rhino-, Adeno-, Parainfluenzaviren)</td><td><b>Langsamer</b> Beginn, Schnupfen und Halsschmerz im Vordergrund, wenig oder kein Fieber, kaum Gliederschmerzen; Patient ist „erkältet“, nicht schwer krank.</td></tr>
-<tr><td>COVID-19</td><td>Klinisch oft nicht zu unterscheiden; Geruchs- und Geschmacksverlust spricht eher für COVID-19; Unterscheidung durch Multiplex-PCR (→ Thema COVID-19).</td></tr>
-<tr><td>RSV-Infektion</td><td>Ähnliche Saison; bei Säuglingen Bronchiolitis, bei alten Menschen Giemen und Dekompensation; Nachweis in der Multiplex-PCR.</td></tr>
-<tr><td>Bakterielle Pneumonie</td><td>Eitriger Auswurf, Herdbefund (Dämpfung, klingende Rasselgeräusche), Infiltrat im Röntgen, CRP/PCT stark erhöht (→ Thema Pneumonie); kann auch auf eine Influenza folgen.</td></tr>
-<tr><td>Mykoplasmen-Infektion</td><td>Schleichender Beginn über Tage, junge Menschen, hartnäckiger trockener Husten, Kopfschmerz; Fieber meist mäßig.</td></tr>
-<tr><td>Malaria</td><td>Fieber nach Tropenaufenthalt (bis Monate danach!), Kopf- und Gliederschmerzen wie bei Grippe; Thrombozytopenie; dicker Tropfen bzw. Schnelltest noch am selben Tag (→ Thema Malaria).</td></tr>
-<tr><td>Bakterielle Meningitis, Sepsis</td><td>Nackensteife, Bewusstseinsstörung, Petechien, Kreislaufinstabilität – Notfall (→ Themen Meningitis, Sepsis).</td></tr>
-<tr><td>Infektiöse Mononukleose</td><td>Junge Erwachsene, ausgeprägte Halsschmerzen mit Belägen, Lymphknotenschwellung, Milzvergrößerung, wochenlange Müdigkeit (→ Thema Mononukleose).</td></tr></table>
-<p class="kt"><b>Merke:</b> Plötzlich und schwer krank → Influenza; langsam und „nur erkältet“ → grippaler Infekt; Fieber nach Tropenreise → immer zuerst Malaria ausschließen.</p>` },
-    { h: '9. Therapie', html: `<p><b>Überblick – drei Säulen:</b> (1) symptomatische Behandlung für alle, (2) antivirale Therapie für bestimmte Patienten, (3) Antibiotika nur bei bakterieller Superinfektion. Antibiotika wirken nicht gegen Viren – eine „Grippe“ ohne bakterielle Komplikation bekommt kein Antibiotikum.</p>
-<p class="kt"><b>Merke:</b> Symptomatisch für alle, antiviral für Risikopatienten und Schwerkranke, Antibiotika nur bei bakterieller Superinfektion.</p>
-<p><b>1. Symptomatisch:</b> Schonung bzw. Bettruhe, ausreichend trinken (Fieber und schnelle Atmung kosten Flüssigkeit; bei alten Menschen auf Herzinsuffizienz achten). Gegen Fieber und Schmerzen:</p>
+    { h: '1. Einführung', html: `<p>Die <b>Influenza</b> („echte Grippe“) ist eine akute Atemwegsinfektion durch <b>Influenzaviren A und B</b>. Sie kommt jeden Winter als Welle, meist von Dezember/Januar bis März/April.</p>
+<p>Die meisten sind nach einer Woche gesund. In starken Saisons gibt es aber über 10.000 zusätzliche Todesfälle.</p>
+<p><b>Ihre vier Aufgaben:</b> erkennen, rechtzeitig antiviral behandeln, bakterielle Pneumonie finden, Ansteckung verhindern.</p>
+<p class="kt"><b>Merke:</b> „Grippe“ (Influenza) ist nicht der „grippale Infekt“ (Erkältung durch andere Viren).</p>` },
+    { h: '2. Grundlagen', html: `<p>Das Erbgut ist RNA in <b>acht getrennten Stücken</b> (Segmenten). Auf der Hülle sitzen zwei Eiweiße, nach denen Influenza A benannt wird (z. B. H1N1, H3N2):</p>
+<ul><li><b>Hämagglutinin (H)</b> ist der „Schlüssel“: Das Virus dringt damit in die Zelle ein. Antikörper richten sich vor allem dagegen.</li>
+<li><b>Neuraminidase (N)</b> ist die „Schere“: Sie schneidet neue Viren von der Zelle ab. Oseltamivir und Zanamivir blockieren sie.</li></ul>
+<table><tr><th></th><th>Antigendrift</th><th>Antigenshift</th></tr>
+<tr><td>Was passiert?</td><td>Kleine Kopierfehler</td><td>Zwei A-Viren tauschen ganze Segmente, oft im Schwein</td></tr>
+<tr><td>Bei wem?</td><td>Influenza A und B</td><td>Nur Influenza A</td></tr>
+<tr><td>Folge</td><td>Jährliche Epidemie, jährlich neuer Impfstoff</td><td>Neuer Subtyp, <b>Pandemie</b> (zuletzt 2009)</td></tr></table>
+<ul><li><b>Übertragung:</b> vor allem Tröpfchen (1–2 m), auch Aerosole, Hände und Oberflächen.</li>
+<li><b>Inkubationszeit:</b> meist 1–2 Tage.</li>
+<li><b>Ansteckend:</b> etwa 1 Tag <b>vor</b> bis 4–7 Tage nach Beginn der Beschwerden, bei Kindern und Immungeschwächten länger.</li></ul>
+<p class="kt"><b>Merke:</b> Drift = kleine Änderung, jährliche Impfung. Shift = Segmenttausch, Pandemie.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Schleimhaut zerstört:</b> Die Zellen der Atemwege sterben ab, die Flimmerhärchen fehlen. Folge: Husten und Halsschmerz.</li>
+<li><b>Botenstoffe</b> (Zytokine wie Interleukin-6 und TNF-α) machen Fieber, Schüttelfrost und Gliederschmerzen.</li>
+<li><b>Sekundäre bakterielle Pneumonie:</b> Bakterien haften an der zerstörten Schleimhaut, vor allem <b>Staphylococcus aureus</b>, Pneumokokken, Haemophilus influenzae. Typisch nach kurzer Besserung.</li>
+<li><b>Primäre Influenzapneumonie:</b> Das Virus selbst befällt in den ersten 1–3 Tagen die Alveolen, beidseitig bis zum akuten Lungenversagen (ARDS).</li>
+<li><b>Herz und Gefäße:</b> Die Entzündung fördert die Gerinnung. In der ersten Woche steigt das Risiko für Herzinfarkt und Schlaganfall.</li></ul>
+<p><b>Risikogruppen:</b> ab 60 Jahren, chronisch Kranke (Herz, Lunge, Niere, Leber, Diabetes, Nervensystem), Immunschwäche, Schwangere, Pflegeheimbewohner, starke Adipositas, kleine Kinder.</p>
+<p class="kt"><b>Merke:</b> Erst besser, dann wieder Fieber und eitriger Auswurf: bakterielle Superinfektion, besonders an S. aureus denken.</p>` },
+    { h: '4. Klinik', html: `<p><b>Typisch ist der plötzliche Beginn.</b> Viele nennen sogar die Stunde. Das volle Bild zeigt aber nur etwa ein Drittel der Infizierten.</p>
+<table><tr><th>Beschwerde</th><th>Warum?</th></tr>
+<tr><td>Hohes Fieber (≥ 38,5 °C), Schüttelfrost</td><td>Zytokine verstellen den Sollwert im Hypothalamus</td></tr>
+<tr><td>Starke Glieder-, Muskel- und Kopfschmerzen, Erschöpfung</td><td>Zytokine wirken auf Muskeln und Nerven</td></tr>
+<tr><td>Trockener Husten, Halsschmerz, Brennen hinter dem Brustbein</td><td>Schleimhaut zerstört</td></tr>
+<tr><td>Übelkeit, Durchfall</td><td>Vor allem bei Kindern</td></tr></table>
+<p>Fieber dauert 3–5 Tage, die Krankheit 5–7 Tage. Husten und Müdigkeit bleiben oft Wochen.</p>
+<p><b>Ältere Menschen</b> haben oft kaum Fieber, sondern Schwäche, Verwirrtheit, Stürze oder eine dekompensierte Grundkrankheit.</p>
+<p><b>Warnzeichen:</b></p>
+<ul><li>Atemnot, Atemfrequenz ≥ 30/min, Sättigung &lt; 92 %</li>
+<li>Brustschmerz, niedriger Blutdruck, kaum Urin</li>
+<li>Neue Verwirrtheit, Schläfrigkeit, Krampfanfall</li>
+<li>Erneutes Fieber nach Besserung, eitriger Auswurf</li></ul>
+<p class="kt"><b>Merke:</b> Plötzlich hohes Fieber, trockener Husten und Gliederschmerzen in der Saison = Influenza, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Wann genau ging es los? Ganz plötzlich?“</td><td>Schlagartig: Influenza. Langsam: grippaler Infekt. Wichtig für die 48-Stunden-Grenze</td></tr>
+<tr><td>„Wie hoch war das Fieber? Tun die Glieder weh?“</td><td>Typisch für Influenza</td></tr>
+<tr><td>„Kommt Schleim hoch, welche Farbe? Bekommen Sie schlecht Luft?“</td><td>Pneumonie</td></tr>
+<tr><td>„Ging es Ihnen schon besser, und dann kam das Fieber wieder?“</td><td>Bakterielle Superinfektion</td></tr>
+<tr><td>„Haben Sie Brustschmerz, Herzrasen? Lassen Sie weniger Wasser?“</td><td>Myokarditis, Herzinfarkt, Flüssigkeitsmangel, Sepsis</td></tr>
+<tr><td>„Ist in Familie, Arbeit oder Heim jemand krank?“</td><td>Ausbruch</td></tr>
+<tr><td>„Haben Sie Krankheiten an Herz, Lunge, Nieren, Zucker? Sind Sie schwanger?“</td><td>Risikogruppe: antivirale Therapie</td></tr>
+<tr><td>„Sind Sie gegen Grippe, Corona und Pneumokokken geimpft?“</td><td>Impfung schließt Grippe nicht aus, macht schwere Verläufe seltener</td></tr>
+<tr><td>„Waren Sie in den Tropen? Hatten Sie Kontakt zu krankem oder totem Geflügel?“</td><td>Malaria; zoonotische Influenza</td></tr>
+<tr><td>„Was haben Sie gegen das Fieber genommen, wie viel? Blutverdünner? Allergien?“</td><td>Paracetamol-Überdosierung, Wechselwirkungen</td></tr></table>
+<p class="kt"><b>Merke:</b> Uhrzeit des Beginns dokumentieren. Davon hängt die antivirale Therapie ab.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Zuerst Eigenschutz:</b> Mund-Nasen-Schutz (MNS), Kittel, Handschuhe, Händedesinfektion. Auch der Patient trägt MNS.</p>
+<p><b>Dann Vitalwerte:</b> Temperatur, Atemfrequenz selbst zählen, Sättigung, Puls, Blutdruck, Bewusstsein. Bei Pneumonieverdacht CRB-65 berechnen.</p>
+<table><tr><th>Untersuchung</th><th>Bei Influenza</th><th>Hinweis auf Komplikation oder andere Krankheit</th></tr>
+<tr><td>Rachen, Augen</td><td>Gerötet</td><td>Eitrige Beläge: Angina, Mononukleose</td></tr>
+<tr><td>Lunge</td><td>Meist <b>unauffällig</b></td><td>Dämpfung, klingende Rasselgeräusche: Pneumonie. Giemen: Asthma, COPD</td></tr>
+<tr><td>Herz</td><td>Tachykardie passend zum Fieber</td><td>Rhythmusstörung, Perikardreiben: Myokarditis, Perikarditis</td></tr>
+<tr><td>Muskeln</td><td>Diffuser Druckschmerz</td><td>Starker Wadenschmerz, dunkler Urin: Rhabdomyolyse</td></tr>
+<tr><td>Nervensystem</td><td>Wach, orientiert</td><td>Nackensteife: Meningitis. Verwirrtheit, Krampf: Enzephalitis</td></tr>
+<tr><td>Haut, Schleimhäute</td><td>Evtl. trocken</td><td>Exsikkose</td></tr></table>
+<p><b>Dokumentation:</b> „T 39,2 °C, AF 20/min, SpO₂ 95 % RL (Raumluft), HF 108/min, RR 128/76 mmHg. Vesikuläres AG beidseits, keine RG. Kein Meningismus.“</p>
+<p class="kt"><b>Merke:</b> Bei unkomplizierter Influenza ist die Lunge meist frei. Ein Herdbefund bedeutet Komplikation.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Testen, wenn es etwas ändert:</b> Aufnahme, Risikopatient, schwerer Verlauf, Ausbruch, außerhalb der Saison. Bei gesunden ambulanten Patienten reicht in der Welle oft die Klinik.</p>
+<p><b>Nasen-Rachen-Abstrich:</b> Tupfer waagerecht durch ein Nasenloch bis in den Nasenrachen, einige Sekunden drehen. Dabei Maske, Schutzbrille, Kittel, Handschuhe tragen.</p>
+<table><tr><th>Test</th><th>Dauer</th><th>Aussage</th></tr>
+<tr><td><b>RT-PCR</b>, oft Multiplex mit SARS-CoV-2 und RSV</td><td>1–24 Stunden, Schnell-PCR unter 1 Stunde</td><td><b>Goldstandard</b>; bleibt nach der Ansteckungsphase noch einige Tage positiv</td></tr>
+<tr><td><b>Antigen-Schnelltest</b></td><td>15 Minuten</td><td>Positiv: sehr wahrscheinlich. Negativ: schließt <b>nicht</b> aus, dann PCR</td></tr></table>
+<p><b>Bei stationären oder schwer Kranken zusätzlich:</b></p>
+<ul><li><b>Blutbild:</b> Leukozyten normal oder niedrig (Lymphopenie). Leukozytose mit Linksverschiebung spricht für Bakterien.</li>
+<li><b>CRP und Procalcitonin (PCT):</b> meist nur mäßig erhöht. PCT &gt; 0,5 ng/ml spricht für bakterielle Superinfektion.</li>
+<li><b>Kreatinin, Elektrolyte:</b> Oseltamivir-Dosis, Exsikkose.</li>
+<li><b>CK</b> bei starken Muskelschmerzen oder dunklem Urin.</li>
+<li><b>Troponin und EKG</b> bei Brustschmerz oder Rhythmusstörung.</li>
+<li><b>Blutgasanalyse (BGA)</b> bei Atemnot oder Sättigung &lt; 92 %, <b>Laktat</b> bei Sepsisverdacht.</li>
+<li><b>Röntgen-Thorax</b> bei Atemnot oder auffälliger Lunge. Beidseitig milchglasartig: Virus. Lappenbegrenzt, evtl. mit Einschmelzung: Bakterien.</li>
+<li><b>Blutkulturen und Sputum</b> vor der ersten Antibiotikagabe.</li></ul>
+<p><b>PCR negativ, Verdacht bleibt:</b> an andere Erreger denken, evtl. tieferes Material testen.</p>
+<p class="kt"><b>Merke:</b> Ein negativer Schnelltest schließt Influenza nicht aus. Ein deutlich steigendes PCT spricht für Bakterien.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>Grippaler Infekt</td><td><b>Langsamer</b> Beginn, Schnupfen, wenig Fieber, kaum Gliederschmerzen</td></tr>
+<tr><td>COVID-19</td><td>Klinisch oft gleich; Geruchsverlust spricht dafür; PCR</td></tr>
+<tr><td>RSV-Infektion</td><td>Säuglinge: Bronchiolitis. Alte: Giemen, Dekompensation; PCR</td></tr>
+<tr><td>Bakterielle Pneumonie</td><td>Eitriger Auswurf, Herdbefund, Infiltrat, CRP und PCT stark erhöht</td></tr>
+<tr><td>Mykoplasmen-Infektion</td><td>Schleichend, junge Menschen, hartnäckiger trockener Husten</td></tr>
+<tr><td>Malaria</td><td>Tropenaufenthalt (bis Monate danach), Thrombozytopenie; dicker Tropfen oder Schnelltest am selben Tag</td></tr>
+<tr><td>Meningitis, Sepsis</td><td>Nackensteife, Bewusstseinsstörung, Petechien, instabiler Kreislauf: Notfall</td></tr>
+<tr><td>Infektiöse Mononukleose</td><td>Junge Erwachsene, Beläge, Lymphknoten, große Milz, lange Müdigkeit</td></tr></table>
+<p class="kt"><b>Merke:</b> Fieber nach Tropenreise: immer zuerst Malaria ausschließen.</p>` },
+    { h: '9. Therapie', html: `<p><b>Drei Säulen:</b> symptomatisch für alle, antiviral für Risikopatienten und Schwerkranke, Antibiotika nur bei bakterieller Superinfektion.</p>
+<p><b>1. Symptomatisch:</b> Schonung, trinken (Vorsicht bei Herzinsuffizienz), Fieber und Schmerz lindern.</p>
 <table><tr><th>Medikament</th><th>Dosis (Erwachsene)</th><th>Vorsicht</th></tr>
-<tr><td><b>Paracetamol</b></td><td>500–1000 mg bis 4×/Tag, max. 4 g/Tag</td><td>bei Lebererkrankung, Alkoholkrankheit, Untergewicht (&lt; 50 kg) höchstens etwa 2 g/Tag – Leberschaden bei Überdosierung</td></tr>
-<tr><td><b>Ibuprofen</b></td><td>400 mg bis 3×/Tag (max. 1.200 mg/Tag ohne ärztliche Verordnung, ärztlich bis 2.400 mg)</td><td>nicht bei Niereninsuffizienz, Exsikkose, Magengeschwür, schwerer Herzinsuffizienz, im 3. Schwangerschaftsdrittel; mit Blutverdünnern Blutungsrisiko</td></tr>
-<tr><td><b>Kein ASS bei Kindern und Jugendlichen</b></td><td>–</td><td>Gefahr des <b>Reye-Syndroms</b> (Leberversagen und Hirnschwellung)</td></tr></table>
-<p>Gegen quälenden trockenen Reizhusten in der Nacht kann kurzzeitig ein Hustenblocker (z. B. Dihydrocodein) gegeben werden – nicht bei produktivem Husten und nicht bei Atemschwäche. Fiebersenkung ist kein Selbstzweck: Sie dient dem Wohlbefinden und senkt den Sauerstoffbedarf bei Herz- und Lungenkranken.</p>
-<p class="kt"><b>Merke:</b> Paracetamol oder Ibuprofen gegen Fieber; bei Kindern und Jugendlichen nie ASS (Reye-Syndrom).</p>
-<p><b>2. Antivirale Therapie mit Neuraminidasehemmern – wer, wann, wie:</b> Sie verkürzen die Krankheit um etwa einen Tag und senken bei Risikopatienten Komplikationen. Sie wirken am besten, wenn sie <b>innerhalb von 48 Stunden</b> nach Symptombeginn starten. <b>Indikation:</b> Patienten mit Risiko für einen schweren Verlauf (Risikogruppen, Schwangere), jeder <b>stationär</b> aufgenommene Patient mit Influenza und jeder schwere oder sich verschlechternde Verlauf. Bei Hospitalisierten und Schwerkranken wird auch <b>nach 48 Stunden</b> noch behandelt. Bei klinischem Verdacht in der Saison bei Risikopatienten nicht auf das PCR-Ergebnis warten, sondern beginnen und bei negativem Ergebnis absetzen.</p>
-<table><tr><th>Medikament</th><th>Dosis</th><th>Nebenwirkungen, Kontraindikationen</th></tr>
-<tr><td><b>Oseltamivir</b> (Tablette/Kapsel)</td><td><b>75 mg 2×/Tag für 5 Tage</b>; Kreatinin-Clearance 30–60 ml/min: 30 mg 2×/Tag; 10–30 ml/min: 30 mg 1×/Tag; bei Immunsuppression oder schwerem Verlauf ggf. länger</td><td>Übelkeit, Erbrechen (mit dem Essen einnehmen), Kopfschmerzen; selten neuropsychiatrische Auffälligkeiten (vor allem bei Kindern und Jugendlichen); in der Schwangerschaft einsetzbar</td></tr>
-<tr><td><b>Zanamivir</b> (Inhalation)</td><td>2 Hübe à 5 mg (= 10 mg) 2×/Tag für 5 Tage</td><td>kann einen <b>Bronchospasmus</b> auslösen → nicht bei Asthma oder COPD; Infusionsform für Schwerkranke in Spezialfällen</td></tr>
-<tr><td><b>Baloxavir</b> (anderer Angriffspunkt: hemmt die virale Endonuklease)</td><td>Einmalgabe, 40 mg (&lt; 80 kg) bzw. 80 mg (≥ 80 kg)</td><td>nicht in der Schwangerschaft; nicht mit Milchprodukten oder Mineralstoffpräparaten einnehmen; Resistenzentwicklung möglich; eher für ambulante Patienten</td></tr></table>
-<p class="kt"><b>Merke:</b> Oseltamivir 75 mg 2×/Tag für 5 Tage, an die Nierenfunktion angepasst; Start am besten innerhalb von 48 h, bei stationären Patienten auch später.</p>
-<p><b>3. Bakterielle Superinfektion:</b> Antibiose nach der Pneumonie-Leitlinie (→ Thema Pneumonie), dabei <b>Staphylococcus aureus</b> mit erfassen. Aminopenicillin mit β-Laktamase-Hemmer (Ampicillin/Sulbactam, Amoxicillin/Clavulansäure) oder Ceftriaxon decken Pneumokokken, Haemophilus und den empfindlichen S. aureus ab. Bei schwerer, einschmelzender Pneumonie, bekannter MRSA-Besiedlung oder Sepsis wird nach Oberarzt-Rücksprache MRSA-wirksam erweitert. Oseltamivir wird parallel weitergegeben.</p>
-<p><b>Postexpositionsprophylaxe:</b> Nach engem Kontakt kann Oseltamivir <b>75 mg 1×/Tag für 10 Tage</b> Risikopersonen schützen, die nicht (ausreichend) geimpft sind – z. B. bei einem Ausbruch auf Station oder im Pflegeheim. Sie ersetzt die Impfung nicht.</p>
-<p><b>Unterstützend im Krankenhaus:</b> Sauerstoff bei Sättigung unter dem Ziel (92–96 %, bei Hyperkapnie-Risiko 88–92 %), Infusionen bei Exsikkose, Thromboseprophylaxe, Behandlung der dekompensierten Grunderkrankung; bei respiratorischer Insuffizienz High-Flow-Sauerstoff (HFNC), nichtinvasive Beatmung oder Intubation auf der Intensivstation. Kortison wird bei reiner Influenzapneumonie <b>nicht</b> routinemäßig gegeben (anders als bei COVID-19), nur bei septischem Schock nach Leitlinie.</p>
-<p class="kt"><b>Merke:</b> Superinfektion nach Grippe: Antibiose, die S. aureus erfasst; Kortison bei Influenza nicht routinemäßig.</p>
-<p><b>Impfung – die wichtigste Maßnahme (STIKO 2025):</b> Die Grippeimpfung ist ein <b>Totimpfstoff</b> (nur der Nasenspray-Impfstoff für Kinder enthält abgeschwächte Lebendviren). Sie wird <b>jedes Jahr</b> im Herbst gegeben, am besten <b>Oktober bis Mitte Dezember</b>; wer es verpasst hat, kann auch noch in der laufenden Saison geimpft werden. Der Schutz beginnt etwa 10–14 Tage nach der Impfung. Weil die Impfstoffe an die erwarteten Viren angepasst werden, schwankt die Wirksamkeit von Jahr zu Jahr; vor allem schwere Verläufe, Krankenhausaufnahmen und Todesfälle werden verhindert.</p>
-<table><tr><th>Wer?</th><th>Empfehlung</th></tr>
-<tr><td>Alle ab <b>60 Jahren</b> (Standardimpfung)</td><td>jährlich, mit <b>Hochdosis-</b> oder <b>MF59-adjuvantiertem</b> Impfstoff (stärkere Immunantwort im Alter)</td></tr>
-<tr><td>Chronisch Kranke jeden Alters ab 6 Monaten</td><td>Atemwege (Asthma, COPD), Herz-Kreislauf, Leber, Niere, Diabetes und andere Stoffwechselkrankheiten, Immunschwäche (auch HIV), neurologische Erkrankungen, starke Adipositas</td></tr>
-<tr><td><b>Schwangere</b></td><td>ab dem 2. Schwangerschaftsdrittel, bei Grunderkrankung ab dem 1.; schützt auch das Neugeborene in den ersten Monaten</td></tr>
-<tr><td>Bewohner von Alters- und Pflegeheimen</td><td>jährlich</td></tr>
-<tr><td>Beruflich</td><td><b>medizinisches Personal</b>, Personal mit viel Publikumsverkehr, Pflegepersonal; Menschen mit direktem Kontakt zu Geflügel und Wildvögeln</td></tr>
-<tr><td>Kontaktpersonen</td><td>Haushaltsangehörige von Risikopersonen, die selbst schlecht auf eine Impfung ansprechen</td></tr></table>
-<p><b>Kontraindikationen und falsche Kontraindikationen:</b> Nicht geimpft wird bei akuter behandlungsbedürftiger Erkrankung mit Fieber ≥ 38,5 °C (nachholen) und bei Anaphylaxie nach einer früheren Impfung bzw. auf einen Bestandteil. Eine <b>Hühnereiweißallergie</b> ist meist <b>kein</b> Hindernis (moderne Impfstoffe enthalten kaum Ovalbumin; bei früherer schwerer Anaphylaxie unter Überwachung impfen). Ein banaler Infekt, eine Antibiotikatherapie oder Gerinnungshemmer sind keine Kontraindikationen (bei Antikoagulation feine Nadel, danach fest drücken). Nebenwirkungen: Schmerz, Rötung und Schwellung an der Einstichstelle, für 1–3 Tage Abgeschlagenheit, leichtes Fieber, Muskelschmerz; sehr selten allergische Reaktionen, extrem selten ein Guillain-Barré-Syndrom. Die Impfung kann gleichzeitig mit COVID-19-, Pneumokokken- und RSV-Impfungen gegeben werden. Vor der Impfung klären Sie auf (Nutzen, Risiken, Verhalten danach) und dokumentieren im Impfausweis mit Chargennummer (allgemeine Regeln → Thema Impfungen).</p>
-<p class="kt"><b>Merke:</b> Grippeimpfung jährlich im Herbst: alle ab 60 (Hochdosis oder adjuvantiert), chronisch Kranke, Schwangere ab 2. Trimenon, Heimbewohner, medizinisches Personal; Hühnereiweißallergie meist kein Hindernis.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft ein Influenza-Patient in der Grippesaison typischerweise durch eine deutsche Klinik. Viele Häuser haben dafür in den Wintermonaten eigene Abläufe (Infektwartebereich, Schnell-PCR, Kohortenzimmer); fragen Sie in den ersten Tagen nach dem Hausstandard.</p>
-<p><b>Schritt 1 – Triage:</b> In der Zentralen Notaufnahme (ZNA) erhält ein Patient mit Fieber und Husten schon am Empfang einen Mund-Nasen-Schutz und wird in einen <b>Infektwartebereich</b> oder Einzelraum gesetzt, nicht zwischen die anderen Wartenden. Die Pflege stuft die Dringlichkeit nach dem Manchester-Triage-System ein und misst Vitalwerte; nach Hausstandard nimmt sie den Abstrich schon ab.</p>
-<p><b>Schritt 2 – Ärztliche Erstbeurteilung und Anordnungen:</b> Anamnese und Untersuchung (Abschnitte 5 und 6) mit Schutzausrüstung, dann klare Anordnungen: „Bitte Multiplex-PCR auf Influenza, SARS-CoV-2 und RSV, Blutbild, CRP, PCT, Kreatinin, Elektrolyte. Sättigung ist 91 Prozent – bitte 2 Liter Sauerstoff, Ziel 92 bis 96. Röntgen-Thorax bitte mit Maske hinbringen.“</p>
-<p><b>Schritt 3 – Entscheidung ambulant oder stationär:</b> Junge, sonst gesunde Patienten ohne Warnzeichen gehen mit symptomatischer Therapie nach Hause: Bettruhe, viel trinken, Fiebermittel, Abstand zu Risikopersonen, Rückkehr bei Atemnot, Verwirrtheit oder erneutem Fieber. Sie bekommen bei Bedarf eine Arbeitsunfähigkeitsbescheinigung (elektronisch, eAU) und eine Empfehlung, zu Hause zu bleiben, bis sie fieberfrei sind. Stationär aufgenommen werden Patienten mit Sauerstoffbedarf, Pneumonie mit entsprechendem CRB-65, dekompensierter Grunderkrankung, Exsikkose, Verwirrtheit oder fehlender Versorgung zu Hause. Risikopatienten bekommen Oseltamivir – auch ambulant (Rezept).</p>
-<p class="kt"><b>Merke:</b> Ambulant, wenn gesund und ohne Warnzeichen (mit klaren Rückkehrkriterien); stationär bei Sauerstoffbedarf, Pneumonie, Dekompensation oder fehlender Versorgung.</p>
-<p><b>Schritt 4 – Wann der Oberarzt informiert wird:</b> bei Sättigung unter dem Ziel trotz Sauerstoff oder steigendem Sauerstoffbedarf, Atemfrequenz ≥ 30/min, Blutdruckabfall oder Sepsis-Verdacht, neuer Verwirrtheit, Brustschmerz mit Troponinanstieg, Schwangeren mit Influenza, Verdacht auf zoonotische Influenza (Vogelkontakt) und wenn eine Aufnahme auf Überwachungs- oder Intensivstation nötig erscheint. Telefonisch strukturiert nach SBAR (Situation, Hintergrund, Einschätzung, Empfehlung).</p>
-<p><b>Schritt 5 – Isolierung auf Station (KRINKO):</b> Influenza wird über <b>Tröpfchen</b> übertragen, deshalb gilt die <b>Tröpfchenisolierung</b>: Einzelzimmer, oder mehrere Patienten mit gesicherter Influenza (gleicher Typ) gemeinsam im Kohortenzimmer. Personal trägt beim Betreten Mund-Nasen-Schutz, Schutzkittel und Handschuhe, bei engem Kontakt Schutzbrille; bei Maßnahmen, die Aerosole erzeugen (Absaugen, Intubation, Bronchoskopie, nichtinvasive Beatmung, Inhalation), eine <b>FFP2-Maske</b>. Händedesinfektion vor und nach jedem Kontakt. Der Patient bleibt im Zimmer; muss er zur Untersuchung, trägt er einen Mund-Nasen-Schutz und die Zielabteilung ist informiert. Besuche werden eingeschränkt. Die Isolierung dauert in der Regel etwa <b>7 Tage</b> ab Symptombeginn (bei Immunsuppression länger, nach Rücksprache mit der Hygiene). Im KIS wird der Isolationsstatus vermerkt, damit Transportdienst und Bettenmanagement Bescheid wissen. Wer Kontakt hatte (Mitpatient im Zimmer vor der Diagnose), wird beobachtet und, wenn er zu einer Risikogruppe gehört und nicht geimpft ist, eine Prophylaxe erwogen.</p>
-<p class="kt"><b>Merke:</b> Influenza = Tröpfchenisolierung: Einzel- oder Kohortenzimmer, MNS/Kittel/Handschuhe, FFP2 bei aerosolbildenden Maßnahmen, etwa 7 Tage.</p>
-<p><b>Schritt 6 – Aufklärung des Patienten:</b> „Frau K., Sie haben eine echte Grippe, eine Virusinfektion. Ein Antibiotikum hilft dagegen nicht, aber wir geben Ihnen ein Medikament gegen das Virus, Oseltamivir, für fünf Tage, zweimal am Tag. Nehmen Sie es am besten zum Essen, dann wird Ihnen weniger übel. Sie bleiben in einem Einzelzimmer, damit sich niemand ansteckt – deshalb tragen wir Masken. Bitte sagen Sie uns, wenn Sie schlechter Luft bekommen oder das Fieber wiederkommt.“</p>
-<p><b>Schritt 7 – Meldepflicht (IfSG):</b> Den direkten <b>Nachweis</b> von Influenzaviren meldet das <b>Labor</b> namentlich an das Gesundheitsamt (§ 7 IfSG) – Sie müssen eine gewöhnliche saisonale Grippe <b>nicht</b> selbst melden. Ärztlich meldepflichtig (§ 6 IfSG) sind dagegen schon der <b>Verdacht</b>, die Erkrankung und der Tod an einer <b>zoonotischen Influenza</b> (z. B. Vogelgrippe nach Geflügelkontakt) – dann informieren Sie sofort den Oberarzt und die Hygiene, der Patient wird streng isoliert (FFP2), und das Gesundheitsamt wird unverzüglich, spätestens innerhalb von 24 Stunden, benachrichtigt. Treten auf einer Station <b>zwei oder mehr</b> im Krankenhaus erworbene Influenzafälle mit wahrscheinlichem Zusammenhang auf, ist das ein <b>nosokomialer Ausbruch</b>: Er wird (nichtnamentlich) dem Gesundheitsamt gemeldet (§ 6 Abs. 3 IfSG), meist über die Krankenhaushygiene, die dann Maßnahmen wie Aufnahmestopp und Personalschutz koordiniert. (Allgemeines → Thema Meldepflicht.)</p>
-<p class="kt"><b>Merke:</b> Saisonale Grippe meldet das Labor (§ 7); der Arzt meldet die zoonotische Influenza schon bei Verdacht (§ 6) und nosokomiale Ausbrüche (§ 6 Abs. 3).</p>
-<p><b>Schritt 8 – Personal:</b> Mitarbeitende mit Grippesymptomen sollen nicht arbeiten, bis sie wieder gesund sind – gerade bei Grippe stecken kranke Kollegen sonst Patienten an. Die jährliche Grippeimpfung des Personals bietet der Betriebsarzt an; sie schützt die eigene Gesundheit und die Patienten, weil man schon vor Beschwerdebeginn ansteckend ist.</p>
-<p><b>Schritt 9 – Visite und Verlauf:</b> Täglich prüfen: Fieberkurve (zweiter Fiebergipfel?), Atemfrequenz und Sauerstoffbedarf, Lungenbefund, Flüssigkeitsbilanz, Herz (Rhythmus, Dekompensation), Laborverlauf; Oseltamivir an Tag 5 beenden; Isolationsende planen.</p>
-<p><b>Schritt 10 – Arztbrief und Entlassung:</b> Diagnose mit Erregernachweis (z. B. „Influenza-A-Infektion, PCR-gesichert, mit Dekompensation einer bekannten Herzinsuffizienz“; ICD-10 J10.-, bei nicht gesichertem Virus J11.-), Verlauf, Therapie mit Oseltamivir (Dauer), Entlassmedikation, und im Procedere die Impfempfehlung: „Wir empfehlen die jährliche Influenza-Impfung im Herbst mit einem Hochdosis- bzw. adjuvantierten Impfstoff sowie die Prüfung des Impfstatus für Pneumokokken, COVID-19 und RSV.“ Hausarzttermin in wenigen Tagen.</p>
-<p class="kt"><b>Merke:</b> Arztbrief bei Influenza: Diagnose mit PCR-Nachweis, Oseltamivir-Dauer, Komplikationen, Impfempfehlung nach STIKO.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p>Die meisten Todesfälle betreffen ältere und chronisch kranke Menschen. Kennen Sie die Komplikationen, weil sie oft das Erste sind, was Sie in der Klinik sehen:</p>
-<table><tr><th>Komplikation</th><th>Woran Sie es erkennen</th><th>Was zu tun ist</th></tr>
-<tr><td><b>Sekundäre bakterielle Pneumonie</b></td><td>nach Besserung erneut Fieber, eitriger Auswurf, Herdbefund, Infiltrat, PCT ↑</td><td>Blutkulturen, Antibiose mit S.-aureus-Wirksamkeit, Oseltamivir fortsetzen</td></tr>
-<tr><td><b>Primäre Influenzapneumonie, ARDS</b></td><td>schon in den ersten Tagen rasch zunehmende Atemnot, Sättigungsabfall trotz Sauerstoff, beidseitige Verschattungen</td><td>Oberarzt, Intensivstation, High-Flow-Sauerstoff bzw. Beatmung, antivirale Therapie (→ Thema ARDS)</td></tr>
-<tr><td>Dekompensation von Herzinsuffizienz, COPD, Asthma, Diabetes</td><td>zunehmende Ödeme und Atemnot, Giemen, entgleister Blutzucker</td><td>Grunderkrankung leitliniengerecht behandeln, Infekt als Auslöser</td></tr>
-<tr><td>Herzinfarkt, Schlaganfall</td><td>Brustschmerz, Troponinanstieg; neurologische Ausfälle – erhöhtes Risiko in der ersten Woche</td><td>EKG, Troponin, Akuttherapie nach Leitlinie</td></tr>
-<tr><td>Myokarditis, Perikarditis</td><td>Brustschmerz, Herzrasen, Rhythmusstörungen, Troponin ↑, Herzinsuffizienz</td><td>EKG, Echokardiographie, Monitorüberwachung (→ Thema Peri-/Myokarditis)</td></tr>
-<tr><td>Myositis, Rhabdomyolyse</td><td>starke Muskel- bzw. Wadenschmerzen, CK stark ↑, dunkler (coca-cola-farbener) Urin</td><td>reichlich Flüssigkeit, Nierenwerte und Kalium kontrollieren</td></tr>
-<tr><td>Enzephalitis, Krampfanfall</td><td>Verwirrtheit, Bewusstseinsstörung, Anfälle</td><td>Bildgebung, Lumbalpunktion, Neurologie</td></tr>
-<tr><td>Invasive Aspergillose</td><td>bei schwer kranken Intensivpatienten mit Influenza: neue Verschlechterung, Infiltrate</td><td>an Pilze denken, Diagnostik und Therapie mit Intensivmedizin/Infektiologie</td></tr>
-<tr><td>Reye-Syndrom (Kinder nach ASS)</td><td>Erbrechen, Bewusstseinsstörung, Leberversagen</td><td>Intensivmedizin; Vorbeugen: kein ASS bei Kindern</td></tr>
-<tr><td>Otitis media, Sinusitis, Fieberkrampf (Kinder)</td><td>Ohrenschmerz, Gesichtsschmerz, Krampf bei Fieberanstieg</td><td>pädiatrisch behandeln</td></tr></table>
-<p class="kt"><b>Merke:</b> Gefährlichste Komplikationen: bakterielle Superinfektion (S. aureus), primäre Influenzapneumonie mit ARDS, kardiale Ereignisse in der ersten Woche.</p>
-<p><b>Notfall – schwere Atemnot bei Influenza:</b> Priorität nach ABCDE: Sauerstoff mit Zielsättigung, Monitor, Zugang, BGA; Oberarzt und Intensivstation früh einbeziehen; Röntgen; Blutkulturen und Antibiose, wenn eine bakterielle Pneumonie oder Sepsis nicht ausgeschlossen ist; Oseltamivir sofort, unabhängig von der Symptomdauer; Schutzausrüstung mit FFP2 bei Beatmung oder Intubation.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> Meist als Fall eines älteren Patienten im Winter mit plötzlichem Fieber, oder als Fragen zu Impfung, Isolierung und Meldepflicht. Antworten Sie strukturiert und mit Begründung.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Wie gehen Sie vor?“</td><td>Vitalwerte und Warnzeichen → Isolierung → Multiplex-PCR → Labor (CRP/PCT, Kreatinin), Röntgen bei Atemnot/Herdbefund → Risikogruppe? → Oseltamivir ohne Warten → Komplikationen suchen</td></tr>
-<tr><td>„Grippe oder grippaler Infekt?“</td><td>plötzlich, hohes Fieber, Gliederschmerzen, schwer krank vs. langsam, Schnupfen, mild; sicher nur per PCR</td></tr>
-<tr><td>„Wem geben Sie Oseltamivir?“</td><td>Risikopatienten, Schwangere, alle Stationären, schwere Verläufe; 75 mg 2×/Tag für 5 Tage, Nierenfunktion beachten; möglichst &lt; 48 h, bei Stationären auch später</td></tr>
-<tr><td>„Wem empfehlen Sie die Impfung?“</td><td>Standard ab 60 (Hochdosis/adjuvantiert), Indikation: chronisch Kranke, Schwangere ab 2. Trimenon, Heimbewohner; beruflich: medizinisches Personal, Geflügelkontakt; jährlich im Herbst</td></tr>
-<tr><td>„Ist das meldepflichtig?“</td><td>Labor meldet den Nachweis (§ 7); Arzt nur zoonotische Influenza (Verdacht, Erkrankung, Tod, § 6) und nosokomiale Ausbrüche</td></tr>
-<tr><td>„Welche Komplikationen kennen Sie?“</td><td>Pneumonie primär viral/sekundär bakteriell (S. aureus), ARDS, Myokarditis, Myositis/Rhabdomyolyse, Enzephalitis, Dekompensation, Herzinfarkt; Kinder Otitis, Reye bei ASS</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei Influenza immer drei Dinge nennen: Risikogruppe → antiviral; Isolierung → Tröpfchen; Prävention → jährliche Impfung.</p>
-<p><b>Typische Prüfungsfallen:</b> Antibiotika gegen die Grippe selbst geben; einen negativen Schnelltest als Ausschluss werten; Oseltamivir bei Stationären nach 48 Stunden verweigern; ASS bei Kindern empfehlen; Zanamivir bei Asthma; die Influenza-Injektion für einen Lebendimpfstoff halten; die Hühnereiweißallergie als Kontraindikation nennen; behaupten, der Arzt müsse jede Grippe melden; Fieber nach Tropenreise als Grippe abtun, ohne Malaria auszuschließen.</p>
-<p><b>Aktiver Abruf:</b> Erklären Sie laut, warum es jedes Jahr eine neue Impfung braucht (Drift), warum es nach Grippe so oft zur Staphylokokken-Pneumonie kommt (zerstörte Schleimhaut) und warum Oseltamivir früh am besten wirkt (es stoppt nur die Ausbreitung neuer Viren).</p>
-<p class="kt"><b>Merke:</b> Wer Hämagglutinin, Neuraminidase und die zerstörte Schleimhaut versteht, kann Impfung, Therapie und Superinfektion selbst herleiten.</p>` },
+<tr><td><b>Paracetamol</b></td><td>500–1000 mg bis 4×/Tag, max. 4 g/Tag</td><td>Leberkrankheit, Alkoholkrankheit, &lt; 50 kg: höchstens etwa 2 g/Tag</td></tr>
+<tr><td><b>Ibuprofen</b></td><td>400 mg bis 3×/Tag (max. 1.200 mg/Tag, ärztlich bis 2.400 mg)</td><td>Nicht bei Niereninsuffizienz, Exsikkose, Magengeschwür, schwerer Herzinsuffizienz, im 3. Schwangerschaftsdrittel; Blutungsrisiko mit Blutverdünnern</td></tr>
+<tr><td><b>ASS</b></td><td><b>Nie</b> bei Kindern und Jugendlichen</td><td><b>Reye-Syndrom:</b> Leberversagen, Hirnschwellung</td></tr></table>
+<p><b>2. Antiviral:</b> verkürzt die Krankheit um etwa einen Tag und senkt Komplikationen bei Risikopatienten. Früh wirkt es am besten, weil es nur die Ausbreitung neuer Viren stoppt.</p>
+<ul><li><b>Wer?</b> Risikogruppen, Schwangere, alle <b>stationären</b> Patienten, schwere Verläufe.</li>
+<li><b>Wann?</b> Möglichst innerhalb von 48 Stunden, bei Stationären und Schwerkranken <b>auch später</b>.</li>
+<li><b>Nicht auf die PCR warten</b> bei Risikopatienten mit klarem Verdacht. Bei negativem Ergebnis absetzen.</li></ul>
+<table><tr><th>Medikament</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Oseltamivir</b> oral</td><td><b>75 mg 2×/Tag für 5 Tage</b>; Kreatinin-Clearance 30–60 ml/min: 30 mg 2×/Tag; 10–30 ml/min: 30 mg 1×/Tag</td><td>Übelkeit (zum Essen nehmen), selten psychische Auffälligkeiten; in der Schwangerschaft möglich</td></tr>
+<tr><td><b>Zanamivir</b> inhalativ</td><td>10 mg (2 Hübe) 2×/Tag für 5 Tage</td><td>Bronchospasmus: <b>nicht</b> bei Asthma oder COPD</td></tr>
+<tr><td><b>Baloxavir</b></td><td>Einmalig 40 mg (&lt; 80 kg) oder 80 mg (≥ 80 kg)</td><td>Nicht in der Schwangerschaft, nicht mit Milchprodukten oder Mineralstoffen</td></tr></table>
+<p><b>3. Bakterielle Superinfektion:</b> Ampicillin/Sulbactam, Amoxicillin/Clavulansäure oder Ceftriaxon. S. aureus muss erfasst sein. Bei Einschmelzung, Sepsis oder bekanntem MRSA nach Oberarzt-Rücksprache erweitern. Oseltamivir weitergeben.</p>
+<ul><li><b>Sauerstoff:</b> Ziel 92–96 %, bei Hyperkapnie-Risiko 88–92 %. Reicht das nicht: High-Flow (HFNC) oder Beatmung.</li>
+<li><b>Kortison:</b> bei Influenzapneumonie <b>nicht</b> routinemäßig, anders als bei COVID-19.</li>
+<li><b>Prophylaxe nach Kontakt</b> für ungeimpfte Risikopersonen: Oseltamivir 75 mg 1×/Tag für 10 Tage. Sie ersetzt die Impfung nicht.</li></ul>
+<p><b>Impfung (STIKO 2025):</b> Totimpfstoff, <b>jährlich</b>, am besten Oktober bis Mitte Dezember. Der Schutz beginnt nach 10–14 Tagen. Nur der Nasenspray für Kinder enthält Lebendviren.</p>
+<table><tr><th>Wer?</th><th>Besonderheit</th></tr>
+<tr><td>Alle ab <b>60 Jahren</b></td><td><b>Hochdosis-</b> oder <b>MF59-adjuvantierter</b> Impfstoff, weil die Abwehr im Alter schwächer ist</td></tr>
+<tr><td>Chronisch Kranke ab 6 Monaten</td><td>Atemwege, Herz, Leber, Niere, Diabetes, Nervensystem, Immunschwäche (auch HIV), starke Adipositas</td></tr>
+<tr><td><b>Schwangere</b></td><td>Ab 2. Schwangerschaftsdrittel, bei Grundkrankheit ab dem 1.; schützt auch das Neugeborene</td></tr>
+<tr><td>Heimbewohner, <b>medizinisches Personal</b></td><td>Auch Publikumsverkehr, Geflügelkontakt, Angehörige bestimmter Risikopersonen</td></tr></table>
+<ul><li><b>Nicht impfen:</b> akute Krankheit mit Fieber ≥ 38,5 °C (nachholen), Anaphylaxie auf frühere Impfung oder Bestandteil.</li>
+<li><b>Meist kein Hindernis:</b> Hühnereiweißallergie. Bei früherer schwerer Anaphylaxie unter Überwachung impfen.</li>
+<li><b>Kein Hindernis:</b> banaler Infekt, Antibiotika, Gerinnungshemmer (feine Nadel, fest drücken).</li></ul>
+<p class="kt"><b>Merke:</b> Oseltamivir 75 mg 2×/Tag für 5 Tage, an die Niere angepasst, möglichst in den ersten 48 Stunden.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage in der ZNA</b> (Notaufnahme): sofort MNS, <b>Infektwartebereich</b> oder Einzelraum, Vitalwerte, oft schon Abstrich.</li>
+<li><b>Anordnen:</b> „Bitte Multiplex-PCR, Blutbild, CRP, PCT, Kreatinin. Sättigung 91 Prozent: 2 Liter Sauerstoff, Ziel 92 bis 96.“</li>
+<li><b>Nach Hause:</b> Gesunde ohne Warnzeichen, mit eAU (Krankschreibung) und Rückkehr bei Atemnot, Verwirrtheit oder neuem Fieber. Risikopatienten zusätzlich Oseltamivir auf Rezept.</li>
+<li><b>Aufnehmen</b> bei Sauerstoffbedarf, Pneumonie je nach CRB-65, Dekompensation, Exsikkose, Verwirrtheit, fehlender Versorgung.</li>
+<li><b>Oberarzt anrufen</b> (SBAR) bei steigendem Sauerstoffbedarf, Atemfrequenz ≥ 30/min, Blutdruckabfall, Verwirrtheit, Troponinanstieg, Schwangerschaft, Vogelkontakt.</li>
+<li><b>Tröpfchenisolierung (KRINKO):</b> im KIS vermerken. Einzel- oder Kohortenzimmer, etwa <b>7 Tage</b> ab Symptombeginn, bei Immunsuppression länger. MNS, Kittel, Handschuhe; <b>FFP2</b> bei Absaugen, Intubation, Beatmung, Inhalation.</li>
+<li><b>Aufklären:</b> „Sie haben eine echte Grippe, eine Virusinfektion. Ein Antibiotikum hilft dagegen nicht. Sie bekommen fünf Tage ein Mittel gegen das Virus. Sagen Sie uns, wenn Sie schlechter Luft bekommen.“</li>
+<li><b>Visite:</b> Fieberkurve, Atmung, Lunge, Herz, Flüssigkeit; Oseltamivir und Isolierung beenden.</li>
+<li><b>Arztbrief:</b> PCR-Nachweis, ICD-10 J10.- (ohne Nachweis J11.-), Oseltamivir-Dauer, Komplikationen, Impfempfehlung.</li></ol>
+<table><tr><th>Meldung (IfSG)</th><th>Wer meldet?</th></tr>
+<tr><td>Saisonale Grippe, Virusnachweis (§ 7)</td><td><b>Labor</b>, nicht Sie</td></tr>
+<tr><td>Zoonotische Influenza (§ 6): schon <b>Verdacht</b>, Erkrankung, Tod</td><td><b>Arzt</b>, unverzüglich, spätestens in 24 Stunden; Oberarzt, Hygiene, strenge Isolierung mit FFP2</td></tr>
+<tr><td><b>nosokomialer Ausbruch</b>: zwei oder mehr zusammenhängende Fälle (§ 6 Abs. 3)</td><td>Meist Krankenhaushygiene, nichtnamentlich</td></tr></table>
+<p><b>Personal</b> mit Grippesymptomen arbeitet nicht. Die Impfung bietet der Betriebsarzt an.</p>
+<p class="kt"><b>Merke:</b> Saisonale Grippe meldet das Labor, zoonotische Influenza der Arzt schon bei Verdacht.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Komplikation</th><th>Erkennen</th><th>Tun</th></tr>
+<tr><td><b>Sekundäre bakterielle Pneumonie</b></td><td>Neues Fieber nach Besserung, eitriger Auswurf, Infiltrat, PCT ↑</td><td>Blutkulturen, Antibiotikum mit S.-aureus-Wirkung, Oseltamivir weiter</td></tr>
+<tr><td><b>Primäre Influenzapneumonie, ARDS</b></td><td>Früh rasch zunehmende Atemnot, beidseitige Verschattungen</td><td>Oberarzt, Intensivstation, High-Flow oder Beatmung, antiviral</td></tr>
+<tr><td>Dekompensation (Herz, COPD, Asthma, Diabetes)</td><td>Ödeme, Giemen, Blutzucker entgleist</td><td>Grundkrankheit behandeln</td></tr>
+<tr><td>Herzinfarkt, Schlaganfall, Myokarditis</td><td>Brustschmerz, Troponin ↑, Rhythmusstörung, Ausfälle</td><td>EKG, Troponin, Echo, Monitor</td></tr>
+<tr><td>Rhabdomyolyse</td><td>Wadenschmerz, CK stark ↑, dunkler Urin</td><td>Viel Flüssigkeit, Kalium und Niere kontrollieren</td></tr>
+<tr><td>Enzephalitis</td><td>Verwirrtheit, Anfälle</td><td>Bildgebung, Lumbalpunktion, Neurologie</td></tr>
+<tr><td>Bei Kindern</td><td>Otitis media, Fieberkrampf, Reye-Syndrom nach ASS</td><td>Kinderarzt; Reye: Intensivmedizin</td></tr></table>
+<p><b>Notfall schwere Atemnot</b> (nach ABCDE):</p>
+<ol><li>Sauerstoff nach Ziel, Monitor, Zugang, Blutgasanalyse.</li>
+<li>Oberarzt und Intensivstation früh rufen, Röntgen.</li>
+<li>Blutkulturen und Antibiotikum, wenn Bakterien nicht ausgeschlossen sind.</li>
+<li>Oseltamivir sofort, egal wie lange die Symptome bestehen.</li>
+<li>FFP2 bei Beatmung oder Intubation.</li></ol>
+<p class="kt"><b>Merke:</b> Am gefährlichsten sind Superinfektion, ARDS und Herzereignisse in der ersten Woche.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Vitalwerte und Warnzeichen → Isolierung → Multiplex-PCR → Labor, Röntgen bei Atemnot → Risikogruppe? → Oseltamivir ohne Warten → Komplikationen → Meldung → Impfung.</p>
+<ul><li>„Grippe oder grippaler Infekt?“ – Plötzlich, hohes Fieber, schwer krank; sicher nur per PCR.</li>
+<li>„Warum jedes Jahr impfen?“ – Antigendrift: Die alten Antikörper passen nur noch teilweise.</li>
+<li>„Meldepflichtig?“ – Labor den Nachweis; Arzt zoonotische Influenza und Ausbrüche.</li></ul>
+<p><b>Häufige Fehler:</b> Antibiotikum gegen das Virus, negativer Schnelltest als Ausschluss, Oseltamivir bei Stationären nach 48 Stunden verweigern, ASS bei Kindern, Zanamivir bei Asthma.</p>
+<p class="kt"><b>Merke:</b> Drei Dinge immer nennen: Risikogruppe → antiviral, Isolierung → Tröpfchen, Prävention → jährliche Impfung.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>AG</dt><dd>Atemgeräusch</dd><dt>ARDS</dt><dd>akutes Atemnotsyndrom (acute respiratory distress syndrome)</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>CK</dt><dd>Kreatinkinase</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CRB-65</dt><dd>Confusion, Respiratory rate, Blood pressure, Alter ≥ 65</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>eAU</dt><dd>elektronische Arbeitsunfähigkeitsbescheinigung</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>FFP2</dt><dd>partikelfiltrierende Halbmaske Klasse 2</dd><dt>HF</dt><dd>Herzfrequenz</dd><dt>HFNC</dt><dd>High-Flow-Sauerstoff über die Nase</dd><dt>HIV</dt><dd>humanes Immundefizienz-Virus</dd><dt>ICD-10</dt><dd>Internationale Klassifikation der Krankheiten, 10. Revision</dd><dt>IfSG</dt><dd>Infektionsschutzgesetz</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>KRINKO</dt><dd>Kommission für Krankenhaushygiene und Infektionsprävention</dd><dt>MNS</dt><dd>Mund-Nasen-Schutz</dd><dt>MRSA</dt><dd>Methicillin-resistenter Staphylococcus aureus</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>PCT</dt><dd>Procalcitonin</dd><dt>RG</dt><dd>Rasselgeräusche</dd><dt>RL</dt><dd>Raumluft</dd><dt>RNA</dt><dd>Ribonukleinsäure</dd><dt>RR</dt><dd>Blutdruck nach Riva-Rocci</dd><dt>RSV</dt><dd>Respiratorisches Synzytial-Virus</dd><dt>RT-PCR</dt><dd>Reverse-Transkriptase-PCR</dd><dt>SARS-CoV-2</dt><dd>Coronavirus, Erreger von COVID-19</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TNF-α</dt><dd>Tumornekrosefaktor alpha</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd></dl>` }
   ],
   summary: [

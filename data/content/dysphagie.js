@@ -14,166 +14,144 @@ STUDY_CONTENT.add({
   ],
   sources: ['444 S. 383–385', '444 S. 416'],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Dysphagie</b> heißt Schluckstörung: Speise oder Flüssigkeit gelangt nur erschwert vom Mund in den Magen. Sie ist keine Krankheit, sondern ein <b>Symptom</b>, das Sie immer erklären müssen. Zwei Dinge machen es wichtig: Dahinter kann ein <b>Ösophaguskarzinom</b> (Speiseröhrenkrebs) stecken, und wer sich verschluckt, kann an einer <b>Aspirationspneumonie</b> sterben (Lungenentzündung, weil Speise oder Speichel in die Lunge gelangt).</p>
-<p class="kt"><b>Merke:</b> Jede neue Schluckstörung wird abgeklärt. Bis zum Beweis des Gegenteils denkt man an einen Tumor.</p>
-<p><b>Begriffe, die der Prüfer trennt:</b> <b>Odynophagie</b> ist Schmerz beim Schlucken (eher Entzündung oder Geschwür). <b>Regurgitation</b> ist das Zurücklaufen von Speise in Mund oder Rachen ohne Würgen. <b>Globusgefühl</b> ist ein Kloß im Hals ohne echte Behinderung; beim Essen wird es eher besser.</p>
-<p><b>Das Boerhaave-Syndrom</b> gehört als Notfall dazu: Beim heftigen Erbrechen reißt die Speiseröhre durch alle Wandschichten. Es ist selten, wird leicht mit einem Herzinfarkt verwechselt und verläuft unbehandelt fast immer tödlich. Es steht ausführlich in Abschnitt 11.</p>
-<p class="kt"><b>Merke:</b> Dysphagie = es geht schwer hinunter. Odynophagie = es tut weh. Regurgitation = es kommt zurück. Globus = es fühlt sich nur so an.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Schlucken läuft in drei Phasen ab:</b></p>
-<table><tr><th>Phase</th><th>Was passiert</th><th>Steuerung</th><th>Wenn sie gestört ist</th></tr>
-<tr><td>Oral (Mund)</td><td>Kauen, mit Speichel mischen, die Zunge schiebt den Bissen (<b>Bolus</b>) nach hinten</td><td>willkürlich</td><td>Speise bleibt im Mund, läuft heraus oder zu früh in den Rachen</td></tr>
-<tr><td>Pharyngeal (Rachen)</td><td>Gaumensegel schließt die Nase ab, Kehlkopf steigt, Kehldeckel und Stimmlippen schützen die Luftröhre, der obere Schließmuskel öffnet; dauert etwa eine Sekunde</td><td>Reflex über den Hirnstamm, Hirnnerven V, VII, IX, X, XII</td><td>Husten, Verschlucken, Flüssigkeit aus der Nase</td></tr>
-<tr><td>Ösophageal (Speiseröhre)</td><td><b>Peristaltik</b> (wandernde Muskelwelle) schiebt den Bolus in etwa 5–10 Sekunden nach unten; der untere Schließmuskel erschlafft</td><td>unwillkürlich, Nervengeflecht in der Wand und Nervus vagus</td><td>Speise bleibt hinter dem Brustbein stecken</td></tr></table>
-<p class="kt"><b>Merke:</b> Mund: willentlich. Rachen: Reflex mit Schutz der Luftröhre. Speiseröhre: Peristaltik.</p>
-<p><b>Anatomie, die Befunde erklärt:</b> Die Speiseröhre ist etwa 25 cm lang und hat drei natürliche Engen: am Kehlkopf (oberer Schließmuskel), an Aortenbogen und linkem Hauptbronchus, am Zwerchfell. Dort bleiben Fremdkörper und Tabletten hängen. Sie hat <b>keine Serosa</b> (äußere glatte Bauchfellhülle); deshalb wachsen Tumoren früh in die Umgebung, und Nähte halten schlechter. Sie liegt im <b>Mediastinum</b> (Mittelfellraum) neben Luftröhre, Aorta und Herz: Reißt sie, gelangen Speichel, Magensaft und Bakterien direkt dorthin.</p>
-<p class="kt"><b>Merke:</b> Keine Serosa, Lage im Mediastinum: Darum ist ein Riss der Speiseröhre so gefährlich.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Erste Frage: Wo liegt das Problem?</b></p>
-<p><b>Oropharyngeale Dysphagie</b>: Der Patient kann das Schlucken nicht richtig auslösen oder die Luftröhre nicht schützen. Meist sind Nerven oder Muskeln krank: Schlaganfall, Morbus Parkinson, amyotrophe Lateralsklerose, Myasthenie, Demenz. Seltener ist etwas im Weg: Tonsillenabszess, Rachentumor, <b>Zenker-Divertikel</b>.</p>
-<p><b>Ösophageale Dysphagie</b>: Das Schlucken beginnt normal, der Bissen bleibt danach stecken. Hier gibt es zwei Mechanismen:</p>
-<table><tr><th>Mechanismus</th><th>Warum so</th><th>Typisches Muster</th><th>Ursachen</th></tr>
-<tr><td><b>Mechanisch</b> (Rohr zu eng)</td><td>Flüssiges passt noch durch, feste Bissen nicht mehr.</td><td>zuerst nur Festes, später auch Flüssiges</td><td>Karzinom, peptische Stenose (Narbe durch Säure), eosinophile Ösophagitis, Ring oder Web, Fremdkörper; von außen: Struma, Lymphome, Mediastinaltumor</td></tr>
-<tr><td><b>Motorisch</b> (Muskel arbeitet falsch)</td><td>Der Transport fehlt für alles.</td><td>von Anfang an Festes <b>und</b> Flüssiges</td><td>Achalasie, distaler Ösophagospasmus, Sklerodermie</td></tr></table>
-<p class="kt"><b>Merke:</b> Erst fest, dann flüssig = Enge. Von Anfang an beides = Motilitätsstörung.</p>
-<p><b>Wichtige Einzelursachen einfach erklärt:</b></p>
-<ul><li><b>Zenker-Divertikel:</b> Oberhalb des oberen Schließmuskels (M. cricopharyngeus) ist die Rachenhinterwand schwach (Killian-Dreieck). Öffnet der Muskel nicht gut, steigt der Druck, und die Schleimhaut stülpt sich nach hinten aus. Speise sammelt sich im Sack, gärt (Mundgeruch) und läuft nachts zurück.</li>
-<li><b>Eosinophile Ösophagitis:</b> allergieähnliche Entzündung mit vielen eosinophilen Granulozyten. Die Wand wird steif und bildet Ringe. Typisch: junger Mann mit Asthma oder Heuschnupfen, dem Fleisch stecken bleibt.</li>
-<li><b>Peptische Stenose:</b> Jahrelanger Säurerückfluss hinterlässt Narben.</li>
-<li><b>Tablettenösophagitis:</b> Eine Tablette bleibt liegen und verätzt die Schleimhaut (Doxycyclin, Bisphosphonate, Kalium, NSAR).</li>
-<li><b>Achalasie:</b> Der untere Schließmuskel erschlafft nicht, die Peristaltik fehlt (Einzelheiten → Thema Achalasie).</li></ul>
-<p class="kt"><b>Merke:</b> Alter, Tempo und Begleitzeichen führen zur Ursache: junger Atopiker → eosinophile Ösophagitis; älterer Raucher mit Gewichtsverlust → Karzinom.</p>` },
-    { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum es entsteht</th><th>Hinweis auf</th></tr>
-<tr><td>Husten, Räuspern, „nasse“ gurgelnde Stimme beim Essen</td><td>Speise oder Speichel liegt auf den Stimmlippen.</td><td>oropharyngeale Störung, Aspiration</td></tr>
-<tr><td>Flüssigkeit kommt aus der Nase</td><td>Das Gaumensegel dichtet nicht ab.</td><td>neurologische Ursache</td></tr>
-<tr><td>Steckenbleiben hinter dem Brustbein</td><td>Der Bolus wird nicht weitertransportiert.</td><td>ösophageale Störung</td></tr>
-<tr><td>Mundgeruch, unverdaute Speise Stunden später, Gurgeln am Hals</td><td>Reste liegen im Sack.</td><td>Zenker-Divertikel</td></tr>
-<tr><td>Anfallsartiger starker Brustschmerz</td><td>gleichzeitige, ungeordnete Muskelkrämpfe</td><td>distaler Ösophagospasmus – vorher das Herz abklären</td></tr>
-<tr><td>Schmerz beim Schlucken</td><td>entzündete oder verletzte Schleimhaut</td><td>Soor, Herpes, Tabletten, Geschwür, Tumor</td></tr>
-<tr><td>Gewichtsverlust, Blässe, Heiserkeit</td><td>zu wenig Nahrung, Blutung, Befall des Stimmbandnerven (N. laryngeus recurrens)</td><td>Karzinom</td></tr></table>
-<p>Der Patient zeigt die Stelle oft <b>zu hoch</b>: Eine Enge ganz unten kann er am Hals spüren. Umgekehrt ist das selten. Eine Angabe „es steckt am Hals“ schließt einen Tumor am Mageneingang also nicht aus.</p>
-<p class="kt"><b>Merke:</b> Die gezeigte Stelle ist unsicher. Deshalb wird die ganze Speiseröhre angesehen.</p>
-<p><b>Stille Aspiration:</b> Nach Schlaganfall fehlt oft der Hustenreflex. Speise läuft in die Luftröhre, ohne dass der Patient hustet. Hinweise sind wiederkehrendes Fieber, Rasselgeräusche rechts unten und Gewichtsverlust.</p>
-<p><b>Alarmsymptome</b>, die zu einer raschen Spiegelung führen: jede neue Dysphagie, Odynophagie, ungewollter Gewichtsverlust, Blutung oder Blutarmut, wiederholtes Erbrechen.</p>
-<p class="kt"><b>Merke:</b> Kein Husten bedeutet nicht: kein Verschlucken. Stille Aspiration ist nach Schlaganfall häufig.</p>` },
-    { h: '5. Anamnese', html: `<p>Mit gezielten Fragen lässt sich die Ursache bei den meisten Patienten schon eingrenzen. Fragen Sie in dieser Reihenfolge: Wo? Was? Wie schnell? Was noch?</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Ort und Zeitpunkt</td><td>„Verschlucken Sie sich sofort, oder bleibt der Bissen einige Sekunden später stecken? Können Sie mir die Stelle zeigen?“</td><td>sofort → oropharyngeal; Sekunden später → ösophageal</td></tr>
-<tr><td>Konsistenz</td><td>„Haben Sie das nur bei festem Essen wie Brot und Fleisch oder auch bei Wasser?“</td><td>fest → Enge; beides → Motilität; vor allem Flüssiges → neurogen</td></tr>
-<tr><td>Verlauf</td><td>„Seit wann? Kam es plötzlich? Wird es schlimmer oder kommt und geht es?“</td><td>akut → Schlaganfall, Bolus; Wochen bis Monate zunehmend → Karzinom; Jahre → peptische Stenose; wechselnd → Spasmus, eosinophile Ösophagitis</td></tr>
-<tr><td>Husten, Infekte</td><td>„Husten Sie beim Trinken? Klingt die Stimme danach feucht? Hatten Sie öfter Lungenentzündungen?“</td><td>Aspiration</td></tr>
-<tr><td>Zurücklaufen</td><td>„Kommt Essen wieder hoch? Unverdaut? Liegt morgens etwas auf dem Kissen?“</td><td>Zenker-Divertikel, Achalasie</td></tr>
-<tr><td>Schmerz, Sodbrennen</td><td>„Tut das Schlucken weh? Haben Sie seit Jahren Sodbrennen?“</td><td>Entzündung; Reflux mit Stenose oder Barrett</td></tr>
-<tr><td>Gewicht, Blut</td><td>„Haben Sie abgenommen? Wie viel, in welcher Zeit? War der Stuhl schwarz?“</td><td>Karzinom</td></tr>
-<tr><td>Risiko</td><td>„Rauchen Sie? Wie viel Alkohol trinken Sie? Wurden Sie am Hals oder an der Brust bestrahlt?“</td><td>Plattenepithelkarzinom; Narbe nach Bestrahlung</td></tr>
-<tr><td>Vorerkrankungen, Medikamente</td><td>„Hatten Sie einen Schlaganfall? Haben Sie Allergien oder Asthma? Welche Tabletten nehmen Sie, und mit wie viel Wasser?“</td><td>neurogen; eosinophile Ösophagitis; Tablettenschaden; Blutverdünner vor der Biopsie</td></tr></table>
-<p class="kt"><b>Merke:</b> Vier Schlüsselfragen: sofort oder später? fest oder flüssig? wie schnell zunehmend? Gewicht verloren?</p>
-<p><b>Fachsprache und Patientensprache:</b> „Dysphagie“ → „Schluckbeschwerden“; „Ösophagus“ → „Speiseröhre“; „Aspiration“ → „etwas in die Luftröhre bekommen“; „Endoskopie“ → „Spiegelung mit einem dünnen Schlauch und Kamera“. Dokumentiert wird: „Seit 8 Wochen progrediente Dysphagie für feste Speisen, 6 kg Gewichtsverlust, keine Odynophagie, kein Erbrechen.“</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<table><tr><th>Schritt</th><th>So wird es gemacht</th><th>Bedeutung</th></tr>
-<tr><td>Allgemein</td><td>Gewicht und Größe messen, Hautfalten, Schleimhäute ansehen</td><td>Mangelernährung, Austrocknung</td></tr>
-<tr><td>Mund und Rachen</td><td>Mit Lampe und Spatel: Zähne, Beläge, Tonsillen; „Sagen Sie Aaa“; Zunge herausstrecken lassen</td><td>Soor, Abszess, Tumor; Gaumensegel hängt oder Zunge weicht ab → Hirnnerven</td></tr>
-<tr><td>Hals</td><td>Im Sitzen von hinten Schilddrüse und Lymphknoten tasten, auch über dem Schlüsselbein; auf Knistern achten</td><td>Struma, Metastase; Knistern = Hautemphysem = Notfall</td></tr>
-<tr><td>Neurologie</td><td>Gesicht, Sprache, Arme und Beine, Muskelkraft bei Wiederholung, Zittern und Steifheit</td><td>Schlaganfall, Myasthenie, Parkinson</td></tr>
-<tr><td>Haut und Hände</td><td>straffe Finger, enger Mund</td><td>Sklerodermie</td></tr>
-<tr><td>Lunge</td><td>beidseits basal abhören</td><td>Rasselgeräusche → Aspirationspneumonie</td></tr>
-<tr><td>Bauch</td><td>Oberbauch und Leber tasten</td><td>Tumor, Metastasen</td></tr></table>
-<p class="kt"><b>Merke:</b> Hals mit Lymphknoten über dem Schlüsselbein, Mund und Hirnnerven gehören immer dazu.</p>
-<p><b>Schluckversuch mit Wasser – Schritt für Schritt:</b> Nur wenn der Patient wach ist, aufrecht sitzen kann, seinen Speichel schluckt und kräftig hustet. Absaugung bereitlegen. Zuerst ein Teelöffel Wasser, dann mehrere, dann ein Schluck aus dem Becher. Nach jedem Schluck: Hustet er? Klingt die Stimme feucht? Läuft etwas aus dem Mund? Steigt der Kehlkopf (Finger locker auf den Schildknorpel legen)? Bei einem auffälligen Zeichen abbrechen, nichts mehr oral geben und die Logopädie holen. Auch ein unauffälliger Test schließt eine stille Aspiration nicht sicher aus. Die Sauerstoffsättigung allein ist laut DGN-Leitlinie kein geeigneter Test.</p>
-<p class="kt"><b>Merke:</b> Schlucktest nur bei wachem, sitzendem Patienten; Husten oder nasse Stimme → sofort abbrechen, nüchtern lassen, Logopädie.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Ösophageale Dysphagie: zuerst die Spiegelung.</b> Die <b>Ösophagogastroduodenoskopie (ÖGD)</b> zeigt Schleimhaut und Engen, erlaubt Gewebeproben (Biopsien) und oft gleich die Behandlung.</p>
-<ul><li><b>Wer und wann:</b> Der Stationsarzt meldet sie in der Endoskopie an, bei Alarmsymptomen in den nächsten Tagen, bei einem festsitzenden Bissen als Notfall. Fragestellung: „Progrediente Dysphagie, 6 kg Gewichtsverlust – Tumor? Stenose?“</li>
-<li><b>Vorher:</b> nüchtern (feste Speisen 6 Stunden, klare Flüssigkeit 2 Stunden; bei Verdacht auf Achalasie oder Zenker länger, weil Reste liegen bleiben), Aufklärung durch einen Arzt mit schriftlicher Einwilligung (Blutung, Perforation, Aspiration, Sedierung), Gerinnung und Blutverdünner klären, Zahnprothese heraus, Zugang legen. Bei Verdacht auf Zenker-Divertikel vorher Breischluck, sonst kann das Gerät in den Sack geraten.</li>
-<li><b>Danach:</b> überwachen, bis der Patient wach ist; nichts essen, bis die Rachenbetäubung nachlässt; am selben Tag nicht Auto fahren. Brustschmerz, Fieber oder Knistern am Hals → Verdacht auf Perforation.</li>
-<li><b>Ergebnis ändert das Vorgehen:</b> Tumor → Biopsie, Staging und Tumorkonferenz; Narbenenge → aufdehnen; normale Schleimhaut → trotzdem mindestens sechs Biopsien aus verschiedenen Höhen. Ab 15 Eosinophilen pro Hauptgesichtsfeld passt es bei Beschwerden zur eosinophilen Ösophagitis.</li></ul>
-<p class="kt"><b>Merke:</b> Neue Dysphagie → ÖGD mit Biopsien, auch bei normal aussehender Schleimhaut.</p>
-<table><tr><th>Untersuchung</th><th>Wann</th><th>Was man erwartet</th></tr>
-<tr><td><b>Ösophagus-Breischluck</b> (Röntgen mit Kontrastmittel)</td><td>Verdacht auf Zenker, Achalasie, enge Stenose</td><td>Sack hinter dem Rachen; „Vogelschnabel“; unregelmäßige Enge beim Karzinom</td></tr>
-<tr><td><b>Hochauflösende Manometrie</b></td><td>ÖGD ohne Erklärung, Verdacht auf Motilitätsstörung</td><td>Druckkurven entlang der Speiseröhre; Einteilung nach Chicago-Klassifikation</td></tr>
-<tr><td><b>24-h-pH-Impedanzmessung</b></td><td>Refluxbeschwerden bei normaler Schleimhaut, vor Antirefluxoperation</td><td>Säurezeit und Rückflüsse; Protonenpumpenhemmer je nach Fragestellung vorher pausieren</td></tr>
-<tr><td><b>Fiberendoskopische Schluckuntersuchung (FEES)</b></td><td>oropharyngeale Störung, auch am Bett möglich</td><td>dünnes Endoskop durch die Nase; man sieht, ob gefärbte Speise in den Kehlkopf läuft</td></tr>
-<tr><td><b>Videofluoroskopie</b></td><td>Ergänzung zur FEES, Verdacht auf Störung am oberen Schließmuskel</td><td>Röntgenfilm des ganzen Schluckakts</td></tr>
-<tr><td>CT Hals/Thorax, Schilddrüsensonographie</td><td>Verdacht auf Druck von außen</td><td>Struma, Lymphome, Mediastinaltumor</td></tr>
-<tr><td>Labor</td><td>immer</td><td>Blutbild (Anämie, Eosinophile), Elektrolyte, Kreatinin, Albumin, Entzündungswerte, Gerinnung vor Biopsie</td></tr></table>
-<p class="kt"><b>Merke:</b> Rachenproblem → FEES und Videofluoroskopie. Speiseröhrenproblem → ÖGD, dann Breischluck und Manometrie.</p>
-<p><b>Welches Kontrastmittel?</b> Bei Verdacht auf ein <b>Loch</b> kein Barium: Es bleibt im Mediastinum und löst eine schwere Entzündung aus. Bei <b>Aspirationsgefahr</b> kein Gastrografin: Es ist stark hyperosmolar und kann ein Lungenödem auslösen. Besteht beides, nimmt man ein niedrig-osmolares, nichtionisches jodhaltiges Kontrastmittel. Besprechen Sie das mit der Radiologie.</p>
-<p class="kt"><b>Merke:</b> Perforation → nie Barium. Aspiration → nie Gastrografin.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Typisches Muster</th><th>Unterscheidender Befund</th></tr>
-<tr><td>Ösophaguskarzinom</td><td>über 50, Wochen bis Monate, erst fest, dann flüssig, Gewichtsverlust</td><td>ÖGD: Tumor; Histologie beweist</td></tr>
-<tr><td>Peptische Stenose</td><td>Jahre Sodbrennen, langsam, Gewicht meist stabil</td><td>glatte, narbige Enge unten; Biopsie ohne Tumor</td></tr>
-<tr><td>Eosinophile Ösophagitis</td><td>jung, Atopie, Bissen bleibt wiederholt stecken</td><td>Ringe und Längsfurchen; ≥ 15 Eosinophile pro Hauptgesichtsfeld</td></tr>
-<tr><td>Achalasie</td><td>von Anfang an fest und flüssig, nachts Regurgitation</td><td>Manometrie; Vogelschnabel im Breischluck</td></tr>
-<tr><td>Distaler Ösophagospasmus</td><td>anfallsartig, starker Brustschmerz</td><td>Manometrie: vorzeitige Kontraktionen; Herz vorher abklären</td></tr>
-<tr><td>Zenker-Divertikel</td><td>alt, Mundgeruch, unverdaute Speise, Husten nachts</td><td>Breischluck: Sack an der Rachenhinterwand</td></tr>
-<tr><td>Neurogene Dysphagie</td><td>Verschlucken sofort, vor allem bei Flüssigem, andere neurologische Zeichen</td><td>FEES; Bildgebung des Gehirns</td></tr>
-<tr><td>Globusgefühl</td><td>Kloß zwischen den Mahlzeiten, Essen geht gut</td><td>alle Untersuchungen normal (Ausschlussdiagnose)</td></tr></table>
-<p class="kt"><b>Merke:</b> Festes + Gewicht weg = Karzinom. Beides von Anfang an = Achalasie. Sofort husten = neurogen. Unverdaut und Mundgeruch = Zenker.</p>
-<p><b>Nach Erbrechen kommt Blut oder Schmerz – zwei Krankheiten, ein Auslöser:</b></p>
-<table class="mix"><tr><th>Merkmal</th><th>Mallory-Weiss-Syndrom</th><th>Boerhaave-Syndrom</th></tr>
-<tr><td>Riss</td><td>nur Schleimhaut, am Übergang zum Magen</td><td>ganze Wand, meist unten links hinten</td></tr>
-<tr><td>Leitsymptom</td><td>Bluterbrechen (Hämatemesis)</td><td>stärkster Brust- oder Oberbauchschmerz, wenig Blut</td></tr>
-<tr><td>Luft unter der Haut</td><td>nein</td><td>möglich (Knistern)</td></tr>
+    { h: '1. Einführung', html: `<p><b>Dysphagie</b> heißt Schluckstörung: Speise oder Flüssigkeit gelangt nur erschwert in den Magen. Sie ist ein <b>Symptom</b>, keine Krankheit. Dahinter kann ein <b>Ösophaguskarzinom</b> stecken. Wer sich verschluckt, kann an einer <b>Aspirationspneumonie</b> sterben.</p>
+<table><tr><th>Begriff</th><th>Bedeutung</th></tr>
+<tr><td><b>Odynophagie</b></td><td>Schmerz beim Schlucken</td></tr>
+<tr><td><b>Regurgitation</b></td><td>Speise läuft ohne Würgen zurück</td></tr>
+<tr><td><b>Globusgefühl</b></td><td>Kloß im Hals, beim Essen eher besser</td></tr>
+<tr><td><b>Boerhaave-Syndrom</b></td><td>Speiseröhre reißt beim Erbrechen durch alle Schichten: Notfall</td></tr></table>
+<p class="kt"><b>Merke:</b> Jede neue Schluckstörung wird abgeklärt, weil ein Tumor dahinterstecken kann.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Phase</th><th>Was passiert</th><th>Wenn gestört</th></tr>
+<tr><td><b>Oral</b> (Mund), willkürlich</td><td>Kauen, Zunge schiebt den Bissen (<b>Bolus</b>) nach hinten</td><td>Speise bleibt im Mund oder läuft heraus</td></tr>
+<tr><td><b>Pharyngeal</b> (Rachen), Reflex über den Hirnstamm (Hirnnerven V, VII, IX, X, XII)</td><td>Nase und Luftröhre werden verschlossen, oberer Schließmuskel öffnet</td><td>Husten, Flüssigkeit aus der Nase</td></tr>
+<tr><td><b>Ösophageal</b>, unwillkürlich</td><td><b>Peristaltik</b> schiebt den Bolus in 5–10 Sekunden nach unten, unterer Schließmuskel erschlafft</td><td>Speise bleibt hinter dem Brustbein stecken</td></tr></table>
+<ul><li><b>Drei Engen:</b> Kehlkopf, Aortenbogen mit linkem Hauptbronchus, Zwerchfell. Dort bleiben Fremdkörper hängen.</li>
+<li><b>Keine Serosa</b> (äußere Hülle): Tumoren wachsen früh in die Umgebung, Nähte halten schlechter.</li>
+<li><b>Lage im Mediastinum:</b> Bei einem Riss gelangen Speichel, Magensaft und Bakterien direkt neben Herz und Aorta.</li></ul>
+<p class="kt"><b>Merke:</b> Mund willentlich, Rachen Reflex, Speiseröhre Peristaltik.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Oropharyngeal:</b> Das Schlucken startet nicht richtig, oder die Luftröhre ist ungeschützt. Ursachen: Schlaganfall, Parkinson, amyotrophe Lateralsklerose, Myasthenie, Demenz; seltener Abszess, Rachentumor, Zenker-Divertikel.</p>
+<p><b>Ösophageal:</b> Das Schlucken beginnt normal, der Bissen bleibt danach stecken:</p>
+<table><tr><th>Mechanismus</th><th>Muster</th><th>Ursachen</th></tr>
+<tr><td><b>Mechanisch</b> (Rohr zu eng)</td><td>Erst Festes, später Flüssiges</td><td>Karzinom, peptische Stenose, eosinophile Ösophagitis, Ring, Fremdkörper; Druck durch Struma, Lymphome</td></tr>
+<tr><td><b>Motorisch</b> (Muskel arbeitet falsch)</td><td>Von Anfang an beides</td><td>Achalasie, distaler Ösophagospasmus, Sklerodermie</td></tr></table>
+<ul><li><b>Zenker-Divertikel:</b> Oberhalb des oberen Schließmuskels stülpt sich die schwache Rachenhinterwand aus (Killian-Dreieck). Speise gärt im Sack und läuft nachts zurück.</li>
+<li><b>Eosinophile Ösophagitis:</b> allergieähnliche Entzündung, macht die Wand steif. Typisch: junger Mann mit Asthma, dem Fleisch stecken bleibt.</li>
+<li><b>Peptische Stenose:</b> Narbe durch jahrelangen Säurerückfluss.</li>
+<li><b>Tablettenösophagitis:</b> Eine Tablette verätzt die Schleimhaut (Doxycyclin, Bisphosphonate, Kalium, NSAR).</li>
+<li><b>Achalasie:</b> Der untere Schließmuskel erschlafft nicht, die Peristaltik fehlt.</li></ul>
+<p class="kt"><b>Merke:</b> Erst fest, dann flüssig = Enge. Von Anfang an beides = Motilitätsstörung.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum?</th><th>Hinweis auf</th></tr>
+<tr><td>Husten, „nasse“ Stimme beim Essen</td><td>Speise liegt auf den Stimmlippen</td><td>Oropharyngeal, Aspiration</td></tr>
+<tr><td>Flüssigkeit aus der Nase</td><td>Gaumensegel dichtet nicht ab</td><td>Neurologische Ursache</td></tr>
+<tr><td>Steckenbleiben hinter dem Brustbein</td><td>Bolus wird nicht transportiert</td><td>Ösophageal</td></tr>
+<tr><td>Mundgeruch, unverdaute Speise Stunden später</td><td>Reste im Sack</td><td>Zenker-Divertikel</td></tr>
+<tr><td>Anfallsartiger Brustschmerz</td><td>Ungeordnete Muskelkrämpfe</td><td>Ösophagospasmus; zuerst Herz abklären</td></tr>
+<tr><td>Schmerz beim Schlucken</td><td>Schleimhaut verletzt</td><td>Soor, Herpes, Tabletten, Tumor</td></tr>
+<tr><td>Gewichtsverlust, Blässe, Heiserkeit</td><td>Wenig Nahrung, Blutung, N. laryngeus recurrens befallen</td><td>Karzinom</td></tr></table>
+<ul><li><b>Die gezeigte Stelle täuscht:</b> Eine Enge ganz unten spürt man oft am Hals. Deshalb immer die ganze Speiseröhre ansehen.</li>
+<li><b>Stille Aspiration:</b> Nach Schlaganfall fehlt oft der Hustenreflex. Hinweise: wiederkehrendes Fieber, Rasseln rechts unten, Gewichtsverlust.</li>
+<li><b>Alarmsymptome:</b> jede neue Dysphagie, Odynophagie, Gewichtsverlust, Blutung oder Blutarmut, wiederholtes Erbrechen. Sie brauchen rasch eine Spiegelung.</li></ul>
+<p class="kt"><b>Merke:</b> Kein Husten bedeutet nicht, dass der Patient sich nicht verschluckt.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Verschlucken Sie sich sofort, oder bleibt der Bissen Sekunden später stecken?“</td><td>Sofort: oropharyngeal. Später: ösophageal</td></tr>
+<tr><td>„Nur bei festem Essen oder auch bei Wasser?“</td><td>Fest: Enge. Beides: Motilität. Vor allem flüssig: neurogen</td></tr>
+<tr><td>„Seit wann? Wird es schlimmer?“</td><td>Plötzlich: Schlaganfall, Bolus. Wochen bis Monate zunehmend: Karzinom. Jahre: peptische Stenose. Wechselnd: Spasmus, eosinophile Ösophagitis</td></tr>
+<tr><td>„Husten Sie beim Trinken? Hatten Sie öfter Lungenentzündungen?“</td><td>Aspiration</td></tr>
+<tr><td>„Kommt unverdautes Essen hoch? Liegt morgens etwas auf dem Kissen?“</td><td>Zenker-Divertikel, Achalasie</td></tr>
+<tr><td>„Tut das Schlucken weh? Haben Sie seit Jahren Sodbrennen?“</td><td>Entzündung; Reflux mit Stenose</td></tr>
+<tr><td>„Haben Sie abgenommen? War der Stuhl schwarz?“</td><td>Karzinom</td></tr>
+<tr><td>„Rauchen Sie? Alkohol? Bestrahlung an Hals oder Brust?“</td><td>Plattenepithelkarzinom; Narbe</td></tr>
+<tr><td>„Schlaganfall? Allergien, Asthma? Welche Tabletten, mit wie viel Wasser?“</td><td>Neurogen; eosinophile Ösophagitis; Tablettenschaden; Blutverdünner vor Biopsie</td></tr></table>
+<p class="kt"><b>Merke:</b> Vier Schlüsselfragen: Sofort oder später? Fest oder flüssig? Wie schnell zunehmend? Gewicht verloren?</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Allgemein:</b> Gewicht, Hautfalten, Schleimhäute (Mangelernährung, Austrocknung).</li>
+<li><b>Mund:</b> Zähne, Beläge, Tonsillen. „Sagen Sie Aaa“: Hängt das Gaumensegel oder weicht die Zunge ab, sind Hirnnerven betroffen.</li>
+<li><b>Hals:</b> Schilddrüse und Lymphknoten, auch über dem Schlüsselbein. Knistern = Hautemphysem = Notfall.</li>
+<li><b>Neurologie:</b> Gesicht, Sprache, Kraft, Zittern, Steifheit.</li>
+<li><b>Hände, Lunge, Bauch:</b> straffe Finger (Sklerodermie), Rasseln (Aspirationspneumonie), Leber (Metastasen).</li></ul>
+<p><b>Schluckversuch mit Wasser:</b></p>
+<ol><li>Nur wenn der Patient wach ist, aufrecht sitzt, Speichel schluckt und kräftig hustet. Absaugung bereitlegen.</li>
+<li>Ein Teelöffel, dann mehrere, dann ein Schluck aus dem Becher.</li>
+<li>Nach jedem Schluck prüfen: Husten? Feuchte Stimme? Läuft etwas heraus? Steigt der Kehlkopf?</li>
+<li>Auffällig: abbrechen, nichts mehr oral, Logopädie rufen.</li></ol>
+<p>Ein normaler Test schließt eine stille Aspiration nicht sicher aus. Die Sauerstoffsättigung allein ist laut DGN-Leitlinie kein geeigneter Test.</p>
+<p class="kt"><b>Merke:</b> Husten oder nasse Stimme: sofort abbrechen und nüchtern lassen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Ösophageale Dysphagie: zuerst die Ösophagogastroduodenoskopie (ÖGD).</b> Sie zeigt Schleimhaut und Engen, erlaubt Biopsien und oft gleich die Behandlung.</p>
+<ul><li><b>Wann:</b> bei Alarmsymptomen in den nächsten Tagen, bei festsitzendem Bissen als Notfall.</li>
+<li><b>Vorher:</b> nüchtern (Essen 6 Stunden, klare Flüssigkeit 2 Stunden; bei Achalasie oder Zenker länger), Einwilligung, Gerinnung und Blutverdünner klären, Zahnprothese heraus, Zugang.</li>
+<li><b>Verdacht auf Zenker:</b> vorher Breischluck, sonst kann das Gerät in den Sack geraten.</li>
+<li><b>Danach:</b> überwachen; nichts essen, bis die Betäubung nachlässt; nicht Auto fahren. Brustschmerz, Fieber oder Knistern: Perforation?</li>
+<li><b>Normale Schleimhaut:</b> trotzdem mindestens sechs Biopsien aus verschiedenen Höhen. Ab 15 Eosinophilen pro Hauptgesichtsfeld passt es zur eosinophilen Ösophagitis.</li></ul>
+<table><tr><th>Untersuchung</th><th>Wann</th><th>Befund</th></tr>
+<tr><td><b>Breischluck</b></td><td>Zenker, Achalasie, enge Stenose</td><td>Sack; „Vogelschnabel“; unregelmäßige Enge</td></tr>
+<tr><td><b>Manometrie</b></td><td>ÖGD ohne Erklärung</td><td>Druckkurven, Chicago-Klassifikation</td></tr>
+<tr><td><b>24-h-pH-Impedanzmessung</b></td><td>Refluxbeschwerden bei normaler Schleimhaut</td><td>Säurezeit, Rückflüsse</td></tr>
+<tr><td><b>Fiberendoskopische Schluckuntersuchung (FEES)</b></td><td>Oropharyngeale Störung, auch am Bett</td><td>Läuft gefärbte Speise in den Kehlkopf?</td></tr>
+<tr><td><b>Videofluoroskopie</b></td><td>Ergänzt die FEES</td><td>Röntgenfilm des Schluckakts</td></tr>
+<tr><td><b>CT, Schilddrüsensonographie</b></td><td>Druck von außen</td><td>Struma, Lymphome</td></tr>
+<tr><td><b>Labor</b></td><td>Immer</td><td>Blutbild, Elektrolyte, Kreatinin, Albumin, CRP, Gerinnung</td></tr></table>
+<p><b>Kontrastmittel:</b> Barium reizt das Mediastinum schwer. Gastrografin kann in der Lunge ein Ödem auslösen. Besteht beides, nimmt man ein niedrig-osmolares, nichtionisches jodhaltiges Mittel.</p>
+<p class="kt"><b>Merke:</b> Verdacht auf Perforation: nie Barium. Aspirationsgefahr: nie Gastrografin.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Muster</th><th>Befund</th></tr>
+<tr><td><b>Ösophaguskarzinom</b></td><td>Über 50, Wochen bis Monate, erst fest, Gewichtsverlust</td><td>ÖGD, Histologie beweist</td></tr>
+<tr><td><b>Peptische Stenose</b></td><td>Jahre Sodbrennen, Gewicht meist stabil</td><td>Glatte Enge unten, kein Tumor</td></tr>
+<tr><td><b>Eosinophile Ösophagitis</b></td><td>Jung, Atopie, Bissen steckt wiederholt</td><td>Ringe, Längsfurchen, ≥ 15 Eosinophile</td></tr>
+<tr><td><b>Achalasie</b></td><td>Von Anfang an fest und flüssig</td><td>Manometrie, Vogelschnabel</td></tr>
+<tr><td><b>Distaler Ösophagospasmus</b></td><td>Anfallsartiger Brustschmerz</td><td>Manometrie: vorzeitige Kontraktionen</td></tr>
+<tr><td><b>Zenker-Divertikel</b></td><td>Alt, Mundgeruch, nachts Husten</td><td>Breischluck: Sack hinten</td></tr>
+<tr><td><b>Neurogen</b></td><td>Sofort verschluckt, vor allem Flüssiges</td><td>FEES, Bildgebung des Gehirns</td></tr>
+<tr><td><b>Globusgefühl</b></td><td>Zwischen den Mahlzeiten, Essen geht gut</td><td>Alles normal (Ausschlussdiagnose)</td></tr></table>
+<table class="mix"><tr><th>Nach Erbrechen</th><th>Mallory-Weiss-Syndrom</th><th>Boerhaave-Syndrom</th></tr>
+<tr><td>Riss</td><td>Nur Schleimhaut</td><td>Ganze Wand, meist unten links hinten</td></tr>
+<tr><td>Leitsymptom</td><td>Bluterbrechen</td><td>Stärkster Schmerz, wenig Blut</td></tr>
 <tr><td>Diagnose</td><td>ÖGD</td><td>CT mit Kontrastmittel</td></tr>
-<tr><td>Behandlung</td><td>hört meist von selbst auf, sonst Clip oder Unterspritzung</td><td>Notfall: Antibiotika, Verschluss, Drainage</td></tr></table>
+<tr><td>Behandlung</td><td>Hört meist von selbst auf, sonst Clip</td><td>Antibiotika, Verschluss, Drainage</td></tr></table>
 <p class="kt"><b>Merke:</b> Mallory-Weiss blutet, Boerhaave schmerzt.</p>` },
-    { h: '9. Therapie', html: `<p>Behandelt wird die Ursache. Parallel gelten für jeden Patienten zwei Ziele: <b>nicht aspirieren</b> und <b>ausreichend ernährt sein</b>.</p>
-<table><tr><th>Ursache</th><th>Behandlung</th><th>Darauf achten</th></tr>
-<tr><td>Eosinophile Ösophagitis</td><td><b>Budesonid-Schmelztablette</b> 1 mg morgens und abends für 6–12 Wochen, danach 0,5 mg oder 1 mg 2× täglich als Erhaltung. Alternativ hochdosierter Protonenpumpenhemmer (z. B. Omeprazol 20–40 mg 2× täglich, dafür nicht zugelassen) oder Eliminationsdiät. Bei Versagen <b>Dupilumab</b> 300 mg s. c. einmal pro Woche (ab 40 kg)</td><td>Nach dem Essen auf der Zunge zergehen lassen, nicht mit Wasser schlucken, danach 30 Minuten nichts essen oder trinken. Nebenwirkung: Soor in Mund und Speiseröhre. Kontrolle mit ÖGD und Biopsien nach etwa 8–12 Wochen, weil Beschwerden und Entzündung nicht gleich laufen. Dupilumab: Reaktion an der Einstichstelle, Bindehautentzündung.</td></tr>
-<tr><td>Peptische Stenose</td><td>Protonenpumpenhemmer (z. B. Pantoprazol 40 mg 30–60 Minuten vor dem Frühstück) und Aufdehnung mit Bougie oder Ballon</td><td>vorher Biopsie; nach Dehnung auf Perforation achten</td></tr>
-<tr><td>Zenker-Divertikel</td><td>bei Beschwerden Durchtrennung der Wand zwischen Sack und Speiseröhre samt Schließmuskel, meist endoskopisch, sonst offen</td><td>Tabletten können im Sack liegen bleiben; keine blinde Magensonde</td></tr>
-<tr><td>Achalasie</td><td>Ballondehnung, Heller-Myotomie mit Fundoplikatio oder POEM</td><td>Einzelheiten → Achalasie</td></tr>
-<tr><td>Karzinom</td><td>nach Staging in der Tumorkonferenz</td><td>Ernährung früh sichern; Einzelheiten → Ösophaguskarzinom</td></tr>
-<tr><td>Tablettenösophagitis</td><td>Mittel absetzen oder als Saft geben, vorübergehend Protonenpumpenhemmer</td><td>Vorbeugung: aufrecht, mit einem großen Glas Wasser, nicht direkt vor dem Hinlegen</td></tr>
-<tr><td>Soorösophagitis</td><td>Fluconazol 200 mg am ersten Tag, dann 100–200 mg täglich für 14–21 Tage</td><td>nach Immunschwäche suchen (HIV, Kortison); Wechselwirkungen und QT-Zeit prüfen</td></tr>
-<tr><td>Globusgefühl</td><td>erklären und beruhigen, Reflux behandeln</td><td>erst nach Ausschluss anderer Ursachen</td></tr></table>
-<p class="kt"><b>Merke:</b> Eosinophile Ösophagitis: Budesonid-Schmelztablette, Kontrolle mit Biopsie. Enge: Säure hemmen und aufdehnen.</p>
-<p><b>Neurogene Dysphagie – Stufenplan:</b></p>
-<ol><li><b>Screening so früh wie möglich</b>, nach Schlaganfall vor dem ersten Schluck, Bissen und vor jeder Tablette.</li>
-<li>Auffällig → <b>nüchtern lassen</b>, wichtige Medikamente i. v. oder über die Sonde, Logopädie und möglichst FEES.</li>
-<li><b>Schlucktherapie</b> durch die Logopädie, z. B. Kinn beim Schlucken zur Brust (hilft, wenn Speise zu früh in den Rachen läuft).</li>
-<li><b>Kost anpassen</b> (püriert, weich, angedickte Getränke) – laut Leitlinie erst nach einer Schluckuntersuchung. Auch dann auf Austrocknung, Mangelernährung und Lungenentzündung achten, denn angedickte Getränke trinken viele ungern.</li>
-<li><b>Nasogastrale Sonde</b>, wenn Essen länger nicht sicher möglich ist; bei voraussichtlich längerem Bedarf (mehrere Wochen) <b>perkutane endoskopische Gastrostomie (PEG)</b>. Vorher Patientenwillen und Prognose klären; bei fortgeschrittener Demenz bringt eine PEG meist keinen Nutzen.</li>
-<li><b>Mundpflege</b> mehrmals täglich: weniger Keime im Speichel, weniger Lungenentzündungen.</li></ol>
-<p class="kt"><b>Merke:</b> Nach Schlaganfall nichts in den Mund, auch keine Tablette, bis das Schlucken geprüft ist. Mundpflege schützt die Lunge.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Ambulant oder stationär?</b> Wer trinken kann und stabil ist, bekommt vom Hausarzt eine Überweisung zur Gastroenterologie, bei Alarmsymptomen mit telefonisch vereinbartem raschem Termin. Stationär aufgenommen wird, wer nicht mehr trinken kann, austrocknet, aspiriert, blutet oder stark abgenommen hat. Kann jemand den eigenen Speichel nicht schlucken, ist das ein Notfall.</p>
-<p><b>Aufnahme auf Station:</b> Sie erheben Anamnese und Befund und legen fest, was der Patient essen darf. Schreiben Sie das als klare Anordnung in die Kurve: „Nahrungskarenz bis zur Schluckdiagnostik, Oberkörper 30–45° hoch, Mundpflege 3×/Tag, Medikamente i. v.“ Fehlt diese Anordnung, bringt die Pflege oder das Servicepersonal möglicherweise ein normales Frühstück.</p>
-<p class="kt"><b>Merke:</b> Die Kostform ist eine ärztliche Anordnung und gehört schriftlich in die Akte.</p>
-<table><tr><th>Wer</th><th>Aufgabe</th></tr>
-<tr><td>Pflege</td><td>Schluckscreening nach Hausstandard, Beobachtung beim Essen, Oberkörperhochlagerung, Mundpflege, Gewicht</td></tr>
-<tr><td>Logopädie</td><td>klinische Schluckuntersuchung, Therapie, Empfehlung der Kostform; oft an der FEES beteiligt</td></tr>
-<tr><td>Hals-Nasen-Ohren-Heilkunde, Neurologie (Konsil)</td><td>Tumor, Entzündung, Stimmlippen; neurologische Ursache</td></tr>
-<tr><td>Gastroenterologie</td><td>ÖGD, Manometrie, Dehnung</td></tr>
-<tr><td>Ernährungsteam, Sozialdienst</td><td>Energiebedarf, Trinknahrung, Sonde; Versorgung nach Entlassung</td></tr></table>
-<p><b>Oberarzt sofort informieren:</b> festsitzender Bissen, Speichel läuft aus dem Mund, Atemnot, Verdacht auf Perforation, Blutung, neue neurologische Ausfälle (dann auch Stroke-Alarm).</p>
-<p class="kt"><b>Merke:</b> Plötzliche Dysphagie mit Sprech- oder Bewegungsstörung ist ein Schlaganfall, bis das Gegenteil bewiesen ist.</p>
-<p><b>Arztbrief und Entlassung:</b> Diagnose mit Histologie (oder „Histologie ausstehend“, dann muss jemand das Ergebnis nachverfolgen), genaue Kostform, Medikamente in passender Form (nicht jede Tablette darf zerkleinert werden, z. B. keine retardierten), Logopädie-Verordnung, Kontrolltermin. <b>Patientengerecht:</b> „Ihre Speiseröhre ist an einer Stelle verengt. Wir haben Proben entnommen, um die Ursache zu finden. Das Ergebnis dauert einige Tage. Bis dahin essen Sie bitte weich und in kleinen Bissen, im Sitzen. Wenn gar nichts mehr hinuntergeht oder Sie starke Schmerzen bekommen, kommen Sie sofort wieder.“</p>` },
-    { h: '11. Komplikationen und Notfälle – Boerhaave-Syndrom', html: `<p><b>Festsitzender Bissen (Bolusimpaktion):</b> Der Patient kann plötzlich nichts mehr schlucken und spuckt Speichel. Aufrecht setzen, nichts mehr geben, Zugang, Endoskopie rufen. Bei vollständigem Verschluss, spitzen Gegenständen oder Knopfbatterien empfiehlt die europäische Leitlinie (ESGE 2016) die Spiegelung möglichst innerhalb von 2, spätestens 6 Stunden. Der Bissen wird meist sanft in den Magen geschoben oder geborgen. Medikamente dürfen das nicht verzögern. Danach nach der Ursache suchen und Biopsien nehmen: Oft steckt eine eosinophile Ösophagitis dahinter.</p>
-<p class="kt"><b>Merke:</b> Speichel läuft heraus = kompletter Verschluss = Endoskopie innerhalb weniger Stunden.</p>
-<p><b>Aspiration:</b> Oberkörper hoch, absaugen, Sauerstoff nach Sättigung. Fieber, Husten und neues Infiltrat danach → Aspirationspneumonie (Behandlung → Pneumonie). <b>Mangelernährung:</b> Wer lange kaum gegessen hat, bekommt langsam steigend Kalorien, vorher Thiamin, mit täglicher Kontrolle von Phosphat, Kalium und Magnesium. Sonst droht ein <b>Refeeding-Syndrom</b>: Insulin treibt diese Salze in die Zellen, das Herz kann entgleisen.</p>
-<p class="kt"><b>Merke:</b> Nach langer Hungerzeit langsam ernähren und Phosphat kontrollieren.</p>
-<p><b>Boerhaave-Syndrom – was passiert:</b> Beim Erbrechen steigt der Druck in der Speiseröhre schlagartig. Öffnet der obere Schließmuskel nicht mit, reißt die Wand an ihrer schwächsten Stelle, meist im unteren Drittel links hinten. Typisch ist es nach viel Alkohol und üppigem Essen. Magensaft und Bakterien gelangen ins Mediastinum und oft in die linke Pleurahöhle. Es folgen <b>Mediastinitis</b>, Sepsis und Schock.</p>
-<p><b>So erkennen Sie es:</b> Die <b>Mackler-Trias</b> besteht aus Erbrechen, heftigstem Schmerz hinter dem Brustbein oder im Oberbauch und Luft unter der Haut. Vollständig ist sie oft nicht, vor allem das Knistern fehlt früh. Weitere Zeichen: Atemnot, Blässe oder Zyanose, schnelle Atmung, abgeschwächtes Atemgeräusch links, gespannter Oberbauch, nach Stunden Fieber. Ein mit dem Herzschlag knirschendes Geräusch (Hamman-Zeichen) spricht für Luft im Mediastinum.</p>
-<p class="kt"><b>Merke:</b> Erst Erbrechen, dann Brustschmerz → Boerhaave. Beim Herzinfarkt kommt meist zuerst der Schmerz.</p>
-<p><b>Was Sie in dieser Reihenfolge tun:</b></p>
-<ol><li><b>ABCDE</b>, Monitor, Sauerstoff nach Sättigung, zwei großlumige Zugänge. Keine nichtinvasive Beatmung mit Maske, weil der Überdruck Luft durch das Loch presst; bei Atemversagen Anästhesie rufen.</li>
-<li><b>Oberarzt, Chirurgie und Endoskopie sofort anrufen</b>, Schockraum oder Intensivstation anmelden.</li>
-<li><b>Nichts mehr essen und trinken.</b> Magensonde nie blind schieben, nur unter endoskopischer Sicht.</li>
-<li><b>EKG und Troponin</b> gegen den Herzinfarkt. Laktat, Blutgasanalyse, Blutbild, CRP, Kreatinin, Gerinnung, Blutgruppe, Blutkulturen.</li>
-<li><b>Antibiotikum ohne Verzögerung</b> gegen Rachen- und Darmkeime samt Anaerobiern, z. B. Piperacillin/Tazobactam 4,5 g i. v. 3–4× täglich (Penicillinallergie erfragen, Dosis an die Niere anpassen). Ein Antimykotikum, z. B. Fluconazol, wird im Einzelfall ergänzt, etwa bei Sepsis oder säurehemmender Vorbehandlung.</li>
-<li><b>Protonenpumpenhemmer</b> i. v., z. B. Pantoprazol 40 mg 2× täglich; Schmerzmittel, z. B. Morphin in Schritten von 2–5 mg i. v. unter Überwachung; Volumen mit balancierter Vollelektrolytlösung, bei anhaltendem Schock Noradrenalin (mittlerer arterieller Druck ≥ 65 mmHg).</li>
-<li><b>CT Thorax und Oberbauch</b> mit Kontrastmittel i. v. und wasserlöslichem Kontrastmittel zum Trinken: Luft im Mediastinum, Austritt von Kontrastmittel, Erguss meist links, Pneumothorax. Das Röntgenbild kann anfangs normal sein. Eine Spiegelung kommt nur bei unklarer CT oder zur Behandlung infrage.</li></ol>
-<p class="kt"><b>Merke:</b> Nüchtern, Antibiotikum, CT, Chirurgie – gleichzeitig, nicht nacheinander. Keine blinde Magensonde, keine Maskenbeatmung.</p>
-<p><b>Verschluss:</b> Standard ist die Operation so früh wie möglich: Naht, Deckung mit Gewebe, Spülung und Drainagen. Bei stabilen Patienten mit kleinem, abgedecktem Leck ohne Sepsis kann ein erfahrenes Zentrum ohne Operation behandeln, mit Stent oder endoskopischer <b>Vakuumtherapie</b> und Drainage. Ergüsse werden immer abgeleitet. Dazu kommt früh künstliche Ernährung über eine Sonde hinter dem Leck oder über die Vene.</p>
-<p><b>Prognose:</b> Die Zeit entscheidet. Nach der WSES-Leitlinie (2019) liegt die Sterblichkeit bei Behandlung innerhalb von 24 Stunden unter 10 %, danach bei etwa 30 %. Unbehandelt sterben fast alle.</p>
-<p class="kt"><b>Merke:</b> In den ersten 24 Stunden handeln: Sterblichkeit unter 10 % statt etwa 30 %.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Gerüst für jede Dysphagie-Frage:</b></p>
-<ol><li>Definition in einem Satz.</li>
-<li>„Ich unterscheide zuerst oropharyngeale und ösophageale Dysphagie.“</li>
-<li>Vier Schlüsselfragen: sofort oder später, fest oder flüssig, Verlauf, Gewicht.</li>
-<li>Drei Ursachen je Gruppe, die gefährliche zuerst.</li>
-<li>„Die wichtigste Untersuchung ist die ÖGD mit Biopsien“; bei neurologischem Verdacht Schluckscreening und FEES.</li>
-<li>Behandlung der Ursache, Schutz vor Aspiration, Ernährung.</li></ol>
-<p class="kt"><b>Merke:</b> Wo – was – wie schnell – was noch: Mit diesen vier Fragen beginnt jede gute Antwort.</p>
-<p><b>Prüfungsfallen:</b> Dysphagie nie zuerst mit einem Protonenpumpenhemmer „ausprobieren“, sondern spiegeln. Die Refluxösophagitis wird heute nach Los Angeles (A–D) eingeteilt, nicht mehr nach Savary-Miller. Bei normaler Schleimhaut trotzdem biopsieren. Brustschmerz nach Erbrechen: Infarkt ausschließen <b>und</b> an Boerhaave denken. Barium bei Perforationsverdacht ist verboten.</p>
-<p class="kt"><b>Merke:</b> Alarmsymptom Dysphagie → Spiegelung, kein Therapieversuch.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Reihenfolge der Notfalluntersuchung: Atemweg, Beatmung, Kreislauf, Bewusstsein, Entkleiden</dd><dt>ALS</dt><dd>amyotrophe Lateralsklerose</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DGN</dt><dd>Deutsche Gesellschaft für Neurologie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESGE</dt><dd>Europäische Gesellschaft für gastrointestinale Endoskopie</dd><dt>FEES</dt><dd>fiberendoskopische Schluckuntersuchung</dd><dt>KM</dt><dd>Kontrastmittel</dd><dt>NERD</dt><dd>nicht-erosive Refluxkrankheit</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>PEG</dt><dd>perkutane endoskopische Gastrostomie</dd><dt>POEM</dt><dd>perorale endoskopische Myotomie</dd><dt>PPI</dt><dd>Protonenpumpenhemmer</dd><dt>WSES</dt><dd>Weltgesellschaft für Notfallchirurgie</dd></dl>` }
+    { h: '9. Therapie', html: `<p>Immer gilt: Ursache behandeln, Aspiration verhindern, Ernährung sichern.</p>
+<table><tr><th>Ursache</th><th>Behandlung</th><th>Achtung</th></tr>
+<tr><td><b>Eosinophile Ösophagitis</b></td><td><b>Budesonid-Schmelztablette</b> 1 mg 2×/d für 6–12 Wochen, dann 0,5 oder 1 mg 2×/d. Alternativ Omeprazol 20–40 mg 2×/d (nicht zugelassen) oder Eliminationsdiät. Versagen: Dupilumab 300 mg s. c. 1×/Woche (ab 40 kg)</td><td>Nach dem Essen zergehen lassen, 30 Minuten nichts essen oder trinken. Soor möglich. ÖGD mit Biopsien nach 8–12 Wochen</td></tr>
+<tr><td><b>Peptische Stenose</b></td><td>Pantoprazol 40 mg 30–60 Minuten vor dem Frühstück, Aufdehnung</td><td>Vorher Biopsie; Perforation möglich</td></tr>
+<tr><td><b>Zenker-Divertikel</b></td><td>Trennwand mit Schließmuskel durchtrennen, meist endoskopisch</td><td>Keine blinde Magensonde</td></tr>
+<tr><td><b>Achalasie</b></td><td>Ballondehnung, Heller-Myotomie oder POEM</td><td>Eigenes Thema</td></tr>
+<tr><td><b>Karzinom</b></td><td>Staging, Tumorkonferenz</td><td>Früh ernähren</td></tr>
+<tr><td><b>Tablettenösophagitis</b></td><td>Mittel absetzen oder als Saft, vorübergehend Protonenpumpenhemmer</td><td>Aufrecht, mit großem Glas Wasser einnehmen</td></tr>
+<tr><td><b>Soorösophagitis</b></td><td>Fluconazol 200 mg am ersten Tag, dann 100–200 mg/d für 14–21 Tage</td><td>HIV, Kortison? QT-Zeit, Wechselwirkungen</td></tr>
+<tr><td><b>Globusgefühl</b></td><td>Erklären, beruhigen, Reflux behandeln</td><td>Erst nach Ausschluss anderer Ursachen</td></tr></table>
+<p><b>Neurogene Dysphagie:</b></p>
+<ol><li><b>Screening</b> so früh wie möglich, vor dem ersten Schluck und vor jeder Tablette.</li>
+<li><b>Auffällig:</b> nüchtern, wichtige Medikamente i. v. oder über Sonde, Logopädie, möglichst FEES.</li>
+<li><b>Schlucktherapie,</b> z. B. Kinn beim Schlucken zur Brust.</li>
+<li><b>Kost anpassen</b> (püriert, angedickt) erst nach einer Schluckuntersuchung. Auf Austrocknung achten, weil viele Angedicktes ungern trinken.</li>
+<li><b>Nasogastrale Sonde;</b> bei Bedarf über mehrere Wochen <b>PEG</b>. Vorher Patientenwillen klären. Bei fortgeschrittener Demenz bringt sie meist keinen Nutzen.</li>
+<li><b>Mundpflege</b> mehrmals täglich: weniger Keime, weniger Lungenentzündungen.</li></ol>
+<p class="kt"><b>Merke:</b> Nach Schlaganfall nichts in den Mund, auch keine Tablette, bis das Schlucken geprüft ist.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Ambulant:</b> Wer trinken kann und stabil ist, bekommt rasch einen Termin in der Gastroenterologie.</li>
+<li><b>Stationär:</b> wer nicht trinken kann, austrocknet, aspiriert, blutet oder stark abgenommen hat.</li>
+<li><b>Anordnung in die Kurve:</b> „Nahrungskarenz bis zur Schluckdiagnostik, Oberkörper 30–45° hoch, Mundpflege 3×/Tag, Medikamente i. v.“ Sonst kommt vielleicht ein normales Frühstück.</li>
+<li><b>Team:</b> Pflege (Screening, Mundpflege), Logopädie (Schluckuntersuchung, Kostform), Konsil Hals-Nasen-Ohren-Heilkunde und Neurologie, Gastroenterologie, Ernährungsteam, Sozialdienst.</li>
+<li><b>Oberarzt sofort anrufen:</b> festsitzender Bissen, Speichel läuft heraus, Atemnot, Verdacht auf Perforation, Blutung, neue neurologische Ausfälle (auch Stroke-Alarm).</li>
+<li><b>Aufklären:</b> „Ihre Speiseröhre ist verengt. Wir haben Proben entnommen. Essen Sie bitte weich, in kleinen Bissen, im Sitzen. Geht nichts mehr hinunter oder haben Sie starke Schmerzen, kommen Sie sofort.“</li>
+<li><b>Arztbrief:</b> Histologie (oder „ausstehend“), Kostform, Medikamentenform (Retardtabletten nicht zerkleinern), Logopädie, Kontrolltermin.</li></ol>
+<p class="kt"><b>Merke:</b> Plötzliche Dysphagie mit Sprech- oder Bewegungsstörung ist ein Schlaganfall, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '11. Komplikationen und Notfälle – Boerhaave-Syndrom', html: `<ul><li><b>Festsitzender Bissen:</b> aufrecht setzen, nichts geben, Zugang, Endoskopie. Bei komplettem Verschluss, spitzen Gegenständen oder Knopfbatterien möglichst in 2, spätestens 6 Stunden (ESGE). Danach Biopsien, weil oft eine eosinophile Ösophagitis dahintersteckt.</li>
+<li><b>Aspiration:</b> Oberkörper hoch, absaugen, Sauerstoff nach Sättigung.</li>
+<li><b>Refeeding-Syndrom:</b> Nach langem Hungern treibt Insulin Phosphat, Kalium und Magnesium in die Zellen. Deshalb erst Thiamin, langsam ernähren, Salze täglich kontrollieren.</li></ul>
+<p><b>Boerhaave-Syndrom:</b> Beim Erbrechen, oft nach viel Alkohol und Essen, reißt die Wand meist unten links hinten. Es folgen Mediastinitis, Sepsis und Schock.</p>
+<p><b>Mackler-Trias:</b> Erbrechen, heftigster Schmerz hinter dem Brustbein oder im Oberbauch, Luft unter der Haut. Sie ist oft unvollständig. Weitere Zeichen: Atemnot, leises Atemgeräusch links, Knirschen im Herztakt (Hamman-Zeichen).</p>
+<ol><li><b>ABCDE,</b> Monitor, Sauerstoff, zwei Zugänge. Keine <b>nichtinvasive Beatmung</b>, weil der Überdruck Luft durch das Loch presst; bei Atemversagen Anästhesie rufen.</li>
+<li><b>Oberarzt, Chirurgie, Endoskopie</b> sofort anrufen, Schockraum oder Intensivstation.</li>
+<li><b>Nüchtern.</b> Magensonde nie blind.</li>
+<li><b>EKG, Troponin</b> gegen den Herzinfarkt; Laktat, Blutbild, CRP, Kreatinin, Gerinnung, Blutgruppe, Blutkulturen.</li>
+<li><b>Antibiotikum ohne Verzögerung:</b> z. B. Piperacillin/Tazobactam 4,5 g i. v. 3–4×/d (Penicillinallergie, Niere beachten). Fluconazol nur im Einzelfall, etwa bei Sepsis.</li>
+<li><b>Pantoprazol</b> 40 mg i. v. 2×/d, Morphin 2–5 mg i. v. unter Überwachung, Volumen; im Schock Noradrenalin (Mitteldruck ≥ 65 mmHg).</li>
+<li><b>CT Thorax und Oberbauch</b> mit Kontrastmittel i. v. und wasserlöslich zum Trinken: Luft im Mediastinum, Austritt, Erguss meist links. Das Röntgenbild kann anfangs normal sein. Spiegelung nur bei unklarer CT oder zur Behandlung.</li></ol>
+<p><b>Verschluss:</b> Operation so früh wie möglich (Naht, Spülung, Drainagen). Nur stabile Patienten mit kleinem, abgedecktem Leck ohne Sepsis: Stent oder Vakuumtherapie im erfahrenen Zentrum. Ergüsse immer ableiten, früh künstlich ernähren.</p>
+<p class="kt"><b>Merke:</b> Behandlung in 24 Stunden: Sterblichkeit unter 10 %, danach etwa 30 %, unbehandelt fast immer tödlich.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → oropharyngeal oder ösophageal → vier Schlüsselfragen → gefährliche Ursache zuerst → ÖGD mit Biopsien (neurologisch: Schluckscreening, FEES) → Ursache behandeln, Aspiration verhindern, ernähren.</p>
+<ul><li><b>Falle:</b> erst Säurehemmer „ausprobieren“. Nein, spiegeln.</li>
+<li><b>Falle:</b> Refluxösophagitis nach Savary-Miller. Heute gilt Los Angeles (A–D).</li>
+<li><b>Falle:</b> Brustschmerz nach Erbrechen. Infarkt ausschließen <b>und</b> an Boerhaave denken.</li></ul>
+<p class="kt"><b>Merke:</b> Wo, was, wie schnell, was noch: Damit beginnt jede gute Antwort.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Reihenfolge der Notfalluntersuchung: Atemweg, Beatmung, Kreislauf, Bewusstsein, Entkleiden</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DGN</dt><dd>Deutsche Gesellschaft für Neurologie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESGE</dt><dd>Europäische Gesellschaft für gastrointestinale Endoskopie</dd><dt>FEES</dt><dd>fiberendoskopische Schluckuntersuchung</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>ÖGD</dt><dd>Ösophagogastroduodenoskopie</dd><dt>PEG</dt><dd>perkutane endoskopische Gastrostomie</dd><dt>POEM</dt><dd>perorale endoskopische Myotomie</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [

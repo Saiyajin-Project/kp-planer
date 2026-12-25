@@ -12,213 +12,157 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 23–26', '444 S. 215–219', '444 S. 221 (handschriftliche Notizen zum Aspekt des Punktats)', 'Lehrbuch KP Medizin S. 28–29, 164–165, 337', 'Radiologie und Strahlenschutz S. 10–12'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Ein <b>Pleuraerguss</b> ist eine krankhafte Ansammlung von Flüssigkeit im Pleuraspalt, also zwischen Lungenfell (Pleura visceralis) und Rippenfell (Pleura parietalis). Eine <b>Pleuritis</b> ist eine Entzündung der Pleura; sie kann trocken (ohne Erguss) oder mit Erguss verlaufen. Wichtig zum Verständnis: Der Erguss ist <b>keine eigene Krankheit, sondern ein Befund</b>. Hinter ihm steckt immer eine Ursache – von der harmlosen Stauung bei Herzschwäche bis zum Tumor oder Eiter.</p>
-<p class="kt"><b>Merke:</b> Pleuraerguss = Flüssigkeit im Pleuraspalt. Er ist ein Symptom – die eigentliche Aufgabe ist, die Ursache zu finden.</p>
-<p><b>Warum das Thema für Sie so wichtig ist:</b> Der Erguss gehört zu den häufigsten Befunden der Inneren Medizin. Fast jeden Tag sehen Sie auf einem Röntgenbild einen „verschatteten Randwinkel“. Dann müssen Sie entscheiden: Erklärt die bekannte Herzinsuffizienz alles, oder muss ich punktieren? Die <b>Pleurapunktion</b> ist einer der ersten Eingriffe, die Sie als Assistenzarzt selbst durchführen. In der Kenntnisprüfung werden fast immer gefragt: die Untersuchungsbefunde, das Röntgenbild, Transsudat und Exsudat (Light-Kriterien), die Aufklärung zur Punktion und das Vorgehen beim parapneumonischen Erguss.</p>
-<p class="kt"><b>Merke:</b> Prüfungskern: Befund erkennen, Transsudat von Exsudat unterscheiden, Pleurapunktion erklären und darüber aufklären.</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Die Pleura</b> besteht aus zwei Blättern mit einem kapillären Spalt dazwischen, in dem nur wenige Milliliter Gleitflüssigkeit liegen (Aufbau und Unterdruck → Thema Pneumothorax). Die Pleura parietalis ist schmerzempfindlich, die Pleura visceralis nicht.</p>
-<p><b>Woher die Flüssigkeit kommt und wohin sie geht:</b> Pleuraflüssigkeit wird ständig gebildet – vor allem aus den Kapillaren der Pleura parietalis – und über kleine Öffnungen (Stomata) in die Lymphgefäße der Pleura parietalis wieder abtransportiert. Zwei Kräfte bestimmen, wie viel Flüssigkeit aus einer Kapillare austritt (Starling-Prinzip):</p>
-<ul><li>der <b>hydrostatische Druck</b> (Blutdruck in der Kapillare) drückt Flüssigkeit hinaus,</li>
-<li>der <b>onkotische (kolloidosmotische) Druck</b> der Bluteiweiße, vor allem Albumin, hält Flüssigkeit im Gefäß.</li></ul>
-<p>Die Lymphgefäße können ein Vielfaches der normalen Menge abtransportieren. Ein Erguss entsteht deshalb erst, wenn die Bildung stark zunimmt oder der Abfluss gestört ist.</p>
-<p class="kt"><b>Merke:</b> Erguss = Bildung &gt; Abtransport über die Lymphe. Mehr Bildung durch hohen Gefäßdruck, wenig Eiweiß im Blut oder undichte Kapillaren; weniger Abtransport durch blockierte Lymphwege (Tumor).</p>
-<p><b>Wo sich die Flüssigkeit sammelt:</b> Sie folgt der Schwerkraft. Im Stehen läuft sie in den tiefsten Punkt, den hinteren Rippen-Zwerchfell-Winkel (Recessus costodiaphragmaticus). Deshalb sieht man einen kleinen Erguss im seitlichen Röntgenbild früher als im p. a.-Bild und punktiert von hinten. Im Liegen verteilt sich die Flüssigkeit flächig hinter der Lunge – das Röntgen im Liegen zeigt dann nur einen grauen Schleier.</p>
-<p class="kt"><b>Merke:</b> Flüssigkeit sammelt sich unten-hinten: punktiert wird darum dorsal, beim sitzenden Patienten.</p>
-<p><b>Was der Erguss mit der Lunge macht:</b> Die Flüssigkeit drückt die darüberliegende Lunge zusammen (Kompressionsatelektase). Die Lunge kann sich weniger ausdehnen (restriktive Störung), der Patient bekommt Atemnot. Ein sehr großer Erguss schiebt das Mediastinum zur Gegenseite. Wie stark die Atemnot ist, hängt von der Menge, der Geschwindigkeit der Entstehung und von der Herz- und Lungenreserve ab.</p>
-<p class="kt"><b>Merke:</b> Großer Erguss → Mediastinum zur Gegenseite. (Bei einer Atelektase durch Bronchusverschluss wird es dagegen zur kranken Seite gezogen.)</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Die wichtigste Einteilung: Transsudat oder Exsudat.</b> Sie sagt, ob die Pleura selbst gesund oder krank ist – und damit, wo Sie die Ursache suchen.</p>
+    { h: '1. Einführung', html: `<p>Ein <b>Pleuraerguss</b> ist zu viel Flüssigkeit im Pleuraspalt, also zwischen Lungenfell (Pleura visceralis) und Rippenfell (Pleura parietalis). Eine <b>Pleuritis</b> ist eine Entzündung der Pleura, trocken oder mit Erguss.</p>
+<p>Der Erguss ist <b>keine eigene Krankheit, sondern ein Befund</b>. Dahinter steckt immer eine Ursache. Die <b>Pleurapunktion</b> ist einer der ersten Eingriffe, die Sie selbst durchführen.</p>
+<p class="kt"><b>Merke:</b> Ihre Aufgabe ist, die Ursache des Ergusses zu finden.</p>` },
+    { h: '2. Grundlagen', html: `<p>Im Pleuraspalt liegen nur wenige Milliliter Gleitflüssigkeit. Sie kommt aus den Kapillaren der Pleura parietalis und fließt über deren Lymphgefäße ab. Nur die Pleura parietalis ist schmerzempfindlich.</p>
+<p><b>Starling-Prinzip:</b> Zwei Kräfte bestimmen, wie viel Flüssigkeit eine Kapillare verlässt:</p>
+<ul><li>Der <b>hydrostatische Druck</b> (Blutdruck in der Kapillare) drückt sie hinaus.</li>
+<li>Der <b>onkotische (kolloidosmotische) Druck</b> der Bluteiweiße, vor allem Albumin, hält sie im Gefäß.</li></ul>
+<ul><li><b>Lage:</b> Flüssigkeit sinkt im Stehen nach hinten unten. Deshalb punktiert man von hinten. Im Liegen verteilt sie sich flächig.</li>
+<li><b>Folge:</b> Sie drückt die Lunge zusammen (<b>Kompressionsatelektase</b>). Der Patient bekommt Atemnot.</li>
+<li><b>Sehr großer Erguss:</b> Er schiebt das Mediastinum zur Gegenseite.</li></ul>
+<p class="kt"><b>Merke:</b> Ein Erguss entsteht, wenn mehr Flüssigkeit gebildet wird, als die Lymphe abtransportiert.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Ist die Pleura gesund (<b>Transsudat</b>) oder krank (<b>Exsudat</b>)?</p>
 <table><tr><th></th><th>Transsudat</th><th>Exsudat</th></tr>
-<tr><td>Mechanismus</td><td>Pleura intakt; Flüssigkeit wird durch zu hohen Gefäßdruck oder zu wenig Bluteiweiß „herausgepresst“</td><td>Pleura krank; Kapillaren durch Entzündung oder Tumor undicht, oder Lymphabfluss blockiert</td></tr>
-<tr><td>Zusammensetzung</td><td>eiweiß- und zellarm, klar, gelblich</td><td>eiweiß- und zellreich, oft trüb, blutig oder eitrig</td></tr>
-<tr><td>Typische Ursachen</td><td><b>Herzinsuffizienz</b> (häufigste Ursache aller Ergüsse, oft beidseits, rechts &gt; links), Leberzirrhose (hepatischer Hydrothorax, meist rechts), nephrotisches Syndrom, starker Eiweißmangel, Peritonealdialyse</td><td><b>Pneumonie</b> (parapneumonischer Erguss, Empyem), <b>Tumor</b> (Lungen-, Mammakarzinom, Lymphom, Pleuramesotheliom), Lungenembolie, Tuberkulose, Pankreatitis (meist links), rheumatoide Arthritis und Lupus, Medikamente (z. B. Amiodaron, Methotrexat), Zustand nach Herzoperation oder Infarkt</td></tr>
-<tr><td>Was das bedeutet</td><td>Grunderkrankung behandeln (z. B. Diuretika), Punktion meist nur zur Entlastung</td><td>Ursache muss gesucht werden: Punktat-Analyse, oft CT, ggf. Thorakoskopie</td></tr></table>
-<p class="kt"><b>Merke:</b> Transsudat = Druckproblem bei gesunder Pleura (Herz, Leber, Niere); Exsudat = kranke Pleura (Infektion, Tumor, Embolie, Tuberkulose).</p>
-<p><b>Ein Prüfungsklassiker – das Meigs-Syndrom:</b> gutartiger Eierstocktumor (meist Fibrom) mit Aszites und Pleuraerguss (meist rechts); nach Entfernung des Tumors verschwinden beide Ergüsse.</p>
-<p><b>Der parapneumonische Erguss entwickelt sich in drei Stadien</b> – das erklärt, warum man manchmal punktieren und drainieren muss:</p>
-<table><tr><th>Stadium</th><th>Was passiert</th><th>Punktat</th><th>Folge für die Therapie</th></tr>
-<tr><td>1. exsudativ (unkompliziert)</td><td>Die Entzündung macht die Pleura durchlässig, sterile Flüssigkeit tritt aus.</td><td>klar, pH &gt; 7,2, Glukose normal</td><td>Antibiotika gegen die Pneumonie reichen</td></tr>
-<tr><td>2. fibrinopurulent (kompliziert)</td><td>Bakterien wandern ein, Zellen verbrauchen Glukose und bilden Säure; Fibrin bildet Wände (Septen, Kammern).</td><td>trüb, pH &lt; 7,2, Glukose &lt; 60 mg/dl, evtl. Bakterien</td><td><b>Drainage</b> zusätzlich zur Antibiose</td></tr>
-<tr><td>3. organisierend (Empyem/Schwarte)</td><td>Eiter, Bindegewebe wächst ein, eine dicke Schwarte mauert die Lunge ein.</td><td>Eiter</td><td>Drainage, ggf. Fibrinolyse, oft Operation (Dekortikation)</td></tr></table>
-<p class="kt"><b>Merke:</b> Bakterien im Erguss verbrauchen Glukose und machen ihn sauer – pH &lt; 7,2 heißt: Antibiotika allein reichen nicht, drainieren.</p>
-<p><b>Pleuritis – zwei Formen, die ineinander übergehen:</b> Bei der <b>Pleuritis sicca</b> (trocken, fibrinös) reiben die entzündeten, rauen Blätter aufeinander: starker, stechender Schmerz bei jedem Atemzug und ein hörbares Reiben. Bildet sich Flüssigkeit (<b>Pleuritis exsudativa</b>), trennt sie die Blätter – der Schmerz lässt nach, die Atemnot nimmt zu. Ursachen: Viren (z. B. Coxsackie-Viren), Pneumonie, Tuberkulose, Lungenembolie, Tumor, Autoimmunerkrankungen, Medikamente.</p>
-<p class="kt"><b>Merke:</b> Pleuritis sicca = Schmerz + Reiben; wird sie exsudativ, verschwindet der Schmerz – das ist kein Zeichen der Besserung.</p>
-<p><b>Sonderformen nach dem Aussehen:</b></p>
-<ul><li><b>Empyem:</b> Eiter im Pleuraraum.</li>
-<li><b>Hämatothorax:</b> Blut; Hämatokrit im Punktat mehr als die Hälfte des Blut-Hämatokrits (meist Trauma oder Eingriff). Davon abzugrenzen ist der <b>hämorrhagische Erguss</b> (blutig gefärbt, aber viel weniger Blutzellen), bis zum Beweis des Gegenteils tumorverdächtig.</li>
-<li><b>Chylothorax:</b> milchige Lymphe (Triglyzeride &gt; 110 mg/dl) durch Verletzung oder Tumorblockade des Ductus thoracicus. Davon abzugrenzen ist der seltene <b>Pseudochylothorax</b> (ebenfalls milchig, aber durch Cholesterin bei lange bestehendem Erguss, z. B. Tuberkulose, rheumatoide Arthritis).</li></ul>
-<p class="kt"><b>Merke:</b> Eitrig = Empyem; Blut mit Hkt &gt; 50 % des Bluts = Hämatothorax; milchig mit Triglyzeriden &gt; 110 mg/dl = Chylothorax.</p>` },
-    { h: '4. Klinik', html: `<p>Ein kleiner Erguss macht oft keine Beschwerden und fällt nur im Röntgenbild auf. Größere Ergüsse verursachen:</p>
-<table><tr><th>Symptom</th><th>Warum es entsteht</th></tr>
-<tr><td>Atemnot, zuerst bei Belastung, später in Ruhe</td><td>Die Flüssigkeit drückt die Lunge zusammen, sie kann sich nicht mehr voll ausdehnen.</td></tr>
-<tr><td>Trockener Reizhusten, Druckgefühl in der Brust</td><td>Kompression von Lunge und Bronchien, Dehnung der Pleura.</td></tr>
-<tr><td>Atemabhängiger, stechender Schmerz</td><td>nur bei entzündeter Pleura (Pleuritis) – ein Transsudat schmerzt nicht.</td></tr>
-<tr><td>Beschwerden der Ursache</td><td>Beinödeme, Atemnot im Liegen (Orthopnoe) → Herzinsuffizienz; Fieber, eitriger Auswurf → Pneumonie, Empyem; Gewichtsverlust, Nachtschweiß → Tumor, Tuberkulose; dicker Bauch → Leberzirrhose; Gelenkschmerzen → Autoimmunerkrankung</td></tr></table>
-<p class="kt"><b>Merke:</b> Die Atemnot kommt von der Kompression, der Schmerz nur von der Entzündung. Die Begleitbeschwerden verraten die Ursache.</p>
-<p><b>Alarmzeichen</b> (Oberarzt informieren, rasch handeln): Ruhedyspnoe, SpO₂-Abfall, sehr großer Erguss mit Mediastinalverlagerung, Fieber mit septischem Bild (Empyem?), Erguss nach Trauma oder Eingriff mit Kreislaufabfall (Blutung?).</p>
-<p class="kt"><b>Merke:</b> Erguss + Fieber + Sepsiszeichen → an Empyem denken; Erguss + Kreislaufabfall nach Trauma oder Punktion → an Hämatothorax denken.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Anamnese soll vor allem die <b>Ursache</b> eingrenzen. Fragen Sie gezielt nach Herz, Leber, Niere, Infektion, Tumor und Tuberkulose – in einfacher Sprache.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beginn, Verlauf</td><td>„Seit wann bekommen Sie schlechter Luft? Kam das plötzlich oder ist es langsam schlimmer geworden?“</td><td>plötzlich → Embolie, Blutung, Pneumonie; über Wochen → Tumor, Tuberkulose, Herz</td></tr>
-<tr><td>Atemnot</td><td>„Wie viele Stockwerke schaffen Sie ohne Pause? Können Sie flach liegen, oder brauchen Sie nachts mehrere Kissen?“</td><td>Orthopnoe → Herzinsuffizienz</td></tr>
-<tr><td>Schmerz</td><td>„Haben Sie Schmerzen beim Atmen? Wo genau?“</td><td>atemabhängig → Pleuritis, Pneumonie, Embolie</td></tr>
-<tr><td>Infektion</td><td>„Hatten Sie Fieber, Schüttelfrost, Husten mit Auswurf? Welche Farbe hat der Auswurf?“</td><td>parapneumonischer Erguss, Empyem</td></tr>
-<tr><td>Allgemeinsymptome</td><td>„Haben Sie ungewollt abgenommen? Wie viel in welcher Zeit? Schwitzen Sie nachts so stark, dass Sie die Wäsche wechseln müssen?“</td><td>B-Symptomatik → Tumor, Lymphom, Tuberkulose</td></tr>
-<tr><td>Herz, Leber, Niere</td><td>„Sind bei Ihnen eine Herzschwäche, eine Lebererkrankung oder eine Nierenerkrankung bekannt? Sind Ihre Beine geschwollen? Hat Ihr Bauchumfang zugenommen?“</td><td>Transsudat-Ursachen</td></tr>
-<tr><td>Tumor</td><td>„Hatten Sie schon einmal eine Krebserkrankung, zum Beispiel an der Brust? Wann waren Sie zuletzt bei der Vorsorge?“</td><td>Mamma- und Lungenkarzinom sind häufige Ursachen maligner Ergüsse</td></tr>
-<tr><td>Beruf, Asbest</td><td>„Was haben Sie beruflich gemacht? Hatten Sie mit Asbest zu tun, zum Beispiel auf dem Bau, in der Werft, bei Bremsbelägen oder Isolierungen?“</td><td>Pleuramesotheliom (oft Jahrzehnte später), Berufskrankheit</td></tr>
-<tr><td>Tuberkulose</td><td>„Hatten Sie Kontakt zu jemandem mit Tuberkulose? Stammen Sie aus einem Land mit viel Tuberkulose oder waren Sie lange dort?“</td><td>lymphozytärer Erguss</td></tr>
-<tr><td>Thrombose, Embolie</td><td>„Ist ein Bein geschwollen oder schmerzhaft? Waren Sie in letzter Zeit bettlägerig?“</td><td>Lungenembolie</td></tr>
-<tr><td>Medikamente</td><td>„Welche Medikamente nehmen Sie? Nehmen Sie Blutverdünner oder Wassertabletten?“</td><td>Medikamentenpleuritis (z. B. Amiodaron); Antikoagulation vor der Punktion; Diuretika verfälschen die Light-Kriterien</td></tr>
-<tr><td>Weitere</td><td>„Trinken Sie Alkohol? Wie viel? Haben Sie Gelenkbeschwerden? Wurden Sie am Herzen operiert?“</td><td>Pankreatitis, Zirrhose; Autoimmunerkrankung; Postkardiotomie-Syndrom</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei jedem Erguss fragen: Herz – Leber – Niere – Infekt – Tumor (auch früher) – Asbest – Tuberkulose – Thrombose – Medikamente.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Vitalparameter zuerst:</b> Atemfrequenz, SpO₂, Herzfrequenz, Blutdruck, Temperatur (Fieber → Infekt, Empyem).</p>
-<table><tr><th>Schritt</th><th>Wie Sie vorgehen</th><th>Befund beim Erguss und warum</th></tr>
-<tr><td>Inspektion</td><td>Atembewegung von hinten im Seitenvergleich betrachten</td><td>betroffene Seite bewegt sich weniger (Nachschleppen)</td></tr>
-<tr><td>Palpation</td><td>Stimmfremitus („neunundneunzig“) mit flachen Händen im Seitenvergleich</td><td>abgeschwächt, weil Flüssigkeit die Schwingung zwischen Lunge und Hand dämpft</td></tr>
-<tr><td>Perkussion</td><td>von oben nach unten klopfen, bis der Schall dumpf wird; Grenze hinten, seitlich und vorn bestimmen; Atemverschieblichkeit prüfen (tief ein- und ausatmen lassen)</td><td><b>gedämpfter</b> Klopfschall; Dämpfungsgrenze steigt zur Seite hin an; Atemverschieblichkeit der unteren Grenze aufgehoben</td></tr>
-<tr><td>Auskultation</td><td>symmetrisch, Patient atmet durch den Mund</td><td>Atemgeräusch abgeschwächt bis aufgehoben, Bronchophonie abgeschwächt; am Oberrand oft Bronchialatmen (komprimierte Lunge); bei Pleuritis sicca Pleurareiben („Lederknarren“)</td></tr></table>
-<p class="kt"><b>Merke:</b> Erguss: Dämpfung + Fremitus ↓ + Atemgeräusch ↓. Infiltrat: Dämpfung + Fremitus ↑ + Bronchialatmen. Der Fremitus unterscheidet die beiden.</p>
-<p><b>Ab wann findet man etwas?</b> Mit der Untersuchung erkennt man einen Erguss meist erst ab etwa 300–500 ml. Ein unauffälliger Untersuchungsbefund schließt einen kleinen Erguss also nicht aus – dafür ist der Ultraschall da.</p>
-<p><b>Den ganzen Patienten untersuchen</b> – die Ursache liegt oft außerhalb der Lunge: Halsvenen gestaut? Herzgeräusche, dritter Herzton? Beinödeme? Aszites, Leberhautzeichen (Spider naevi, Palmarerythem)? Vergrößerte Lymphknoten (Hals, Achsel, Leiste)? Knoten in der Brust? Gelenkschwellungen? Wadenschmerz?</p>
-<p class="kt"><b>Merke:</b> Zum Erguss gehört die Suche nach Herzinsuffizienz, Leberzirrhose, Lymphknoten, Brusttumor und Thrombose – nicht nur die Lungenuntersuchung.</p>
-<p><b>Pleurareiben oder Perikardreiben?</b> Lassen Sie den Patienten kurz die Luft anhalten: Pleurareiben verschwindet (es hängt an der Atmung), Perikardreiben bleibt (es hängt am Herzschlag).</p>
-<p class="kt"><b>Merke:</b> Luft anhalten lassen: Reiben weg = Pleura, Reiben bleibt = Perikard.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Der Denkweg:</b> Befund (Dämpfung, Atemgeräusch ↓ links basal) → Interpretation (Flüssigkeit im Pleuraraum?) → Verdachtsdiagnose (Pleuraerguss links) → Differenzialdiagnosen (Infiltrat, Atelektase, Schwarte, Zwerchfellhochstand) → Diagnostik (Sono, Röntgen, Punktion) → Therapie (nach Ursache) → Überwachung (Atemnot, Sono-Verlauf).</p>
-<p class="kt"><b>Merke:</b> Bildgebung beantwortet „Ist da Flüssigkeit?“, erst die Punktion beantwortet „Warum?“.</p>
-<p><b>Thoraxsonographie – das empfindlichste Verfahren:</b> Sie erkennt schon etwa 20 ml, ist ohne Strahlung am Bett möglich und gehört vor jede Punktion. Der Patient sitzt, der Schallkopf liegt hinten und seitlich über dem Zwerchfell. Befunde: echofreier (schwarzer) Raum über dem Zwerchfell, darin schwimmt die komprimierte Lunge. <b>Binnenechos</b> (Punkte) sprechen für Eiter oder Blut, <b>Septen</b> (Wände) für einen komplizierten Erguss. Außerdem schätzt man die Menge und sieht die Nachbarorgane (Leber, Milz, Zwerchfell).</p>
-<p class="kt"><b>Merke:</b> Sono vor jeder Punktion: Menge, Kammern, sichere Einstichstelle.</p>
-<p><b>Röntgen-Thorax in zwei Ebenen</b> (p. a. und seitlich, im Stehen):</p>
-<ul><li>Sichtbar ab etwa 200 ml im seitlichen Bild (hinterer Randwinkel) bzw. etwa 300 ml im p. a.-Bild.</li>
-<li>Homogene Verschattung von unten, der Zwerchfell-Rippen-Winkel ist verstrichen, die Zwerchfellkontur verschwindet.</li>
-<li>Die obere Grenze steigt zur Seite hin an (Meniskuszeichen, Ellis-Damoiseau-Linie).</li>
-<li>Großer Erguss: Mediastinum zur Gegenseite. Verschattung der ganzen Seite mit Mediastinum zur <b>kranken</b> Seite → eher Atelektase (z. B. Tumor verschließt den Bronchus).</li>
-<li>Im Liegen nur diffuse Eintrübung der ganzen Seite – leicht zu übersehen.</li>
-<li>Bei Herzinsuffizienz zusätzlich: vergrößertes Herz, gestaute Lungengefäße, Kerley-B-Linien.</li></ul>
-<p>Beispiel für einen Befund: „Pleuraerguss rechts mit Verschattung des rechten Randwinkels und lateral ansteigender Begrenzung bis etwa Mitte des Unterfeldes, Kardiomegalie, keine Mediastinalverlagerung.“</p>
-<p class="kt"><b>Merke:</b> Röntgen: verschatteter Randwinkel + lateral ansteigende Linie; im Befund Seite, Ausdehnung, Herzgröße, Mediastinum nennen.</p>
-<p><b>CT-Thorax mit Kontrastmittel:</b> nicht zum Nachweis, sondern zur Ursachensuche – Tumor, Lymphknoten, Pleuraknoten oder knotige Pleuraverdickung (Malignom, Mesotheliom), Lungenembolie, Pneumonie, Empyem (beide Pleurablätter verdickt und kontrastiert, „split pleura sign“). Am besten <b>vor</b> einer großen Entlastungspunktion, weil die Pleura dann besser zu beurteilen ist.</p>
-<p class="kt"><b>Merke:</b> CT mit Kontrastmittel sucht die Ursache; bei Tumorverdacht möglichst vor dem vollständigen Ablassen.</p>
-<p><b>Wann wird punktiert?</b> Jeder neue Erguss unklarer Ursache wird <b>diagnostisch</b> punktiert. Ausnahme: Der Patient hat eine typische, dekompensierte Herzinsuffizienz mit beidseitigen Ergüssen – dann zuerst Diuretika. Punktieren Sie trotzdem, wenn der Erguss einseitig oder sehr ungleich ist, wenn Fieber oder Schmerz bestehen oder wenn er sich nach etwa drei Tagen Diuretika nicht bessert. <b>Therapeutisch</b> wird punktiert, wenn ein großer Erguss Atemnot macht.</p>
-<p class="kt"><b>Merke:</b> Unklarer Erguss → punktieren. Typische beidseitige Herzinsuffizienz → erst Diuretika; einseitig, Fieber, Schmerz oder keine Besserung → doch punktieren.</p>
-<p><b>Pleurapunktion – Schritt für Schritt</b> (Ablauf und Aufklärung werden in der Prüfung sehr oft gefragt):</p>
-<p><b>a) Vorher klären – mögliche Kontraindikationen:</b> In den Quellen gelten Quick &lt; 50 %, INR &gt; 1,5 und Thrombozyten &lt; 50.000/µl als (relative) Grenzen. Die britische Leitlinie (2023) sieht bei ultraschallgesteuerter Punktion mit dünner Nadel ein geringes Blutungsrisiko und verlangt Gerinnungswerte nur bei Risiko; halten Sie sich an den Hausstandard. Antikoagulanzien: bei diagnostischer Punktion oft weitergegeben, bei großer Entlastung oder Drainage nach Hausstandard pausiert – immer mit dem Oberarzt besprechen. Weitere Hindernisse: Hautinfektion an der Einstichstelle, sehr kleiner Erguss (im Sono weniger als etwa 1 cm Abstand), unruhiger, nicht kooperativer Patient.</p>
-<p><b>b) Aufklärung</b> (durch den Arzt, rechtzeitig, bei geplanter Punktion möglichst am Vortag, § 630e BGB): Ziel (Ursache klären, Atemnot lindern), Ablauf, Alternativen (Abwarten, Diuretika, Drainage), Risiken: Pneumothorax, Blutung bis zum Hämatothorax, Infektion, Verletzung von Leber, Milz oder Zwerchfell, Kreislaufreaktion mit Ohnmacht, Lungenödem bei zu viel Flüssigkeit, Nervenschmerz, erfolglose Punktion. Für den Patienten: „Zwischen Lunge und Brustwand hat sich Wasser gesammelt. Ich lasse es mit einer dünnen Nadel am Rücken ab, nachdem ich die Stelle betäubt und mit dem Ultraschall ausgesucht habe. So bekommen Sie leichter Luft, und wir können im Labor untersuchen, woher das Wasser kommt.“ Bogen unterschreiben, Kopie aushändigen.</p>
-<p><b>c) Vorbereitung:</b></p>
-<ul><li><b>Blut gleichzeitig abnehmen</b> – Gesamteiweiß, LDH, Glukose und ggf. Albumin im Serum. Ohne diese Werte können Sie die Light-Kriterien nicht berechnen.</li>
-<li><b>Material:</b> Desinfektionsmittel, sterile Handschuhe, Lochtuch, Lidocain 1 %, Punktionsset (Stahlkanüle mit Kunststoffkatheter, Dreiwegehahn, Ablaufschlauch, Beutel), 20- und 50-ml-Spritzen; Röhrchen für Klinische Chemie, sterile Röhrchen und ein Paar <b>Blutkulturflaschen</b> (aerob/anaerob) für die Mikrobiologie, ein großes Gefäß mit etwa 25–50 ml für die Zytologie (Pathologie), eine heparinisierte Blutgasspritze für den <b>pH</b>; Anforderungsscheine mit Fragestellung.</li>
-<li><b>Patient:</b> Vitalwerte, Pulsoxymetrie, bei großem Erguss venöser Zugang; Atropin für den Notfall bereithalten; eine Pflegekraft assistiert.</li></ul>
-<p><b>d) Lagerung:</b> Der Patient sitzt auf der Bettkante, leicht nach vorn gebeugt, und stützt die Arme auf einen Nachttisch mit Kissen – das spreizt die Zwischenrippenräume. Kann er nicht sitzen: Seitenlage auf der kranken Seite am Bettrand oder Rückenlage mit Zugang in der mittleren Axillarlinie.</p>
-<p><b>e) Punktionsstelle:</b> mit dem Ultraschall suchen und markieren – dort, wo der Erguss am tiefsten ist und Lunge, Zwerchfell, Leber und Milz weit genug entfernt sind, meist hinten zwischen hinterer Axillarlinie und Skapularlinie, etwa 1–2 Zwischenrippenräume unterhalb der oberen Ergussgrenze. Nicht der Interkostalraum, sondern der Ultraschall bestimmt die Höhe. Immer am <b>Oberrand der unteren Rippe</b>; nicht zu nahe an der Wirbelsäule (dort liegt die Interkostalarterie ungeschützt in der Mitte des Zwischenrippenraums).</p>
-<p><b>f) Durchführung:</b></p>
-<ol><li>Händedesinfektion, Hautdesinfektion (Einwirkzeit beachten), sterile Handschuhe, steril abdecken.</li>
-<li>Lokalanästhesie am Oberrand der Rippe, schichtweise bis zur Pleura parietalis, dabei abwechselnd spritzen und ansaugen. Sobald Erguss in die Spritze kommt, kennen Sie die Tiefe.</li>
-<li>Punktionsnadel unter ständigem Sog mit aufgesetzter Spritze senkrecht vorschieben, bis Erguss kommt; Kunststoffkatheter über die Nadel vorschieben, Stahlnadel zurückziehen (der Patient atmet dabei aus bzw. hält kurz die Luft an), Dreiwegehahn anschließen – so kann keine Luft eindringen und die Lunge nicht von einer scharfen Nadel verletzt werden.</li>
-<li>Proben abnehmen und sofort korrekt füllen (pH-Spritze luftfrei, sofort messen; Blutkulturflaschen am Bett beimpfen).</li>
-<li>Bei therapeutischer Punktion über Schlauch und Beutel ablassen. <b>Höchstens etwa 1–1,5 l pro Sitzung</b>, langsam. Sofort aufhören bei Hustenreiz, Druck oder Schmerz in der Brust, zunehmender Atemnot, Schwindel oder Blutdruckabfall.</li>
-<li>Katheter in Ausatmung entfernen, steriles Pflaster.</li></ol>
-<p class="kt"><b>Merke:</b> Pleurapunktion: Aufklärung → Serumwerte mit abnehmen → sitzend, nach vorn gebeugt → Sono-Markierung dorsal → Oberrand der Rippe → Lokalanästhesie mit Aspiration → Kunststoffkatheter + Dreiwegehahn → Proben → max. 1–1,5 l → Kontrolle.</p>
-<p><b>g) Danach:</b> Vitalwerte, Befinden; Kontrolle auf Pneumothorax mit Ultraschall (Pleuragleiten) oder Röntgen-Thorax (in den Quellen 1–2 h nach jeder Punktion, in Exspiration). Die britische Leitlinie verlangt ein Röntgen nur bei Beschwerden, angesaugter Luft oder mehreren Punktionsversuchen – richten Sie sich nach dem Hausstandard. <b>Dokumentation:</b> Indikation, Aufklärung, Seite und Ort (Sono-gesteuert), Lokalanästhetikum, Menge und Aussehen des Punktats, versandte Proben, Komplikationen, Befinden, Kontrollbefund. Beispiel: „Nach Aufklärung sonographisch gesteuerte Pleurapunktion rechts dorsal (hintere Axillarlinie, 8. ICR), LA 8 ml Lidocain 1 %. 1.100 ml klar-gelbliches Punktat abgelassen, Abbruch wegen Hustenreiz. Proben: Klinische Chemie, Mikrobiologie inkl. Blutkulturflaschen, Zytologie, pH. Komplikationslos. Sono danach: Pleuragleiten erhalten, kein Pneumothorax.“</p>
-<p class="kt"><b>Merke:</b> Nach jeder Punktion Pneumothorax ausschließen (Sono oder Röntgen) und Menge, Aspekt und Proben dokumentieren.</p>
-<p><b>Punktatanalyse – Schritt 1: das Aussehen.</b></p>
-<table><tr><th>Aussehen</th><th>Denken Sie an</th></tr>
-<tr><td>klar, hellgelb (bernsteinfarben)</td><td>Transsudat (Herz, Leber, Niere)</td></tr>
-<tr><td>trüb</td><td>Exsudat, parapneumonisch</td></tr>
-<tr><td>eitrig, übelriechend</td><td>Empyem (Geruch spricht für Anaerobier)</td></tr>
-<tr><td>blutig (hämorrhagisch)</td><td>Tumor, Lungenembolie, Trauma, Punktionsverletzung; Hkt bestimmen</td></tr>
-<tr><td>milchig</td><td>Chylothorax (Triglyzeride) oder Pseudochylothorax (Cholesterin)</td></tr></table>
-<p class="kt"><b>Merke:</b> Blutig ist tumorverdächtig, eitrig ist ein Empyem, milchig ist Lymphe – schon der Blick ins Röhrchen lenkt die Diagnostik.</p>
-<p><b>Schritt 2: Transsudat oder Exsudat – die Light-Kriterien.</b> Ein <b>Exsudat</b> liegt vor, wenn <b>mindestens eines</b> erfüllt ist:</p>
-<ul><li>Eiweiß Punktat / Eiweiß Serum &gt; 0,5,</li>
-<li>Laktatdehydrogenase (LDH) Punktat / LDH Serum &gt; 0,6,</li>
-<li>LDH im Punktat &gt; 2/3 der oberen Normgrenze der Serum-LDH.</li></ul>
-<p>Warum so? Eine kranke Pleura lässt große Eiweiße durch, und zerfallende Entzündungs- oder Tumorzellen setzen LDH frei. Die Light-Kriterien erkennen Exsudate sehr zuverlässig, stufen aber etwa jedes vierte Transsudat bei Patienten unter <b>Diuretika</b> fälschlich als Exsudat ein (das Wasser wird entzogen, das Eiweiß konzentriert). Dann hilft der <b>Albumin-Gradient</b>: Albumin Serum minus Albumin Punktat &gt; 12 g/l spricht doch für ein Transsudat; ein sehr hohes NT-proBNP spricht für eine kardiale Ursache.</p>
-<p class="kt"><b>Merke:</b> Light: Eiweiß-Quotient &gt; 0,5 oder LDH-Quotient &gt; 0,6 oder Punktat-LDH &gt; 2/3 der Norm → Exsudat. Unter Diuretika den Albumin-Gradienten prüfen.</p>
-<p><b>Schritt 3: weitere Werte und was sie bedeuten.</b></p>
-<table><tr><th>Wert</th><th>Befund</th><th>Bedeutung</th></tr>
-<tr><td>pH (Blutgasgerät)</td><td>&lt; 7,2</td><td>komplizierter parapneumonischer Erguss/Empyem → Drainage; auch bei Tumor, rheumatoider Arthritis möglich</td></tr>
-<tr><td>Glukose</td><td>&lt; 60 mg/dl (3,3 mmol/l)</td><td>Empyem, rheumatoide Arthritis, Tuberkulose, Tumor</td></tr>
-<tr><td>Zellen</td><td>neutrophil</td><td>akut-bakteriell (parapneumonisch), Lungenembolie</td></tr>
-<tr><td></td><td>lymphozytär (&gt; 50 %)</td><td>Tuberkulose, Tumor, Lymphom, Herzinsuffizienz (lange bestehend)</td></tr>
-<tr><td>Mikrobiologie</td><td>Gram-Färbung, Kultur, Blutkulturflaschen; Tuberkulose: Mikroskopie, Kultur, PCR</td><td>Erreger und Antibiogramm; Tuberkulose wird im Erguss selten direkt gefunden → ggf. Pleurabiopsie</td></tr>
-<tr><td>Adenosindeaminase (ADA)</td><td>erhöht (&gt; 40 U/l)</td><td>spricht bei lymphozytärem Exsudat für Tuberkulose</td></tr>
-<tr><td>Zytologie</td><td>Tumorzellen</td><td>maligner Erguss; findet nur etwa 60 % der Tumoren → bei Verdacht wiederholen oder Thorakoskopie mit Biopsie</td></tr>
-<tr><td>Triglyzeride / Cholesterin</td><td>TG &gt; 110 mg/dl / Cholesterin &gt; 200 mg/dl</td><td>Chylothorax / Pseudochylothorax</td></tr>
-<tr><td>Hämatokrit</td><td>&gt; 50 % des Blut-Hkt</td><td>Hämatothorax</td></tr>
-<tr><td>Amylase</td><td>erhöht</td><td>Pankreatitis, Ösophagusruptur</td></tr></table>
-<p class="kt"><b>Merke:</b> Nach Light immer pH, Glukose, Zellbild, Mikrobiologie und Zytologie. Lymphozytär → Tuberkulose oder Tumor; pH &lt; 7,2 → drainieren.</p>
-<p><b>Schritt 4: weiter nach dem Ergebnis.</b> Transsudat → Echokardiographie, NT-proBNP, Leber (Sono, Albumin, Gerinnung), Niere (Urin auf Eiweiß, Kreatinin). Exsudat ohne klare Ursache → CT mit Kontrastmittel, ggf. zweite Punktion für die Zytologie, dann <b>Thorakoskopie</b> mit Pleurabiopsie (internistisch oder als VATS; sicherste Methode bei Tumor- oder Tuberkuloseverdacht); bei Verdacht auf Embolie CT-Angiographie.</p>
-<p class="kt"><b>Merke:</b> Unklares Exsudat bei negativer Zytologie → CT und Thorakoskopie mit Biopsie. Ein blutiger Erguss ist bis zum Beweis des Gegenteils tumorverdächtig.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Nicht jede Verschattung am Lungenunterfeld ist ein Erguss – und nicht jeder Erguss hat dieselbe Ursache:</p>
-<table class="mix"><tr><th>Befund / Erkrankung</th><th>Was ähnlich ist</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td><b>Pneumonie (Infiltrat)</b></td><td>Dämpfung, Verschattung</td><td>Stimmfremitus ↑, Bronchialatmen, Rasselgeräusche; Aerobronchogramm im Röntgen; im Sono echoreiches Gewebe statt echofreiem Raum (beides kann zusammen vorkommen)</td></tr>
-<tr><td><b>Atelektase</b></td><td>Verschattung, abgeschwächtes Atemgeräusch</td><td>Mediastinum und Zwerchfell werden zur <b>kranken</b> Seite gezogen (Volumenverlust); beim Erguss Verdrängung zur Gegenseite</td></tr>
-<tr><td><b>Pleuraschwarte</b></td><td>Dämpfung, Randwinkel verschattet</td><td>keine Flüssigkeit im Sono, sondern verdickte Pleura; Thorax eingezogen; nach Empyem, Tuberkulose, Asbest</td></tr>
-<tr><td><b>Zwerchfellhochstand (Phrenikusparese, Hepatomegalie)</b></td><td>Dämpfung basal</td><td>Sono zeigt Zwerchfell hoch, aber keinen Erguss; bei Parese paradoxe Bewegung beim Schnupfversuch</td></tr>
-<tr><td><b>Pleuramesotheliom, Pleurametastasen</b></td><td>Erguss, oft blutig</td><td>knotige Pleuraverdickung im CT, Asbestanamnese; Diagnose durch Biopsie</td></tr>
-<tr><td><b>Hämatothorax</b></td><td>blutiges Punktat</td><td>Hkt &gt; 50 % des Blut-Hkt, Trauma oder Eingriff; der hämorrhagische Erguss hat viel weniger</td></tr>
-<tr><td><b>Chylothorax</b> und <b>Pseudochylothorax</b></td><td>milchig</td><td>Triglyzeride &gt; 110 mg/dl (Chylus) bzw. Cholesterin &gt; 200 mg/dl mit Kristallen (Pseudochylus)</td></tr>
-<tr><td><b>Empyem</b> und <b>Lungenabszess</b></td><td>Fieber, Eiter, Luft-Flüssigkeits-Spiegel</td><td>Empyem: linsenförmig an der Brustwand, „split pleura sign“; Abszess: rund im Lungengewebe, dicke Wand (CT)</td></tr>
-<tr><td><b>Pleuritis</b> und <b>Perikarditis</b></td><td>Reiben, Thoraxschmerz</td><td>Pleurareiben verschwindet beim Luftanhalten; Perikarditis: Schmerz besser im Vorbeugen, EKG mit ST-Hebungen in vielen Ableitungen</td></tr>
-<tr><td><b>Pneumothorax</b></td><td>einseitig abgeschwächtes Atemgeräusch</td><td>Klopfschall hypersonor statt gedämpft</td></tr></table>
-<p class="kt"><b>Merke:</b> Erguss verdrängt (Mediastinum zur Gegenseite), Atelektase zieht (Mediastinum zur kranken Seite); der Ultraschall unterscheidet Flüssigkeit, Schwarte und Infiltrat.</p>` },
-    { h: '9. Therapie', html: `<p><b>Grundsatz:</b> Behandelt wird die <b>Ursache</b>. Die Punktion oder Drainage lindert die Atemnot und sichert die Diagnose, heilt aber nur selten allein.</p>
-<p class="kt"><b>Merke:</b> Erst die Ursache, dann die Flüssigkeit – Ausnahmen sind Empyem und Atemnot.</p>
-<p><b>Transsudat bei Herzinsuffizienz:</b> Schleifendiuretikum, z. B. <b>Furosemid</b> 20–40 mg i. v. (bei Vorbehandlung höher), dann nach Ausscheidung und Gewicht anpassen. Kontraindikationen: Anurie, schwere Hypokaliämie oder Hyponatriämie, Volumenmangel. Nebenwirkungen: Kalium- und Natriumverlust, Kreatininanstieg, Blutdruckabfall, Gichtanfall. Überwachung: tägliches Gewicht, Ein- und Ausfuhr (Bilanz), Kalium, Natrium und Kreatinin alle 1–2 Tage. Dazu die Herzinsuffizienz-Therapie nach Leitlinie (→ Thema Herzinsuffizienz). Punktion nur bei starker Atemnot.</p>
-<p><b>Leberzirrhose (hepatischer Hydrothorax):</b> natriumarme Kost, Spironolacton plus Furosemid; bei Bedarf Entlastungspunktion. Eine <b>Dauerdrainage</b> wird hier vermieden: großer Eiweiß- und Flüssigkeitsverlust, Infektionsgefahr, Nierenversagen. Bei Therapieversagen TIPS oder Lebertransplantation prüfen (→ Thema Leberzirrhose).</p>
-<p class="kt"><b>Merke:</b> Transsudat → Diuretika mit Gewicht, Bilanz und Elektrolyten; bei Zirrhose keine Dauerdrainage.</p>
-<p><b>Parapneumonischer Erguss und Empyem</b> (ERS/ESTS 2023):</p>
-<ul><li><b>Unkompliziert</b> (klar, pH &gt; 7,2): Antibiotika der Pneumonie fortführen (→ Thema Pneumonie), Kontrolle mit Ultraschall.</li>
-<li><b>Kompliziert oder Empyem</b> (pH &lt; 7,2, Glukose &lt; 60 mg/dl, Bakterien in Gram/Kultur, Eiter, Septen): <b>Thoraxdrainage</b> (meist kleinlumig 12–14 Ch, regelmäßig mit etwa 20–30 ml Kochsalzlösung gespült, nach Hausstandard) plus Antibiose.</li>
-<li><b>Antibiose</b> mit Anaerobierwirkung, z. B. <b>Ampicillin/Sulbactam</b> 3 g i. v. 3–4×/Tag (ambulant erworben) bzw. <b>Piperacillin/Tazobactam</b> 4,5 g i. v. 3–4×/Tag (nosokomial); Anpassung nach Kultur. Kontraindikation: Penicillinallergie (dann nach Art der Allergie und Hausstandard, Rücksprache mit dem Antibiotic-Stewardship-Team). Aminoglykoside wirken im sauren Eiter schlecht. Dauer meist mehrere Wochen (oft 3–6, bei gutem Verlauf kürzer), gesteuert nach Klinik, CRP und Bildgebung; nach Besserung auf Tabletten (z. B. Amoxicillin/Clavulansäure) umstellen.</li>
-<li><b>Gekammert, schlechter Abfluss:</b> intrapleurale <b>Fibrinolyse</b> mit tPA 10 mg plus DNase 5 mg 2×/Tag über 3 Tage über die Drainage (Blutungsrisiko beachten).</li>
-<li><b>Versagen</b> (Sepsis bleibt, Erguss bleibt nach 5–7 Tagen): Thoraxchirurgie, VATS mit Ausräumung und <b>Dekortikation</b>.</li></ul>
-<p class="kt"><b>Merke:</b> Empyem = Eiter muss raus: Drainage + anaerobierwirksame Antibiose; gekammert → Fibrinolyse; Versagen → VATS.</p>
-<p><b>Maligner Erguss</b> (ERS/EACTS 2018): Ziel ist, die Atemnot zu lindern. Erst eine Entlastungspunktion – bessert sich die Atemnot nicht, ist der Erguss nicht die Ursache. Bei Rezidiv zwei gleichwertige Wege, die der Patient mitentscheidet: <b>Talkum-Pleurodese</b> (bei Thorakoskopie als Talkumpuder oder über die Drainage als Talkum-Aufschwemmung; die Pleurablätter verkleben) oder ein <b>getunnelter Pleurakatheter</b> (IPC), über den der Erguss zu Hause regelmäßig abgelassen wird. Bei <b>gefangener Lunge</b> (entfaltet sich nach dem Ablassen nicht) hilft keine Pleurodese – dann IPC. Dazu die Tumortherapie (→ Thema Lungenkarzinom; Besprechung in der Tumorkonferenz).</p>
-<p class="kt"><b>Merke:</b> Maligner Erguss: Entlasten, dann Talkum-Pleurodese oder Dauerkatheter; gefangene Lunge → Dauerkatheter.</p>
-<p><b>Weitere Ursachen:</b> tuberkulöse Pleuritis → antituberkulöse Kombinationstherapie (→ Thema Tuberkulose); Lungenembolie → Antikoagulation (→ Thema Lungenembolie); Chylothorax → fettarme Kost mit mittelkettigen Fettsäuren, bei Verletzung Verschluss des Ductus thoracicus; Hämatothorax → großlumige Drainage, bei starker Blutung Operation (→ Thema Thoraxtrauma).</p>
-<p><b>Pleuritis:</b> Ursache behandeln und Schmerzen lindern, damit der Patient tief atmet (sonst Atelektasen und Pneumonie). Beispiel: <b>Ibuprofen</b> 400–600 mg bis 3×/Tag (max. 2.400 mg/Tag); Kontraindikationen: Magen-Darm-Geschwür oder -Blutung, schwere Nieren- oder Herzinsuffizienz, letztes Schwangerschaftsdrittel; bei Risiko mit Protonenpumpenhemmer. Alternative bei Kontraindikationen: Metamizol oder Paracetamol.</p>
-<p class="kt"><b>Merke:</b> Pleuritis: Ursache behandeln, Schmerzen gut lindern, damit der Patient durchatmet.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft ein neu entdeckter, einseitiger Erguss auf einer internistischen Normalstation typischerweise ab:</p>
-<p><b>Schritt 1 – Entdeckung:</b> Bei der Aufnahme oder Visite fällt ein Erguss auf (Untersuchung oder Röntgen). Sie bestätigen ihn selbst mit dem Ultraschall am Bett, schätzen die Menge und prüfen auf Septen.</p>
-<p><b>Schritt 2 – Besprechung mit dem Oberarzt:</b> „Frau K., 72 Jahre, Erguss links etwa 1 Liter, nicht septiert, Herz klinisch kompensiert, seit Wochen Gewichtsverlust. Ich würde morgen diagnostisch und entlastend punktieren und Klinische Chemie, Mikrobiologie und Zytologie einschicken.“ Der Oberarzt entscheidet mit, ob vorher ein CT sinnvoll ist und ob Antikoagulanzien pausiert werden.</p>
-<p class="kt"><b>Merke:</b> Vor der ersten eigenen Punktion: Befund dem Oberarzt vorstellen und klären, wer dabei ist.</p>
-<p><b>Schritt 3 – Aufklärung am Vortag</b> mit Bogen (§ 630e BGB), Kopie für die Patientin; Anordnung an die Pflege: Blutabnahme morgen mit Gerinnung, Blutbild, Eiweiß, Albumin, LDH und Glukose im Serum; Punktionsset bereitlegen.</p>
-<p><b>Schritt 4 – Punktion</b> im Patientenzimmer oder Eingriffsraum mit einer assistierenden Pflegekraft (Abschnitt 7). Proben beschriften, Anforderungen mit Fragestellung ausfüllen („Exsudat/Transsudat? Malignom? Erreger?“), pH sofort messen lassen.</p>
-<p><b>Schritt 5 – Nachsorge:</b> Kontrolle auf Pneumothorax, Vitalwerte nach 1 und 2 Stunden; Pflege informieren, worauf zu achten ist („Bitte melden, wenn sie Atemnot, Husten mit schaumigem Auswurf oder Schmerzen bekommt“). Eingriffsprotokoll schreiben.</p>
-<p><b>Schritt 6 – Befunde einsammeln:</b> Klinische Chemie am selben Tag, Gram-Färbung nach Stunden, Kulturen nach 2–3 Tagen, Zytologie meist nach 1–3 Tagen, Tuberkulose-Kultur erst nach Wochen. Light-Kriterien selbst berechnen und in der Kurve dokumentieren.</p>
-<p><b>Schritt 7 – Konsile und Weiterleitung:</b> je nach Ergebnis Echokardiographie (Kardiologie), CT, Pneumologie zur Thorakoskopie, Thoraxchirurgie (VATS, Pleurodese), Onkologie. Bei bösartigem Befund wird der Fall in der interdisziplinären <b>Tumorkonferenz</b> besprochen.</p>
-<p><b>Schritt 8 – Berufskrankheit:</b> Besteht der begründete Verdacht, dass eine Erkrankung beruflich verursacht ist (z. B. Mesotheliom oder Pleuraveränderungen nach Asbestkontakt), ist der Arzt zur <b>Anzeige an die Unfallversicherung</b> (Berufsgenossenschaft) oder den staatlichen Gewerbearzt verpflichtet (§ 202 SGB VII). Den Patienten informieren Sie darüber.</p>
-<p class="kt"><b>Merke:</b> Asbest + Pleuraerkrankung → an die Anzeige der Berufskrankheit denken (Pflicht des Arztes bei begründetem Verdacht).</p>
-<p><b>Wann Sie den Oberarzt sofort informieren:</b> Komplikation bei der Punktion (Pneumothorax, Blutung, Kreislaufabfall), eitriges oder sehr saures Punktat (Drainage nötig), Sepsiszeichen, blutiges Punktat mit Kreislaufreaktion, Atemnot nach der Punktion (Reexpansionsödem?), unerwarteter Tumornachweis (das Gespräch mit dem Patienten wird gemeinsam geplant).</p>
-<p><b>Schritt 9 – Arztbrief und Entlassung:</b> Diagnose mit Seite und Art, z. B. „Exsudativer Pleuraerguss links, zytologisch Nachweis von Adenokarzinomzellen“ oder „Kardial bedingte Pleuraergüsse beidseits (Transsudat) bei dekompensierter Herzinsuffizienz“; Punktionen mit Datum und Menge, Befunde (Light, Zytologie, Kultur), Therapie, Procedere: „Gewichtskontrolle täglich, bei Zunahme über 2 kg in 3 Tagen Vorstellung beim Hausarzt; Sono-Kontrolle des Ergusses in 2 Wochen; Wiedervorstellung bei zunehmender Atemnot.“ Bei Dauerkatheter organisiert das <b>Entlassmanagement</b> den Pflegedienst oder Homecare-Versorger für das regelmäßige Ablassen.</p>
-<p class="kt"><b>Merke:</b> Arztbrief: Seite, Transsudat/Exsudat, Ursache, Punktionen mit Menge, Befunde, Therapie, Kontrolle und Warnzeichen.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Komplikationen der Punktion und Ihre Reaktion:</b></p>
-<table><tr><th>Komplikation</th><th>Woran Sie es erkennen</th><th>Was Sie tun</th></tr>
-<tr><td>Pneumothorax</td><td>Hustenreiz, Luft in der Spritze, Atemnot, fehlendes Pleuragleiten</td><td>Röntgen; klein und stabil → beobachten und kontrollieren; groß oder symptomatisch → Aspiration oder Drainage (→ Thema Pneumothorax)</td></tr>
-<tr><td>Vasovagale Reaktion</td><td>Blässe, Schwitzen, Übelkeit, langsamer Puls, Blutdruckabfall</td><td>Punktion stoppen, Patient hinlegen, Beine hoch; bei Bradykardie Atropin 0,5 mg i. v.</td></tr>
-<tr><td>Reexpansionsödem</td><td>während oder Stunden nach dem Ablassen: Husten, schaumiger Auswurf, Atemnot, SpO₂ ↓</td><td>Ablassen stoppen, Sauerstoff, Oberkörper hoch, Oberarzt; ggf. nicht-invasive Beatmung. Vorbeugen: max. 1–1,5 l, bei Beschwerden früher stoppen</td></tr>
-<tr><td>Blutung, Hämatothorax</td><td>blutige Förderung, die zunimmt; Kreislaufabfall; Hb-Abfall</td><td>Oberarzt sofort, Blutbild, Kreuzblut, Sono/CT; ggf. Drainage, Thoraxchirurgie</td></tr>
-<tr><td>Leber- oder Milzverletzung</td><td>Bauchschmerz, Kreislaufabfall nach zu tiefer Punktion</td><td>Sono Abdomen, Oberarzt, Chirurgie</td></tr>
-<tr><td>Infektion</td><td>Fieber, Rötung, trüber Erguss bei späterer Punktion</td><td>Kultur, Antibiose, ggf. Drainage</td></tr></table>
-<p class="kt"><b>Merke:</b> Bei Hustenreiz oder Druck in der Brust sofort aufhören; Kreislaufabfall nach Punktion → an Blutung oder vasovagale Reaktion denken.</p>
-<p><b>Gefährliche Verläufe des Ergusses:</b></p>
-<ul><li><b>Massiver Erguss</b> mit Ruhedyspnoe und Mediastinalverlagerung → rasche Entlastungspunktion bzw. Drainage, Sauerstoff, Überwachung.</li>
-<li><b>Empyem mit Sepsis</b> → Blutkulturen, Antibiose innerhalb einer Stunde, Drainage, Oberarzt (→ Thema Sepsis).</li>
-<li><b>Gefangene Lunge und Schwarte (Fibrothorax)</b> nach unbehandeltem Empyem oder Tuberkulose → dauerhafte restriktive Ventilationsstörung, ggf. operative Dekortikation. Deshalb einen komplizierten Erguss früh drainieren.</li>
-<li><b>Hämatothorax</b> nach Trauma oder Eingriff mit Schock → großlumige Drainage, bei starker Förderung Thorakotomie.</li></ul>
-<p class="kt"><b>Merke:</b> Ein zu spät drainiertes Empyem endet als Schwarte – früh drainieren verhindert die Operation.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>So wird das Thema geprüft:</b> oft mit einem Röntgenbild („Beschreiben Sie das Bild“), mit einem Patienten mit Atemnot und einseitiger Dämpfung oder mit der Aufforderung, eine Pleurapunktion zu erklären bzw. darüber aufzuklären. Denken Sie laut und in fester Reihenfolge.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Welche Untersuchungsbefunde erwarten Sie?“</td><td>Nachschleppen, Fremitus ↓, Dämpfung mit lateral ansteigender Grenze, Atemgeräusch ↓, ggf. Bronchialatmen am Oberrand</td></tr>
-<tr><td>„Beschreiben Sie das Röntgenbild.“</td><td>Aufnahmeart → homogene Verschattung, verstrichener Randwinkel, Ellis-Damoiseau-Linie, Seite und Höhe → Herz, Mediastinum → Beurteilung</td></tr>
-<tr><td>„Wie gehen Sie bei einem neuen einseitigen Erguss vor?“</td><td>Anamnese/Untersuchung nach Ursachen → Sono und Röntgen → diagnostische Punktion mit Serumwerten → Light → weiter nach Ergebnis (Echo bzw. CT, Thorakoskopie)</td></tr>
-<tr><td>„Wie führen Sie eine Pleurapunktion durch?“</td><td>Indikation, Kontraindikationen, Aufklärung, Material, sitzend, Sono, Oberrand, Lokalanästhesie, Kunststoffkatheter, Proben, max. 1–1,5 l, Kontrolle, Dokumentation</td></tr>
-<tr><td>„Wie unterscheiden Sie Transsudat und Exsudat?“</td><td>drei Light-Kriterien, eines genügt; unter Diuretika Albumin-Gradient</td></tr>
-<tr><td>„Parapneumonischer Erguss mit pH 7,05?“</td><td>komplizierter Erguss → Drainage + anaerobierwirksame Antibiose, ggf. Fibrinolyse, VATS</td></tr></table>
-<p class="kt"><b>Merke:</b> Der Satz, den der Prüfer hören will: „Ein unklarer Erguss wird punktiert, und ich nehme gleichzeitig Serumwerte für die Light-Kriterien ab.“</p>
-<p><b>Typische Prüfungsfallen:</b> Infiltrat und Erguss beim Stimmfremitus verwechseln; die Serumwerte vergessen; beim Herzinsuffizienten jeden Erguss punktieren wollen – oder umgekehrt einen einseitigen, therapieresistenten Erguss nicht punktieren; mehr als 1,5 l auf einmal ablassen; am Unterrand der Rippe punktieren; pH &lt; 7,2 nur mit Antibiotika behandeln; blutigen Erguss nicht als tumorverdächtig werten; Asbest und Berufskrankheit vergessen; beim Hydrothorax der Zirrhose eine Dauerdrainage legen.</p>
-<p><b>Aktiver Abruf:</b> Warum steigt die Dämpfungsgrenze zur Seite hin an? Warum macht ein Transsudat keine Schmerzen? Wie lauten die drei Light-Kriterien? Welche Proben schicken Sie ein, und warum gehört eine Blutkulturflasche dazu? Was unterscheidet Erguss und Atelektase im Röntgen?</p>
-<p class="kt"><b>Merke:</b> Wer Starling (Druck und Eiweiß) und die undichte Pleura verstanden hat, kann Transsudat, Exsudat und die Light-Kriterien selbst herleiten.</p>` },
+<tr><td>Mechanismus</td><td>Hoher Gefäßdruck oder wenig Bluteiweiß presst Flüssigkeit heraus</td><td>Kapillaren durch Entzündung oder Tumor undicht, oder Lymphabfluss blockiert</td></tr>
+<tr><td>Aussehen</td><td>Klar, gelblich, wenig Eiweiß und Zellen</td><td>Oft trüb, blutig oder eitrig, viel Eiweiß und Zellen</td></tr>
+<tr><td>Ursachen</td><td><b>Herzinsuffizienz</b> (häufigste aller Ursachen, oft beidseits, rechts &gt; links), Leberzirrhose (<b>hepatischer Hydrothorax</b>, meist rechts), nephrotisches Syndrom, Eiweißmangel, Peritonealdialyse</td><td><b>Pneumonie</b>, <b>Tumor</b> (Lunge, Brust, Lymphom, Pleuramesotheliom), Lungenembolie, Tuberkulose, Pankreatitis (meist links), rheumatoide Arthritis, Lupus, Medikamente (Amiodaron, Methotrexat), nach Herzoperation oder Infarkt</td></tr>
+<tr><td>Bedeutung</td><td>Grunderkrankung behandeln</td><td>Ursache suchen: Punktat, oft CT, Thorakoskopie</td></tr></table>
+<p><b>Parapneumonischer Erguss</b> bei Pneumonie:</p>
+<table><tr><th>Stadium</th><th>Was passiert</th><th>Punktat</th><th>Therapie</th></tr>
+<tr><td>1. exsudativ (unkompliziert)</td><td>Sterile Flüssigkeit tritt aus</td><td>Klar, pH &gt; 7,2, Glukose normal</td><td>Antibiotika reichen</td></tr>
+<tr><td>2. fibrinopurulent (kompliziert)</td><td>Bakterien wandern ein, Fibrin bildet Wände (Septen)</td><td>Trüb, pH &lt; 7,2, Glukose &lt; 60 mg/dl</td><td>Zusätzlich <b>Drainage</b></td></tr>
+<tr><td>3. organisierend</td><td>Eiter (<b>Empyem</b>), dicke Schwarte mauert die Lunge ein</td><td>Eiter</td><td>Drainage, ggf. Fibrinolyse, oft Operation (Dekortikation)</td></tr></table>
+<ul><li><b>Pleuritis sicca</b> (trocken): Raue Blätter reiben aufeinander. Das schmerzt stechend und reibt hörbar.</li>
+<li><b>Pleuritis exsudativa:</b> Flüssigkeit trennt die Blätter. Der Schmerz lässt nach, die Atemnot nimmt zu. Das ist <b>keine Besserung</b>.</li>
+<li><b>Ursachen der Pleuritis:</b> Viren (z. B. Coxsackie-Viren), Pneumonie, Tuberkulose, Lungenembolie, Tumor, Autoimmunkrankheit, Medikamente.</li>
+<li><b>Meigs-Syndrom:</b> gutartiger Eierstocktumor mit Aszites und Erguss. Nach der Entfernung verschwinden beide.</li></ul>
+<p class="kt"><b>Merke:</b> Bakterien verbrauchen Glukose und bilden Säure. pH &lt; 7,2 heißt deshalb: drainieren, Antibiotika allein reichen nicht.</p>` },
+    { h: '4. Klinik', html: `<p>Kleine Ergüsse machen oft keine Beschwerden.</p>
+<table><tr><th>Symptom</th><th>Warum?</th></tr>
+<tr><td>Atemnot, erst bei Belastung, später in Ruhe</td><td>Die Lunge kann sich nicht ausdehnen</td></tr>
+
+<tr><td>Stechender Schmerz beim Atmen</td><td>Nur bei entzündeter Pleura; ein Transsudat schmerzt nicht</td></tr>
+<tr><td>Beinödeme, Atemnot im Liegen (Orthopnoe)</td><td>Herzinsuffizienz</td></tr>
+<tr><td>Fieber, eitriger Auswurf</td><td>Pneumonie, Empyem</td></tr>
+<tr><td>Gewichtsverlust, Nachtschweiß</td><td>Tumor, Tuberkulose</td></tr></table>
+<p><b>Alarmzeichen – Oberarzt rufen:</b> Ruhedyspnoe, SpO₂-Abfall, Mediastinalverlagerung, Fieber mit Sepsiszeichen (Empyem?), Kreislaufabfall nach Trauma oder Eingriff (Blutung?).</p>
+<p class="kt"><b>Merke:</b> Atemnot kommt vom Druck auf die Lunge, Schmerz von der Entzündung.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Kam die Luftnot plötzlich oder wurde sie langsam schlimmer?“</td><td>Plötzlich: Embolie, Blutung, Pneumonie. Wochen: Tumor, Tuberkulose, Herz</td></tr>
+<tr><td>„Können Sie flach liegen, oder brauchen Sie mehrere Kissen? Sind die Beine geschwollen?“</td><td>Herzinsuffizienz</td></tr>
+<tr><td>„Haben Sie Schmerzen beim Atmen?“</td><td>Pleuritis, Pneumonie, Embolie</td></tr>
+<tr><td>„Hatten Sie Fieber, Schüttelfrost, Auswurf?“</td><td>Parapneumonischer Erguss, Empyem</td></tr>
+<tr><td>„Haben Sie abgenommen? Schwitzen Sie nachts stark?“</td><td>Tumor, Lymphom, Tuberkulose</td></tr>
+<tr><td>„Hatten Sie schon einmal Krebs, z. B. an der Brust?“</td><td>Maligner Erguss</td></tr>
+<tr><td>„Ist eine Herz-, Leber- oder Nierenkrankheit bekannt?“</td><td>Transsudat</td></tr>
+<tr><td>„Hatten Sie im Beruf mit Asbest zu tun, z. B. auf dem Bau oder in der Werft?“</td><td>Pleuramesotheliom, oft Jahrzehnte später</td></tr>
+<tr><td>„Hatten Sie Kontakt zu jemandem mit Tuberkulose?“</td><td>Lymphozytärer Erguss</td></tr>
+<tr><td>„Ist ein Bein geschwollen? Waren Sie bettlägerig?“</td><td>Lungenembolie</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner oder Wassertabletten?“</td><td>Blutungsrisiko; Diuretika verfälschen die Light-Kriterien</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer fragen: Herz, Leber, Niere, Infekt, Tumor, Asbest, Tuberkulose, Thrombose, Medikamente.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Zuerst Vitalwerte: Atemfrequenz, SpO₂, Puls, Blutdruck, Temperatur. Dann immer im Seitenvergleich:</p>
+<table><tr><th>Schritt</th><th>Befund beim Erguss</th></tr>
+<tr><td>Inspektion</td><td>Kranke Seite bewegt sich weniger (Nachschleppen)</td></tr>
+<tr><td>Palpation: „neunundneunzig“ sagen lassen</td><td>Stimmfremitus abgeschwächt, weil Flüssigkeit die Schwingung dämpft</td></tr>
+<tr><td>Perkussion</td><td><b>Gedämpft</b>, Grenze steigt zur Seite an und verschiebt sich beim Atmen nicht</td></tr>
+<tr><td>Auskultation</td><td>Atemgeräusch abgeschwächt oder aufgehoben, am Oberrand oft Bronchialatmen; bei Pleuritis sicca Reiben („Lederknarren“)</td></tr></table>
+<ul><li>Sie finden einen Erguss erst ab etwa <b>300–500 ml</b>. Kleine Ergüsse zeigt nur der Ultraschall.</li>
+<li><b>Ursache suchen:</b> gestaute Halsvenen, Beinödeme, Aszites, Leberhautzeichen, Lymphknoten, Knoten in der Brust, Gelenke, Wadenschmerz.</li>
+<li><b>Luft anhalten:</b> Pleurareiben verschwindet, Perikardreiben bleibt.</li></ul>
+<p class="kt"><b>Merke:</b> Erguss: Dämpfung und Fremitus ↓. Infiltrat: Dämpfung und Fremitus ↑.</p>` },
+    { h: '7. Diagnostik', html: `<table><tr><th>Verfahren</th><th>Was es zeigt</th></tr>
+<tr><td><b>Sonographie</b></td><td>Ab etwa 20 ml. Schwarzer Raum über dem Zwerchfell. Binnenechos: Eiter oder Blut. Septen: komplizierter Erguss</td></tr>
+<tr><td><b>Röntgen im Stehen</b></td><td>Ab etwa 200 ml seitlich, 300 ml p. a. Randwinkel verschattet, Grenze steigt seitlich an (Ellis-Damoiseau-Linie)</td></tr>
+<tr><td><b>Röntgen bei Herzinsuffizienz</b></td><td>Zusätzlich großes Herz, gestaute Gefäße, Kerley-B-Linien</td></tr>
+<tr><td><b>CT mit Kontrastmittel</b></td><td>Sucht die Ursache: Tumor, Embolie, Empyem. Möglichst <b>vor</b> dem vollständigen Ablassen</td></tr></table>
+<p><b>Wann punktieren?</b> Jeden neuen, unklaren Erguss diagnostisch; einen großen Erguss mit Atemnot zur Entlastung.</p>
+<p><b>Ausnahme:</b> Typische dekompensierte Herzinsuffizienz mit beidseitigem Erguss: erst Diuretika. Doch punktieren bei einseitigem oder ungleichem Erguss, Fieber, Schmerz oder fehlender Besserung nach etwa drei Tagen.</p>
+<p><b>Pleurapunktion:</b></p>
+<ol><li><b>Relative Hindernisse:</b> Quick &lt; 50 %, INR &gt; 1,5, Thrombozyten &lt; 50.000/µl, Hautinfektion, sehr kleiner Erguss (unter etwa 1 cm im Sono), unruhiger Patient. Antikoagulanzien: Oberarzt fragen.</li>
+<li><b>Aufklären</b>, geplant möglichst am Vortag. Risiken: Pneumothorax, Blutung, Infektion, Verletzung von Leber, Milz oder Zwerchfell, Ohnmacht, Lungenödem, Nervenschmerz, erfolglose Punktion.</li>
+<li><b>Blut gleichzeitig abnehmen:</b> Eiweiß, LDH, Glukose, ggf. Albumin. Ohne Serumwerte keine Light-Kriterien.</li>
+<li><b>Lagern:</b> Patient sitzt nach vorn gebeugt, Arme auf dem Tisch. Das spreizt die Zwischenrippenräume.</li>
+<li><b>Stelle mit Ultraschall markieren</b>, meist hinten. Am <b>Oberrand der unteren Rippe</b> einstechen, nicht nahe der Wirbelsäule: Dort liegt die Interkostalarterie ungeschützt.</li>
+<li><b>Desinfizieren</b>, steril abdecken, Lidocain 1 % (LA) bis zur Pleura spritzen, dabei immer wieder ansaugen.</li>
+<li><b>Nadel unter Sog</b> vorschieben, bis Erguss kommt. Kunststoffkatheter vorschieben, Stahlnadel zurückziehen, Dreiwegehahn anschließen, damit keine Luft eindringt.</li>
+<li><b>Proben:</b> Klinische Chemie, pH in luftfreier Blutgasspritze (sofort messen), Blutkulturflaschen, 25–50 ml für die Zytologie.</li>
+<li><b>Ablassen:</b> höchstens etwa <b>1–1,5 l pro Sitzung</b>, langsam. Sofort stoppen bei Husten, Druck, Schmerz, Atemnot, Schwindel oder Blutdruckabfall.</li>
+<li><b>Danach</b> Katheter in Ausatmung entfernen. Vitalwerte und Pneumothorax-Kontrolle mit Sono (Pleuragleiten) oder Röntgen nach Hausstandard.</li>
+<li><b>Dokumentieren:</b> „Pleurapunktion rechts, 8. ICR, sonographisch gesteuert, 1.100 ml klar-gelb, komplikationslos.“</li></ol>
+<p><b>Light-Kriterien:</b> Ein <b>Exsudat</b> liegt vor, wenn <b>mindestens eines</b> stimmt:</p>
+<ul><li>Eiweiß Punktat / Serum &gt; 0,5</li>
+<li>LDH Punktat / Serum &gt; 0,6</li>
+<li>LDH im Punktat &gt; 2/3 der oberen Normgrenze im Serum</li></ul>
+<p>Warum? Eine kranke Pleura lässt Eiweiß durch, zerfallende Zellen setzen LDH frei.</p>
+<p><b>Falle Diuretika:</b> Sie konzentrieren das Eiweiß, ein Transsudat wirkt wie ein Exsudat. <b>Albumin Serum minus Punktat &gt; 12 g/l</b> spricht doch für ein Transsudat.</p>
+<table><tr><th>Punktat</th><th>Denken Sie an</th></tr>
+<tr><td>pH &lt; 7,2</td><td>Komplizierter Erguss, Empyem: Drainage. Auch Tumor, rheumatoide Arthritis</td></tr>
+<tr><td>Glukose &lt; 60 mg/dl</td><td>Empyem, rheumatoide Arthritis, Tuberkulose, Tumor</td></tr>
+<tr><td>Neutrophile</td><td>Bakterielle Infektion, Lungenembolie</td></tr>
+<tr><td>Lymphozyten &gt; 50 %</td><td>Tuberkulose (dann ADA &gt; 40 U/l, PCR, Kultur), Tumor, Lymphom, alte Herzinsuffizienz</td></tr>
+<tr><td>Blutig</td><td>Tumor, Embolie, Trauma. Hkt &gt; 50 % des Blut-Hkt: Hämatothorax</td></tr>
+<tr><td>Milchig</td><td>Triglyzeride (TG) &gt; 110 mg/dl: Chylothorax. Cholesterin &gt; 200 mg/dl: Pseudochylothorax</td></tr>
+<tr><td>Amylase hoch</td><td>Pankreatitis, Ösophagusruptur</td></tr>
+<tr><td>Tumorzellen</td><td>Maligner Erguss. Zytologie findet nur etwa 60 %: bei Verdacht wiederholen</td></tr></table>
+<p><b>Weiter:</b> Transsudat: Echokardiographie, NT-proBNP, Leber, Niere. Unklares Exsudat: CT, dann <b>Thorakoskopie</b> mit Biopsie. Verdacht auf Embolie: CT-Angiographie.</p>
+<p class="kt"><b>Merke:</b> Bildgebung zeigt, <b>ob</b> Flüssigkeit da ist. Die Punktion zeigt, <b>warum</b>.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Ähnlich</th><th>Unterschied</th></tr>
+<tr><td><b>Pneumonie (Infiltrat)</b></td><td>Dämpfung, Verschattung</td><td>Fremitus ↑, Bronchialatmen, Rasselgeräusche</td></tr>
+<tr><td><b>Atelektase</b></td><td>Verschattung, Atemgeräusch ↓</td><td>Mediastinum zur <b>kranken</b> Seite gezogen</td></tr>
+<tr><td><b>Pleuraschwarte</b></td><td>Randwinkel verschattet</td><td>Sono: verdickte Pleura, keine Flüssigkeit</td></tr>
+<tr><td><b>Zwerchfellhochstand</b></td><td>Dämpfung unten</td><td>Sono: Zwerchfell hoch, kein Erguss</td></tr>
+<tr><td><b>Mesotheliom, Metastasen</b></td><td>Erguss, oft blutig</td><td>Knotige Pleura im CT, Asbest; Biopsie</td></tr>
+<tr><td><b>Lungenabszess</b> statt Empyem</td><td>Fieber, Eiter, Spiegel</td><td>Rund im Lungengewebe; Empyem linsenförmig an der Brustwand</td></tr>
+<tr><td><b>Perikarditis</b> statt Pleuritis</td><td>Reiben, Thoraxschmerz</td><td>Im Vorbeugen besser, EKG mit ST-Hebungen in vielen Ableitungen</td></tr>
+<tr><td><b>Pneumothorax</b></td><td>Atemgeräusch ↓</td><td>Klopfschall hypersonor</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein Erguss schiebt das Mediastinum weg, eine Atelektase zieht es heran.</p>` },
+    { h: '9. Therapie', html: `<p>Behandelt wird die <b>Ursache</b>. Ablassen lindert nur die Atemnot.</p>
+<table><tr><th>Ursache</th><th>Therapie</th></tr>
+<tr><td><b>Herzinsuffizienz</b></td><td><b>Furosemid</b> 20–40 mg i. v., bei Vorbehandlung höher. Punktion nur bei starker Atemnot</td></tr>
+<tr><td><b>Leberzirrhose</b></td><td>Wenig Salz, Spironolacton plus Furosemid. <b>Keine Dauerdrainage</b>: Eiweißverlust, Infektion, Nierenversagen. Bei Therapieversagen TIPS oder Transplantation prüfen</td></tr>
+<tr><td><b>Parapneumonisch, unkompliziert</b></td><td>Antibiotika der Pneumonie, Sono-Kontrolle</td></tr>
+<tr><td><b>Kompliziert oder Empyem</b> (pH &lt; 7,2, Glukose &lt; 60 mg/dl, Bakterien, Septen, Eiter; ERS/ESTS 2023)</td><td><b>Thoraxdrainage</b> (meist 12–14 Ch, regelmäßig spülen) plus Antibiotika</td></tr>
+<tr><td><b>Gekammert</b></td><td>Fibrinolyse über die Drainage: tPA 10 mg plus DNase 5 mg 2×/Tag für 3 Tage; Blutungsrisiko</td></tr>
+<tr><td><b>Keine Besserung</b> nach 5–7 Tagen</td><td>Thoraxchirurgie: VATS, Dekortikation</td></tr>
+<tr><td><b>Maligner Erguss</b> (ERS/EACTS 2018)</td><td>Erst entlasten. Bei Rückfall Talkum-Pleurodese (Blätter verkleben) <b>oder</b> getunnelter Pleurakatheter (IPC) für zu Hause</td></tr>
+<tr><td><b>Gefangene Lunge</b> (entfaltet sich nicht)</td><td>IPC, denn eine Pleurodese hilft nicht</td></tr>
+
+<tr><td><b>Hämatothorax</b></td><td>Großlumige Drainage, bei starker Blutung Operation</td></tr></table>
+<ul><li><b>Furosemid – nicht bei</b> Anurie, schwerer Hypokaliämie oder Hyponatriämie, Volumenmangel. Täglich Gewicht und Bilanz, Kalium, Natrium und Kreatinin alle 1–2 Tage.</li>
+<li><b>Empyem, ambulant erworben:</b> Ampicillin/Sulbactam 3 g i. v. 3–4×/Tag.</li>
+<li><b>Empyem, nosokomial:</b> Piperacillin/Tazobactam 4,5 g i. v. 3–4×/Tag.</li>
+<li>Beide wirken gegen Anaerobier. Nicht bei Penicillinallergie. Nach Kultur anpassen. Dauer oft 3–6 Wochen, je nach Klinik, CRP und Bildgebung.</li>
+<li><b>Pleuritis:</b> Ibuprofen 400–600 mg bis 3×/Tag (max. 2.400 mg/Tag). Tiefes Atmen verhindert Atelektasen und Pneumonie.</li>
+<li><b>Ibuprofen – nicht bei</b> Magen-Darm-Geschwür oder -Blutung, schwerer Nieren- oder Herzinsuffizienz, im letzten Schwangerschaftsdrittel. Dann Metamizol oder Paracetamol. Bei Magenrisiko Protonenpumpenhemmer dazu.</li></ul>
+<p class="kt"><b>Merke:</b> Eiter muss heraus: Drainage plus Antibiotika.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Ultraschall am Bett:</b> Menge und Septen prüfen.</li>
+<li><b>Oberarzt anrufen:</b> „Frau K., 72 Jahre, Erguss links etwa 1 Liter, nicht septiert, Gewichtsverlust. Ich würde morgen punktieren. Vorher ein CT? Antikoagulation pausieren?“</li>
+<li><b>Aufklären</b> mit Bogen (§ 630e BGB), Kopie mitgeben: „Zwischen Lunge und Brustwand ist Wasser. Ich betäube die Haut am Rücken und lasse es mit einer dünnen Nadel ab. So bekommen Sie leichter Luft.“</li>
+
+<li><b>Punktieren</b> mit einer assistierenden Pflegekraft. Proben beschriften, Frage angeben: „Exsudat? Malignom? Erreger?“</li>
+<li><b>Nachsorge:</b> Pneumothorax ausschließen, Vitalwerte nach 1 und 2 Stunden. Pflege meldet Atemnot, Husten, Schmerz.</li>
+<li><b>Befunde einsammeln:</b> Chemie am selben Tag, Kulturen nach 2–3 Tagen, Zytologie nach 1–3 Tagen. Light-Kriterien selbst berechnen.</li>
+<li><b>Weiterleiten:</b> Kardiologie, Pneumologie, Thoraxchirurgie; bei Krebs Tumorkonferenz.</li>
+<li><b>Asbest?</b> Bei begründetem Verdacht müssen Sie die Berufskrankheit anzeigen (§ 202 SGB VII).</li>
+<li><b>Arztbrief:</b> Seite, Transsudat oder Exsudat, Ursache, Menge, Befunde, Sono-Kontrolle in 2 Wochen. Bei Atemnot oder über 2 kg Zunahme in 3 Tagen zum Arzt.</li></ol>
+<p class="kt"><b>Merke:</b> Oberarzt sofort anrufen bei Eiter, saurem Punktat, Sepsis oder jeder Komplikation der Punktion.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Erkennen</th><th>Sofort tun</th></tr>
+<tr><td><b>Pneumothorax</b></td><td>Husten, Luft in der Spritze, Atemnot</td><td>Röntgen. Klein und stabil: beobachten. Groß oder Beschwerden: Aspiration oder Drainage</td></tr>
+<tr><td><b>Vasovagale Reaktion</b></td><td>Blass, Schwitzen, Puls langsam</td><td>Stoppen, hinlegen, Beine hoch; bei Bradykardie Atropin 0,5 mg i. v.</td></tr>
+<tr><td><b>Reexpansionsödem</b></td><td>Husten, schaumiger Auswurf, SpO₂ ↓, auch Stunden später</td><td>Ablassen stoppen, Sauerstoff, Oberkörper hoch, Oberarzt, ggf. nicht-invasive Beatmung</td></tr>
+<tr><td><b>Blutung, Hämatothorax</b></td><td>Kreislaufabfall, Hb-Abfall</td><td>Oberarzt, Blutbild, Kreuzblut, Sono/CT, ggf. Drainage, Thoraxchirurgie</td></tr>
+<tr><td><b>Leber-, Milzverletzung</b></td><td>Bauchschmerz, Kreislaufabfall</td><td>Sono Abdomen, Oberarzt, Chirurgie</td></tr>
+<tr><td><b>Empyem mit Sepsis</b></td><td>Fieber, Kreislauf schlecht</td><td>Blutkulturen, Antibiotika innerhalb einer Stunde, Drainage, Oberarzt</td></tr>
+<tr><td><b>Massiver Erguss</b></td><td>Ruhedyspnoe</td><td>Sauerstoff, rasch entlasten, überwachen</td></tr></table>
+<p class="kt"><b>Merke:</b> Ein Empyem früh drainieren, sonst bleibt eine Schwarte und die Lunge eingeengt.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Anamnese nach Ursachen → Seitenvergleich → Sono und Röntgen → Punktion mit Serumwerten → Light-Kriterien → pH, Glukose, Zellen, Kultur, Zytologie → Ursache behandeln.</p>
+<ul><li>„Beschreiben Sie das Röntgenbild.“ – Aufnahmeart, Verschattung mit ansteigender Linie, Seite, Höhe, Herz, Mediastinum, Beurteilung.</li>
+
+<li>„Parapneumonischer Erguss mit pH 7,05?“ – Drainage plus Antibiotika mit Anaerobierwirkung.</li></ul>
+<p><b>Häufige Fehler:</b> Serumwerte vergessen, am Unterrand der Rippe punktieren, mehr als 1,5 l ablassen, Asbest nicht erfragen, blutigen Erguss nicht als tumorverdächtig werten.</p>
+<p class="kt"><b>Merke:</b> „Ein unklarer Erguss wird punktiert, und ich nehme gleichzeitig Serumwerte ab.“</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ADA</dt><dd>Adenosindeaminase</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>Ch</dt><dd>Charrière (Schlauchdurchmesser, 1 Ch = 1/3 mm)</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DNase</dt><dd>Desoxyribonuklease</dd><dt>EACTS</dt><dd>European Association for Cardio-Thoracic Surgery</dd><dt>ERS</dt><dd>European Respiratory Society</dd><dt>ESTS</dt><dd>European Society of Thoracic Surgeons</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>Hkt</dt><dd>Hämatokrit</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>IPC</dt><dd>getunnelter Pleurakatheter (indwelling pleural catheter)</dd><dt>LDH</dt><dd>Laktatdehydrogenase</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>PCR</dt><dd>Polymerase-Kettenreaktion</dd><dt>SGB VII</dt><dd>Sozialgesetzbuch, Siebtes Buch (gesetzliche Unfallversicherung)</dd><dt>SpO₂</dt><dd>pulsoxymetrische Sauerstoffsättigung</dd><dt>TG</dt><dd>Triglyzeride</dd><dt>TIPS</dt><dd>transjugulärer intrahepatischer portosystemischer Shunt</dd><dt>tPA</dt><dd>Gewebe-Plasminogenaktivator (tissue plasminogen activator)</dd><dt>VATS</dt><dd>videoassistierte Thorakoskopie</dd></dl>` }
   ],
   summary: [
