@@ -5,6 +5,7 @@ STUDY_CONTENT.add({
   tiefe: "voll",
   guidelines: [
     "ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)",
+    "ESC-Leitlinie Herzinsuffizienz (ESC 2026)",
     "ERC-Leitlinien Reanimation – Periarrest-Arrhythmien (ERC 2025)",
     "ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023) – Antithrombotische Kombinationstherapie bei VHF"
   ],
@@ -159,7 +160,7 @@ STUDY_CONTENT.add({
 <tr><td>Diltiazem</td><td>(i.v. in Deutschland kaum üblich)</td><td>60–360 mg/Tag (retard)</td><td>wie Verapamil</td></tr>
 <tr><td>Digoxin</td><td>0,25–0,5 mg, bis 1 mg in 24 h</td><td>0,0625–0,25 mg/Tag; in Deutschland oft Digitoxin 0,05–0,1 mg/Tag</td><td>Niereninsuffizienz (Digoxin), Hypokaliämie, WPW; Spiegel niedrig halten (Digoxin &lt; 1,2 ng/ml)</td></tr>
 <tr><td>Amiodaron</td><td>300 mg über 30–60 min, dann ggf. 900 mg/24 h</td><td>– (nicht als Dauer-Frequenzmittel)</td><td>nur bei kritisch Kranken/Herzinsuffizienz, wenn anderes nicht reicht; kann in den Sinusrhythmus überführen → Embolie ohne Antikoagulation</td></tr></table>
-<p>Praktisch: LVEF über 40 % → Betablocker, Verapamil/Diltiazem oder Digitalis; LVEF ≤ 40 % → Betablocker und/oder Digitalis. Digitalis senkt die Frequenz vor allem in Ruhe, unter Belastung wenig – meist als Zusatz. Wenn nichts hilft: Schrittmacher plus Ablation des AV-Knotens („Pace and Ablate“). <b>Bradyarrhythmia absoluta</b>: bremsende Medikamente absetzen, akut Atropin 0,5–1 mg i.v. (→ Thema Bradykardie), bei Beschwerden Schrittmacher (bei permanentem VHF ein Einkammersystem im VVI-Modus).</p>
+<p>Praktisch: LVEF über 40 % → Betablocker, Verapamil/Diltiazem oder Digitalis; LVEF ≤ 40 % → Betablocker und/oder Digitalis. Die ESC-Leitlinie Herzinsuffizienz 2026 verbietet Verapamil/Diltiazem bei jeder HFrEF, also schon unter 50 %. Digitalis senkt die Frequenz vor allem in Ruhe, unter Belastung wenig – meist als Zusatz. Wenn nichts hilft: Schrittmacher plus Ablation des AV-Knotens („Pace and Ablate“). <b>Bradyarrhythmia absoluta</b>: bremsende Medikamente absetzen, akut Atropin 0,5–1 mg i.v. (→ Thema Bradykardie), bei Beschwerden Schrittmacher (bei permanentem VHF ein Einkammersystem im VVI-Modus).</p>
 <p class="kt"><b>Merke:</b> Frequenzkontrolle: Ziel &lt; 110/min; bei LVEF ≤ 40 % Betablocker oder Digitalis, kein Verapamil/Diltiazem.</p>
 <p><b>R – Beschwerden lindern (2): Rhythmuskontrolle</b> = Sinusrhythmus wiederherstellen und halten. Indiziert bei Beschwerden trotz Frequenzkontrolle, bei Herzinsuffizienz durch VHF (Tachykardiomyopathie), bei jungen Patienten und nach Patientenwunsch. Eine <b>frühe Rhythmuskontrolle</b> (innerhalb eines Jahres nach Diagnose) senkt bei Patienten mit Risikofaktoren auch Schlaganfälle und kardiovaskuläre Todesfälle (EAST-AFNET-4-Studie, eine deutsche Studie). Sie ersetzt <b>nie</b> die Antikoagulation: Diese richtet sich auch nach erfolgreicher Kardioversion oder Ablation weiter nach dem Score.</p>
 <p class="kt"><b>Merke:</b> Rhythmuskontrolle lindert Beschwerden und hilft früh am meisten – die Antikoagulation richtet sich trotzdem weiter nach CHA₂DS₂-VA.</p>
@@ -322,7 +323,7 @@ STUDY_CONTENT.add({
     "VVI": "Schrittmachermodus: stimuliert und nimmt in der Kammer wahr, schweigt bei ausreichendem Eigenrhythmus.",
     "COPD": "Chronisch obstruktive Lungenerkrankung, meist durch Rauchen.",
     "CRP": "C-reaktives Protein: Entzündungswert im Blut.",
-    "HFrEF": "Herzinsuffizienz mit reduzierter Ejektionsfraktion (LVEF ≤ 40 %).",
+    "HFrEF": "Herzinsuffizienz mit reduzierter Ejektionsfraktion (LVEF unter 50 %, ESC 2026; früher ≤ 40 %).",
     "PQ": "PQ-Zeit: Überleitungszeit vom Vorhof zur Kammer im EKG (normal 120–200 ms).",
     "ST": "ST-Strecke im EKG; Senkungen können Ischämie oder Digitaliswirkung anzeigen.",
     "aVF": "Extremitätenableitung „augmented Voltage Foot“: blickt von unten (inferior) auf das Herz, zusammen mit II und III.",

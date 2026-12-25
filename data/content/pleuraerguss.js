@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ERS/EACTS-Leitlinie Management des malignen Pleuraergusses (2018)',
     'ERS/ESTS-Statement Management der Pleurainfektion bei Erwachsenen (2023)',
     'S3-Leitlinie Behandlung von erwachsenen Patienten mit ambulant erworbener Pneumonie (AWMF 020-020, 2021)',
-    'ESC-Leitlinie Herzinsuffizienz (2021, Update 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'BTS-Leitlinie Pleuraerkrankungen (British Thoracic Society, 2023) – ergänzend'
   ],
   sources: ['Amboss-Zusammenfassung S. 23–26', '444 S. 215–219', '444 S. 221 (handschriftliche Notizen zum Aspekt des Punktats)', 'Lehrbuch KP Medizin S. 28–29, 164–165, 337', 'Radiologie und Strahlenschutz S. 10–12'],
@@ -120,7 +120,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Ein Erguss schiebt das Mediastinum weg, eine Atelektase zieht es heran.</p>` },
     { h: '9. Therapie', html: `<p>Behandelt wird die <b>Ursache</b>. Ablassen lindert nur die Atemnot.</p>
 <table><tr><th>Ursache</th><th>Therapie</th></tr>
-<tr><td><b>Herzinsuffizienz</b></td><td><b>Furosemid</b> 20–40 mg i. v., bei Vorbehandlung höher. Punktion nur bei starker Atemnot</td></tr>
+<tr><td><b>Herzinsuffizienz</b></td><td><b>Furosemid</b> 40 mg i. v., bei Vorbehandlung doppelte orale Tagesdosis. Punktion nur bei starker Atemnot</td></tr>
 <tr><td><b>Leberzirrhose</b></td><td>Wenig Salz, Spironolacton plus Furosemid. <b>Keine Dauerdrainage</b>: Eiweißverlust, Infektion, Nierenversagen. Bei Therapieversagen TIPS oder Transplantation prüfen</td></tr>
 <tr><td><b>Parapneumonisch, unkompliziert</b></td><td>Antibiotika der Pneumonie, Sono-Kontrolle</td></tr>
 <tr><td><b>Kompliziert oder Empyem</b> (pH &lt; 7,2, Glukose &lt; 60 mg/dl, Bakterien, Septen, Eiter; ERS/ESTS 2023)</td><td><b>Thoraxdrainage</b> (meist 12–14 Ch, regelmäßig spülen) plus Antibiotika</td></tr>

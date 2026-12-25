@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
     'ESC-Leitlinie Ventrikuläre Arrhythmien und plötzlicher Herztod (ESC 2022)',
     'ESC-Leitlinie Supraventrikuläre Tachykardien (ESC 2019)',
-    'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Focused Update 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'ERC-Leitlinien Reanimation (ERC 2025)'
   ],
   sources: ['Amboss-Zusammenfassung S. 532–533', '444 S. 143 (Amiodaron, Herzglykoside, Digitalis-Intoxikation)', 'Last Minute Pharmakologie S. 62–66, 72–74', 'Medikamentenprofile S. 13–16', '50 EKG-Fälle S. 127, 154–155, 163, 175, 211', 'EKG-Kurs S. 69, 118', 'Lehrbuch KP Medizin S. 320'],
@@ -20,7 +20,7 @@ STUDY_CONTENT.add({
       'Digitoxin kumuliert bei Niereninsuffizienz nicht (KI erst bei kombinierter Nieren- und Leberinsuffizienz) → bei schwankender Nierenfunktion Digitoxin statt Digoxin'
     ] },
     { h: 'Herzglykoside: Einsatz & Grenzen', points: [
-      'Indikation: Frequenzkontrolle bei Vorhofflimmern (v. a. mit HFrEF oder wenn Betablocker nicht ausreichen – senkt die Frequenz nur in Ruhe, daher meist mit Betablocker kombiniert); HFrEF mit persistierenden Symptomen trotz Standardtherapie (Reserve)',
+      'Indikation: Frequenzkontrolle bei Vorhofflimmern (v. a. mit HFrEF oder wenn Betablocker nicht ausreichen – senkt die Frequenz nur in Ruhe, daher meist mit Betablocker kombiniert); HFrEF mit EF ≤ 40 % und Beschwerden trotz vier Säulen: erwägen, senkt Krankenhausaufenthalte, nicht die Sterblichkeit (ESC 2026); Digitoxin 0,07 mg/d, dann nach Spiegel',
       'KI: AV-Block II°/III°, Sinusknotensyndrom ohne Schrittmacher, WPW mit Vorhofflimmern, HOCM, ventrikuläre Tachykardien, Hypokaliämie, Hyperkalzämie; Digoxin bei Niereninsuffizienz nur reduziert bzw. Digitoxin',
       'Spiegel ↑ durch Verapamil, Amiodaron, Chinidin, Clarithromycin (P-gp); Toxizität ↑ durch Hypokaliämie/Hypomagnesiämie (Diuretika, Laxanzien), Hyperkalzämie, Hypothyreose, Alter, Exsikkose mit prärenalem Nierenversagen (Digoxin)',
       'Wirkung ↓ bei Hyperkaliämie und Hyperthyreose (Kalium konkurriert an der Na⁺/K⁺-ATPase); Resorption ↓ durch Colestyramin, Antazida; Spiegel ↓ durch Rifampicin, Johanniskraut; digitalisierten Patienten kein Calcium i.v.',
@@ -54,11 +54,11 @@ STUDY_CONTENT.add({
       'Klasse II: Betablocker; Klasse III: Amiodaron, Sotalol, Dronedaron (KI bei Herzinsuffizienz); Klasse IV: Verapamil, Diltiazem',
       'Adenosin: Mittel der Wahl bei AV-Knoten-Reentry/orthodromer AVRT (6 mg rasch i.v., dann 12 mg; HWZ < 10 s); kurz AV-Block, Flush, Thoraxdruck; Vorsicht bei Asthma; beendet kein Vorhofflimmern',
       'Präexzitiertes Vorhofflimmern (WPW): keine AV-Knoten-Blocker; bei Instabilität Kardioversion, sonst z. B. Ajmalin/Flecainid',
-      'Ivabradin (If-Kanal): Frequenzsenkung bei HFrEF im Sinusrhythmus (≥ 70/min); Atropin bei Bradykardie'
+      'Ivabradin (If-Kanal): Frequenzsenkung bei HFrEF mit EF ≤ 35 % im Sinusrhythmus (≥ 70/min trotz Betablocker); Atropin bei Bradykardie'
     ] }
   ],
   updates: [
-    { text: 'Die Studie DIGIT-HF (2025) zeigte bei HFrEF unter Digitoxin zusätzlich zur Standardtherapie weniger Todesfälle bzw. Herzinsuffizienz-Hospitalisierungen; die Bewertung durch kommende Leitlinien bleibt abzuwarten.', ref: 'DIGIT-HF (2025)' },
+    { text: 'Die Studie DIGIT-HF (2025) zeigte bei HFrEF unter Digitoxin zusätzlich zur Standardtherapie weniger Todesfälle bzw. Herzinsuffizienz-Hospitalisierungen (gemeinsamer Endpunkt). Die ESC-Leitlinie 2026 wertet Digoxin und Digitoxin deshalb auf: bei EF ≤ 40 % trotz optimaler Therapie erwägen.', ref: 'DIGIT-HF (2025); ESC Herzinsuffizienz (2026)' },
     { text: 'Ajmalin ist nicht „Mittel der Wahl bei AV-Reentry“ (so die Quelle); bei regelmäßiger Schmalkomplextachykardie sind vagale Manöver und Adenosin erste Wahl, Ajmalin v. a. bei präexzitiertem Vorhofflimmern.', ref: 'ESC Supraventrikuläre Tachykardien 2019' }
   ],
   notes: {
@@ -99,7 +99,7 @@ STUDY_CONTENT.add({
     'CAST': 'Bekannte Studie um 1990: Klasse-IC-Antiarrhythmika unterdrückten nach Herzinfarkt zwar Extrasystolen, aber es starben mehr Patienten als unter Placebo. Deshalb sind sie nach Infarkt verboten.',
     'EKG': 'Elektrokardiogramm: Aufzeichnung der elektrischen Herzströme. Es zeigt Rhythmus, Überleitung und QT-Zeit und gehört vor und nach dem Beginn vieler herzwirksamer Medikamente dazu.',
     'GI': 'Gastrointestinal = Magen und Darm betreffend.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HOCM': 'Hypertrophe obstruktive Kardiomyopathie: Das verdickte Septum verengt den Ausflusstrakt der linken Kammer. Alles, was das Herz kräftiger schlagen lässt oder den Gefäßwiderstand senkt, verstärkt die Enge.',
     'HWZ': 'Halbwertszeit: Zeit, in der die Konzentration im Blut auf die Hälfte sinkt. Sie bestimmt, wie oft man ein Mittel gibt und wie lange die Wirkung nach dem Absetzen anhält.',
     'INR': 'International Normalized Ratio: standardisierter Gerinnungswert, der die Wirkung von Phenprocoumon misst. Normal etwa 1,0; unter Therapie meist 2–3. Höher bedeutet mehr Blutungsrisiko, niedriger zu wenig Schutz.',
@@ -110,7 +110,9 @@ STUDY_CONTENT.add({
     'VT': 'Ventrikuläre Tachykardie: schneller Rhythmus aus der Kammer mit breiten QRS-Komplexen. Ohne Puls wird sie wie Kammerflimmern sofort defibrilliert; mit Puls, aber instabilem Kreislauf wird kardiovertiert.',
     'WPW': 'Wolff-Parkinson-White-Syndrom: Eine angeborene Zusatzleitung verbindet Vorhof und Kammer am AV-Knoten vorbei. Im EKG sieht man eine kurze PQ-Zeit und eine Deltawelle.',
     'ZNS': 'Zentrales Nervensystem: Gehirn und Rückenmark. „ZNS-gängig“ heißt: Der Stoff überwindet die Blut-Hirn-Schranke und kann dort wirken, z. B. müde oder verwirrt machen.',
-    'eGFR': 'Geschätzte glomeruläre Filtrationsrate in ml/min/1,73 m²: zeigt, wie gut die Niere filtert, berechnet aus Kreatinin, Alter und Geschlecht. Normal > 90, unter 60 deutlich eingeschränkt. Danach werden viele Medikamente dosiert.'
+    'eGFR': 'Geschätzte glomeruläre Filtrationsrate in ml/min/1,73 m²: zeigt, wie gut die Niere filtert, berechnet aus Kreatinin, Alter und Geschlecht. Normal > 90, unter 60 deutlich eingeschränkt. Danach werden viele Medikamente dosiert.',
+    'ESC': 'European Society of Cardiology: Europäische Gesellschaft für Kardiologie; ihre Leitlinien gelten auch in Deutschland als Standard.',
+    'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, normal etwa 55–70 %.'
   },
   flashcards: [
     { q: 'Wirkmechanismus der Herzglykoside?', a: 'Hemmung der Na⁺/K⁺-ATPase → intrazelluläres Ca²⁺ ↑ (positiv inotrop); Vagusaktivierung (negativ chrono-/dromotrop).' },

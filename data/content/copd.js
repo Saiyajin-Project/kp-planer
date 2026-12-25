@@ -155,7 +155,7 @@ STUDY_CONTENT.add({
 <tr><td>5. Antibiotikum, nur bei Indikation</td><td>Amoxicillin/Clavulansäure 875/125 mg p.o. 2–3×/Tag oder Ampicillin/Sulbactam 3 g i.v. 3×/Tag, 5(–7) Tage</td><td>Penicillinallergie: Doxycyclin (Tag 1 200 mg, dann 100 mg) oder Clarithromycin 500 mg 2×/Tag</td></tr>
 <tr><td>6. Thromboseprophylaxe</td><td>Enoxaparin 40 mg s.c. 1×/Tag</td><td>Nierenfunktion</td></tr>
 <tr><td>7. NIV</td><td>pH &lt; 7,35 und paCO₂ &gt; 45 mmHg trotz 1–6</td><td>Rechtzeitig beginnen</td></tr>
-<tr><td>8. Herzinsuffizienz</td><td>Furosemid 20–40 mg i.v.</td><td>Oft gemeinsam</td></tr></table>
+<tr><td>8. Herzinsuffizienz</td><td>Furosemid 40 mg i.v.</td><td>Oft gemeinsam</td></tr></table>
 <ul><li><b>Antibiotikum wann?</b> Eitriger Auswurf plus mehr Luftnot oder mehr Auswurf, Beatmung oder hohes PCT.</li>
 <li><b>Pseudomonas-Risiko</b> (FEV₁ &lt; 30 %, Bronchiektasen, früherer Nachweis, häufige Antibiotika): Piperacillin/Tazobactam 4,5 g i.v. 3–4×/Tag.</li>
 <li><b>Nicht geben:</b> Theophyllin, Mukolytika, Benzodiazepine. „NAC“ statt „ACC“ schreiben, weil man „ASS“ lesen kann.</li></ul>
@@ -242,7 +242,7 @@ STUDY_CONTENT.add({
     { text: 'Systemische Steroide in der Exazerbation: Prednisolon 40 mg für 5 Tage (statt 5–14 Tage bzw. initial 100 mg i.v.).', ref: 'NVL COPD 2021' },
     { text: 'Notiz aus 444: O₂ 2 l/min pauschal – laut Leitlinie Gabe nach Zielbereich SpO₂ 88–92 %.', ref: 'S3-Leitlinie Sauerstoff (AWMF 2021)' },
     { text: 'Pneumokokken: einmalig PCV20 statt PPSV23 mit Auffrischung alle 5 Jahre (Lernkarten-Angabe veraltet).', ref: 'STIKO 2023' },
-    { text: 'Notiz aus 444: bei Vorhofflimmern in der Exazerbation Verapamil statt Betablocker – laut NVL COPD und ESC dürfen und sollen kardioselektive Betablocker (Bisoprolol, Metoprolol) bei COPD gegeben werden.', ref: 'NVL COPD 2021; ESC-Leitlinie Herzinsuffizienz 2021' },
+    { text: 'Notiz aus 444: bei Vorhofflimmern in der Exazerbation Verapamil statt Betablocker – laut NVL COPD und ESC dürfen und sollen kardioselektive Betablocker (Bisoprolol, Metoprolol) bei COPD gegeben werden.', ref: 'NVL COPD 2021; ESC-Leitlinie Herzinsuffizienz 2026' },
     { text: 'Theophyllin als Eskalation in der Akuttherapie (444, Amboss) – heute weder akut noch als Dauertherapie empfohlen (geringe therapeutische Breite).', ref: 'NVL COPD 2021' },
     { text: 'LABA + ICS ohne LAMA (Amboss-Schema für die alten Gruppen C/D) wird bei COPD nicht mehr empfohlen; bei Indikation für ICS gleich LAMA + LABA + ICS.', ref: 'GOLD 2025' },
     { text: 'α₁-Antitrypsin: einmal bei jedem COPD-Patienten bestimmen, nicht nur unter 50 Jahren (Amboss).', ref: 'WHO-Empfehlung; GOLD 2025' }

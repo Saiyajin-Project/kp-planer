@@ -6,7 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     'ESH-Leitlinie Arterielle Hypertonie (ESH 2023)',
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
-    'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Focused Update 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'ESC-Leitlinie Chronisches Koronarsyndrom (ESC 2024)',
     'ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023)',
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
@@ -58,7 +58,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Hypertonie: Kombinationstherapie (meist Single-Pill) bereits zu Beginn statt schrittweiser Monotherapie; Zielblutdruck bei Verträglichkeit systolisch 120–129 mmHg.', ref: 'ESC 2024 / ESH 2023' },
-    { text: 'HFrEF: SGLT2-Hemmer sind vierte Säule, alle vier Klassen werden früh und parallel eingeleitet (nicht mehr streng nacheinander).', ref: 'ESC Herzinsuffizienz 2021/2023' },
+    { text: 'HFrEF: SGLT2-Hemmer sind vierte Säule, alle vier Klassen werden früh und parallel eingeleitet (nicht mehr streng nacheinander). HFrEF heißt seit 2026 EF unter 50 %; bei HFpEF sind SGLT2-Hemmer und MRA empfohlen.', ref: 'ESC Herzinsuffizienz 2026' },
     { text: 'Vorhofflimmern: Schlaganfallrisiko nach CHA₂DS₂-VA (ohne Punkt für weibliches Geschlecht).', ref: 'ESC Vorhofflimmern 2024' },
     { text: 'Das Lehrbuch rät, Betablocker bei Diabetes eher zu meiden. Kardioselektive Betablocker sind bei Diabetes erlaubt, wenn eine Indikation besteht (KHK, HFrEF, Vorhofflimmern); ungünstig ist nur die Kombination Betablocker + Thiazid bei metabolischem Syndrom bzw. hohem Diabetesrisiko.', ref: 'ESH 2023; ESC Hypertonie 2024' }
   ],
@@ -98,7 +98,7 @@ STUDY_CONTENT.add({
     'DOAK': 'Direkte orale Antikoagulanzien: Apixaban, Rivaroxaban, Edoxaban (hemmen Faktor Xa) und Dabigatran (hemmt Thrombin). Feste Dosis, schneller Wirkeintritt und keine INR-Kontrolle, aber die Nierenfunktion muss man beachten.',
     'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, bis 40 % gilt sie als reduziert.',
     'HDL': 'High-Density-Lipoprotein: bringt Cholesterin aus dem Gewebe zur Leber zurück. Ein niedriger Wert zeigt höheres Risiko an, aber HDL medikamentös zu erhöhen bringt keinen gesicherten Nutzen.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HMG-CoA': 'Vorstufe des Cholesterins. Das Enzym HMG-CoA-Reduktase macht daraus Mevalonat, das ist der langsamste und damit bestimmende Schritt der Cholesterinbildung. Genau hier hemmen Statine.',
     'INR': 'International Normalized Ratio: standardisierter Gerinnungswert, der die Wirkung von Phenprocoumon misst. Normal etwa 1,0; unter Therapie meist 2–3. Höher bedeutet mehr Blutungsrisiko, niedriger zu wenig Schutz.',
     'KHK': 'Koronare Herzkrankheit: Atherosklerose verengt die Herzkranzarterien. Unter Belastung bekommt der Herzmuskel zu wenig Sauerstoff, das macht Angina pectoris; im schlimmsten Fall droht ein Infarkt.',

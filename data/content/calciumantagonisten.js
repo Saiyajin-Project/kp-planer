@@ -45,7 +45,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Die Quelle nennt Schwangerschaft als KI für alle Calciumantagonisten; Nifedipin (retardiert) gehört heute zu den Mitteln der Wahl bei Hypertonie in der Schwangerschaft.', ref: 'ESC 2024 / DGGG-Leitlinie Hypertensive Schwangerschaftserkrankungen' },
-    { text: 'Amlodipin (und Felodipin) ist bei HFrEF prognostisch neutral und daher zur Blutdrucksenkung möglich; Verapamil/Diltiazem sind bei HFrEF kontraindiziert.', ref: 'ESC Herzinsuffizienz 2021' }
+    { text: 'Amlodipin (und Felodipin) ist bei HFrEF prognostisch neutral und daher zur Blutdrucksenkung möglich; Verapamil/Diltiazem sind bei HFrEF kontraindiziert.', ref: 'ESC Herzinsuffizienz 2026' }
   ],
   notes: {
     'L-Typ-Calciumkanäle': 'Kanäle, durch die Calcium in Muskelzellen von Gefäß und Herz strömt. Ohne Calcium kann sich der Muskel nicht zusammenziehen: Das Gefäß wird weit, das Herz schlägt schwächer.',
@@ -75,7 +75,7 @@ STUDY_CONTENT.add({
     'DOAK': 'Direkte orale Antikoagulanzien: Apixaban, Rivaroxaban, Edoxaban (hemmen Faktor Xa) und Dabigatran (hemmt Thrombin). Feste Dosis, schneller Wirkeintritt und keine INR-Kontrolle, aber die Nierenfunktion muss man beachten.',
     'ECMO': 'Extrakorporale Membranoxygenierung: Eine Maschine pumpt das Blut aus dem Körper, reichert es mit Sauerstoff an und gibt es zurück. Überbrückt schwerstes Kreislauf- oder Lungenversagen, bis das Organ sich erholt oder das Gift abgebaut ist.',
     'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, bis 40 % gilt sie als reduziert.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HOCM': 'Hypertrophe obstruktive Kardiomyopathie: Das verdickte Septum verengt den Ausflusstrakt der linken Kammer. Alles, was das Herz kräftiger schlagen lässt oder den Gefäßwiderstand senkt, verstärkt die Enge.',
     'HWZ': 'Halbwertszeit: Zeit, in der die Konzentration im Blut auf die Hälfte sinkt. Sie bestimmt, wie oft man ein Mittel gibt und wie lange die Wirkung nach dem Absetzen anhält.',
     'NW': 'Nebenwirkung(en): unerwünschte Wirkungen eines Medikaments bei normaler Anwendung. Über häufige und über gefährliche muss der Arzt den Patienten aufklären.',

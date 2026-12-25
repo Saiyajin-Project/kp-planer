@@ -4,7 +4,7 @@ STUDY_CONTENT.add({
   verified: '2026-12-05',
   tiefe: 'kompakt',
   guidelines: [
-    'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Focused Update 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
     'ESC-Leitlinie Chronisches Koronarsyndrom (ESC 2024)',
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
       'Sotalol: Betablocker + Klasse-III-Wirkung (K⁺-Kanal) → QT-Verlängerung, Torsade-de-pointes-Gefahr'
     ] },
     { h: 'Indikationen', points: [
-      'HFrEF (Prognose!): nur Bisoprolol (Zieldosis 10 mg/d), Metoprololsuccinat (190 mg/d), Carvedilol (25 mg 2×/d) oder Nebivolol (10 mg/d) – niedrig beginnen, alle 2 Wochen steigern',
+      'HFrEF (Prognose!): nur Bisoprolol (Zieldosis 10 mg/d), Metoprololsuccinat (190 mg/d), Carvedilol (25 mg 2×/d) oder Nebivolol (10 mg/d) – niedrig beginnen, alle 1–2 Wochen steigern',
       'KHK/stabile Angina, Z. n. Myokardinfarkt (v. a. bei reduzierter EF), ACS ohne Zeichen der Herzinsuffizienz',
       'Tachykarde Rhythmusstörungen: Frequenzkontrolle bei Vorhofflimmern (Ziel in Ruhe < 110/min, bei Beschwerden < 80/min; Kombination mit Digitalis gut verträglich, nie mit Verapamil/Diltiazem), supraventrikuläre Tachykardien',
       'Hypertonie bei Begleitindikation (KHK, Herzinsuffizienz, Tachykardie, Schwangerschaft: Metoprolol)',
@@ -55,9 +55,9 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Für die Herzinsuffizienz sind nur vier Betablocker mit Prognosenutzen belegt (Bisoprolol, Metoprololsuccinat, Carvedilol, Nebivolol); Metoprololtartrat und Atenolol zählen nicht dazu.', ref: 'ESC Herzinsuffizienz 2021' },
+    { text: 'Für die Herzinsuffizienz sind nur vier Betablocker mit Prognosenutzen belegt (Bisoprolol, Metoprololsuccinat, Carvedilol, Nebivolol); Metoprololtartrat und Atenolol zählen nicht dazu. Nur die ersten drei senken die Sterblichkeit, Nebivolol den gemeinsamen Endpunkt aus Tod und Krankenhausaufenthalt.', ref: 'ESC Herzinsuffizienz 2026' },
     { text: 'Portale Hypertension: neben Propranolol wird Carvedilol bevorzugt empfohlen (stärkere Drucksenkung).', ref: 'Baveno VII 2022' },
-    { text: 'COPD ist keine Kontraindikation für β₁-selektive Betablocker; die Quelle listet „Asthma“ pauschal als absolute KI – gilt streng nur für unselektive.', ref: 'ESC Herzinsuffizienz 2021' }
+    { text: 'COPD ist keine Kontraindikation für β₁-selektive Betablocker; die Quelle listet „Asthma“ pauschal als absolute KI – gilt streng nur für unselektive. Auch in einer COPD-Exazerbation den Betablocker nicht absetzen.', ref: 'ESC Herzinsuffizienz 2026' }
   ],
   notes: {
     'β-Adrenozeptoren': 'Andockstellen für Adrenalin und Noradrenalin. β₁ sitzt vor allem am Herzen, β₂ in Bronchien und Gefäßen. Merkhilfe: 1 Herz, 2 Lungen.',
@@ -72,7 +72,7 @@ STUDY_CONTENT.add({
     'Klasse-III-Wirkung': 'Klasse III nach Vaughan-Williams: Blockade von Kaliumkanälen. Die Herzzelle erholt sich langsamer von der Erregung, die QT-Zeit wird länger.',
     'Torsade-de-pointes': 'Schnelle Kammertachykardie, deren Ausschläge sich im EKG um die Grundlinie drehen. Entsteht bei zu langer QT-Zeit und kann in Kammerflimmern übergehen. Therapie: Magnesium i.v.',
     'Metoprololsuccinat': 'Retardform von Metoprolol, die gleichmäßig über 24 Stunden wirkt. Nur für dieses Salz ist der Nutzen bei Herzinsuffizienz belegt, nicht für das kurz wirksame Tartrat.',
-    'niedrig beginnen, alle 2 Wochen steigern': 'Zu Beginn nimmt der Betablocker dem schwachen Herzen den Antrieb und kann es verschlechtern. Langsam gesteigert, erholt sich der Herzmuskel. Nie bei akuter Stauung beginnen. Merksatz: „start low, go slow“.',
+    'niedrig beginnen, alle 1–2 Wochen steigern': 'Zu Beginn nimmt der Betablocker dem schwachen Herzen den Antrieb und kann es verschlechtern. Langsam gesteigert, erholt sich der Herzmuskel. Nie bei akuter Stauung beginnen. Merksatz: „start low, go slow“.',
     'Umwandlung T4 → T3': 'Im Gewebe wird das Speicherhormon T4 zum aktiven T3. Propranolol bremst diesen Schritt, darum ist es bei Schilddrüsenüberfunktion der bevorzugte Betablocker.',
     'Ösophagusvarizenblutungen': 'Blutung aus Krampfadern der Speiseröhre bei Leberzirrhose. Unselektive Betablocker senken den Pfortaderdruck, weil sie den Blutzufluss aus dem Darm drosseln.',
     'dekompensierten Herzinsuffizienz': 'Das Herz schafft es nicht mehr: Wasser in Lunge oder Beinen, Atemnot, eventuell Schock. In dieser Lage keinen Betablocker neu beginnen. Eine bestehende Therapie setzt man nicht automatisch ab, sondern reduziert sie je nach Kreislauf.',
@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
     'CYP2D6': 'Leberenzym mit großen genetischen Unterschieden. Es aktiviert Codein zu Morphin und baut Metoprolol und viele Psychopharmaka ab. Je nach Veranlagung wirkt dieselbe Dosis zu stark oder zu schwach.',
     'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, bis 40 % gilt sie als reduziert.',
     'HDL': 'High-Density-Lipoprotein: bringt Cholesterin aus dem Gewebe zur Leber zurück. Ein niedriger Wert zeigt höheres Risiko an, aber HDL medikamentös zu erhöhen bringt keinen gesicherten Nutzen.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HWZ': 'Halbwertszeit: Zeit, in der die Konzentration im Blut auf die Hälfte sinkt. Sie bestimmt, wie oft man ein Mittel gibt und wie lange die Wirkung nach dem Absetzen anhält.',
     'HZV': 'Herzzeitvolumen: Blutmenge, die das Herz pro Minute auswirft (Schlagvolumen × Frequenz), in Ruhe etwa 5 l/min. Ist es zu niedrig, werden die Organe nicht ausreichend versorgt.',
     'KHK': 'Koronare Herzkrankheit: Atherosklerose verengt die Herzkranzarterien. Unter Belastung bekommt der Herzmuskel zu wenig Sauerstoff, das macht Angina pectoris; im schlimmsten Fall droht ein Infarkt.',
@@ -115,7 +115,7 @@ STUDY_CONTENT.add({
     { q: 'Gefährliche Kombination mit Betablockern?', a: 'Verapamil oder Diltiazem (AV-Block, Bradykardie).' }
   ],
   pruefung: [
-    { q: 'Wie beginnen Sie eine Betablockertherapie bei einem Patienten mit HFrEF?', a: 'Ich beginne erst, wenn der Patient rekompensiert ist, also ohne Stauung und ohne Hypotonie. Ich wähle einen prognostisch belegten Betablocker, zum Beispiel Bisoprolol 1,25 mg einmal täglich, und verdopple die Dosis etwa alle zwei Wochen bis zur Zieldosis von 10 mg oder bis zur höchsten verträglichen Dosis. Dabei kontrolliere ich Herzfrequenz, Blutdruck, Gewicht und Zeichen der Dekompensation. Eine vorübergehende leichte Verschlechterung behandle ich eher mit mehr Diuretikum als mit dem Absetzen des Betablockers.' },
+    { q: 'Wie beginnen Sie eine Betablockertherapie bei einem Patienten mit HFrEF?', a: 'Ich beginne erst, wenn der Patient rekompensiert ist, also ohne Stauung und ohne Hypotonie. Ich wähle einen prognostisch belegten Betablocker, zum Beispiel Bisoprolol 1,25 mg einmal täglich, und verdopple die Dosis etwa alle ein bis zwei Wochen bis zur Zieldosis von 10 mg oder bis zur höchsten verträglichen Dosis. Dabei kontrolliere ich Herzfrequenz, Blutdruck, Gewicht und Zeichen der Dekompensation. Eine vorübergehende leichte Verschlechterung behandle ich eher mit mehr Diuretikum als mit dem Absetzen des Betablockers.' },
     { q: 'Ein Patient mit Asthma bronchiale und Vorhofflimmern braucht eine Frequenzkontrolle. Was geben Sie?', a: 'Unselektive Betablocker wie Propranolol sind bei Asthma kontraindiziert, weil sie über β₂ einen Bronchospasmus auslösen können. Möglich ist ein hoch β₁-selektiver Betablocker wie Bisoprolol in niedriger Dosis unter Beobachtung. Bei erhaltener Pumpfunktion sind Verapamil oder Diltiazem eine gute Alternative. Digitalis kommt vor allem bei eingeschränkter Pumpfunktion in Frage; gleichzeitig muss die Antikoagulation nach CHA₂DS₂-VA geprüft werden.' },
     { q: 'Welche Nebenwirkungen und Kontraindikationen von Betablockern kennen Sie?', a: 'Typische Nebenwirkungen sind Bradykardie, AV-Block, Hypotonie, Müdigkeit, kalte Extremitäten und erektile Dysfunktion. Unselektive Betablocker können Bronchospasmen auslösen und Hypoglykämiezeichen verschleiern. Kontraindiziert sind sie bei symptomatischer Bradykardie, höhergradigem AV-Block ohne Schrittmacher, kardiogenem Schock oder akuter Dekompensation und bei unbehandeltem Phäochromozytom. Die Kombination mit Verapamil oder Diltiazem ist wegen der Gefahr eines AV-Blocks zu vermeiden, und der Betablocker darf nicht abrupt abgesetzt werden.' }
   ],

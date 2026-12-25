@@ -4,7 +4,7 @@ STUDY_CONTENT.add({
   verified: '2026-12-22',
   tiefe: 'voll',
   guidelines: [
-    'ESC-Leitlinie Akute und chronische Herzinsuffizienz (ESC 2021, fokussiertes Update 2023; Neufassung ESC 2026)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'KDIGO-Leitlinie Glomeruläre Erkrankungen (KDIGO 2021)',
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002, 2023)',
     'EASL-Leitlinie Dekompensierte Leberzirrhose (EASL 2018)',
@@ -123,7 +123,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Erysipel</b></td><td>Penicillin, Hochlagern, Eintrittspforte behandeln</td><td>Streptokokken</td></tr>
 <tr><td><b>Hypothyreose</b></td><td>Levothyroxin</td><td>Unterfunktion</td></tr></table>
 <table><tr><th></th><th>Schleifendiuretikum</th><th>Spironolacton</th></tr>
-<tr><td>Dosis</td><td>Furosemid 20–40 mg/Tag oder Torasemid 5–10 mg/Tag oral morgens. Akute Stauung: Furosemid 20–40 mg i. v.; bei Vorbehandlung 1- bis 2-fache orale Tagesdosis</td><td>Herzinsuffizienz 25–50 mg/Tag. Aszites 100 mg/Tag, bis 400 mg/Tag, ggf. plus Furosemid 40 mg (bis 160 mg)</td></tr>
+<tr><td>Dosis</td><td>Furosemid 20–40 mg/Tag oder Torasemid 5–10 mg/Tag oral morgens. Akute Stauung: Furosemid 40 mg i. v.; bei Vorbehandlung doppelte orale Tagesdosis</td><td>Herzinsuffizienz 25–50 mg/Tag. Aszites 100 mg/Tag, bis 400 mg/Tag, ggf. plus Furosemid 40 mg (bis 160 mg)</td></tr>
 <tr><td>Nebenwirkungen</td><td>Kalium ↓, Natrium ↓, Austrocknung, Hypotonie, Kreatinin ↑, Gicht; Hörschaden bei schneller hoher i. v.-Gabe</td><td><b>Kalium ↑</b>, Gynäkomastie</td></tr>
 <tr><td>Kontraindikationen</td><td>Anurie, schwerer Kalium- oder Natriummangel, Volumenmangel, Coma hepaticum</td><td>Kalium &gt; 5,0 mmol/l, schwere Niereninsuffizienz, Anurie; Vorsicht mit ACE-Hemmer oder Sartan</td></tr></table>
 <ul><li><b>Überwachen:</b> täglich Gewicht, Bilanz und Blutdruck; Natrium, Kalium, Kreatinin anfangs alle 1–3 Tage, ambulant wöchentlich.</li>
@@ -152,7 +152,7 @@ STUDY_CONTENT.add({
     { h: '11. Komplikationen und Notfälle', html: `<p><b>Akutes Lungenödem</b> (Atemnot, Rasselgeräusche, schaumiger Auswurf):</p>
 <ol><li>Hilfe rufen, <b>Oberkörper hoch, Beine tief</b>: senkt den Rückstrom zum Herzen.</li>
 <li>Monitor, <b>Sauerstoff</b> bei Sättigung &lt; 90 %, früh CPAP, wenn der Patient wach ist.</li>
-<li>Zugang, <b>Furosemid 40 mg i. v.</b> (bei Vorbehandlung 1- bis 2-fache Tagesdosis).</li>
+<li>Zugang, <b>Furosemid 40 mg i. v.</b> (bei Vorbehandlung doppelte orale Tagesdosis).</li>
 <li><b>Glyceroltrinitrat</b> 0,4–0,8 mg unter die Zunge, nur bei systolisch &gt; 110 mmHg; nicht nach Sildenafil, nicht bei schwerer Aortenstenose.</li>
 <li>EKG und Troponin: Ursache suchen. Oberarzt und Intensivstation informieren.</li></ol>
 <p><b>Angioödem</b> mit Heiserkeit, kloßiger Sprache oder Stridor: sofort Notfallteam mit Anästhesie.</p>

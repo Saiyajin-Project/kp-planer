@@ -5,8 +5,7 @@ STUDY_CONTENT.add({
   tiefe: 'voll',
   guidelines: [
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (DGP, AWMF 020-021, 2021)',
-    'ESC-Leitlinie Akute und chronische Herzinsuffizienz (ESC 2021, fokussiertes Update 2023)',
-    'ESC-Leitlinie Herzinsuffizienz (ESC 2026) – neue Begriffe und Einteilung',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'ESC-Leitlinie Akute Lungenembolie (ESC/ERS 2019)',
     'Nationale VersorgungsLeitlinie COPD (NVL, 2. Auflage 2021)',
     'S2k-Leitlinie Nichtinvasive Beatmung bei akuter respiratorischer Insuffizienz (DGP, AWMF 020-004, 2023)',
@@ -135,7 +134,7 @@ STUDY_CONTENT.add({
 <li><b>COPD:</b> mit 1–2 l/min oder Venturi-Maske beginnen, BGA nach 30–60 Minuten. Zu viel Sauerstoff lässt Kohlendioxid steigen.</li>
 <li><b>Lebensbedrohliche Hypoxämie:</b> Sauerstoff nie verweigern, denn Sauerstoffmangel tötet schneller.</li></ul>
 <table><tr><th>Ursache</th><th>Erste Behandlung (Erwachsene)</th><th>Vorsicht</th></tr>
-<tr><td>Lungenödem</td><td>Furosemid 20–40 mg i.v. (bei Dauertherapie mindestens orale Tagesdosis), Glyceroltrinitrat bei systolisch über 110 mmHg, früh CPAP</td><td>Kein Nitrat bei Aortenstenose oder nach Sildenafil; Kalium</td></tr>
+<tr><td>Lungenödem</td><td>Furosemid 40 mg i.v. (bei Dauertherapie doppelte orale Tagesdosis), Glyceroltrinitrat bei systolisch über 110 mmHg, früh CPAP</td><td>Kein Nitrat bei Aortenstenose oder nach Sildenafil; Kalium</td></tr>
 <tr><td>Asthmaanfall</td><td>Salbutamol 2–4 Hübe (je 100 µg) über Spacer alle 10–20 min, schwer: plus Ipratropium 0,5 mg; Prednisolon 50–100 mg</td><td>Keine Beruhigungsmittel; Kalium sinkt</td></tr>
 <tr><td>COPD-Exazerbation</td><td>Salbutamol + Ipratropium, Prednisolon 40 mg/d für 5 Tage, Antibiotikum bei eitrigem Auswurf</td><td>pH ≤ 7,35 mit hohem pCO₂: NIV</td></tr>
 <tr><td>Lungenembolie</td><td>Antikoagulation schon bei hohem Verdacht. Stabil: niedermolekulares Heparin oder Apixaban/Rivaroxaban. Instabil: unfraktioniertes Heparin 80 IE/kg i.v. und Lyse</td><td>Blutungsrisiko, Niere; Lyse nur mit Oberarzt</td></tr>
@@ -217,7 +216,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Sauerstoff wird nicht mehr routinemäßig bei jeder Dyspnoe gegeben, sondern nur bei Hypoxämie und nach Zielsättigung (92–96 %, bei Hyperkapnierisiko 88–92 %); Hyperoxie ist mit schlechterem Outcome verbunden.', ref: 'S3-Leitlinie Sauerstoff in der Akuttherapie (AWMF 020-021, 2021)' },
-    { text: 'Die ESC-Leitlinie 2026 ersetzt „akute“ durch „dekompensierte“ Herzinsuffizienz und unterscheidet nur noch LVEF < 50 % und ≥ 50 %. Die hier genannten NT-proBNP-Grenzen und Dosierungen stammen aus der Fassung 2021/2023.', ref: 'ESC-Leitlinie Herzinsuffizienz (2026)' }
+    { text: 'Die ESC-Leitlinie 2026 ersetzt „akute“ durch „dekompensierte“ Herzinsuffizienz und unterscheidet nur noch LVEF < 50 % und ≥ 50 %. Die Ausschlussgrenzen für NT-proBNP (300 und 125 pg/ml) gelten weiter. Furosemid i.v.: 40 mg oder das Doppelte der oralen Tagesdosis.', ref: 'ESC-Leitlinie Herzinsuffizienz (2026)' }
   ],
   notes: {
     'Tachypnoe': 'Beschleunigte Atmung, beim Erwachsenen über 20 Atemzüge pro Minute.',

@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESH-Leitlinie Arterielle Hypertonie (ESH 2023)',
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
     'Nationale VersorgungsLeitlinie Hypertonie (NVL 2023)',
-    'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Focused Update 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'KDIGO-Leitlinie Chronische Nierenerkrankung (KDIGO 2024)'
   ],
   sources: ['Amboss-Zusammenfassung S. 530–531', '444 S. 135, 137, 140 (RAAS-Inhibitoren)', 'Last Minute Pharmakologie S. 50–51, 56, 74', 'Lehrbuch KP Medizin S. 150, 156, 320', 'Innere Medizin in Frage und Antwort S. 75', 'Medikamentenprofile S. 3–4', '50 EKG-Fälle S. 70'],
@@ -51,8 +51,8 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Stillzeit: Enalapril und Captopril gelten als in der Stillzeit verwendbar (Quelle nennt Stillzeit pauschal als absolute KI).', ref: 'Embryotox / Fachinformation' },
-    { text: 'Bei HFrEF wird Sacubitril/Valsartan anstelle eines ACE-Hemmers empfohlen, wenn Symptome fortbestehen (bzw. auch als Ersttherapie möglich).', ref: 'ESC Herzinsuffizienz 2021' },
-    { text: 'Bei Diabetes mit chronischer Nierenerkrankung ergänzen SGLT2-Hemmer (und ggf. Finerenon) den RAAS-Hemmer.', ref: 'KDIGO 2024' }
+    { text: 'Bei HFrEF wird Sacubitril/Valsartan anstelle eines ACE-Hemmers empfohlen, wenn Symptome fortbestehen (bzw. auch als Ersttherapie möglich).', ref: 'ESC Herzinsuffizienz 2026' },
+    { text: 'Bei Diabetes mit chronischer Nierenerkrankung ergänzen SGLT2-Hemmer (und ggf. Finerenon) den RAAS-Hemmer. Finerenon: Vertrieb wurde in Deutschland zum 15.12.2026 eingestellt.', ref: 'KDIGO 2024; Fachmeldungen 12/2026' }
   ],
   notes: {
     'juxtaglomerulärer Apparat': 'Messstation am Nierenkörperchen: Sie prüft Druck und Salzgehalt. Kommt zu wenig Blut an, schüttet sie Renin aus.',
@@ -83,7 +83,7 @@ STUDY_CONTENT.add({
     'ASS': 'Acetylsalicylsäure (Aspirin). Niedrig dosiert (75–100 mg/d) hemmt sie dauerhaft die Blutplättchen und schützt so vor Infarkt und Schlaganfall. Höher dosiert wirkt sie gegen Schmerz und Fieber.',
     'AT₁': 'Angiotensin-II-Rezeptor Typ 1. Über ihn verengt Angiotensin II die Gefäße, setzt Aldosteron frei und fördert den Umbau des Herzmuskels. Sartane blockieren ihn direkt.',
     'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, bis 40 % gilt sie als reduziert.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HOCM': 'Hypertrophe obstruktive Kardiomyopathie: Das verdickte Septum verengt den Ausflusstrakt der linken Kammer. Alles, was das Herz kräftiger schlagen lässt oder den Gefäßwiderstand senkt, verstärkt die Enge.',
     'KI': 'Kontraindikation = Gegenanzeige: ein Grund, das Mittel nicht zu geben. Absolut heißt niemals, relativ heißt nur nach genauer Abwägung.',
     'MRA': 'Mineralokortikoid-Rezeptor-Antagonisten: Spironolacton, Eplerenon, Finerenon. Sie blockieren Aldosteron: Natrium und Wasser gehen verloren, Kalium bleibt. Darum immer Kalium und Kreatinin kontrollieren. (In der Radiologie heißt MRA dagegen MR-Angiographie.)',

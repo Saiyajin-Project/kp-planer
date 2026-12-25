@@ -5,7 +5,7 @@ STUDY_CONTENT.add({
   tiefe: 'kompakt',
   guidelines: [
     'ESH-Leitlinie Arterielle Hypertonie (ESH 2023)',
-    'ESC-Leitlinie Herzinsuffizienz (ESC 2021, Focused Update 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'EASL-Leitlinie Dekompensierte Leberzirrhose (EASL 2018)',
     'KDIGO-Leitlinie Akute Nierenschädigung (KDIGO 2012)',
     'Rote-Hand-Brief Hydrochlorothiazid: Risiko für nicht melanozytären Hautkrebs (BfArM 2018)'
@@ -32,13 +32,13 @@ STUDY_CONTENT.add({
       'Indikation: kardiale, renale, hepatische Ödeme, akutes Lungenödem (Furosemid i.v. – senkt über venöse Dilatation die Vorlast schon vor Beginn der Diurese), Hyperkalzämie (nach Volumengabe), Hyperkaliämie, Niereninsuffizienz',
       'Ausschwemmen mit täglichem Wiegen: höchstens ca. 1 kg Gewichtsverlust pro Tag',
       'NW: Hypokaliämie, Hypomagnesiämie, Hypokalzämie, Hyponatriämie, metabolische Alkalose, Hypovolämie/prärenales Nierenversagen, Hyperurikämie, Hyperglykämie, Ototoxizität (rasche hohe i.v.-Dosis, mit Aminoglykosiden)',
-      'Kein Prognosenutzen bei Herzinsuffizienz – nur Stauung behandeln, niedrigste wirksame Dosis',
+      'Kein Prognosenutzen bei Herzinsuffizienz – nur Stauung behandeln, niedrigste wirksame Dosis','Dekompensierte Herzinsuffizienz: Furosemid 40 mg i.v. ohne Vortherapie, sonst das Doppelte der oralen Tagesdosis; reicht das nicht: Dosis verdoppeln oder Acetazolamid bzw. Hydrochlorothiazid dazu (ESC 2026)',
       'Nicht zur Prophylaxe oder Therapie eines oligurischen akuten Nierenversagens (außer bei Hypervolämie)',
       'KI: Anurie, Hypovolämie, schwere Hypokaliämie/Hyponatriämie, Coma hepaticum'
     ] },
     { h: 'Mineralokortikoid-Rezeptor-Antagonisten (MRA)', points: [
       'Kompetitive Blockade des Aldosteronrezeptors → Na⁺-Ausscheidung ↑, K⁺-Ausscheidung ↓; Wirkung erst ab Tag 2–3 und nur bei vorhandenem Aldosteron (maximal bei Hyperaldosteronismus); Prognosenutzen durch weniger Fibrose/Remodeling',
-      'Indikation: HFrEF (Prognose), primärer Hyperaldosteronismus (Conn), Aszites bei Leberzirrhose (Spironolacton, ggf. + Furosemid), resistente Hypertonie; Finerenon bei diabetischer Nierenerkrankung',
+      'Indikation: HFrEF (Prognose), HFpEF (weniger Krankenhausaufenthalte, ESC 2026), primärer Hyperaldosteronismus (Conn), Aszites bei Leberzirrhose (Spironolacton, ggf. + Furosemid), resistente Hypertonie; Finerenon bei diabetischer Nierenerkrankung (Vertrieb in Deutschland zum 15.12.2026 eingestellt)',
       'NW: Hyperkaliämie (v. a. mit ACE-Hemmer/Sartan, Niereninsuffizienz), Hyponatriämie; Spironolacton antiandrogen: Gynäkomastie, Libidoverlust, Zyklusstörungen → Eplerenon',
       'KI: Kalium > 5,0 mmol/l, eGFR < 30 ml/min, Kombination mit anderen kaliumsparenden Diuretika oder Kaliumpräparaten'
     ] },
@@ -52,7 +52,7 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Thiazidartige Diuretika (Chlortalidon, Indapamid) werden bei Hypertonie gegenüber HCT bevorzugt; HCT mit Hinweis auf Hautkrebsrisiko.', ref: 'ESH 2023 / Rote-Hand-Brief 2018' },
     { text: 'Die Quelle gibt eine Wirkgrenze der Thiazide bei GFR < 50 ml/min an; klassisch gilt < 30 ml/min, und Chlortalidon wirkte in der CLICK-Studie (2021) auch bei CKD Stadium 4.', ref: 'CLICK-Studie 2021' },
-    { text: 'Finerenon (nicht steroidaler MRA) senkt bei Typ-2-Diabetes mit Albuminurie renale und kardiovaskuläre Ereignisse.', ref: 'KDIGO Diabetes und CKD (2022)' }
+    { text: 'Finerenon (nicht steroidaler MRA) senkt bei Typ-2-Diabetes mit Albuminurie renale und kardiovaskuläre Ereignisse. Der Vertrieb wurde in Deutschland zum 15.12.2026 eingestellt.', ref: 'KDIGO Diabetes und CKD (2022); Fachmeldungen 12/2026' }
   ],
   notes: {
     'Carboanhydrasehemmer': 'Hemmen das Enzym, das im proximalen Tubulus Bicarbonat zurückholt. Bicarbonat geht mit dem Urin verloren, das Blut wird saurer. Im Auge entsteht weniger Kammerwasser.',
@@ -85,14 +85,16 @@ STUDY_CONTENT.add({
     'EKG': 'Elektrokardiogramm: Aufzeichnung der elektrischen Herzströme. Es zeigt Rhythmus, Überleitung und QT-Zeit und gehört vor und nach dem Beginn vieler herzwirksamer Medikamente dazu.',
     'ENaC': 'Epithelialer Natriumkanal im Sammelrohr der Niere. Durch ihn wird Natrium zurückgeholt, dafür geht Kalium in den Urin. Amilorid und Triamteren verstopfen ihn, also bleibt Kalium im Körper.',
     'HCT': 'Hydrochlorothiazid: das bekannteste Thiazid. Es macht die Haut lichtempfindlich und erhöht bei langer Einnahme das Risiko für weißen Hautkrebs. Achtung: Im Labor kann HCT auch Hämatokrit bedeuten.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'KI': 'Kontraindikation = Gegenanzeige: ein Grund, das Mittel nicht zu geben. Absolut heißt niemals, relativ heißt nur nach genauer Abwägung.',
     'LDL': 'Low-Density-Lipoprotein: bringt Cholesterin zu den Geweben und lagert es in Gefäßwände ein („schlechtes“ Cholesterin). Je niedriger der Wert, desto weniger Infarkte und Schlaganfälle.',
     'MRA': 'Mineralokortikoid-Rezeptor-Antagonisten: Spironolacton, Eplerenon, Finerenon. Sie blockieren Aldosteron: Natrium und Wasser gehen verloren, Kalium bleibt. Darum immer Kalium und Kreatinin kontrollieren. (In der Radiologie heißt MRA dagegen MR-Angiographie.)',
     'NSAR': 'Nichtsteroidale Antirheumatika, z. B. Ibuprofen, Diclofenac. Sie hemmen die Prostaglandinbildung und wirken gegen Schmerz, Fieber und Entzündung. Sie können Magen und Niere schädigen und eine Herzinsuffizienz verschlechtern.',
     'NW': 'Nebenwirkung(en): unerwünschte Wirkungen eines Medikaments bei normaler Anwendung. Über häufige und über gefährliche muss der Arzt den Patienten aufklären.',
     'QRS': 'QRS-Komplex im EKG: Erregungsausbreitung in den Kammern, normal bis etwa 100–110 ms. Wird er breiter, läuft die Erregung langsamer, z. B. bei Hyperkaliämie oder Vergiftung mit Natriumkanalblockern.',
-    'eGFR': 'Geschätzte glomeruläre Filtrationsrate in ml/min/1,73 m²: zeigt, wie gut die Niere filtert, berechnet aus Kreatinin, Alter und Geschlecht. Normal > 90, unter 60 deutlich eingeschränkt. Danach werden viele Medikamente dosiert.'
+    'eGFR': 'Geschätzte glomeruläre Filtrationsrate in ml/min/1,73 m²: zeigt, wie gut die Niere filtert, berechnet aus Kreatinin, Alter und Geschlecht. Normal > 90, unter 60 deutlich eingeschränkt. Danach werden viele Medikamente dosiert.',
+    'ESC': 'European Society of Cardiology: Europäische Gesellschaft für Kardiologie; ihre Leitlinien gelten auch in Deutschland als Standard.',
+    'HFpEF': 'Herzinsuffizienz mit erhaltener Ejektionsfraktion (EF ab 50 %): Die Kammer pumpt kräftig genug, ist aber steif und füllt sich schlecht.'
   },
   flashcards: [
     { q: 'Angriffspunkt der Schleifendiuretika?', a: 'Na⁺-K⁺-2Cl⁻-Kotransporter im dicken aufsteigenden Teil der Henle-Schleife.' },
