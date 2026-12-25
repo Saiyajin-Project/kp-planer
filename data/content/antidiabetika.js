@@ -66,7 +66,7 @@ STUDY_CONTENT.add({
     'GIP': 'Glukoseabhängiges insulinotropes Peptid: Darmhormon, das nach dem Essen die Insulinausschüttung fördert, ähnlich wie GLP-1. Tirzepatid ahmt beide Hormone nach.',
     'GLP-1': 'Glucagon-like Peptide 1: Darmhormon, das nach dem Essen Insulin freisetzt (nur bei erhöhtem Zucker), die Magenentleerung bremst und satt macht. Körpereigenes GLP-1 wird in Minuten abgebaut.',
     'GLP-1-RA': 'GLP-1-Rezeptoragonisten (z. B. Semaglutid): ahmen das Darmhormon GLP-1 nach, werden aber viel langsamer abgebaut. Sie senken Zucker und Gewicht und schützen Herz und Gefäße.',
-    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
+    'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HWI': 'Harnwegsinfektion: meist Blasenentzündung mit Brennen und häufigem Wasserlassen. Mit Fieber und Flankenschmerz an eine Nierenbeckenentzündung denken.',
     'HbA1c': 'Anteil des Hämoglobins, an dem Zucker haftet. Er zeigt den mittleren Blutzucker der letzten 2–3 Monate. Bei Anämie oder nach Transfusion ist er unzuverlässig.',
     'ICT': 'Intensivierte konventionelle Insulintherapie: lang wirksames Basalinsulin plus schnelles Insulin zu jeder Mahlzeit, berechnet nach Kohlenhydraten und Blutzucker. Ahmt das gesunde Pankreas nach.',

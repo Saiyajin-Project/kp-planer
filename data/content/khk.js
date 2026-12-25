@@ -111,7 +111,7 @@ STUDY_CONTENT.add({
 <tr><td><b>ASS</b></td><td>75–100 mg 1×/d lebenslang; verhindert Gerinnsel</td><td>Nicht bei aktiver Blutung, Allergie, Analgetika-Asthma. Hohes Blutungsrisiko: Protonenpumpenhemmer. Ersatz: Clopidogrel 75 mg</td></tr>
 <tr><td><b>Statin</b></td><td>Atorvastatin 40–80 mg oder Rosuvastatin 20–40 mg; LDL &lt; 55 mg/dl <b>und</b> ≥ 50 % Senkung</td><td>Lipide nach 4–6 Wochen; Muskelschmerz: CK. Nicht bei Schwangerschaft, aktiver Leberkrankheit. Ziel verfehlt: Ezetimib 10 mg, dann PCSK9-Hemmer</td></tr>
 <tr><td><b>ACE-Hemmer</b></td><td>Ramipril 2,5 bis 10 mg/d; bei Hypertonie, Diabetes, Herzinsuffizienz, Nierenkrankheit, nach Infarkt</td><td>Reizhusten (dann Sartan), Angioödem. Kalium, Kreatinin nach 1–2 Wochen</td></tr>
-<tr><td><b>Betablocker</b></td><td>Bisoprolol 1,25–10 mg 1×/d; Prognose bei EF ≤ 40 %; nach Infarkt mit normaler EF sind neue Studien uneinheitlich; sonst gegen Beschwerden</td><td>Nicht bei Bradykardie, AV-Block II°/III° ohne Schrittmacher, schwerem Asthma, akuter Dekompensation</td></tr>
+<tr><td><b>Betablocker</b></td><td>Bisoprolol 1,25–10 mg 1×/d; Prognose bei EF &lt; 50 % (ESC 2026); nach Infarkt mit normaler EF sind neue Studien uneinheitlich; sonst gegen Beschwerden</td><td>Nicht bei Bradykardie, AV-Block II°/III° ohne Schrittmacher, schwerem Asthma, akuter Dekompensation</td></tr>
 <tr><td><b>SGLT2-Hemmer oder GLP-1-RA</b></td><td>Empagliflozin 10 mg; Semaglutid; bei Typ-2-Diabetes</td><td>SGLT2: Ketoazidose, vor Operationen pausieren. GLP-1-RA: Übelkeit</td></tr></table>
 <p><b>Beschwerden lindern:</b></p>
 <table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
@@ -271,7 +271,7 @@ STUDY_CONTENT.add({
     'DAPT': 'Duale Antiplättchentherapie: ASS plus P2Y12-Hemmer (Clopidogrel, Prasugrel oder Ticagrelor). Schützt frische Stents und das Gefäß vor erneuten Thrombosen, erhöht aber das Blutungsrisiko.',
     'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft (normal ≥ 50 %). Zentrale Messgröße für die Pumpleistung.',
     'ESC': 'European Society of Cardiology: europäische Fachgesellschaft, deren Leitlinien in Deutschland meist übernommen werden.',
-    'HFrEF': 'Heart Failure with reduced EF: Herzinsuffizienz mit EF ≤ 40 %. Nur hier ist die Vierfach-Therapie klar prognoseverbessernd belegt.',
+    'HFrEF': 'Heart Failure with reduced EF: Herzinsuffizienz mit EF unter 50 % (ESC 2026; früher ≤ 40 %). Hier gilt die Vierfach-Therapie.',
     'HbA1c': 'Glykiertes Hämoglobin, „Blutzuckergedächtnis“ der letzten 2–3 Monate. Dient zur Diagnose und Verlaufskontrolle des Diabetes.',
     'LDL': 'Low-Density-Lipoprotein, das „schlechte“ Cholesterin. Lagert sich in der Gefäßwand ab; je niedriger, desto langsamer schreitet die Atherosklerose fort.',
     'NSTEMI': 'Nicht-ST-Hebungsinfarkt: Herzinfarkt mit Troponinanstieg, aber ohne anhaltende ST-Hebung im EKG.',

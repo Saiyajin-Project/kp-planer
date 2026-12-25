@@ -145,7 +145,7 @@ STUDY_CONTENT.add({
 <li><b>Kontrolle:</b> Echo nach einigen Wochen, dann mindestens jährlich.</li></ol>
 <p class="kt"><b>Merke:</b> Der Patient fühlt sich gesund; ohne gute Aufklärung bricht er die Vorbeugung ab.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Sofort tun</th></tr>
-<tr><td><b>Akute Herzinsuffizienz:</b> Atemnot im Liegen, Sättigung unter 90 %</td><td>Oberkörper hoch, Sauerstoff, Monitor, Zugang, Furosemid 20–40 mg i.v. (Erwachsene), Oberarzt, Intensivstation, Echo. Sehnenfaden gerissen: Herzchirurgie</td></tr>
+<tr><td><b>Akute Herzinsuffizienz:</b> Atemnot im Liegen, Sättigung unter 90 %</td><td>Oberkörper hoch, Sauerstoff, Monitor, Zugang, Furosemid 40 mg i.v. (Erwachsene), Oberarzt, Intensivstation, Echo. Sehnenfaden gerissen: Herzchirurgie</td></tr>
 <tr><td><b>Höhergradiger AV-Block:</b> Synkope, langsamer Puls</td><td>Monitor, Atropin 0,5 mg i.v., Schrittmacher bereit</td></tr>
 <tr><td><b>Perikardtamponade:</b> Hypotonie, gestaute Halsvenen, leise Töne</td><td>Sofort Echo, Punktion</td></tr></table>
 <ul><li><b>Spätfolge Mitralstenose:</b> Belastungsdyspnoe, Vorhofflimmern, Schlaganfall. Enge, wenig verkalkte Klappe: Ballonvalvuloplastie, sonst Operation.</li>

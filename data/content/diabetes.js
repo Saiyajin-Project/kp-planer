@@ -120,7 +120,7 @@ STUDY_CONTENT.add({
 <p><b>HHS:</b> vor allem langsam Volumen; Insulin (0,05 IE/kg/h) erst, wenn der Zucker durch Flüssigkeit nicht mehr fällt. Thromboseprophylaxe nicht vergessen.</p>
 <table><tr><th>Folgeschaden</th><th>Handeln</th></tr>
 <tr><td>Herz, Gehirn, Beine (häufigste Todesursache; Infarkt oft ohne Schmerz)</td><td>Blutdruck bis 130/80 mmHg, Statin, Rauchstopp</td></tr>
-<tr><td>Niere</td><td>ACE-Hemmer oder AT1-Blocker, SGLT-2-Hemmer, evtl. Finerenon</td></tr>
+<tr><td>Niere</td><td>ACE-Hemmer oder AT1-Blocker, SGLT-2-Hemmer, evtl. GLP-1-Rezeptoragonist</td></tr>
 <tr><td>Auge</td><td>Laser, anti-VEGF ins Auge</td></tr>
 <tr><td>Nerven</td><td>Duloxetin, Pregabalin oder Amitriptylin; keine NSAR</td></tr>
 <tr><td>Fuß</td><td><b>Druck entlasten</b>, Wunde säubern, Infektion behandeln; fehlen Pulse, zuerst Gefäße öffnen</td></tr></table>` },
@@ -186,7 +186,7 @@ STUDY_CONTENT.add({
     { h: 'Folgeerkrankungen & Kontrollen', points: [
       'Makroangiopathie: KHK (oft stumme Ischämie), Schlaganfall, pAVK – häufigste Todesursache; Mikroangiopathie: Nephropathie, Retinopathie, Neuropathie',
       'Pathogenese: Glykierung von Proteinen (AGE), Sorbitanreicherung, Kapillarwandschäden; Nephropathie histologisch noduläre Glomerulosklerose (Kimmelstiel-Wilson)',
-      'Nephropathie: jährlich eGFR + Albumin-Kreatinin-Quotient im Urin (≥ 30 mg/g = Albuminurie); Therapie Blutdruck < 130/80 mmHg, ACE-Hemmer/AT1-Blocker bei Albuminurie, SGLT-2-Inhibitor, ggf. Finerenon und GLP-1-RA',
+      'Nephropathie: jährlich eGFR + Albumin-Kreatinin-Quotient im Urin (≥ 30 mg/g = Albuminurie); Therapie Blutdruck < 130/80 mmHg, ACE-Hemmer/AT1-Blocker bei Albuminurie, SGLT-2-Inhibitor, ggf. GLP-1-RA; Finerenon ist in Deutschland seit 15.12.2026 nicht mehr im Handel',
       'Retinopathie (nicht-proliferativ: Mikroaneurysmen, Blutungen, harte Exsudate; proliferativ: Neovaskularisationen, Glaskörperblutung, Traktionsamotio; Makulaödem): augenärztliches Screening alle 1–2 Jahre; Therapie anti-VEGF intravitreal (Makulaödem), panretinale Laserkoagulation, Vitrektomie',
       'Neuropathie: distal-symmetrische sensomotorische PNP (frühestes Zeichen vermindertes Vibrationsempfinden – Stimmgabel nach Rydel-Seiffer, 10-g-Monofilament, Achillessehnenreflex fehlt), Mononeuropathien (z. B. Augenmuskelparese), autonome Neuropathie (Ruhetachykardie, Orthostase, Gastroparese, Blasenstörung, erektile Dysfunktion); Schmerztherapie Pregabalin/Gabapentin, Duloxetin, Amitriptylin – keine Dauer-NSAR',
       'Diabetisches Fußsyndrom: neuropathisch (warm, trocken, Pulse tastbar, schmerzloses Malum perforans, Charcot-Fuß) vs. ischämisch (kühl, blass, Pulse fehlen, schmerzhaft); Einteilung nach Wagner-Armstrong; Druckentlastung, Wundbehandlung, Infektbehandlung, Revaskularisation vor Débridement bei Ischämie; ABI wegen Mediasklerose oft falsch hoch',
@@ -281,7 +281,7 @@ STUDY_CONTENT.add({
     'Albumin-Kreatinin-Quotient': 'Albumin im Urin geteilt durch Kreatinin. Frühester Marker einer Nierenschädigung; die Division gleicht die schwankende Urinkonzentration aus.',
     'ACE': 'Angiotensin-Converting-Enzym. ACE-Hemmer senken den Blutdruck und den Druck im Nierenkörperchen und schützen so die Niere.',
     'AT1': 'Angiotensin-II-Rezeptor Typ 1. AT1-Blocker (Sartane) wirken wie ACE-Hemmer, ohne Reizhusten.',
-    'Finerenon': 'Nicht-steroidaler Mineralokortikoid-Rezeptor-Antagonist. Bremst Entzündung und Vernarbung in der Niere bei diabetischer Nierenkrankheit.',
+    'Finerenon': 'Nicht-steroidaler Mineralokortikoid-Rezeptor-Antagonist. Bremst Entzündung und Vernarbung in der Niere bei diabetischer Nierenkrankheit. In Deutschland seit 15.12.2026 nicht mehr im Handel (Streit um den Preis).',
     'anti-VEGF': 'Hemmstoffe des Gefäßwachstumsfaktors VEGF, ins Auge gespritzt. Lassen Makulaödem und neue, brüchige Gefäße zurückgehen.',
     'panretinale Laserkoagulation': 'Viele Laserherde in der Netzhautperipherie. Der Sauerstoffbedarf sinkt, das krankhafte Gefäßwachstum wird gebremst.',
     'PNP': 'Polyneuropathie: Schädigung vieler peripherer Nerven, beim Diabetes strumpfförmig an den Füßen beginnend.',

@@ -5,6 +5,7 @@ STUDY_CONTENT.add({
   tiefe: 'voll',
   guidelines: [
     'ESC-Leitlinie Akutes Koronarsyndrom (ESC, 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC, 2026)',
     'Vierte universelle Definition des Myokardinfarkts (ESC/ACC/AHA/WHF, 2018)',
     'ERC-Leitlinien Reanimation – Akutes Koronarsyndrom (ERC, 2021)'
   ],
@@ -129,7 +130,7 @@ STUDY_CONTENT.add({
 <tr><td>Mit Vorhofflimmern</td><td>Bis 1 Woche DOAK + ASS + Clopidogrel, dann DOAK + Clopidogrel bis 12 Monate, dann DOAK allein; dabei kein Prasugrel oder Ticagrelor</td></tr>
 <tr><td>Statin</td><td>Atorvastatin 40–80 mg; LDL unter 55 mg/dl <b>und</b> halbiert, sonst Ezetimib 10 mg, dann PCSK9-Hemmer. Muskelschmerz: CK</td></tr>
 <tr><td>ACE-Hemmer</td><td>Ramipril ab 1,25–2,5 mg; Kalium, Kreatinin prüfen</td></tr>
-<tr><td>Betablocker</td><td>Bisoprolol ab 1,25–2,5 mg, klar bei EF ≤ 40 %</td></tr>
+<tr><td>Betablocker</td><td>Bisoprolol ab 1,25–2,5 mg, klar bei EF &lt; 50 %</td></tr>
 <tr><td>Eplerenon 25 mg</td><td>Bei EF ≤ 40 % mit Herzschwäche oder Diabetes</td></tr>
 <tr><td>Empagliflozin 10 mg</td><td>Bei Herzinsuffizienz</td></tr></table>
 <p class="kt"><b>Merke:</b> DAPT nie ohne Kardiologie absetzen, ein verschlossener Stent ist oft tödlich.</p>` },
@@ -145,7 +146,7 @@ STUDY_CONTENT.add({
     { h: '11. Komplikationen und Notfälle', html: `<p><b>Kammerflimmern:</b> plötzlich bewusstlos. Hilfe rufen, Herzdruckmassage, so schnell wie möglich defibrillieren.</p>
 <table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
 <tr><td><b>Bradykardie, AV-Block</b></td><td>Oft inferiorer Infarkt</td><td>Atropin 0,5 mg i.v., bis 3 mg; sonst externer Schrittmacher</td></tr>
-<tr><td><b>Lungenödem</b></td><td>Schwere Luftnot, Rasseln</td><td>Aufsetzen, Sauerstoff, Furosemid 20–40 mg i.v., Nitrat bei ausreichendem Druck, nicht-invasive Beatmung</td></tr>
+<tr><td><b>Lungenödem</b></td><td>Schwere Luftnot, Rasseln</td><td>Aufsetzen, Sauerstoff, Furosemid 40 mg i.v. (bei Vorbehandlung doppelte orale Tagesdosis), Nitrat bei ausreichendem Druck, nicht-invasive Beatmung</td></tr>
 <tr><td><b>Kardiogener Schock</b></td><td>Unter 90 mmHg, kalt, Laktat ↑</td><td>Sofort Katheter, Noradrenalin, ggf. Dobutamin, Echo</td></tr>
 <tr><td><b>Infarkt der rechten Kammer</b></td><td>Niedriger Druck, volle Halsvenen, freie Lunge</td><td>Vorsichtig Volumen (250–500 ml), <b>kein</b> Nitrat, <b>kein</b> Diuretikum</td></tr>
 <tr><td><b>Riss</b> von Papillarmuskel, Septum, freier Wand</td><td>Lungenödem, neues Systolikum, Schock, Tamponade</td><td>Echo sofort, Herzchirurgie</td></tr>
@@ -196,7 +197,7 @@ STUDY_CONTENT.add({
       'Sonst Fibrinolyse (Tenecteplase) innerhalb von 10 min nach Diagnose, dann sofortige Verlegung; Angiographie 2–24 h nach Lyse, Rescue-PCI bei Lyseversagen',
       'NSTE-ACS: sehr hohes Risiko (Schock, refraktäre Angina, maligne Arrhythmien, mechanische Komplikation, akute HI) → sofort < 2 h; hohes Risiko (gesicherter NSTEMI, dynamische ST-Veränderungen, GRACE > 140) → < 24 h; sonst selektiv',
       'DAPT in der Regel 12 Monate (Verkürzung bei hohem Blutungsrisiko), dann lebenslang ASS; bei Vorhofflimmern OAK + Clopidogrel (Triple-Therapie kurz, kein Prasugrel/Ticagrelor)',
-      'Hochintensives Statin früh (LDL < 55 mg/dl), Betablocker (v. a. EF ≤ 40 %), ACE-Hemmer, MRA bei EF ≤ 40 % mit HI/Diabetes, SGLT2-Hemmer bei HF; kardiologische Rehabilitation, Rauchstopp',
+      'Hochintensives Statin früh (LDL < 55 mg/dl), Betablocker (v. a. EF < 50 %), ACE-Hemmer, MRA bei EF ≤ 40 % mit HI/Diabetes, SGLT2-Hemmer bei HF; kardiologische Rehabilitation, Rauchstopp',
       'Echokardiographie vor Entlassung; ICD-Entscheidung frühestens 6–12 Wochen nach Infarkt (Lifevest überbrückend)'
     ] },
     { h: 'Komplikationen & Prüfungsfalle', points: [

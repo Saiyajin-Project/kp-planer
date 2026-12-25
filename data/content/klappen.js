@@ -110,7 +110,7 @@ STUDY_CONTENT.add({
 <tr><td>Ablauf</td><td>Meist örtliche Betäubung; neue Klappe drückt die alte zur Seite</td><td>Vollnarkose, Herz-Lungen-Maschine mit Heparin (danach Protamin), Herzstillstand durch Kardioplegie</td></tr>
 <tr><td>Risiken</td><td>Leistenblutung, Schlaganfall, AV-Block mit Schrittmacher (jeder Zehnte), Leck</td><td>Blutung, Vorhofflimmern, Schlaganfall, Wundinfektion</td></tr></table>
 <p><b>Medikamente bei Aortenstenose:</b></p>
-<ul><li><b>Lungenstauung:</b> Furosemid 20–40 mg i.v., Wirkung prüfen. Vorsicht: Die steife Kammer braucht Füllung.</li>
+<ul><li><b>Lungenstauung:</b> Furosemid 20–40 mg i.v., Wirkung prüfen. Bewusst vorsichtiger als sonst (Standard 40 mg): Die steife Kammer braucht Füllung.</li>
 <li><b>Bluthochdruck:</b> niedrig beginnen, z. B. Ramipril 1,25–2,5 mg/d. ACE-Hemmer nicht bei früherem Angioödem, Schwangerschaft, beidseitiger Nierenarterienstenose. Kalium, Kreatinin kontrollieren.</li>
 <li><b>Vorhofflimmern:</b> Frequenz kontrollieren, antikoagulieren (DOAK erlaubt), bei Instabilität sofort kardiovertieren.</li>
 <li><b>Vermeiden:</b> Nitrate, schnelle Gefäßerweiterer, unvorbereitete Spinalanästhesie, Volumenmangel.</li></ul>

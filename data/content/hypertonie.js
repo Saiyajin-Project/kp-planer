@@ -166,7 +166,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Organschaden</th><th>Ziel</th><th>Mittel</th></tr>
 <tr><td><b>Aortendissektion</b></td><td>&lt; 120 systolisch, Puls &lt; 60, in 1 h</td><td>Zuerst Betablocker (Esmolol, Metoprolol), dann Urapidil; Gefäßerweiterer allein macht Reflextachykardie</td></tr>
 <tr><td><b>ACS</b></td><td>&lt; 140 systolisch sofort</td><td>Nitroglycerin, Betablocker</td></tr>
-<tr><td><b>Lungenödem</b></td><td>&lt; 140 systolisch sofort</td><td>Nitroglycerin, Furosemid 20–40 mg i.v., Urapidil, NIV</td></tr>
+<tr><td><b>Lungenödem</b></td><td>&lt; 140 systolisch sofort</td><td>Nitroglycerin, Furosemid 40 mg i.v. (bei Vorbehandlung doppelte orale Tagesdosis), Urapidil, NIV</td></tr>
 <tr><td><b>Hirninfarkt mit Lyse/Thrombektomie</b></td><td>Vorher &lt; 185/110, danach 24 h &lt; 180/105</td><td>Urapidil</td></tr>
 <tr><td><b>Hirninfarkt ohne Rekanalisation</b></td><td>Nur bei &gt; 220/120: etwa 15 % in 24 h</td><td>Urapidil; die Penumbra (Randzone) braucht Druck</td></tr>
 <tr><td><b>Hirnblutung</b></td><td>Etwa 140 systolisch, nicht unter 110</td><td>Urapidil</td></tr>

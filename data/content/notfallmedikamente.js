@@ -8,7 +8,8 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie Akuttherapie anaphylaktischer Reaktionen (AWMF 2021)',
     'S2k-Leitlinie Status epilepticus im Erwachsenenalter (DGN 2020)',
     'S3-Leitlinie Sepsis – Prävention, Diagnose, Therapie und Nachsorge (AWMF 2018/2025) bzw. Surviving Sepsis Campaign 2021',
-    'ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023)'
+    'ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC 2026)'
   ],
   sources: ['Notfallmedikamente S. 1–9', 'Notfallmedikamente (Übersicht) S. 1–2'],
   summary: [
@@ -28,7 +29,7 @@ STUDY_CONTENT.add({
     { h: 'ACS & Gerinnung', points: [
       'ASS 150–300 mg p.o. (gekaut) oder 75–250 mg i.v. bei V. a. ACS; Heparin 5000 IE (bzw. 70–100 IE/kg) i.v. bei STEMI/LAE',
       'P2Y12-Hemmer (Ticagrelor 180 mg, Prasugrel 60 mg, Clopidogrel 600 mg) nach Klinikprotokoll, meist erst im Katheterlabor',
-      'Morphin 2–5 mg i.v. titriert bei starken Schmerzen/Lungenödem; Furosemid 20–40 mg i.v. beim Lungenödem',
+      'Morphin 2–5 mg i.v. titriert bei starken Schmerzen/Lungenödem; Furosemid 40 mg i.v. beim Lungenödem (bei Vorbehandlung doppelte orale Tagesdosis, ESC 2026)',
       'Alteplase (rt-PA) beim ischämischen Schlaganfall 0,9 mg/kg (max. 90 mg), 10 % als Bolus, Rest über 60 min',
       'Tranexamsäure 1 g i.v. über 10 min (+ 1 g über 8 h) bei schwerer Blutung/Trauma – möglichst innerhalb von 3 h',
       'Antidote: Protamin (1 mg pro 100 IE Heparin), Vitamin K + PPSB (Phenprocoumon), Idarucizumab 5 g (Dabigatran), PPSB (Faktor-Xa-Hemmer; Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027)'
@@ -88,7 +89,8 @@ STUDY_CONTENT.add({
     'RR': 'Blutdruck (nach Riva-Rocci).',
     'VT': 'Ventrikuläre Tachykardie.',
     'ERC': 'European Resuscitation Council: europäischer Rat, der die Leitlinien zur Reanimation und zu Notfällen mit Rhythmusstörungen herausgibt.',
-    'QRS': 'Kammerkomplex im EKG. Schmal heißt: normaler Weg in die Kammern. Breit heißt: Der Reiz entsteht tief in der Kammer oder läuft einen Umweg.'
+    'QRS': 'Kammerkomplex im EKG. Schmal heißt: normaler Weg in die Kammern. Breit heißt: Der Reiz entsteht tief in der Kammer oder läuft einen Umweg.',
+    'ESC': 'European Society of Cardiology: Europäische Gesellschaft für Kardiologie; ihre Leitlinien gelten auch in Deutschland als Standard.'
   },
   flashcards: [
     { q: 'Adrenalin bei Anaphylaxie: Dosis und Weg?', a: '0,5 mg i.m. in den lateralen Oberschenkel (Kinder 0,01 mg/kg), wiederholbar nach 5 min.' },

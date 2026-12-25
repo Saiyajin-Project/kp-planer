@@ -236,7 +236,7 @@ STUDY_CONTENT.add({
     'EKG': 'Elektrokardiogramm: Ableitung der elektrischen Herzaktivität.',
     'EMG': 'Elektromyogramm: Ableitung der Muskelaktivität; im Schlaflabor z. B. Kinn- und Beinmuskeln.',
     'EOG': 'Elektrookulogramm: Ableitung der Augenbewegungen; erkennt den REM-Schlaf.',
-    'HFrEF': 'Heart Failure with reduced Ejection Fraction: Herzinsuffizienz mit eingeschränkter Pumpleistung (EF ≤ 40 %).',
+    'HFrEF': 'Heart Failure with reduced Ejection Fraction: Herzinsuffizienz mit eingeschränkter Pumpleistung (EF unter 50 %, ESC 2026; früher ≤ 40 %).',
     'HNO': 'Hals-Nasen-Ohren-Heilkunde.',
     'KHK': 'Koronare Herzkrankheit: Verengung der Herzkranzgefäße durch Arteriosklerose.',
     'NIV': 'Nicht-invasive Beatmung: Beatmung über eine dicht sitzende Maske statt über einen Tubus; der Patient bleibt wach und kann sprechen.',

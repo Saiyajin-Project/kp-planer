@@ -324,7 +324,7 @@ STUDY_CONTENT.add({
     "EPU": "Elektrophysiologische Untersuchung: Katheter im Herzen leiten Signale ab und lösen Rhythmusstörungen gezielt aus, um sie zu lokalisieren und meist gleich zu abladieren.",
     "ESC": "European Society of Cardiology: europäische Fachgesellschaft, deren Leitlinien in Deutschland meist übernommen werden.",
     "FBI": "Merkwort „fast, broad, irregular“ (schnell, breit, unregelmäßig) für Vorhofflimmern über eine Zusatzbahn beim WPW-Syndrom.",
-    "HFrEF": "Herzinsuffizienz mit reduzierter Ejektionsfraktion (LVEF ≤ 40 %).",
+    "HFrEF": "Herzinsuffizienz mit reduzierter Ejektionsfraktion (LVEF unter 50 %, ESC 2026; früher ≤ 40 %).",
     "IMC": "Intermediate Care: Überwachungsstation zwischen Normal- und Intensivstation.",
     "ITS": "Intensivstation.",
     "LVEF": "Linksventrikuläre Ejektionsfraktion: Anteil des Kammerblutes, der pro Schlag ausgeworfen wird (normal ≥ 50 %).",
