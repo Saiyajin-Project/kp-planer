@@ -1,14 +1,135 @@
 STUDY_CONTENT.add({
   units: ['varikosis'],
   title: 'Varikosis und chronisch-venöse Insuffizienz',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-25',
+  tiefe: 'voll',
   guidelines: [
-    'S2k-Leitlinie Diagnostik und Therapie der Varikose (AWMF 037-018, DGP 2019)',
+    'S2k-Leitlinie Diagnostik und Therapie der Varikose (AWMF 037-018, DGP 2019, in Überarbeitung)',
+    'S2k-Leitlinie Kompressionstherapie der Extremitäten (AWMF 037-005, Version 5.1, 2026)',
+    'S2k-Leitlinie Diagnostik und Therapie des Ulcus cruris venosum (AWMF 037-009, 2024)',
     'ESVS Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs (ESVS 2022)',
     'S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002, 2023)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 119–120', 'Lernkarten S. 285–290'],
+  sources: ['Amboss-Zusammenfassung S. 119–120', 'Lernkarten S. 285–290', 'Lehrbuch KP Medizin S. 160'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Eine Verkäuferin zeigt Ihnen abends ihre dicken Knöchel und geschlängelte blaue Venen: „Das ist doch nur kosmetisch, oder?“ Nicht immer.</p>
+<ul><li><b>Varikosis</b> (Krampfadern): Oberflächliche Beinvenen sind erweitert und geschlängelt, weil ihre Klappen undicht sind.</li>
+<li><b>Chronisch-venöse Insuffizienz (CVI):</b> Der gestaute Abfluss hat Gewebe und Haut geschädigt: Ödem, braune Haut, zuletzt das offene Bein (<b>Ulcus cruris venosum</b>).</li></ul>
+<p class="kt"><b>Merke:</b> Varikosis = kranke Vene. CVI = kranke Haut durch den dauerhaft hohen Venendruck.</p>` },
+    { h: '2. Grundlagen', html: `<table><tr><th>Vene</th><th>Verlauf</th><th>Nachbarnerv</th></tr>
+<tr><td><b>V. saphena magna</b></td><td>Innenknöchel → Innenseite des Beins → Leiste, mündet in die V. femoralis</td><td>N. saphenus</td></tr>
+<tr><td><b>V. saphena parva</b></td><td>Außenknöchel → Wade → Kniekehle, mündet in die V. poplitea</td><td>N. suralis</td></tr>
+<tr><td><b>Perforansvenen</b></td><td>Verbinden oberflächliche und tiefe Venen durch die Faszie</td><td>–</td></tr></table>
+<ul><li>Etwa 90 % des Blutes fließen über die <b>tiefen</b> Venen ab. Darum darf man eine kranke oberflächliche Vene ausschalten.</li>
+<li>Die <b>Wadenmuskelpumpe</b> drückt das Blut beim Gehen nach oben, die <b>Klappen</b> verhindern den Rückfluss.</li>
+<li>Der Mündungsbogen der Stammvene heißt <b>Crosse</b>. In der Leiste münden dort mehrere Äste sternförmig: der <b>Venenstern</b>.</li></ul>
+<p class="kt"><b>Merke:</b> Gesundes Blut fließt von außen nach innen und von unten nach oben. Bei Varikosis fällt es zurück.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<table><tr><th></th><th>Primäre Varikosis (ca. 70 %)</th><th>Sekundäre Varikosis (ca. 30 %)</th></tr>
+<tr><td><b>Ursache</b></td><td>Schwache Venenwand und Klappen</td><td>Tiefer Abfluss gestört, meist nach Thrombose (postthrombotisches Syndrom)</td></tr>
+<tr><td><b>Tiefe Venen</b></td><td>Offen</td><td>Eng, verschlossen oder Klappen zerstört</td></tr>
+<tr><td><b>Folge</b></td><td>Ausschalten möglich</td><td>Varizen können Umgehungskreisläufe sein: erhalten</td></tr></table>
+<p><b>Risikofaktoren:</b> Familie, Alter, weibliches Geschlecht, Schwangerschaften, Übergewicht, langes Stehen oder Sitzen.</p>
+<p><b>Vom Druck zum Ulkus:</b></p>
+<ol><li>Undichte Klappen → Druck in den Beinvenen bleibt auch beim Gehen hoch (venöse Hypertonie).</li>
+<li>Kapillaren werden undicht: Wasser tritt aus → <b>Ödem</b>.</li>
+<li>Erythrozyten treten aus und zerfallen: Hämosiderin → <b>braune Haut</b>.</li>
+<li>Entzündung und Vernarbung → <b>Dermatoliposklerose</b> (harte Haut).</li>
+<li>Sauerstoff erreicht die Haut schlecht → schon ein kleiner Stoß wird zum <b>Ulkus</b>.</li></ol>
+<p class="kt"><b>Merke:</b> Die Ursache des venösen Ulkus ist der Druck, nicht die Wunde. Deshalb heilt Kompression und nicht die Salbe.</p>` },
+    { h: '4. Klinik', html: `<ul><li><b>Typisch:</b> Schwere, Spannung, Juckreiz, nächtliche Wadenkrämpfe, abends dicke Knöchel.</li>
+<li><b>Schlechter</b> bei Wärme und langem Stehen: Die Venen weiten sich, die Muskelpumpe ruht.</li>
+<li><b>Besser</b> beim Hochlagern und Gehen. Bei der arteriellen Verschlusskrankheit (pAVK) ist es umgekehrt: Gehen schmerzt.</li></ul>
+<p><b>CEAP-Klassifikation</b>, klinischer Teil (C) – international und in deutschen Leitlinien empfohlen:</p>
+<table><tr><th>CEAP</th><th>Befund</th><th>Widmer (ältere CVI-Einteilung)</th></tr>
+<tr><td><b>C0–C1</b></td><td>Nichts sichtbar; Besenreiser, retikuläre Varizen</td><td>–</td></tr>
+<tr><td><b>C2</b></td><td>Varizen</td><td>–</td></tr>
+<tr><td><b>C3</b></td><td>Ödem</td><td>I (dazu Corona phlebectatica)</td></tr>
+<tr><td><b>C4</b></td><td>a: Pigmentierung, Ekzem; b: Dermatoliposklerose, Atrophie blanche; c: Corona phlebectatica</td><td>II (Corona allein: I)</td></tr>
+<tr><td><b>C5</b></td><td>Abgeheiltes Ulkus</td><td>III</td></tr>
+<tr><td><b>C6</b></td><td>Offenes (florides) Ulkus</td><td>III</td></tr></table>
+<p class="kt"><b>Merke:</b> C2 Varizen, C3 Ödem, C4 Haut, C5 Ulkus zu, C6 Ulkus offen. Ab C3 spricht man von CVI.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann haben Sie die Krampfadern? Wann sind die Beine am schlimmsten?“</td><td>Abends und im Stehen: venös</td></tr>
+<tr><td>„Wird es beim Gehen oder beim Hochlegen besser?“</td><td>Besserung: venös. Schmerz beim Gehen oder im Liegen: arteriell</td></tr>
+<tr><td>„Ist das Bein <b>plötzlich</b> dicker geworden? Haben Sie Luftnot?“</td><td>Tiefe Venenthrombose (TVT), Lungenembolie</td></tr>
+<tr><td>„Hatten Sie schon eine Thrombose oder lag das Bein im Gips?“</td><td>Sekundäre Varikosis</td></tr>
+<tr><td>„Hatten Sie schon offene Stellen, Blutungen oder einen harten, roten Strang?“</td><td>Komplikationen</td></tr>
+<tr><td>„Haben Ihre Eltern Krampfadern? Wie viele Schwangerschaften? Was arbeiten Sie?“</td><td>Risikofaktoren</td></tr>
+<tr><td>„Rauchen Sie? Diabetes? Herzschwäche?“</td><td>Darf ich komprimieren?</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner oder Hormone? Allergien?“</td><td>Eingriff und Sklerosierung planen</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer nach früherer Thrombose fragen. Die Antwort entscheidet, ob die Varizen entfernt werden dürfen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Im Stehen ansehen:</b> Schuhe, Socken und Hose aus, beide Beine von vorn und hinten. Im Liegen laufen Varizen leer und werden übersehen.</li>
+<li><b>Haut prüfen:</b> Knöchel, Innenseite des Unterschenkels, Fußrand. Braune Flecken, Ekzem, weiße Narben, Ulkus?</li>
+<li><b>Tasten:</b> Daumen 10 Sekunden auf das Schienbein drücken. Bleibt eine Delle, ist es ein Ödem. Harter, schmerzhafter Strang: Varikophlebitis.</li>
+<li><b>Pulsstatus</b> an Leiste, Kniekehle, Innenknöchel und Fußrücken, weil Kompression bei schlechter arterieller Durchblutung gefährlich ist.</li>
+<li><b>Ulkus beschreiben:</b> Ort, Größe in cm, Rand, Grund, Sekret, Schmerz; Foto mit Einverständnis.</li></ol>
+<p><b>Für die Prüfung:</b> zwei alte Tests mit Stauschlauch, heute durch Ultraschall ersetzt.</p>
+<table><tr><th>Test</th><th>So geht es</th><th>Krankhaft</th></tr>
+<tr><td><b>Trendelenburg</b></td><td>Bein im Liegen hoch, Venen ausstreichen, Oberschenkel stauen, aufstehen lassen</td><td>Rasche Füllung <b>trotz Stau</b>: Perforansvenen undicht. Füllung von oben <b>nach Lösen</b>: Mündungsklappe undicht</td></tr>
+<tr><td><b>Perthes</b></td><td>Im Stehen stauen, umhergehen lassen</td><td>Varizen <b>leeren sich nicht</b>: tiefe Venen nicht durchgängig</td></tr></table>
+<p class="kt"><b>Merke:</b> Trendelenburg prüft die Klappen, Perthes die tiefen Venen („P wie Passage“).</p>` },
+    { h: '7. Diagnostik', html: `<ul><li><b>Farbkodierte Duplexsonographie</b> (Goldstandard): Der Arzt drückt im Stehen die Wade und lässt los. Fließt das Blut in der Stammvene länger als 0,5 Sekunden zurück, besteht ein <b>Reflux</b>.</li>
+<li><b>Drei Fragen an den Ultraschall:</b> Wo beginnt der Reflux, wo endet er? Sind die tiefen Venen offen? Gibt es Thromben?</li>
+<li><b>Knöchel-Arm-Index (ABI)</b> bei Ulkus oder unsicheren Pulsen: Knöcheldruck geteilt durch Oberarmdruck. Normal 0,9–1,3; über 1,3 bei verkalkten Arterien (oft Diabetes) nicht verwertbar.</li>
+<li><b>CT- oder MR-Phlebographie</b> nur bei Sonderfragen, z. B. Verschluss der Beckenvenen.</li>
+<li><b>Bei Ulkus:</b> Blutbild, HbA1c, Eiweiß. Abstrich nur bei Infektzeichen, denn Bakterien liegen auf jeder chronischen Wunde.</li></ul>
+<p><b>Stammvarikosis nach Hach</b> (V. saphena magna) beschreibt, wie weit der Reflux reicht: I Leiste, II Oberschenkel, III unterhalb des Knies, IV Knöchel. Behandelt wird nur der kranke Abschnitt.</p>
+<p class="kt"><b>Merke:</b> Keine Kompression ohne Pulse (oder ABI), kein Eingriff ohne Duplexsonographie.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Zuerst das Ulkus am Bein, danach das dicke Bein:</p>
+<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Venöses Ulkus</b></td><td>Oberhalb des Innenknöchels, flach, nässend, unregelmäßig, meist wenig Schmerz, braune Haut</td><td>ABI, Duplex, Kompression</td></tr>
+<tr><td><b>Arterielles Ulkus</b></td><td>Zehen, Fußrand, Außenknöchel; wie ausgestanzt, trocken, sehr schmerzhaft, Pulse fehlen</td><td>Gefäßchirurgie, Revaskularisation</td></tr>
+<tr><td><b>Diabetisches Fußulkus</b></td><td>Fußsohle an Druckstellen, schmerzlos, Haut warm</td><td>Druckentlastung, Monofilament</td></tr>
+<tr><td><b>Hautkrebs im Ulkus</b></td><td>Heilt trotz Therapie nicht, wulstiger Rand</td><td>Biopsie</td></tr>
+<tr><td><b>TVT</b></td><td>Schwellung über Stunden bis Tage, einseitig</td><td>Wells-Score, Ultraschall</td></tr>
+<tr><td><b>Erysipel</b></td><td>Einseitig, scharf rot, warm, Fieber (Stauungsekzem: juckt, kein Fieber)</td><td>Penicillin</td></tr>
+<tr><td><b>Herzinsuffizienz</b></td><td>Beide Beine, Luftnot, gestaute Halsvenen</td><td>NT-proBNP, Echokardiographie</td></tr>
+<tr><td><b>Lymphödem</b></td><td>Fußrücken und Zehen dick, Hautfalte an der Zehe nicht abhebbar</td><td>Entstauungstherapie</td></tr></table>
+<p class="kt"><b>Merke:</b> Innenknöchel, nass, wenig Schmerz = venös. Zehe, trocken, „Aua“ = arteriell. Gemischte Ulzera gibt es, daher immer ABI.</p>` },
+    { h: '9. Therapie', html: `<p><b>Basis für alle: den Venendruck senken.</b></p>
+<ul><li><b>Kompression:</b> zuerst Binden, bis das Ödem weg ist, dann Strümpfe nach Maß, meist Klasse II (23–32 mmHg). Der Druck nimmt vom Fuß nach oben ab, so wird Blut herzwärts geschoben.</li>
+<li><b>Alltag:</b> gehen, Wade trainieren, hochlagern, abnehmen; langes Stehen, Sitzen und Hitze meiden.</li>
+<li><b>Kein Diuretikum</b> gegen venöse Ödeme: Es entwässert den Körper, beseitigt aber den Druck nicht.</li></ul>
+<p><b>Keine Kompression bei:</b></p>
+<ul><li>fortgeschrittener pAVK: ABI &lt; 0,5, Knöcheldruck &lt; 60 mmHg oder Zehendruck &lt; 30 mmHg,</li>
+<li>dekompensierter Herzinsuffizienz,</li>
+<li>septischer Phlebitis,</li>
+<li>Phlegmasia coerulea dolens.</li></ul>
+<p>Vorsicht bei Gefühlsstörung (Diabetes): Der Patient spürt Druckstellen nicht.</p>
+<p><b>Die kranke Vene ausschalten</b> – bei Beschwerden, Hautschäden oder Komplikationen und offenen tiefen Venen:</p>
+<table><tr><th>Verfahren</th><th>Wofür?</th><th>Risiken, Kontraindikationen</th></tr>
+<tr><td><b>Endovenöse thermische Ablation</b> (Laser, Radiofrequenz)</td><td>Stammvarikosis; erste Wahl laut ESVS 2022</td><td>Gerinnsel an der Mündung, Taubheit, Verbrennung; nicht bei akuter TVT</td></tr>
+<tr><td><b>Crossektomie + Stripping</b></td><td>Stammvarikosis, z. B. sehr weite Vene</td><td>Hämatom, Infektion, Lymphfistel, Nervenschaden; nicht bei akuter TVT, pAVK ab Stadium III, Schwangerschaft</td></tr>
+<tr><td><b>Miniphlebektomie</b></td><td>Seitenäste</td><td>Bluterguss</td></tr>
+<tr><td><b>Sklerotherapie</b> mit Polidocanol (höchstens 2 mg/kg am Tag)</td><td>Besenreiser, kleine Varizen, Rückfälle; als Schaum auch Stammvenen</td><td>Braune Flecken, Allergie, TVT; nicht bei akuter Thrombose, Infektion; Schaum nicht bei symptomatischem offenem Foramen ovale</td></tr></table>
+<p><b>Leitlinien unterscheiden sich:</b> ESVS 2022 bevorzugt die Hitzeverfahren. Die deutsche S2k-Leitlinie (2019, in Überarbeitung) nennt mehrere Verfahren; entscheidend sind Befund und Patientenwunsch.</p>
+<p><b>Ulcus cruris venosum:</b> Kompression, Gehtraining, Beläge entfernen (vorher Lidocain-Prilocain-Creme), feucht verbinden. Reflux früh ausschalten. Antibiotika nur bei Infektion mit Rötung, Überwärmung, Eiter oder Fieber.</p>
+<p class="kt"><b>Merke:</b> Kompression behandelt den Druck, der Eingriff den Reflux. Nur bei offenen tiefen Venen eingreifen.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Hausarzt</b> untersucht, tastet Pulse und überweist zum Phlebologen oder Gefäßchirurgen.</li>
+<li><b>Gefäßsprechstunde:</b> Duplexsonographie. Der Arzt notiert CEAP-Stadium, Refluxstrecke und Zustand der tiefen Venen.</li>
+<li><b>Rezept</b> für Strümpfe: Klasse, Länge, Anzahl, Diagnose. Das Sanitätshaus misst morgens am entstauten Bein.</li>
+<li><b>Aufklärung</b> spätestens am Vortag: Rückfall, Thrombose, Nervenschaden, Blutung, Alternativen.</li>
+<li><b>Eingriff</b> meist ambulant. Varizen vorher <b>im Stehen anzeichnen</b>. Danach sofort gehen, einige Tage Kompression; Thromboseprophylaxe nach persönlichem Risiko.</li>
+<li><b>Ulkus:</b> Wundexperten der Pflege einbeziehen, Verbandplan und Fotos in die Akte, ambulanten Pflegedienst für Verbände organisieren.</li></ol>
+<p><b>Patientengerecht:</b> „Die Klappen Ihrer Beinvenen schließen nicht mehr. Das Blut sackt nach unten und staut sich. Der Strumpf drückt es wieder hoch. Ziehen Sie ihn morgens vor dem Aufstehen an.“</p>
+<p><b>Oberarzt anrufen</b> bei fehlenden Pulsen, Verdacht auf TVT, Thrombus nahe der Mündung, nicht stillbarer Blutung oder Fieber mit Wundinfektion.</p>
+<p class="kt"><b>Merke:</b> Dokumentieren Sie den Pulsstatus vor jeder Kompression. Das schützt den Patienten und Sie.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p>Eine 70-Jährige steht in einer Blutlache in der Dusche, aus dem Knöchel spritzt es. Was tun Sie zuerst?</p>
+<table><tr><th>Situation</th><th>Handeln und Warum</th></tr>
+<tr><td><b>Varizenblutung</b></td><td>Hinlegen, Bein hoch, direkt abdrücken, Druckverband. <b>Nicht abbinden</b>, das steigert den Venendruck. Dann Kreislauf, Hb, Blutverdünner prüfen; selten Umstechung</td></tr>
+<tr><td><b>Varikophlebitis</b> (roter, harter Strang)</td><td>Ultraschall: Länge, Abstand zur tiefen Vene. Gehen, Kühlen, Kompression, Ibuprofen. Ab 5 cm Fondaparinux 2,5 mg s.c. 1×/d für 45 Tage. Unter 3 cm zur Mündung: behandeln wie TVT</td></tr>
+<tr><td><b>TVT, Lungenembolie</b></td><td>Dickes Bein oder Luftnot: sofort abklären, siehe Paket „Tiefe Beinvenenthrombose“</td></tr>
+<tr><td><b>Ulkus heilt nach etwa 3 Monaten nicht</b></td><td>Kompression wirklich getragen? Arterien, Infekt, Diabetes prüfen; Biopsie wegen Hautkrebs</td></tr></table>
+<p>Fondaparinux wird über die Niere ausgeschieden: unter 20 ml/min Kreatinin-Clearance nicht geben. Nicht zusammen mit Ibuprofen auf Dauer, sonst steigt das Blutungsrisiko.</p>
+<p class="kt"><b>Merke:</b> Blutende Krampfader: hinlegen, hochlagern, drücken. Nie abbinden.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → primär oder sekundär → Untersuchung im Stehen → Pulse, ABI → Duplex → CEAP → Kompression → Eingriff bei offenen tiefen Venen → Komplikationen.</p>
+<ul><li>„Warum vor dem Stripping die tiefen Venen prüfen?“ – Sind sie verschlossen, sind die Varizen der letzte Abfluss.</li>
+<li>„Wo liegt das venöse Ulkus und warum?“ – Oberhalb des Innenknöchels, dort ist der Druck über die Perforansvenen am höchsten.</li>
+<li>„Welche Nerven sind gefährdet?“ – Magna: N. saphenus. Parva: N. suralis.</li></ul>
+<p><b>Häufige Fehler:</b> im Liegen untersuchen, Pulse vergessen, Trendelenburg und Perthes vertauschen, Blutung abbinden.</p>
+<p class="kt"><b>Merke:</b> Stehen → Pulse → Duplex → Kompression → Reflux ausschalten.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABI</dt><dd>Ankle-Brachial-Index, Knöchel-Arm-Index</dd><dt>CEAP</dt><dd>Clinic, Etiology, Anatomy, Pathophysiology</dd><dt>CT</dt><dd>Computertomographie</dd><dt>CVI</dt><dd>chronisch-venöse Insuffizienz</dd><dt>ESVS</dt><dd>European Society for Vascular Surgery</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>HbA1c</dt><dd>Langzeitblutzucker</dd><dt>MR</dt><dd>Magnetresonanz</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>Herzmarker bei Herzinsuffizienz</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>s.c.</dt><dd>subkutan</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
+  ],
   summary: [
     { h: 'Definition & Ätiologie', points: [
       'Varikosis: geschlängelte, sackförmig erweiterte oberflächliche Venen durch Klappeninsuffizienz mit Reflux; chronisch-venöse Insuffizienz (CVI): Haut- und Gewebeveränderungen durch dauerhafte venöse Hypertonie',
@@ -36,9 +157,9 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie', points: [
       'Basis: Kompressionstherapie (initial Bandagen zur Entstauung, dann medizinische Kompressionsstrümpfe, meist Klasse II), Bewegung/Venengymnastik, Beine hochlagern, Gewicht reduzieren; manuelle Lymphdrainage bei Ödem',
-      'Kontraindikationen der Kompression: fortgeschrittene pAVK (z. B. ABI < 0,5 oder Knöcheldruck < 60 mmHg), dekompensierte Herzinsuffizienz, Phlegmasia coerulea dolens, septische Phlebitis',
+      'Kontraindikationen der Kompression: fortgeschrittene pAVK (ABI < 0,5, Knöcheldruck < 60 mmHg oder Zehendruck < 30 mmHg), dekompensierte Herzinsuffizienz, Phlegmasia coerulea dolens, septische Phlebitis',
       'Endovenöse thermische Ablation (Radiofrequenz, Laser) der insuffizienten Stammvene: laut ESVS 2022 Verfahren der ersten Wahl bei Stammvarikosis; Alternativen: nicht-thermische Verfahren (Cyanoacrylat-Kleber, Schaumsklerosierung)',
-      'Offene OP: Crossektomie (Ligatur der V. saphena magna am Venenstern bzw. der V. saphena parva in der Kniekehle) + Stripping des insuffizienten Abschnitts + Seitenastexhairese (Miniphlebektomie); gleichwertig in der deutschen S2k-Leitlinie',
+      'Offene OP: Crossektomie (Ligatur der V. saphena magna am Venenstern bzw. der V. saphena parva in der Kniekehle) + Stripping des insuffizienten Abschnitts + Seitenastexhairese (Miniphlebektomie); auch in der deutschen S2k-Leitlinie eine gültige Option',
       'Sklerotherapie (Polidocanol, flüssig oder als Schaum): Besenreiser, retikuläre Varizen, Seitenäste, Rezidive',
       'Voraussetzung jeder Ausschaltung oberflächlicher Varizen: durchgängiges tiefes Venensystem; bei sekundärer Varikosis Zurückhaltung'
     ] },
@@ -55,7 +176,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Amboss/Lernkarte nennen Crossektomie/Stripping als Standard – laut ESVS 2022 ist die endovenöse thermische Ablation bei Stammvarikosis erste Wahl; die deutsche S2k-Leitlinie (2019) wertet OP und Ablation als gleichwertige Optionen.', ref: 'ESVS 2022; AWMF 037-018 (2019)' },
+    { text: 'Amboss/Lernkarte nennen Crossektomie/Stripping als Standard – laut ESVS 2022 ist die endovenöse thermische Ablation bei Stammvarikosis erste Wahl; die deutsche S2k-Leitlinie (2019, in Überarbeitung) führt Operation und Ablation als Optionen; Befund und Patientenwunsch entscheiden.', ref: 'ESVS 2022; AWMF 037-018 (2019)' },
     { text: 'Varikophlebitis: nicht nur Kühlen – Duplexsonographie und bei ausgedehntem Befund (≥ 5 cm) Fondaparinux prophylaktisch für 45 Tage.', ref: 'AWMF 065-002 (2023)' }
   ],
   notes: {
@@ -130,7 +251,16 @@ STUDY_CONTENT.add({
     'S2k-Leitlinie': 'Deutsche Leitlinie, bei der sich Experten in einem geregelten Verfahren geeinigt haben (k = konsensbasiert). Bei S3 kommt eine systematische Auswertung der Studien dazu.',
     'TVT': 'Tiefe Venenthrombose: Blutgerinnsel in einer tiefen Beinvene. Gefährlich, weil es in die Lunge wandern und eine Lungenembolie auslösen kann.',
     'NSAR': 'Nichtsteroidale Antirheumatika, z. B. Ibuprofen oder Diclofenac. Sie hemmen Schmerz und Entzündung. Zusammen mit Gerinnungshemmern steigt das Blutungsrisiko, bei Nierenschwäche und Magenulkus sind sie zu meiden.',
-    's.c.': 'Subkutan: Spritze unter die Haut, meist in Bauchfalte oder Oberschenkel. Viele Patienten lernen, sich selbst zu spritzen.'
+    's.c.': 'Subkutan: Spritze unter die Haut, meist in Bauchfalte oder Oberschenkel. Viele Patienten lernen, sich selbst zu spritzen.',
+    'Wadenmuskelpumpe': 'Beim Gehen drückt die Wadenmuskulatur die tiefen Venen zusammen und schiebt das Blut nach oben. Bei jedem Schritt sinkt der Venendruck am Knöchel. Wer nur steht, schaltet diese Pumpe ab.',
+    'Lidocain-Prilocain-Creme': 'Betäubende Creme, die man etwa 30–60 Minuten vor der Wundreinigung aufträgt. Ohne sie ist das Entfernen von Belägen sehr schmerzhaft, und der Patient meidet den nächsten Verbandwechsel.',
+    'Miniphlebektomie': 'Erweiterte Seitenäste werden mit einem feinen Häkchen über winzige Schnitte in örtlicher Betäubung entfernt. Meist sind keine Nähte nötig.',
+    'offenem Foramen ovale': 'Kleine offene Verbindung zwischen rechtem und linkem Herzvorhof. Gasbläschen aus dem Schaum können hindurch in den Kopfkreislauf gelangen und Sehstörungen oder neurologische Ausfälle auslösen.',
+    'HbA1c': 'Zeigt den mittleren Blutzucker der letzten 2–3 Monate. Bei schlecht heilender Wunde sucht man damit einen unerkannten Diabetes.',
+    'NT-proBNP': 'Hormonvorstufe, die das Herz bei Überdehnung ausschüttet. Ein normaler Wert macht eine Herzinsuffizienz als Ursache der Beinödeme unwahrscheinlich.',
+    'Hb': 'Hämoglobin, der rote Blutfarbstoff. Nach einer Blutung sinkt der Wert erst mit Verzögerung, ein normaler Anfangswert schließt eine starke Blutung also nicht aus.',
+    'Reflux früh ausschalten': 'Eine Hitzebehandlung kurz nach Beginn der Kompression lässt das Ulkus schneller heilen, als wenn man erst die Abheilung abwartet. Die europäische Leitlinie von 2022 empfiehlt das ausdrücklich.',
+    'Gerinnsel an der Mündung': 'Nach der Hitzebehandlung kann ein Thrombus aus der verschlossenen Vene in die tiefe Vene ragen. Deshalb kontrolliert man nach einigen Tagen mit Ultraschall. Je nach Ausdehnung genügt Kontrolle oder man gibt Gerinnungshemmer.'
   },
   flashcards: [
     { q: 'Goldstandard der Diagnostik bei Varikosis?', a: 'Farbkodierte Duplexsonographie.' },
@@ -142,11 +272,43 @@ STUDY_CONTENT.add({
     { q: 'Was ist eine Crossektomie?', a: 'Ligatur und Durchtrennung der V. saphena magna an ihrer Mündung in die V. femoralis samt Seitenästen (Venenstern).' },
     { q: 'Welcher Nerv ist beim Stripping der V. saphena parva gefährdet?', a: 'N. suralis.' },
     { q: 'Therapie der oberflächlichen Venenthrombose ≥ 5 cm, > 3 cm von der Mündung?', a: 'Fondaparinux 2,5 mg s.c. einmal täglich für 45 Tage plus Kompression.' },
-    { q: 'Was ist eine Corona phlebectatica paraplantaris?', a: 'Kranzförmige Venenerweiterungen am Fußrand – frühes CVI-Zeichen.' }
+    { q: 'Was ist eine Corona phlebectatica paraplantaris?', a: 'Kranzförmige Venenerweiterungen am Fußrand – frühes CVI-Zeichen.' },
+    { q: 'Warum entsteht bei CVI braune Haut am Unterschenkel?', a: 'Der hohe Venendruck presst Erythrozyten aus den Kapillaren. Sie zerfallen, Hämosiderin bleibt in der Haut.' },
+    { q: 'Primäre oder sekundäre Varikosis: Bei welcher darf man die Varizen ausschalten?', a: 'Bei der primären, denn die tiefen Venen sind offen. Bei der sekundären können Varizen der nötige Umgehungsweg sein.' },
+    { q: 'Warum untersucht man Varizen im Stehen?', a: 'Im Liegen fließt das Blut ab, die Varizen leeren sich und werden übersehen.' },
+    { q: 'Welche zwei Druckwerte verbieten eine normale Kompression?', a: 'Knöchel-Arm-Index unter 0,5 oder Knöcheldruck unter 60 mmHg.' },
+    { q: 'Wann besteht im Duplex ein Reflux der Stammvene?', a: 'Wenn das Blut nach Loslassen der Wade länger als 0,5 Sekunden zurückfließt.' },
+    { q: 'Erste Maßnahmen bei blutender Krampfader?', a: 'Hinlegen, Bein hochlagern, direkt abdrücken, Druckverband. Nicht abbinden.' },
+    { q: 'Nenne zwei absolute Kontraindikationen für das Stripping.', a: 'Akute tiefe Venenthrombose und pAVK ab Stadium III; auch in der Schwangerschaft operiert man nicht elektiv.' },
+    { q: 'Ein venöses Ulkus heilt nach etwa 3 Monaten nicht. Was tun?', a: 'Kompression, Arterien, Infektion und Diabetes prüfen und eine Biopsie entnehmen, um Hautkrebs auszuschließen.' }
   ],
   pruefung: [
     { q: 'Eine 55-jährige Verkäuferin klagt über schwere Beine und Krampfadern am linken Bein. Wie gehen Sie vor?', a: 'Ich erhebe die Anamnese mit Beschwerden, Thrombosen in der Vorgeschichte und familiärer Belastung. Ich untersuche die Patientin im Stehen, achte auf Ödeme und Hautveränderungen und erhebe den Pulsstatus. Die entscheidende Untersuchung ist die Duplexsonographie, mit der ich den Reflux in Stamm-, Seitenast- und Perforansvenen und die Durchgängigkeit der tiefen Venen beurteile. Ich klassifiziere nach CEAP. Die Basistherapie ist Kompression mit Bewegung; bei symptomatischer Stammvarikosis biete ich eine endovenöse Ablation oder eine Crossektomie mit Stripping an.' },
     { q: 'Ein Patient hat ein Ulkus oberhalb des Innenknöchels. Wie behandeln Sie es?', a: 'Ich gehe von einem Ulcus cruris venosum aus, schließe aber mit Pulsstatus und Knöchel-Arm-Index eine arterielle Komponente aus. Grundlage der Therapie ist die Kompression, da sie die venöse Hypertonie senkt. Lokal führe ich eine phasengerechte, feuchte Wundbehandlung mit Débridement durch. Liegt ein behandelbarer oberflächlicher Reflux vor, wird er ausgeschaltet, was die Abheilung beschleunigt und Rezidive senkt. Heilt das Ulkus trotz adäquater Therapie nicht ab, entnehme ich eine Biopsie, um ein Malignom auszuschließen.' },
-    { q: 'Welche Komplikationen hat eine Varikosis?', a: 'Die wichtigste chronische Komplikation ist die chronisch-venöse Insuffizienz mit Ödem, Hyperpigmentierung, Dermatoliposklerose und schließlich dem Ulcus cruris venosum. Akut kann eine Varikophlebitis auftreten, die sich in das tiefe System fortsetzen und zu Thrombose und Lungenembolie führen kann. Dünnwandige Varizen können spontan oder nach Bagatelltrauma stark bluten; dann helfen Hochlagern und Kompression. Daneben gibt es die Stauungsdermatitis mit Ekzem.' }
-  ]
+    { q: 'Welche Komplikationen hat eine Varikosis?', a: 'Die wichtigste chronische Komplikation ist die chronisch-venöse Insuffizienz mit Ödem, Hyperpigmentierung, Dermatoliposklerose und schließlich dem Ulcus cruris venosum. Akut kann eine Varikophlebitis auftreten, die sich in das tiefe System fortsetzen und zu Thrombose und Lungenembolie führen kann. Dünnwandige Varizen können spontan oder nach Bagatelltrauma stark bluten; dann helfen Hochlagern und Kompression. Daneben gibt es die Stauungsdermatitis mit Ekzem.' },
+    { q: 'Zeigen und erklären Sie den Trendelenburg- und den Perthes-Test.', a: 'Beim Trendelenburg-Test lagere ich das Bein hoch, streiche die Venen aus, staue am Oberschenkel und lasse den Patienten aufstehen. Füllen sich die Varizen trotz Stau rasch, sind die Perforansvenen undicht. Füllen sie sich erst nach dem Lösen schnell von oben, ist die Mündungsklappe undicht. Beim Perthes-Test staue ich im Stehen und lasse den Patienten gehen. Leeren sich die Varizen nicht, sind die tiefen Venen nicht durchgängig. Heute entscheidet die Duplexsonographie, weil sie genauer ist.' },
+    { q: 'Wie klären Sie eine Patientin über das Stripping der V. saphena magna auf?', a: 'Ich erkläre zuerst den Grund: Die Vene ist undicht, das Blut staut sich und schädigt auf Dauer die Haut. Dann beschreibe ich den Eingriff: Über einen Schnitt in der Leiste wird die Vene an der Mündung unterbunden und der kranke Abschnitt herausgezogen. Das Blut fließt danach über die gesunden tiefen Venen ab. Als Risiken nenne ich Bluterguss, Infektion, Lymphfistel, Taubheit am Innenknöchel, Thrombose, Lungenembolie und Rückfall. Ich nenne auch die Alternativen Kompression, Laser oder Radiofrequenz und Sklerosierung. Das Gespräch führe ich spätestens am Vortag, frage nach offenen Punkten und dokumentiere es.' },
+    { q: 'Wann ist eine Kompressionstherapie gefährlich, und wie schützen Sie den Patienten?', a: 'Gefährlich ist sie bei fortgeschrittener pAVK, weil der äußere Druck die letzte Durchblutung abdrücken kann. Auch bei dekompensierter Herzinsuffizienz, septischer Phlebitis und Phlegmasia coerulea dolens komprimiere ich nicht. Vorher taste ich die Fußpulse und messe bei Unsicherheit den Knöchel-Arm-Index. Grenzwerte sind ein Index unter 0,5 oder ein Knöcheldruck unter 60 mmHg. Bei Neuropathie polstere ich Knochenvorsprünge und kontrolliere die Haut engmaschig. Bei Schmerz, Blässe oder Taubheit muss der Verband sofort ab.' }
+  ],
+  mcqs: [
+    { q: 'Eine 62-jährige Raucherin hat ein schmerzhaftes Ulkus am Außenknöchel. Die Fußpulse sind nicht tastbar. Was ist der nächste Schritt?', options: ['Kompressionsverband mit starkem Druck', 'Knöchel-Arm-Index messen', 'Crossektomie und Stripping', 'Antibiotikum für 10 Tage'], answer: 1, explain: 'B richtig: Ort, Schmerz und fehlende Pulse sprechen für eine arterielle Ursache; der Index misst die Durchblutung. A falsch: Starker Druck kann bei schwerer pAVK eine Nekrose verursachen; erst messen, dann entscheiden. C falsch: Der Eingriff behandelt Venenreflux, nicht Arterien. D falsch: Ohne Infektzeichen hilft kein Antibiotikum, richtig wäre die Revaskularisation. Merkhilfe: Erst Puls, dann Strumpf.' },
+    { q: 'Beim Perthes-Test bleiben die Varizen trotz Gehen prall gefüllt. Was bedeutet das?', options: ['Die Mündungsklappe der V. saphena magna ist undicht', 'Die tiefen Venen sind vermutlich nicht durchgängig', 'Der Befund ist normal', 'Es liegt eine pAVK vor'], answer: 1, explain: 'B richtig: Die Muskelpumpe kann das Blut nicht in die Tiefe abgeben, also Verdacht auf einen tiefen Verschluss. A falsch: Das zeigt der Trendelenburg-Test nach Lösen des Stauschlauchs. C falsch: Normal leeren sich die Varizen beim Gehen. D falsch: Arterien prüft man mit Puls und Knöchel-Arm-Index. Merkhilfe: P wie Perthes und Passage der tiefen Venen.' },
+    { q: 'Eine 70-jährige Frau blutet stark aus einer geplatzten Krampfader am Knöchel. Was tun Sie zuerst?', options: ['Oberschenkel fest abbinden', 'Hinlegen, Bein hochlagern und direkt abdrücken', 'Notfall-Stripping vorbereiten', 'Fondaparinux spritzen'], answer: 1, explain: 'B richtig: Hochlagern senkt den Venendruck, direkter Druck verschließt die Stelle. A falsch: Abbinden staut das venöse Blut, der Druck und die Blutung nehmen zu. C falsch: Die Blutung steht fast immer durch Druck; den Reflux saniert man später geplant. D falsch: Ein Gerinnungshemmer verstärkt die Blutung; er gehört zur Varikophlebitis. Merkhilfe: Vene blutet = hoch und drücken.' },
+    { q: 'Ein Patient hat Krampfadern nach einer alten Beinvenenthrombose. Der Duplex zeigt eine verschlossene V. femoralis. Welche Behandlung ist richtig?', options: ['Stripping der V. saphena magna', 'Laserablation der V. saphena magna', 'Kompression nach Prüfung der Pulse', 'Schaumsklerosierung aller Varizen'], answer: 2, explain: 'C richtig: Kompression senkt den Venendruck, ohne den Umgehungsweg zu zerstören; vorher Pulse prüfen. A, B und D falsch: Alle drei schalten oberflächliche Venen aus. Weil die tiefe Vene verschlossen ist, fließt das Blut gerade über sie ab, das Bein würde stärker anschwellen. Richtig wären sie bei offenen tiefen Venen. Merkhilfe: Umleitung nie sperren, solange die Hauptstraße zu ist.' },
+    { q: 'Eine 50-jährige Frau hat einen 7 cm langen, schmerzhaften, thrombosierten Strang der V. saphena magna am Unterschenkel, weit entfernt von der Mündung. Die tiefen Venen sind frei, die Nierenfunktion ist normal. Was ist richtig?', options: ['Nur kühlen, keine weitere Therapie', 'Bettruhe für eine Woche', 'Fondaparinux 2,5 mg s.c. täglich für 45 Tage und Kompression', 'Penicillin für 10 Tage'], answer: 2, explain: 'C richtig: Ab 5 cm Länge schützt die prophylaktische Dosis vor dem Wachstum in die tiefen Venen. A falsch: Kühlen lindert nur und reicht bei dieser Länge nicht. B falsch: Bettruhe fördert Thrombosen, Gehen ist richtig. D falsch: Die Entzündung ist meist steril; Penicillin gehört zum Erysipel. Merkhilfe: 5 cm lang = 45 Tage spritzen, unter 3 cm zur Mündung = wie TVT.' }
+  ],
+  fall: {
+    titel: 'Offenes Bein seit zehn Wochen – Ulcus cruris venosum bei Stammvarikosis',
+    grund: 'Frau B., 58 Jahre, Verkäuferin, kommt mit Überweisung vom Hausarzt in die gefäßchirurgische Sprechstunde, weil eine Wunde am linken Innenknöchel seit zehn Wochen nicht heilt.',
+    anamnese: '„Wie ist die Wunde entstanden?“ – „Ich habe mich am Regal gestoßen. Es war nur ein Kratzer.“ „Tut sie weh?“ – „Kaum, aber sie nässt.“ „Wann sind die Beine am schlimmsten?“ – „Abends nach der Arbeit. Hochlegen hilft.“ „Haben Sie beim Gehen Schmerzen in der Wade?“ – „Nein.“ „Hatten Sie schon eine Thrombose?“ – „Nein.“ „Ist das Bein plötzlich dicker geworden, haben Sie Luftnot oder Fieber?“ – „Nein.“ „Wie wurde die Wunde bisher behandelt?“ – „Mit Salbe und Pflaster. Einen Strumpf habe ich nie bekommen.“ Drei Schwangerschaften, Mutter mit Krampfadern. Bluthochdruck, Ramipril 5 mg 1×/d. Nichtraucherin, kein Diabetes, keine Allergien.',
+    befunde: 'RR 138/82 mmHg, HF 76/min, Temperatur 36,7 °C, 84 kg bei 1,66 m. Im Stehen links geschlängelte Varizen an der Innenseite von Ober- und Unterschenkel. Knöchelödem, braune Haut, verhärtetes Unterhautgewebe. Oberhalb des linken Innenknöchels ein 3 × 2 cm großes, flaches, unregelmäßig begrenztes, nässendes Ulkus mit gelblichen Belägen, Umgebung nicht überwärmt. Fußpulse beidseits tastbar. Herz und Lunge unauffällig, Halsvenen nicht gestaut.',
+    diagnostik: 'ABI links 1,05, rechts 1,08. Duplexsonographie im Stehen: Reflux der V. saphena magna links von der Leiste bis unterhalb des Knies (Hach III), 2 Sekunden nach Wadenkompression; tiefe Venen offen, kein Thrombus. Labor: Hb 13,4 g/dl, Leukozyten 7.200/µl, CRP 4 mg/l, HbA1c 5,6 %, Kreatinin 0,8 mg/dl, Albumin normal. Kein Wundabstrich, weil Infektzeichen fehlen.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Frau B., 58 Jahre alt, vorstellen, die sich mit einer seit zehn Wochen nicht heilenden Wunde am linken Innenknöchel vorgestellt hat. Sie arbeitet im Stehen, die Beine sind abends schwer und werden beim Hochlagern besser. Eine Thrombose, Luftnot und Wadenschmerzen beim Gehen verneint sie. An Vorerkrankungen besteht eine arterielle Hypertonie. Bei der Untersuchung fanden sich links eine Stammvarikose, ein Knöchelödem, braune verhärtete Haut und ein 3 × 2 cm großes, nässendes Ulkus oberhalb des Innenknöchels. Die Fußpulse waren tastbar, der Knöchel-Arm-Index betrug 1,05. Duplexsonographisch zeigte sich ein Reflux der V. saphena magna bis unterhalb des Knies bei offenen tiefen Venen. Zusammenfassend handelt es sich um ein Ulcus cruris venosum links bei primärer Stammvarikosis, CEAP C6. Ich würde sofort komprimieren, die Wunde feucht versorgen und den Reflux früh endovenös ausschalten.',
+      diagnose: 'Ulcus cruris venosum links bei primärer Stammvarikosis der V. saphena magna (Hach III), chronisch-venöse Insuffizienz CEAP C6.',
+      ddx: 'Arterielles Ulkus (spricht dagegen: Fußpulse tastbar, ABI 1,05, kaum Schmerz, Innenknöchel); diabetisches Fußulkus (HbA1c normal, nicht an der Fußsohle); infizierte Wunde oder Erysipel (keine Überwärmung, kein Fieber, CRP normal); Hautkrebs im Ulkus (kurzer Verlauf, flacher Rand; Biopsie, falls es trotz Therapie nicht heilt); Ulkus bei postthrombotischem Syndrom (keine Thrombose, tiefe Venen offen).',
+      vorgehen: 'Der Arzt untersucht zuerst im Stehen, weil Varizen im Liegen verschwinden. Befund: nässendes Ulkus, braune harte Haut, Varizen. Interpretation: lange bestehender Venendruck, also venöses Ulkus. Vor dem Verband misst die Pflege den ABI: 1,05, Kompression ist erlaubt. Danach Duplexsonographie, weil nur bei offenen tiefen Venen eingegriffen werden darf. Das Labor sucht Heilungshindernisse wie Diabetes, Anämie und Eiweißmangel. Ein Abstrich unterbleibt, denn Bakterien wären auch ohne Infektion zu finden. Der Assistenzarzt stellt die Patientin dem Oberarzt vor, der die Indikation zum Eingriff bestätigt. Dokumentiert werden Wundgröße, Foto, Pulse, ABI, Refluxstrecke, CEAP-Stadium und Aufklärung.',
+      therapie: 'Kompressionsverband mit Unterpolsterung sofort, nach Entstauung zweilagiges Ulkus-Strumpfsystem. Wundrandnahe Schmerzbetäubung mit Lidocain-Prilocain-Creme, Beläge entfernen, feuchte Wundauflage, Hautpflege der Umgebung. Kein Antibiotikum. Gehtraining, Hochlagern in Pausen, Gewicht reduzieren. Endovenöse thermische Ablation der V. saphena magna früh, ohne die Abheilung abzuwarten, weil das die Heilung beschleunigt und Rückfälle verhindert. Ramipril bleibt. Verbandwechsel über einen ambulanten Pflegedienst mit Wundexpertise, Kontrolle nach einer Woche und dann regelmäßig mit Größenmessung. Sofort wiederkommen bei Fieber, starkem Schmerz, kalten oder tauben Zehen. Heilt die Wunde nach etwa drei Monaten nicht: Biopsie. Nach Abheilung Strümpfe weiter tragen.'
+    }
+  }
 });

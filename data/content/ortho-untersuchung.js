@@ -1,14 +1,130 @@
 STUDY_CONTENT.add({
   units: ['ortho-untersuchung'],
   title: 'Orthopädische Untersuchung',
-  verified: '2026-12-15',
-  tiefe: 'kompakt',
+  verified: '2026-12-25',
+  tiefe: 'voll',
   guidelines: [
     'Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz (BÄK/KBV/AWMF, 2. Auflage 2017)',
-    'S2k-Leitlinie Gonarthrose (DGOU, AWMF 033-004, 2018)',
+    'S3-Leitlinie Prävention und Therapie der Gonarthrose (DGOU, AWMF 187-050, Version 5.0, 2025)',
     'S2k-Leitlinie Koxarthrose (DGOU, AWMF 033-001, 2019)'
   ],
   sources: ['444 S. 662', 'Lernkarten S. 222 und 232 (Knie- und Hüfttests)', 'Knieuntersuchung S. 1–9', 'Lehrbuch KP Medizin S. 343'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Der Prüfer zeigt auf den Patienten: „Bitte untersuchen Sie das Knie.“ Wer jetzt sofort am Bein zieht, hat schon verloren. Wer zuerst fragt, schaut und beide Seiten vergleicht, zeigt System.</p>
+<p>Die orthopädische Untersuchung prüft Gelenke, Muskeln, Sehnen und Bänder. Sie beantwortet drei Fragen:</p>
+<ul><li><b>Wo</b> sitzt der Schaden: Gelenk, Muskel, Band oder Nerv?</li><li><b>Wie dringend</b> ist es: heute, diese Woche oder geplant?</li><li><b>Welches Bild</b> brauche ich, um den Verdacht zu bestätigen?</li></ul>
+<p class="kt"><b>Merke:</b> Immer dieselbe Reihenfolge: Schauen → Fühlen → Bewegen → Spezialtests → Durchblutung, Motorik, Sensibilität. Immer beide Seiten vergleichen.</p>` },
+    { h: '2. Grundlagen', html: `<p><b>Aktiv oder passiv?</b> Aktiv bewegt der Patient selbst, passiv bewegt der Arzt. Dieser Vergleich zeigt, welche Struktur krank ist:</p>
+<table><tr><th>Aktiv</th><th>Passiv</th><th>Ursache</th></tr>
+<tr><td>eingeschränkt</td><td>frei</td><td>Muskel, Sehne oder Nerv: Der Motor fehlt.</td></tr>
+<tr><td>eingeschränkt</td><td>eingeschränkt</td><td>Gelenk oder Kapsel: Das Scharnier klemmt.</td></tr></table>
+<p><b>Neutral-Null-Methode:</b> So schreibt man Beweglichkeit auf. Ausgangsstellung ist der aufrechte Stand, Arme hängend, Daumen nach vorn. Diese Stellung heißt null Grad.</p>
+<p>Man notiert drei Zahlen: Bewegung vom Körper weg, Null, Bewegung zum Körper hin. Am Knie heißt das Strecken/Null/Beugen.</p>
+<table><tr><th>Befund am Knie</th><th>Schreibweise</th><th>Warum</th></tr>
+<tr><td>gesund</td><td>5/0/140</td><td>5° überstreckbar, geht durch die Null, 140° Beugung</td></tr>
+<tr><td>20° fehlen beim Strecken</td><td>0/20/120</td><td>Die Null wird nie erreicht, darum steht sie außen.</td></tr>
+<tr><td>steif in 30° Beugung</td><td>0/30/30</td><td>Es gibt keine Bewegung, darum zwei gleiche Zahlen.</td></tr></table>
+<p><b>Drei Normalwerte zum Merken:</b></p>
+<ul><li>Knie Strecken/Beugen 5–10/0/120–150</li><li>Hüfte Strecken/Beugen 10/0/130</li><li>Schulter Abspreizen/Heranführen 180/0/30–40</li></ul>
+<p class="kt"><b>Merke:</b> Steht die Null in der Mitte, geht das Gelenk durch die Nullstellung. Steht sie außen, fehlt ein Stück Bewegung.</p>
+<p class="kt"><b>Merke:</b> Passiv frei, aktiv nicht: Muskel, Sehne oder Nerv. Beides eingeschränkt: das Gelenk.</p>` },
+    { h: '3. Vorbereitung', html: `<p><b>Wann untersucht man?</b> Bei Schmerz, Schwellung, Instabilität, nach Unfall, vor und nach Operationen.</p>
+<ol><li>Hände desinfizieren, sich vorstellen, Einverständnis holen: „Ich möchte Ihr Knie untersuchen. Sagen Sie sofort, wenn es weh tut.“</li><li><b>Beide</b> Seiten entkleiden lassen, Unterwäsche bleibt an. Ohne Vergleich erkennt man geringe Schwellung nicht.</li><li>Patienten beim Hereinkommen und Ausziehen beobachten. Das zeigt mehr als mancher Test.</li><li>Mit der <b>gesunden Seite</b> beginnen: Der Patient lernt den Test ohne Angst, und Sie kennen seinen Normalwert.</li><li>Die schmerzhafteste Stelle zuletzt anfassen, sonst spannt er alles an.</li></ol>
+<p><b>Nach einem Unfall:</b> erst Durchblutung und Nerven, dann Röntgen, dann Bewegung. Bewegt man einen Bruch, können Knochenstücke Gefäße verletzen.</p>
+<p class="kt"><b>Merke:</b> Gesunde Seite zuerst, Schmerzstelle zuletzt. Bei Verdacht auf Fraktur keine Bewegungs- und Bandtests vor dem Röntgen.</p>` },
+    { h: '4. Leitsymptome', html: `<table><tr><th>Der Patient sagt</th><th>Das spricht für</th><th>Warum</th></tr>
+<tr><td>„Die ersten Schritte tun weh, dann geht es.“</td><td>Arthrose (Anlaufschmerz)</td><td>Der Gelenkschmier muss sich erst verteilen.</td></tr>
+<tr><td>„Morgens bin ich über 30 Minuten steif.“</td><td>entzündliches Rheuma</td><td>Entzündung staut nachts Flüssigkeit im Gelenk.</td></tr>
+<tr><td>„Das Knie knickt weg.“</td><td>Bandverletzung</td><td>Der Halt fehlt beim Drehen.</td></tr>
+<tr><td>„Es hakt, ich kann nicht strecken.“</td><td>Meniskusriss, freier Gelenkkörper</td><td>Ein Stück klemmt im Gelenk.</td></tr>
+<tr><td>„Nachts kann ich nicht auf der Schulter liegen.“</td><td>Rotatorenmanschette</td><td>Der Druck reizt die Sehne.</td></tr>
+<tr><td>„Es wurde in Stunden heiß und dick, ich friere.“</td><td>Gelenkinfektion</td><td>Bakterien im Gelenk: Notfall</td></tr></table>
+<p>Schmerz sitzt nicht immer am Ort des Schadens. Hüfte und Knie teilen sich Nerven. Darum klagen Patienten mit kranker Hüfte manchmal nur über Knieschmerz.</p>
+<p class="kt"><b>Merke:</b> Bei Knieschmerz immer auch die Hüfte untersuchen, besonders bei Kindern und Jugendlichen.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
+<tr><td>„Zeigen Sie mit einem Finger: Wo tut es weh?“</td><td>Leiste: Hüfte; Gelenkspalt: Meniskus; Ausstrahlung in den Arm oder das Bein: Nervenwurzel</td></tr>
+<tr><td>„Gab es einen Unfall? Was genau ist passiert?“</td><td>Der Mechanismus verrät das verletzte Band.</td></tr>
+<tr><td>„Wie schnell wurde es dick?“</td><td>in Stunden: Blut im Gelenk; am nächsten Tag: eher Reizerguss</td></tr>
+<tr><td>„Tut es in Ruhe oder nachts weh?“</td><td>Entzündung, Tumor, fortgeschrittene Arthrose</td></tr>
+<tr><td>„Haben Sie Fieber? Wurde ins Gelenk gespritzt?“</td><td>Infektion</td></tr>
+<tr><td>„Können Sie Wasser lassen? Ist der Schritt taub?“</td><td>bei Rückenschmerz: Kaudasyndrom</td></tr>
+<tr><td>„Was können Sie nicht mehr: Treppen, Schuhe binden, Arbeit?“</td><td>Der Leidensdruck entscheidet über die Therapie mit.</td></tr></table>
+<p>Außerdem: Vorerkrankungen, Operationen, Beruf, Sport, Blutverdünner, Kortison, Allergien.</p>
+<p class="kt"><b>Merke:</b> Unfall, Fieber, Tumor, Lähmung und Blasenstörung fragen Sie immer ab. Eine dieser Antworten macht den Fall dringend.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p><b>Grundablauf für jedes Gelenk:</b> Gangbild, Achse, Schwellung, Rötung, Muskelschwund, Narben → Wärme mit dem Handrücken, Erguss, Druckschmerz → Bewegung aktiv, dann passiv → Tests. Je Verdacht genügen ein bis zwei Tests.</p>
+<p><b>Knie</b> (Patient liegt)</p>
+<table><tr><th>Struktur</th><th>Test und Durchführung</th><th>Krank, wenn</th></tr>
+<tr><td>Erguss</td><td>tanzende Patella: von oben ausstreichen, auf die Kniescheibe tippen</td><td>sie federt</td></tr>
+<tr><td>Vorderes Kreuzband (VKB)</td><td>Lachman: 20–30° beugen, Schienbein nach vorn ziehen</td><td>der harte Anschlag fehlt</td></tr>
+<tr><td>Hinteres Kreuzband (HKB)</td><td>90° beugen, Schienbein nach hinten drücken</td><td>es weicht zurück</td></tr>
+<tr><td>Seitenbänder</td><td>Unterschenkel nach außen (Valgus) und innen (Varus) drücken, in 0° und 20–30°</td><td>der Spalt klappt auf</td></tr>
+<tr><td>Menisken</td><td>Steinmann I: gebeugtes Knie drehen</td><td>außen drehen schmerzt innen: Innenmeniskus; umgekehrt: Außenmeniskus</td></tr></table>
+<p>Klappt das Knie auch in Streckung auf, sind Kapsel oder Kreuzband mitverletzt. In Streckung halten nämlich mehrere Strukturen gemeinsam.</p>
+<p><b>Hüfte</b></p>
+<ul><li><b>Trendelenburg-Zeichen:</b> auf dem kranken Bein stehen. Sinkt das Becken zur Gegenseite, sind die Abspreizmuskeln des Standbeins zu schwach.</li><li><b>Thomas-Handgriff:</b> gesundes Knie zur Brust. Hebt sich das andere Bein, ist die Hüfte in Beugung verkürzt.</li><li><b>Innendrehung</b> in 90° Beugung: bei Arthrose zuerst eingeschränkt.</li><li><b>Drehmann-Zeichen:</b> Beim Beugen weicht das Bein nach außen. Beim Jugendlichen: abgerutschter Hüftkopf.</li></ul>
+<p><b>Schulter</b></p>
+<ul><li><b>Painful Arc:</b> Schmerz beim seitlichen Heben zwischen 60° und 120°. Dort ist der Raum für die Supraspinatussehne am engsten.</li><li><b>Jobe</b> prüft den Supraspinatus, Außendrehen gegen Widerstand den Infraspinatus, <b>Lift-off</b> den Subscapularis.</li><li><b>Apprehension-Test:</b> Arm abspreizen und außen drehen. Angst vor dem Auskugeln bedeutet Instabilität.</li></ul>
+<p><b>Wirbelsäule</b></p>
+<ul><li><b>Vorbeugetest nach Adams:</b> Ein Rippenbuckel bedeutet Skoliose.</li><li><b>Schober:</b> 10 cm über S1 markieren, vorbeugen lassen. Normal werden daraus 14–15 cm. Weniger heißt: Die Lendenwirbelsäule ist steif.</li><li><b>Lasègue</b>, Kraft, Reflexe und Gefühl prüfen die Nervenwurzeln (Details im Thema Bandscheibe).</li></ul>
+<p><b>Hand und Fuß</b></p>
+<ul><li><b>Phalen</b> und Hoffmann-Tinel: Karpaltunnel. <b>Froment:</b> Nervus ulnaris. <b>Finkelstein:</b> Sehnenscheide am Daumen.</li><li><b>Thompson-Test:</b> Wade drücken. Senkt sich der Fuß nicht, ist die Achillessehne gerissen.</li></ul>
+<p><b>Zum Schluss immer pDMS:</b> Puls und Nagelbett, Bewegung von Fingern oder Zehen, Gefühl. Uhrzeit dazuschreiben.</p>
+<p class="kt"><b>Merke:</b> Knie: Lachman = vorderes Kreuzband, Valgus-/Varusstress = Seitenbänder, Steinmann = Menisken.</p>
+<p class="kt"><b>Merke:</b> Trendelenburg: Das Becken sinkt zur gesunden Seite, krank ist das Standbein.</p>
+<p class="kt"><b>Merke:</b> Ohne pDMS ist keine Untersuchung an Arm oder Bein vollständig.</p>` },
+    { h: '7. Diagnostik', html: `<p>Tests machen eine Diagnose wahrscheinlich, sie beweisen sie nicht. Darum folgt das passende Bild:</p>
+<table><tr><th>Methode</th><th>Zeigt</th><th>Wann zuerst</th></tr>
+<tr><td><b>Röntgen in 2 Ebenen</b></td><td>Bruch, Arthrose, Achse</td><td>nach Unfall, bei Verdacht auf Arthrose</td></tr>
+<tr><td><b>Sonographie</b></td><td>Erguss, Sehnenriss, Baker-Zyste</td><td>sofort am Bett, ohne Strahlen</td></tr>
+<tr><td><b>Magnetresonanztomographie (MRT)</b></td><td>Bänder, Menisken, Knorpel</td><td>wenn das Ergebnis die Behandlung ändert</td></tr>
+<tr><td><b>Computertomographie (CT)</b></td><td>komplizierte Brüche</td><td>zur Operationsplanung</td></tr>
+<tr><td><b>Gelenkpunktion</b></td><td>Eiter, Blut, Kristalle</td><td>heißes Gelenk, unklarer Erguss</td></tr></table>
+<p><b>Warum zwei Ebenen?</b> Ein Bruch kann von vorn unsichtbar sein und erst von der Seite auffallen.</p>
+<p><b>Vor dem Röntgen:</b> bei Frauen im gebärfähigen Alter nach Schwangerschaft fragen. <b>Auf die Anforderung schreiben:</b> „Sturz auf das rechte Knie heute, Druckschmerz Tibiakopf. Fraktur?“ Mit klarer Frage sucht der Radiologe gezielt.</p>
+<p><b>Vor der Punktion:</b> Haut intakt? Blutverdünner? Dann aufklären und streng steril arbeiten. Sonst bringt man selbst Keime ins Gelenk.</p>
+<table><tr><th>Punktat</th><th>Bedeutung</th></tr>
+<tr><td>klar, gelb</td><td>Reizerguss, Arthrose</td></tr>
+<tr><td>trüb, sehr viele weiße Blutzellen (oft über 50.000/µl)</td><td>bakterielle Infektion bis zum Beweis des Gegenteils</td></tr>
+<tr><td>blutig</td><td>Bandriss; mit Fettaugen: Bruch ins Gelenk</td></tr></table>
+<p class="kt"><b>Merke:</b> Knochen = Röntgen in zwei Ebenen. Bänder und Menisken = MRT. Heißes Gelenk = Punktion.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Verwechslung</th><th>So unterscheiden Sie</th></tr>
+<tr><td><b>Arthrose / Arthritis</b></td><td>Arthrose: Anlauf- und Belastungsschmerz, kühl. Arthritis: Ruheschmerz, warm, lange Morgensteife.</td></tr>
+<tr><td><b>Meniskus / Seitenband</b></td><td>Apley in Bauchlage: Schmerz unter Druck = Meniskus, unter Zug = Band.</td></tr>
+<tr><td><b>Impingement / Sehnenriss der Schulter</b></td><td>Impingement: Schmerz, Kraft erhalten. Riss: Schwäche, der Arm fällt herab.</td></tr>
+<tr><td><b>Sehnenriss / steife Schulter</b></td><td>Riss: passiv frei. Steife Schulter: auch passiv blockiert, vor allem die Außendrehung.</td></tr>
+<tr><td><b>Hüfte / Lendenwirbelsäule</b></td><td>Hüfte: Leistenschmerz, Innendrehung schmerzt. Wirbelsäule: Schmerz zieht unter das Knie, Lasègue positiv.</td></tr>
+<tr><td><b>Trendelenburg / Duchenne</b></td><td>Trendelenburg: Becken sinkt zur gesunden Seite. Duchenne: Oberkörper neigt sich zur kranken Seite.</td></tr>
+<tr><td><b>Patellasehne / Quadrizepssehne gerissen</b></td><td>Patellasehne: Kniescheibe steht hoch. Quadrizepssehne: Sie steht tief. Beide: Strecken unmöglich.</td></tr></table>
+<p class="kt"><b>Merke:</b> Leistenschmerz mit eingeschränkter Innendrehung kommt aus der Hüfte, auch wenn der Patient auf Knie oder Rücken zeigt.</p>` },
+    { h: '9. Erste Maßnahmen nach dem Befund', html: `<ul><li><b>Frische Verletzung:</b> PECH = Pause, Eis (Tuch dazwischen), Compression (Druckverband), Hochlagern. Das begrenzt Blutung und Schwellung.</li><li><b>Verdacht auf Bruch:</b> ruhigstellen, pDMS, nüchtern lassen, dann Röntgen. Nüchtern, weil eine Operation folgen kann.</li><li><b>Arthrose oder Überlastung:</b> Bewegungstherapie, Gewicht senken, kurz Schmerzmittel.</li></ul>
+<table><tr><th>Mittel (Erwachsene)</th><th>Dosis</th><th>Beachten</th></tr>
+<tr><td><b>Ibuprofen</b></td><td>400–600 mg bis 3 × täglich, kurz</td><td>nicht bei Magengeschwür, Niereninsuffizienz, schwerer Herzinsuffizienz, im letzten Schwangerschaftsdrittel; bei Risiko Magenschutz</td></tr>
+<tr><td><b>Metamizol</b></td><td>500–1.000 mg bis 4 × täglich</td><td>nicht bei Blutbildungsstörung; bei Fieber oder Halsschmerz absetzen, Blutbild prüfen (Agranulozytose)</td></tr></table>
+<p><b>Überwachen:</b> Schmerz auf der Skala 0–10 vor und nach der Gabe, bei längerer Einnahme Blutdruck und Kreatinin.</p>
+<p class="kt"><b>Merke:</b> Erst pDMS dokumentieren, dann ruhigstellen, danach pDMS wiederholen. Nur so erkennt man einen neuen Schaden.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Notaufnahme:</b> Die Pflege schätzt die Dringlichkeit ein (Triage). Fehlende Pulse oder offene Brüche kommen sofort dran.</li><li><b>Sie untersuchen</b> und ordnen Schmerzmittel und Röntgen an.</li><li><b>Sie besprechen</b> Bild und Plan mit dem Facharzt oder Oberarzt.</li><li><b>Arbeitsunfall?</b> Dann ist der Durchgangsarzt zuständig, die Berufsgenossenschaft zahlt.</li><li><b>Entlassung</b> mit Kurzbrief, Schmerzplan, Kontrolltermin und Warnzeichen.</li></ol>
+<p><b>So dokumentieren Sie:</b> „Knie rechts: Erguss, keine Rötung. Beweglichkeit 0/10/100, links 5/0/140. Lachman positiv, Seitenbänder stabil. pDMS intakt, 14:20 Uhr.“</p>
+<p><b>Fachsprache und Patientensprache:</b> Statt „Außenrotation“ sagen Sie: „Drehen Sie den Fuß bitte nach außen.“ Statt „Ruptur“: „Das Band ist gerissen.“</p>
+<p><b>Oberarzt sofort anrufen:</b> Puls fehlt, neue Lähmung, offener Bruch, heißes Gelenk mit Fieber, Blasenstörung bei Rückenschmerz, unerträglicher Schmerz im gespannten Unterschenkel.</p>
+<p class="kt"><b>Merke:</b> Dokumentiert werden beide Seiten, Zahlen nach Neutral-Null, pDMS und die Uhrzeit.</p>` },
+    { h: '11. Komplikationen, Notfälle und typische Fehler', html: `<p>Ein 60-Jähriger hat ein heißes, dickes Knie und 38,9 °C. Vor einer Woche bekam er eine Spritze ins Gelenk. Was tun Sie?</p>
+<ol><li>Oberarzt informieren, Patient nüchtern lassen.</li><li>Blutkulturen und Labor mit C-reaktivem Protein (CRP) abnehmen.</li><li>Gelenk steril punktieren: Zellzahl, Bakterienkultur, Kristalle.</li><li><b>Danach</b> sofort Antibiotikum in die Vene und das Gelenk operativ spülen. Eiter zerstört Knorpel in wenigen Tagen.</li></ol>
+<p>Ist der Patient septisch oder verzögert sich die Punktion, wartet das Antibiotikum nicht.</p>
+<table><tr><th>Notfall</th><th>Erkennen</th><th>Handeln</th></tr>
+<tr><td><b>Gefäßverletzung</b></td><td>kalt, blass, kein Puls</td><td>Fehlstellung einrichten, Gefäßchirurgie</td></tr>
+<tr><td><b>Kompartmentsyndrom</b></td><td>Schmerz viel zu stark, Zehen passiv strecken schmerzt</td><td>Verband öffnen, Notfalloperation</td></tr>
+<tr><td><b>Abgerutschter Hüftkopf</b></td><td>Jugendlicher hinkt, Drehmann positiv</td><td>nicht mehr auftreten, Röntgen, Operation</td></tr></table>
+<p><b>Typische Fehler:</b> nur eine Seite entkleiden; das Nachbargelenk vergessen; den Test nennen, aber nicht zeigen können.</p>
+<p class="kt"><b>Merke:</b> Heißes Gelenk plus Fieber ist eine Infektion, bis die Punktion das Gegenteil zeigt. Erst Proben, dann Antibiotikum.</p>
+<p class="kt"><b>Merke:</b> Ein tastbarer Puls schließt ein Kompartmentsyndrom nicht aus.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Sprechen Sie beim Untersuchen laut mit:</b> „Ich beginne mit der Inspektion im Seitenvergleich. Die Beinachse ist gerade, ich sehe keine Schwellung.“ Der Prüfer kann nur bewerten, was er hört.</p>
+<p><b>Knie in zwei Minuten:</b> Gang und Achse → Wärme, tanzende Patella, Gelenkspalt → Beweglichkeit → Lachman → Seitenbänder → Steinmann → pDMS → Hüfte kurz mitprüfen.</p>
+<p><b>Beliebte Fragen:</b></p>
+<ul><li>„Notieren Sie ein Streckdefizit von 20°.“ → 0/20/120 bei Beugung bis 120°.</li><li>„Lachman oder vordere Schublade?“ → Lachman ist empfindlicher, weil die Muskeln weniger gegenhalten.</li><li>„Was tun Sie als Nächstes?“ → Verdacht nennen, passendes Bild, Therapie.</li></ul>
+<p>Haben Sie einen Testnamen vergessen? Beschreiben Sie, was Sie tun und welche Struktur Sie prüfen. Das zählt mehr als der Name.</p>
+<p class="kt"><b>Merke:</b> Enden Sie mit einem Satz: „Zusammenfassend spricht der Befund für …, zur Sicherung veranlasse ich …“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AC</dt><dd>akromioklavikular (Schultereckgelenk)</dd><dt>AR / IR</dt><dd>Außenrotation / Innenrotation</dd><dt>BWS / LWS</dt><dd>Brust- / Lendenwirbelsäule</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>HKB / VKB</dt><dd>hinteres / vorderes Kreuzband</dd><dt>ISG</dt><dd>Iliosakralgelenk</dd><dt>MRC</dt><dd>Medical Research Council (Kraftgrade)</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>NVL</dt><dd>Nationale VersorgungsLeitlinie</dd><dt>OSG</dt><dd>oberes Sprunggelenk</dd><dt>pDMS</dt><dd>periphere Durchblutung, Motorik, Sensibilität</dd><dt>PECH</dt><dd>Pause, Eis, Compression, Hochlagern</dd></dl>` }
+  ],
   summary: [
     { h: 'Ablauf & Neutral-Null-Methode', points: [
       'Ablauf: Anamnese → Inspektion (Gangbild, Haltung, Achsen, Schwellung, Atrophie, Narben) → Palpation (Druckschmerz, Erguss, Temperatur) → Bewegungsprüfung aktiv/passiv → Funktions-/Spezialtests → pDMS/Neurologie → immer Seitenvergleich',
@@ -109,7 +225,22 @@ STUDY_CONTENT.add({
     'Tendovaginitis de Quervain': 'Entzündung der Sehnenscheiden an der Daumenseite des Handgelenks. Es schmerzt beim Greifen und wenn man die Hand mit eingeschlagenem Daumen zur Kleinfingerseite neigt.',
     'Hoffmann-Tinel': 'Man klopft leicht auf den Nerv. Kribbelt es wie Strom in seinem Versorgungsgebiet, ist der Nerv dort gereizt oder wächst gerade nach.',
     'Flaschenzeichen': 'Der Patient umfasst eine Flasche. Liegt die Hautfalte zwischen Daumen und Zeigefinger nicht an, fehlt die Abduktion des Daumens: Nervus medianus geschädigt.',
-    'Rhizarthrose': 'Arthrose des Daumensattelgelenks. Es schmerzt beim Öffnen von Gläsern und beim Schlüsseldrehen.'
+    'Rhizarthrose': 'Arthrose des Daumensattelgelenks. Es schmerzt beim Öffnen von Gläsern und beim Schlüsseldrehen.',
+    'Anlaufschmerz': 'Schmerz bei den ersten Schritten nach dem Sitzen oder Liegen. Er lässt nach kurzer Bewegung nach. Typisch für Arthrose.',
+    'Rotatorenmanschette': 'Vier Muskeln mit ihren Sehnen, die den Oberarmkopf in der Pfanne halten: Supraspinatus, Infraspinatus, Teres minor und Subscapularis.',
+    'Gelenkpunktion': 'Mit einer Nadel wird Flüssigkeit aus dem Gelenk entnommen. Sie entlastet und zeigt, ob Eiter, Blut oder Kristalle vorliegen.',
+    'Fettaugen': 'Fetttropfen, die auf dem blutigen Punktat schwimmen. Das Fett kommt aus dem Knochenmark, also reicht ein Bruch ins Gelenk.',
+    'Kompartmentsyndrom': 'Der Druck in einer Muskelloge steigt so stark, dass Muskeln und Nerven kein Blut mehr bekommen. Leitsymptom ist ein übermäßig starker Schmerz. Die Loge muss in Stunden operativ geöffnet werden.',
+    'Kaudasyndrom': 'Druck auf die Nervenwurzeln am Ende des Wirbelkanals. Zeichen sind Taubheit im Schritt sowie gestörte Blase und gestörter Darm. Sofort MRT und Operation.',
+    'steife Schulter': 'Auch Frozen Shoulder: Die Gelenkkapsel ist entzündet und geschrumpft. Darum ist die Schulter auch passiv blockiert, vor allem beim Außendrehen.',
+    'Agranulozytose': 'Die Abwehrzellen im Blut fehlen fast ganz. Seltene, gefährliche Nebenwirkung von Metamizol. Warnzeichen sind Fieber, Halsschmerz und wunde Mundschleimhaut.',
+    'Triage': 'Ersteinschätzung in der Notaufnahme durch geschulte Pflegekräfte. Sie legt fest, wer sofort und wer später behandelt wird, nicht wer zuerst kam.',
+    'Durchgangsarzt': 'Unfallchirurg mit besonderer Zulassung der Berufsgenossenschaften. Nach Arbeits- und Wegeunfällen muss der Patient ihm vorgestellt werden.',
+    'Berufsgenossenschaft': 'Gesetzliche Unfallversicherung der Arbeitgeber. Sie zahlt Behandlung und Reha nach Arbeitsunfällen, nicht die Krankenkasse.',
+    'PECH': 'Merkwort für die erste Hilfe bei Sportverletzungen: Pause, Eis, Compression, Hochlagern. Eis nie direkt auf die Haut legen.',
+    'CRP': 'C-reaktives Protein: Eiweiß aus der Leber, das bei Entzündung ansteigt. Es reagiert erst nach einigen Stunden, darum schließt ein normaler Wert ganz am Anfang nichts aus.',
+    'CT': 'Computertomographie: Schichtbilder mit Röntgenstrahlen. Zeigt Knochen sehr genau und hilft, komplizierte Brüche zu planen.',
+    'MRT': 'Magnetresonanztomographie: Schnittbilder ohne Röntgenstrahlen. Beste Methode für Bänder, Menisken, Knorpel und Bandscheiben. Vorher nach Schrittmacher und Metall fragen.'
   },
   flashcards: [
     { q: 'Wie wird ein Streckdefizit von 20° am Knie nach Neutral-Null notiert (Beugung bis 120°)?', a: '0/20/120.' },
@@ -124,14 +255,41 @@ STUDY_CONTENT.add({
     { q: 'Was zeigt ein positiver Thompson-Test?', a: 'Achillessehnenruptur (keine Plantarflexion bei Wadenkompression).' },
     { q: 'Patellahochstand bzw. -tiefstand nach Knietrauma spricht für?', a: 'Hochstand: Patellasehnenriss; Tiefstand: Quadrizepssehnenriss.' },
     { q: 'Was unterscheidet beim Apley-Test Druck von Zug?', a: 'Schmerz unter Druck → Meniskusläsion, unter Zug → Kapsel-Band-Schaden.' },
-    { q: 'Was bedeutet das Drehmann-Zeichen?', a: 'Zwangsaußenrotation bei Hüftbeugung – z. B. Epiphysiolysis capitis femoris, Koxarthrose.' }
+    { q: 'Was bedeutet das Drehmann-Zeichen?', a: 'Zwangsaußenrotation bei Hüftbeugung – z. B. Epiphysiolysis capitis femoris, Koxarthrose.' },
+    { q: 'Aktiv eingeschränkt, passiv frei: Wo liegt der Schaden?', a: 'Muskel, Sehne oder Nerv. Sind beide eingeschränkt, liegt es am Gelenk oder an der Kapsel.' },
+    { q: 'Warum beginnt man mit der gesunden Seite?', a: 'Der Patient lernt den Test ohne Angst, und man kennt seinen persönlichen Normalwert.' },
+    { q: 'Warum untersucht man bei Knieschmerz auch die Hüfte?', a: 'Hüfte und Knie teilen sich Nerven. Eine kranke Hüfte kann nur als Knieschmerz spürbar sein, z. B. beim abgerutschten Hüftkopf des Jugendlichen.' },
+    { q: 'Was bedeuten Fettaugen im blutigen Kniepunktat?', a: 'Einen Bruch, der ins Gelenk reicht: Das Fett stammt aus dem Knochenmark.' },
+    { q: 'Das Knie klappt auch in voller Streckung auf. Was heißt das?', a: 'Neben dem Seitenband sind Kapsel oder Kreuzband mitverletzt.' }
   ],
   pruefung: [
     { q: 'Bitte untersuchen Sie das Kniegelenk dieses Patienten und kommentieren Sie, was Sie tun.', a: 'Ich vergleiche immer mit der Gegenseite und beginne mit der Inspektion im Stehen und Gehen: Beinachse, Schwellung, Rötung, Muskelatrophie und Narben. Bei der Palpation prüfe ich Temperatur, Erguss mit der tanzenden Patella und Druckschmerz an Gelenkspalten, Bändern und Patella. Dann messe ich den Bewegungsumfang nach der Neutral-Null-Methode. Anschließend teste ich die Bänder mit Lachman, Schubladentests und Valgus-/Varusstress und die Menisken mit Steinmann I und II sowie McMurray. Zum Schluss dokumentiere ich Durchblutung, Motorik und Sensibilität.' },
     { q: 'Wie untersuchen Sie einen Patienten mit Rückenschmerzen?', a: 'Zuerst erfrage ich die Red Flags, also Trauma, Tumoranamnese, Fieber oder Immunsuppression, Osteoporose sowie Blasen- und Mastdarmstörungen und Reithosenanästhesie. In der Inspektion beurteile ich Haltung, Lot, Beckenstand und Skoliose, dann palpiere ich Dornfortsätze, Muskulatur und Iliosakralgelenke und prüfe Klopfschmerz. Die Beweglichkeit messe ich mit Finger-Boden-Abstand sowie Schober- und Ott-Zeichen. Neurologisch prüfe ich Lasègue und Bragard, Kraft der Kennmuskeln, Reflexe und Sensibilität nach Dermatomen. Ohne Red Flags und ohne neurologische Ausfälle ist zunächst keine Bildgebung nötig.' },
-    { q: 'Ein Patient hinkt und das Becken sinkt beim Gehen zur gesunden Seite ab. Was bedeutet das?', a: 'Das ist ein positives Trendelenburg-Zeichen bzw. Trendelenburg-Hinken. Es zeigt eine Insuffizienz der Hüftabduktoren, vor allem des M. gluteus medius, auf der Standbeinseite, also auf der betroffenen Seite. Ursachen sind Koxarthrose, Hüftdysplasie, Läsion des N. gluteus superior, etwa nach Hüftoperation oder intramuskulärer Injektion, oder eine Muskelschwäche. Kompensiert der Patient durch Neigen des Oberkörpers zur kranken Seite, spricht man vom Duchenne-Hinken.' }
+    { q: 'Ein Patient hinkt und das Becken sinkt beim Gehen zur gesunden Seite ab. Was bedeutet das?', a: 'Das ist ein positives Trendelenburg-Zeichen bzw. Trendelenburg-Hinken. Es zeigt eine Insuffizienz der Hüftabduktoren, vor allem des M. gluteus medius, auf der Standbeinseite, also auf der betroffenen Seite. Ursachen sind Koxarthrose, Hüftdysplasie, Läsion des N. gluteus superior, etwa nach Hüftoperation oder intramuskulärer Injektion, oder eine Muskelschwäche. Kompensiert der Patient durch Neigen des Oberkörpers zur kranken Seite, spricht man vom Duchenne-Hinken.' },
+    { q: 'Wie untersuchen Sie eine schmerzhafte Schulter?', a: 'Ich lasse den Oberkörper frei machen und vergleiche beide Seiten: Stellung, Schwellung und Muskelschwund am Schulterblatt. Danach taste ich Schlüsselbein, Schultereckgelenk und Oberarmkopf ab. Ich prüfe die Bewegung erst aktiv, dann passiv, und achte auf einen schmerzhaften Bogen zwischen 60 und 120 Grad. Für die Rotatorenmanschette teste ich Supraspinatus mit dem Jobe-Test, Infraspinatus mit Außenrotation gegen Widerstand und Subscapularis mit dem Lift-off-Test. Mit dem Apprehension-Test suche ich eine Instabilität. Zum Schluss prüfe ich Durchblutung, Motorik und Sensibilität sowie kurz die Halswirbelsäule, weil Schmerz von dort in die Schulter ausstrahlen kann.' },
+    { q: 'Ein Patient hat ein heißes, geschwollenes Knie und Fieber. Wie gehen Sie vor?', a: 'Ich gehe von einer bakteriellen Gelenkinfektion aus, bis das Gegenteil bewiesen ist, und informiere sofort den Oberarzt. Ich frage nach Spritzen ins Gelenk, Operationen, Prothese, Diabetes und Immunschwäche. Ich nehme Blutkulturen, Blutbild und CRP ab und punktiere das Gelenk steril für Zellzahl, Kultur und Kristalle. Erst danach beginnt das Antibiotikum intravenös; bei Sepsis warte ich darauf nicht. Der Patient bleibt nüchtern, weil das Gelenk rasch operativ gespült werden muss. Bei einer Gelenkprothese punktiere ich nur nach Rücksprache und unter Operationsbedingungen.' },
+    { q: 'Erklären Sie die Neutral-Null-Methode an einem Beispiel.', a: 'Mit ihr dokumentiere ich die Beweglichkeit eines Gelenks in Winkelgraden, ausgehend vom aufrechten Stand mit hängenden Armen. Je Bewegungsebene schreibe ich drei Zahlen. Ein gesundes Knie hat zum Beispiel 5/0/140: fünf Grad Überstreckung, Durchgang durch die Null, 140 Grad Beugung. Fehlen beim Strecken 20 Grad, schreibe ich 0/20/120, weil die Nullstellung nicht erreicht wird. So kann jeder Kollege den Verlauf vergleichen, etwa nach einer Operation.' }
   ],
+  fall: {
+    titel: 'Knieschmerz, der nicht aus dem Knie kommt',
+    grund: 'Ein 13-jähriger Junge, L., kommt mit seiner Mutter in die Notaufnahme, weil er seit drei Wochen hinkt und das rechte Knie schmerzt.',
+    anamnese: '„Zeig mir mit einem Finger, wo es weh tut.“ – vorn am Knie und am Oberschenkel. „Gab es einen Unfall?“ – nein, seit gestern nach dem Schulsport viel schlimmer. „Kannst du noch auftreten?“ – nur mit Hilfe, sehr schmerzhaft. „Tut es auch in der Leiste weh?“ – ein bisschen. „Hattest du Fieber oder warst du krank?“ – nein. An die Mutter: „Gibt es Hormonkrankheiten, Medikamente, Allergien?“ – nein. „Wann hat er zuletzt gegessen?“ – vor fünf Stunden. Vor zwei Wochen wurde das Knie geröntgt, der Befund war normal.',
+    befunde: 'Größe 162 cm, Gewicht 74 kg, Temperatur 36,7 °C, Puls 88/min, Blutdruck 118/70 mmHg. Rechtes Bein liegt nach außen gedreht und wirkt etwas kürzer. Knie rechts: kein Erguss, nicht warm, Bänder stabil, Beweglichkeit frei. Hüfte rechts: Innendrehung aufgehoben und schmerzhaft; beim Beugen weicht das Bein in die Außendrehung (Drehmann-Zeichen positiv). Linke Hüfte frei. Fußpulse, Zehenbewegung und Gefühl seitengleich.',
+    diagnostik: 'CRP und Blutbild normal. Röntgen Becken von vorn und Hüfte in der zweiten Ebene, schonend gelagert: Der Hüftkopf rechts ist in der Wachstumsfuge nach hinten unten abgerutscht. Links kein Abrutsch.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen L., 13 Jahre, vorstellen, der sich mit seit drei Wochen bestehendem Hinken und Knieschmerz rechts vorgestellt hat, seit gestern akut verstärkt. Er ist übergewichtig, ein Unfall und Fieber werden verneint. Das Knie ist unauffällig. Die Innenrotation der rechten Hüfte ist aufgehoben und das Drehmann-Zeichen positiv, die periphere Durchblutung, Motorik und Sensibilität sind intakt. Im Röntgen zeigt sich ein Abrutsch des rechten Hüftkopfs in der Wachstumsfuge. Meine Diagnose ist eine Epiphysiolysis capitis femoris, akut auf chronisch. Ich habe strikte Entlastung angeordnet und den Oberarzt informiert. Ich empfehle die dringliche Operation.',
+      diagnose: 'Epiphysiolysis capitis femoris rechts (Abrutsch des Hüftkopfs in der Wachstumsfuge), akut auf chronisch.',
+      ddx: 'Knieverletzung oder Morbus Osgood-Schlatter: Knie unauffällig, kein Druckschmerz am Schienbeinhöcker. Morbus Perthes: meist 4–8 Jahre alt, der Hüftkopf stirbt ab. Hüftschnupfen: jüngeres Kind nach Infekt, Röntgen normal. Septische Arthritis: Fieber und hohes CRP fehlen. Tumor: Nachtschmerz, im Röntgen Knochenzerstörung.',
+      vorgehen: '1. Beide Beine untersuchen und die Hüfte einbeziehen, weil das Knie den Schmerz nicht erklärt. 2. Sofort Liege statt Gehen: Jeder Schritt kann den Kopf weiter abrutschen lassen und seine Gefäße zerreißen. 3. Oberarzt schon beim Verdacht anrufen. 4. Schmerzmittel, dann Röntgen des Beckens; nicht gewaltsam drehen. 5. Nüchtern lassen, Zugang, Blutbild, Gerinnung, Narkose informieren. 6. Aufklärung durch den Operateur mit Junge und Sorgeberechtigten; ist nur ein Elternteil da, bei diesem größeren Eingriff klären, ob der andere einverstanden ist. 7. Dokumentieren: Beweglichkeit, pDMS, Uhrzeiten, Gespräch.',
+      therapie: 'Paracetamol 1 g intravenös (ab 50 kg Körpergewicht, höchstens 4 × täglich, nicht bei schwerem Leberschaden). Dringliche Operation: Der Hüftkopf wird mit Schraube oder Drähten fixiert, damit er nicht weiter rutscht. Die gesunde Gegenseite sichert man in Deutschland häufig vorbeugend mit, weil sie oft später folgt. Danach pDMS engmaschig prüfen, Gehstützen mit Entlastung nach Vorgabe des Operateurs, Röntgenkontrollen. Gefürchtet ist die Hüftkopfnekrose: neuer Leistenschmerz muss sofort abgeklärt werden. Langfristig Gewicht senken und kinderorthopädische Kontrollen bis zum Schluss der Fuge.'
+    }
+  },
   mcqs: [
-    { q: 'Ein Patient hat ein Streckdefizit im Ellenbogen von 10° und beugt bis 130°. Korrekte Notation nach Neutral-Null-Methode?', options: ['10/0/130', '0/10/130', '130/0/10', '0/0/130', '10/130/0'], answer: 1, explain: 'A falsch: würde Überstreckung um 10° bedeuten. B richtig: Nullstellung wird nicht erreicht, deshalb steht die 0 vorn. C falsch: Reihenfolge Extension/Flexion. D falsch: kein Streckdefizit dokumentiert. E falsch: unsinnige Reihenfolge.' }
+    { q: 'Ein Patient hat ein Streckdefizit im Ellenbogen von 10° und beugt bis 130°. Korrekte Notation nach Neutral-Null-Methode?', options: ['10/0/130', '0/10/130', '130/0/10', '0/0/130', '10/130/0'], answer: 1, explain: 'A falsch: würde Überstreckung um 10° bedeuten. B richtig: Nullstellung wird nicht erreicht, deshalb steht die 0 vorn. C falsch: Reihenfolge Extension/Flexion. D falsch: kein Streckdefizit dokumentiert. E falsch: unsinnige Reihenfolge.' },
+    { q: 'Ein Patient kann den Arm aktiv nur bis 60° abspreizen. Passiv erreichen Sie 170°. Was ist am wahrscheinlichsten?', options: ['Riss der Rotatorenmanschette', 'Steife Schulter (Frozen Shoulder)', 'Fortgeschrittene Schulterarthrose', 'Ankylose'], answer: 0, explain: 'A richtig: Passiv ist das Gelenk frei, also fehlt der „Motor“, hier die Sehne. B falsch: Die Kapsel ist geschrumpft, darum wäre auch passiv Schluss. C falsch: Der zerstörte Knorpel bremst aktiv und passiv. D falsch: Ein versteiftes Gelenk bewegt sich gar nicht. Merkhilfe: passiv frei = Motor kaputt, passiv fest = Scharnier kaputt.' },
+    { q: 'Beim Steinmann-I-Test schmerzt der innere Gelenkspalt bei Außendrehung des Unterschenkels. Welche Struktur ist betroffen?', options: ['Außenmeniskus', 'Vorderes Kreuzband', 'Innenmeniskus', 'Hinteres Kreuzband'], answer: 2, explain: 'C richtig: Die Außendrehung klemmt den Innenmeniskus ein. A falsch: Er schmerzt außen, bei Innendrehung. B falsch: Dafür prüft man den Lachman-Test. D falsch: Dafür prüft man die hintere Schublade und das Gravity Sign. Merkhilfe: Der Fuß dreht vom kranken Meniskus weg.' },
+    { q: 'Ein 13-jähriger übergewichtiger Junge hinkt und hat Knieschmerz. Das Knie ist unauffällig, beim Beugen der Hüfte dreht das Bein nach außen. Was ist der beste nächste Schritt?', options: ['MRT des Knies in zwei Wochen', 'Sofort entlasten und die Hüfte röntgen', 'Sportpause und Kontrolle in vier Wochen', 'Physiotherapie zur Verbesserung der Innendrehung', 'Kniepunktion'], answer: 1, explain: 'B richtig: Das Drehmann-Zeichen spricht für einen abgerutschten Hüftkopf, weiteres Auftreten kann ihn ganz abscheren. A falsch: Das Knie ist nur der Ort des Schmerzes. C falsch: Warten riskiert das Absterben des Hüftkopfs. D falsch: Kräftiges Drehen verschlimmert den Abrutsch. E falsch: Es gibt keinen Erguss. Merkhilfe: Knieschmerz beim Kind = Hüfte untersuchen.' },
+    { q: 'Nach einem Treppensturz ist der Unterschenkel geschwollen und sehr schmerzhaft. In welcher Reihenfolge gehen Sie vor?', options: ['Bandtests, Röntgen, pDMS', 'Röntgen, Bandtests, erst am Ende pDMS', 'Bewegungsprüfung, pDMS, Röntgen', 'pDMS und Schmerzmittel, Ruhigstellung, Röntgen, Bewegung erst danach'], answer: 3, explain: 'D richtig: Zuerst zählt, ob das Bein durchblutet ist; ein möglicher Bruch wird nicht bewegt. A und C falsch: Bandtests und Bewegung können Bruchstücke verschieben und Gefäße verletzen. B falsch: Eine fehlende Durchblutung würde zu spät auffallen. Merkhilfe: Puls vor Bild, Bild vor Bewegung.' },
+    { q: 'Ein 60-Jähriger hat eine Woche nach einer Gelenkspritze ein heißes Knie, 38,9 °C, Kreislauf stabil. Was ist richtig?', options: ['Erneut Kortison spritzen', 'Antibiotikum als Tablette, Kontrolle in drei Tagen', 'Blutkulturen und sterile Punktion, dann sofort Antibiotikum und operative Spülung', 'Kühlen und Ibuprofen, ambulant weiter'], answer: 2, explain: 'C richtig: Der Verdacht auf eine bakterielle Gelenkinfektion ist ein Notfall; die Proben vor dem Antibiotikum zeigen den Erreger. A falsch: Kortison schwächt die Abwehr im infizierten Gelenk. B falsch: Tabletten allein genügen nicht, der Knorpel wird in Tagen zerstört. D falsch: Das verschleiert Fieber und Schmerz. Merkhilfe: heiß + Fieber = Nadel, dann Antibiotikum, dann Spülung.' }
   ]
 });

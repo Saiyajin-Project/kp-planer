@@ -1,14 +1,134 @@
 STUDY_CONTENT.add({
   units: ['aortenaneurysma'],
   title: 'Aortenaneurysma (AAA)',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-25',
+  tiefe: 'voll',
   guidelines: [
-    'S3-Leitlinie Screening, Diagnostik, Therapie und Nachsorge des Bauchaortenaneurysmas (AWMF 004-014, DGG 2018)',
+    'S3-Leitlinie Screening, Diagnostik, Therapie und Nachsorge des Bauchaortenaneurysmas (AWMF 004-014, DGG 2018; Aktualisierung im November 2026 gemeldet, hier noch nicht eingearbeitet)',
     'ESVS Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms (ESVS 2024)',
-    'ESC-Leitlinie Periphere arterielle und Aortenerkrankungen (ESC 2024)'
+    'ESC-Leitlinie Periphere arterielle und Aortenerkrankungen (ESC 2024)',
+    'Zweitmeinungs-Richtlinie des Gemeinsamen Bundesausschusses: Eingriffe an Aortenaneurysmen (2024)'
   ],
-  sources: ['Lernkarten S. 252–253', '444 S. 122–128'],
+  sources: ['Lernkarten S. 252–253', '444 S. 122–128', 'Radiologie und Strahlenschutz S. 48'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Ein 74-jähriger Raucher kommt nachts mit „Nierenkolik“. Er ist blass, der Blutdruck niedrig. Wer jetzt nur ein Schmerzmittel gibt, verliert ihn. Wer den Ultraschallkopf auf den Bauch hält, rettet ihn vielleicht.</p>
+<p>Ein <b>Aortenaneurysma</b> ist eine krankhafte Erweiterung der Hauptschlagader. Am häufigsten sitzt es im Bauch: <b>Bauchaortenaneurysma (BAA, englisch AAA)</b>.</p>
+<ul><li>normal: etwa 2 cm weit; Aneurysma: ab 3 cm</li><li>betroffen: vor allem Männer über 65, die rauchen oder geraucht haben</li><li>meist ohne Beschwerden, oft Zufallsbefund</li></ul>
+<p class="kt"><b>Merke:</b> Ein Bauchaortenaneurysma beginnt bei 3 cm. Es macht meist keine Beschwerden, bis es reißt. Dann ist es oft tödlich.</p>` },
+    { h: '2. Grundlagen', html: `<p>Die Aortenwand hat drei Schichten: Innenhaut (Intima), Muskel- und Elastikschicht (Media), Bindegewebshülle (Adventitia). Die Media hält dem Druck stand.</p>
+<table><tr><th>Form</th><th>Was ist passiert?</th></tr>
+<tr><td><b>Aneurysma verum</b> (echt)</td><td>Alle drei Schichten sind ausgeweitet.</td></tr>
+<tr><td><b>Aneurysma spurium</b> (falsch)</td><td>Loch in der Wand, Blut sammelt sich daneben. Typisch nach Punktion der Leistenarterie.</td></tr>
+<tr><td><b>Aneurysma dissecans</b></td><td>Die Innenhaut reißt ein, Blut wühlt sich in die Wand (eigenes Thema: Aortendissektion).</td></tr></table>
+<p><b>Lage:</b> Über 90 % der Bauchaortenaneurysmen liegen infrarenal, also unter den Nierenarterien. Das ist günstig: Der Chirurg kann darunter abklemmen, die Nieren bleiben durchblutet.</p>
+<p><b>Äußere Form:</b> Spindelförmig (fusiform) ist häufig. Sackförmig (sakkiform) reißt eher, weil sich die Spannung an einer Stelle sammelt.</p>
+<p class="kt"><b>Merke:</b> Echt = ganze Wand weit. Falsch = Loch in der Wand. Dissektion = Riss in der Innenhaut.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>So entsteht es:</b> Rauchen und Atherosklerose entzünden die Wand. Enzyme bauen elastische Fasern der Media ab. Die Wand gibt dem Blutdruck nach und wird weiter.</p>
+<p><b>Warum wächst es immer weiter?</b> Je weiter ein Rohr, desto stärker zieht derselbe Druck an seiner Wand (Laplace-Gesetz). Gleichzeitig wird die Wand dünner. Ein Teufelskreis, wie beim Aufblasen eines Luftballons.</p>
+<p><b>Warum entstehen Embolien?</b> In der Aussackung wirbelt das Blut langsam. Am Rand bildet sich ein Gerinnsel, Stücke können in die Beine schwimmen.</p>
+<table><tr><th>Risikofaktoren</th><th>Beachten</th></tr>
+<tr><td>Rauchen</td><td>stärkster und beeinflussbarer Faktor</td></tr>
+<tr><td>Alter über 65, männlich, Verwandte 1. Grades betroffen</td><td>nicht beeinflussbar, wichtig für die Früherkennung</td></tr>
+<tr><td>Bluthochdruck, andere Gefäßkrankheiten</td><td>behandeln</td></tr>
+<tr><td>Marfan-Syndrom und ähnliche Krankheiten</td><td>junge Patienten, oft Brustaorta</td></tr></table>
+<p><b>Fangfrage:</b> Diabetes ist hier kein Risikofaktor. Diabetiker haben sogar seltener ein Bauchaortenaneurysma.</p>
+<p class="kt"><b>Merke:</b> Je größer, desto mehr Wandspannung, desto eher der Riss. Darum entscheidet der Durchmesser über die Operation.</p>` },
+    { h: '4. Klinik', html: `<table><tr><th>Stadium</th><th>Was der Patient spürt</th><th>Warum</th></tr>
+<tr><td><b>Asymptomatisch</b></td><td>nichts, selten ein Klopfen im Bauch</td><td>Die Wand dehnt sich langsam.</td></tr>
+<tr><td><b>Symptomatisch</b></td><td>Bauch-, Rücken- oder Flankenschmerz</td><td>Die Wand wird schnell gedehnt oder reißt schon ein.</td></tr>
+<tr><td><b>Gedeckte Ruptur</b></td><td>stärkster Schmerz, Kreislauf noch stabil</td><td>Gewebe hinter dem Bauchfell drückt die Blutung kurz ab.</td></tr>
+<tr><td><b>Freie Ruptur</b></td><td>Schock, Bewusstlosigkeit</td><td>Blut strömt frei in den Bauch.</td></tr></table>
+<p><b>Rupturtrias:</b> plötzlicher Bauch- oder Rückenschmerz, Blutdruckabfall, pulsierender Tumor im Bauch. Alle drei zusammen findet man oft nicht.</p>
+<p><b>Weitere Zeichen:</b> Eine blaue Zehe bei tastbaren Fußpulsen (Blue toe) entsteht durch kleine Gerinnsel aus der Aorta.</p>
+<p><b>Brustaorta:</b> Das Aneurysma drückt auf Nachbarn. Folgen sind Heiserkeit, Schluckstörung, pfeifende Atmung oder gestaute Halsvenen.</p>
+<p class="kt"><b>Merke:</b> Schmerz bei bekanntem Aneurysma heißt: Es droht zu reißen. Der Patient bleibt in der Klinik, auch bei normalem Blutdruck.</p>
+<p class="kt"><b>Merke:</b> Rupturtrias: Schmerz, Schock, pulsierender Bauchtumor. Fehlt ein Zeichen, ist die Ruptur nicht ausgeschlossen.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
+<tr><td>„Kam der Schmerz plötzlich? Wo sitzt er, wohin zieht er?“</td><td>plötzlich, Bauch oder Rücken, Zug in Leiste oder Flanke: Verdacht auf Ruptur</td></tr>
+<tr><td>„Waren Sie kurz bewusstlos oder ist Ihnen schwarz geworden?“</td><td>Blutverlust, auch wenn der Druck jetzt normal ist</td></tr>
+<tr><td>„Ist bei Ihnen eine erweiterte Bauchschlagader bekannt? Wie groß war sie zuletzt?“</td><td>Größe und Wachstum bestimmen die Dringlichkeit.</td></tr>
+<tr><td>„Hatte jemand in der Familie ein Aneurysma oder starb plötzlich?“</td><td>höheres Risiko</td></tr>
+<tr><td>„Rauchen Sie? Wie viel, wie lange?“</td><td>wichtigster Faktor</td></tr>
+<tr><td>„Haben Sie Herz-, Lungen- oder Nierenkrankheiten?“</td><td>bestimmt das Operationsrisiko</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner? Allergie gegen Kontrastmittel?“</td><td>wichtig für Eingriff und CT</td></tr></table>
+<p>Im Notfall fragen Sie nur das Nötigste, während das Team Zugänge legt.</p>
+<p class="kt"><b>Merke:</b> Erste „Nierenkolik“ nach dem 60. Lebensjahr? Zuerst an die Aorta denken und schallen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Kreislauf zuerst:</b> Blutdruck, Puls, Atmung, Bewusstsein, Haut. Blass, kalt und schnell heißt Schock.</li><li><b>Hinsehen:</b> pulsiert der Bauch? Blutergüsse an der Flanke sind ein spätes Zeichen.</li><li><b>Hören:</b> Ein Strömungsgeräusch entsteht durch Wirbel, fehlt aber oft.</li><li><b>Vorsichtig tasten:</b> beide Hände flach neben die Mittellinie oberhalb des Nabels. Werden sie <b>auseinander</b> gedrückt, spricht das für ein Aneurysma.</li><li><b>Pulse:</b> Leiste, Kniekehle, Fuß, beide Seiten. Fehlende Pulse sprechen für Embolie oder Verschluss.</li></ol>
+<p>Warum auseinander? Eine normale Aorta hebt die Finger nur an. Das Aneurysma dehnt sich nach allen Seiten.</p>
+<p>In der Kniekehle ebenfalls tasten: Ein Aneurysma der Kniekehlenarterie kommt oft gemeinsam vor.</p>
+<p class="kt"><b>Merke:</b> Sanft und nur einmal tasten. Ein unauffälliger Bauch schließt nichts aus, vor allem bei Übergewicht oder Schock.</p>` },
+    { h: '7. Diagnostik', html: `<table><tr><th>Untersuchung</th><th>Wann</th><th>Ergebnis und Folge</th></tr>
+<tr><td><b>Ultraschall</b></td><td>erste Methode; Früherkennung, Kontrolle, Notfall</td><td>Durchmesser von Außenwand zu Außenwand; ab 3 cm Aneurysma</td></tr>
+<tr><td><b>CT-Angiographie</b></td><td>vor dem Eingriff; bei Schmerz oder Verdacht auf Ruptur, wenn der Kreislauf es erlaubt</td><td>Größe, Hals, Gefäße; Kontrastmittel außerhalb der Aorta = Ruptur</td></tr>
+<tr><td><b>Magnetresonanz-Angiographie (MRA)</b></td><td>Jod-Kontrastmittel nicht möglich, Patient stabil</td><td>wie CT, dauert länger</td></tr>
+<tr><td><b>Labor</b></td><td>immer</td><td>Blutbild, Gerinnung, Kreatinin, Laktat, Blutgruppe mit Kreuzprobe</td></tr></table>
+<p><b>Falle:</b> Der Hb-Wert ist kurz nach der Blutung noch normal. Es fehlen Zellen und Plasma im gleichen Verhältnis.</p>
+<p><b>Im CT sieht man:</b> hell das durchströmte Lumen, dunkel am Rand das Gerinnsel, weiß den Kalk der Wand.</p>
+<p><b>Vor geplanter CT:</b> Kreatinin, Schilddrüse, Allergie prüfen. Im Notfall wartet man darauf nicht.</p>
+<p><b>Früherkennung:</b> Gesetzlich versicherte Männer ab 65 haben einmal Anspruch auf den Ultraschall. Bei Frauen, die geraucht haben, und bei betroffenen Verwandten 1. Grades soll man ihn erwägen.</p>
+<table><tr><th>Durchmesser</th><th>Kontrolle mit Ultraschall</th></tr>
+<tr><td>3,0–3,9 cm</td><td>alle 3 Jahre</td></tr>
+<tr><td>4,0–4,9 cm</td><td>jährlich, bei Frauen ab 4,5 cm häufiger</td></tr>
+<tr><td>ab 5,0 cm (Männer)</td><td>alle 3–6 Monate</td></tr></table>
+<p class="kt"><b>Merke:</b> Ultraschall findet und kontrolliert das Aneurysma. Die CT-Angiographie plant den Eingriff und zeigt die Ruptur.</p>
+<p class="kt"><b>Merke:</b> Männer ab 65: einmal Ultraschall der Bauchaorta als Kassenleistung.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td><b>Rupturiertes Aneurysma</b></td><td>älterer Raucher, Schmerz plus Kreislaufproblem, Aorta im Ultraschall weit</td></tr>
+<tr><td><b>Nierenkolik</b></td><td>wellenförmig, Patient läuft umher, Blut im Urin, Nierenstau; Aorta normal</td></tr>
+<tr><td><b>Lumbago, Bandscheibe</b></td><td>bewegungsabhängig, Kreislauf stabil</td></tr>
+<tr><td><b>Aortendissektion</b></td><td>reißend, wandernd, Blutdruck oft hoch, Seitendifferenz</td></tr>
+<tr><td><b>Akute Pankreatitis</b></td><td>gürtelförmig, Lipase über dem Dreifachen</td></tr>
+<tr><td><b>Ulkusperforation</b></td><td>brettharter Bauch, freie Luft</td></tr>
+<tr><td><b>Mesenterialischämie</b></td><td>stärkster Schmerz bei weichem Bauch, Vorhofflimmern, Laktat hoch</td></tr>
+<tr><td><b>Hinterwandinfarkt</b></td><td>Oberbauchschmerz, EKG verändert</td></tr></table>
+<p>Vorsicht: Auch das Aneurysma kann den Harnleiter drücken. Ein Nierenstau schließt es also nicht aus.</p>
+<p class="kt"><b>Merke:</b> Kolikschmerz plus niedriger Blutdruck ist keine Nierenkolik, bis die Aorta gesehen wurde.</p>` },
+    { h: '9. Therapie', html: `<p><b>Für alle Patienten:</b></p>
+<table><tr><th>Maßnahme</th><th>Dosis / Ziel</th><th>Beachten</th></tr>
+<tr><td><b>Rauchstopp</b></td><td>vollständig</td><td>bremst Wachstum und Rissrisiko</td></tr>
+<tr><td><b>Blutdruck senken</b></td><td>systolisch 120–129 mmHg, wenn vertragen</td><td>zum Beispiel Ramipril; Kreatinin und Kalium prüfen</td></tr>
+<tr><td><b>Statin</b></td><td>Atorvastatin 40 mg abends</td><td>nicht bei akuter Leberkrankheit; Muskelschmerz: Creatinkinase prüfen</td></tr>
+<tr><td><b>Acetylsalicylsäure (ASS)</b></td><td>100 mg täglich</td><td>nicht bei aktivem Magengeschwür; Blutungsrisiko abwägen</td></tr></table>
+<p>Warum Statin und ASS? Viele Patienten sterben an Infarkt oder Schlaganfall, nicht am Aneurysma. Kein Medikament stoppt das Wachstum sicher.</p>
+<table><tr><th>Situation</th><th>Wann eingreifen?</th></tr>
+<tr><td>ohne Beschwerden</td><td>Männer ab 5,5 cm, Frauen ab 5,0 cm; Wachstum ab 1 cm pro Jahr</td></tr>
+<tr><td>mit Schmerzen</td><td>dringlich, innerhalb von 24 Stunden</td></tr>
+<tr><td>Ruptur</td><td>sofort</td></tr></table>
+<p>Darunter ist das Operationsrisiko höher als das Rissrisiko. Darum wartet man und kontrolliert.</p>
+<table><tr><th></th><th>EVAR (Stentprothese über die Leiste)</th><th>Offene Operation</th></tr>
+<tr><td><b>Prinzip</b></td><td>Stent schient die Aorta von innen</td><td>Bauchschnitt, Aorta abklemmen, Rohr- oder Y-Prothese einnähen</td></tr>
+<tr><td><b>Vorteil</b></td><td>frühe Sterblichkeit geringer, schnelle Erholung</td><td>hält lange, wenig Folgeeingriffe</td></tr>
+<tr><td><b>Nachteil</b></td><td>lebenslange Kontrollen, Endoleck</td><td>große Belastung für Herz und Lunge</td></tr>
+<tr><td><b>Eher für</b></td><td>ältere, mehrfach Kranke, Ruptur</td><td>jüngere, fitte Patienten; ungeeigneter Hals</td></tr></table>
+<p><b>Voraussetzung für EVAR</b> (endovaskuläre Aortenreparatur): ein genügend langer, gerader Hals und durchgängige Beckenarterien. Sonst dichtet die Prothese nicht ab.</p>
+<p><b>Brustaorta:</b> aufsteigende Aorta ab etwa 5,5 cm, bei Marfan-Syndrom ab 5,0 cm offen ersetzen. Absteigende Aorta: bevorzugt Stentprothese (TEVAR).</p>
+<p class="kt"><b>Merke:</b> Männer 5,5 cm, Frauen 5,0 cm, Wachstum 1 cm pro Jahr. Schmerz: 24 Stunden. Ruptur: sofort.</p>
+<p class="kt"><b>Merke:</b> EVAR ist anfangs schonender, braucht aber lebenslange Kontrollen. Die offene Operation ist härter, hält aber länger.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Zufallsbefund 4,3 cm in der Praxis:</b></p>
+<ol><li>Durchmesser und Datum dokumentieren, Kontrolltermin nennen.</li><li>Überweisung in die Gefäßchirurgie, Risikofaktoren behandeln.</li><li>Patienten aufklären: „Ihre Bauchschlagader ist erweitert. Im Moment ist das Risiko klein. Bei plötzlichem starkem Bauch- oder Rückenschmerz rufen Sie sofort 112.“</li></ol>
+<p><b>Geplanter Eingriff:</b></p>
+<ol><li>CT-Angiographie, EKG, bei Bedarf Herzecho und Lungenfunktion.</li><li>Gemeinsame Entscheidung zwischen EVAR und offener Operation. Gesetzlich Versicherte dürfen vorher eine ärztliche <b>Zweitmeinung</b> einholen; darauf weist man sie hin.</li><li>Aufklärung durch den Operateur, mindestens am Vortag.</li><li>Danach Überwachung: Blutdruck, Leistenpulse, Urinmenge, Kreatinin.</li></ol>
+<p><b>Nach EVAR:</b> CT-Angiographie innerhalb von etwa 30 Tagen, danach meist jährlich Ultraschall, je nach Risiko.</p>
+<p><b>Anruf beim Oberarzt</b> (sofort, noch vor dem CT): „74-jähriger Raucher, plötzlicher Flankenschmerz, Blutdruck 90 zu 55, Bauchaorta im Ultraschall sieben Zentimeter. Verdacht auf Ruptur. Ich brauche Gefäßchirurgie, Narkose und Blut.“</p>
+<p class="kt"><b>Merke:</b> Jeder Zufallsbefund braucht im Arztbrief drei Angaben: Durchmesser, nächster Kontrolltermin, Warnzeichen.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Ruptur – was tun Sie zuerst?</b></p>
+<ol><li>Schockraum, Oberarzt, Gefäßchirurgie und Narkose alarmieren.</li><li>Sauerstoff, zwei große Zugänge, Kreuzblut, Erythrozytenkonzentrate anfordern.</li><li>Ultraschall am Bett: Aorta weit?</li><li><b>Permissive Hypotonie:</b> systolisch etwa 70–90 mmHg genügt, solange der Patient ansprechbar ist. Mehr Druck spült das Gerinnsel vom Riss.</li><li>Morphin in Schritten von 2 mg intravenös, Blutdruck und Atmung beobachten.</li><li>Stabil genug: CT-Angiographie. Instabil: direkt in den Operationssaal.</li><li>EVAR, wenn die Anatomie passt, sonst offen.</li></ol>
+<p><b>Narkose erst auf dem Operationstisch.</b> Sie entspannt Bauchdecke und Gefäße. Dann kann der Kreislauf sofort zusammenbrechen.</p>
+<table><tr><th>Nach dem Eingriff</th><th>Erkennen</th><th>Handeln</th></tr>
+<tr><td><b>Endoleck</b></td><td>Blut fließt weiter in den Sack</td><td>Typ I und III abdichten; Typ II (am häufigsten) beobachten, behandeln bei Wachstum</td></tr>
+<tr><td><b>Kolonischämie</b></td><td>früher, blutiger Durchfall, Laktat steigt</td><td>Sigmoidoskopie, bei Nekrose Operation</td></tr>
+<tr><td><b>Abdominelles Kompartmentsyndrom</b></td><td>praller Bauch, kein Urin, Beatmung schwer</td><td>Blasendruck messen, Bauch öffnen</td></tr>
+<tr><td><b>Schenkelverschluss</b></td><td>Bein kalt, kein Leistenpuls</td><td>sofort Gefäßchirurgie</td></tr>
+<tr><td><b>Aortoenterische Fistel</b></td><td>Magen-Darm-Blutung Jahre nach der Prothese</td><td>sofort CT-Angiographie und Gefäßchirurgie</td></tr></table>
+<p class="kt"><b>Merke:</b> Ruptur: wenig Volumen, viel Tempo. Ziel ist ein ansprechbarer Patient, kein normaler Blutdruck.</p>
+<p class="kt"><b>Merke:</b> Blutiger Durchfall kurz nach einer Aortenoperation ist eine Kolonischämie, bis die Spiegelung das Gegenteil zeigt.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>So antworten Sie strukturiert:</b> Definition mit 3 cm → Risikofaktoren → meist asymptomatisch → Ultraschall → CT-Angiographie → Grenzen 5,5 und 5,0 cm → EVAR oder offen → Ruptur als Notfall.</p>
+<p><b>Prüfer zeigt ein CT:</b> „Vor der Wirbelsäule, etwas links, sehe ich eine stark erweiterte Aorta mit hellem Lumen, dunklem Randthrombus und Wandkalk. Das spricht für ein Bauchaortenaneurysma. Ich suche nach Kontrastmittelaustritt.“</p>
+<p><b>Typische Fallen:</b></p>
+<ul><li>„ab 5 cm operieren“ ohne Unterschied zwischen Mann und Frau</li><li>Diabetes als Risikofaktor nennen</li><li>beim Schock literweise Infusion geben</li><li>einen instabilen Patienten ins CT schicken</li></ul>
+<p class="kt"><b>Merke:</b> Erster Satz bei Schmerz und Schock: „Ich denke zuerst an ein rupturiertes Bauchaortenaneurysma und schalle sofort die Aorta.“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AAA / BAA</dt><dd>abdominelles Aortenaneurysma / Bauchaortenaneurysma</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>CT</dt><dd>Computertomographie</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ESC / ESVS</dt><dd>europäische Fachgesellschaften für Kardiologie / Gefäßchirurgie</dd><dt>EVAR</dt><dd>endovaskuläre Aortenreparatur</dd><dt>GI</dt><dd>gastrointestinal</dd><dt>GKV</dt><dd>gesetzliche Krankenversicherung</dd><dt>KHK</dt><dd>koronare Herzkrankheit</dd><dt>KM</dt><dd>Kontrastmittel</dd><dt>MRA</dt><dd>Magnetresonanz-Angiographie</dd><dt>OP</dt><dd>Operation, Operationssaal</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>TEVAR</dt><dd>thorakale endovaskuläre Aortenreparatur</dd></dl>` }
+  ],
   summary: [
     { h: 'Definition & Einteilung', points: [
       'Aneurysma = umschriebene Erweiterung einer Arterie auf ≥ 1,5-fachen Normaldurchmesser; Bauchaortenaneurysma (BAA/AAA) ab einem Durchmesser der infrarenalen Aorta ≥ 3 cm',
@@ -134,7 +254,19 @@ STUDY_CONTENT.add({
     'GKV': 'Gesetzliche Krankenversicherung, in der die meisten Menschen in Deutschland versichert sind. „GKV-Leistung“ heißt: Die Kasse bezahlt die Untersuchung.',
     'ESVS': 'European Society for Vascular Surgery, die europäische Fachgesellschaft für Gefäßchirurgie. Sie gibt Leitlinien heraus, z. B. zu Kontrollabständen und OP-Grenzen.',
     'ESC': 'European Society of Cardiology, die europäische Fachgesellschaft für Kardiologie. Ihre Leitlinien sind auch in Deutschland maßgeblich.',
-    'GI': 'Gastrointestinal, also Magen und Darm betreffend. GI-Blutung zeigt sich als Bluterbrechen, Teerstuhl oder frisches Blut im Stuhl.'
+    'GI': 'Gastrointestinal, also Magen und Darm betreffend. GI-Blutung zeigt sich als Bluterbrechen, Teerstuhl oder frisches Blut im Stuhl.',
+    'Laplace-Gesetz': 'Die Spannung in der Wand steigt mit Druck und Radius und sinkt mit der Wanddicke. Ein weites, dünnes Gefäß steht darum unter besonders hoher Spannung.',
+    'Kreuzprobe': 'Labortest, ob das Spenderblut zum Patienten passt. Dafür nimmt man „Kreuzblut“ ab. Im höchsten Notfall gibt man vorher Blutgruppe 0.',
+    'Randthrombus': 'Gerinnsel an der Innenwand des Aneurysmas. Im CT ist es dunkel, weil kein Kontrastmittel hineinfließt.',
+    'Zweitmeinung': 'Vor bestimmten planbaren Eingriffen darf man einen unabhängigen Spezialisten fragen, die Krankenkasse zahlt. Das gilt auch für Aortenaneurysmen. Der Arzt muss auf dieses Recht hinweisen.',
+    'Erythrozytenkonzentrate': 'Blutkonserven mit roten Blutkörperchen. Sie ersetzen Sauerstoffträger. Bei starker Blutung gibt man dazu Plasma und Thrombozyten, weil auch Gerinnungsstoffe fehlen.',
+    'Sigmoidoskopie': 'Spiegelung des letzten Dickdarmabschnitts. Sie zeigt direkt, ob die Schleimhaut blass, geschwollen oder abgestorben ist.',
+    'Abdominelles Kompartmentsyndrom': 'Blut und Schwellung erhöhen den Druck im Bauch so stark, dass Nieren, Darm und Atmung versagen. Man misst den Druck über den Blasenkatheter und öffnet bei Bedarf den Bauch.',
+    'Schockraum': 'Raum in der Notaufnahme für lebensbedrohlich Kranke. Monitor, Ultraschall, Beatmung und ein festes Team stehen dort bereit.',
+    'Creatinkinase': 'Muskelenzym im Blut. Steigt es unter einem Statin stark an, wird Muskulatur geschädigt und das Medikament abgesetzt.',
+    'ASS': 'Acetylsalicylsäure: hemmt die Blutplättchen. 100 mg täglich schützen vor Infarkt und Schlaganfall, erhöhen aber das Blutungsrisiko.',
+    'EKG': 'Elektrokardiogramm: Aufzeichnung der Herzströme. Bei Oberbauch- oder Rückenschmerz schließt man damit einen Herzinfarkt aus.',
+    'Hb': 'Hämoglobin: roter Blutfarbstoff, Maß für Blutverlust. Bei akuter Blutung fällt er erst mit Verzögerung.'
   },
   flashcards: [
     { q: 'Ab welchem Durchmesser spricht man von einem Bauchaortenaneurysma?', a: 'Ab ≥ 3 cm Durchmesser der infrarenalen Aorta.' },
@@ -146,14 +278,42 @@ STUDY_CONTENT.add({
     { q: 'Häufigstes Endoleck nach EVAR?', a: 'Typ II – retrograder Fluss über Lumbalarterien oder A. mesenterica inferior.' },
     { q: 'Gefürchtete Darmkomplikation nach offener Aortenrekonstruktion?', a: 'Ischämische Kolitis des Sigmas (Ausfall der A. mesenterica inferior).' },
     { q: 'Was ist ein Aneurysma spurium?', a: 'Perforation der Gefäßwand mit perivaskulärem, mit dem Lumen kommunizierendem Hämatom, z. B. nach Leistenpunktion.' },
-    { q: 'Blutdruckziel beim rupturierten BAA bis zur Versorgung?', a: 'Permissive Hypotonie – Patient ansprechbar, systolisch etwa 70–90 mmHg.' }
+    { q: 'Blutdruckziel beim rupturierten BAA bis zur Versorgung?', a: 'Permissive Hypotonie – Patient ansprechbar, systolisch etwa 70–90 mmHg.' },
+    { q: 'Warum reißt ein großes Aneurysma eher als ein kleines?', a: 'Nach dem Laplace-Gesetz steigt die Wandspannung mit dem Durchmesser; gleichzeitig wird die Wand dünner.' },
+    { q: 'Ist Diabetes ein Risikofaktor für das BAA?', a: 'Nein, Diabetiker haben es sogar seltener. Für pAVK und KHK ist Diabetes dagegen ein starker Risikofaktor.' },
+    { q: 'Warum kann der Hb-Wert kurz nach einer Ruptur normal sein?', a: 'Zellen und Plasma gehen im gleichen Verhältnis verloren. Der Wert fällt erst, wenn Flüssigkeit nachströmt oder infundiert wird.' },
+    { q: 'Warum leitet man bei der Ruptur die Narkose erst auf dem OP-Tisch ein?', a: 'Die Narkose entspannt Bauchdecke und Gefäße; der Kreislauf kann sofort zusammenbrechen. Dann muss der Chirurg gleich beginnen können.' },
+    { q: 'Welche Endolecks muss man zeitnah abdichten?', a: 'Typ I und Typ III, weil der Sack unter vollem Druck steht. Typ II beobachtet man meist und behandelt bei Wachstum.' },
+    { q: 'Welche Kontrolle braucht ein Mann mit einem BAA von 3,5 cm bzw. 4,5 cm?', a: '3,0–3,9 cm: Ultraschall alle 3 Jahre; 4,0–4,9 cm: jährlich.' }
   ],
   pruefung: [
     { q: 'Ein 72-jähriger Raucher kommt mit plötzlichen Rücken- und Flankenschmerzen links, RR 85/50 mmHg. Wie gehen Sie vor?', a: 'Ich denke sofort an ein rupturiertes Bauchaortenaneurysma, auch wenn die Symptome an eine Nierenkolik erinnern. Ich lege zwei großlumige Zugänge, nehme Kreuzblut ab und alarmiere Gefäßchirurgie und Anästhesie. Bettseitig sichere ich das Aneurysma sonographisch; ist der Patient ausreichend stabil, folgt eine CT-Angiographie zur Planung einer EVAR. Ich strebe eine permissive Hypotonie an und gebe Volumen nur zurückhaltend, solange der Patient ansprechbar ist. Die Versorgung erfolgt notfallmäßig, bevorzugt endovaskulär, sonst offen.' },
     { q: 'Bei einem 68-jährigen Mann wird zufällig ein infrarenales Aortenaneurysma von 4,3 cm gefunden. Was empfehlen Sie?', a: 'Das Aneurysma ist asymptomatisch und liegt unter der OP-Schwelle von 5,5 cm für Männer. Ich empfehle eine jährliche Ultraschallkontrolle des Durchmessers. Wichtig sind konsequenter Rauchstopp, Blutdruckeinstellung sowie Statin und ASS zur Senkung des kardiovaskulären Risikos. Ich kläre den Patienten über Warnsymptome wie plötzliche Bauch- oder Rückenschmerzen auf, bei denen er sofort den Notruf wählen soll. Wächst das Aneurysma um ≥ 1 cm pro Jahr oder erreicht es 5,5 cm, besteht eine OP-Indikation.' },
-    { q: 'Welche Vor- und Nachteile hat die EVAR gegenüber der offenen Operation?', a: 'Die EVAR ist weniger invasiv, hat eine geringere perioperative Letalität und eine kürzere Liegezeit, deshalb ist sie bei geeigneter Anatomie und bei älteren, multimorbiden Patienten bevorzugt. Nachteile sind die Abhängigkeit von der Anatomie, etwa einem ausreichend langen Aneurysmahals, und die Notwendigkeit lebenslanger Nachkontrollen wegen Endolecks und Migration. Re-Interventionen sind häufiger als nach offener Operation. Außerdem belasten Kontrastmittel und Strahlung die Niere. Die offene Operation ist belastender, aber langfristig haltbarer und eignet sich eher für jüngere, fitte Patienten.' }
+    { q: 'Welche Vor- und Nachteile hat die EVAR gegenüber der offenen Operation?', a: 'Die EVAR ist weniger invasiv, hat eine geringere perioperative Letalität und eine kürzere Liegezeit, deshalb ist sie bei geeigneter Anatomie und bei älteren, multimorbiden Patienten bevorzugt. Nachteile sind die Abhängigkeit von der Anatomie, etwa einem ausreichend langen Aneurysmahals, und die Notwendigkeit lebenslanger Nachkontrollen wegen Endolecks und Migration. Re-Interventionen sind häufiger als nach offener Operation. Außerdem belasten Kontrastmittel und Strahlung die Niere. Die offene Operation ist belastender, aber langfristig haltbarer und eignet sich eher für jüngere, fitte Patienten.' },
+    { q: 'Beschreiben Sie dieses CT: runde, 7 cm weite Struktur vor der Wirbelsäule mit hellem Zentrum und dunklem Rand.', a: 'Ich sehe ein CT des Abdomens mit Kontrastmittel in der arteriellen Phase. Vor der Wirbelsäule, etwas links, liegt die auf 7 cm erweiterte Aorta. Das helle Zentrum ist das durchströmte Lumen, der dunkle Rand ein wandständiger Thrombus, weiße Stellen sind Kalk. Das spricht für ein Bauchaortenaneurysma. Entscheidend ist, ob Kontrastmittel austritt oder ein Hämatom hinter dem Bauchfell liegt, denn das wäre eine Ruptur. Außerdem beurteile ich den Abstand zu den Nierenarterien und die Beckenarterien, weil davon die Eignung für eine EVAR abhängt.' },
+    { q: 'Wie erklären Sie einem Patienten mit einem Aneurysma von 5,7 cm die Behandlung?', a: 'Ich sage: „Ihre Bauchschlagader ist auf fast sechs Zentimeter erweitert. Ab dieser Größe ist das Risiko, dass sie reißt, meist höher als das Risiko eines geplanten Eingriffs.“ Dann erkläre ich beide Wege: eine Gefäßstütze über die Leiste mit schneller Erholung, aber lebenslangen Kontrollen, oder eine offene Operation mit Bauchschnitt, die länger hält, aber den Körper mehr belastet. Welche Methode passt, zeigt das CT. Ich weise auf das Recht auf eine Zweitmeinung hin. Ich empfehle Rauchstopp und nenne Warnzeichen, bei denen er sofort 112 ruft. Die eigentliche Aufklärung macht der Operateur mindestens am Tag vorher; ich dokumentiere das Gespräch.' },
+    { q: 'Zwei Tage nach offener Aortenoperation hat der Patient blutigen Durchfall und Bauchschmerzen. Woran denken Sie und was tun Sie?', a: 'Ich denke an eine Kolonischämie, meist am Sigma. Bei der Operation wird die Arteria mesenterica inferior oft verschlossen, und die Umgehungskreisläufe reichen dann nicht aus. Ich prüfe Kreislauf und Bauch, nehme Laktat, Blutbild und Entzündungswerte ab und informiere sofort den Oberarzt. Eine vorsichtige Sigmoidoskopie zeigt, wie tief die Schleimhaut geschädigt ist. Bei leichter Schädigung behandle ich mit Nahrungspause, Flüssigkeit, Antibiotika und engmaschiger Kontrolle. Bei Bauchfellentzündung oder abgestorbener Wand muss der Darmabschnitt sofort entfernt werden.' }
   ],
+  fall: {
+    titel: 'Die „Nierenkolik“ des Rauchers',
+    grund: 'Herr K., 74 Jahre, wird um 22:10 Uhr vom Rettungsdienst mit „Verdacht auf Nierenkolik links“ in die Notaufnahme gebracht.',
+    anamnese: '„Wann hat der Schmerz begonnen?“ – vor einer Stunde, schlagartig beim Fernsehen. „Wo sitzt er?“ – linke Flanke und Rücken, zieht in die Leiste. „Kommt und geht er?“ – nein, er bleibt. „Ist Ihnen schwarz geworden?“ – ja, kurz im Bad. „Hatten Sie schon Nierensteine?“ – nie. „Ist eine erweiterte Bauchschlagader bekannt?“ – nein, beim Ultraschall ab 65 war er nicht. „Gab es das in der Familie?“ – der Bruder wurde an der Bauchader operiert. 50 Packungsjahre, Bluthochdruck, nimmt Ramipril. Keine Blutverdünner, keine Allergien.',
+    befunde: 'Blass, kaltschweißig, wach und orientiert. Blutdruck 92/58 mmHg, Puls 112/min, Atemfrequenz 22/min, Sauerstoffsättigung 95 %, Temperatur 36,4 °C. Bauch adipös, links Druckschmerz, Pulsation unsicher tastbar. Leistenpulse beidseits schwach tastbar, Beine nicht kalt.',
+    diagnostik: 'Ultraschall am Bett (22:16 Uhr): Bauchaorta 7,4 cm weit mit Randthrombus, kein Nierenstau, keine freie Flüssigkeit. EKG: Sinustachykardie. Hb 12,8 g/dl, Laktat 3,1 mmol/l, Kreatinin 1,3 mg/dl. CT-Angiographie (22:28 Uhr, mit Narkosearzt): infrarenales Aneurysma, Kontrastmittelaustritt nach links hinten, großes retroperitoneales Hämatom. Hals 20 mm lang, Beckenarterien durchgängig.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Herrn K., 74 Jahre, vorstellen, der sich mit seit einer Stunde bestehendem, schlagartigem Flankenschmerz links und kurzer Bewusstlosigkeit vorgestellt hat. Er raucht seit Jahrzehnten, hat Bluthochdruck, und sein Bruder hatte ein Bauchaortenaneurysma. Er ist blass und kaltschweißig, der Blutdruck beträgt 92 zu 58 mmHg, der Puls 112 pro Minute. Im Ultraschall ist die Bauchaorta 7,4 cm weit. Die CT-Angiographie zeigt eine gedeckte Ruptur mit retroperitonealem Hämatom. Der Patient ist ansprechbar, ich halte den Blutdruck bewusst niedrig. Blutprodukte sind angefordert, Gefäßchirurgie und Anästhesie sind da. Die Anatomie erlaubt eine EVAR, der Hybrid-OP ist bereit.',
+      diagnose: 'Gedeckte Ruptur eines infrarenalen Bauchaortenaneurysmas (7,4 cm) mit beginnendem hämorrhagischem Schock.',
+      ddx: 'Nierenkolik: wellenförmig, kein Schock, Nierenstau; hier Dauerschmerz und freie Niere. Aortendissektion: wandernder Schmerz, im CT Membran. Akute Pankreatitis: gürtelförmig, Lipase hoch. Mesenterialischämie: Vorhofflimmern, Gefäßverschluss im CT. Lumbago: erklärt weder Kollaps noch niedrigen Blutdruck.',
+      vorgehen: '22:10 Uhr: Triage rot, Schockraum. Schmerz plus Kollaps beim alten Raucher heißt Ruptur, bis die Aorta normal aussieht. 22:14: Monitor, Sauerstoff, zwei große Zugänge, Kreuzblut, Blutprodukte. 22:16: Ultraschall, danach sofort Anruf beim Oberarzt; er alarmiert Gefäßchirurgie, Anästhesie und OP-Pflege. Infusion nur in kleinen Mengen, weil der Patient wach ist und mehr Druck die Blutung verstärkt. 22:28: CT nur, weil der Kreislauf stabil genug ist; der Narkosearzt begleitet. Hb 12,8 beruhigt nicht, er fällt erst später. Kurze Aufklärung und mündliche Einwilligung, Ehefrau informieren. Uhrzeiten, Werte und Gespräche dokumentieren. 22:45: Hybrid-OP, abdecken, dann erst Narkose, falls nötig.',
+      therapie: 'Morphin in Schritten von 2 mg intravenös. Permissive Hypotonie mit systolisch 70–90 mmHg, Erythrozytenkonzentrate, Plasma und Thrombozyten nach Bedarf, Wärme. Notfall-EVAR, wenn möglich in örtlicher Betäubung über die Leisten. Danach Intensivstation: Blutdruck, Urinmenge, Laktat, Leistenpulse und Bauchumfang. Praller Bauch ohne Urin bedeutet Verdacht auf abdominelles Kompartmentsyndrom: Blasendruck messen, Bauch entlasten. Blutiger Durchfall bedeutet Verdacht auf Kolonischämie. Vor Entlassung Rauchstopp, Atorvastatin 40 mg, ASS 100 mg, CT-Kontrolle innerhalb von 30 Tagen. Kindern und Geschwistern einen Ultraschall der Aorta empfehlen.'
+    }
+  },
   mcqs: [
-    { q: 'Welche Aussage zum BAA trifft zu?', options: ['Diabetes mellitus ist der stärkste Risikofaktor', 'Bei Frauen besteht eine OP-Indikation ab 5,0 cm', 'Ein symptomatisches BAA wird elektiv nach 6 Wochen versorgt', 'Die Phlebographie ist Methode der Wahl zur Kontrolle'], answer: 1, explain: 'A falsch: Rauchen ist der stärkste Risikofaktor, Diabetes eher protektiv. B richtig: Frauen ≥ 5,0 cm, Männer ≥ 5,5 cm. C falsch: symptomatisch → dringlich innerhalb von 24 h. D falsch: Verlaufskontrolle mit Sonographie, Planung mit CT-Angiographie.' }
+    { q: 'Welche Aussage zum BAA trifft zu?', options: ['Diabetes mellitus ist der stärkste Risikofaktor', 'Bei Frauen besteht eine OP-Indikation ab 5,0 cm', 'Ein symptomatisches BAA wird elektiv nach 6 Wochen versorgt', 'Die Phlebographie ist Methode der Wahl zur Kontrolle'], answer: 1, explain: 'A falsch: Rauchen ist der stärkste Risikofaktor, Diabetes eher protektiv. B richtig: Frauen ≥ 5,0 cm, Männer ≥ 5,5 cm. C falsch: symptomatisch → dringlich innerhalb von 24 h. D falsch: Verlaufskontrolle mit Sonographie, Planung mit CT-Angiographie.' },
+    { q: 'Ein 70-jähriger Mann hat ein asymptomatisches BAA von 4,6 cm, vor einem Jahr waren es 4,4 cm. Was empfehlen Sie?', options: ['Sofortige offene Operation', 'EVAR innerhalb von 24 Stunden', 'Ultraschallkontrolle in einem Jahr, Rauchstopp, Blutdruck, Statin', 'Keine weitere Kontrolle nötig', 'Kontrolle mit Phlebographie'], answer: 2, explain: 'C richtig: Unter 5,5 cm und bei langsamem Wachstum ist der Eingriff gefährlicher als das Abwarten. A falsch: Die Grenze für Männer ist 5,5 cm. B falsch: 24 Stunden gelten bei Schmerzen. D falsch: Das Aneurysma wächst weiter und muss beobachtet werden. E falsch: Sie zeigt Venen. Merkhilfe: 4 vor dem Komma = einmal im Jahr.' },
+    { q: 'Ein 72-Jähriger mit rupturiertem BAA ist wach, Blutdruck 85/50 mmHg. Was ist bis zum Eingriff richtig?', options: ['3 Liter Infusion, bis der Druck 130 mmHg erreicht', 'Zurückhaltend Volumen, Blutprodukte, sofort in den OP', 'Heparin gegen den Randthrombus', 'Esmolol zur Frequenzsenkung', 'Erst sechs Stunden auf der Intensivstation stabilisieren'], answer: 1, explain: 'B richtig: Ein ansprechbarer Patient hat genug Hirndurchblutung; nur der Eingriff stoppt die Blutung. A falsch: Hoher Druck löst das Gerinnsel, viel Infusion verdünnt die Gerinnung. C falsch: Heparin im Schockraum verstärkt die Blutung. D falsch: Der schnelle Puls hält den Kreislauf aufrecht; Esmolol gehört zur Dissektion mit hohem Druck. E falsch: Warten bedeutet Verbluten. Merkhilfe: Loch zuerst schließen, dann auffüllen.' },
+    { q: 'Ein Jahr nach EVAR zeigt die Kontrolle ein Endoleck Typ I am Hals. Was bedeutet das?', options: ['Normaler Befund, nichts tun', 'Rückfluss aus Lumbalarterien, meist harmlos', 'Infektion der Prothese', 'Undichte Verankerung, der Sack steht unter Druck, zeitnah abdichten'], answer: 3, explain: 'D richtig: Am Hals fließt Blut mit vollem Aortendruck in den Sack, er kann reißen. A falsch: Ein Endoleck Typ I ist nie normal. B falsch: Das beschreibt Typ II. C falsch: Eine Infektion zeigt sich mit Fieber und Entzündungswerten. Merkhilfe: Typ I = Eingang undicht, Typ II = Hintertür.' },
+    { q: 'Acht Jahre nach einer Aortenprothese erbricht ein Patient eine kleine Menge Blut. Was ist der wichtigste Verdacht?', options: ['Aortoenterische Fistel', 'Refluxkrankheit', 'Kolonischämie', 'Endotension', 'Hämorrhoiden'], answer: 0, explain: 'A richtig: Die Prothese kann in das Duodenum einbrechen; oft kommt eine kleine Warnblutung vor der großen. Sofort CT-Angiographie und Gefäßchirurgie. B falsch: Möglich, aber erst nach Ausschluss der Fistel. C falsch: Sie tritt früh nach der Operation auf und macht blutigen Durchfall. D falsch: Der Sack wächst ohne sichtbares Leck, ohne Blutung. E falsch: Sie bluten am After. Merkhilfe: Aortenprothese + Blut aus dem Darm = Fistel.' },
+    { q: 'Welcher Patient hat in Deutschland Anspruch auf das BAA-Screening der gesetzlichen Krankenversicherung?', options: ['Jede Frau ab 50 Jahren', 'Jeder Mann ab 65 Jahren, einmalig', 'Nur Raucher ab 40 Jahren, jährlich', 'Nur Patienten mit Bauchschmerzen'], answer: 1, explain: 'B richtig: Einmaliger Ultraschall für Männer ab 65, auch ohne Beschwerden und ohne Raucheranamnese. A falsch: Bei Frauen ist der Nutzen nicht belegt; bei Raucherinnen erwägt man ihn einzeln. C falsch: Rauchen erhöht das Risiko, der Anspruch hängt aber an Alter und Geschlecht. D falsch: Bei Beschwerden ist es Diagnostik, kein Screening. Merkhilfe: Mann, 65, einmal.' }
   ]
 });
