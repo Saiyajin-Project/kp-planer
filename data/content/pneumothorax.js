@@ -6,7 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     'S3-Leitlinie Diagnostik und Therapie von Spontanpneumothorax und postinterventionellem Pneumothorax (AWMF 010-007, DGT, 2018)',
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023, 2022)',
-    'ERC-Leitlinien Reanimation: Kreislaufstillstand unter besonderen Umständen (2021)',
+    'ERC-Leitlinien Reanimation: Kreislaufstillstand unter besonderen Umständen (2025)',
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, 2021)',
     'ERS/EACTS/ESTS-Statement Management des primären Spontanpneumothorax (2015)',
     'BTS-Leitlinie Pleuraerkrankungen (British Thoracic Society, 2023) – ergänzend'
@@ -155,9 +155,9 @@ STUDY_CONTENT.add({
 <ol><li>Hilfe rufen, Sauerstoff hochdosiert, Monitor. <b>Kein Röntgen abwarten.</b> Es gilt die mutmaßliche Einwilligung.</li>
 <li><b>Nadel:</b> 14 G, mindestens 5 cm, besser 8 cm lang. Ort: 4./5. ICR, vordere bis mittlere Axillarlinie, oder 2. ICR MCL.</li>
 <li>Am Oberrand der unteren Rippe einstechen, bis Luft zischt. Metallnadel ziehen, Plastikkanüle lassen.</li>
-<li>Unter Beatmung oder Reanimation besser <b>Fingerthorakostomie</b>: Schnitt im sicheren Dreieck, mit Klemme und Finger öffnen.</li>
+<li>Unter Beatmung oder Reanimation zuerst <b>Fingerthorakostomie</b> (ERC 2025): Schnitt im 4. ICR, mittlere Axillarlinie, mit Klemme und Finger öffnen. Nadel nur, wenn niemand das kann.</li>
 <li>Blutdruck und SpO₂ prüfen. Dann <b>immer Thoraxdrainage</b>, weil die Kanüle leicht abknickt. Danach Röntgen.</li></ol>
-<p>Spannung ist eine behandelbare Ursache des Kreislaufstillstands (ERC). Nach Trauma werden dabei oft beide Seiten entlastet.</p>
+<p>Spannung ist eine behandelbare Ursache des Kreislaufstillstands (ERC). Nach Trauma werden beide Seiten entlastet.</p>
 <table><tr><th>Problem</th><th>Sofort tun</th></tr>
 <tr><td><b>Blutung</b> über die Drainage</td><td>Oberarzt, Thoraxchirurgie, Kreuzblut. Über 1.500 ml sofort oder anhaltend 200–250 ml/h: Thorakotomie erwägen</td></tr>
 <tr><td><b>Reexpansionsödem:</b> Husten, Atemnot, schaumiger Auswurf nach schneller Entfaltung</td><td>Sauerstoff, evtl. nicht-invasive Beatmung. Vorbeugen: über 3 Tage kollabierte Lunge zuerst ohne Sog</td></tr>
@@ -220,7 +220,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Notiz aus 444/Lernkarten: Röntgen in Exspiration – laut Leitlinie Standard ist die p. a.-Aufnahme in Inspiration; Exspirationsaufnahmen bringen keinen diagnostischen Vorteil.', ref: 'S3-Leitlinie Spontanpneumothorax (AWMF 2018)' },
-    { text: 'Nadeldekompression beim Erwachsenen zunehmend im 4./5. ICR vordere/mittlere Axillarlinie (dünnere Thoraxwand), 2. ICR MCL bleibt Alternative; unter Beatmung bevorzugt Fingerthorakostomie.', ref: 'S3-Leitlinie Polytrauma (AWMF 2022); ERC 2021' },
+    { text: 'Nadeldekompression beim Erwachsenen zunehmend im 4./5. ICR vordere/mittlere Axillarlinie (dünnere Thoraxwand), 2. ICR MCL bleibt Alternative; unter Beatmung bevorzugt Fingerthorakostomie.', ref: 'S3-Leitlinie Polytrauma (AWMF 2022); ERC 2025' },
     { text: 'Rezidivprophylaxe heute bevorzugt mit Talkum bzw. chirurgischer Pleurodese per VATS; Tetrazyklin/Bleomycin (Amboss) spielen praktisch keine Rolle mehr.', ref: 'S3-Leitlinie Spontanpneumothorax (AWMF 2018)' },
   {
    text: 'Notiz aus den Lernkarten: Sog „etwa −20 mmHg“ – gemeint und üblich sind −10 bis −20 cmH₂O; viele Häuser beginnen ohne Sog (Reexpansionsödem).',
@@ -273,7 +273,7 @@ STUDY_CONTENT.add({
     'BGB': 'Bürgerliches Gesetzbuch. § 630e regelt die ärztliche Aufklärung vor einem Eingriff (mündlich, rechtzeitig, verständlich, durch einen Arzt).',
     'CIRS': 'Critical Incident Reporting System: anonymes Meldesystem einer Klinik für Beinahe-Fehler und kritische Ereignisse, damit alle daraus lernen.',
     'EKG': 'Elektrokardiogramm: Aufzeichnung der elektrischen Herzaktivität über Hautelektroden; zeigt Rhythmus und Infarktzeichen.',
-    'ERC': 'European Resuscitation Council: Europäischer Rat für Wiederbelebung, gibt die Reanimationsleitlinien heraus (zuletzt 2021).',
+    'ERC': 'European Resuscitation Council: Europäischer Rat für Wiederbelebung, gibt die Reanimationsleitlinien heraus (zuletzt 2025).',
     'ICD-10': 'Internationale Klassifikation der Krankheiten, 10. Revision (in Deutschland ICD-10-GM): Jede Diagnose bekommt einen Code, wichtig für Abrechnung und Statistik.',
     'INR': 'International Normalized Ratio: standardisierter Gerinnungswert (Kehrwert-Verwandter des Quick-Werts). Normal etwa 1,0; höher = Blut gerinnt langsamer.',
     'MTS': 'Manchester-Triage-System: Die Pflege ordnet jeden Notfallpatienten einer von fünf Farben zu (Rot sofort, Orange 10 min, Gelb 30 min, Grün 90 min, Blau 120 min).',

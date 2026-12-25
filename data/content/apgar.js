@@ -4,8 +4,7 @@ STUDY_CONTENT.add({
   verified: '2026-12-05',
   tiefe: 'kompakt',
   guidelines: [
-    'ERC-Leitlinien Versorgung und Reanimation des Neugeborenen (Newborn Life Support, ERC/GRC 2021)',
-    'ERC-Leitlinien Reanimation – Aktualisierung (ERC/GRC 2025)'
+    'ERC-Leitlinien Versorgung und Reanimation des Neugeborenen (Newborn Life Support, ERC/GRC 2025)'
   ],
   sources: ['Amboss-Zusammenfassung S. 331'],
   summary: [
@@ -27,14 +26,14 @@ STUDY_CONTENT.add({
     { h: 'Ergänzende Befunde', points: [
       'Nabelschnurarterien-pH (Säure-Basen-Status unter der Geburt): normal > 7,20; < 7,10 Azidose; < 7,00 schwere Azidose mit Risiko einer hypoxisch-ischämischen Enzephalopathie',
       'Base Excess und Laktat aus der Nabelarterie ergänzen die Einschätzung',
-      'Normalwerte Neugeborenes: Herzfrequenz ca. 110–160/min, Atemfrequenz ca. 40–60/min, präduktale SpO₂ steigt in den ersten 10 Minuten langsam an (ca. 60–65 % nach 2 min, 85 % nach 5 min, 90 % nach 10 min)'
+      'Normalwerte Neugeborenes: Herzfrequenz ca. 110–160/min, Atemfrequenz ca. 40–60/min, präduktale SpO₂ steigt in den ersten 10 Minuten langsam an (Ziel ERC 2025: 70–75 % nach 3 min, 80–85 % nach 5 min, 85–95 % nach 10 min)'
     ] },
     { h: 'Erstversorgung nach ERC (Newborn Life Support)', points: [
-      'Abnabeln bei vitalem Neugeborenem verzögert (mind. 60 s); Wärmeerhalt (abtrocknen, warme Tücher, Mütze; Frühgeborene < 32 SSW in Plastikfolie), Ziel 36,5–37,5 °C',
+      'Abnabeln bei vitalem Neugeborenem verzögert (mind. 60 s), bei nötiger Reanimation innerhalb von 30 s; Wärmeerhalt (abtrocknen, warme Tücher, Mütze; Frühgeborene < 32 SSW in Plastikfolie), Ziel 36,5–37,5 °C',
       'Beurteilung von Tonus, Atmung und Herzfrequenz (Stethoskop; EKG am genauesten); Stimulation durch Abtrocknen',
-      'Keine suffiziente Atmung: Atemweg öffnen (Kopf in Neutralposition), 5 Blähbeatmungen (je 2–3 s, ca. 30 cmH₂O beim Reifgeborenen), dann Beatmung mit ca. 30/min; Reifgeborene mit Raumluft (21 % O₂) beginnen',
+      'Keine suffiziente Atmung: Atemweg öffnen (Kopf in Neutralposition), 5 Blähbeatmungen (je 2–3 s, 30 cmH₂O ab 32 SSW, 25 cmH₂O darunter), dann Beatmung mit ca. 30/min; Reifgeborene und Frühgeborene ab 32 SSW mit Raumluft (21 % O₂) beginnen, unter 32 SSW mit 30 % O₂',
       'Herzfrequenz < 60/min trotz 30 s effektiver Beatmung → Thoraxkompressionen 3:1 (Daumentechnik, unteres Sternumdrittel) mit 100 % O₂',
-      'Persistierend < 60/min: Nabelvenenkatheter oder intraossärer Zugang, Adrenalin 10–30 µg/kgKG i. v.; Volumen bei Blutverlust 10 ml/kgKG; Glukose bei Hypoglykämie',
+      'Persistierend < 60/min: Nabelvenenkatheter oder intraossärer Zugang, Adrenalin 10–30 µg/kgKG i. v., alle 4 min wiederholen; Volumen bei Blutverlust 10 ml/kgKG; Glukose bei Hypoglykämie',
       'Routinemäßiges Absaugen wird nicht empfohlen (auch nicht bei Mekonium, solange das Kind vital ist)'
     ] },
     { h: 'Routine nach der Geburt', points: [
@@ -51,8 +50,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Routinemäßiges Absaugen von Mund/Nase bzw. tracheales Absaugen bei Mekonium wird bei vitalen Neugeborenen nicht mehr empfohlen.', ref: 'ERC Newborn Life Support 2021' },
-    { text: 'Reifgeborene werden initial mit Raumluft (21 % O₂) beatmet; O₂ nach präduktaler SpO₂ titrieren.', ref: 'ERC Newborn Life Support 2021' }
+    { text: 'Routinemäßiges Absaugen von Mund/Nase bzw. tracheales Absaugen bei Mekonium wird bei vitalen Neugeborenen nicht mehr empfohlen.', ref: 'ERC Newborn Life Support 2025' },
+    { text: 'Ab 32 SSW wird initial mit Raumluft (21 % O₂) beatmet, unter 32 SSW mit 30 % O₂; dann nach präduktaler SpO₂ titrieren. Neue Zielwerte: 70–75 % nach 3 min, 80–85 % nach 5 min, 85–95 % nach 10 min.', ref: 'ERC Newborn Life Support 2025' }
   ],
   notes: {
     'postnatale Anpassung': 'Umstellung des Neugeborenen nach der Geburt: Lunge entfaltet sich, Kreislauf stellt von fetal auf erwachsen um, Atmung setzt ein.',
@@ -94,7 +93,8 @@ STUDY_CONTENT.add({
     'SSW': 'Schwangerschaftswoche.',
     'SpO₂': 'Pulsoxymetrisch gemessene Sauerstoffsättigung.',
     'cmH₂O': 'Zentimeter Wassersäule: Einheit für Beatmungsdrücke.',
-    'kgKG': 'Kilogramm Körpergewicht.'
+    'kgKG': 'Kilogramm Körpergewicht.',
+    'ERC': 'European Resuscitation Council: europäischer Rat für Wiederbelebung; seine Leitlinien (zuletzt 2025) gelten in Deutschland.'
   },
   flashcards: [
     { q: 'Zu welchen Zeitpunkten wird der Apgar-Score erhoben?', a: '1, 5 und 10 Minuten nach der Geburt.' },
@@ -104,7 +104,7 @@ STUDY_CONTENT.add({
     { q: 'Normaler Nabelarterien-pH?', a: '> 7,20.' },
     { q: 'Wie viele initiale Blähbeatmungen beim Neugeborenen?', a: '5 Beatmungen à 2–3 s.' },
     { q: 'Wann Thoraxkompressionen beim Neugeborenen?', a: 'Herzfrequenz < 60/min trotz 30 s effektiver Beatmung; Verhältnis 3:1.' },
-    { q: 'Adrenalindosis beim Neugeborenen?', a: '10–30 µg/kgKG i. v. (Nabelvene) oder intraossär.' },
+    { q: 'Adrenalindosis beim Neugeborenen?', a: '10–30 µg/kgKG i. v. (Nabelvene) oder intraossär, alle 4 min wiederholen.' },
     { q: 'Vitamin-K-Prophylaxe beim Neugeborenen?', a: '2 mg oral bei U1, U2 und U3.' }
   ],
   pruefung: [

@@ -5,7 +5,7 @@ STUDY_CONTENT.add({
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (DGU, AWMF 187-023, 2022)',
-    'ERC-Leitlinien Reanimation – Basismaßnahmen und Erste Hilfe (ERC/GRC 2021)',
+    'ERC-Leitlinien Reanimation – Basismaßnahmen und Erste Hilfe (ERC/GRC 2025)',
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI, AWMF 001-020, 2020)'
   ],
   sources: ['Amboss-Zusammenfassung S. 282–286', 'Lernkarten S. 199–201', '444 S. 630–636', 'Lehrbuch KP Medizin S. 89–92, 288–292'],
@@ -28,7 +28,7 @@ STUDY_CONTENT.add({
     { h: 'Präklinische Versorgung & Transport', points: [
       'Narkose/Intubation (als Rapid Sequence Induction) bei: Apnoe/Schnappatmung, Atemfrequenz < 6/min, SpO₂ < 90 % trotz O₂ und nach Ausschluss eines Spannungspneumothorax, schwerem SHT mit GCS ≤ 8, traumaassoziierter persistierender Hypotonie (RR sys < 90 mmHg), schwerem Thoraxtrauma mit respiratorischer Insuffizienz (AF > 29/min)',
       'Ultima Ratio bei „cannot intubate, cannot oxygenate“: Koniotomie (Durchtrennung des Lig. cricothyroideum zwischen Schild- und Ringknorpel)',
-      'Analgesie z. B. Fentanyl, Esketamin oder Morphin titriert; Volumen: balancierte Kristalloide (Bolus beim Erwachsenen 500–1000 ml über 15–30 min, Kind 20 ml/kg, dann nach Wirkung), restriktiv bei unkontrollierter Blutung',
+      'Analgesie z. B. Fentanyl, Esketamin oder Morphin titriert; Volumen: balancierte Kristalloide (Bolus beim Erwachsenen 500–1000 ml über 15–30 min, Kind 10 ml/kg, dann nach Wirkung), restriktiv bei unkontrollierter Blutung',
       'Frakturen grob reponieren (v. a. bei Durchblutungsstörung) und schienen; Vakuummatratze; sterile Wundabdeckung; Schutz vor Auskühlung',
       'Einsatzstrategie: „Load and Go“ (vor Ort nicht stabilisierbar, z. B. penetrierende Verletzung, schweres SHT, instabiles Abdomen → sofort fahren), „Stay and Play“ (erst vor Ort stabilisieren, z. B. Reanimation, schwere Anaphylaxie, exazerbierte COPD), „Treat and Run“ (Maßnahmen während eines schnellen Transports, z. B. Polytrauma)',
       'Zielklinik nach Verletzungsmuster (Traumazentrum im TraumaNetzwerk), bei STEMI Klinik mit Herzkatheterlabor, bei Schlaganfall Stroke Unit; strukturierte Übergabe an den Schockraum-Teamleiter'

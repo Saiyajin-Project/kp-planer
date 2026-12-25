@@ -4,34 +4,33 @@ STUDY_CONTENT.add({
   verified: '2026-12-05',
   tiefe: 'kompakt',
   guidelines: [
-    'ERC-Leitlinien Reanimation: Basismaßnahmen, Erweiterte Maßnahmen, Postreanimationsbehandlung (ERC/GRC 2021)',
-    'ERC-Leitlinien Reanimation – Aktualisierung (ERC/GRC 2025)',
-    'ERC/ESICM-Leitlinien Postreanimationsbehandlung (2021)'
+    'ERC-Leitlinien Reanimation: Basismaßnahmen, Erweiterte Maßnahmen, besondere Umstände (ERC/GRC 2025)',
+    'ERC/ESICM-Leitlinien Postreanimationsbehandlung (2025)'
   ],
   sources: ['Amboss-Zusammenfassung S. 287–292', 'Lernkarten S. 199–200', '444 S. 95–98', 'Lehrbuch KP Medizin S. 93, 143, 292–294', '50 EKG-Fälle S. 172, 188–191'],
   summary: [
     { h: 'Überlebenskette & Basismaßnahmen (BLS)', points: [
       'Überlebenskette: frühes Erkennen und Notruf → frühe Herzdruckmassage → frühe Defibrillation → Postreanimationsbehandlung',
       'Prüfen – Rufen – Drücken: Ansprechen und an den Schultern rütteln, Atemweg öffnen (Kopf überstrecken, Kinn anheben), Atmung max. 10 s prüfen (sehen, hören, fühlen); Schnappatmung = keine normale Atmung',
-      'Notruf 112 bzw. Rea-Team, AED holen lassen; sofort 30 Thoraxkompressionen : 2 Beatmungen',
+      'Reagiert die Person nicht: sofort Notruf 112 (Lautsprecher an) bzw. Rea-Team und dabei die Atmung prüfen (ERC 2025); AED holen lassen; sofort 30 Thoraxkompressionen : 2 Beatmungen',
       'Kompression: Mitte des Brustkorbs (untere Sternumhälfte), 5–6 cm tief, 100–120/min, vollständige Entlastung, Helferwechsel alle 2 min; Beatmung je ca. 1 s bis sichtbare Thoraxhebung',
       'Will/kann ein Laie nicht beatmen: durchgehende Herzdruckmassage (Compression-only-CPR); AED anbringen, sobald verfügbar, und den Anweisungen folgen'
     ] },
     { h: 'Erweiterte Maßnahmen (ALS)', points: [
       'CPR 30:2 weiter, Defi-Elektroden anlegen (sternal–apikal oder anterior–posterior, ≥ 8 cm Abstand zu Schrittmacheraggregat), Rhythmusanalyse alle 2 min mit möglichst kurzer Pause (< 5 s vor Schock)',
-      'Defibrillierbar (Kammerflimmern, pulslose VT): 1 Schock (biphasisch ≥ 150 J, eskalierend möglich; monophasisch 360 J), sofort 2 min CPR ohne Pulskontrolle',
+      'Defibrillierbar (Kammerflimmern, pulslose VT): 1 Schock (biphasisch ≥ 150 J, eskalierend möglich; monophasisch 360 J), sofort 2 min CPR ohne Pulskontrolle; bleibt das Kammerflimmern nach 3 Schocks: Elektroden auf anterior–posterior umkleben erwägen',
       'Nicht defibrillierbar (Asystolie, PEA): CPR und Adrenalin 1 mg i. v./i. o. so früh wie möglich',
       'Hyperdynamer Stillstand (ca. 80 %, Kammerflimmern/pulslose VT) hat die bessere Prognose, weil ein Schock ihn beenden kann; hypodynamer (Asystolie) schlechter. PEA = elektromechanische Entkopplung: geordnete Kammerkomplexe im EKG ohne Auswurf – ein „schönes“ EKG ist kein Kreislauf, nur der getastete Puls zählt',
       'Pausen minimieren: Anteil der Kompressionszeit an der Gesamtzeit (chest compression fraction) > 80 %; schon nach ca. 3 min Stillstand drohen bleibende Hirnschäden',
-      'Zugang: i. v.; gelingt das nicht rasch → intraossär',
+      'Zugang: i. v.; nach zwei erfolglosen Versuchen → intraossär',
       'Atemweg: Beutel-Maske mit 100 % O₂, dann supraglottischer Atemweg oder Intubation nur durch Geübte (Unterbrechung < 5 s); Lagekontrolle mit Kapnographie; danach kontinuierliche Kompressionen und Beatmung ca. 10/min',
       'Kapnographie: Tubuslage, Qualität der CPR, plötzlicher etCO₂-Anstieg als früher ROSC-Hinweis'
     ] },
     { h: 'Medikamente', points: [
       'Adrenalin 1 mg i. v./i. o.: bei VF/pVT nach dem 3. Schock, dann alle 3–5 min (praktisch jeder 2. Zyklus); bei Asystolie/PEA sofort, dann alle 3–5 min',
-      'Amiodaron 300 mg i. v. nach dem 3. Schock, 150 mg nach dem 5. Schock; Alternative Lidocain 1 mg/kgKG (Zusatz 0,5 mg/kgKG nach dem 5. Schock)',
-      'Natriumbicarbonat nicht routinemäßig – nur bei Hyperkaliämie oder Intoxikation mit trizyklischen Antidepressiva',
-      'Thrombolyse bei vermuteter/gesicherter Lungenembolie erwägen; dann CPR 60–90 min fortsetzen'
+      'Amiodaron 300 mg i. v. nach dem 3. Schock, 150 mg nach dem 5. Schock; Alternative Lidocain 100 mg (weitere 50 mg nach dem 5. Schock)',
+      'Natriumbicarbonat und Calcium nicht routinemäßig. Stillstand durch Hyperkaliämie: Calciumchlorid 10 % 10 ml und Natriumbicarbonat 50 mmol i. v. über getrennte Zugänge; Bicarbonat auch bei Vergiftung mit trizyklischen Antidepressiva erwägen',
+      'Thrombolyse bei vermuteter/gesicherter Lungenembolie (z. B. Alteplase 50 mg als Bolus, ggf. weitere 50 mg nach 30 min); dann CPR mindestens 60–90 min fortsetzen'
     ] },
     { h: 'Reversible Ursachen (4 H – HITS)', points: [
       '4 H: Hypoxie, Hypovolämie, Hypo-/Hyperkaliämie und andere metabolische Störungen, Hypo-/Hyperthermie',
@@ -42,9 +41,9 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Postreanimationsbehandlung', points: [
       'ROSC-Zeichen: tastbarer Puls, Blutdruck, etCO₂-Anstieg, Spontanatmung/Abwehrbewegungen',
-      'ABCDE: SpO₂ 94–98 % (Hyperoxie vermeiden), Normokapnie (PaCO₂ 35–45 mmHg), MAP > 65 mmHg, Diurese > 0,5 ml/kgKG/h, Laktat fallend; Normoglykämie, Normokaliämie',
-      '12-Kanal-EKG und Echokardiographie; bei ST-Hebung sofortige Koronarangiographie, bei hohem Verdacht auf kardiale Ursache ohne ST-Hebung individuell; CT Kopf/Thorax bei unklarer Ursache',
-      'Temperaturkontrolle: Fieber (> 37,7 °C) mind. 72 h aktiv vermeiden; keine routinemäßige Kühlung auf 32–34 °C mehr',
+      'ABCDE: SpO₂ 94–98 % (Hyperoxie vermeiden), Normokapnie (PaCO₂ 35–45 mmHg), MAP > 60–65 mmHg, Diurese > 0,5 ml/kgKG/h, Laktat fallend; Normoglykämie, Normokaliämie',
+      '12-Kanal-EKG und Echokardiographie; bei ST-Hebung sofortige Koronarangiographie; ohne ST-Hebung nur bei Instabilität oder anhaltender Ischämie sofort, sonst zuerst CT von Kopf bis Becken mit Lungenarterien (ERC 2025)',
+      'Temperaturkontrolle beim komatösen Patienten: Ziel ≤ 37,5 °C, Fieber 36–72 h aktiv vermeiden; keine routinemäßige Kühlung auf 32–34 °C mehr',
       'Prognoseeinschätzung multimodal (Klinik, EEG, NSE, CT/MRT, SSEP) frühestens 72 h nach ROSC'
     ] },
     { h: 'Kinder, Neugeborene & Prüfungsfallen', points: [
@@ -58,10 +57,11 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Notiz aus 444: „milde Hypothermie 32–34 °C für 12–24 h nach Kammerflimmern“ – laut Leitlinie nur noch Fiebervermeidung (≤ 37,7 °C) für mindestens 72 h, keine routinemäßige Kühlung.', ref: 'ERC/ESICM Postreanimationsbehandlung 2021' },
+    { text: 'Notiz aus 444: „milde Hypothermie 32–34 °C für 12–24 h nach Kammerflimmern“ – laut Leitlinie nur noch Fiebervermeidung (Ziel ≤ 37,5 °C, bis 2025 ≤ 37,7 °C) für 36–72 h, keine routinemäßige Kühlung.', ref: 'ERC/ESICM Postreanimationsbehandlung 2025' },
     { text: 'Notiz aus 444: präkordialer Faustschlag „kann durchgeführt werden“ – laut Leitlinie nicht mehr empfohlen.', ref: 'ERC 2021' },
-    { text: 'Lernkarten nennen „Frequenz 100/min, Tiefe 5 cm“ – aktuell 100–120/min und 5–6 cm.', ref: 'ERC 2021' },
-    { text: 'Amiodaron: zusätzlich 150 mg nach dem 5. Schock; Lidocain als Alternative.', ref: 'ERC 2021' }
+    { text: 'Lernkarten nennen „Frequenz 100/min, Tiefe 5 cm“ – aktuell 100–120/min und 5–6 cm.', ref: 'ERC 2025' },
+    { text: 'Amiodaron: zusätzlich 150 mg nach dem 5. Schock; Lidocain als Alternative (100 mg, dann 50 mg).', ref: 'ERC 2025' },
+    { text: 'Neu 2025: Bei fehlender Reaktion zuerst 112 rufen und währenddessen die Atmung prüfen. Nach dem Stillstand ohne ST-Hebung kommt meist zuerst die Computertomographie statt des Herzkatheters. Der mittlere Blutdruck soll über 60–65 mmHg liegen.', ref: 'ERC 2025; ERC/ESICM 2025' }
   ],
   notes: {
     'Hyperdynamer Stillstand': 'Das Herz zuckt noch elektrisch ungeordnet (Kammerflimmern/-flattern), pumpt aber nicht. Weil ein Elektroschock die Erregung „zurücksetzen“ kann, ist die Prognose besser als bei Asystolie.',
@@ -110,7 +110,7 @@ STUDY_CONTENT.add({
     'EEG': 'Elektroenzephalogramm: misst die Hirnströme. Nach Reanimation zur Prognose und um versteckte Krampfanfälle zu erkennen.',
     'HITS': 'Merkhilfe für vier reversible Ursachen des Herzstillstands: Herzbeuteltamponade, Intoxikation, Thrombose (Herzinfarkt oder Lungenembolie), Spannungspneumothorax.',
     '12-Kanal-EKG': 'Standard-EKG mit 12 Ableitungen. Zeigt nach ROSC einen Herzinfarkt (ST-Hebung) als Ursache des Stillstands.',
-    'MAP': 'Mittlerer arterieller Druck. Über 65 mmHg gilt als nötig, damit Gehirn, Herz und Nieren ausreichend durchblutet werden.',
+    'MAP': 'Mittlerer arterieller Druck. Über 60–65 mmHg gilt nach Reanimation als nötig, damit Gehirn, Herz und Nieren ausreichend durchblutet werden.',
     'MRT': 'Magnetresonanztomographie: Schnittbilder ohne Röntgenstrahlen. Zeigt nach Reanimation das Ausmaß eines hypoxischen Hirnschadens.',
     'NSE': 'Neuronenspezifische Enolase: Eiweiß aus Nervenzellen, das bei deren Untergang ins Blut gelangt. Hohe Werte nach Reanimation sprechen für schweren Hirnschaden.',
     'PaCO₂': 'Arterieller CO₂-Partialdruck (Normal 35–45 mmHg). Zeigt, wie gut die Beatmung CO₂ abatmet.',
@@ -123,7 +123,8 @@ STUDY_CONTENT.add({
     'pVT': 'Pulslose ventrikuläre Tachykardie: so schnell, dass kein Blut mehr ausgeworfen wird. Defibrillierbar wie Kammerflimmern.',
     'eCPR': 'Extrakorporale CPR: Anschluss an eine Herz-Lungen-Maschine (ECMO) während der Reanimation. Für ausgewählte Patienten mit reversibler Ursache, wenn konventionelle Maßnahmen versagen.',
     'etCO₂': 'Endtidales CO₂: CO₂-Gehalt am Ende der Ausatmung. Ein plötzlicher Anstieg zeigt oft als Erstes einen wiederkehrenden Kreislauf an.',
-    'kgKG': 'Kilogramm Körpergewicht: Dosisangaben werden darauf bezogen, z. B. 1 mg/kgKG = 1 mg pro kg.'
+    'kgKG': 'Kilogramm Körpergewicht: Dosisangaben werden darauf bezogen, z. B. 1 mg/kgKG = 1 mg pro kg.',
+    'ERC': 'European Resuscitation Council: europäischer Rat für Wiederbelebung; seine Leitlinien (zuletzt 2025) gelten in Deutschland.'
   },
   flashcards: [
     { q: 'Verhältnis Kompression zu Beatmung beim Erwachsenen?', a: '30:2.' },
@@ -141,13 +142,13 @@ STUDY_CONTENT.add({
     { q: 'Wie lange darf die Atem-/Pulskontrolle vor Beginn der CPR dauern?', a: 'Höchstens 10 Sekunden.' }
   ],
   pruefung: [
-    { q: 'Ein Patient auf Station ist plötzlich bewusstlos. Wie gehen Sie vor?', a: 'Ich spreche ihn laut an und rüttle an den Schultern, öffne den Atemweg und prüfe höchstens 10 Sekunden die Atmung. Wenn er nicht normal atmet, lasse ich das Reanimationsteam alarmieren und den Defibrillator bringen und beginne sofort mit 30 Kompressionen zu 2 Beatmungen. Sobald der Defibrillator da ist, klebe ich die Elektroden und analysiere den Rhythmus. Bei Kammerflimmern gebe ich einen Schock und setze die CPR sofort für 2 Minuten fort; bei Asystolie oder PEA gebe ich so früh wie möglich 1 mg Adrenalin. Parallel lege ich einen Zugang, sichere den Atemweg und suche die reversiblen Ursachen nach 4 H und HITS.' },
+    { q: 'Ein Patient auf Station ist plötzlich bewusstlos. Wie gehen Sie vor?', a: 'Ich spreche ihn laut an und rüttle an den Schultern, und lasse sofort das Reanimationsteam alarmieren und den Defibrillator bringen, wenn er nicht reagiert. Dabei öffne ich den Atemweg und prüfe höchstens 10 Sekunden die Atmung. Atmet er nicht normal, beginne ich sofort mit 30 Kompressionen zu 2 Beatmungen. Sobald der Defibrillator da ist, klebe ich die Elektroden und analysiere den Rhythmus. Bei Kammerflimmern gebe ich einen Schock und setze die CPR sofort für 2 Minuten fort; bei Asystolie oder PEA gebe ich so früh wie möglich 1 mg Adrenalin. Parallel lege ich einen Zugang, sichere den Atemweg und suche die reversiblen Ursachen nach 4 H und HITS.' },
     { q: 'Welche Medikamente geben Sie bei Kammerflimmern und wann?', a: 'Nach dem dritten erfolglosen Schock gebe ich 1 mg Adrenalin und 300 mg Amiodaron intravenös oder intraossär. Adrenalin wiederhole ich alle 3–5 Minuten, also etwa jeden zweiten Zyklus. Nach dem fünften Schock folgen noch einmal 150 mg Amiodaron; alternativ ist Lidocain möglich. Wichtig ist, dass die Medikamente die Kompressionen nicht unterbrechen.' },
-    { q: 'Der Patient hat wieder einen Spontankreislauf. Wie geht es weiter?', a: 'Ich behandle nach ABCDE weiter: gesicherter Atemweg, kontrollierte Beatmung mit Ziel-SpO₂ 94–98 % und Normokapnie, MAP über 65 mmHg mit Volumen und Noradrenalin. Ich schreibe ein 12-Kanal-EKG und mache eine Echokardiographie; bei ST-Hebung geht der Patient sofort ins Herzkatheterlabor. Auf der Intensivstation vermeide ich Fieber für mindestens 72 Stunden, kontrolliere Blutzucker und Elektrolyte und schätze die neurologische Prognose erst nach 72 Stunden multimodal ein.' },
+    { q: 'Der Patient hat wieder einen Spontankreislauf. Wie geht es weiter?', a: 'Ich behandle nach ABCDE weiter: gesicherter Atemweg, kontrollierte Beatmung mit Ziel-SpO₂ 94–98 % und Normokapnie, MAP über 60 bis 65 mmHg mit Volumen und Noradrenalin. Ich schreibe ein 12-Kanal-EKG und mache eine Echokardiographie; bei ST-Hebung geht der Patient sofort ins Herzkatheterlabor, ohne ST-Hebung und bei stabilem Kreislauf zuerst in die Computertomographie. Auf der Intensivstation halte ich die Temperatur bei höchstens 37,5 °C und vermeide Fieber für 36 bis 72 Stunden, kontrolliere Blutzucker und Elektrolyte und schätze die neurologische Prognose erst nach 72 Stunden multimodal ein.' },
     { q: 'Wann beenden Sie eine Reanimation?', a: 'Die Entscheidung ist individuell und wird im Team getroffen. Gründe sind eine anhaltende Asystolie über längere Zeit trotz aller erweiterten Maßnahmen ohne behandelbare Ursache, ein bekannter Patientenwille gegen Reanimation oder sichere Todeszeichen. Vorher müssen reversible Ursachen bedacht sein; bei Hypothermie oder Intoxikation wird deutlich länger reanimiert, ggf. mit extrakorporalen Verfahren. Ein niedriges etCO₂ allein ist kein Abbruchkriterium.' }
   ],
   mcqs: [
     { q: 'Nach dem ersten Schock bei Kammerflimmern – was ist der nächste Schritt?', options: ['Pulskontrolle', 'Sofort 2 min CPR', '1 mg Adrenalin', 'Zweiter Schock'], answer: 1, explain: 'B richtig: CPR sofort fortsetzen, erst nach 2 min Rhythmuskontrolle. A falsch: kostet Zeit, Pulskontrolle nur bei organisiertem Rhythmus. C falsch: Adrenalin erst nach dem 3. Schock. D falsch: kein Stacked Shock außer im Herzkatheterlabor bzw. bei beobachtetem Kammerflimmern am Monitor.' },
-    { q: 'Welche Aussage zur Postreanimationsphase stimmt?', options: ['Routinemäßige Kühlung auf 32 °C für 24 h', 'Ziel-SpO₂ 100 %', 'Fieber mind. 72 h vermeiden', 'Prognose nach 24 h festlegen'], answer: 2, explain: 'C richtig: aktive Fiebervermeidung (> 37,7 °C) für mind. 72 h. A falsch: keine routinemäßige Hypothermie mehr. B falsch: Hyperoxie vermeiden, Ziel 94–98 %. D falsch: Prognose frühestens nach 72 h.' }
+    { q: 'Welche Aussage zur Postreanimationsphase stimmt?', options: ['Routinemäßige Kühlung auf 32 °C für 24 h', 'Ziel-SpO₂ 100 %', 'Fieber aktiv vermeiden (Ziel ≤ 37,5 °C)', 'Prognose nach 24 h festlegen'], answer: 2, explain: 'C richtig: aktive Fiebervermeidung für 36–72 h (ERC/ESICM 2025). A falsch: keine routinemäßige Hypothermie mehr. B falsch: Hyperoxie vermeiden, Ziel 94–98 %. D falsch: Prognose frühestens nach 72 h.' }
   ]
 });

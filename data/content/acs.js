@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Akutes Koronarsyndrom (ESC, 2023)',
     'ESC-Leitlinie Herzinsuffizienz (ESC, 2026)',
     'Vierte universelle Definition des Myokardinfarkts (ESC/ACC/AHA/WHF, 2018)',
-    'ERC-Leitlinien Reanimation – Akutes Koronarsyndrom (ERC, 2021)'
+    'ERC-Leitlinien Reanimation – besondere Umstände, Koronarthrombose (ERC, 2025)'
   ],
   sources: ['Amboss-Zusammenfassung S. 77–84', 'Lernkarten S. 106–110', '444 S. 29–43 (EKG-Beispiele, handschriftliche Notizen)', 'Lehrbuch KP Medizin S. 21–22, 143–148', 'Last Minute Pharmakologie S. 82', '50 EKG-Fälle S. 66–67, 83–84, 91–92, 194–195', 'EKG-Kurs S. 77–91'],
   lecture: [

@@ -10,7 +10,7 @@ STUDY_CONTENT.add({
     'Globale ARDS-Definition (internationale Konsensusdefinition, 2024)',
     'S3-Leitlinie Lagerungstherapie und Mobilisation von kritisch Erkrankten auf Intensivstationen (AWMF 001-015, DGAI, Version 3.1, 2024)',
     'S3-Leitlinie Analgesie, Sedierung und Delirmanagement in der Intensivmedizin (DAS-Leitlinie, AWMF 001-012, 2020)',
-    'ERC-Leitlinien Reanimation 2021 (Sonderfälle: Reanimation in Bauchlage)'
+    'ERC-Leitlinien Reanimation 2025 (Sonderfälle: Reanimation in Bauchlage)'
   ],
   sources: ['Amboss-Zusammenfassung S. 53–54'],
   lecture: [
@@ -155,7 +155,7 @@ STUDY_CONTENT.add({
 <tr><td><b>E</b>quipment</td><td>Gerät, Schläuche, Sauerstoff; Gerät tauschen</td></tr></table>
 <ul><li><b>Blutdruckabfall:</b> an Sepsis, Narkosemittel, hohen PEEP und akutes Rechtsherzversagen denken. Echo hilft.</li>
 <li><b>Tubus rutscht in Bauchlage heraus:</b> sofort zurückdrehen.</li>
-<li><b>Herzstillstand in Bauchlage</b> (ERC 2021): Ist Zurückdrehen nicht sofort möglich, zwischen den Schulterblättern drücken.</li>
+<li><b>Herzstillstand in Bauchlage</b> (ERC 2025): Beim intubierten Patienten sofort in Bauchlage beginnen, zwischen den Schulterblättern drücken. Dann zurückdrehen.</li>
 <li><b>VAP:</b> Fieber, eitriges Sekret, neues Infiltrat nach ≥ 48 h Beatmung.</li>
 <li><b>Weitere:</b> Nierenversagen, Delir, Muskelschwäche, Thrombose, Lungenfibrose.</li>
 <li><b>Post-Intensive-Care-Syndrom:</b> Angst, Depression, Gedächtnisprobleme; Reha planen.</li></ul>

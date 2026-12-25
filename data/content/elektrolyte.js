@@ -6,7 +6,7 @@ STUDY_CONTENT.add({
 
   guidelines: [
     'European Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia (ESE/ESICM/ERBP 2014)',
-    'ERC-Leitlinien Kreislaufstillstand unter besonderen Umständen – Hyper-/Hypokaliämie (European Resuscitation Council 2021, neu gefasst 2025)',
+    'ERC-Leitlinien Kreislaufstillstand unter besonderen Umständen – Hyper-/Hypokaliämie (European Resuscitation Council 2025)',
     'Resuscitation Council UK: Special Circumstances Guidelines (Großbritannien 2025; ergänzend zu den Dosen bei Hyperkaliämie)',
     'S3-Leitlinie Intravasale Volumentherapie beim Erwachsenen (DGAI/AWMF 2020; Gültigkeit 2025 abgelaufen)'
   ],
@@ -163,10 +163,11 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Hyponatriämie: Tolvaptan und Demeclocyclin werden beim SIADH nicht empfohlen (Risiko überwiegt); zweite Wahl nach Trinkmengenbeschränkung sind Harnstoff oder ein niedrig dosiertes Schleifendiuretikum mit Kochsalz oral.', ref: 'ESE/ESICM/ERBP 2014' },
     { text: 'Insulin-Glucose: Bei einem Ausgangsblutzucker unter 7 mmol/l (126 mg/dl) anschließend Glucose 10 % mit 50 ml/h über 5 Stunden, um eine Hypoglykämie zu verhindern.', ref: 'Resuscitation Council UK 2025' },
-    { text: 'Hyperkaliämie: Salbutamol muss vernebelt in hoher Dosis (10–20 mg) gegeben werden; 2 Hübe Dosieraerosol (Quelle) sind unzureichend. Insulin-Glucose laut ERC 10 IE + 25 g Glucose.', ref: 'ERC 2021' },
-    { text: 'Calciumgluconat 10 % laut ERC 30 ml i. v. (Quelle: 10 ml); Wirkung nach 1–3 min, nicht kaliumsenkend.', ref: 'ERC 2021' },
+    { text: 'Hyperkaliämie: Salbutamol muss vernebelt in hoher Dosis (10–20 mg) gegeben werden; 2 Hübe Dosieraerosol (Quelle) sind unzureichend. Insulin-Glucose laut ERC 10 IE + 25 g Glucose.', ref: 'ERC 2025' },
+    { text: 'Calciumgluconat 10 % laut ERC 30 ml i. v. (Quelle: 10 ml); Wirkung nach 1–3 min, nicht kaliumsenkend. Der Nutzen ist nicht gut belegt, Calcium bleibt aber bei EKG-Veränderungen empfohlen.', ref: 'ERC 2025' },
+    { text: 'Natriumbicarbonat senkt das Kalium kaum und wird außerhalb des Kreislaufstillstands nicht mehr routinemäßig gegeben. Beim Kreislaufstillstand durch Hyperkaliämie: Calciumchlorid 10 % 10 ml und Natriumbicarbonat 50 mmol i. v. über getrennte Zugänge.', ref: 'ERC 2025' },
     { text: 'Hyponatriämie mit schweren Symptomen: Bolus 150 ml NaCl 3 % über 20 min (statt Dauerinfusion); Natriumanstieg ≤ 10 mmol/l in den ersten 24 h, danach ≤ 8 mmol/l pro 24 h.', ref: 'ESE/ESICM/ERBP 2014' },
-    { text: 'Kationenaustauscher: neben Resonium heute Natrium-Zirkonium-Cyclosilikat und Patiromer (schnellerer Wirkeintritt bzw. bessere Verträglichkeit).', ref: 'ERC 2021' },
+    { text: 'Kationenaustauscher: neben Resonium heute Natrium-Zirkonium-Cyclosilikat und Patiromer (schnellerer Wirkeintritt bzw. bessere Verträglichkeit).', ref: 'ERC 2025' },
     { text: 'Hyperkalzämische Krise: Bisphosphonate oder Denosumab sind Standard; forcierte Diurese mit Furosemid nur nach Rehydratation und nicht routinemäßig.', ref: 'Gängige klinische Empfehlung (keine eigene europäische Leitlinie zur Hyperkalzämie)' }
   ],
 

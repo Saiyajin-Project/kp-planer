@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Periphere arterielle und Aortenerkrankungen (ESC, 2024)',
     'ESC-Leitlinie Perikarderkrankungen (ESC, 2015)',
     'ESC-Leitlinie Myokarditis und Perikarditis (ESC, 2025)',
-    'ERC-Leitlinien Reanimation – Kreislaufstillstand unter besonderen Umständen (ERC, 2021)'
+    'ERC-Leitlinien Reanimation – Kreislaufstillstand unter besonderen Umständen (ERC, 2025)'
   ],
   sources: ['Lernkarten S. 362–363', '444 S. 26–30', '50 EKG-Fälle S. 148'],
   lecture: [
@@ -205,7 +205,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Bülau-Drainage im 4./5. ICR zwischen vorderer und mittlerer Axillarlinie (Sicherheitsdreieck); Lungenembolie bei Instabilität: Lyse, sonst primär DOAK statt dauerhafter Heparinisierung.', ref: 'ESC Lungenembolie (2019); ERC (2021)' },
+    { text: 'Bülau-Drainage im 4./5. ICR zwischen vorderer und mittlerer Axillarlinie (Sicherheitsdreieck); Lungenembolie bei Instabilität: Lyse, sonst primär DOAK statt dauerhafter Heparinisierung.', ref: 'ESC Lungenembolie (2019); ERC (2025)' },
     { text: 'Perikarditis: Neben NSAR/ASS immer Colchicin (senkt Rezidive). Die ESC-Leitlinie Myokarditis und Perikarditis wurde 2025 aktualisiert – Details dort prüfen.', ref: 'ESC Perikarderkrankungen (2015)' }
   ],
   bilder: [

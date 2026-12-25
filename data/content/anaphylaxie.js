@@ -6,7 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     'S2k-Leitlinie Akuttherapie und Management der Anaphylaxie (DGAKI u. a., AWMF 061-025, 2021)',
     'EAACI-Leitlinie Anaphylaxie (EAACI 2021)',
-    'ERC-Leitlinien Reanimation – Kreislaufstillstand unter besonderen Umständen (ERC 2021)'
+    'ERC-Leitlinien Reanimation – Kreislaufstillstand unter besonderen Umständen (ERC 2025)'
   ],
   sources: ['Amboss-Zusammenfassung S. 320–323', 'Innere Medizin in Frage und Antwort S. 47', 'Lehrbuch KP Medizin S. 169', 'Last Minute Pharmakologie S. 188'],
   summary: [
@@ -30,12 +30,12 @@ STUDY_CONTENT.add({
       'Diagnose klinisch: plötzlicher Beginn nach (wahrscheinlicher) Allergenexposition mit Beteiligung von ≥ 2 Organsystemen oder isolierter Hypotonie nach bekanntem Allergen'
     ] },
     { h: 'Akuttherapie', points: [
-      'Allergenzufuhr stoppen (Infusion stoppen, Stachel entfernen), Hilfe rufen, ABCDE; Lagerung nach Symptomen: Schock → flach mit erhöhten Beinen, Atemnot → sitzend, bewusstlos → stabile Seitenlage',
-      'Adrenalin i. m. ist Mittel der Wahl ab Grad II mit Atemwegs- oder Kreislaufbeteiligung: 0,01 mg/kgKG in den lateralen Oberschenkel, Erwachsene 0,3–0,5 mg; Wiederholung nach 5–10 min bei unzureichender Wirkung',
+      'Allergenzufuhr stoppen (Infusion stoppen, Stachel entfernen), Hilfe rufen, ABCDE; Lagerung nach Symptomen: Schock → flach mit erhöhten Beinen, Atemnot → sitzend mit gestreckten Beinen, nicht aufstehen lassen, bewusstlos → stabile Seitenlage',
+      'Adrenalin i. m. ist Mittel der Wahl ab Grad II mit Atemwegs- oder Kreislaufbeteiligung: 0,01 mg/kgKG in den lateralen Oberschenkel, Erwachsene 0,5 mg (ERC 2025; S2k 0,3–0,5 mg); Wiederholung nach 5 min bei unzureichender Wirkung (S2k: 5–10 min)',
       'Volumen: kristalloide Lösung zügig als Bolus (Erwachsene 500–1000 ml, Kinder 20 ml/kgKG), bei Bedarf wiederholen; O₂ hoch dosiert',
       'Bronchospasmus: inhalatives β₂-Mimetikum (Salbutamol); Stridor: zusätzlich Adrenalin inhalativ; frühe Atemwegssicherung bei progredientem Larynxödem',
       'Adrenalin i. v. nur titriert unter Monitoring durch Erfahrene (therapierefraktärer Schock); bei Kreislaufstillstand Reanimation nach ALS mit 1 mg Adrenalin i. v.',
-      'Zweite Linie (keine Akutwirkung auf Schock/Atemweg): H1-Antihistaminikum i. v. (z. B. Dimetinden 0,1 mg/kgKG bzw. Clemastin 2 mg), Glukokortikoid i. v. (z. B. Prednisolon 250 mg) – vor allem gegen protrahierte Verläufe'
+      'Zweite Linie (keine Akutwirkung auf Schock/Atemweg): H1-Antihistaminikum i. v. (z. B. Dimetinden 0,1 mg/kgKG bzw. Clemastin 2 mg), Glukokortikoid i. v. (z. B. Prednisolon 250 mg) – laut deutscher S2k-Leitlinie gegen protrahierte Verläufe; ERC 2025 rät von der Routinegabe ab'
     ] },
     { h: 'Nach der Akutphase', points: [
       'Überwachung wegen biphasischer Reaktionen (Wiederauftreten nach Stunden): nach schwerer Reaktion stationär, in der Regel bis 24 h',
@@ -52,6 +52,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Kortison: ERC 2025 empfiehlt es nicht mehr routinemäßig, weil der Nutzen nicht belegt ist. Die deutsche S2k-Leitlinie (2021) nennt es noch als zweite Linie. Für beide gilt: nie statt Adrenalin und nie davor. Antihistaminika dürfen Adrenalin nicht verzögern.', ref: 'ERC 2025; S2k-Leitlinie Anaphylaxie (2021)' },
     { text: 'Quelle gibt Prednisolon 500–1000 mg i. v. an; die S2k-Leitlinie nennt für Erwachsene niedrigere Dosen (z. B. 250 mg Prednisolon) und betont, dass Glukokortikoide in der Akutphase keine rasche Wirkung haben.', ref: 'S2k-Leitlinie Anaphylaxie (AWMF 061-025, 2021)' },
     { text: 'Volumentherapie bevorzugt mit balancierter Vollelektrolytlösung statt NaCl 0,9 %; Dopamin wird nicht mehr als Eskalationsoption empfohlen.', ref: 'S2k-Leitlinie Anaphylaxie (AWMF 061-025, 2021); S3 Volumentherapie (AWMF 001-020, 2020)' }
   ],
@@ -112,11 +113,12 @@ STUDY_CONTENT.add({
     'NSAR': 'Nichtsteroidale Antirheumatika (z. B. Ibuprofen, Diclofenac). Können Anaphylaxien auslösen oder als Kofaktor verstärken.',
     'PAF': 'Plättchenaktivierender Faktor: Mastzellmediator, der Gefäße durchlässig macht und mit schweren Verläufen zusammenhängt.',
     'Typ-IV': 'Spättyp der Allergie: T-Zellen reagieren erst nach 1–3 Tagen, ohne Antikörper.',
-    'kgKG': 'Kilogramm Körpergewicht.'
+    'kgKG': 'Kilogramm Körpergewicht.',
+    'ERC': 'European Resuscitation Council: europäischer Rat für Wiederbelebung; seine Leitlinien (zuletzt 2025) gelten in Deutschland.'
   },
   flashcards: [
     { q: 'Medikament der ersten Wahl bei Anaphylaxie?', a: 'Adrenalin i. m.' },
-    { q: 'Dosis Adrenalin i. m. beim Erwachsenen?', a: '0,3–0,5 mg (0,01 mg/kgKG) in den lateralen Oberschenkel, ggf. nach 5–10 min wiederholen.' },
+    { q: 'Dosis Adrenalin i. m. beim Erwachsenen?', a: '0,5 mg (0,01 mg/kgKG) in den lateralen Oberschenkel, ohne Besserung nach 5 min wiederholen.' },
     { q: 'Dosis Adrenalin-Autoinjektor bei Kindern 15–30 kg?', a: '0,15 mg.' },
     { q: 'Welcher Laborwert bestätigt eine Anaphylaxie im Nachhinein?', a: 'Serumtryptase 1–2 h nach Beginn, Vergleich mit Basalwert.' },
     { q: 'Was ist eine biphasische Anaphylaxie?', a: 'Erneutes Auftreten der Symptome Stunden nach Abklingen der ersten Reaktion.' },
@@ -127,7 +129,7 @@ STUDY_CONTENT.add({
     { q: 'Wann ist ein Prick-Test positiv?', a: 'Quaddel ≥ 3 mm nach 15 min (Positiv- und Negativkontrolle mitführen).' }
   ],
   pruefung: [
-    { q: 'Ein Patient entwickelt während einer Antibiotikainfusion Urtikaria, Atemnot und einen Blutdruckabfall. Was tun Sie?', a: 'Ich stoppe sofort die Infusion, rufe Hilfe und gehe nach ABCDE vor. Da eine Anaphylaxie mit Atemwegs- und Kreislaufbeteiligung vorliegt, gebe ich ohne Verzögerung 0,5 mg Adrenalin intramuskulär in den lateralen Oberschenkel und wiederhole es bei unzureichender Wirkung nach 5–10 Minuten. Ich lagere den Patienten flach mit erhöhten Beinen, gebe hoch dosiert Sauerstoff und einen raschen Bolus kristalloider Lösung über einen neuen Zugang. Bei Bronchospasmus inhaliert er Salbutamol. Erst danach gebe ich Antihistaminikum und Kortison und überwache ihn wegen möglicher biphasischer Reaktion stationär.' },
+    { q: 'Ein Patient entwickelt während einer Antibiotikainfusion Urtikaria, Atemnot und einen Blutdruckabfall. Was tun Sie?', a: 'Ich stoppe sofort die Infusion, rufe Hilfe und gehe nach ABCDE vor. Da eine Anaphylaxie mit Atemwegs- und Kreislaufbeteiligung vorliegt, gebe ich ohne Verzögerung 0,5 mg Adrenalin intramuskulär in den lateralen Oberschenkel und wiederhole es bei unzureichender Wirkung nach 5 Minuten. Ich lagere den Patienten flach mit erhöhten Beinen, gebe hoch dosiert Sauerstoff und einen raschen Bolus kristalloider Lösung über einen neuen Zugang. Bei Bronchospasmus inhaliert er Salbutamol. Erst danach gebe ich Antihistaminikum und Kortison und überwache ihn wegen möglicher biphasischer Reaktion stationär.' },
     { q: 'Wie beraten Sie einen Patienten nach Wespenstich-Anaphylaxie bei der Entlassung?', a: 'Ich verordne ein Notfallset mit zwei Adrenalin-Autoinjektoren, einem Antihistaminikum und einem Kortisonpräparat und übe die Anwendung des Autoinjektors mit ihm. Er erhält einen Anaphylaxie-Pass und einen schriftlichen Notfallplan. Ich erkläre, dass er sich bei einem Stich sofort Adrenalin in den Oberschenkel geben und den Notruf wählen soll. Außerdem überweise ich ihn zur allergologischen Abklärung, weil eine spezifische Immuntherapie gegen Insektengift sehr wirksam ist.' },
     { q: 'Warum ist Adrenalin das wichtigste Medikament bei Anaphylaxie?', a: 'Adrenalin wirkt über α₁-Rezeptoren vasokonstriktorisch und reduziert Ödem und Kapillarleck, über β₁-Rezeptoren steigert es die Kontraktilität, und über β₂-Rezeptoren erweitert es die Bronchien und hemmt die weitere Mediatorfreisetzung aus Mastzellen. Damit greift es an allen lebensbedrohlichen Mechanismen gleichzeitig an. Antihistaminika und Kortison wirken zu langsam und nur auf einzelne Komponenten. Deshalb ist ein verzögerter Einsatz von Adrenalin der wichtigste Risikofaktor für tödliche Verläufe.' }
   ],
