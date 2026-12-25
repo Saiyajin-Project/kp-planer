@@ -4,11 +4,11 @@ STUDY_CONTENT.add({
   verified: '2026-12-18',
   tiefe: 'voll',
   guidelines: [
-    'S3-Leitlinie Invasive Beatmung und Einsatz extrakorporaler Verfahren bei akuter respiratorischer Insuffizienz (AWMF 001-021, DGAI, 2017)',
+    'S3-Leitlinie Invasive Beatmung und Einsatz extrakorporaler Verfahren bei akuter respiratorischer Insuffizienz (AWMF 001-021, DGAI, Version 2.0, 2025)',
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, DGP, 2021)',
     'ESICM-Leitlinie Acute Respiratory Distress Syndrome (2023)',
     'Globale ARDS-Definition (internationale Konsensusdefinition, 2024)',
-    'S3-Leitlinie Lagerungstherapie und Frühmobilisation zur Prophylaxe oder Therapie von pulmonalen Funktionsstörungen (AWMF 001-015, DGAI, 2015)',
+    'S3-Leitlinie Lagerungstherapie und Mobilisation von kritisch Erkrankten auf Intensivstationen (AWMF 001-015, DGAI, Version 3.1, 2024)',
     'S3-Leitlinie Analgesie, Sedierung und Delirmanagement in der Intensivmedizin (DAS-Leitlinie, AWMF 001-012, 2020)',
     'ERC-Leitlinien Reanimation 2021 (Sonderfälle: Reanimation in Bauchlage)'
   ],
@@ -115,12 +115,12 @@ STUDY_CONTENT.add({
 <tr><td><b>Driving Pressure</b> (Plateau minus PEEP)</td><td>Möglichst ≤ 15 cmH₂O</td><td>Je höher, desto höher die Sterblichkeit</td></tr>
 <tr><td><b>PEEP</b></td><td>Nach FiO₂/PEEP-Tabelle; moderat/schwer oft 10–16 cmH₂O</td><td>Hält Alveolen offen; zu viel senkt den Blutdruck</td></tr>
 <tr><td><b>Atemfrequenz</b></td><td>Bis etwa 30–35/min</td><td>Gleicht kleine Atemzüge aus</td></tr>
-<tr><td><b>Sauerstoff</b></td><td>paO₂ 55–80 mmHg, SpO₂ etwa 90–94 %</td><td>Hohe FiO₂ schädigt die Lunge</td></tr>
+<tr><td><b>Sauerstoff</b></td><td>SpO₂ 92–96 %, paO₂ 70–90 mmHg</td><td>Hohe FiO₂ schädigt die Lunge</td></tr>
 <tr><td><b>CO₂</b></td><td>Höher erlaubt, solange pH ≥ 7,20 (permissive Hyperkapnie)</td><td>Nicht bei Hirndruck, Rechtsherzversagen, pulmonaler Hypertonie; Schwangerschaft: Oberarzt</td></tr></table>
 <p><b>Standardkörpergewicht:</b> Männer 50, Frauen 45,5, jeweils + 0,91 × (Größe in cm − 152,4). Mann, 180 cm: etwa 75 kg → etwa 450 ml. Nie das gewogene Gewicht nehmen, denn die Lungengröße hängt von der Körpergröße ab.</p>
 <p><b>Plateaudruck</b> in einer Pause am Ende der Einatmung messen. Steigt nur der Spitzendruck, liegt es am Atemweg. Steigen beide, ist die Lunge steifer.</p>
 <p><b>Bauchlage</b> senkt die Sterblichkeit. Sie entlastet die dorsale Lunge: Alveolen öffnen sich dort, wo viel Blut fließt, und der Shunt nimmt ab.</p>
-<ul><li><b>Wann:</b> Horovitz &lt; 150 mmHg bei FiO₂ ≥ 0,6 und PEEP ≥ 5 cmH₂O trotz optimierter Beatmung. Früh beginnen, <b>mindestens 16 Stunden am Stück</b>.</li>
+<ul><li><b>Wann:</b> Horovitz &lt; 150 mmHg bei FiO₂ ≥ 0,6 und PEEP ≥ 5 cmH₂O trotz optimierter Beatmung. Früh beginnen, <b>am besten 16 Stunden am Stück</b>, mindestens 12.</li>
 <li><b>Vorher:</b> Magen entleeren, absaugen, Tubus sichern, Augen schützen, Leitungen ordnen, EKG-Elektroden umkleben, FiO₂ 1,0.</li>
 <li><b>Drehen:</b> meist 4–6 Personen. Eine Person am Kopf hält den Tubus und gibt das Kommando.</li>
 <li><b>Danach:</b> Tubuslage (Kapnographie), Kreislauf und Drücke prüfen. Schwimmerposition der Arme, Bauch frei, leichte Anti-Trendelenburg-Lage (Kopf höher).</li>
@@ -190,7 +190,7 @@ STUDY_CONTENT.add({
       'Tidalvolumen ≤ 6 ml/kg Standardkörpergewicht (aus Größe und Geschlecht berechnet, nicht aus Ist-Gewicht; Mann 180 cm ≈ 75 kg → ca. 450 ml)',
       'Plateaudruck ≤ 30 cmH₂O, Driving Pressure möglichst ≤ 15 cmH₂O',
       'PEEP nach FiO₂/PEEP-Tabelle, bei moderatem/schwerem ARDS höherer PEEP',
-      'Zielwerte: SpO₂ ca. 90–94 % bzw. paO₂ 55–80 mmHg; permissive Hyperkapnie toleriert (pH ≥ 7,2)',
+      'Zielwerte: SpO₂ 92–96 % bzw. paO₂ 70–90 mmHg (S3-Leitlinie 2025); permissive Hyperkapnie toleriert (pH ≥ 7,2)',
       'Bauchlagerung früh bei paO₂/FiO₂ < 150 mmHg, mindestens 16 h am Stück – senkt die Sterblichkeit',
       'Refraktär schwer: vv-ECMO in einem Zentrum'
     ] },
@@ -211,9 +211,10 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Globale Definition 2024 erweitert die Berlin-Kriterien: Diagnose auch mit SpO₂/FiO₂ ≤ 315 (bei SpO₂ ≤ 97 %) und unter High-Flow-Sauerstoff (≥ 30 l/min) ohne Intubation möglich.', ref: 'Globale ARDS-Definition (2024)' },
     { text: 'Die Quelle nennt NIV als Standard bei mildem bis moderatem ARDS. Laut Leitlinien höchstens Versuch bei leichter Hypoxämie unter engmaschiger Überwachung; bei Versagen frühe Intubation, da verzögerte Intubation die Letalität erhöht.', ref: 'S3-Leitlinie Invasive Beatmung (AWMF 2017); ESICM (2023)' },
-    { text: 'Bauchlagerung (≥ 16 h/Tag bei paO₂/FiO₂ < 150 mmHg) ist eine der wenigen Maßnahmen mit Letalitätssenkung und fehlt in der Quelle.', ref: 'S3-Leitlinie Invasive Beatmung (AWMF 2017)' },
-    { text: 'High-Flow-Sauerstoff über die Nase wird beim nicht intubierten Patienten mit akuter hypoxämischer Insuffizienz gegenüber normalem Sauerstoff empfohlen; Muskelrelaxanzien nicht routinemäßig als Dauerinfusion; für höheren oder niedrigeren PEEP keine generelle Empfehlung (die deutsche S3-Leitlinie 2017 empfiehlt bei moderatem/schwerem ARDS eher höheren PEEP).', ref: 'ESICM-Leitlinie ARDS (2023)' },
-    { text: 'Glukokortikoide beim ARDS ohne COVID-19: Leitlinien uneinheitlich (ESICM 2023 ohne Empfehlung dafür oder dagegen, eine amerikanische Leitlinie 2024 schlägt sie vor). Bei COVID-19 mit Sauerstoffbedarf Dexamethason 6 mg für 10 Tage.', ref: 'ESICM-Leitlinie ARDS (2023)' },
+    { text: 'Bauchlagerung (≥ 16 h/Tag bei paO₂/FiO₂ < 150 mmHg) ist eine der wenigen Maßnahmen mit Letalitätssenkung und fehlt in der Quelle.', ref: 'S3-Leitlinie Lagerungstherapie (AWMF 2024)' },
+    { text: 'Sauerstoffziel am Beatmungsgerät: 92–96 % SpO₂ oder 70–90 mmHg paO₂. Die Fassung von 2017 nannte noch 90–94 % und 60–80 mmHg. Kortison gibt die Leitlinie beim ARDS nicht routinemäßig.', ref: 'S3-Leitlinie Invasive Beatmung (AWMF 001-021, 2025)' },
+    { text: 'High-Flow-Sauerstoff über die Nase wird beim nicht intubierten Patienten mit akuter hypoxämischer Insuffizienz gegenüber normalem Sauerstoff empfohlen; Muskelrelaxanzien nicht routinemäßig als Dauerinfusion; für höheren oder niedrigeren PEEP keine generelle Empfehlung (die deutsche S3-Leitlinie 2025 empfiehlt bei moderatem/schwerem ARDS höheren PEEP).', ref: 'ESICM-Leitlinie ARDS (2023)' },
+    { text: 'Glukokortikoide beim ARDS ohne COVID-19: Leitlinien uneinheitlich (ESICM 2023 ohne Empfehlung dafür oder dagegen, eine amerikanische Leitlinie 2024 schlägt sie vor, die deutsche S3-Leitlinie 2025 rät von der Routinegabe ab). Bei COVID-19 mit Sauerstoffbedarf Dexamethason 6 mg für 10 Tage.', ref: 'ESICM-Leitlinie ARDS (2023)' },
     { text: 'Die Quelle nennt den Pulmonalarteriendruck und einen normalen Wedge-Druck als Befund; ein Rechtsherzkatheter ist für die Diagnose seit der Berlin-Definition nicht mehr nötig, das Echo reicht zum Ausschluss des kardialen Ödems.', ref: 'Berlin-Definition (2012); Globale Definition (2024)' }
   ],
   bilder: [
@@ -333,7 +334,7 @@ STUDY_CONTENT.add({
       diagnose: 'Moderates ARDS (Horovitz 110–120 mmHg unter PEEP 12–14 cmH₂O) bei schwerer akuter biliärer Pankreatitis (indirekte Ursache), mit beginnender Sepsis bzw. SIRS und akuter Nierenschädigung.',
       ddx: 'Kardiales Lungenödem bzw. Volumenüberladung nach großzügiger Infusion (dagegen: normale LV-Funktion, NT-proBNP kaum erhöht, keine Halsvenenstauung – trotzdem Bilanz beachten); Aspirationspneumonie (kein Erbrechen, aber bei Ileus möglich – Trachealsekret); nosokomiale Pneumonie (Fieber, CRP; Kulturen); Lungenembolie (immobil, Tachykardie – Echo ohne Rechtsherzbelastung, ggf. CT-Angiographie); beidseitige Pleuraergüsse allein (erklären die Verschattungen nicht ganz).',
       vorgehen: '4:00 Uhr (Assistenzarzt der Normalstation): ABCDE, Sauerstoff auf Reservoirmaske 15 l/min, Oberkörper hoch, arterielle BGA, Monitor. 4:10 Uhr: Oberarzt nach SBAR informiert und Intensivkonsil angefordert („Verdacht auf ARDS bei schwerer Pankreatitis, Horovitz deutlich unter 100, Verlegung erbeten“). 4:30 Uhr: Übernahme auf die ITS mit Begleitung durch den Arzt; Übergabe mit Diagnose, Infusionsmenge, Bilanz, Medikamenten, Patientenwillen. Auf der ITS: arterieller Katheter, HFNC 60 l/min mit FiO₂ 0,8; Röntgen und Echo am Bett. 5:30 Uhr: trotz HFNC AF 36/min, SpO₂ 86 %, Erschöpfung → Entscheidung des Oberarztes zur Intubation; vorher kurze Aufklärung der wachen Patientin, Präoxygenierung, Noradrenalin vorbereitet, Intubation durch den Oberarzt. Danach Beatmungseinstellung: Standardkörpergewicht 57 kg → Tidalvolumen 340 ml, PEEP 12, FiO₂ 0,8, AF 26/min; Plateaudruck 27, Driving Pressure 15 cmH₂O. Zentraler Venenkatheter, Blasenkatheter, Magensonde. Ehemann telefonisch informiert. Visite 8 Uhr: Horovitz 110–120 trotz PEEP 14 → Bauchlage beschlossen; Angehörige vorab informiert; Bauchlage um 11 Uhr im Team mit 5 Personen, Oberarzt am Kopf; nach 1 Stunde paO₂ 112 mmHg bei FiO₂ 0,6 (Horovitz 187). Dokumentation im PDMS: Beatmungsparameter, BGA, Lagerungszeiten, Hautkontrollen. Nach 17 Stunden Rückenlage, Horovitz 160 bei PEEP 12 und FiO₂ 0,6 → Bauchlage am Folgetag wiederholt. Tag 4: Horovitz stabil über 150 in Rückenlage → keine weitere Bauchlage. Tag 7: Spontanatmungsversuch erfolgreich, Extubation auf HFNC. Tag 10: Verlegung auf die Normalstation; Arztbrief mit Schweregrad, 6 Beatmungstagen, 2 Bauchlagen, Nachsorge.',
-      therapie: 'Kausal: Behandlung der Pankreatitis (Analgesie, angepasste Flüssigkeit, frühe enterale Ernährung über Sonde, ERCP bei Cholangitis oder Gallengangsverschluss; Antibiotika nur bei nachgewiesener Infektion, z. B. infizierten Nekrosen). Lungenprotektive Beatmung: 6 ml/kg Standardkörpergewicht (≈ 340 ml), Plateaudruck ≤ 30, Driving Pressure ≤ 15 cmH₂O, PEEP nach FiO₂/PEEP-Tabelle, Ziel SpO₂ 90–94 %, pH ≥ 7,20. Bauchlage bei Horovitz < 150 für mindestens 16 Stunden täglich, bis stabil. Kreislauf: Noradrenalin bei MAP < 65 mmHg; nach Stabilisierung restriktive Bilanz, ggf. Furosemid. Analgosedierung mit Sufentanil und Propofol (≤ 4 mg/kg/h), Ziel RASS 0 bis −1, sobald die Oxygenierung es erlaubt. Prophylaxen: Oberkörperhochlagerung, Mundpflege, Enoxaparin 40 mg s.c. 1×/Tag (Kreatinin beachten), Pantoprazol 40 mg i.v. bei Stressulkusrisiko, Frühmobilisation. Keine Routine-Glukokortikoide. ECMO-Zentrum kontaktieren, falls Horovitz trotz Bauchlage dauerhaft unter 80 mmHg fällt. Nachsorge: Lungenfunktion mit Diffusionskapazität nach 3–6 Monaten, Reha, Screening auf psychische Folgen.'
+      therapie: 'Kausal: Behandlung der Pankreatitis (Analgesie, angepasste Flüssigkeit, frühe enterale Ernährung über Sonde, ERCP bei Cholangitis oder Gallengangsverschluss; Antibiotika nur bei nachgewiesener Infektion, z. B. infizierten Nekrosen). Lungenprotektive Beatmung: 6 ml/kg Standardkörpergewicht (≈ 340 ml), Plateaudruck ≤ 30, Driving Pressure ≤ 15 cmH₂O, PEEP nach FiO₂/PEEP-Tabelle, Ziel SpO₂ 92–96 %, pH ≥ 7,20. Bauchlage bei Horovitz < 150 für mindestens 16 Stunden täglich, bis stabil. Kreislauf: Noradrenalin bei MAP < 65 mmHg; nach Stabilisierung restriktive Bilanz, ggf. Furosemid. Analgosedierung mit Sufentanil und Propofol (≤ 4 mg/kg/h), Ziel RASS 0 bis −1, sobald die Oxygenierung es erlaubt. Prophylaxen: Oberkörperhochlagerung, Mundpflege, Enoxaparin 40 mg s.c. 1×/Tag (Kreatinin beachten), Pantoprazol 40 mg i.v. bei Stressulkusrisiko, Frühmobilisation. Keine Routine-Glukokortikoide. ECMO-Zentrum kontaktieren, falls Horovitz trotz Bauchlage dauerhaft unter 80 mmHg fällt. Nachsorge: Lungenfunktion mit Diffusionskapazität nach 3–6 Monaten, Reha, Screening auf psychische Folgen.'
     }
   }
 });

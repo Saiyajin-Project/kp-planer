@@ -6,7 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     "S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, DGP, 2021)",
     "S2k-Leitlinie Langzeit-Sauerstofftherapie (AWMF 020-002, DGP, 2020)",
-    "S3-Leitlinie Nicht-invasive Beatmung als Therapie der akuten respiratorischen Insuffizienz (AWMF 020-004, DGP, 2015)",
+    "S2k-Leitlinie Nichtinvasive Beatmung als Therapie der akuten respiratorischen Insuffizienz (AWMF 020-004, DGP, 2023)",
     "S2k-Leitlinie Diagnostik und Therapie der Kohlenmonoxidvergiftung (AWMF 040-012, 2021)",
     "ERC-Leitlinien Reanimation – Kreislaufstillstand unter besonderen Umständen (ERC/GRC 2021)"
   ],

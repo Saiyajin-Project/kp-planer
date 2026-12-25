@@ -7,7 +7,7 @@ STUDY_CONTENT.add({
     'ESH-Leitlinie Arterielle Hypertonie (ESH 2023; von der Deutschen Hochdruckliga übernommen)',
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
     'Nationale VersorgungsLeitlinie Hypertonie (NVL 2023)',
-    'S2k-Leitlinie Hypertensive Schwangerschaftserkrankungen: Diagnostik und Therapie (AWMF 015-018, 2019)',
+    'S2k-Leitlinie Hypertensive Erkrankungen in der Schwangerschaft: Diagnostik und Therapie (AWMF 015-018, 2024)',
     'ESC-Leitlinie Aortenerkrankungen (ESC 2024)',
     'S2e-Leitlinie Akuttherapie des ischämischen Schlaganfalls (DGN 2021/2022)'
   ],
@@ -25,7 +25,7 @@ STUDY_CONTENT.add({
 <p><b>Mittlerer Druck (MAP)</b> = diastolisch plus ein Drittel der Differenz. Er bestimmt die Durchblutung der Organe.</p>
 <table><tr><th>Praxiswert (ESH 2023)</th><th>Systolisch</th><th>Diastolisch</th></tr>
 <tr><td>Optimal</td><td>&lt; 120</td><td>und &lt; 80</td></tr>
-<tr><td>Normal</td><td>120–129</td><td>und/oder 80–84</td></tr>
+<tr><td>Normal</td><td>120–129</td><td>und 80–84</td></tr>
 <tr><td>Hochnormal</td><td>130–139</td><td>und/oder 85–89</td></tr>
 <tr><td>Grad 1</td><td>140–159</td><td>und/oder 90–99</td></tr>
 <tr><td>Grad 2</td><td>160–179</td><td>und/oder 100–109</td></tr>
@@ -141,7 +141,7 @@ STUDY_CONTENT.add({
 <li><b>Kreatinin steigt bis 30 %:</b> akzeptabel, weil der Druck in der Niere sinkt. Darüber: Dosis senken, Nierenarterienstenose suchen.</li>
 <li><b>Diabetes, Albuminurie:</b> ACE-Hemmer oder Sartan, zusätzlich SGLT2-Hemmer.</li>
 <li><b>Herzinsuffizienz:</b> Betablocker plus ACE-Hemmer/Sartan bzw. ARNI; kein Verapamil, Diltiazem, Moxonidin, Doxazosin.</li>
-<li><b>Schwangerschaft:</b> α-Methyldopa, Nifedipin retard oder Labetalol.</li>
+<li><b>Schwangerschaft:</b> ab ≥ 140/90 mmHg behandeln, Ziel ≤ 135/85 mmHg. α-Methyldopa, Nifedipin retard oder Metoprolol (Labetalol gibt es in Deutschland nicht).</li>
 <li><b>Triple Whammy:</b> ACE-Hemmer/Sartan + Diuretikum + NSAR führt leicht zum Nierenversagen.</li>
 <li><b>Erbrechen, Durchfall, Fieber:</b> ACE-Hemmer, Sartan, Diuretikum, Metformin und SGLT2-Hemmer kurz pausieren.</li></ul>
 <p class="kt"><b>Merke:</b> A + C oder A + D, dann A + C + D, dann Spironolacton (A = ACE-Hemmer/Sartan, C = Calciumantagonist, D = Diuretikum).</p>` },
@@ -212,7 +212,7 @@ STUDY_CONTENT.add({
       'Hauptklassen: ACE-Hemmer (Ramipril) oder AT1-Blocker (Candesartan, Valsartan), Calciumantagonist vom Dihydropyridin-Typ (Amlodipin), Thiazid(-artiges) Diuretikum (HCT, Chlortalidon, Indapamid); Betablocker bei Zusatzindikation (KHK, Herzinsuffizienz, VHF)',
       'Start meist mit Zweierkombination (ACE-Hemmer/ARB + CCB oder Diuretikum), bevorzugt als Fixkombination; Monotherapie bei Grad 1 mit niedrigem Risiko oder bei Hochbetagten',
       'Stufe 2: Dreierkombination ACE-Hemmer/ARB + CCB + Diuretikum; Stufe 3 (resistente Hypertonie): Spironolacton, alternativ Betablocker, Alpha-Blocker (Doxazosin), zentral wirksame Substanzen (Clonidin, Moxonidin)',
-      'Nie ACE-Hemmer + AT1-Blocker kombinieren; ACE-Hemmer/ARB in der Schwangerschaft kontraindiziert (dort Methyldopa, Nifedipin retard, Labetalol)',
+      'Nie ACE-Hemmer + AT1-Blocker kombinieren; ACE-Hemmer/ARB in der Schwangerschaft kontraindiziert (dort Methyldopa, Nifedipin retard, Metoprolol; ab ≥ 140/90, Ziel ≤ 135/85 mmHg)',
       'Wichtige NW: ACE-Hemmer Reizhusten/Angioödem/Hyperkaliämie; Thiazide Hypokaliämie, Hyponatriämie, Hyperurikämie; Amlodipin Knöchelödeme'
     ] },
     { h: 'Resistente Hypertonie & Sonderformen', points: [
@@ -241,7 +241,7 @@ STUDY_CONTENT.add({
     { text: 'Nifedipin-Zerbeißkapseln/sublingual nicht mehr empfohlen (unkontrollierte Blutdrucksenkung, Ischämie) – ältere Notiz „kurzfristig Nifedipin“.', ref: 'ESH 2023' },
     { text: 'Beidseitige Nierenarterienstenose: ACE-Hemmer/ARB nicht absolut kontraindiziert, aber nur unter engmaschiger Kreatininkontrolle; Revaskularisation der atherosklerotischen Stenose nur in Ausnahmefällen.', ref: 'ESH 2023' },
     { text: 'Conn-Syndrom: Seitenlokalisation durch Nebennierenvenenkatheter statt Orthostasetest.', ref: 'ESH 2023' },
-    { text: 'Ältere Quellen nennen Dihydralazin als bevorzugtes Notfallmittel in der Schwangerschaft. Aktuell bevorzugt: Urapidil i.v., Nifedipin p.o. (nicht sublingual) oder Labetalol; Dihydralazin nur noch Reserve wegen Reflextachykardie, Kopfschmerz und Blutdruckabfällen mit Gefährdung des Kindes.', ref: 'AWMF 015-018 (2019)' },
+    { text: 'Ältere Quellen nennen Dihydralazin als bevorzugtes Notfallmittel in der Schwangerschaft. Aktuell bevorzugt: Urapidil i.v. oder Nifedipin p.o. (nicht sublingual); Labetalol ist in Deutschland nicht verfügbar. Dihydralazin nur noch Reserve wegen Reflextachykardie, Kopfschmerz und Blutdruckabfällen mit Gefährdung des Kindes.', ref: 'AWMF 015-018 (2024)' },
     { text: 'Eine Senkung um höchstens 30 % in der ersten Stunde (Quelle) ist durch die Regel ersetzt: mittleren arteriellen Druck in den ersten Stunden um höchstens etwa 25 % senken, mit eigenen Zielen bei Aortendissektion, ACS, Lungenödem und Schlaganfall.', ref: 'ESH 2023; ESC 2024' }
   ],
   notes: {
@@ -331,7 +331,7 @@ STUDY_CONTENT.add({
     { q: 'Was unterscheidet hypertensive Entgleisung und hypertensiven Notfall?', a: 'Der akute Endorganschaden (z. B. Enzephalopathie, Lungenödem, ACS, Dissektion) – nicht die Höhe des Blutdrucks.' },
     { q: 'Wie stark darf der Blutdruck im hypertensiven Notfall initial gesenkt werden?', a: 'MAP um höchstens etwa 25 % in den ersten Stunden (Ausnahme Dissektion, Lungenödem).' },
     { q: 'Blutdruckziel bei Aortendissektion?', a: 'Systolisch < 120 mmHg (100–120) und Herzfrequenz < 60/min, primär mit i.v.-Betablocker.' },
-    { q: 'Antihypertensiva in der Schwangerschaft?', a: 'Methyldopa, Nifedipin retard, Labetalol (Metoprolol); keine ACE-Hemmer/ARB.' },
+    { q: 'Antihypertensiva in der Schwangerschaft?', a: 'Methyldopa, Nifedipin retard, Metoprolol (Labetalol nur in Österreich und der Schweiz); keine ACE-Hemmer/ARB.' },
     { q: 'Typische NW von ACE-Hemmern?', a: 'Reizhusten, Angioödem, Hyperkaliämie, Kreatininanstieg.' },
     { q: 'Befunde der hypertensiven Retinopathie Stadium IV?', a: 'Papillenödem zusätzlich zu Blutungen, Cotton-wool-Herden und Exsudaten.' },
     { q: 'Warum darf der Blutdruck im hypertensiven Notfall nicht rasch normalisiert werden?', a: 'Die Autoregulation von Gehirn, Herz und Niere ist beim chronischen Hypertoniker zu höheren Drücken verschoben; eine schnelle Senkung führt zu Minderdurchblutung (Schlaganfall, Infarkt, Nierenversagen).' },
@@ -355,7 +355,7 @@ STUDY_CONTENT.add({
     { q: 'Ein Patient hat 190/110 mmHg ohne Beschwerden und ohne Organschaden. Was ist richtig?', options: ['Sofortige i.v.-Gabe von Urapidil auf der Intensivstation', 'Nifedipin-Zerbeißkapsel', 'Orale Therapie anpassen und zeitnah ambulant kontrollieren', 'Senkung auf < 120/80 innerhalb einer Stunde'], answer: 2, explain: 'A falsch: ohne Organschaden kein Notfall. B falsch: kurz wirksames Nifedipin wird nicht mehr empfohlen. C richtig: hypertensive Entgleisung → orale Therapie, Kontrolle. D falsch: zu rasche Senkung gefährdet die Organperfusion.' },
     { q: 'Eine 82-jährige gebrechliche Patientin hat im Mittel 152/78 mmHg und stürzt häufiger. Welches Vorgehen ist am ehesten richtig?', options: ['Sofort Dreifachkombination mit Ziel < 120/70', 'Individuelles Ziel etwa 140–150 mmHg systolisch, langsam steigern, Orthostase prüfen', 'Keine Messung mehr, da Blutdruck im Alter unwichtig ist', 'Clonidin als Ersttherapie', 'Ziel < 110 mmHg systolisch zum Schlaganfallschutz'], answer: 1, explain: 'A falsch: Zu aggressiv – Stürze, Nierenversagen, Synkopen; nie unter 120/70. B richtig: Bei Gebrechlichen individuell und vorsichtig, Orthostase-Test vor jeder Steigerung. C falsch: Auch Ältere profitieren von der Behandlung. D falsch: Zentral wirksame Mittel machen müde und Stürze wahrscheinlicher. E falsch: Zu niedrig und gefährlich. Merkhilfe: Je älter und gebrechlicher, desto sanfter.' },
     { q: 'Ein Patient hat 200/120 mmHg, Atemnot, feuchte Rasselgeräusche beidseits und SpO₂ 86 %. Welches Medikament ist zuerst sinnvoll?', options: ['Metoprolol 5 mg i.v.', 'Glyceroltrinitrat sublingual bzw. i.v.', 'Nifedipin-Zerbeißkapsel', 'Infusion von 1000 ml Kochsalzlösung', 'Clonidin p.o. und Entlassung'], answer: 1, explain: 'A falsch: Ein Betablocker kann ein akutes Lungenödem verschlechtern. B richtig: Nitroglycerin senkt Vor- und Nachlast und entlastet die Lunge; dazu Furosemid, Sauerstoff/NIV, ggf. Urapidil. C falsch: unkontrollierte Senkung, nicht empfohlen. D falsch: Volumen verstärkt das Lungenödem. E falsch: Es ist ein Notfall mit Organschaden. Merkhilfe: Lungenödem bei Hochdruck = Nitro + Furosemid.' },
-    { q: 'Welche Antihypertensiva sind in der Schwangerschaft zur Dauertherapie geeignet?', options: ['Ramipril', 'Candesartan', 'α-Methyldopa', 'Hydrochlorothiazid', 'Spironolacton'], answer: 2, explain: 'A und B falsch: ACE-Hemmer und Sartane schädigen die kindliche Niere und sind kontraindiziert. C richtig: α-Methyldopa (daneben Nifedipin retard, Labetalol, Metoprolol). D falsch: Diuretika verringern das Plasmavolumen und die Plazentadurchblutung. E falsch: antiandrogene Wirkung auf den männlichen Fetus. Merkhilfe: Schwanger = Methyldopa, Nifedipin, Labetalol.' },
+    { q: 'Welche Antihypertensiva sind in der Schwangerschaft zur Dauertherapie geeignet?', options: ['Ramipril', 'Candesartan', 'α-Methyldopa', 'Hydrochlorothiazid', 'Spironolacton'], answer: 2, explain: 'A und B falsch: ACE-Hemmer und Sartane schädigen die kindliche Niere und sind kontraindiziert. C richtig: α-Methyldopa (daneben Nifedipin retard und Metoprolol; Labetalol ist in Deutschland nicht verfügbar). D falsch: Diuretika verringern das Plasmavolumen und die Plazentadurchblutung. E falsch: antiandrogene Wirkung auf den männlichen Fetus. Merkhilfe: Schwanger = Methyldopa, Nifedipin, Metoprolol.' },
     { q: 'Ein Patient mit Ramipril, Amlodipin und HCT in voller Dosis erreicht 155/95 mmHg im Langzeit-RR; Einnahme gesichert, Kalium 4,2 mmol/l, eGFR 65. Was ist der nächste Schritt?', options: ['Candesartan zusätzlich', 'Spironolacton 12,5–25 mg zusätzlich mit Kaliumkontrolle', 'Verapamil zusätzlich zu einem neuen Betablocker', 'Amlodipin absetzen', 'Nichts ändern'], answer: 1, explain: 'A falsch: ACE-Hemmer plus Sartan bringt keinen Nutzen, aber Hyperkaliämie und Nierenversagen. B richtig: Bei echter resistenter Hypertonie ist Spironolacton das vierte Mittel; Kalium und Kreatinin nach 1–2 Wochen prüfen, außerdem sekundäre Ursachen suchen. C falsch: Betablocker plus Verapamil droht AV-Block. D falsch: Das verschlechtert die Einstellung. E falsch: Das Ziel ist verfehlt. Merkhilfe: Drei reichen nicht → Spironolacton.' }
   ],
   fall: {

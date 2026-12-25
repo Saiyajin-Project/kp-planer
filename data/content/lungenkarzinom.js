@@ -218,7 +218,7 @@ STUDY_CONTENT.add({
         'T1 ≤ 3 cm · T2 > 3–5 cm oder Hauptbronchus, viszerale Pleura, Teilatelektase · T3 > 5–7 cm oder Brustwand, N. phrenicus, Perikard, Satellit im selben Lappen · T4 > 7 cm oder Mediastinum, Herz, große Gefäße, Trachea, Ösophagus, Wirbelkörper, Zwerchfell, Herd in anderem ipsilateralem Lappen',
         'N1 ipsilateral peribronchial/hilär · N2 ipsilateral mediastinal/subkarinal · N3 kontralateral oder supraklavikulär',
         'M1a Pleura/Perikard/kontralaterale Lunge · M1b einzelne extrathorakale Metastase · M1c mehrere',
-        'Grob: Stadium I–II = N0/N1 ohne T4 · III = N2/N3 oder T4 · IV = M1',
+        'Grob: Stadium I–II = N0/N1 ohne T4 · III = N2/N3, T4 oder T3 N1 · IV = M1',
         'SCLC zusätzlich praktisch: Limited Disease (in einem Strahlenfeld behandelbar, Stadium I–III) vs. Extensive Disease (Stadium IV)'
       ]
     },

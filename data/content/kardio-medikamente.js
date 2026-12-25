@@ -40,7 +40,7 @@ STUDY_CONTENT.add({
       'Adrenalin: Reanimation (1 mg i.v. alle 3–5 min), Anaphylaxie (0,5 mg i.m.)',
       'Noradrenalin (v. a. α₁): Vasopressor der Wahl im septischen Schock (Ziel-MAP ≥ 65 mmHg)',
       'Dobutamin (v. a. β₁): Inotropikum bei kardiogenem Schock mit Low Output; Dopamin heute kaum noch',
-      'Atropin (Parasympatholytikum) bei symptomatischer Bradykardie: 0,5–1 mg i.v., wiederholbar bis max. 3 mg; NW Tachykardie, Mundtrockenheit, Harnverhalt, Delir; Antidot Physostigmin'
+      'Atropin (Parasympatholytikum) bei symptomatischer Bradykardie: 0,5–1 mg i.v., wiederholbar bis max. 3 mg; nicht bei hochgradigem AV-Block mit breitem QRS (ERC 2025); NW Tachykardie, Mundtrockenheit, Harnverhalt, Delir; Antidot Physostigmin'
     ] },
     { h: 'Statine', points: [
       'Kompetitive Hemmung der HMG-CoA-Reduktase → LDL-Cholesterin ↓↓, leichter HDL-Anstieg, pleiotrope Plaquestabilisierung',
@@ -114,7 +114,9 @@ STUDY_CONTENT.add({
     'RAAS': 'Renin-Angiotensin-Aldosteron-System: Hormonkette, die bei schlechter Nierendurchblutung den Blutdruck hebt, indem sie Gefäße verengt und Salz und Wasser zurückhält. ACE-Hemmer, Sartane und MRA bremsen sie.',
     'RR': 'Blutdruck, benannt nach der Messmethode von Riva-Rocci. „RR 140/90“ heißt systolisch 140, diastolisch 90 mmHg. So steht es in Patientenkurve und Arztbrief.',
     'SGLT2': 'Natrium-Glukose-Kotransporter 2: holt in der Niere Zucker aus dem Urin zurück. SGLT2-Hemmer (Dapagliflozin, Empagliflozin) lassen Zucker, Salz und Wasser in den Urin. Sie schützen Herz und Niere auch ohne Diabetes.',
-    'pAVK': 'Periphere arterielle Verschlusskrankheit: verengte Beinarterien. Typisch sind Wadenschmerzen beim Gehen, die im Stehen verschwinden („Schaufensterkrankheit“).'
+    'pAVK': 'Periphere arterielle Verschlusskrankheit: verengte Beinarterien. Typisch sind Wadenschmerzen beim Gehen, die im Stehen verschwinden („Schaufensterkrankheit“).',
+    'ERC': 'European Resuscitation Council: europäischer Rat, der die Leitlinien zur Reanimation und zu Notfällen mit Rhythmusstörungen herausgibt.',
+    'QRS': 'Kammerkomplex im EKG. Schmal heißt: normaler Weg in die Kammern. Breit heißt: Der Reiz entsteht tief in der Kammer oder läuft einen Umweg.'
   },
   flashcards: [
     { q: 'Welche Substanzklassen sind Erstlinie bei Hypertonie?', a: 'ACE-Hemmer/Sartane, Calciumantagonisten, Thiazid(-artige) Diuretika; Betablocker bei spezieller Indikation.' },

@@ -61,7 +61,7 @@ STUDY_CONTENT.add({
 <tr><td>„Zieht er in Arm, Hals, Kiefer, Rücken oder Bauch?“</td><td>ACS, Dissektion</td></tr>
 <tr><td>„Wie stark ist er von 0 bis 10?“</td><td>Verlauf unter Therapie</td></tr>
 <tr><td>„Haben Sie Luftnot? Geschwitzt? Erbrochen? Waren Sie bewusstlos? Fieber oder Infekt? Ein dickes Bein?“</td><td>ACS, LE, Perikarditis</td></tr>
-<tr><td>„Hochdruck, Zucker, Blutfette, Rauchen? Infarkte in der Familie vor dem 60. Lebensjahr?“</td><td>KHK-Risiko</td></tr>
+<tr><td>„Hochdruck, Zucker, Blutfette, Rauchen? Infarkt bei Vater oder Bruder vor 55, bei Mutter oder Schwester vor 65?“</td><td>KHK-Risiko</td></tr>
 <tr><td>„Thrombose, Operation, lange Reise, Pille?“</td><td>LE-Risiko</td></tr>
 <tr><td>„Haben Sie Kokain genommen?“</td><td>Koronarspasmus, Dissektion</td></tr>
 <tr><td>„Nehmen Sie Potenzmittel oder Blutverdünner?“</td><td><b>Vor Nitro</b> fragen; Blutungsrisiko</td></tr>

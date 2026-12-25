@@ -49,7 +49,7 @@ STUDY_CONTENT.add({
       'Allgemein: Antikoagulans pausieren, lokale Blutstillung, Kreislauf stabilisieren, Transfusion, ggf. Endoskopie/Intervention',
       'UFH: Protamin (1 mg pro 100 IE Heparin der letzten Stunden); NMH: Protamin nur teilweise',
       'Phenprocoumon: Vitamin K (oral bei hoher INR ohne Blutung; i.v. bei Blutung; wirkt erst nach ca. 12 h, weil Faktoren neu gebildet werden) + PPSB (Prothrombinkomplex, wirkt sofort) bei relevanter Blutung',
-      'Dabigatran: Idarucizumab; Apixaban/Rivaroxaban: Andexanet alfa (zugelassen), alternativ PPSB; Dabigatran ist dialysierbar'
+      'Dabigatran: Idarucizumab; Apixaban/Rivaroxaban/Edoxaban: PPSB 50 IE/kg (außerhalb der Zulassung), Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027; Dabigatran ist dialysierbar'
     ] },
     { h: 'Perioperatives Management', points: [
       'DOAK: kein Bridging; Pause bei normaler Nierenfunktion vor Eingriff mit niedrigem Blutungsrisiko ca. 24 h, mit hohem Risiko ca. 48 h (Dabigatran bei eingeschränkter Nierenfunktion länger)',
@@ -61,7 +61,7 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Bridging bei Phenprocoumon ist nicht mehr Routine (Quelle 444 beschreibt es allgemein); bei Vorhofflimmern ohne Hochrisiko erhöht es nur Blutungen (BRIDGE-Studie).', ref: 'EHRA 2021 / ESC 2022 nicht kardiale OP' },
     { text: 'DOAK sind bei Vorhofflimmern und VTE gegenüber VKA bevorzugt (außer mechanische Klappe, mittel-/hochgradige Mitralstenose, APS). Indikation nach CHA₂DS₂-VA.', ref: 'ESC Vorhofflimmern 2024' },
-    { text: 'Andexanet alfa ist für Apixaban und Rivaroxaban zugelassen; für Edoxaban nicht (PPSB als Alternative).', ref: 'Fachinformation' },
+    { text: 'Andexanet alfa (für Apixaban und Rivaroxaban zugelassen, für Edoxaban nicht): Der Hersteller beendet den Vertrieb in Deutschland zum 1.1.2027. Danach bleibt bei lebensbedrohlicher Blutung unter Xa-Hemmern vor allem PPSB (außerhalb der Zulassung).', ref: 'Mitteilung der Deutschen Schlaganfall-Gesellschaft (12/2026)' },
     { text: 'Thromboseprophylaxe: UFH ist nicht mehr Standard, weil NMH besser wirkt und seltener eine HIT auslöst; UFH bleibt eine Möglichkeit bei schwerer Niereninsuffizienz. Neu ist Acetylsalicylsäure (ASS) als Kann-Empfehlung nach orthopädischen und unfallchirurgischen Eingriffen am Bein.', ref: 'S3-Leitlinie VTE-Prophylaxe (AWMF 003-001, 2026)' }
   ],
   notes: {
@@ -89,7 +89,7 @@ STUDY_CONTENT.add({
     'Adhärenz': 'Therapietreue: Der Patient nimmt das Mittel so, wie er es mit dem Arzt besprochen hat. Bei DOAK besonders wichtig, weil der Schutz schon nach einer vergessenen Dosis nachlässt.',
     'Startdosis': 'Bei frischer Thrombose ist die Gerinnung stark aktiv, darum zunächst eine höhere Dosis. Den Wechsel auf die normale Dosis mit Datum in den Arztbrief schreiben, sonst wird er vergessen.',
     'Idarucizumab': 'Antikörperfragment, das Dabigatran fest bindet. 5 g i.v. heben die Wirkung in Minuten auf.',
-    'Andexanet alfa': 'Nachgebauter, unwirksamer Faktor Xa: Er fängt den Hemmstoff wie ein Köder ab. Teuer, thromboseauslösend und oft nicht vorrätig, darum geben viele Kliniken stattdessen PPSB. Nachsehen, was der eigene Klinikstandard vorgibt.',
+    'Andexanet alfa': 'Nachgebauter, unwirksamer Faktor Xa: Er fängt den Hemmstoff wie ein Köder ab. Thromboseauslösend und teuer. Der Vertrieb in Deutschland endet am 1.1.2027, darum gibt man PPSB. Nachsehen, was der eigene Klinikstandard vorgibt.',
     'Bridging': 'Überbrückung: Während Phenprocoumon pausiert, bekommt der Patient Heparin. Es erhöht das Blutungsrisiko, darum nur bei sehr hohem Thromboserisiko.',
     'Bioprothese': 'Herzklappe aus Tiergewebe (Schwein, Rind). Weniger Gerinnsel als bei einer Metallklappe, darum keine lebenslange Antikoagulation, aber sie nutzt sich nach etwa 10–20 Jahren ab.',
     'Quick': 'Älterer Gerinnungswert in Prozent, normal 70–120 %. Er verhält sich umgekehrt zur INR: Unter Phenprocoumon sinkt der Quick, und die INR steigt.',
@@ -122,7 +122,7 @@ STUDY_CONTENT.add({
   flashcards: [
     { q: 'Antidot bei Heparin?', a: 'Protamin (bei UFH vollständig, bei NMH nur partiell).' },
     { q: 'Antidot bei Dabigatran?', a: 'Idarucizumab.' },
-    { q: 'Antidot bei Apixaban/Rivaroxaban?', a: 'Andexanet alfa; alternativ PPSB.' },
+    { q: 'Antidot bei Apixaban/Rivaroxaban?', a: 'PPSB 50 IE/kg (außerhalb der Zulassung). Das spezifische Antidot Andexanet alfa ist in Deutschland ab 1.1.2027 nicht mehr im Vertrieb.' },
     { q: 'Antagonisierung von Phenprocoumon bei Blutung?', a: 'Vitamin K i.v. plus PPSB.' },
     { q: 'Wann tritt eine HIT II typischerweise auf?', a: 'Tag 5–14 nach Heparinbeginn (früher bei Vorexposition < 100 Tage).' },
     { q: 'Therapie der HIT II?', a: 'Alle Heparine stoppen, Argatroban, Danaparoid oder Fondaparinux; keine Thrombozytenkonzentrate.' },

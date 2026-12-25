@@ -106,7 +106,7 @@ STUDY_CONTENT.add({
 <p><b>Kalkuliert, Erreger unbekannt</b> (ESC 2023, normale Nierenfunktion):</p>
 <table><tr><th>Situation</th><th>Schema</th></tr>
 <tr><td>Eigene Klappe (ambulant) oder Prothese über 12 Monate</td><td><b>Ampicillin</b> 12 g/d i.v. in 4–6 Dosen <b>+ Ceftriaxon</b> 4 g/d in 2 Dosen<br><i>oder</i> Ampicillin 12 g/d + Flucloxacillin 12 g/d in 4–6 Dosen + Gentamicin 3 mg/kg/d in 1 Dosis</td></tr>
-<tr><td>Prothese unter 12 Monate oder im Krankenhaus erworben</td><td><b>Vancomycin</b> 30 mg/kg/d in 2 Dosen (oder Daptomycin 10 mg/kg/d) <b>+ Gentamicin</b> 3 mg/kg/d <b>+ Rifampicin</b> 900–1200 mg/d in 2–3 Dosen</td></tr>
+<tr><td>Prothese unter 12 Monate oder im Krankenhaus erworben</td><td><b>Vancomycin</b> 30 mg/kg/d in 2 Dosen (oder Daptomycin 10 mg/kg/d) <b>+ Gentamicin</b> 3 mg/kg/d <b>+ Rifampicin</b> 900–1200 mg/d in 2–3 Dosen, <b>erst nach 3–5 Tagen</b> wirksamer Therapie</td></tr>
 <tr><td>Penicillinallergie</td><td>Schwer: Vancomycin 30 mg/kg/d + Gentamicin. Leicht: Cefazolin 6 g/d + Gentamicin</td></tr></table>
 <p><b>Gezielt nach Antibiogramm:</b></p>
 <table><tr><th>Erreger</th><th>Mittel</th><th>Dauer</th></tr>
@@ -286,7 +286,7 @@ STUDY_CONTENT.add({
     { q: 'Wie viele Blutkulturen vor Antibiose?', a: '3 Paare aus separaten Punktionen, unabhängig vom Fieber.' },
     { q: 'Wann ist die Diagnose nach Duke gesichert?', a: '2 Haupt- oder 1 Haupt- + 3 Neben- oder 5 Nebenkriterien.' },
     { q: 'Unterschied Osler-Knötchen und Janeway-Läsion?', a: 'Osler: schmerzhaft, immunologisch, Finger-/Zehenkuppen; Janeway: schmerzlos, embolisch, Handflächen/Fußsohlen.' },
-    { q: 'Kalkulierte Therapie bei früher Prothesenendokarditis?', a: 'Vancomycin + Gentamicin + Rifampicin.' },
+    { q: 'Kalkulierte Therapie bei früher Prothesenendokarditis?', a: 'Vancomycin + Gentamicin + Rifampicin (Rifampicin erst nach 3–5 Tagen wirksamer Therapie).' },
     { q: 'Therapiedauer bei Prothesenendokarditis?', a: 'Mindestens 6 Wochen.' },
     { q: 'Welche Patienten erhalten eine Endokarditisprophylaxe?', a: 'Klappenprothese/TAVI, Z. n. Endokarditis, bestimmte angeborene Herzfehler, VAD – nur bei Zahneingriffen mit Gingivamanipulation.' },
     { q: 'Prophylaxe-Schema bei Hochrisikopatienten?', a: 'Amoxicillin 2 g p.o. 30–60 min vor dem Eingriff.' },

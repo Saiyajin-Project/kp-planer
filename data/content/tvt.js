@@ -139,7 +139,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Notfall</th><th>Sofort tun</th></tr>
 <tr><td><b>Plötzliche Luftnot</b> (Lungenembolie)</td><td>Monitor, Sauerstoff bei SpO₂ &lt; 90 %, Zugang, EKG, Oberarzt. Stabil: CT-Angiographie. Schock: Intensivteam, Echo am Bett, UFH, Lyse prüfen</td></tr>
 <tr><td><b>Phlegmasia</b></td><td>Gefäßchirurgie, UFH, Volumen, Schmerzmittel, hochlagern, <b>keine Kompression</b>. Thrombus entfernen, oft Fasziotomie</td></tr>
-<tr><td><b>Starke Blutung</b></td><td>Mittel stoppen, abdrücken, Zugänge, Kreuzprobe. Gegenmittel: Protamin (Heparin), Vitamin K und PPSB (VKA), Idarucizumab (Dabigatran), PPSB oder Andexanet alfa (Xa-Hemmer)</td></tr>
+<tr><td><b>Starke Blutung</b></td><td>Mittel stoppen, abdrücken, Zugänge, Kreuzprobe. Gegenmittel: Protamin (Heparin), Vitamin K und PPSB (VKA), Idarucizumab (Dabigatran), PPSB (Xa-Hemmer; Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027)</td></tr>
 <tr><td><b>Thrombozyten halbiert unter Heparin</b>, Tag 5–14 (HIT Typ II)</td><td>Jedes Heparin stoppen, auch Spüllösungen. Argatroban oder Danaparoid geben, PF4-Antikörper testen, keine Plättchen transfundieren</td></tr></table>
 <p class="kt"><b>Merke:</b> HIT: Antikörper aktivieren die Plättchen, es drohen neue Thrombosen. Nur absetzen reicht nicht.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Verdacht → Luftnot erfragen → Risikofaktoren (Virchow) → Seitenvergleich → Wells-Score → D-Dimere <i>oder</i> Ultraschall → Antikoagulation mit Dosis → Dauer → Ursache → Aufklärung.</p>

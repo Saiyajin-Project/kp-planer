@@ -138,7 +138,7 @@ STUDY_CONTENT.add({
 <li><b>Schweigepflicht gilt.</b> Meldung nur ausnahmsweise, wenn der Patient trotz Aufklärung weiterfährt und andere akut gefährdet (§ 34 StGB).</li>
 <li><b>CPAP-Patient auf Station</b> – in die Kurve: „Eigenes CPAP-Gerät nachts, Druck laut Ausweis.“</li>
 <li><b>Vor einer OP:</b> STOP-Bang, Anästhesie informieren, CPAP mitbringen lassen. Danach Pulsoxymetrie, Oberkörper hoch, wenig Opioide.</li>
-<li><b>Oberarzt anrufen und BGA</b> bei zunehmender Schläfrigkeit, Sättigungsabfall trotz Sauerstoff oder steigender Atemfrequenz.</li>
+<li><b>Oberarzt anrufen und BGA</b> bei zunehmender Schläfrigkeit, Sättigungsabfall trotz Sauerstoff, langsamer Atmung oder Atempausen. Opioide bremsen den Atemantrieb.</li>
 <li><b>Arztbrief:</b> „Schweres obstruktives Schlafapnoe-Syndrom (AHI 42/h, ESS 15), ICD-10-GM G47.31“; dazu Druck, Maske, Nutzung, Aufklärung zur Fahreignung mit Datum, Blutdruck- und Schlaflabor-Kontrolle.</li></ol>
 <p class="kt"><b>Merke:</b> Das eigene CPAP läuft in der Klinik jede Nacht weiter.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Herz und Gefäße:</b> therapieresistente Hypertonie, Vorhofflimmern (auch Rückfall nach Kardioversion), Herzinfarkt, Herzinsuffizienz, Schlaganfall, plötzlicher Herztod.</li>

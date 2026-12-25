@@ -155,7 +155,7 @@ STUDY_CONTENT.add({
 <tr><td>Krankes Personal: frühestens nach 48 h zurück</td><td>Gilt auch für Sie</td></tr></table>
 <table><tr><th>IfSG</th><th>Wer meldet was?</th></tr>
 <tr><td><b>§ 6</b></td><td>Arzt: Verdacht oder Erkrankung bei Lebensmittelberuf (§ 42) <b>oder</b> ab zwei zusammenhängenden Fällen, auch im Krankenhaus</td></tr>
-<tr><td><b>§ 7</b></td><td>Labor: jeden Nachweis, namentlich</td></tr>
+<tr><td><b>§ 7</b></td><td>Labor: Nachweis bei akuter Infektion, namentlich</td></tr>
 <tr><td><b>§ 34</b></td><td>Kita-Leitung: Kinder unter 6 Jahren bleiben zu Hause, meist bis 48 h nach Ende der Beschwerden</td></tr></table>
 <p class="kt"><b>Merke:</b> Melden unverzüglich, spätestens nach 24 Stunden, an das Gesundheitsamt.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<p><b>Hypovolämischer Schock:</b> blass, kühl, Puls über 100/min, systolisch unter 90 mmHg, verwirrt, kaum Urin.</p>
@@ -311,7 +311,7 @@ STUDY_CONTENT.add({
     { q: 'Wann darf ein Erwachsener kurz Loperamid nehmen?', a: 'Bei wässrigem Durchfall ohne Fieber und ohne Blut, höchstens 48 Stunden; nicht bei Verdacht auf C. difficile oder EHEC.' },
     { q: 'Wie lange wird bei Norovirus isoliert?', a: 'Bis mindestens 48 h nach Ende von Erbrechen und Durchfall; bei Immunsuppression länger.' },
     { q: 'Übelkeit und Erbrechen 3 Stunden nach einem Buffet, mehrere Gäste betroffen – Ursache?', a: 'Lebensmittelintoxikation durch vorgebildetes Toxin (S. aureus, B. cereus); Inkubation 1–6 h.' },
-    { q: 'Wer meldet beim Norovirus was, und in welcher Frist?', a: 'Labor: jeden Nachweis (§ 7 IfSG). Arzt: bei Lebensmittelberuf oder ab zwei zusammenhängenden Fällen (§ 6). Spätestens nach 24 h.' },
+    { q: 'Wer meldet beim Norovirus was, und in welcher Frist?', a: 'Labor: jeden Nachweis, der für eine akute Infektion spricht (§ 7 IfSG). Arzt: bei Lebensmittelberuf oder ab zwei zusammenhängenden Fällen (§ 6). Spätestens nach 24 h.' },
     { q: 'Wann müssen Sie bei Gastroenteritis intravenös rehydrieren?', a: 'Schock, Bewusstseinsstörung, schwere Exsikkose (> 9–10 % Gewichtsverlust), unstillbares Erbrechen, Ileus oder gescheitertes Trinken.' },
     { q: 'Was unterscheidet den Schmerz bei Appendizitis von der Gastroenteritis?', a: 'Bei Appendizitis kommt der Schmerz vor dem Erbrechen, wandert nach rechts unten und bleibt; bei Gastroenteritis kommt er in Wellen und ist diffus.' }
   ],

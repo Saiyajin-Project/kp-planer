@@ -119,14 +119,14 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Ein Schrittmacher verhindert nur Bradykardien, keine Synkopen anderer Ursache.</p>` },
     { h: '9. Therapie', html: `<p><b>A. Instabile Bradykardie</b> (Schock, Synkope, Myokardischämie, akute Herzinsuffizienz):</p>
 <ol><li>Monitor, Zugang, Sauerstoff nur bei SpO₂ unter 94 %, Klebeelektroden, Oberarzt.</li>
-<li><b>Atropin 0,5 mg i.v.</b>, alle 3–5 Minuten bis 3 mg. Wirkt <b>kaum</b> bei breitem Ersatzrhythmus, gar nicht nach Herztransplantation. Vorsicht bei Engwinkelglaukom.</li>
+<li><b>Atropin 0,5 mg i.v.</b>, alle 3–5 Minuten bis 3 mg. <b>Nicht</b> bei hochgradigem AV-Block mit breitem QRS oder nach Herztransplantation (ERC 2025): gleich weiter. Vorsicht bei Engwinkelglaukom.</li>
 <li>Ohne Wirkung: <b>Adrenalin 2–10 µg/min</b> als Perfusor oder Isoprenalin 5 µg/min (Gefahr: Tachyarrhythmie, Ischämie).</li>
 <li><b>Transkutanes Pacing:</b> „Demand“, etwa 70/min, Strom steigern, bis jeder Spike einen breiten QRS auslöst. <b>Puls an der Leiste</b> prüfen, weil am Hals Muskelzucken täuscht.</li>
 <li>Pacing schmerzt: z. B. Fentanyl oder Morphin plus Midazolam in kleinen Dosen.</li>
 <li><b>Passagerer transvenöser Schrittmacher</b> auf der Intensivstation.</li></ol>
 <p><b>B. Permanenter Schrittmacher</b> (ESC 2021), wenn keine behebbare Ursache vorliegt:</p>
 <table><tr><th>Befund</th><th>Schrittmacher?</th></tr>
-<tr><td>AV-Block III°, II° Mobitz, 2:1- oder höhergradig</td><td><b>Ja, auch ohne Beschwerden</b> (Asystolie-Gefahr)</td></tr>
+<tr><td>AV-Block III°, II° Mobitz, höhergradig, 2:1 unterhalb des AV-Knotens</td><td><b>Ja, auch ohne Beschwerden</b> (Asystolie-Gefahr)</td></tr>
 <tr><td>AV-Block II° Wenckebach (Mobitz I)</td><td>Nur bei Beschwerden oder Block unterhalb des His-Bündels</td></tr>
 <tr><td>AV-Block I°</td><td>In der Regel nein</td></tr>
 <tr><td>Sinusknotensyndrom, bradykardes Vorhofflimmern</td><td>Bei Beschwerden durch die Bradykardie</td></tr>
@@ -221,7 +221,7 @@ STUDY_CONTENT.add({
     { h: 'Akutbehandlung Bradykardie (ERC)', points: [
       'Instabil (Schock, Synkope, Ischämie, Herzinsuffizienz): Atropin 0,5 mg i.v., wiederholbar bis max. 3 mg',
       'Bei fehlender Wirkung: Adrenalin 2–10 µg/min oder Isoprenalin, transkutanes Pacing (Analgosedierung), dann transvenöser Schrittmacher',
-      'Atropin wirkt kaum bei AV-Block III° mit breitem Ersatzrhythmus und bei Herztransplantierten'
+      'Kein Atropin bei hochgradigem AV-Block mit breitem QRS und bei Herztransplantierten (ERC 2025) → gleich Adrenalin oder Pacing'
     ] },
     { h: 'Prüfungsfalle', points: [
       'Magnet auf Schrittmacher → asynchrone Stimulation (V00/D00); Magnet auf ICD → nur Tachykardieerkennung/Schock aus, Schrittmacherfunktion bleibt',
@@ -312,18 +312,19 @@ STUDY_CONTENT.add({
     'Telemonitoring': 'Das Gerät sendet seine Daten über ein Empfangsgerät zu Hause automatisch an die Klinik; Probleme werden früher erkannt.',
     'Sgarbossa-Kriterien': 'EKG-Regeln, um einen Infarkt trotz Linksschenkelblock oder Kammerstimulation zu erkennen; v. a. konkordante ST-Hebung oder -Senkung und übermäßige diskordante ST-Hebung.',
     'Bridging': 'Überbrückung einer pausierten oralen Antikoagulation mit Heparin; vor Schrittmacher-Eingriffen nicht empfohlen, weil es Taschenhämatome begünstigt.',
-    'Perikardpunktion': 'Ableitung eines Perikardergusses über eine Nadel unterhalb des Brustbeins unter Ultraschallkontrolle; rettet bei Tamponade das Leben.'
+    'Perikardpunktion': 'Ableitung eines Perikardergusses über eine Nadel unterhalb des Brustbeins unter Ultraschallkontrolle; rettet bei Tamponade das Leben.',
+    'ERC': 'European Resuscitation Council: europäischer Rat, der die Leitlinien zur Reanimation und zu Notfällen mit Rhythmusstörungen herausgibt.'
   },
   flashcards: [
     { q: 'Was bedeuten die drei Buchstaben im Schrittmachercode?', a: 'Stimulationsort – Wahrnehmungsort – Reaktion auf Wahrnehmung (I = Inhibierung, T = Triggerung, D = beides).' },
     { q: 'Welcher Schrittmachermodus bei permanentem bradykardem Vorhofflimmern?', a: 'VVI(R) – Vorhof ist nicht sinnvoll stimulierbar.' },
     { q: 'Standardsystem bei AV-Block III° im Sinusrhythmus?', a: 'DDD(R)-Zweikammerschrittmacher.' },
-    { q: 'Bei welchen AV-Blockierungen besteht auch ohne Symptome eine Schrittmacherindikation?', a: 'AV-Block II° Typ Mobitz (II), höhergradig (2:1, 3:1) und AV-Block III°, sofern nicht reversibel.' },
+    { q: 'Bei welchen AV-Blockierungen besteht auch ohne Symptome eine Schrittmacherindikation?', a: 'AV-Block II° Typ Mobitz (II), höhergradig (z. B. 3:1), 2:1 mit Block unterhalb des AV-Knotens und AV-Block III°, sofern nicht reversibel.' },
     { q: 'Klasse-I-Indikation für CRT?', a: 'HFrEF mit LVEF ≤ 35 % trotz optimaler Therapie, Sinusrhythmus, LSB mit QRS ≥ 150 ms.' },
     { q: 'ICD-Sekundärprophylaxe – wann?', a: 'Nach überlebtem Kammerflimmern oder instabiler VT ohne reversible Ursache.' },
     { q: 'Wie wirkt ein Magnet auf einen Herzschrittmacher?', a: 'Starrfrequente, asynchrone Stimulation (V00/D00) ohne Wahrnehmung.' },
     { q: 'Was ist das Schrittmachersyndrom?', a: 'Verlust der AV-Synchronität (meist VVI) mit Vorhofkontraktion gegen geschlossene AV-Klappen → Schwindel, Hypotonie, Dyspnoe.' },
-    { q: 'Atropin-Dosis bei instabiler Bradykardie?', a: '0,5 mg i.v., wiederholbar bis 3 mg.' },
+    { q: 'Atropin-Dosis bei instabiler Bradykardie?', a: '0,5 mg i.v., wiederholbar bis 3 mg. Nicht bei hochgradigem AV-Block mit breitem QRS.' },
     { q: 'EKG-Bild bei rechtsventrikulärer Stimulation?', a: 'Schrittmacherspike gefolgt von breitem QRS mit Linksschenkelblock-Morphologie.' },
     { q: 'Warum soll ein normaler Schrittmacher möglichst wenig in der rechten Kammer stimulieren?', a: 'Rechtsventrikuläre Stimulation erregt die Kammern wie ein Linksschenkelblock ungleichzeitig; bei hohem Anteil kann die linke Kammer schwächer werden (schrittmacherinduzierte Kardiomyopathie).' },
     { q: 'Welche behebbaren Ursachen einer Bradykardie schließen Sie vor einer Schrittmacherimplantation aus?', a: 'Medikamente (Betablocker, Verapamil/Diltiazem, Digitalis, Amiodaron), Hyperkaliämie, Hypothyreose, akuter (Hinterwand-)Infarkt, Lyme-Borreliose, Hypothermie.' },

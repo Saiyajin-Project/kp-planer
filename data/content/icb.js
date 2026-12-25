@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Blutverdünner</th><th>Gegenmittel</th><th>Beachten</th></tr>
 <tr><td>Phenprocoumon (Marcumar), INR über 1,2</td><td>PPSB mindestens 30 IE/kg <b>plus</b> Vitamin K 10 mg i. v.</td><td>PPSB wirkt sofort, Vitamin K hält den Effekt; INR kurz danach prüfen</td></tr>
 <tr><td>Dabigatran</td><td>Idarucizumab 5 g i. v. (2 × 2,5 g)</td><td>wirkt nur gegen Dabigatran</td></tr>
-<tr><td>Apixaban, Rivaroxaban</td><td>PPSB 50 IE/kg oder Andexanet alfa</td><td>Andexanet: in einer Studie mehr Thrombosen und Infarkte</td></tr>
+<tr><td>Apixaban, Rivaroxaban</td><td>PPSB 50 IE/kg</td><td>Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027</td></tr>
 <tr><td>Edoxaban</td><td>PPSB 50 IE/kg</td><td>Andexanet nicht zugelassen</td></tr>
 <tr><td>Unfraktioniertes Heparin</td><td>Protamin</td><td>langsam geben, Blutdruckabfall</td></tr>
 <tr><td>ASS, Clopidogrel</td><td>absetzen, keine Thrombozyten</td><td>Transfusion schadete in einer Studie; Ausnahme: Operation</td></tr></table>
@@ -102,7 +102,7 @@ STUDY_CONTENT.add({
 <li><b>Thalamus und Hirnstamm:</b> keine Ausräumung, der Zugang zerstört zu viel.</li></ul>
 <p><b>E. Thrombose verhindern:</b> pneumatische Kompression der Beine ab Tag 1; niedrig dosiertes Heparin meist nach 24–48 Stunden, wenn das Hämatom stabil ist.</p>
 <p class="kt"><b>Merke:</b> Zwei Dinge sofort und gleichzeitig: systolisch auf höchstens 140 mmHg senken und Gerinnung mit dem passenden Gegenmittel normalisieren.</p>
-<p class="kt"><b>Merke:</b> Marcumar: PPSB plus Vitamin K. Dabigatran: Idarucizumab. Faktor-Xa-Hemmer: PPSB 50 IE/kg oder Andexanet.</p>` },
+<p class="kt"><b>Merke:</b> Marcumar: PPSB plus Vitamin K. Dabigatran: Idarucizumab. Faktor-Xa-Hemmer: PPSB 50 IE/kg.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Schockraum oder Notaufnahme:</b> Schlaganfall-Alarm wie beim Infarkt. Sie untersuchen, die Pflege legt zwei Zugänge und misst Blutzucker.</li>
 <li><b>CT zeigt Blut:</b> Noch im CT-Raum rufen Sie den Neurologie-Oberarzt an, die Pflege zieht Urapidil auf.</li>
 <li><b>Gegenmittel:</b> PPSB kommt aus Blutdepot oder Apotheke. Bestellen Sie sofort, nicht erst nach dem Labor. Chargennummer dokumentieren (Transfusionsgesetz).</li>
@@ -164,7 +164,7 @@ STUDY_CONTENT.add({
     { h: 'Antagonisierung der Gerinnung', points: [
       'Vitamin-K-Antagonist: bei INR > 1,2 PPSB (Prothrombinkomplex, mindestens 30 IE/kg) + Vitamin K 10 mg i.v.; Ziel-INR < 1,3; PPSB ist FFP überlegen (schneller, kein Volumen)',
       'Dabigatran: Idarucizumab 5 g i.v.',
-      'Faktor-Xa-Hemmer: PPSB 50 IE/kg oder (nur bei Apixaban/Rivaroxaban zugelassen) Andexanet alfa – Vorsicht: mehr thrombotische Ereignisse',
+      'Faktor-Xa-Hemmer: PPSB 50 IE/kg (Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027)',
       'Unfraktioniertes Heparin: Protamin',
       'Thrombozytenaggregationshemmer: keine Thrombozytentransfusion (Nachteil in Studien), außer vor einer Operation'
     ] },
@@ -184,7 +184,7 @@ STUDY_CONTENT.add({
   updates: [
     { text: 'Notiz aus Amboss: Mannitol-Schema über 7 Tage und Glycerin – heute keine feste Schemata; Osmotherapie nur bei Hirndruckzeichen, kurzzeitig, mit Osmolalitätskontrolle.', ref: 'DGN 2021' },
     { text: 'Bei ICB unter Thrombozytenaggregationshemmern keine routinemäßige Thrombozytentransfusion (schlechteres Outcome in Studien).', ref: 'DGN 2021; ESO/EANS 2025' },
-    { text: 'Andexanet alfa bei Hirnblutung unter Apixaban/Rivaroxaban: in der EU zugelassen, in der Zulassungsstudie aber mehr Thrombosen und Hirninfarkte als unter der bisherigen Behandlung (meist PPSB), ohne Überlebensvorteil. Der Gemeinsame Bundesausschuss sieht einen Anhaltspunkt für einen geringeren Nutzen. In den USA wurde es vom Markt genommen. Viele Kliniken geben PPSB.', ref: 'G-BA-Beschluss 22.01.2026; DGN 2021' },
+    { text: 'Andexanet alfa bei Hirnblutung unter Apixaban/Rivaroxaban: in der EU zugelassen, in der Zulassungsstudie aber mehr Thrombosen und Hirninfarkte als unter der bisherigen Behandlung (meist PPSB), ohne Überlebensvorteil. Der Gemeinsame Bundesausschuss sieht einen Anhaltspunkt für einen geringeren Nutzen. In den USA wurde es vom Markt genommen, der Vertrieb in Deutschland endet am 1.1.2027. Man gibt PPSB.', ref: 'G-BA-Beschluss 22.01.2026; DGN 2021; Deutsche Schlaganfall-Gesellschaft 12/2026' },
     { text: 'Tranexamsäure (1 g Bolus, dann 1 g über 8 Stunden) kann nach DGN innerhalb von 8 Stunden erwogen werden, ist aber keine Routine.', ref: 'DGN 2021' },
     { text: 'Ziel-INR nach Antagonisierung < 1,3 (Amboss nennt ≤ 1,2); entscheidend ist die schnelle Normalisierung mit PPSB statt FFP.', ref: 'DGN 2021; BÄK 2020' }
   ],
@@ -215,7 +215,7 @@ STUDY_CONTENT.add({
     'intermittierende pneumatische Kompression': 'Manschetten an den Beinen pumpen sich abwechselnd auf und leeren die Venen. Beugt Thrombosen vor, ohne die Blutung zu verstärken.',
     'Antagonisierung': 'Die Wirkung eines Gerinnungshemmers wird mit einem Gegenmittel aufgehoben. Bei einer Hirnblutung zählt jede Minute, darum nicht erst auf alle Laborwerte warten.',
     'Idarucizumab': 'Antikörperstück, das Dabigatran im Blut bindet und in Minuten unwirksam macht. Wirkt nur gegen Dabigatran, nicht gegen Apixaban oder Rivaroxaban.',
-    'Andexanet alfa': 'Eine Art „Köder“: Es sieht aus wie der Gerinnungsfaktor Xa und fängt die Hemmer ab. Teuer, nicht überall vorhanden und mit Thromboserisiko verbunden, darum oft PPSB.',
+    'Andexanet alfa': 'Eine Art „Köder“: Es sieht aus wie der Gerinnungsfaktor Xa und fängt die Hemmer ab. Teuer und mit Thromboserisiko verbunden. Der Vertrieb in Deutschland endet am 1.1.2027, darum PPSB.',
     'Protamin': 'Gegenmittel zu Heparin, das es im Blut bindet. Wirkt voll bei unfraktioniertem, nur teilweise bei niedermolekularem Heparin.',
     'keine Thrombozytentransfusion': 'Klingt logisch, war in einer Studie bei Hirnblutung unter Plättchenhemmern aber schädlich. Nur wenn direkt operiert wird, erwägt man sie.',
     'Vorhofohrverschluss': 'Ein Schirmchen verschließt über einen Katheter die Aussackung am linken Vorhof, in der sich bei Vorhofflimmern Gerinnsel bilden. Eine Möglichkeit, wenn dauerhafte Blutverdünnung zu gefährlich ist.',
@@ -278,7 +278,7 @@ STUDY_CONTENT.add({
   ],
 
   pruefung: [
-    { q: 'Ein 72-jähriger Patient unter Apixaban mit plötzlicher Hemiparese, RR 210/115 mmHg. Das CT zeigt eine Stammganglienblutung. Wie gehen Sie vor?', a: 'Es handelt sich um eine intrazerebrale Blutung unter Faktor-Xa-Hemmer. Ich nehme den Patienten auf die Stroke Unit oder Intensivstation, sichere die Atemwege bei Vigilanzminderung und setze das Apixaban ab. Ich senke den Blutdruck frühzeitig mit Urapidil auf systolisch unter 140 mmHg, aber nicht abrupt. Die Gerinnung antagonisiere ich mit PPSB 50 IE/kg oder Andexanet alfa, nachdem ich die letzte Einnahme erfragt habe; bei Andexanet beachte ich das höhere Thromboserisiko und entscheide mit dem Oberarzt. Mit einer CT-Kontrolle prüfe ich das Hämatomwachstum, und bei Hydrozephalus oder Verschlechterung ziehe ich die Neurochirurgie hinzu.' },
+    { q: 'Ein 72-jähriger Patient unter Apixaban mit plötzlicher Hemiparese, RR 210/115 mmHg. Das CT zeigt eine Stammganglienblutung. Wie gehen Sie vor?', a: 'Es handelt sich um eine intrazerebrale Blutung unter Faktor-Xa-Hemmer. Ich nehme den Patienten auf die Stroke Unit oder Intensivstation, sichere die Atemwege bei Vigilanzminderung und setze das Apixaban ab. Ich senke den Blutdruck frühzeitig mit Urapidil auf systolisch unter 140 mmHg, aber nicht abrupt. Die Gerinnung antagonisiere ich mit PPSB 50 IE/kg, nachdem ich die letzte Einnahme erfragt habe; ich beachte das Thromboserisiko und entscheide mit dem Oberarzt. Andexanet alfa wird in Deutschland ab 1.1.2027 nicht mehr vertrieben. Mit einer CT-Kontrolle prüfe ich das Hämatomwachstum, und bei Hydrozephalus oder Verschlechterung ziehe ich die Neurochirurgie hinzu.' },
     { q: 'Wie unterscheiden Sie eine hypertensive Blutung von einer Amyloidangiopathie-Blutung?', a: 'Die hypertensive Blutung liegt typischerweise tief, also in den Stammganglien, im Thalamus, in der Pons oder im Kleinhirn, und tritt bei langjähriger Hypertonie auf. Die Amyloidangiopathie verursacht lobäre, kortexnahe Blutungen bei älteren Menschen, oft rezidivierend. Im MRT mit blutungssensitiven Sequenzen finden sich bei der Amyloidangiopathie zusätzlich kortikale Mikroblutungen und eine kortikale Siderose. Das ist wichtig für die Frage, ob später wieder antikoaguliert werden kann.' },
     { q: 'Welche Indikationen zur Operation einer ICB kennen Sie?', a: 'Die Operation ist eine Einzelfallentscheidung. Eindeutig ist sie bei einer raumfordernden Kleinhirnblutung mit Kompression des Hirnstamms oder des vierten Ventrikels und bei Verschlusshydrozephalus, hier ist eine Ventrikeldrainage beziehungsweise Hämatomausräumung nötig. Bei supratentoriellen, oberflächennahen Blutungen mit klinischer Verschlechterung kann eine Ausräumung erwogen werden, minimal-invasive Verfahren sind in Studien vielversprechend. Thalamus- und Hirnstammblutungen sowie ausgedehnte Blutungen mit infauster Prognose werden nicht operiert.' },
     { q: 'Warum senken Sie bei der Hirnblutung den Blutdruck, beim Hirninfarkt aber meist nicht?', a: 'Bei der Hirnblutung ist ein Gefäß gerissen, und in den ersten Stunden wächst das Hämatom oft weiter. Hoher Blutdruck fördert dieses Wachstum, deshalb senke ich systolisch auf höchstens 140 mmHg, möglichst innerhalb von zwei Stunden. Dabei gehe ich nicht unter 110 mmHg und senke nicht um mehr als 90 mmHg. Beim Infarkt ist das Gefäß verschlossen, und die Penumbra lebt nur noch vom Druck in den Umgehungsgefäßen. Dort senke ich ohne Lyse erst über 220/120 mmHg, vor einer Lyse unter 185/110 mmHg.' },

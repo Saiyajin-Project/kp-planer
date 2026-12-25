@@ -97,7 +97,7 @@ STUDY_CONTENT.add({
 <tr><td>Meningitis, Sepsis</td><td>Nackensteife, Bewusstseinsstörung, Petechien, instabiler Kreislauf: Notfall</td></tr>
 <tr><td>Infektiöse Mononukleose</td><td>Junge Erwachsene, Beläge, Lymphknoten, große Milz, lange Müdigkeit</td></tr></table>
 <p class="kt"><b>Merke:</b> Fieber nach Tropenreise: immer zuerst Malaria ausschließen.</p>` },
-    { h: '9. Therapie', html: `<p><b>Drei Säulen:</b> symptomatisch für alle, antiviral für Risikopatienten und Schwerkranke, Antibiotika nur bei bakterieller Superinfektion.</p>
+    { h: '9. Therapie', html: `<p><b>Drei Säulen:</b> symptomatisch für alle, antiviral für Risikopatienten und Schwerkranke, Antibiotika bei Infiltrat oder bakterieller Superinfektion.</p>
 <p><b>1. Symptomatisch:</b> Schonung, trinken (Vorsicht bei Herzinsuffizienz), Fieber und Schmerz lindern.</p>
 <table><tr><th>Medikament</th><th>Dosis (Erwachsene)</th><th>Vorsicht</th></tr>
 <tr><td><b>Paracetamol</b></td><td>500–1000 mg bis 4×/Tag, max. 4 g/Tag</td><td>Leberkrankheit, Alkoholkrankheit, &lt; 50 kg: höchstens etwa 2 g/Tag</td></tr>
@@ -111,7 +111,8 @@ STUDY_CONTENT.add({
 <tr><td><b>Oseltamivir</b> oral</td><td><b>75 mg 2×/Tag für 5 Tage</b>; Kreatinin-Clearance 30–60 ml/min: 30 mg 2×/Tag; 10–30 ml/min: 30 mg 1×/Tag</td><td>Übelkeit (zum Essen nehmen), selten psychische Auffälligkeiten; in der Schwangerschaft möglich</td></tr>
 <tr><td><b>Zanamivir</b> inhalativ</td><td>10 mg (2 Hübe) 2×/Tag für 5 Tage</td><td>Bronchospasmus: <b>nicht</b> bei Asthma oder COPD</td></tr>
 <tr><td><b>Baloxavir</b></td><td>Einmalig 40 mg (&lt; 80 kg) oder 80 mg (≥ 80 kg)</td><td>Nicht in der Schwangerschaft, nicht mit Milchprodukten oder Mineralstoffen</td></tr></table>
-<p><b>3. Bakterielle Superinfektion:</b> Ampicillin/Sulbactam, Amoxicillin/Clavulansäure oder Ceftriaxon. S. aureus muss erfasst sein. Bei Einschmelzung, Sepsis oder bekanntem MRSA nach Oberarzt-Rücksprache erweitern. Oseltamivir weitergeben.</p>
+<p><b>3. Bakterielle Superinfektion:</b> Ampicillin/Sulbactam i.v. oder Amoxicillin/Clavulansäure, weil beide S. aureus erfassen. Ceftriaxon wirkt dagegen nur schwach. Ist S. aureus nachgewiesen: Flucloxacillin oder Cefazolin.</p>
+<p><b>Influenza plus Infiltrat: immer ein Antibiotikum</b> (S3-Leitlinie). Bei Einschmelzung, Sepsis oder bekanntem MRSA nach Oberarzt-Rücksprache erweitern. Oseltamivir weitergeben.</p>
 <ul><li><b>Sauerstoff:</b> Ziel 92–96 %, bei Hyperkapnie-Risiko 88–92 %. Reicht das nicht: High-Flow (HFNC) oder Beatmung.</li>
 <li><b>Kortison:</b> bei Influenzapneumonie <b>nicht</b> routinemäßig, anders als bei COVID-19.</li>
 <li><b>Prophylaxe nach Kontakt</b> für ungeimpfte Risikopersonen: Oseltamivir 75 mg 1×/Tag für 10 Tage. Sie ersetzt die Impfung nicht.</li></ul>
@@ -188,7 +189,7 @@ STUDY_CONTENT.add({
       'Neuraminidasehemmer Oseltamivir 75 mg p.o. 2×/Tag für 5 Tage (Dosisanpassung bei Niereninsuffizienz) – Indikation: schwerer Verlauf, Hospitalisierung, Risikopatienten',
       'Beginn möglichst innerhalb von 48 h; bei Hospitalisierten und Schwerkranken auch später noch geben',
       'Alternativen: Zanamivir inhalativ (nicht bei Asthma/COPD), Baloxavir (Einmalgabe)',
-      'Sekundäre bakterielle Pneumonie: Antibiose nach CAP-Leitlinie (S. aureus mitbedenken)'
+      'Infiltrat bei Influenza: immer auch Antibiose nach CAP-Leitlinie, mit S.-aureus-Wirkung (z. B. Ampicillin/Sulbactam)'
     ] },
     { h: 'Prävention & Hygiene', points: [
       'STIKO: jährliche Impfung im Herbst (Oktober bis Mitte Dezember), Impfstoff jedes Jahr an die zirkulierenden Stämme angepasst',

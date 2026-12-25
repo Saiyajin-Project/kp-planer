@@ -6,6 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     'Nationale VersorgungsLeitlinie Chronische Herzinsuffizienz, Version 4.0 (NVL, AWMF nvl-006, 2023)',
     'ESC-Leitlinie Akute und chronische Herzinsuffizienz (ESC, 2021) mit Focused Update (ESC, 2023)',
+    'ESC-Leitlinie Herzinsuffizienz (ESC, 2026) – neue Einteilung und Begriffe',
     'ESC-Leitlinie Ventrikuläre Arrhythmien und Prävention des plötzlichen Herztods (ESC, 2022)',
     'STIKO-Impfempfehlungen (RKI, 2024)'
   ],
@@ -44,6 +45,7 @@ STUDY_CONTENT.add({
 <tr><td><b>HFpEF</b></td><td>≥ 50 %</td><td>Steife Kammer plus erhöhte natriuretische Peptide; oft ältere Frauen mit Hypertonie, Adipositas</td></tr>
 <tr><td><b>HFimpEF</b></td><td>Von ≤ 40 % auf &gt; 40 % gestiegen</td><td>Medikamente <b>nicht</b> absetzen, sonst fällt die EF oft wieder</td></tr></table>
 <p><b>Dekompensiert</b> heißt: Verschlechterung mit Stauung.</p>
+<p><span class="tag new">NEU</span> <b>ESC 2026:</b> nur noch zwei Formen: HFrEF unter 50 %, HFpEF ab 50 %. HFmrEF entfällt. Die Tabelle zeigt die Grenzen von 2021, die NVL und viele Prüfer noch nutzen.</p>
 <p class="kt"><b>Merke:</b> Sympathikus und RAAS schädigen auf Dauer das Herz. Wer sie bremst, verbessert die Prognose.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Form</th><th>Zeichen</th><th>Warum?</th></tr>
 <tr><td><b>Linksherz, Rückstau</b></td><td>Dyspnoe, Orthopnoe, nächtliche Atemnot, Husten, Giemen (Asthma cardiale), Lungenödem mit schaumigem Auswurf</td><td>Druck in den Lungenkapillaren presst Wasser in die Alveolen; im Liegen fließt mehr Blut zum Herzen</td></tr>
@@ -210,6 +212,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'ESC 2026: HFmrEF (41–49 %) entfällt. HFrEF heißt jetzt EF unter 50 %, HFpEF ab 50 %. Statt „akuter“ spricht man von „dekompensierter“ Herzinsuffizienz, dazu kommen die Stadien A (nur Risiko) bis D (fortgeschritten). Mineralokortikoid-Antagonisten sind bei Beschwerden unabhängig von der EF empfohlen. Therapie und Dosierungen dieser Lektion stammen noch aus ESC 2021/2023 und der NVL 2023.', ref: 'ESC Herzinsuffizienz (2026)' },
     { text: 'SGLT2-Hemmer (Dapagliflozin/Empagliflozin) sind die vierte Säule der HFrEF-Therapie und auch bei HFmrEF/HFpEF empfohlen – fehlen in allen Quellen.', ref: 'ESC 2021 + Focused Update 2023; NVL Herzinsuffizienz (2023)' },
     { text: 'Keine starre NYHA-Stufentherapie mehr („ab NYHA I ACE-Hemmer, ab II Betablocker …“): Bei HFrEF werden alle 4 Säulen zeitnah parallel begonnen; ARNI kann ACE-Hemmer auch primär ersetzen.', ref: 'ESC (2021); NVL Herzinsuffizienz (2023)' },
     { text: 'Grenzen nach ESC 2021: HFrEF ≤ 40 %, HFmrEF („mildly reduced“) 41–49 %, HFpEF ≥ 50 % (Quelle: ESC 2016 mit < 40 % / 40–49 %).', ref: 'ESC (2021)' },
@@ -338,7 +341,7 @@ STUDY_CONTENT.add({
     'Digitalis-Antikörper': 'Antidot bei lebensbedrohlicher Digitalisvergiftung: Antikörperfragmente binden das Digoxin bzw. Digitoxin im Blut.'
   },
   flashcards: [
-    { q: 'EF-Grenzen von HFrEF, HFmrEF und HFpEF?', a: '≤ 40 %, 41–49 %, ≥ 50 %.' },
+    { q: 'EF-Grenzen von HFrEF, HFmrEF und HFpEF?', a: 'ESC 2021 und NVL: ≤ 40 %, 41–49 %, ≥ 50 %. ESC 2026: nur noch HFrEF unter 50 % und HFpEF ab 50 %.' },
     { q: 'Die 4 prognoseverbessernden Säulen der HFrEF-Therapie?', a: 'ACE-Hemmer/ARNI, Betablocker, MRA, SGLT2-Hemmer.' },
     { q: 'Was muss beim Wechsel von ACE-Hemmer auf Sacubitril/Valsartan beachtet werden?', a: '36 Stunden Pause (Angioödemrisiko).' },
     { q: 'NYHA III bedeutet?', a: 'Beschwerden bereits bei leichter Belastung (z. B. ein Stockwerk), in Ruhe beschwerdefrei.' },

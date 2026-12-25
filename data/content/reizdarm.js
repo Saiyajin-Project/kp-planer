@@ -133,7 +133,7 @@ STUDY_CONTENT.add({
 <tr><td>3. Versagen</td><td><b>Prucaloprid</b> 2 mg 1×/Tag (über 65 Jahre oder GFR unter 30: mit 1 mg beginnen); <b>Linaclotid</b> 290 µg 1×/Tag, mindestens 30 Minuten vor dem Essen (RDS-O)</td><td>Beide nicht bei Darmverschluss; Prucaloprid nicht bei Dialyse; Linaclotid: Durchfall</td></tr>
 <tr><td>4. Spezialfall</td><td>Entleerungsstörung: <b>Biofeedback</b></td><td>Vorher Funktionstests</td></tr></table>
 <ul><li><b>Laxanzien</b> machen in normaler Dosis selten Probleme. Missbrauch hoher Dosen führt zu Hypokaliämie.</li>
-<li><b>Durch Opioide (OIC):</b> Laxans gleich mit ansetzen. Reicht das nicht: PAMORA, z. B. Naloxegol 25 mg morgens nüchtern (schwere Nierenschwäche: mit 12,5 mg beginnen).</li>
+<li><b>Durch Opioide (OIC):</b> Laxans gleich mit ansetzen. Reicht das nicht: PAMORA, z. B. Naloxegol 25 mg morgens nüchtern (mittelschwere oder schwere Nierenschwäche: mit 12,5 mg beginnen).</li>
 <li><b>PAMORA nicht</b> bei Darmverschluss oder Tumor mit Perforationsgefahr; Naloxegol nicht mit starken CYP3A4-Hemmern, z. B. Clarithromycin.</li>
 <li><b>Kinder:</b> Macrogol nach Gewicht. <b>Schwangere:</b> Ballaststoffe, Macrogol oder Lactulose.</li></ul>
 <p class="kt"><b>Merke:</b> Erfolg ist weicher Stuhl ohne Pressen, nicht der tägliche Stuhlgang.</p>` },

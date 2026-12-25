@@ -5,11 +5,11 @@ STUDY_CONTENT.add({
   tiefe: 'voll',
   guidelines: [
     'Nationale VersorgungsLeitlinie COPD (2. Auflage, 2021)',
-    'GOLD-Report (2025) – ergänzend, ABE-Einteilung',
+    'GOLD-Report (2027) – ergänzend, ABE-Einteilung',
     'S2k-Leitlinie Langzeit-Sauerstofftherapie (AWMF 020-002, DGP, 2020)',
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, 2021)',
     'STIKO-Empfehlungen Pneumokokken-, Influenza-, RSV-Impfung (2023/2024)',
-    'S3-Leitlinie Nichtinvasive Beatmung als Therapie der akuten respiratorischen Insuffizienz (AWMF 020-004, DGP, 2015)',
+    'S2k-Leitlinie Nichtinvasive Beatmung als Therapie der akuten respiratorischen Insuffizienz (AWMF 020-004, DGP, 2023)',
     'S2k-Leitlinie Nichtinvasive und invasive Beatmung als Therapie der chronischen respiratorischen Insuffizienz (AWMF 020-008, DGP, 2017)',
     'S3-Leitlinie Rauchen und Tabakabhängigkeit: Screening, Diagnostik und Behandlung (AWMF 076-006, 2021)',
     'Rote-Hand-Brief Fluorchinolone (BfArM 2019)'
@@ -88,9 +88,9 @@ STUDY_CONTENT.add({
 <table><tr><th>GOLD-Grad</th><th>1 leicht</th><th>2 mittel</th><th>3 schwer</th><th>4 sehr schwer</th></tr>
 <tr><td>FEV₁ vom Soll</td><td>≥ 80 %</td><td>50–79 %</td><td>30–49 %</td><td>&lt; 30 %</td></tr></table>
 <table><tr><th>Gruppe</th><th>Exazerbationen im letzten Jahr</th><th>Beschwerden</th></tr>
-<tr><td><b>A</b></td><td>0–1 mittelschwere, keine im Krankenhaus</td><td>mMRC 0–1, CAT &lt; 10</td></tr>
-<tr><td><b>B</b></td><td>Wie A</td><td>mMRC ≥ 2, CAT ≥ 10</td></tr>
-<tr><td><b>E</b></td><td>≥ 2 mittelschwere oder ≥ 1 im Krankenhaus</td><td>Egal</td></tr></table>
+<tr><td><b>A</b></td><td>Keine</td><td>mMRC 0–1, CAT &lt; 10</td></tr>
+<tr><td><b>B</b></td><td>Keine</td><td>mMRC ≥ 2, CAT ≥ 10</td></tr>
+<tr><td><b>E</b></td><td>≥ 1 mittelschwere oder schwere <span class="tag new">NEU</span> (seit GOLD 2026)</td><td>Egal</td></tr></table>
 <p><b>mMRC</b> (0–4) misst die Luftnot: 2 = langsamer als Gleichaltrige. <b>CAT</b>: acht Fragen, maximal 40 Punkte.</p>
 <p><b>BGA</b> bei schwerer Exazerbation, SpO₂ ≤ 92 % oder Bewusstseinsänderung, erneut 30–60 Minuten nach jeder Sauerstoffänderung, weil die Pulsoxymetrie nie das CO₂ zeigt. Oft reicht Kapillarblut vom Ohrläppchen.</p>
 <table><tr><th>Befund</th><th>pH</th><th>paCO₂</th><th>HCO₃⁻</th></tr>
@@ -138,7 +138,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Roflumilast</b> (PDE-4-Hemmer)</td><td>250 µg 1×/Tag für 4 Wochen, dann 500 µg</td><td>Nicht bei Untergewicht, Depression mit Suizidgedanken; nie mit Theophyllin</td></tr>
 <tr><td><b>Azithromycin</b> (off-label)</td><td>250 mg 1×/Tag oder 500 mg 3×/Woche</td><td>QT-Verlängerung: vorher EKG; Hörminderung</td></tr></table>
 <ol><li><b>Alle:</b> Bedarfsspray (SABA und/oder SAMA).</li>
-<li><b>Gruppe A:</b> LAMA oder LABA.</li>
+<li><b>Gruppe A:</b> LAMA (GOLD 2027).</li>
 <li><b>Gruppe B oder E:</b> LAMA + LABA.</li>
 <li><b>Weiter Exazerbationen, Eosinophile ≥ 300/µl:</b> plus ICS. Bei 100–300/µl erwägen, unter 100/µl kaum Nutzen.</li>
 <li><b>Ohne Eosinophilie:</b> Roflumilast (chronische Bronchitis, FEV₁ &lt; 50 %) oder Azithromycin.</li>
@@ -203,7 +203,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Einteilung', points: [
       'Spirometrischer Schweregrad (GOLD 1–4): FEV₁ ≥ 80 % / 50–79 % / 30–49 % / < 30 % Soll – beschreibt die Obstruktion, steuert aber nicht die Therapie',
-      'GOLD-Gruppen (seit 2023 ABE): A = 0–1 ambulante Exazerbation, wenig Symptome; B = 0–1 Exazerbation, viele Symptome; E = ≥ 2 Exazerbationen oder ≥ 1 mit Krankenhausaufnahme',
+      'GOLD-Gruppen (seit 2023 ABE): A = keine Exazerbation, wenig Symptome; B = keine Exazerbation, viele Symptome; E = ≥ 1 mittelschwere oder schwere Exazerbation im letzten Jahr (seit GOLD 2026; bis 2025: ≥ 2 oder ≥ 1 mit Krankenhausaufnahme)',
       'NVL 2021: Therapie nach Symptomlast und Exazerbationsrisiko, Überprüfung nach 3 Monaten'
     ] },
     { h: 'Nichtmedikamentöse Therapie', points: [
@@ -238,6 +238,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'GOLD-Gruppen ABCD wurden 2023 durch ABE ersetzt (C und D zu E zusammengefasst); ICS-Indikation an Exazerbationen und Blut-Eosinophile (≥ 300/µl) geknüpft.', ref: 'GOLD 2025; NVL COPD 2021' },
+    { text: 'Seit GOLD 2026 genügt eine einzige mittelschwere oder schwere Exazerbation im letzten Jahr für Gruppe E (vorher zwei mittelschwere oder eine mit Krankenhausaufnahme). GOLD 2027 empfiehlt in Gruppe A als Start ein LAMA statt „LAMA oder LABA“. Viele Bücher und Kliniken nutzen noch die alte Grenze: beide kennen.', ref: 'GOLD 2026 und 2027' },
     { text: 'Systemische Steroide in der Exazerbation: Prednisolon 40 mg für 5 Tage (statt 5–14 Tage bzw. initial 100 mg i.v.).', ref: 'NVL COPD 2021' },
     { text: 'Notiz aus 444: O₂ 2 l/min pauschal – laut Leitlinie Gabe nach Zielbereich SpO₂ 88–92 %.', ref: 'S3-Leitlinie Sauerstoff (AWMF 2021)' },
     { text: 'Pneumokokken: einmalig PCV20 statt PPSV23 mit Auffrischung alle 5 Jahre (Lernkarten-Angabe veraltet).', ref: 'STIKO 2023' },
@@ -355,7 +356,7 @@ STUDY_CONTENT.add({
     { q: 'Spirometrisches Diagnosekriterium der COPD?', a: 'FEV₁/FVC < 0,7 nach Bronchodilatation.' },
     { q: 'Definition chronische Bronchitis?', a: 'Produktiver Husten ≥ 3 Monate in 2 aufeinanderfolgenden Jahren.' },
     { q: 'Wichtigste Einzelmaßnahme bei COPD?', a: 'Rauchstopp.' },
-    { q: 'GOLD-Gruppe E?', a: '≥ 2 Exazerbationen/Jahr oder ≥ 1 Exazerbation mit Krankenhausaufnahme.' },
+    { q: 'GOLD-Gruppe E?', a: '≥ 1 mittelschwere oder schwere Exazerbation im letzten Jahr (seit GOLD 2026). Bis 2025: ≥ 2 oder ≥ 1 mit Krankenhausaufnahme.' },
     { q: 'Wann ICS bei COPD?', a: 'Bei Exazerbationen trotz LAMA/LABA und Blut-Eosinophilen ≥ 300/µl – nie als Monotherapie.' },
     { q: 'O₂-Ziel in der COPD-Exazerbation?', a: 'SpO₂ 88–92 %.' },
     { q: 'Steroidtherapie in der AECOPD?', a: 'Prednisolon 40 mg/Tag für 5 Tage.' },

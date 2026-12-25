@@ -108,7 +108,7 @@ STUDY_CONTENT.add({
 <p><b>Nach einem Zeckenstich:</b> Zecke dicht an der Haut mit Pinzette oder Karte entfernen, nicht quetschen, kein Öl. Stichstelle bis zu 6 Wochen beobachten. Kein vorsorgliches Antibiotikum.</p>
 <p class="kt"><b>Merke:</b> Zeckenstich ohne Beschwerden: entfernen, beobachten, FSME-Impfung prüfen. Kein Bluttest, kein Antibiotikum.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<p>Ihr Patient mit Borreliose wird auf Station ohnmächtig. Puls 34, im EKG schlagen Vorhöfe und Kammern unabhängig. Was tun Sie?</p>
-<ol><li>Hilfe und Notfallteam rufen, nach ABCDE untersuchen, Monitor, Zugang, Defibrillator mit Schrittmacherfunktion.</li><li><b>Atropin 0,5 mg i. v.</b>, wiederholbar bis 3 mg. Beim AV-Block III wirkt es oft nicht.</li><li>Dann Adrenalin über Perfusor oder Schrittmacher über Klebeelektroden, Verlegung auf die Intensivstation.</li><li>Ceftriaxon 2 g i. v. Meist reicht ein <b>vorübergehender</b> Schrittmacher, denn der Block heilt unter Antibiotika.</li></ol>
+<ol><li>Hilfe und Notfallteam rufen, nach ABCDE untersuchen, Monitor, Zugang, Defibrillator mit Schrittmacherfunktion.</li><li><b>Atropin 0,5 mg i. v.</b>, wiederholbar bis 3 mg. Beim AV-Block III wirkt es oft nicht, bei breitem QRS nicht geben (ERC 2025).</li><li>Dann Adrenalin über Perfusor oder Schrittmacher über Klebeelektroden, Verlegung auf die Intensivstation.</li><li>Ceftriaxon 2 g i. v. Meist reicht ein <b>vorübergehender</b> Schrittmacher, denn der Block heilt unter Antibiotika.</li></ol>
 <ul><li><b>Lidschluss unvollständig:</b> Die Hornhaut trocknet aus. Tagsüber Tränenersatz, nachts Augensalbe und Uhrglasverband.</li><li><b>Fieber und Schüttelfrost Stunden nach der ersten Dosis:</b> Jarisch-Herxheimer-Reaktion. Allergie ausschließen, Fieber senken, Antibiotikum weitergeben.</li><li><b>Müdigkeit nach korrekter Therapie:</b> andere Ursachen suchen. Weitere Antibiotika helfen nicht.</li></ul>
 <p class="kt"><b>Merke:</b> Borreliose mit Schwindel oder Ohnmacht braucht sofort ein EKG. Ein AV-Block kann innerhalb von Stunden vollständig werden.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Erreger und Zecke → drei Stadien → klinische Diagnose oder Liquor → Doxycyclin oder Ceftriaxon → Vorbeugung → Abgrenzung zur FSME.</p>
@@ -234,7 +234,9 @@ STUDY_CONTENT.add({
     'Idiopathische Fazialisparese': 'Plötzliche einseitige Gesichtslähmung ohne erkennbare Ursache, die häufigste Form. Sie wird mit Prednisolon behandelt. Bei Neuroborreliose hilft Kortison dagegen nicht.',
     'Uhrglasverband': 'Durchsichtige Plastikkappe über dem Auge. Sie hält die Luft darunter feucht und schützt die Hornhaut, wenn das Lid nicht schließt.',
     'Perfusor': 'Spritzenpumpe, die ein Medikament genau dosiert über die Vene gibt.',
-    'Gallenschlamm': 'Ceftriaxon wird teilweise über die Galle ausgeschieden und kann dort mit Kalzium ausfallen. Das kann rechtsseitige Oberbauchschmerzen machen und bildet sich nach dem Absetzen meist zurück.'
+    'Gallenschlamm': 'Ceftriaxon wird teilweise über die Galle ausgeschieden und kann dort mit Kalzium ausfallen. Das kann rechtsseitige Oberbauchschmerzen machen und bildet sich nach dem Absetzen meist zurück.',
+    'ERC': 'European Resuscitation Council: europäischer Rat, der die Leitlinien zur Reanimation und zu Notfällen mit Rhythmusstörungen herausgibt.',
+    'QRS': 'Kammerkomplex im EKG. Schmal heißt: normaler Weg in die Kammern. Breit heißt: Der Reiz entsteht tief in der Kammer oder läuft einen Umweg.'
   },
   flashcards: [
     { q: 'Vektor der Lyme-Borreliose in Europa?', a: 'Schildzecke Ixodes ricinus (Gemeiner Holzbock).' },

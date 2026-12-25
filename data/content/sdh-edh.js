@@ -87,9 +87,9 @@ STUDY_CONTENT.add({
 <table><tr><th>Blutverdünner</th><th>Gegenmittel</th></tr>
 <tr><td>Phenprocoumon</td><td>PPSB mindestens 30 IE/kg <b>plus</b> Vitamin K 10 mg langsam i. v.</td></tr>
 <tr><td>Dabigatran</td><td>Idarucizumab 5 g i. v.</td></tr>
-<tr><td>Apixaban, Rivaroxaban</td><td>PPSB 50 IE/kg (außerhalb der Zulassung) oder Andexanet alfa</td></tr>
+<tr><td>Apixaban, Rivaroxaban</td><td>PPSB 50 IE/kg (außerhalb der Zulassung). Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027</td></tr>
 <tr><td>ASS, Clopidogrel</td><td>absetzen; Thrombozyten nur vor Operation mit der Neurochirurgie besprechen</td></tr></table>
-<p>PPSB und Andexanet können Thrombosen auslösen. Vitamin K i. v. kann selten eine Anaphylaxie auslösen, darum langsam geben.</p>
+<p>PPSB kann Thrombosen auslösen. Vitamin K i. v. kann selten eine Anaphylaxie auslösen, darum langsam geben.</p>
 <p><b>C. Operieren oder beobachten?</b></p>
 <table><tr><th>Blutung</th><th>Operation, wenn …</th><th>Verfahren</th></tr>
 <tr><td>EDH</td><td>raumfordernd; Richtwert über 30 cm³ unabhängig vom GCS</td><td>Kraniotomie, Arterie veröden</td></tr>
@@ -157,7 +157,7 @@ STUDY_CONTENT.add({
       'Akutes SDH: Kraniotomie bei Dicke > 10 mm oder Mittellinienverlagerung > 5 mm (unabhängig vom GCS) oder bei neurologischer Verschlechterung; ggf. Dekompressionskraniektomie',
       'Kleines SDH ohne Raumforderung bei stabilem, wachem Patienten: konservativ mit engmaschiger Neurologie und CT-Kontrolle; bei schwerem SHT ggf. Hirndrucksonde',
       'Chronisches SDH (symptomatisch): Bohrlochtrepanation mit Spülung und subduraler Drainage (senkt Rezidivrate)',
-      'Begleitend: Antagonisierung der Gerinnung (Vitamin-K-Antagonisten: PPSB + Vitamin K; Dabigatran: Idarucizumab; Faktor-Xa-Hemmer: PPSB 50 IE/kg oder, nur bei Apixaban/Rivaroxaban, Andexanet alfa), Hirndrucktherapie (Oberkörper 30°, Normokapnie, systolisch mindestens 110 mmHg, Osmotherapie)',
+      'Begleitend: Antagonisierung der Gerinnung (Vitamin-K-Antagonisten: PPSB + Vitamin K; Dabigatran: Idarucizumab; Faktor-Xa-Hemmer: PPSB 50 IE/kg; Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027), Hirndrucktherapie (Oberkörper 30°, Normokapnie, systolisch mindestens 110 mmHg, Osmotherapie)',
       'Beim bewusstlosen Patienten (GCS ≤ 8): Intubation, Normoventilation, Neurochirurgie'
     ] },
     { h: 'Prognose & Komplikationen', points: [
@@ -174,7 +174,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Chronisches SDH: Dexamethason verschlechtert das Outcome (randomisierte Studie 2020) und wird nicht mehr empfohlen; Standard bleibt die Bohrlochtrepanation mit Drainage. Neu als ergänzende Option zur Rezidivprophylaxe: Embolisation der A. meningea media (Studien 2024).', ref: 'Studienlage 2020/2024; S2e-Leitlinie SHT (AWMF 008-001)' },
-    { text: 'Gerinnungsantagonisierung bei Faktor-Xa-Hemmern: PPSB oder spezifisches Antidot Andexanet alfa; bei Dabigatran Idarucizumab.', ref: 'S2e-Leitlinie SHT (AWMF 008-001) bzw. Fachinformation' },
+    { text: 'Gerinnungsantagonisierung bei Faktor-Xa-Hemmern: PPSB; der Vertrieb des spezifischen Antidots Andexanet alfa endet in Deutschland am 1.1.2027. Bei Dabigatran Idarucizumab.', ref: 'S2e-Leitlinie SHT (AWMF 008-001); Deutsche Schlaganfall-Gesellschaft 12/2026' },
     { text: 'Quellen nennen beim EDH eine Überlebenschance von etwa 70 %. Entscheidend sind Zustand vor der Operation und Zeit: Wer noch wach operiert wird, hat eine deutlich bessere Prognose als ein Patient mit weiten Pupillen.', ref: 'Amboss, Lernkarten; S3 Polytrauma (2022): bei Einklemmung entscheiden Minuten' },
     { text: 'Akutes SDH: Den Knochendeckel wegzulassen (Dekompressionskraniektomie) war in einer randomisierten Studie nicht besser als ihn wieder einzusetzen. Er bleibt vor allem draußen, wenn das Gehirn stark geschwollen ist.', ref: 'RESCUE-ASDH (2023)' }
   ],
@@ -200,7 +200,7 @@ STUDY_CONTENT.add({
     'Dekompressionskraniektomie': 'Ein großes Stück Schädelknochen bleibt für Wochen draußen, damit das geschwollene Gehirn Platz hat. Später wird es wieder eingesetzt.',
     'Bohrlochtrepanation': 'Kleines Loch im Schädel, durch das altes, flüssiges Blut abläuft. Reicht beim chronischen SDH, weil das Blut nicht mehr geronnen ist, und belastet alte Menschen wenig.',
     'Idarucizumab': 'Antikörper, der Dabigatran bindet und seine Wirkung in Minuten aufhebt.',
-    'Andexanet alfa': 'Gegenmittel für Rivaroxaban und Apixaban. Teuer, mit Thromboserisiko und nicht überall vorrätig, darum gibt man oft PPSB.',
+    'Andexanet alfa': 'Gegenmittel für Rivaroxaban und Apixaban. Teuer und mit Thromboserisiko. Der Vertrieb in Deutschland endet am 1.1.2027, darum gibt man PPSB.',
     'Osmotherapie': 'Mannitol oder konzentrierte Kochsalzlösung in die Vene. Sie zieht Wasser aus dem Gehirn ins Blut und senkt den Hirndruck für einige Stunden.',
     'Normokapnie': 'Normales CO₂ im Blut. Zu viel CO₂ weitet die Hirngefäße und erhöht den Druck, zu wenig verengt sie und drosselt die Durchblutung.',
     'basalen Zisternen': 'Mit Hirnwasser gefüllte Räume an der Schädelbasis. Blut dort spricht für eine Subarachnoidalblutung, nicht für EDH oder SDH.',

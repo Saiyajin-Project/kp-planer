@@ -4,10 +4,10 @@ STUDY_CONTENT.add({
   verified: '2026-12-18',
   tiefe: 'voll',
   guidelines: [
-    'S2k-Leitlinie Tuberkulose im Erwachsenenalter (DZK/DGP, AWMF 020-019, 2022)',
+    'S2k-Leitlinie Tuberkulose im Erwachsenenalter (DZK/DGP, AWMF 020-019, 2022, Ergänzung 2023 zur resistenten Tuberkulose)',
     'RKI-Ratgeber Tuberkulose (2022)',
     'Infektionsschutzgesetz §§ 6, 7 IfSG (Meldepflicht, Stand 2024)',
-    'DZK-Empfehlungen für die Umgebungsuntersuchungen bei Tuberkulose (2011) und Infektionsprävention bei Tuberkulose (2012)',
+    'DZK-Empfehlungen für die Umgebungsuntersuchungen bei Tuberkulose (2023) und Infektionsprävention und Hygiene bei Tuberkulose (2023)',
     'KRINKO-Empfehlung Infektionsprävention bei übertragbaren Krankheiten (RKI 2015)',
     'WHO-Leitlinie zur Behandlung der medikamentenresistenten Tuberkulose (2022, vom DZK übernommen)',
     'STIKO-Empfehlungen (BCG-Impfung seit 1998 nicht empfohlen)'

@@ -6,6 +6,7 @@ STUDY_CONTENT.add({
   guidelines: [
     'ESC-Leitlinie Diagnostik und Management der Synkope (ESC 2018; deutsche Pocket-Leitlinie DGK 2019)',
     'ESC-Leitlinie Herzschrittmacher- und kardiale Resynchronisationstherapie (ESC 2021)',
+    'ERC-Leitlinien Erweiterte lebensrettende Maßnahmen (ERC 2025)',
     'Begutachtungsleitlinien zur Kraftfahreignung, Kapitel Synkopen (BASt; gelesene Fassung 2017)'
   ],
   sources: ['Amboss-Zusammenfassung S. 236–237', 'Lernkarten S. 369–374', '444 S. 145–152 (inkl. Notizen zu Schwindel)', '50 EKG-Fälle S. 175', 'EKG-Kurs S. 68, 270'],
@@ -138,7 +139,8 @@ STUDY_CONTENT.add({
     { h: '11. Komplikationen und Notfälle', html: `<p>Etwa 30 % verletzen sich, etwa 30 % haben einen Rückfall. Bei kardialer Ursache droht plötzlicher Herztod.</p>
 <table><tr><th>Notfall</th><th>Sofort tun</th></tr>
 <tr><td><b>Bewusstlos am Monitor, breite Komplexe</b></td><td>Puls und Atmung prüfen. Kein Puls: Reanimation, sofort Defibrillation. Torsade-de-pointes: zusätzlich Magnesiumsulfat 2 g i.v., QT-verlängernde Mittel stoppen</td></tr>
-<tr><td><b>Puls 30, systolisch 70</b></td><td>Atropin 0,5–1 mg i.v., bis 3 mg. Ohne Wirkung externe Stimulation oder Adrenalin. Oberarzt, Intensivteam</td></tr>
+<tr><td><b>Breite Komplexe, schneller Puls tastbar</b></td><td>Kammertachykardie. Instabil (Schock, Bewusstlosigkeit, Lungenödem, Infarkt): sofort synchronisierte Kardioversion, ab 120–150 J. Danach ggf. Amiodaron 300 mg i.v. über 10–20 min. Stabil: 12-Kanal-EKG, Oberarzt, Kardiologie</td></tr>
+<tr><td><b>Puls 30, systolisch 70</b></td><td>Atropin 0,5 mg i.v., bis 3 mg; <b>nicht</b> bei AV-Block mit breitem QRS. Sonst externe Stimulation oder Adrenalin. Oberarzt, Intensivteam</td></tr>
 <tr><td><b>Teerstuhl oder Blutdruckabfall</b></td><td>Zwei große Zugänge, Volumen, Blutgruppe, Kreuzprobe, Endoskopie anmelden</td></tr>
 <tr><td><b>Luftnot, gestaute Halsvenen, reißender Schmerz</b></td><td>Echo und CT-Angiographie: Lungenembolie, Tamponade, Dissektion?</td></tr></table>
 <p class="kt"><b>Merke:</b> Nicht die Ohnmacht bestimmt die Prognose, sondern die Herzkrankheit dahinter.</p>` },

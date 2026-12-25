@@ -9,7 +9,7 @@ STUDY_CONTENT.add({
     'ESC-Leitlinie Herzinsuffizienz (ESC 2026) – neue Begriffe und Einteilung',
     'ESC-Leitlinie Akute Lungenembolie (ESC/ERS 2019)',
     'Nationale VersorgungsLeitlinie COPD (NVL, 2. Auflage 2021)',
-    'S3-Leitlinie Nichtinvasive Beatmung bei akuter respiratorischer Insuffizienz (DGP, AWMF 020-004, 2015)',
+    'S2k-Leitlinie Nichtinvasive Beatmung bei akuter respiratorischer Insuffizienz (DGP, AWMF 020-004, 2023)',
     'S2k-Leitlinie Akuttherapie und Management der Anaphylaxie (AWMF 061-025, 2021)',
     'S3-Leitlinie Palliativmedizin für Patienten mit einer nicht heilbaren Krebserkrankung (AWMF 128-001OL, 2020)'
   ],

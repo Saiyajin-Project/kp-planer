@@ -207,7 +207,7 @@ STUDY_CONTENT.add({
 <tr><td>Tachyarrhythmie mit Lungenödem</td><td>Atemnot, Rasselgeräusche, SpO₂ ↓, HF 150</td><td>Oberkörper hoch, O₂, Furosemid, Frequenz senken (bei niedrigem RR: Amiodaron oder Digitalis statt Betablocker), bei Instabilität Kardioversion</td></tr>
 <tr><td>Bradyarrhythmie, Adams-Stokes-Anfall</td><td>Synkope, HF &lt; 40, lange Pausen</td><td>Bremsende Medikamente stoppen, Atropin, ggf. externe Stimulation, Schrittmacher</td></tr>
 <tr><td>Präexzitiertes VHF</td><td>schnell, breit, unregelmäßig</td><td>Kardioversion oder Ajmalin; keine AV-Knoten-Blocker</td></tr>
-<tr><td>Blutung unter Antikoagulation</td><td>Teerstuhl, Hämatemesis, Hb-Abfall, Hirnblutung</td><td>DOAK pausieren, Blutungsquelle behandeln, bei lebensbedrohlicher Blutung Gegenmittel (Idarucizumab bei Dabigatran, Andexanet alfa oder PPSB bei Faktor-Xa-Hemmern) (→ Thema Antikoagulation)</td></tr>
+<tr><td>Blutung unter Antikoagulation</td><td>Teerstuhl, Hämatemesis, Hb-Abfall, Hirnblutung</td><td>DOAK pausieren, Blutungsquelle behandeln, bei lebensbedrohlicher Blutung Gegenmittel (Idarucizumab bei Dabigatran, PPSB bei Faktor-Xa-Hemmern; Andexanet alfa: Vertrieb in Deutschland endet am 1.1.2027) (→ Thema Antikoagulation)</td></tr>
 <tr><td>Embolie nach Kardioversion</td><td>neurologisches Defizit in den Tagen danach</td><td>Schlaganfall-Pfad; Vorbeugung: Regeln vor/nach Kardioversion einhalten</td></tr></table>
 <p class="kt"><b>Merke:</b> Bei VHF-Patienten jede plötzliche neurologische Störung, jeden heftigen Bauchschmerz und jedes kalte Bein als Embolie behandeln, bis das Gegenteil bewiesen ist.</p>` },
     { h: "12. Kenntnisprüfung", html: `<p><b>Typische Fragen:</b> „Ein 74-jähriger Mann hat ein neu entdecktes VHF – wie gehen Sie vor?“, „Berechnen Sie den CHA₂DS₂-VA-Score“, „Wann darf man kardiovertieren?“, „Welches DOAK in welcher Dosis?“, „Was ist der Unterschied zwischen Frequenz- und Rhythmuskontrolle?“, „Eine Patientin möchte lieber ASS – wie klären Sie auf?“, „Welche Nebenwirkungen hat Amiodaron?“</p>
@@ -298,7 +298,7 @@ STUDY_CONTENT.add({
     "Telemetrie": "Funk-EKG: Der Patient trägt einen kleinen Sender, der Rhythmus wird zentral auf Station überwacht.",
     "Antikoagulanzien-Ausweis": "Ausweis, den der Patient bei sich trägt; nennt Medikament und Dosis für Ärzte im Notfall.",
     "Idarucizumab": "Antikörperfragment, das Dabigatran sofort aufhebt (Gegenmittel bei lebensbedrohlicher Blutung oder Notoperation).",
-    "Andexanet alfa": "Gegenmittel für die Faktor-Xa-Hemmer Apixaban und Rivaroxaban bei lebensbedrohlicher Blutung.",
+    "Andexanet alfa": "Gegenmittel für die Faktor-Xa-Hemmer Apixaban und Rivaroxaban bei lebensbedrohlicher Blutung. Der Vertrieb in Deutschland endet am 1.1.2027, dann gibt man PPSB.",
     "PPSB": "Prothrombinkomplex-Konzentrat (Gerinnungsfaktoren II, VII, IX, X); hebt Vitamin-K-Antagonisten auf, wird auch bei Faktor-Xa-Hemmern eingesetzt.",
     "Adams-Stokes-Anfall": "Bewusstlosigkeit durch plötzlich sehr langsamen Herzschlag oder Pause (Asystolie).",
     "gepulstem elektrischem Feld": "Neue Ablationsenergie (Pulsed Field Ablation): sehr kurze Stromstöße, die vor allem Herzmuskelzellen schädigen und Nachbargewebe schonen.",

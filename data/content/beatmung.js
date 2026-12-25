@@ -5,7 +5,7 @@ STUDY_CONTENT.add({
   tiefe: 'kompakt',
   guidelines: [
     'S3-Leitlinie Invasive Beatmung und Einsatz extrakorporaler Verfahren bei akuter respiratorischer Insuffizienz (DGAI, AWMF 001-021, 2017)',
-    'S3-Leitlinie Nicht-invasive Beatmung als Therapie der akuten respiratorischen Insuffizienz (DGP, AWMF 020-004, 2015)',
+    'S2k-Leitlinie Nichtinvasive Beatmung als Therapie der akuten respiratorischen Insuffizienz (DGP, AWMF 020-004, 2023)',
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (DGP, AWMF 020-021, 2021)',
     'ESICM-Leitlinien zum akuten Lungenversagen (ARDS) (ESICM 2023)'
   ],
