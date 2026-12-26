@@ -1,13 +1,156 @@
 STUDY_CONTENT.add({
   units: ['weichteilinfektion'],
   title: 'Weichteilinfektionen (Abszess, Phlegmone, Panaritium)',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-26',
+  tiefe: 'voll',
   guidelines: [
     'S2k-Leitlinie Kalkulierte parenterale Initialtherapie bakterieller Erkrankungen bei Erwachsenen – Update 2018 (AWMF 082-006, PEG 2019)',
-    'S3-Leitlinie Sepsis – Prävention, Diagnose, Therapie und Nachsorge (AWMF 079-001, DSG 2018)'
+    'S3-Leitlinie Sepsis – Prävention, Diagnose, Therapie und Nachsorge (DSG, AWMF 079-001, Update 2025)',
+    'STIKO-Empfehlungen – Tetanusprophylaxe im Verletzungsfall (RKI, Epidemiologisches Bulletin 4/2026)'
   ],
   sources: ['Amboss-Zusammenfassung S. 514–515', 'Lernkarten S. 261–265', '444 S. 553–555, 560'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Ein Gärtner sticht sich an einer Rose. Zwei Tage später pocht der Finger so, dass er nicht schläft. Harmlos oder Notfall? Genau das müssen Sie bei jeder <b>Weichteilinfektion</b> entscheiden.</p>
+<p>Gemeint sind bakterielle Entzündungen von Haut, Unterhaut, Faszie (Bindegewebshülle der Muskeln), Sehnenscheiden und Muskeln.</p>
+<ul><li><b>Meist harmlos:</b> ein kleiner Abszess heilt nach einem Schnitt.</li>
+<li><b>Selten tödlich:</b> die nekrotisierende Fasziitis zerstört Gewebe in Stunden.</li></ul>
+<p class="kt"><b>Merke:</b> Zwei Fragen bei jeder Weichteilinfektion: Gibt es Eiter, der heraus muss? Gibt es Zeichen einer nekrotisierenden Infektion?</p>` },
+    { h: '2. Grundlagen', html: `<p>Der Name folgt der <b>Tiefe</b> und der Frage, ob der Eiter <b>abgekapselt</b> ist:</p>
+<table><tr><th>Begriff</th><th>Wo?</th><th>Einfach erklärt</th></tr>
+<tr><td><b>Follikulitis</b></td><td>Öffnung des Haarbalgs</td><td>Kleiner Eiterpickel</td></tr>
+<tr><td><b>Furunkel</b></td><td>Ganzer Haarbalg</td><td>Harter, schmerzhafter Knoten mit Eiterpfropf</td></tr>
+<tr><td><b>Karbunkel</b></td><td>Mehrere Haarbälge</td><td>Verschmolzene Furunkel, oft im Nacken</td></tr>
+<tr><td><b>Abszess</b></td><td>Neu entstandene Höhle</td><td>Eiter mit Kapsel</td></tr>
+<tr><td><b>Empyem</b></td><td>Natürliche Höhle</td><td>Eiter z. B. in Pleura, Gelenk oder Gallenblase</td></tr>
+<tr><td><b>Phlegmone</b></td><td>Gewebespalten</td><td>Eitrige Entzündung <b>ohne</b> Kapsel</td></tr>
+<tr><td><b>Panaritium</b></td><td>Beugeseite des Fingers</td><td>Eitrige Fingerinfektion</td></tr>
+<tr><td><b>Paronychie</b></td><td>Nagelwall</td><td>„Umlauf“ am Nagel</td></tr></table>
+<ul><li><b>Staphylococcus aureus</b> baut Kapseln aus Fibrin: eher Abszess.</li>
+<li><b>Streptokokken der Gruppe A</b> lösen Bindegewebe mit Enzymen auf: eher flächige Ausbreitung.</li></ul>
+<p class="kt"><b>Merke:</b> Abszess = neue Höhle, Empyem = vorhandene Höhle, Phlegmone = keine Höhle.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<ol><li>Keime dringen durch eine <b>Eintrittspforte</b> ein: Stich, Riss, Fußpilz, Injektion.</li>
+<li>Botenstoffe erweitern die Gefäße: Rötung und Wärme.</li>
+<li>Flüssigkeit tritt aus: Schwellung, Druck, Schmerz.</li>
+<li>Granulozyten und Gewebe sterben ab: <b>Eiter</b>.</li>
+<li>Der Körper baut eine Kapsel (Abszess), oder die Infektion breitet sich aus (Phlegmone).</li></ol>
+<p><b>Warum hilft beim Abszess kein Antibiotikum allein?</b> Im Eiter fließt kein Blut, also kommt kaum Wirkstoff an. Säure und ruhende Bakterien schwächen ihn zusätzlich.</p>
+<p><b>Warum ist der Finger gefährlich?</b> Straffe Bindegewebszüge verlaufen von der Haut zum Knochen. Der Eiter kann sich nicht seitlich verteilen und dringt zu Sehne, Knochen und Gelenk vor.</p>
+<p><b>Was passiert bei der nekrotisierenden Fasziitis?</b> Bakteriengifte verschließen kleine Gefäße. Die Faszie stirbt zuerst, die Haut darüber sieht anfangs fast normal aus. Darum passt der Schmerz nicht zum Befund.</p>
+<p><b>Risikofaktoren:</b> Diabetes, Kortison und andere Immunsuppression, Durchblutungsstörung, venöse Stauung, starkes Übergewicht, Drogeninjektion.</p>
+<p class="kt"><b>Merke:</b> Eiter ist nicht durchblutet. Deshalb gilt „Ubi pus, ibi evacua“: Wo Eiter ist, dort entleere ihn.</p>` },
+    { h: '4. Klinik', html: `<p>Fünf Entzündungszeichen: <b>Rubor</b> (Röte), <b>Calor</b> (Wärme), <b>Tumor</b> (Schwellung), <b>Dolor</b> (Schmerz), <b>Functio laesa</b> (gestörte Funktion).</p>
+<table><tr><th>Bild</th><th>Typische Zeichen</th></tr>
+<tr><td><b>Abszess</b></td><td>Umschriebene, prallelastische Schwellung, in der Mitte weich (Fluktuation), klopfender Schmerz</td></tr>
+<tr><td><b>Phlegmone</b></td><td>Unscharfe, teigige Rötung, oft Fieber</td></tr>
+<tr><td><b>Paronychie</b></td><td>Nagelwall rot und dick, oft Eiter am Rand</td></tr>
+<tr><td><b>Panaritium</b></td><td>Pochender Fingerschmerz, stärker beim Hängenlassen, raubt den Schlaf</td></tr>
+<tr><td><b>Nekrotisierende Fasziitis</b></td><td>Stärkster Schmerz bei wenig Hautbefund, schwer krank; später Blasen, bläulich-graue Haut, Taubheit</td></tr></table>
+<p><b>Formen des Panaritiums</b> von außen nach innen: cutaneum (Haut), subcutaneum (Unterhaut, am häufigsten), tendinosum (Sehnenscheide), ossale (Knochen), articulare (Gelenk).</p>
+<p><b>Zeichen der Ausbreitung:</b> roter Streifen (Lymphangitis), dicke Lymphknoten, Fieber, Schüttelfrost.</p>
+<p class="kt"><b>Merke:</b> Schmerz viel stärker als der sichtbare Befund plus schwer kranker Patient: nekrotisierende Fasziitis, bis die Operation das Gegenteil zeigt.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Seit wann besteht die Schwellung? Wie schnell wird sie größer?“</td><td>Ausbreitung in Stunden ist ein Notfall</td></tr>
+<tr><td>„Wie stark ist der Schmerz von null bis zehn? Konnten Sie schlafen?“</td><td>Klopfender Nachtschmerz: Eiter; extremer Schmerz: Fasziitis</td></tr>
+<tr><td>„Haben Sie sich gestochen, geschnitten oder wurden Sie gebissen?“</td><td>Eintrittspforte, Fremdkörper, andere Keime bei Biss</td></tr>
+<tr><td>„Ist es bei der Arbeit passiert?“</td><td>Arbeitsunfall: Vorstellung beim Durchgangsarzt</td></tr>
+<tr><td>„Haben Sie Fieber oder Schüttelfrost?“</td><td>Hinweis auf Sepsis</td></tr>
+<tr><td>„Haben Sie Diabetes? Nehmen Sie Kortison? Nehmen Sie Blutverdünner?“</td><td>Risiko, Blutung bei der Operation</td></tr>
+<tr><td>„Hatten Sie das schon öfter? Hat es jemand in der Familie?“</td><td>S. aureus mit dem Gift PVL</td></tr>
+<tr><td>„Wann war Ihre letzte Tetanusimpfung?“</td><td>Auffrischen</td></tr>
+<tr><td>„Allergien? Wann haben Sie zuletzt gegessen und getrunken?“</td><td>Antibiotikum, Narkose</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer fragen: Tempo, Schmerzstärke, Eintrittspforte, Diabetes, Tetanus und wann zuletzt gegessen.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte zuerst:</b> Schneller Puls, schnelle Atmung, niedriger Blutdruck oder Verwirrtheit bedeuten Sepsisverdacht.</li>
+<li><b>Rötung ansehen und den Rand mit Stift und Uhrzeit markieren.</b> So sieht jeder später, ob sie wächst.</li>
+<li><b>Fluktuation prüfen:</b> Zwei Finger auflegen, mit einem drücken. Spürt der andere eine Welle, ist flüssiger Eiter da.</li>
+<li><b>Umgebung abtasten:</b> Knistert es (Krepitation), liegt Gas im Gewebe. Ist die Haut taub, sterben Nerven ab.</li>
+<li><b>Durchblutung, Motorik, Sensibilität</b> jenseits der Infektion prüfen und dokumentieren.</li>
+<li><b>Lymphbahnen und Lymphknoten</b> abtasten.</li>
+<li><b>Eintrittspforte suchen,</b> auch zwischen den Zehen.</li></ol>
+<p><b>Am Finger: vier Kanavel-Zeichen</b> der Sehnenscheideninfektion:</p>
+<ul><li>Finger spindelförmig geschwollen</li>
+<li>Leichte Beugehaltung in Ruhe</li>
+<li>Druckschmerz entlang der ganzen Sehnenscheide</li>
+<li>Schmerz beim <b>passiven Strecken</b>, oft das früheste Zeichen</li></ul>
+<p class="kt"><b>Merke:</b> Schmerz beim passiven Strecken des Fingers: sofort Handchirurgie, weil die Sehne in ihrer engen Scheide rasch abstirbt.</p>` },
+    { h: '7. Diagnostik', html: `<p>Die Diagnose stellen Sie meist mit Auge und Hand. Technik beantwortet einzelne Fragen:</p>
+<table><tr><th>Untersuchung</th><th>Wann?</th><th>Was erwarten Sie?</th></tr>
+<tr><td><b>Sonographie</b></td><td>Unklar, ob Eiter vorliegt</td><td>Dunkle Höhle: Abszess. Pflastersteinmuster: Phlegmone</td></tr>
+<tr><td><b>Labor:</b> Blutbild, CRP, Blutzucker, Kreatinin</td><td>Fieber, große Befunde, Diabetes</td><td>Entzündung, unerkannter Diabetes</td></tr>
+<tr><td><b>Gerinnung</b></td><td>Vor größerer Operation, bei Blutverdünnern</td><td>Blutungsrisiko</td></tr>
+<tr><td><b>Abstrich</b> aus der Tiefe</td><td>Bei jeder Eröffnung mit Risiko, Rückfall oder schwerem Verlauf</td><td>Keim und Antibiogramm</td></tr>
+<tr><td><b>2 Blutkulturpaare, Laktat</b></td><td>Fieber mit Schüttelfrost, Sepsisverdacht</td><td>Vor dem Antibiotikum, ohne Verzögerung</td></tr>
+<tr><td><b>Röntgen</b></td><td>Finger, Fremdkörper, Verdacht auf Knochen</td><td>Knochen anfangs oft normal; Gas</td></tr>
+<tr><td><b>CT mit Kontrastmittel</b></td><td>Tiefer Abszess, Hals, Becken</td><td>Heller Ring um dunkle Mitte</td></tr></table>
+<p><b>Nekrotisierende Fasziitis:</b> Beweisend ist die Operation. Man sieht graue Faszie und trübe Flüssigkeit; der Finger schiebt sich ohne Widerstand vor. Der LRINEC-Laborscore hilft beim Verdacht. Ein niedriger Wert schließt nichts aus.</p>
+<p class="kt"><b>Merke:</b> Bei Verdacht auf nekrotisierende Fasziitis nie auf Bilder oder Laborwerte warten. Der diagnostische Schnitt im Operationssaal entscheidet.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th><th>Nächster Schritt</th></tr>
+<tr><td><b>Abszess</b></td><td>Umschrieben, fluktuiert</td><td>Schneiden</td></tr>
+<tr><td><b>Phlegmone</b></td><td>Unscharf, teigig, tief, keine Höhle</td><td>Antibiotikum i. v., Ruhe</td></tr>
+<tr><td><b>Erysipel</b></td><td><b>Scharf</b> begrenzt, flammend rot, oberflächlich; Fieber oft zuerst</td><td>Penicillin</td></tr>
+<tr><td><b>Nekrotisierende Fasziitis</b></td><td>Extremer Schmerz, rasch, Schock, später Blasen und Taubheit</td><td>Sofort operieren</td></tr>
+<tr><td><b>Gasbrand</b></td><td>Muskel betroffen, starkes Knistern, süßlich-fauler Geruch</td><td>Sofort operieren, Penicillin + Clindamycin</td></tr>
+<tr><td><b>Tiefe Beinvenenthrombose</b></td><td>Schwellung ohne Eintrittspforte, wenig Rötung</td><td>Kompressionssonographie</td></tr>
+<tr><td><b>Gichtanfall</b></td><td>Schlagartig, meist Großzehengrundgelenk</td><td>Punktion bei Zweifel</td></tr>
+<tr><td><b>Septische Arthritis</b></td><td>Gelenk selbst dick, jede Bewegung schmerzt</td><td>Sofort punktieren</td></tr>
+<tr><td><b>Stauungsdermatitis</b></td><td>Meist beide Beine, juckt, kein Fieber</td><td>Kompression nach Prüfung der Arterien</td></tr></table>
+<p class="kt"><b>Merke:</b> Erysipel scharf und oberflächlich, Phlegmone unscharf und tief, Fasziitis: Schmerz passt nicht zum Bild.</p>` },
+    { h: '9. Therapie', html: `<p><b>Für alle:</b> ruhigstellen, hochlagern, Schmerzmittel, Eintrittspforte behandeln, Blutzucker einstellen, Tetanusschutz prüfen.</p>
+<table><tr><th>Bild</th><th>Behandlung</th></tr>
+<tr><td><b>Follikulitis</b></td><td>Antiseptikum, z. B. Octenidin</td></tr>
+<tr><td><b>Furunkel, Karbunkel</b></td><td>Bei Einschmelzung eröffnen. Im <b>Gesicht nie drücken</b>, Antibiotikum i. v.</td></tr>
+<tr><td><b>Abszess</b></td><td>Schnitt, entleeren, spülen, offen lassen. Tief: Drainage unter Bildkontrolle <b>plus</b> Antibiotikum</td></tr>
+<tr><td><b>Phlegmone</b></td><td>Antibiotikum i. v.; bei Einschmelzung, Fremdkörper oder Verschlechterung Operation</td></tr>
+<tr><td><b>Paronychie, Panaritium</b></td><td>Ohne Eiter: ruhigstellen, antiseptische Bäder. Mit Eiter: Operation</td></tr>
+<tr><td><b>Panaritium tendinosum</b></td><td>Notfalloperation: Sehnenscheide öffnen und spülen, Antibiotikum</td></tr></table>
+<p><b>Abszess: Antibiotikum zusätzlich</b> bei Fieber, Phlegmone ringsum, Abwehrschwäche oder Lage an Gesicht, Hand und Genitale.</p>
+<table><tr><th>Mittel (Erwachsene, normale Niere)</th><th>Dosis</th><th>Achtung</th></tr>
+<tr><td><b>Cefazolin</b></td><td>3 × 1–2 g i. v.</td><td>Nicht nach schwerer Penicillin-Sofortreaktion ohne Rücksprache</td></tr>
+<tr><td><b>Flucloxacillin</b></td><td>3–4 × 1 g i. v., schwer bis 12 g/Tag</td><td>Penicillinallergie; Leberwerte, Venenreizung</td></tr>
+<tr><td><b>Clindamycin</b> (bei Allergie)</td><td>3 × 0,6–0,9 g i. v.</td><td>C.-difficile-Durchfall; Resistenzen möglich</td></tr>
+<tr><td><b>Ampicillin/Sulbactam</b></td><td>3 × 3 g i. v.</td><td>Bei Biss oder Mischinfektion; Penicillinallergie</td></tr></table>
+<p><b>Dauer:</b> bei begrenzter Phlegmone oft 5 Tage, bei schwerer mindestens 7. Nach 48 Stunden prüfen: Wird es nicht besser, nach Eiter, Fremdkörper oder resistentem Keim suchen.</p>
+<p><b>So läuft die Abszessspaltung ab:</b></p>
+<ol><li>Aufklären und Einwilligung dokumentieren: Blutung, Nervenschaden, Narbe, Rückfall, erneute Operation.</li>
+<li>Betäuben. Lokalanästhesie wirkt im sauren, entzündeten Gewebe schlechter; darum oft Leitungsblock oder Narkose.</li>
+<li>Über der weichsten Stelle entlang der Hautlinien schneiden, Abstrich nehmen.</li>
+<li>Kammern mit dem Finger lösen, spülen, Wunde <b>offen</b> lassen. Sie heilt von unten zu.</li>
+<li>Täglich kontrollieren und ausspülen.</li></ol>
+<p class="kt"><b>Merke:</b> Abszess: Schnitt ist die Therapie, Antibiotikum nur Zusatz. Phlegmone: Antibiotikum ist die Therapie, Schnitt nur bei Eiter.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage in der Notaufnahme:</b> Extremer Schmerz oder Sepsiszeichen kommen sofort in den Schockraum, ein kleiner Abszess wartet.</li>
+<li><b>Patient bleibt nüchtern,</b> bis die Operation entschieden ist.</li>
+<li><b>Untersuchen,</b> Rand markieren, Foto mit Einverständnis in die Akte.</li>
+<li><b>Dienstarzt Chirurgie</b> beurteilt: ambulanter Schnitt, stationäre Aufnahme oder Notoperation.</li>
+<li><b>Arbeitsunfall:</b> Durchgangsarzt (D-Arzt) einbeziehen. Er schreibt den Bericht an die Berufsgenossenschaft, die bezahlt.</li>
+<li><b>Aufklären:</b> „Unter der Haut hat sich Eiter gesammelt. Tabletten kommen dort nicht an. Wir öffnen die Stelle in Betäubung. Die Wunde bleibt offen, damit sie von innen heilt.“</li>
+<li><b>Visite:</b> Rötung innerhalb der Markierung? Fieber, CRP, Schmerz, Durchblutung?</li>
+<li><b>Entlassung:</b> Hausarzt oder chirurgische Praxis übernimmt Verbandswechsel. Wiederkommen bei Fieber, mehr Schmerz oder wachsender Rötung.</li></ol>
+<table><tr><th>Stationär aufnehmen</th><th>Ambulant möglich</th></tr>
+<tr><td>Fieber, Sepsiszeichen, Phlegmone, Gesicht, tiefe Handinfektion, schlecht eingestellter Diabetes, Abwehrschwäche</td><td>Kleiner Abszess, guter Zustand, Kontrolle am nächsten Tag gesichert</td></tr></table>
+<p><b>Oberarzt sofort anrufen:</b> „Frau K., 58, Diabetes. Stärkste Schmerzen am Unterschenkel, Rötung in zwei Stunden fünf Zentimeter gewachsen, Blutdruck 90/50. Ich vermute eine nekrotisierende Fasziitis. Der Operationssaal ist informiert.“</p>
+<p class="kt"><b>Merke:</b> Nüchtern lassen, Rand markieren, Tetanus prüfen, früh die Chirurgie rufen. Bei Arbeitsunfall an den D-Arzt denken.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p><b>Nekrotisierende Fasziitis: alles gleichzeitig, nicht nacheinander</b></p>
+<ol><li>Hilfe rufen, ABCDE-Schema, Sauerstoff bei Bedarf, zwei große Zugänge.</li>
+<li>Blutkulturen, Laktat, Blutgruppe. Volumen; bei anhaltendem Schock Noradrenalin.</li>
+<li><b>Chirurgie, Anästhesie, Oberarzt sofort.</b></li>
+<li>Antibiotikum sofort: Piperacillin/Tazobactam 4 × 4,5 g <b>oder</b> Meropenem 3 × 1–2 g, <b>plus</b> Clindamycin 3 × 0,9–1,2 g i. v. Bei MRSA-Verdacht Linezolid 2 × 600 mg statt Clindamycin.</li>
+<li><b>Radikales Débridement:</b> alles tote Gewebe entfernen, bis es blutet. Notfalls Amputation, weil Leben vor Gliedmaße geht.</li>
+<li>Intensivstation, geplante zweite Operation nach etwa 24 Stunden.</li></ol>
+<p><b>Warum Clindamycin oder Linezolid?</b> Beide stoppen die Eiweißbildung der Bakterien und damit ihre Gifte. Belegt ist das vor allem im Tierversuch, empfohlen wird es trotzdem.</p>
+<table><tr><th>Notfall</th><th>Erkennen</th><th>Handeln</th></tr>
+<tr><td><b>Fournier-Gangrän</b></td><td>Damm oder Genitale: Schmerz, dunkle Haut, Knistern</td><td>Chirurgie und Urologie sofort</td></tr>
+<tr><td><b>Gasbrand</b></td><td>Verschmutzte tiefe Wunde, Muskelgas, Schock</td><td>Operation, Penicillin G + Clindamycin</td></tr>
+<tr><td><b>Sinus-cavernosus-Thrombose</b></td><td>Nach Gesichtsfurunkel: Kopfschmerz, vorstehendes Auge, Doppelbilder</td><td>CT/MRT, Antibiotikum i. v., Intensivstation</td></tr>
+<tr><td><b>Mundbodenphlegmone</b></td><td>Kloßige Sprache, Speichelfluss, Zunge angehoben</td><td>Atemweg sichern: Anästhesie sofort</td></tr>
+<tr><td><b>Kompartmentsyndrom</b></td><td>Prall gespannter Muskel, Schmerz beim Dehnen</td><td>Faszie spalten</td></tr></table>
+<p class="kt"><b>Merke:</b> Bei nekrotisierender Fasziitis rettet das schnelle Messer. Antibiotikum und Intensivtherapie laufen parallel, sie ersetzen die Operation nie.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Entzündungszeichen beschreiben → Eiter ja oder nein → Warnzeichen ausschließen → Eintrittspforte, Diabetes, Tetanus → Schnitt oder Antibiotikum → Kontrolle.</p>
+<ul><li>„Abszess: reicht ein Antibiotikum?“ – Nein, der Eiter muss heraus.</li>
+<li>„Furunkel an der Oberlippe: ausdrücken?“ – Nie, Keime können über die Gesichtsvene ins Gehirn gelangen.</li>
+<li>„Knistern fehlt: Fasziitis ausgeschlossen?“ – Nein, Gas ist nicht immer da.</li>
+<li>„Sauerstoffdruckkammer?“ – Höchstens zusätzlich, verzögert nie die Operation.</li></ul>
+<p class="kt"><b>Merke:</b> Eiter: schneiden. Kein Eiter: Antibiotikum und Ruhe. Zu viel Schmerz: Operationssaal.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfallschema)</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>D-Arzt</dt><dd>Durchgangsarzt</dd><dt>LRINEC</dt><dd>Laborscore für nekrotisierende Fasziitis</dd><dt>MRSA</dt><dd>Methicillin-resistenter Staphylococcus aureus</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>PVL</dt><dd>Panton-Valentine-Leukozidin</dd></dl>` }
+  ],
   summary: [
     { h: 'Grundlagen', points: [
       'Entzündungszeichen: Rubor, Calor, Tumor, Dolor, Functio laesa; Risikofaktoren: Diabetes mellitus, Immunsuppression (Glukokortikoide), pAVK, venöse Stase, Adipositas, i.v.-Drogenkonsum',
@@ -18,7 +161,7 @@ STUDY_CONTENT.add({
     { h: 'Follikulitis, Furunkel, Karbunkel, Abszess', points: [
       'Follikulitis (Haarfollikelöffnung, Pustel) → Furunkel (gesamter Follikel mit Einschmelzung) → Karbunkel (konfluierende Furunkel); Erreger: S. aureus',
       'Gesichtsfurunkel (Oberlippe, Nase): nicht ausdrücken – Gefahr der Keimverschleppung über V. angularis → Sinus-cavernosus-Thrombose, Meningitis; daher systemische Antibiose (z. B. Flucloxacillin oder Cefazolin i.v., bei Allergie Clindamycin), Bettruhe, Sprechverbot traditionell',
-      'Rezidivierende Furunkulose: an PVL-bildenden S. aureus (Panton-Valentin-Leukozidin) und Diabetes denken → Abstrich, Dekolonisation von Patient und Umfeld',
+      'Rezidivierende Furunkulose: an PVL-bildenden S. aureus (Panton-Valentin-Leukozidin) und an Diabetes denken → Abstrich, Dekolonisation von Patient und Umfeld',
       'Abszess = Eiteransammlung in einer nicht präformierten, durch Abszessmembran abgekapselten Höhle; prallelastisch, fluktuierend; Sonographie (tiefe Abszesse: CT/MRT mit randständiger KM-Aufnahme)',
       'Therapie: Inzision, Entleerung, Spülung, offene Wundbehandlung bzw. Drainage; tiefe Abszesse CT-/sonographisch gesteuerte Drainage + Antibiose; Antibiotika beim kutanen Abszess zusätzlich bei Allgemeinsymptomen, Phlegmone in der Umgebung, Immunsuppression, Lokalisation Gesicht/Hand/Genitale',
       'Empyem = Eiter in präformierter Höhle (Pleura, Gelenk, Gallenblase) → Drainage bzw. operative Sanierung + Antibiose'
@@ -36,11 +179,11 @@ STUDY_CONTENT.add({
       'Therapie: oberflächlich Ruhigstellung, antiseptische Bäder; bei Eiter Inzision (seitlich, nicht über der Beugefalte/Fingerkuppe, Oberst-Leitungsanästhesie, Blutsperre), ggf. Nagelteilresektion, Antibiose (z. B. Cefazolin/Flucloxacillin, Clindamycin bei Allergie), Röntgen bei Verdacht auf Ossale-Form'
     ] },
     { h: 'Nekrotisierende Fasziitis & Gasbrand', points: [
-      'Nekrotisierende Fasziitis: foudroyante Infektion entlang der Faszie; Typ I polymikrobiell (Diabetes, Abdomen/Perineum – Fournier-Gangrän), Typ II Streptococcus pyogenes (± S. aureus), oft nach Bagatellverletzung; Letalität etwa 20–30 %',
+      'Nekrotisierende Fasziitis: foudroyante Infektion entlang der Faszie; Typ I polymikrobiell (Diabetes, Abdomen/Perineum – Fournier-Gangrän), Typ II Streptococcus pyogenes (± S. aureus), oft nach Bagatellverletzung; Letalität je nach Studie etwa 15–30 %',
       'Leitsymptom: Schmerz unverhältnismäßig stark zum Lokalbefund, rasche Ausbreitung, livide Verfärbung, Blasen, Hypästhesie, Krepitation, Sepsis/toxisches Schocksyndrom; LRINEC-Score unterstützt, schließt aber nicht aus',
       'Diagnose klinisch/intraoperativ (graue Faszie, „Spülwasser“-Eiter, fehlender Widerstand beim Fingertest); Bildgebung darf die OP nicht verzögern',
-      'Therapie: sofortiges radikales Débridement (Second Look nach 12–24 h, ggf. Amputation), Intensivtherapie, Breitspektrumantibiose (Meropenem oder Piperacillin/Tazobactam) + Clindamycin (hemmt Toxinbildung), bei MRSA-Risiko + Vancomycin/Linezolid; danach Vakuumtherapie und plastische Deckung',
-      'Gasbrand (Clostridium perfringens, anaerober Sporenbildner, Toxine): verschmutzte, tiefe Wunden; Krepitation, bronzefarbene Haut, süßlich-fauliger Geruch, Röntgen: gefiederte Gasansammlung in der Muskulatur; Therapie: sofortige chirurgische Sanierung, hochdosiert Penicillin G + Clindamycin (bzw. Meropenem), ggf. hyperbare Oxygenierung'
+      'Therapie: sofortiges radikales Débridement (Second Look nach 12–24 h, ggf. Amputation), Intensivtherapie, Breitspektrumantibiose (Meropenem oder Piperacillin/Tazobactam) + Clindamycin (hemmt Toxinbildung); bei MRSA-Risiko Linezolid als Partner statt Clindamycin (PEG; Vancomycin wegen der Niere nicht bevorzugt); Dauer nach vollständiger Sanierung etwa 7–10 Tage; danach Vakuumtherapie und plastische Deckung',
+      'Gasbrand (Clostridium perfringens, anaerober Sporenbildner, Toxine): verschmutzte, tiefe Wunden; Krepitation, bronzefarbene Haut, süßlich-fauliger Geruch, Röntgen: gefiederte Gasansammlung in der Muskulatur; Therapie: sofortige chirurgische Sanierung, hochdosiert Penicillin G + Clindamycin (bzw. Meropenem); hyperbare Oxygenierung wird nicht generell empfohlen und darf die OP nie verzögern'
     ] },
     { h: 'Prüfungsfalle', points: [
       'Starker Schmerz bei geringem Hautbefund + Sepsis = nekrotisierende Fasziitis bis zum Beweis des Gegenteils → sofort in den OP',
@@ -50,7 +193,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Amboss: Antibiotika bei Furunkel „Penicillin G“ – S. aureus ist meist penicillinresistent (Penicillinase); geeignet sind penicillinasefeste Betalaktame (Flucloxacillin, Cefazolin) bzw. Clindamycin bei Allergie.', ref: 'PEG 2019' }
+    { text: 'Amboss: Antibiotika bei Furunkel „Penicillin G“ – S. aureus ist meist penicillinresistent (Penicillinase); geeignet sind penicillinasefeste Betalaktame (Flucloxacillin, Cefazolin) bzw. Clindamycin bei Allergie.', ref: 'PEG 2019' },
+    { text: 'Lehrtexte: bei nekrotisierender Fasziitis und MRSA-Verdacht zusätzlich Vancomycin – die deutsche Empfehlung bevorzugt Linezolid, weil es zugleich die Toxinbildung hemmt und die Niere schont.', ref: 'PEG 2019' }
   ],
   notes: {
     'Functio laesa': 'Eingeschränkte Funktion, das fünfte Entzündungszeichen: Der Patient bewegt den Körperteil wegen Schmerz und Schwellung nicht. Die anderen vier: Rubor = Rötung, Calor = Wärme, Tumor = Schwellung, Dolor = Schmerz.',
@@ -92,7 +236,16 @@ STUDY_CONTENT.add({
     'MRSA': 'Methicillin-resistenter Staphylococcus aureus: Flucloxacillin und Cefazolin wirken nicht. Daran denken bei bekannter Besiedlung, häufigen Klinikaufenthalten oder fehlender Besserung.',
     'MRT': 'Magnetresonanztomographie: zeigt Weichteile besonders genau. Bei Verdacht auf nekrotisierende Fasziitis dauert sie meist zu lange, die OP geht vor.',
     'OP': 'Operation, auch der Operationssaal.',
-    'pAVK': 'Periphere arterielle Verschlusskrankheit: verengte Beinarterien. Schlecht durchblutetes Gewebe wehrt Keime schlecht ab, und Antibiotika kommen kaum an.'
+    'pAVK': 'Periphere arterielle Verschlusskrankheit: verengte Beinarterien. Schlecht durchblutetes Gewebe wehrt Keime schlecht ab, und Antibiotika kommen kaum an.',
+    'ABCDE': 'Reihenfolge im Notfall: Atemweg, Atmung, Kreislauf, Bewusstsein, Entkleiden und Umgebung. Was zuerst tötet, wird zuerst behandelt.',
+    'CRP': 'C-reaktives Protein: Entzündungswert. Er steigt erst nach Stunden, darum schließt ein niedriger Wert eine frühe schwere Infektion nicht aus.',
+    'PEG': 'Hier: Paul-Ehrlich-Gesellschaft, die in Deutschland Empfehlungen zur Antibiotikatherapie herausgibt. Sonst meint PEG oft die Ernährungssonde durch die Bauchwand.',
+    'PVL': 'Panton-Valentin-Leukozidin: Gift mancher Staphylokokken, das weiße Blutkörperchen zerstört. Typisch sind Abszesse, die immer wiederkommen.',
+    'Durchgangsarzt': 'Unfallchirurg oder Orthopäde mit Zulassung der Berufsgenossenschaften. Er ist nach Arbeitsunfällen zuständig, lenkt die Behandlung und schreibt den Bericht.',
+    'Faszie': 'Feste Bindegewebshülle um Muskeln. Sie ist schlecht durchblutet. Bakterien können sich entlang ihrer Oberfläche schnell ausbreiten, ohne dass die Haut es sofort zeigt.',
+    'Débridement': 'Chirurgisches Entfernen von totem und infiziertem Gewebe, bis gut durchblutetes Gewebe erscheint. Totes Gewebe nährt Bakterien und wird von Antibiotika nicht erreicht.',
+    'Granulozyten': 'Weiße Blutkörperchen, die Bakterien fressen. Sie sterben dabei ab und bilden mit Gewebsresten den Eiter.',
+    'Kompartmentsyndrom': 'Der Druck in einer Muskelloge steigt so stark, dass Muskeln und Nerven nicht mehr durchblutet werden. Die Hülle muss sofort gespalten werden.'
   },
   flashcards: [
     { q: 'Unterschied Abszess und Empyem?', a: 'Abszess: Eiter in einer neu gebildeten, nicht präformierten Höhle; Empyem: Eiter in einer präformierten Körperhöhle.' },
@@ -104,11 +257,42 @@ STUDY_CONTENT.add({
     { q: 'Warum gibt man bei nekrotisierender Fasziitis Clindamycin?', a: 'Es hemmt die bakterielle Toxinproduktion (Proteinsynthesehemmung).' },
     { q: 'Wie heißt die nekrotisierende Fasziitis des Perineums/Genitales?', a: 'Fournier-Gangrän.' },
     { q: 'Röntgenbefund beim Gasbrand?', a: 'Gefiederte Gasansammlungen in der Muskulatur.' },
-    { q: 'Häufigste Form des Panaritiums?', a: 'Panaritium subcutaneum.' }
+    { q: 'Häufigste Form des Panaritiums?', a: 'Panaritium subcutaneum.' },
+    { q: 'Warum heilt ein Abszess nicht durch Antibiotika allein?', a: 'Im Eiter fließt kein Blut, und die Kapsel hält Wirkstoff ab. Der Eiter muss abfließen.' },
+    { q: 'Wann braucht ein Hautabszess zusätzlich ein Antibiotikum?', a: 'Bei Fieber, Phlegmone ringsum, Abwehrschwäche oder Lage an Gesicht, Hand oder Genitale.' },
+    { q: 'Wozu markiert man den Rand einer Rötung?', a: 'Um mit Uhrzeit zu sehen, ob sie wächst. Rasches Wachstum spricht für eine nekrotisierende Infektion oder fehlende Wirkung der Therapie.' },
+    { q: 'Wie prüft man die Fluktuation?', a: 'Zwei Finger auflegen, mit einem drücken: Spürt der andere eine Welle, ist flüssiger Eiter vorhanden.' },
+    { q: 'Kalkulierte Antibiose der nekrotisierenden Fasziitis?', a: 'Piperacillin/Tazobactam oder Meropenem plus Clindamycin; bei MRSA-Verdacht Linezolid als Partner. Immer zusätzlich zur sofortigen Operation.' },
+    { q: 'Warum ist ein Panaritium gefährlicher, als es aussieht?', a: 'Straffe Bindegewebszüge leiten den Eiter in die Tiefe zu Sehne, Knochen und Gelenk.' }
   ],
+  mcqs: [
+    { q: 'Umschriebene, fluktuierende Schwellung am Rücken, kein Fieber, gesunder Patient. Was ist die Therapie?', options: ['Flucloxacillin oral für 10 Tage', 'Nur kühlen und abwarten', 'Schnitt, Entleerung, Spülung, offene Wundbehandlung', 'Meropenem i. v.', 'Schnitt und sofort dichte Naht'], answer: 2, explain: 'C richtig: Fluktuation bedeutet flüssigen Eiter, und der muss heraus. A falsch: Antibiotika erreichen den nicht durchbluteten Eiter kaum. B falsch: Der reife Abszess wird größer oder bricht unkontrolliert auf. D falsch: Reservemittel ohne Nutzen, solange der Eiter bleibt. E falsch: In der verschlossenen Höhle sammelt sich neuer Eiter. Merkhilfe: Wo Eiter ist, dort entleere ihn.' },
+    { q: 'Welcher Befund spricht am stärksten für eine nekrotisierende Fasziitis?', options: ['Scharf begrenzte, flammende Rötung', 'Stärkster Schmerz bei wenig sichtbarem Befund und Hypotonie', 'Juckende Rötung an beiden Unterschenkeln', 'Weiche Schwellung mit Fluktuation'], answer: 1, explain: 'B richtig: Die tiefe Faszie stirbt ab, bevor die Haut sich verändert; der niedrige Blutdruck zeigt die Giftwirkung. A falsch: typisch für das Erysipel. C falsch: spricht für Stauungsdermatitis. D falsch: spricht für einen Abszess. Merkhilfe: Der Schmerz passt nicht zum Bild.' },
+    { q: 'Verdacht auf nekrotisierende Fasziitis, Blutdruck 85/45 mmHg. Der LRINEC-Score ist niedrig, das MRT wäre in drei Stunden frei. Was tun Sie?', options: ['Sofort Operation, parallel Volumen und Antibiotika', 'MRT abwarten', 'Fasziitis ausgeschlossen, orale Antibiotika', 'Erst den Abstrichbefund abwarten', 'Verlegung in eine Druckkammer vor der Operation'], answer: 0, explain: 'A richtig: Jede Stunde Verzögerung erhöht die Sterblichkeit, die Operation sichert zugleich die Diagnose. B falsch: Bildgebung darf nicht aufhalten. C falsch: Ein niedriger Score schließt nichts aus. D falsch: Die Kultur dauert Tage. E falsch: Der Nutzen der Druckkammer ist nicht belegt, der Transport kostet Zeit. Merkhilfe: Verdacht genügt für den Schnitt.' },
+    { q: 'Spindelförmig geschwollener Zeigefinger in Beugehaltung, Schmerz beim passiven Strecken. Wie lautet die Diagnose?', options: ['Paronychie', 'Panaritium cutaneum', 'Gichtanfall', 'Panaritium tendinosum'], answer: 3, explain: 'D richtig: Das sind die Kanavel-Zeichen der Sehnenscheideninfektion, ein Notfall. A falsch: Sie betrifft nur den Nagelwall. B falsch: Die Eiterblase liegt oberflächlich, Strecken ist kaum schmerzhaft. C falsch: Gicht sitzt am Gelenk, nicht entlang der ganzen Sehne. Merkhilfe: Strecken tut weh, die Sehne ist in Not.' },
+    { q: 'Eine 24-Jährige hat ein Furunkel an der Oberlippe mit geschwollener Wange und 38,6 °C. Was ist richtig?', options: ['Ausdrücken und desinfizieren', 'Zugsalbe und Kontrolle in einer Woche', 'Nicht manipulieren, stationär Antibiotikum i. v., auf Augen- und Kopfsymptome achten', 'Nur Paracetamol'], answer: 2, explain: 'C richtig: Gesichtsvenen haben Verbindung zum Sinus cavernosus, das Fieber zeigt die Ausbreitung. A falsch: Druck presst Keime in die Venen. B falsch: Bei Fieber und Lage im Gesicht ist Abwarten gefährlich. D falsch: Es senkt das Fieber, behandelt aber die Infektion nicht. Merkhilfe: Oberlippe und Nase – Hände weg.' },
+    { q: 'Unscharf begrenzte, teigige Rötung am Unterarm nach einer Schürfwunde, 38,4 °C, sonographisch kein Eiter. Was ist der erste Schritt?', options: ['Cefazolin i. v., Ruhigstellung, Hochlagerung, Rand markieren', 'Sofortige breite Eröffnung des Unterarms', 'Penicillin V oral und Sport erlaubt', 'Kompressionsverband ohne Antibiotikum'], answer: 0, explain: 'A richtig: Phlegmone ohne Höhle; Cefazolin wirkt gegen S. aureus und Streptokokken, die Markierung zeigt den Verlauf. B falsch: Ohne Eiter oder Nekrose gibt es nichts zu entleeren; bei Verschlechterung doch operieren. C falsch: Penicillin V wirkt gegen die meisten S. aureus nicht, Bewegung fördert die Ausbreitung. D falsch: Die Infektion bliebe unbehandelt. Merkhilfe: keine Höhle, kein Schnitt, aber eng kontrollieren.' }
+  ],
+  fall: {
+    titel: 'Pochender Finger nach einem Rosenstich',
+    grund: 'Herr M., 42 Jahre, angestellter Gärtner, kommt morgens in die Notaufnahme, weil der rechte Zeigefinger seit zwei Tagen zunehmend schmerzt und er nachts nicht schlafen konnte.',
+    anamnese: 'Bei der Triage gibt er Schmerzstärke 8 von 10 an. „Seit wann haben Sie die Schmerzen?“ – „Seit vorgestern, heute Nacht hat es nur gepocht.“ „Haben Sie sich verletzt?“ – „Vor drei Tagen, ein Rosendorn, bei der Arbeit.“ „Haben Sie den Dorn entfernt?“ – „Ich glaube, ja.“ „Können Sie den Finger strecken?“ – „Nein, das tut furchtbar weh.“ „Hatten Sie Fieber?“ – „Etwas gefröstelt.“ „Haben Sie Diabetes, nehmen Sie Medikamente?“ – „Nein.“ „Haben Sie Allergien?“ – „Nein.“ „Wann war die letzte Tetanusimpfung?“ – „Vor etwa acht Jahren“, die Grundimmunisierung ist im Impfpass vollständig. „Wann haben Sie zuletzt gegessen?“ – „Gestern Abend, heute nur Wasser um sechs Uhr.“ Rechtshänder.',
+    befunde: 'Blutdruck 134/82 mmHg, Puls 92/min, Atemfrequenz 16/min, Temperatur 38,1 °C. Rechter Zeigefinger spindelförmig geschwollen, gerötet, in leichter Beugung. Einstich an der Beugeseite des Mittelglieds. Druckschmerz entlang der ganzen Beugesehnenscheide bis in die Hohlhand, stärkster Schmerz beim passiven Strecken. Durchblutung und Gefühl der Fingerkuppe erhalten. Kein roter Streifen, Achsellymphknoten nicht vergrößert. Daumen und Kleinfinger frei.',
+    diagnostik: 'Leukozyten 13,9 G/l, CRP 62 mg/l, Blutzucker und Kreatinin normal. Röntgen des Fingers in zwei Ebenen: kein Knochenbefund, kein röntgendichter Fremdkörper (Holz und Dornen sieht man meist nicht). Sonographie: Flüssigkeit in der Beugesehnenscheide, kleiner Fremdkörper.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Herrn M., 42 Jahre, Gärtner und Rechtshänder, vorstellen, der sich mit seit zwei Tagen zunehmenden, pochenden Schmerzen im rechten Zeigefinger nach einem Rosendornstich bei der Arbeit vorgestellt hat. Vorerkrankungen und Allergien bestehen nicht. Bei der Untersuchung zeigten sich alle vier Kanavel-Zeichen: spindelförmige Schwellung, Beugehaltung, Druckschmerz entlang der Sehnenscheide und Schmerz beim passiven Strecken. Durchblutung und Sensibilität sind erhalten. Es bestehen subfebrile Temperaturen und erhöhte Entzündungswerte. Sonographisch finden sich Flüssigkeit in der Sehnenscheide und ein kleiner Fremdkörper. Ich habe den Verdacht auf ein Panaritium tendinosum. Ich habe die Handchirurgie informiert, den Patienten nüchtern gelassen und bereite die sofortige Operation vor.',
+      diagnose: 'Panaritium tendinosum des rechten Zeigefingers nach Dornstich mit verbliebenem Fremdkörper (Arbeitsunfall).',
+      ddx: 'Panaritium subcutaneum (Schmerz umschrieben, passives Strecken wenig schmerzhaft); Paronychie (nur Nagelwall); septische Arthritis des Fingergelenks (Schmerz auf das Gelenk begrenzt); Gichtanfall (kein Stich, Gelenk betroffen); Hohlhandphlegmone (Schwellung der Handfläche, entsteht bei Durchbruch).',
+      vorgehen: 'Befund → Interpretation: Schmerz beim passiven Strecken bedeutet, dass die Sehnenscheide selbst infiziert ist. In diesem engen Raum steigt der Druck, die Sehne verliert ihre Durchblutung und stirbt ab. Darum ruft der Arzt der Notaufnahme sofort Handchirurgie und Oberarzt an und wartet nicht auf weitere Bilder. Herr M. bleibt nüchtern. Die Handchirurgie klärt auf: Sehnenschaden, Steifheit, Nervenverletzung, weitere Operation, im schlimmsten Fall Verlust des Fingers. Die Anästhesie plant eine Armplexusbetäubung, weil ein Fingerblock im infizierten Bereich nicht geeignet ist. Dokumentiert werden Unfallhergang mit Uhrzeit, Kanavel-Zeichen, Durchblutung und Gefühl vor der Operation. Weil es ein Arbeitsunfall ist, übernimmt der Durchgangsarzt und berichtet an die Berufsgenossenschaft.',
+      therapie: 'Notfalloperation in Blutsperre; der Arm wird dafür nur hochgehalten und nicht ausgewickelt, damit keine Keime in den Kreislauf gepresst werden. Sehnenscheide eröffnen, Dorn entfernen, Abstrich, gründlich spülen, Wunde nicht dicht verschließen. Cefazolin 3 × 2 g i. v., weil S. aureus und Streptokokken am häufigsten sind; Anpassung nach Antibiogramm. Tetanus auffrischen, weil die Wunde verschmutzt ist und die letzte Impfung mehr als fünf Jahre zurückliegt. Schiene, Hochlagerung, Schmerzmittel. Kontrolle mindestens täglich: Schmerz, Durchblutung, Gefühl, CRP. Bei fehlender Besserung nach 24–48 Stunden erneut operieren. Früh Handtherapie, damit die Sehne nicht verklebt. Arztbrief mit Operationsbefund, Keim, Antibiotikum mit Enddatum und Termin beim D-Arzt.'
+    }
+  },
   pruefung: [
     { q: 'Ein 45-jähriger Diabetiker hat seit 3 Tagen eine schmerzhafte, gerötete, fluktuierende Schwellung am Gesäß. Wie gehen Sie vor?', a: 'Ich vermute einen kutanen Abszess und sichere die Diagnose klinisch und sonographisch; bei perianaler Lage denke ich an einen Analabszess bzw. eine Fistel. Die Therapie ist chirurgisch: Inzision in Lokal- oder Allgemeinanästhesie, Entleerung, Abstrich, Spülung und offene Wundbehandlung. Wegen des Diabetes prüfe ich den Blutzucker und Entzündungswerte. Ein Antibiotikum gebe ich zusätzlich bei systemischen Zeichen, umgebender Phlegmone oder schlecht eingestelltem Diabetes, etwa Cefazolin oder bei Allergie Clindamycin. Ich prüfe den Tetanusschutz und kontrolliere die Wunde regelmäßig.' },
     { q: 'Ein Patient hat nach einer kleinen Schürfwunde am Unterschenkel stärkste Schmerzen, eine livide Verfärbung und ist tachykard und hypoton. Was tun Sie?', a: 'Das Bild spricht für eine nekrotisierende Fasziitis mit Sepsis, einen chirurgischen Notfall. Ich stabilisiere den Patienten mit Volumen, nehme Blutkulturen ab und beginne sofort eine Breitspektrumantibiose mit Meropenem oder Piperacillin/Tazobactam plus Clindamycin. Parallel informiere ich die Chirurgie für ein sofortiges radikales Débridement; Bildgebung darf die Operation nicht verzögern. Nach 12 bis 24 Stunden folgt ein Second Look. Der Patient wird intensivmedizinisch überwacht.' },
-    { q: 'Wie unterscheiden Sie die verschiedenen Formen des Panaritiums und wie behandeln Sie sie?', a: 'Ich unterscheide nach der Tiefe: Das Panaritium cutaneum liegt in der Haut, das subcutaneum im Unterhautfettgewebe, tiefer folgen tendinosum, ossale und articulare; die Paronychie betrifft den Nagelwall. Oberflächliche Formen ohne Eiter behandle ich mit Ruhigstellung und antiseptischen Bädern. Bei Eiter inzidiere ich in Oberst-Leitungsanästhesie und Blutsperre seitlich, um Narben an Tastflächen zu vermeiden. Zeigt der Patient die Kanavel-Zeichen eines Panaritium tendinosum, ist eine notfallmäßige Operation mit Spülung der Sehnenscheide nötig. Bei Verdacht auf Knochenbeteiligung fertige ich ein Röntgenbild an und gebe zusätzlich Antibiotika.' }
+    { q: 'Wie unterscheiden Sie die verschiedenen Formen des Panaritiums und wie behandeln Sie sie?', a: 'Ich unterscheide nach der Tiefe: Das Panaritium cutaneum liegt in der Haut, das subcutaneum im Unterhautfettgewebe, tiefer folgen tendinosum, ossale und articulare; die Paronychie betrifft den Nagelwall. Oberflächliche Formen ohne Eiter behandle ich mit Ruhigstellung und antiseptischen Bädern. Bei Eiter inzidiere ich in Oberst-Leitungsanästhesie und Blutsperre seitlich, um Narben an Tastflächen zu vermeiden. Zeigt der Patient die Kanavel-Zeichen eines Panaritium tendinosum, ist eine notfallmäßige Operation mit Spülung der Sehnenscheide nötig. Bei Verdacht auf Knochenbeteiligung fertige ich ein Röntgenbild an und gebe zusätzlich Antibiotika.' },
+    { q: 'Wie klären Sie eine Patientin über eine Abszessspaltung auf?', a: 'Ich erkläre zuerst in einfachen Worten: „Unter der Haut hat sich Eiter gesammelt. Medikamente kommen dort kaum an, deshalb müssen wir die Stelle öffnen.“ Dann beschreibe ich den Ablauf: Betäubung, kleiner Schnitt, Spülen, die Wunde bleibt offen und wird täglich versorgt. Ich nenne die Risiken: Blutung, Verletzung von Nerven und Gefäßen, Narbe, Rückfall und erneute Operation. Ich sage auch, was ohne Eingriff droht, nämlich Ausbreitung bis zur Sepsis. Ich frage nach Blutverdünnern und Allergien, gebe Zeit für Fragen und dokumentiere die Einwilligung.' },
+    { q: 'Eine Phlegmone am Unterschenkel wird nach 48 Stunden Cefazolin nicht besser. Woran denken Sie?', a: 'Ich untersuche die Patientin sofort neu und vergleiche die Rötung mit der Markierung. Zuerst schließe ich eine nekrotisierende Fasziitis aus, also stärksten Schmerz, Blasen, Taubheit, Knistern und Kreislaufprobleme. Dann suche ich mit Ultraschall nach Eiter oder einem Fremdkörper. Als weitere Gründe prüfe ich einen resistenten Keim wie MRSA, eine zu niedrige Dosis, schlechte Durchblutung und einen entgleisten Blutzucker. Ich denke auch an eine falsche Diagnose, zum Beispiel eine Thrombose. Je nach Ergebnis folgen Operation, Abstrich und Umstellung des Antibiotikums, und ich informiere den Oberarzt.' },
+    { q: 'Grenzen Sie Erysipel, Phlegmone und nekrotisierende Fasziitis voneinander ab.', a: 'Das Erysipel liegt oberflächlich in der Lederhaut, ist flammend rot und scharf begrenzt; meist sind es Streptokokken, und Penicillin hilft. Die Phlegmone reicht tiefer, ist unscharf begrenzt und teigig, oft durch S. aureus; ich gebe zum Beispiel Cefazolin i. v. und operiere bei Eiter. Bei der nekrotisierenden Fasziitis stirbt die Faszie ab. Typisch ist ein Schmerz, der viel stärker ist als der sichtbare Befund, mit rascher Ausbreitung und Schock. Sie ist ein chirurgischer Notfall: sofortiges Débridement, breite Antibiose plus Clindamycin und Intensivstation.' }
   ]
 });
