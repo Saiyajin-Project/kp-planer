@@ -5,13 +5,17 @@ window.KP_VORLAGEN = [
     html: `<p>Die Kenntnisprüfung ist eine mündlich-praktische Prüfung mit Patientenvorstellung. Geprüft wird auf dem Niveau
 der deutschen ärztlichen Abschlussprüfung, Schwerpunkt Innere Medizin und Chirurgie; dazu kommen Fragen aus weiteren
 Fächern, Notfallmedizin, klinischer Pharmakologie, Bildgebung, Strahlenschutz und Rechtsfragen der ärztlichen Berufsausübung.</p>
+<p>Alles an einem Tag, in drei Stationen (§ 37 ÄApprO, Format der Bayerischen Landesärztekammer):</p>
 <ol>
-<li><b>Patientenaufnahme</b> (am Vortag oder am Prüfungstag): Anamnese und körperliche Untersuchung am Patienten.</li>
-<li><b>Dokumentation</b>: Aufnahmebefund bzw. Epikrise schriftlich anfertigen (Aufbau siehe Vorlage „Arztbrief“).</li>
-<li><b>Fallvorstellung</b> vor der Kommission (meist 3–4 Prüfende), danach Fragen zum Fall: Differenzialdiagnosen,
-Diagnostik, Therapie, Komplikationen.</li>
-<li><b>Fragen aus den Fächern</b>: je Fach etwa 20 Minuten, oft fallbasiert („Ein Patient kommt mit … Wie gehen Sie vor?“).</li>
+<li><b>Praxis, 20 Minuten</b>: Anamnese und körperliche Untersuchung bei einer Simulationsperson, ohne vorher die Akte zu sehen.</li>
+<li><b>Bericht, 30 Minuten</b>: Anamnese, Diagnose, Prognose, Behandlungsplan und Epikrise schreiben
+(Epikrise siehe Vorlage „Arztbrief“). Der Bericht wird mitbewertet.</li>
+<li><b>Fachgespräch, 60 Minuten</b>: zuerst den Fall vorstellen, dann Fragen dazu und aus den anderen Fächern
+(„Ein Patient kommt mit … Wie gehen Sie vor?“).</li>
 </ol>
+<p>Die Kommission hat drei Mitglieder und vergibt Punkte. Es gibt keine Noten, nur „bestanden“ oder „nicht bestanden“;
+zwei Wiederholungen sind möglich. Zeitplan und erlaubte Hilfsmittel vorab beim Prüfungsort erfragen.</p>
+<p>Antrag bis 31.10.2026 gestellt? Dann gilt noch die alte Fassung der ÄApprO (§ 42 Abs. 2): den Ablauf unbedingt nachfragen.</p>
 <p class="kt"><b>Merke:</b> Immer strukturiert antworten: zuerst das Gefährliche ausschließen, dann Verdachtsdiagnose,
 Diagnostik, Therapie – laut denken und Leitlinien nennen.</p>`
   },
