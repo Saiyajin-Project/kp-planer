@@ -1,14 +1,151 @@
 STUDY_CONTENT.add({
   units: ['pharma-grundlagen'],
   title: 'Pharmakologische Grundlagen',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-26',
+  tiefe: 'voll',
   guidelines: [
     'Arzneimittelgesetz – AMG (Neufassung 2005, laufend geändert)',
     'PRISCUS-2.0-Liste potenziell inadäquater Medikation für ältere Menschen (2023)',
-    'Rote-Hand-Brief Fluoropyrimidine: DPD-Testung vor Therapiebeginn (BfArM 2020)'
+    'Rote-Hand-Brief Fluoropyrimidine: DPD-Testung vor Therapiebeginn (BfArM 2020)',
+    'ESC-Leitlinie Herzinsuffizienz (2021, Update 2023) – Digoxin-Zielspiegel',
+    'S3-Leitlinie Langzeitanwendung von Opioiden – LONTS (AWMF 2020)'
   ],
   sources: ['Amboss-Zusammenfassung S. 519', 'Lehrbuch KP Medizin S. 107, 318', 'Last Minute Pharmakologie S. 14–17'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Frau K. ist 82, wiegt 50 kg und bekommt eine „ganz normale“ Tablettendosis. Zwei Tage später ist sie verwirrt und stürzt. War die Dosis falsch? Nein. Sie war falsch <b>für diese Patientin</b>.</p>
+<p>Genau dafür brauchen Sie allgemeine Pharmakologie. Zwei Fragen genügen:</p>
+<ul><li><b>Pharmakokinetik:</b> Was macht der <b>Körper</b> mit dem Medikament? Aufnehmen, verteilen, umbauen, ausscheiden.</li>
+<li><b>Pharmakodynamik:</b> Was macht das <b>Medikament</b> mit dem Körper? An welcher Stelle wirkt es und wie stark?</li></ul>
+<p class="kt"><b>Merke:</b> Pharmakokinetik = Körper wirkt auf das Medikament. Pharmakodynamik = Medikament wirkt auf den Körper. Dosis immer an Alter, Gewicht, Niere, Leber und Begleitmedikation anpassen.</p>` },
+    { h: '2. Grundlagen', html: `<p>Der Weg einer Tablette heißt <b>LADME</b>. Jeder Schritt hat eine praktische Folge:</p>
+<table><tr><th>Schritt</th><th>Was passiert?</th><th>Folge am Patienten</th></tr>
+<tr><td><b>Liberation</b></td><td>Tablette gibt den Wirkstoff frei</td><td>Retardtablette nie zerkleinern: Die ganze Dosis käme auf einmal</td></tr>
+<tr><td><b>Absorption</b></td><td>Aufnahme ins Blut</td><td>Bei Erbrechen oder Schock unsicher, darum i. v.</td></tr>
+<tr><td><b>Distribution</b></td><td>Verteilung in Gewebe</td><td>Mittel im Fettgewebe wirken bei Älteren länger</td></tr>
+<tr><td><b>Metabolisierung</b></td><td>Umbau, vor allem in der Leber</td><td>Hier entstehen viele Wechselwirkungen</td></tr>
+<tr><td><b>Exkretion</b></td><td>Ausscheidung über Niere, Galle oder Lunge</td><td>Schwache Niere: Dosis senken</td></tr></table>
+<p><b>First-Pass-Effekt:</b> Blut aus dem Darm fließt zuerst durch die Leber. Baut sie viel ab, erreicht wenig den Kreislauf: Die <b>Bioverfügbarkeit</b> ist niedrig. Darum gibt man Glyceroltrinitrat unter die Zunge.</p>
+<p><b>Drei Zahlen, die Sie erklären können müssen:</b></p>
+<ul><li><b>Halbwertszeit (HWZ):</b> Zeit, bis der Blutspiegel halbiert ist. Nach 4–5 HWZ ist der <b>Steady State</b> erreicht, nach dem Absetzen ist das Mittel nach derselben Zeit fast weg.</li>
+<li><b>Verteilungsvolumen:</b> Ist es groß, sitzt das Mittel im Gewebe. Es bestimmt die <b>erste</b> Dosis (Sättigungsdosis).</li>
+<li><b>Clearance:</b> Wie viel Blutplasma pro Minute gereinigt wird. Sie bestimmt die <b>Erhaltungsdosis</b>.</li></ul>
+<p><b>Am Rezeptor:</b> Ein Agonist löst eine Wirkung aus, ein Antagonist blockiert. Ein partieller Agonist wie Buprenorphin schafft nur einen Teil.</p>
+<p class="kt"><b>Merke:</b> Steady State nach 4–5 Halbwertszeiten. Verteilungsvolumen bestimmt die Sättigungsdosis, Clearance die Erhaltungsdosis.</p>
+<p class="kt"><b>Merke:</b> First-Pass-Effekt = Abbau in Darmwand und Leber vor dem Kreislauf. Umgehen: sublingual, über die Haut oder i. v.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Warum schadet ein Medikament, das gestern noch half? Meist ist der Spiegel gestiegen. Es gibt vier typische Wege:</p>
+<ol><li><b>Die Ausscheidung sinkt.</b> Fieber und Durchfall trocknen aus, die Niere filtert weniger, Digoxin oder Lithium sammelt sich an.</li>
+<li><b>Der Abbau wird gehemmt.</b> Clarithromycin blockiert CYP3A4, das Simvastatin abbaut. Der Spiegel steigt, Muskeln zerfallen (Rhabdomyolyse).</li>
+<li><b>Es ist mehr Wirkstoff frei.</b> Bei wenig Albumin ist ein kleinerer Teil gebunden. Nur der freie Teil wirkt.</li>
+<li><b>Das Enzym ist voll.</b> Bei Kinetik 0. Ordnung wird pro Stunde nur eine feste Menge abgebaut. Etwas mehr Phenytoin lässt den Spiegel stark steigen.</li></ol>
+<p>Der umgekehrte Weg ist die <b>Induktion</b>: Rifampicin oder Johanniskraut lässt die Leber mehr Enzym bilden. Folge: Die Pille oder Apixaban wirkt nicht mehr sicher.</p>
+<p><b>Zeitlicher Unterschied:</b> Hemmung beginnt nach Stunden bis Tagen, weil das vorhandene Enzym blockiert wird. Induktion braucht ein bis zwei Wochen, denn neues Enzym muss erst gebildet werden.</p>
+<p class="kt"><b>Merke:</b> CYP-Hemmer (Clarithromycin, Azole, Grapefruit) = Spiegel steigt = Nebenwirkung. CYP-Induktor (Rifampicin, Carbamazepin, Johanniskraut) = Spiegel sinkt = Wirkverlust.</p>` },
+    { h: '4. Klinik', html: `<p>Nebenwirkungen tragen kein Schild. Sie sehen aus wie eine neue Krankheit. Fragen Sie bei jedem neuen Symptom: Könnte es ein Medikament sein?</p>
+<table><tr><th>Neues Symptom</th><th>Denken Sie an</th></tr>
+<tr><td>Verwirrtheit, Sturz</td><td>Benzodiazepine, Opioide, Anticholinergika, zu niedriges Natrium durch Diuretika oder SSRI</td></tr>
+<tr><td>Übelkeit, langsamer Puls, Gelbsehen</td><td>Zu viel Digoxin oder Digitoxin</td></tr>
+<tr><td>Grobes Zittern, Durchfall, Schläfrigkeit</td><td>Zu viel Lithium</td></tr>
+<tr><td>Muskelschmerz, dunkler Urin</td><td>Statin plus CYP3A4-Hemmer</td></tr>
+<tr><td>Fieber und Halsschmerzen</td><td>Agranulozytose, z. B. durch Metamizol oder Thiamazol</td></tr>
+<tr><td>Trockener Husten</td><td>ACE-Hemmer</td></tr></table>
+<p>Zwei Arten von <b>unerwünschten Arzneimittelwirkungen (UAW)</b>:</p>
+<ul><li><b>Typ A (häufig):</b> folgt aus der bekannten Wirkung und hängt von der Dosis ab. Beispiel: Unterzucker durch Insulin. Lösung: Dosis senken.</li>
+<li><b>Typ B (selten):</b> unerwartet, kaum dosisabhängig, oft allergisch. Beispiel: Anaphylaxie durch Penicillin. Lösung: absetzen, nicht wieder geben.</li></ul>
+<p class="kt"><b>Merke:</b> Neues Symptom beim älteren Patienten = zuerst Medikamentenliste prüfen. Typ A: Dosis senken. Typ B: absetzen und nie wieder geben.</p>` },
+    { h: '5. Anamnese', html: `<p>Lassen Sie sich Medikationsplan oder Schachteln zeigen. Der Plan sagt nur, was verordnet wurde, nicht, was wirklich genommen wird.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Welche Medikamente nehmen Sie, in welcher Dosis und wann?“</td><td>Grundlage jeder Verordnung</td></tr>
+<tr><td>„Was nehmen Sie ohne Rezept? Schmerzmittel, Johanniskraut, Tropfen?“</td><td>Wird selten von allein erwähnt</td></tr>
+<tr><td>„Hat sich in den letzten Wochen etwas geändert?“</td><td>Neues Mittel oder neue Dosis als Auslöser</td></tr>
+<tr><td>„Lassen Sie manchmal Tabletten weg? Das ist menschlich.“</td><td>Schlechte Einnahmetreue sieht aus wie fehlende Wirkung</td></tr>
+<tr><td>„Haben Sie ein Mittel nicht vertragen? Was genau ist passiert?“</td><td>Übelkeit ist keine Allergie, Atemnot mit Quaddeln schon</td></tr>
+<tr><td>„Haben Sie eine Nieren- oder Leberkrankheit?“</td><td>Dosis anpassen</td></tr>
+<tr><td>„Rauchen Sie? Trinken Sie Alkohol?“</td><td>Rauch induziert CYP1A2, Alkohol verstärkt Sedierung</td></tr>
+<tr><td>„Könnten Sie schwanger sein? Stillen Sie?“</td><td>Mittelwahl, Beratung über Embryotox</td></tr></table>
+<p class="kt"><b>Merke:</b> Immer fragen: verordnet, selbst gekauft, kürzlich geändert, weggelassen, nicht vertragen. Bei „Allergie“ stets die genaue Reaktion notieren.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<p>Sie suchen zwei Dinge: Risiken vor der Verordnung und Zeichen einer Nebenwirkung danach.</p>
+<ul><li><b>Gewicht und Größe</b> messen, nicht schätzen: Viele Dosen gelten pro Kilogramm.</li>
+<li><b>Zunge, Halsvenen, Ödeme:</b> Austrocknung und Stauung verändern Nierenfunktion und Verteilung.</li>
+<li><b>Puls und Blutdruck,</b> auch nach drei Minuten Stehen: Abfall durch Blutdruckmittel?</li>
+<li><b>Bewusstsein, Atemfrequenz, Pupillen:</b> Müde, langsame Atmung und enge Pupillen sprechen für Opioidüberdosis.</li>
+<li><b>Haut und Schleimhaut:</b> Ausschlag, Blasen, blaue Flecken?</li>
+<li><b>Leberzeichen:</b> Gelbsucht, Aszites, Spider naevi.</li></ul>
+<p class="kt"><b>Merke:</b> Vor der Dosis: Gewicht, Flüssigkeitsstatus, Leberzeichen. Nach der Dosis: Bewusstsein, Atmung, Kreislauf, Haut.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Niere zuerst.</b> Frau K. (82 Jahre, 50 kg) hat Kreatinin 1,1 mg/dl. Sieht fast normal aus. Rechnen Sie nach Cockcroft-Gault:</p>
+<p>(140 − 82) × 50 ÷ (72 × 1,1) × 0,85 (Frau) ≈ <b>31 ml/min</b>. Weniger als ein Drittel einer jungen Niere. Der Grund: Wenig Muskel bildet wenig Kreatinin.</p>
+<p><b>Spiegelkontrolle (Drug Monitoring)</b> braucht man bei enger therapeutischer Breite:</p>
+<table><tr><th>Mittel</th><th>Wann abnehmen?</th><th>Typisches Ziel</th></tr>
+<tr><td>Digoxin</td><td>Vor der nächsten Gabe, frühestens 6 Stunden nach der letzten</td><td>0,5–0,9 ng/ml bei Herzschwäche</td></tr>
+<tr><td>Lithium</td><td>12 Stunden nach der letzten Einnahme</td><td>Meist 0,6–0,8 mmol/l</td></tr>
+<tr><td>Phenytoin</td><td>Vor der nächsten Gabe</td><td>10–20 mg/l; bei wenig Albumin freien Spiegel messen</td></tr></table>
+<p>Außer im Notfall misst man erst im Steady State. Auf den Laborschein gehören letzte Einnahme und Dosis, sonst ist der Wert nicht deutbar.</p>
+<p><b>Weitere Tests nach Mittel:</b></p>
+<ul><li><b>EKG</b> bei QT-verlängernden Mitteln.</li>
+<li><b>DPD-Test</b> vor 5-FU oder Capecitabin: Ohne das Abbauenzym droht eine tödliche Vergiftung.</li>
+<li><b>TPMT</b> vor Azathioprin, <b>HLA-B*57:01</b> vor Abacavir.</li></ul>
+<p class="kt"><b>Merke:</b> Normales Kreatinin schließt bei alten, dünnen Menschen eine schwache Niere nicht aus. Vor renal ausgeschiedenen Mitteln immer eGFR oder Kreatinin-Clearance berechnen.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Diese Begriffspaare fragen Prüfer gern, weil sie ähnlich klingen:</p>
+<table class="mix"><tr><th>Begriff A</th><th>Begriff B</th><th>Unterschied</th></tr>
+<tr><td>Potenz</td><td>Wirksamkeit</td><td>Potenz: wie wenig Substanz genügt. Wirksamkeit: wie stark die Wirkung maximal wird</td></tr>
+<tr><td>Affinität</td><td>Intrinsische Aktivität</td><td>Affinität: wie fest es bindet. Intrinsische Aktivität: was es danach auslöst</td></tr>
+<tr><td>Kompetitiver Antagonist</td><td>Irreversibler Antagonist</td><td>Kompetitiv: mehr Agonist verdrängt ihn (Naloxon). Irreversibel: hält, bis neues Ziel entsteht (ASS am Plättchen)</td></tr>
+<tr><td>Kinetik 1. Ordnung</td><td>Kinetik 0. Ordnung</td><td>1.: gleicher Anteil pro Stunde. 0.: gleiche Menge pro Stunde (Alkohol)</td></tr>
+<tr><td>Nebenwirkung</td><td>Wechselwirkung</td><td>Nebenwirkung: ein Mittel genügt. Wechselwirkung: zwei Mittel oder Mittel plus Nahrung</td></tr>
+<tr><td>Allergie</td><td>Unverträglichkeit</td><td>Allergie: Immunreaktion mit Quaddeln, Atemnot. Unverträglichkeit: z. B. Übelkeit</td></tr>
+<tr><td>Toleranz</td><td>Abhängigkeit</td><td>Toleranz: mehr Dosis für gleiche Wirkung. Körperliche Abhängigkeit: Entzug beim Absetzen</td></tr></table>
+<p class="kt"><b>Merke:</b> Fentanyl ist potenter als Morphin, weil Mikrogramm genügen. Das bedeutet nicht, dass es maximal stärker gegen Schmerz wirkt.</p>` },
+    { h: '9. Therapie', html: `<p><b>Sechs Fragen vor jeder Verordnung:</b></p>
+<ol><li>Gibt es eine klare Indikation und ein Ziel?</li>
+<li>Kontraindikation oder Allergie?</li>
+<li>Passt die Dosis zu Alter, Gewicht, Niere und Leber?</li>
+<li>Wechselwirkungen mit der übrigen Liste?</li>
+<li>Was kontrolliere ich und wann?</li>
+<li>Wann endet die Therapie?</li></ol>
+<p><b>Sättigungsdosis, ja oder nein?</b> Amiodaron hat eine HWZ von Wochen. Ohne Aufsättigung wirkt es erst nach Monaten voll. Bei kurzer HWZ genügt die Erhaltungsdosis.</p>
+<table><tr><th>Patient</th><th>Was ist anders?</th><th>Was tun?</th></tr>
+<tr><td><b>Alt</b></td><td>Weniger Wasser und Muskeln, schwächere Niere, empfindliches Gehirn</td><td>Niedrig beginnen, langsam steigern; PRISCUS-2.0-Liste prüfen</td></tr>
+<tr><td><b>Niere schwach</b></td><td>Digoxin, Metformin, NMH, Dabigatran sammeln sich an</td><td>Dosis senken, Abstand verlängern oder anderes Mittel</td></tr>
+<tr><td><b>Leber schwach</b></td><td>Weniger First-Pass, weniger Albumin</td><td>Kleine Dosis, Sedativa vermeiden</td></tr>
+<tr><td><b>Schwanger</b></td><td>Wirkstoff erreicht das Kind</td><td>Embryotox nutzen; nichts Nötiges eigenmächtig absetzen</td></tr>
+<tr><td><b>Kind</b></td><td>Unreife Enzyme</td><td>Nach Gewicht dosieren; kein Codein unter 12 Jahren</td></tr></table>
+<p>Bei Niereninsuffizienz bleibt die <b>erste</b> Dosis oft gleich, denn sie füllt nur das Verteilungsvolumen. Angepasst wird die <b>Erhaltungsdosis</b>. So bekommt ein septischer Patient sein Antibiotikum sofort voll dosiert.</p>
+<p><b>Off-Label-Use</b> ist erlaubt, wenn eine gute Alternative fehlt. Der Patient muss die fehlende Zulassung kennen und zustimmen. Beides dokumentieren Sie.</p>
+<p class="kt"><b>Merke:</b> Indikation, Kontraindikation, Dosis, Wechselwirkung, Kontrolle, Ende: sechs Fragen vor jeder Verordnung.</p>
+<p class="kt"><b>Merke:</b> Im Alter: niedrig beginnen, langsam steigern. Bei schwacher Niere bleibt die Startdosis oft gleich, die Erhaltungsdosis sinkt.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Aufnahme:</b> Sie erheben die Medikamentenanamnese. Fehlt der Plan, rufen Sie Hausarztpraxis, Angehörige oder Apotheke an.</li>
+<li><b>Abgleich:</b> Jedes Mittel bekommt eine Entscheidung: weiter, pausieren, ändern oder absetzen, jeweils mit Grund.</li>
+<li><b>Anordnung in der Kurve:</b> Wirkstoff, Stärke, Form, Dosis, Uhrzeiten, Weg, Beginn und Ende. Bei Bedarfsmedikation zusätzlich Grund, Abstand und Tageshöchstdosis.</li>
+<li><b>Pflege</b> stellt und verabreicht die Mittel und meldet Auffälligkeiten.</li>
+<li><b>Visite:</b> täglich fragen: Wirkt es? Schadet es? Brauchen wir es noch?</li>
+<li><b>Entlassung:</b> Neuen Plan erklären und im Arztbrief jede Änderung begründen. Sonst nimmt der Patient alte und neue Tabletten zusammen.</li></ol>
+<p>In vielen Kliniken schreibt man „1–0–1“: morgens eine, mittags keine, abends eine Tablette. Bei Fragen hilft die Klinikapotheke.</p>
+<p><b>Oberarzt anrufen,</b> bevor Sie ein Mittel mit enger Breite neu ansetzen, Blutverdünner pausieren oder off-label behandeln.</p>
+<p><b>Dem Patienten sagen:</b> „Das ist dieselbe Tablette von einer anderen Firma. Name und Farbe sind anders, der Wirkstoff ist gleich. Bitte nehmen Sie nur eine davon.“</p>
+<p><b>UAW melden:</b> an die Arzneimittelkommission der deutschen Ärzteschaft oder das BfArM. Schon der Verdacht genügt.</p>
+<p class="kt"><b>Merke:</b> Bei Aufnahme, Verlegung und Entlassung jedes Medikament einzeln prüfen. Jede Änderung mit Grund in Kurve und Arztbrief schreiben.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p>Der Patient ist schläfrig, atmet sechsmal pro Minute, die Pupillen sind eng. Was tun Sie zuerst?</p>
+<ol><li><b>Hilfe rufen, ABCDE:</b> Atemweg frei, Sauerstoff, notfalls Beutelbeatmung.</li>
+<li><b>Zufuhr stoppen:</b> Infusion aus, Opioidpflaster ab.</li>
+<li><b>Monitor, Zugang, Blutzucker, EKG, Labor,</b> gezielt Spiegel.</li>
+<li><b>Antidot,</b> wenn passend. Giftnotruf und Oberarzt anrufen.</li>
+<li><b>Lange überwachen:</b> Das Gift kann länger wirken als das Antidot.</li></ol>
+<table><tr><th>Überdosis</th><th>Antidot</th></tr>
+<tr><td>Opioid</td><td>Naloxon 0,1 mg i. v., alle 2–3 Minuten bis zur ausreichenden Atmung</td></tr>
+<tr><td>Paracetamol</td><td>Acetylcystein i. v., so früh wie möglich</td></tr>
+<tr><td>Digoxin, Digitoxin</td><td>Digitalis-Antikörper bei lebensbedrohlicher Rhythmusstörung</td></tr>
+<tr><td>Phenprocoumon</td><td>Vitamin K; bei schwerer Blutung zusätzlich PPSB</td></tr></table>
+<p>Warum so wenig Naloxon? Zu viel löst schlagartig Schmerz und Entzug aus. Ziel ist Atmen, nicht Wachsein.</p>
+<p class="kt"><b>Merke:</b> Bei Überdosis zuerst Atemweg, Atmung und Kreislauf sichern, dann Zufuhr stoppen und Antidot geben. Naloxon wirkt kürzer als viele Opioide: weiter überwachen.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>So stellen Sie jedes Medikament vor:</b> Wirkstoffgruppe → Wirkmechanismus → Indikation → Dosis → Kontraindikationen → Nebenwirkungen → Wechselwirkungen → Kontrolle. Nennen Sie auch einen gängigen Handelsnamen.</p>
+<p><b>Häufige Fragen, kurze Antwort:</b></p>
+<ul><li><b>Rolle von Albumin?</b> Es bindet Wirkstoffe. Nur der freie Anteil wirkt.</li>
+<li><b>Ceiling-Effekt?</b> Mehr Dosis bringt nicht mehr Wirkung, nur mehr Nebenwirkungen. Beispiel Ibuprofen, nicht Morphin.</li>
+<li><b>Phasen der klinischen Prüfung?</b> I Gesunde, II Dosisfindung, III Wirksamkeit an vielen, IV nach Zulassung.</li>
+<li><b>NNT?</b> 1 geteilt durch absolute Risikoreduktion. Von 8 auf 5 %: rund 33 Patienten behandeln, um einen zu retten.</li></ul>
+<p><b>Prüfungsfalle:</b> „Kreatinin ist normal, also volle Dosis.“ Nennen Sie sofort Alter, Gewicht und Clearance.</p>
+<p class="kt"><b>Merke:</b> Feste Reihenfolge: Gruppe, Mechanismus, Indikation, Dosis, Kontraindikation, Nebenwirkung, Wechselwirkung, Kontrolle. So vergessen Sie unter Stress nichts.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>ACE</dt><dd>Angiotensin-Converting-Enzym</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BfArM</dt><dd>Bundesinstitut für Arzneimittel und Medizinprodukte</dd><dt>CYP</dt><dd>Cytochrom P450</dd><dt>DPD</dt><dd>Dihydropyrimidin-Dehydrogenase</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>5-FU</dt><dd>5-Fluorouracil</dd><dt>HLA</dt><dd>Humane Leukozyten-Antigene</dd><dt>HWZ</dt><dd>Halbwertszeit</dd><dt>LADME</dt><dd>Liberation, Absorption, Distribution, Metabolisierung, Exkretion</dd><dt>NMH</dt><dd>niedermolekulares Heparin</dd><dt>NNT</dt><dd>Number needed to treat</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat (Faktoren II, VII, IX, X)</dd><dt>QT</dt><dd>QT-Zeit im EKG</dd><dt>SSRI</dt><dd>selektive Serotonin-Wiederaufnahmehemmer</dd><dt>TPMT</dt><dd>Thiopurin-Methyltransferase</dd><dt>UAW</dt><dd>unerwünschte Arzneimittelwirkung</dd></dl>` }
+  ],
   summary: [
     { h: 'Pharmakokinetik (LADME)', points: [
       'Liberation (Freisetzung aus der Darreichungsform) → Absorption → Distribution → Metabolisierung → Exkretion',
@@ -112,7 +249,27 @@ STUDY_CONTENT.add({
     'NW': 'Nebenwirkung(en): unerwünschte Wirkungen eines Medikaments bei normaler Anwendung. Über häufige und über gefährliche muss der Arzt den Patienten aufklären.',
     'TPMT': 'Thiopurin-Methyltransferase: Enzym, das Azathioprin und 6-Mercaptopurin abbaut. Fehlt es genetisch, wird das Knochenmark schwer geschädigt. Darum vor Beginn testen.',
     'UAW': 'Unerwünschte Arzneimittelwirkung = Nebenwirkung. Schon der begründete Verdacht wird gemeldet, denn seltene Schäden fallen erst nach der Zulassung bei vielen Patienten auf.',
-    'eGFR': 'Geschätzte glomeruläre Filtrationsrate in ml/min/1,73 m²: zeigt, wie gut die Niere filtert, berechnet aus Kreatinin, Alter und Geschlecht. Normal > 90, unter 60 deutlich eingeschränkt. Danach werden viele Medikamente dosiert.'
+    'eGFR': 'Geschätzte glomeruläre Filtrationsrate in ml/min/1,73 m²: zeigt, wie gut die Niere filtert, berechnet aus Kreatinin, Alter und Geschlecht. Normal > 90, unter 60 deutlich eingeschränkt. Danach werden viele Medikamente dosiert.',
+    'ABCDE': 'Feste Reihenfolge im Notfall: Atemweg, Atmung, Kreislauf, Bewusstsein, Entkleiden und Untersuchen. Man behandelt zuerst, was am schnellsten tötet.',
+    'ACE': 'Angiotensin-Converting-Enzym. ACE-Hemmer wie Ramipril senken den Blutdruck. Sie bremsen auch den Abbau von Bradykinin, daher der trockene Reizhusten.',
+    'EKG': 'Elektrokardiogramm: zeichnet die elektrische Aktivität des Herzens auf. Es zeigt Rhythmusstörungen und Medikamentenwirkungen, z. B. eine verlängerte QT-Zeit.',
+    'PPSB': 'Konzentrat der Gerinnungsfaktoren II, VII, IX und X. Es hebt die Wirkung von Phenprocoumon in Minuten auf, während Vitamin K i. v. mehrere Stunden braucht.',
+    'SSRI': 'Selektive Serotonin-Wiederaufnahmehemmer, z. B. Citalopram, gegen Depression. Bei Älteren können sie das Natrium senken und so Verwirrtheit und Stürze auslösen.',
+    'QT-verlängernden': 'Die QT-Zeit zeigt im EKG, wie lange die Herzkammern zum Erregen und Erholen brauchen. Manche Mittel verlängern sie (z. B. Clarithromycin, Citalopram, Haloperidol). Dann drohen gefährliche Rhythmusstörungen.',
+    'Rhabdomyolyse': 'Zerfall von Muskelzellen. Muskelfarbstoff gelangt ins Blut, färbt den Urin dunkel und schädigt die Niere. Im Labor ist die Creatinkinase stark erhöht.',
+    'Agranulozytose': 'Fast völliges Fehlen der Granulozyten, der wichtigsten Abwehrzellen gegen Bakterien. Fieber und Halsschmerzen unter Metamizol bedeuten: Mittel sofort absetzen und Blutbild noch am selben Tag.',
+    'Anticholinergika': 'Mittel, die Acetylcholin blockieren, z. B. manche Blasenmittel und Amitriptylin. Folgen: trockener Mund, Verstopfung, Harnverhalt und bei Älteren Verwirrtheit.',
+    'Cockcroft-Gault': 'Formel für die Kreatinin-Clearance aus Alter, Gewicht, Geschlecht und Kreatinin. Viele Fachinformationen, z. B. für Blutverdünner, geben ihre Dosisgrenzen danach an.',
+    'Antidot': 'Gegenmittel, das die Wirkung eines Gifts oder Medikaments aufhebt, z. B. Naloxon bei Opioiden.',
+    'Digitalis-Antikörper': 'Antikörperstücke, die Digoxin im Blut binden und unwirksam machen. Sie sind teuer und nicht in jeder Klinik vorrätig; der Giftnotruf nennt das nächste Depot.',
+    'Bedarfsmedikation': 'Mittel, das die Pflege nur bei einem bestimmten Beschwerdebild gibt, z. B. bei Schmerz ab Stärke 4. Der Arzt legt vorher Grund, Einzeldosis, Abstand und Tageshöchstdosis fest.',
+    'Retardtablette': 'Tablette, die den Wirkstoff langsam über viele Stunden freigibt. Zerkleinert man sie, kommt die ganze Menge auf einmal ins Blut: Es droht eine Überdosis. Das ist wichtig bei Schluckstörung oder Magensonde.',
+    'Johanniskraut': 'Pflanzliches Mittel gegen leichte Depression, ohne Rezept erhältlich. Es regt Leberenzyme an, sodass andere Mittel schneller abgebaut werden, etwa Pille oder Blutverdünner. Patienten erwähnen es selten, deshalb gezielt fragen.',
+    'Drug Monitoring': 'Messen des Medikamentenspiegels im Blut, um die Dosis anzupassen. Sinnvoll bei Mitteln, bei denen zwischen zu wenig und giftig nur ein kleiner Abstand liegt, zum Beispiel Lithium oder Digoxin.',
+    'Affinität': 'Wie fest ein Stoff an seinen Rezeptor bindet. Hohe Affinität heißt nicht automatisch starke Wirkung: Ein Antagonist kann sehr fest binden und trotzdem nichts auslösen.',
+    'Intrinsische Aktivität': 'Was ein Stoff nach dem Binden am Rezeptor auslöst: volle Wirkung (Agonist), einen Teil (partieller Agonist) oder nichts (Antagonist).',
+    'Ceiling-Effekt': 'Englisch „Zimmerdecke“: Ab einer bestimmten Dosis steigt die Wirkung nicht mehr, nur die Nebenwirkungen nehmen zu. Deshalb hat es keinen Sinn, Ibuprofen immer weiter zu steigern.',
+    'Klinikapotheke': 'Die Apotheke des Krankenhauses. Sie beliefert die Stationen, stellt manche Infusionen her und berät Ärzte zu Dosis, Wechselwirkungen und Ersatzpräparaten.'
   },
   flashcards: [
     { q: 'Was bedeutet LADME?', a: 'Liberation, Absorption, Distribution, Metabolisierung, Exkretion.' },
@@ -126,17 +283,43 @@ STUDY_CONTENT.add({
     { q: 'Welche Untersuchung vor 5-FU oder Capecitabin?', a: 'Testung auf Dihydropyrimidin-Dehydrogenase-(DPD-)Mangel.' },
     { q: 'Was ist der Ceiling-Effekt?', a: 'Ab einer bestimmten Dosis keine Wirkzunahme mehr, aber mehr Nebenwirkungen (z. B. Nichtopioid-Analgetika, Buprenorphin).' },
     { q: 'Wie berechnet man die NNT?', a: 'NNT = 1 / absolute Risikoreduktion (z. B. ARR 3 % → NNT ≈ 33).' },
-    { q: 'Wohin melden Ärzte UAW?', a: 'An die Arzneimittelkommission der deutschen Ärzteschaft (AkdÄ) oder direkt an das BfArM.' }
+    { q: 'Wohin melden Ärzte UAW?', a: 'An die Arzneimittelkommission der deutschen Ärzteschaft (AkdÄ) oder direkt an das BfArM.' },
+    { q: 'Unterschied Pharmakokinetik und Pharmakodynamik?', a: 'Kinetik: was der Körper mit dem Medikament macht. Dynamik: was das Medikament mit dem Körper macht.' },
+    { q: 'Was bestimmt die Sättigungsdosis, was die Erhaltungsdosis?', a: 'Sättigungsdosis: Verteilungsvolumen. Erhaltungsdosis: Clearance.' },
+    { q: 'Warum darf man eine Retardtablette nicht zerkleinern?', a: 'Die ganze Dosis würde auf einmal frei: Gefahr der Überdosierung, danach fehlt die Wirkung.' },
+    { q: 'Warum wirkt eine CYP-Hemmung schneller als eine Induktion?', a: 'Hemmung blockiert vorhandenes Enzym sofort; Induktion braucht neues Enzym und damit ein bis zwei Wochen.' },
+    { q: 'Unterschied zwischen UAW Typ A und Typ B?', a: 'A: häufig, dosisabhängig, vorhersehbar (Dosis senken). B: selten, unerwartet, oft allergisch (absetzen).' },
+    { q: 'Wann nimmt man den Lithiumspiegel ab?', a: '12 Stunden nach der letzten Einnahme, im Steady State.' },
+    { q: 'Eine 82-Jährige mit 50 kg hat ein Kreatinin von 1,1 mg/dl. Warum trotzdem Vorsicht?', a: 'Wenig Muskelmasse bildet wenig Kreatinin; die Clearance beträgt nach Cockcroft-Gault nur etwa 31 ml/min.' }
   ],
   pruefung: [
     { q: 'Erklären Sie den Begriff Halbwertszeit und seine klinische Bedeutung.', a: 'Die Halbwertszeit ist die Zeit, in der die Plasmakonzentration eines Wirkstoffs auf die Hälfte abfällt. Sie bestimmt das Dosierungsintervall und die Zeit bis zum Steady State, der nach etwa vier bis fünf Halbwertszeiten erreicht ist. Bei sehr langer Halbwertszeit, etwa bei Amiodaron oder Digitoxin, gibt man deshalb eine Aufsättigungsdosis. Umgekehrt dauert es ebenso lange, bis ein Medikament nach dem Absetzen ausgewaschen ist, was zum Beispiel bei Phenprocoumon vor Operationen wichtig ist.' },
     { q: 'Ein Patient unter einem Medikament mit enger therapeutischer Breite erhält zusätzlich Clarithromycin. Worauf achten Sie?', a: 'Clarithromycin ist ein starker Hemmer von CYP3A4 und P-Glykoprotein und erhöht dadurch den Spiegel vieler Begleitmedikamente. Besonders gefährlich ist das bei Ciclosporin, Tacrolimus, Digoxin, Simvastatin und bei direkten oralen Antikoagulanzien, außerdem verlängert es die QT-Zeit. Ich prüfe deshalb vor der Verordnung die Interaktionen, wähle wenn möglich ein Alternativantibiotikum ohne Hemmung, zum Beispiel Azithromycin, oder passe die Dosis an und kontrolliere Spiegel, EKG und Nierenfunktion.' },
     { q: 'Was verstehen Sie unter Pharmakogenetik? Nennen Sie Beispiele.', a: 'Die Pharmakogenetik untersucht, wie genetische Unterschiede in Enzymen, Transportern oder Rezeptoren die Wirkung und Verträglichkeit von Arzneimitteln verändern. Ein klassisches Beispiel ist CYP2D6: Schnellmetabolisierer bilden aus Codein zu viel Morphin, deshalb ist Codein bei Kindern unter zwölf Jahren kontraindiziert. Vor einer Therapie mit 5-Fluorouracil oder Capecitabin muss ein DPD-Mangel ausgeschlossen werden, sonst drohen lebensbedrohliche Toxizitäten. Weitere Beispiele sind TPMT vor Azathioprin und HLA-B*57:01 vor Abacavir.' },
     { q: 'Was tun Sie, wenn Sie bei einem Patienten eine unerwartete Nebenwirkung beobachten?', a: 'Zuerst behandle ich den Patienten und entscheide, ob das Medikament abgesetzt oder reduziert werden muss. Dann dokumentiere ich die Nebenwirkung genau mit zeitlichem Zusammenhang, Dosis und Begleitmedikation. Als Arzt bin ich berufsrechtlich verpflichtet, unerwünschte Arzneimittelwirkungen an die Arzneimittelkommission der deutschen Ärzteschaft oder an das BfArM zu melden. Außerdem informiere ich den Patienten und vermerke eine relevante Unverträglichkeit im Allergiepass oder Arztbrief.' },
-    { q: 'Was ist der First-Pass-Effekt und welche klinische Bedeutung hat er?', a: 'Der First-Pass-Effekt ist der Abbau eines oral aufgenommenen Wirkstoffs in Darmwand und Leber, bevor er den großen Kreislauf erreicht; er senkt die Bioverfügbarkeit. Bei Glyceroltrinitrat ist er so hoch, dass man es sublingual, transdermal oder intravenös gibt. Er kann aber auch erwünscht sein: Budesonid wird bei leichten Schüben chronisch-entzündlicher Darmerkrankungen oral oder rektal gegeben, wirkt lokal in der Schleimhaut und wird nach der Resorption zu etwa 90 % in der Leber abgebaut, sodass kaum systemische Steroidnebenwirkungen entstehen. Bei Leberzirrhose fällt der First-Pass-Effekt geringer aus, deshalb steigen dort die Spiegel solcher Mittel.' }
+    { q: 'Was ist der First-Pass-Effekt und welche klinische Bedeutung hat er?', a: 'Der First-Pass-Effekt ist der Abbau eines oral aufgenommenen Wirkstoffs in Darmwand und Leber, bevor er den großen Kreislauf erreicht; er senkt die Bioverfügbarkeit. Bei Glyceroltrinitrat ist er so hoch, dass man es sublingual, transdermal oder intravenös gibt. Er kann aber auch erwünscht sein: Budesonid wird bei leichten Schüben chronisch-entzündlicher Darmerkrankungen oral oder rektal gegeben, wirkt lokal in der Schleimhaut und wird nach der Resorption zu etwa 90 % in der Leber abgebaut, sodass kaum systemische Steroidnebenwirkungen entstehen. Bei Leberzirrhose fällt der First-Pass-Effekt geringer aus, deshalb steigen dort die Spiegel solcher Mittel.' },
+    { q: 'Eine 82-jährige Patientin mit 50 kg soll ein renal ausgeschiedenes Medikament bekommen, das Kreatinin ist fast normal. Wie gehen Sie vor?', a: 'Ich verlasse mich nicht auf das Kreatinin allein, weil es aus dem Muskel stammt und bei wenig Muskelmasse falsch niedrig ist. Ich berechne die eGFR und für die Dosierung die Kreatinin-Clearance nach Cockcroft-Gault. Dann sehe ich in der Fachinformation nach, ob ich die Erhaltungsdosis senken, den Abstand verlängern oder ein anderes Mittel wählen muss. Die erste Dosis bleibt oft unverändert, denn sie hängt vom Verteilungsvolumen ab. Danach kontrolliere ich Kreatinin, Wirkung und Nebenwirkungen, bei enger therapeutischer Breite auch den Spiegel.' },
+    { q: 'Wie gehen Sie bei der Aufnahme mit der Hausmedikation eines Patienten um?', a: 'Ich frage nach allen verordneten und selbst gekauften Mitteln und lasse mir den Medikationsplan oder die Packungen zeigen. Bei Unklarheit rufe ich die Hausarztpraxis, Angehörige oder die Apotheke an. Dann entscheide ich für jedes Mittel, ob es weitergegeben, pausiert, geändert oder abgesetzt wird, und prüfe Nierenfunktion und Wechselwirkungen. Bei Blutverdünnern und Mitteln mit enger therapeutischer Breite spreche ich mit dem Oberarzt. Jede Änderung begründe ich in der Kurve und später im Arztbrief, damit der Patient zu Hause nichts doppelt nimmt.' }
   ],
   mcqs: [
     { q: 'Welche Aussage zur Kinetik 0. Ordnung trifft zu?', options: ['Pro Zeiteinheit wird ein konstanter Anteil eliminiert', 'Pro Zeiteinheit wird eine konstante Menge eliminiert, z. B. Ethanol', 'Sie gilt für die meisten Arzneimittel', 'Die Halbwertszeit ist dosisunabhängig'], answer: 1, explain: 'A beschreibt die Kinetik 1. Ordnung. B richtig: bei Sättigung der Enzyme (Ethanol, hoch dosiertes Phenytoin/ASS) wird eine konstante Menge pro Zeit abgebaut. C falsch, die meisten Mittel folgen der 1. Ordnung. D falsch, bei 0. Ordnung steigt die scheinbare Halbwertszeit mit der Dosis.' },
-    { q: 'Welches Medikament ist ein Prodrug, das über CYP2C19 aktiviert wird?', options: ['Ticagrelor', 'Clopidogrel', 'Apixaban', 'Metoprolol'], answer: 1, explain: 'A falsch, Ticagrelor wirkt direkt. B richtig, Clopidogrel braucht CYP2C19 (schwächere Wirkung bei Langsam-Metabolisierern und unter Omeprazol). C falsch, Apixaban wirkt direkt. D falsch, Metoprolol wird über CYP2D6 abgebaut, nicht aktiviert.' }
-  ]
+    { q: 'Welches Medikament ist ein Prodrug, das über CYP2C19 aktiviert wird?', options: ['Ticagrelor', 'Clopidogrel', 'Apixaban', 'Metoprolol'], answer: 1, explain: 'A falsch, Ticagrelor wirkt direkt. B richtig, Clopidogrel braucht CYP2C19 (schwächere Wirkung bei Langsam-Metabolisierern und unter Omeprazol). C falsch, Apixaban wirkt direkt. D falsch, Metoprolol wird über CYP2D6 abgebaut, nicht aktiviert.' },
+    { q: 'Eine Patientin nimmt Simvastatin und bekommt Clarithromycin. Nach fünf Tagen hat sie starke Muskelschmerzen und dunklen Urin. Was ist passiert?', options: ['Clarithromycin hat den Abbau von Simvastatin beschleunigt', 'Clarithromycin hat CYP3A4 gehemmt, der Simvastatinspiegel ist gestiegen', 'Eine allergische Reaktion auf Simvastatin', 'Simvastatin hat die Wirkung des Antibiotikums aufgehoben'], answer: 1, explain: 'A falsch: Beschleunigter Abbau (Induktion) würde den Spiegel senken, das macht z. B. Rifampicin. B richtig: Gehemmter Abbau, hoher Spiegel, Muskelzerfall; Statin pausieren, CK und Niere prüfen. C falsch: Eine Allergie zeigt eher Quaddeln oder Atemnot. D falsch: Es erklärt die Muskelschmerzen nicht. Merkhilfe: Hemmer = hoch, Induktor = runter.' },
+    { q: 'Ein septischer Patient hat eine schwere Niereninsuffizienz. Wie dosieren Sie ein renal ausgeschiedenes Betalaktam-Antibiotikum zu Beginn?', options: ['Erste Dosis voll, Erhaltungsdosis an die Nierenfunktion anpassen', 'Schon die erste Dosis halbieren', 'Erst den Steady State abwarten, dann beginnen', 'Wegen der Niere kein Antibiotikum geben'], answer: 0, explain: 'A richtig: Die erste Dosis füllt das Verteilungsvolumen, die Niere bestimmt erst die Folgedosen. B falsch: Der Spiegel bliebe gerade in den ersten Stunden zu niedrig. C falsch: Ein Steady State entsteht erst durch die Gabe. D falsch: Unbehandelte Sepsis tötet; man passt an, statt wegzulassen. Merkhilfe: Volumen für den Start, Clearance für die Erhaltung.' },
+    { q: 'Ein Patient hat gestern eine höhere Digoxindosis begonnen (Halbwertszeit etwa 40 Stunden, keine Beschwerden). Wann ist eine Spiegelkontrolle sinnvoll?', options: ['Sofort nach der nächsten Tablette', 'Nach etwa einer Woche, vor der nächsten Gabe', 'Eine Stunde nach der Einnahme', 'Gar nicht, Digoxin hat eine große therapeutische Breite'], answer: 1, explain: 'A und C falsch: Kurz nach der Einnahme ist das Mittel noch nicht im Gewebe verteilt, der Wert ist falsch hoch. B richtig: 4–5 Halbwertszeiten sind etwa sieben bis acht Tage; abgenommen wird vor der nächsten Gabe. D falsch: Die Breite ist eng. Merkhilfe: Erst Gleichgewicht, dann Talspiegel. Bei Vergiftungszeichen misst man dagegen sofort.' }
+  ],
+  fall: {
+    titel: 'Übelkeit, langsamer Puls und gelbe Lichter – ein Wechselwirkungsfall',
+    grund: 'Herr M., 78 Jahre, 62 kg, kommt mit Übelkeit, Schwäche und Schwindel in die Notaufnahme.',
+    anamnese: '„Seit wann geht es Ihnen schlecht?“ – seit drei Tagen. „Hat sich bei den Medikamenten etwas geändert?“ – ja, wegen einer Bronchitis nimmt er seit sechs Tagen Clarithromycin aus der Vertretungspraxis. „Welche Mittel nehmen Sie sonst?“ – Digoxin 0,125 mg und Bisoprolol 2,5 mg täglich, Apixaban 5 mg zweimal täglich wegen Vorhofflimmern. „Essen und trinken Sie genug?“ – kaum, ihm ist übel. „Sehen Sie anders als sonst?“ – Lampen haben einen gelben Rand. Den Medikationsplan hatte in der Vertretungspraxis niemand gesehen. Keine Allergien.',
+    befunde: 'RR 104/60 mmHg, Puls 38/min, unregelmäßig, Atemfrequenz 16/min, SpO₂ 96 %, Temperatur 36,9 °C. Wach und orientiert. Zunge trocken, Halsvenen leer, Lunge frei, keine Ödeme.',
+    diagnostik: 'Kreatinin 2,0 mg/dl (vor drei Monaten 1,2), Kalium 4,9 mmol/l, Magnesium normal, Troponin unauffällig. Kreatinin-Clearance nach Cockcroft-Gault etwa 27 ml/min. Digoxinspiegel neun Stunden nach der letzten Einnahme 3,1 ng/ml (Ziel bei Herzschwäche 0,5–0,9). EKG: Vorhofflimmern, Kammerfrequenz 38/min, einzelne ventrikuläre Extrasystolen.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Herrn M., 78 Jahre, vorstellen, der sich mit Übelkeit, Schwindel und Gelbsehen seit drei Tagen vorgestellt hat. Er nimmt wegen Vorhofflimmern Digoxin, Bisoprolol und Apixaban, seit sechs Tagen zusätzlich Clarithromycin. Er ist bradykard mit 38 pro Minute und wirkt ausgetrocknet. Das Kreatinin ist auf 2,0 gestiegen, der Digoxinspiegel liegt bei 3,1 Nanogramm pro Milliliter. Ich gehe von einer Digoxinvergiftung durch Wechselwirkung und akute Nierenfunktionsstörung aus. Ich schlage vor, Digoxin, Bisoprolol und Clarithromycin zu stoppen und den Patienten am Monitor zu überwachen.',
+      diagnose: 'Digoxinintoxikation durch Hemmung des Transporters P-Glykoprotein (Clarithromycin) und prärenale Nierenfunktionsverschlechterung.',
+      ddx: 'Myokardinfarkt (Troponin und EKG ohne Ischämiezeichen, Kontrolle nötig); reine Betablocker-Überdosis (erklärt das Gelbsehen und den hohen Digoxinspiegel nicht); Hyperkaliämie als Ursache der Bradykardie (Kalium 4,9 mmol/l, zu niedrig dafür); Gastroenteritis (kein Durchfall, erklärt den langsamen Puls nicht).',
+      vorgehen: 'Triage dringend, sofort Monitor, 12-Kanal-EKG, Zugang und Labor, weil Bradykardie mit Extrasystolen gefährlich werden kann. Der Aufnahmearzt vergleicht alle Mittel und erkennt den zeitlichen Zusammenhang. Der Oberarzt wird gleich angerufen, dazu Giftnotruf und Kardiologie. Das Kalium wird engmaschig kontrolliert, denn ein steigender Wert zeigt eine schwere Vergiftung an. In die Kurve kommen Uhrzeit der letzten Einnahme, Spiegel, EKG und abgesetzte Mittel.',
+      therapie: 'Digoxin, Bisoprolol und Clarithromycin absetzen. Vorsichtig Ringer-Acetat, damit die Niere wieder filtert. Bei Kreislaufschwäche Atropin 0,5 mg i. v., wiederholbar bis 3 mg. Digitalis-Antikörper liegen bereit: Man gibt sie bei lebensbedrohlicher Rhythmusstörung, Schock oder steigendem Kalium. Die Apixabandosis wird bei einer Clearance von 15–29 ml/min auf zweimal 2,5 mg gesenkt und nach Erholung neu geprüft. Nach drei Tagen ist der Puls 68/min, das Kreatinin 1,3 mg/dl. Der Verdacht wird als Nebenwirkung gemeldet. Im Arztbrief stehen Ursache, abgesetzte Mittel und der Hinweis: kein Clarithromycin zusammen mit Digoxin.'
+    }
+  }
 });
