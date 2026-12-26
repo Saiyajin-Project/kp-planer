@@ -600,6 +600,10 @@ function todayPlan(force) {
     const np = buildPlan(t);
     np.tasks = kept.concat(np.tasks.filter(x => !kept.some(k => k.k === x.k)));
     d.plan = np; carryNote(d); save(!force);
+  } else {
+    // Plan entstand vor dem Abgleich: auf dem anderen Gerät schon bewertete Wiederholungen sind nicht mehr fällig
+    const stale = x => { const u = x.type === 'rev' && !d.done[x.k] && S.units[x.id]; return u && u.next > t && !u.hist.some(h => h[0] === t); };
+    if (d.plan.tasks.some(stale)) { d.plan.tasks = d.plan.tasks.filter(x => !stale(x)); save(); }
   }
   return d;
 }

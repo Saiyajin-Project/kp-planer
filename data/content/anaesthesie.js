@@ -1,8 +1,8 @@
 STUDY_CONTENT.add({
   units: ['anaesthesie'],
   title: 'Allgemeinanästhesie',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-26',
+  tiefe: 'voll',
   guidelines: [
     'S1-Leitlinie Atemwegsmanagement (DGAI, AWMF 001-028, 2023)',
     'Präoperative Evaluation erwachsener Patientinnen und Patienten vor elektiven, nicht herz-thoraxchirurgischen Eingriffen (DGAI/DGCH/DGIM, 2017)',
@@ -10,6 +10,130 @@ STUDY_CONTENT.add({
     'S1-Leitlinie Therapie der malignen Hyperthermie (DGAI, AWMF 001-008, 2018)'
   ],
   sources: ['Amboss-Zusammenfassung S. 327–330', 'Lehrbuch KP Medizin S. 85–88, 281–287', 'Last Minute Pharmakologie S. 157'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Sie begleiten im Praktikum eine Anästhesistin. Sie spritzt drei Medikamente, und 40 Sekunden später atmet der Patient nicht mehr. Warum macht man das absichtlich, und was hält ihn jetzt am Leben?</p>
+<ul><li><b>Allgemeinanästhesie</b> („Vollnarkose“): Medikamente schalten Bewusstsein und Schmerz vorübergehend aus.</li>
+<li><b>Regionalanästhesie:</b> Nur ein Körperteil ist betäubt, der Patient kann wach bleiben.</li>
+<li><b>Lokalanästhesie:</b> Betäubt wird nur die Stelle des Eingriffs, z. B. für eine Hautnaht.</li>
+<li><b>Warum für Sie wichtig?</b> Sie bereiten auf Station Patienten vor und behandeln sie danach weiter. Atemweg und Narkosezwischenfälle sind beliebte Prüfungsfragen.</li></ul>
+<p class="kt"><b>Merke:</b> Die Narkose nimmt dem Patienten Atmung und Schutzreflexe. Deshalb übernimmt das Team beides, bis er wieder selbst atmet, schluckt und hustet.</p>` },
+    { h: '2. Grundlagen', html: `<p>Kein einzelnes Medikament kann alles gut. Darum kombiniert man:</p>
+<table><tr><th>Baustein</th><th>Wozu?</th><th>Beispiel</th></tr>
+<tr><td><b>Hypnose</b></td><td>Schlafen, nichts erinnern</td><td>Propofol, Sevofluran</td></tr>
+<tr><td><b>Analgesie</b></td><td>Schmerzreize und Stressreaktion dämpfen</td><td>Fentanyl, Sufentanil, Remifentanil</td></tr>
+<tr><td><b>Muskelrelaxation</b></td><td>Stimmbänder und Bauchdecke entspannen</td><td>Rocuronium, Succinylcholin</td></tr></table>
+<ul><li><b>Balancierte Anästhesie:</b> Einleitung über die Vene, danach Narkosegas plus Opioid. Das ist das häufigste Verfahren.</li>
+<li><b>Totale intravenöse Anästhesie (TIVA):</b> nur über die Vene, meist Propofol plus Remifentanil. Vorteil: weniger Übelkeit, kein Auslöser für maligne Hyperthermie.</li></ul>
+<p><b>Womit wird der Atemweg offen gehalten?</b></p>
+<ul><li><b>Gesichtsmaske:</b> für kurze Zeit, kein Aspirationsschutz.</li>
+<li><b>Larynxmaske:</b> sitzt über dem Kehlkopf; schonend, aber kein sicherer Aspirationsschutz.</li>
+<li><b>Endotrachealtubus:</b> liegt in der Luftröhre, der geblockte Cuff dichtet ab. Bester Schutz.</li></ul>
+<p class="kt"><b>Merke:</b> Narkose = Schlaf + Schmerzfreiheit + bei Bedarf Muskelentspannung. Ein Relaxans allein macht weder schläfrig noch schmerzfrei.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Was macht die Narkose mit dem Körper?</b> Aus jeder Wirkung folgt eine Vorsichtsmaßnahme:</p>
+<table><tr><th>Wirkung</th><th>Gefahr</th><th>Was man deshalb tut</th></tr>
+<tr><td>Atmung hört auf</td><td>Sauerstoff reicht nur kurz</td><td>Vorher reinen Sauerstoff atmen lassen</td></tr>
+<tr><td>Schluck- und Hustenreflex fehlen</td><td>Mageninhalt läuft in die Lunge</td><td>Nüchternheit; sonst Schnelleinleitung</td></tr>
+<tr><td>Gefäße werden weit</td><td>Blutdruck fällt</td><td>Volumen, Vasopressor bereit</td></tr>
+<tr><td>Zittern fehlt, Haut ist warm durchblutet</td><td>Patient kühlt aus</td><td>Wärmedecke, Temperatur messen</td></tr></table>
+<p><b>Präoxygenierung erklärt:</b> Normale Lungenluft enthält vor allem Stickstoff. Atmet der Patient einige Minuten reinen Sauerstoff, füllt sich die Lunge damit. So bleiben bei Atemstillstand mehrere Minuten statt etwa einer.</p>
+<p>Bei Adipositas und Schwangerschaft ist dieser Vorrat kleiner, der Verbrauch höher. Die Sättigung fällt dann besonders schnell.</p>
+<p class="kt"><b>Merke:</b> Präoxygenierung kauft Zeit für die Intubation. Sie ist der wichtigste Schutz, falls der Atemweg schwierig wird.</p>` },
+    { h: '4. Regionale Verfahren und ihre Zeichen', html: `<p>Rückenmarksnah spritzt man ein Lokalanästhetikum an die Nervenwurzeln. Der Patient spürt zuerst Wärme, dann keinen Schmerz, zuletzt kann er die Beine nicht bewegen.</p>
+<table><tr><th></th><th>Spinalanästhesie</th><th>Periduralanästhesie (PDA)</th></tr>
+<tr><td><b>Ort</b></td><td>Im Liquorraum, Lendenbereich unterhalb des Rückenmarks</td><td>Außerhalb der Dura, auch thorakal möglich</td></tr>
+<tr><td><b>Zeichen der Lage</b></td><td>Liquor tropft</td><td>Widerstand lässt plötzlich nach</td></tr>
+<tr><td><b>Beginn</b></td><td>Wenige Minuten</td><td>Etwa 15–20 Minuten</td></tr>
+<tr><td><b>Dauer</b></td><td>Einmalig, 2–4 Stunden</td><td>Über Katheter tagelang</td></tr>
+<tr><td><b>Typisch für</b></td><td>Kaiserschnitt, Hüfte, Bein</td><td>Geburt, Schmerztherapie nach großer Bauchoperation</td></tr></table>
+<ul><li><b>Blutdruckabfall:</b> Der Sympathikus wird mit betäubt, die Gefäße werden weit. Hilfe: Volumen und Vasopressor.</li>
+<li><b>Verboten</b> bei Ablehnung, Infektion der Einstichstelle, Sepsis, Hirndruck, Gerinnungsstörung, starkem Volumenmangel. Vorsicht bei schwerer Aortenstenose: Das Herz kann den Druckabfall nicht ausgleichen.</li></ul>
+<p class="kt"><b>Merke:</b> Spinal = im Liquor, schnell, einmalig. PDA = vor der Dura, langsam, mit Katheter verlängerbar.</p>` },
+    { h: '5. Anamnese', html: `<p>Das Gespräch heißt <b>Prämedikationsvisite</b>, bei geplanten Eingriffen Tage vorher in der Anästhesie-Ambulanz.</p>
+<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
+<tr><td>„Hatten Sie oder Verwandte Probleme bei einer Narkose, etwa hohes Fieber oder einen Todesfall?“</td><td>Maligne Hyperthermie ist erblich</td></tr>
+<tr><td>„War es schwierig, Sie zu beatmen? Haben Sie einen Anästhesie-Ausweis?“</td><td>Schwieriger Atemweg wiederholt sich</td></tr>
+<tr><td>„Schaffen Sie zwei Stockwerke ohne Pause?“</td><td>Reserve von Herz und Lunge</td></tr>
+<tr><td>„Haben Sie Sodbrennen, besonders im Liegen?“</td><td>Aspirationsgefahr</td></tr>
+<tr><td>„Wird Ihnen beim Autofahren schlecht? Rauchen Sie?“</td><td>Risiko für Übelkeit nach Narkose</td></tr>
+<tr><td>„Welche Medikamente nehmen Sie, auch Abnehmspritzen und Blutverdünner?“</td><td>Magenentleerung, Blutung</td></tr>
+<tr><td>„Haben Sie lockere Zähne oder eine Prothese?“</td><td>Zahnschaden, Zahn in der Lunge</td></tr>
+<tr><td>„Wann haben Sie zuletzt gegessen und getrunken?“</td><td>Direkt vor der Einleitung noch einmal fragen</td></tr></table>
+<p class="kt"><b>Merke:</b> Die Familienfrage nach Narkoseproblemen nie vergessen. Eine unauffällige frühere Narkose schließt die maligne Hyperthermie nicht aus.</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Mund öffnen lassen:</b> Weniger als etwa 3 cm (zwei Querfinger) ist ein Warnzeichen.</li>
+<li><b>Mallampati:</b> Patient sitzt, streckt die Zunge heraus, ohne „Aah“. Klasse I: alles sichtbar. Klasse IV: nur harter Gaumen.</li>
+<li><b>Hals:</b> Kopf nach hinten beugen lassen, Abstand Kinn–Schildknorpel messen. Unter 6 cm spricht für schlechte Sicht.</li>
+<li><b>Unterkiefer vorschieben</b> lassen und Zähne ansehen.</li>
+<li><b>Herz und Lunge abhören:</b> ein lautes Systolikum kann eine Aortenstenose sein.</li>
+<li><b>Venen und Rücken</b> ansehen: Zugang möglich? Haut für eine Spinalanästhesie gesund?</li></ol>
+<p>Bart, Adipositas und fehlende Zähne erschweren die <b>Maskenbeatmung</b>, weil die Maske nicht dicht sitzt.</p>
+<p class="kt"><b>Merke:</b> Kein einzelnes Zeichen sagt den schwierigen Atemweg sicher voraus. Mehrere Warnzeichen zusammen heißen: Videolaryngoskop und Oberarzt vorher dazuholen.</p>` },
+    { h: '7. Diagnostik', html: `<p>Gesunde brauchen vor kleinen Eingriffen weder Routinelabor noch EKG oder Röntgen, weil das Ergebnis nichts ändert. ASA-Klassen und Medikamentenpausen stehen im Thema „Peri- und postoperatives Management“.</p>
+<p><b>Überwachung während der Narkose:</b></p>
+<table><tr><th>Messung</th><th>Was sie zeigt</th></tr>
+<tr><td><b>Kapnographie</b> (CO₂ der Ausatemluft)</td><td>Tubus richtig? Beatmung und Kreislauf ausreichend? Normal etwa 35–45 mmHg</td></tr>
+<tr><td><b>Pulsoxymetrie</b></td><td>Sauerstoff im Blut, reagiert aber verspätet</td></tr>
+<tr><td><b>EKG, Blutdruck</b> mindestens alle 5 Minuten</td><td>Rhythmus, Kreislauf</td></tr>
+<tr><td><b>Relaxometrie</b></td><td>Wirkt das Muskelrelaxans noch?</td></tr>
+<tr><td><b>Temperatur</b></td><td>Auskühlung, spät auch maligne Hyperthermie</td></tr></table>
+<p>Vor großen Eingriffen kommen arterielle Druckmessung und zentraler Venenkatheter dazu.</p>
+<p class="kt"><b>Merke:</b> Der Beweis für den Tubus in der Luftröhre ist die CO₂-Kurve über mehrere Atemzüge. Keine Kurve heißt: Der Tubus liegt falsch, bis das Gegenteil bewiesen ist.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Das ausgeatmete CO₂ steigt, der Puls auch. Sie müssen harmlose von tödlichen Ursachen trennen:</p>
+<table class="mix"><tr><th>Ursache</th><th>Unterscheidendes Merkmal</th><th>Erste Maßnahme</th></tr>
+<tr><td><b>Zu wenig Beatmung</b></td><td>CO₂ sinkt, sobald man mehr beatmet</td><td>Gerät und Tubus prüfen</td></tr>
+<tr><td><b>Zu flache Narkose</b></td><td>Blutdruck und Puls hoch, Tränen, Schwitzen</td><td>Vertiefen, Opioid</td></tr>
+<tr><td><b>Maligne Hyperthermie</b></td><td>CO₂ steigt <b>trotz</b> mehr Beatmung, Muskeln starr, Azidose</td><td>Auslöser stoppen, Dantrolen</td></tr>
+<tr><td><b>Sepsis</b></td><td>Fieber schon vorher, Infektherd, keine Starre</td><td>Volumen, Antibiotikum</td></tr>
+<tr><td><b>CO₂ aus der Laparoskopie</b></td><td>Langsamer Anstieg nach Beginn der Gasfüllung</td><td>Beatmung anpassen</td></tr>
+<tr><td><b>Anaphylaxie</b></td><td>CO₂ <b>fällt</b> meist, Blutdruck bricht ein, Giemen, Hautrötung</td><td>Adrenalin</td></tr></table>
+<p class="kt"><b>Merke:</b> CO₂ steigt trotz verstärkter Beatmung und die Muskeln werden starr: maligne Hyperthermie. Nicht auf das Fieber warten, es kommt spät.</p>` },
+    { h: '9. Therapie: Durchführung der Narkose', html: `<p><b>Nüchternheit</b> bei geplantem Eingriff: feste Nahrung bis 6 Stunden, klare Flüssigkeit bis 2 Stunden vorher. Fettes Essen braucht länger. Langes Dursten schadet.</p>
+<p><b>Normale Einleitung</b> (Dosen für Erwachsene):</p>
+<ol><li><b>Präoxygenierung:</b> dichte Maske, 100 % Sauerstoff, mindestens 3–4 Minuten.</li>
+<li><b>Opioid:</b> z. B. Fentanyl 1–3 µg/kg.</li>
+<li><b>Hypnotikum:</b> Propofol 1,5–2,5 mg/kg, bei Alten und Kranken weniger, weil der Blutdruck fällt.</li>
+<li><b>Maskenbeatmung</b> prüfen, dann <b>Rocuronium</b> 0,6 mg/kg.</li>
+<li><b>Laryngoskopie und Intubation</b>, Cuff blocken, CO₂-Kurve ansehen, beide Lungen abhören, Tubus fixieren.</li></ol>
+<p><b>Schnelleinleitung (Rapid Sequence Induction, RSI)</b> bei vollem Magen: Ileus, akutes Abdomen, Notfall, Erbrechen, Schwangerschaft etwa ab der 20. Woche.</p>
+<table><tr><th>Anders als normal</th><th>Warum?</th></tr>
+<tr><td>Magen über Sonde absaugen, starker Sauger bereit</td><td>Weniger Inhalt, der hochkommen kann</td></tr>
+<tr><td>Rocuronium 1–1,2 mg/kg oder Succinylcholin 1–1,5 mg/kg</td><td>Intubation nach etwa einer Minute möglich</td></tr>
+<tr><td>Keine Maskenbeatmung dazwischen, außer die Sättigung droht zu fallen</td><td>Luft im Magen fördert Erbrechen</td></tr>
+<tr><td>Videolaryngoskop von Anfang an</td><td>Erster Versuch soll gelingen</td></tr></table>
+<ul><li><b>Succinylcholin nicht</b> bei Hyperkaliämie, Verbrennung nach den ersten Tagen, Lähmung, Muskeldystrophie oder Anlage zur malignen Hyperthermie.</li>
+<li><span class="tag new">NEU</span> <b>Krikoiddruck</b> hat laut Leitlinie 2023 keinen Stellenwert mehr.</li></ul>
+<p><b>Ausleitung:</b> Extubiert wird, wenn der Patient wach ist, selbst atmet, schluckt und hustet, warm und kreislaufstabil ist. Die Relaxometrie muss Erholung zeigen, sonst hilft Sugammadex oder Neostigmin.</p>
+<p class="kt"><b>Merke:</b> Reihenfolge normal: Sauerstoff, Opioid, Hypnotikum, Maske, Relaxans, Tubus. Bei der RSI fällt die Maskenbeatmung weg.</p>
+<p class="kt"><b>Merke:</b> Voller Magen heißt RSI. Schwanger, Ileus, Notfall oder unklar zählt als nicht nüchtern.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Aufklärung</b> durch die Anästhesie, mündlich, mit Bogen und Unterschrift, rechtzeitig vor dem Eingriff. Der Chirurg klärt nur über seine Operation auf.</li>
+<li><b>Station:</b> Pflege prüft Armband, Einwilligung, Nüchternheit, Prothesen und Schmuck.</li>
+<li><b>Schleuse und Einleitungsraum:</b> Sign-in mit Name, Geburtsdatum, Eingriff, Seite, Allergien. Monitor, Venenzugang.</li>
+<li><b>Team-Time-out</b> im Saal vor dem Schnitt.</li>
+<li><b>Narkoseprotokoll:</b> Vitalwerte, Medikamente mit Uhrzeit, Atemweg und Besonderheiten.</li>
+<li><b>Aufwachraum:</b> Atmung, Kreislauf, Schmerz, Übelkeit. Mündliche Übergabe an die Pflege der Station.</li></ol>
+<p><b>Patientengerecht:</b> „Sie schlafen über ein Medikament in der Vene ein und spüren nichts. Während Sie schlafen, beatmen wir Sie. Danach kann der Hals kratzen, und manchen ist übel. Ich bin die ganze Zeit bei Ihnen.“</p>
+<p><b>Oberarzt vorher anrufen</b> bei erwartet schwierigem Atemweg, ASA 4, Verdacht auf maligne Hyperthermie oder instabilem Notfall.</p>
+<p class="kt"><b>Merke:</b> Anästhesie und Chirurgie klären getrennt auf. Ohne gültige Einwilligung keine geplante Narkose.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<p>Zweimal Laryngoskopie, keine Sicht, die Maske bringt keine Luft hinein, Sättigung 78 % und fallend. Was nun?</p>
+<ol><li><b>Hilfe rufen</b>, 100 % Sauerstoff, Lagerung verbessern, Videolaryngoskop.</li>
+<li><b>Larynxmaske</b> einlegen. Höchstens zwei direkte Versuche, weil der Kehlkopf zuschwillt.</li>
+<li><b>Keine Oxygenierung möglich:</b> Koniotomie, also Schnitt durch das Band zwischen Schild- und Ringknorpel. Nicht auf den Herzstillstand warten.</li></ol>
+<table><tr><th>Notfall</th><th>Handeln und Warum</th></tr>
+<tr><td><b>Maligne Hyperthermie</b></td><td>Gas und Succinylcholin stoppen, Hilfe, 100 % Sauerstoff mit hohem Fluss, <b>Dantrolen 2,5 mg/kg</b> sofort und wiederholt, kühlen, Kalium senken</td></tr>
+<tr><td><b>Aspiration</b></td><td>Kopf tief, absaugen, intubieren. Antibiotikum nicht vorbeugend</td></tr>
+<tr><td><b>Laryngospasmus</b></td><td>Reiz entfernen, Sauerstoff mit Druck, Propofol; notfalls Succinylcholin</td></tr>
+<tr><td><b>Lokalanästhetika-Vergiftung</b></td><td>Metallgeschmack, Krampf, Arrhythmie: Zufuhr stoppen, <b>Lipidemulsion 20 %</b> 1,5 ml/kg i.v.</td></tr>
+<tr><td><b>Epidurales Hämatom</b></td><td>Neue Beinschwäche nach Spinal oder PDA: sofort MRT, Operation in Stunden</td></tr></table>
+<p><b>Häufig, aber meist harmlos:</b> Übelkeit und Erbrechen (PONV), Halsschmerz, Frieren. Der Apfel-Score schätzt das PONV-Risiko: weiblich, Nichtraucher, frühere PONV oder Reisekrankheit, Opioide danach.</p>
+<p class="kt"><b>Merke:</b> Niemand stirbt, weil die Intubation misslingt, sondern weil die Oxygenierung misslingt. Geht nichts mehr hinein: Koniotomie.</p>
+<p class="kt"><b>Merke:</b> Maligne Hyperthermie: Auslöser weg, Dantrolen sofort 2,5 mg/kg, kühlen, Intensivstation.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst „Narkose“:</b> Prämedikation → Aufklärung → Sign-in → Monitor → Präoxygenierung → Einleitung → Tubuskontrolle → Aufrechterhaltung → Extubation → Aufwachraum.</p>
+<ul><li>„Warum wird nüchtern operiert?“ – Ohne Schutzreflexe kann Mageninhalt in die Lunge laufen.</li>
+<li>„Woran erkennen Sie die richtige Tubuslage?“ – Sicher nur an der CO₂-Kurve oder an der Sicht. Abhören allein genügt nicht.</li>
+<li>„Warum keine Spinalanästhesie bei Hirndruck?“ – Der Liquorverlust kann das Gehirn einklemmen.</li></ul>
+<p><b>Häufige Fehler:</b> Familienanamnese vergessen, Notfallpatienten als nüchtern ansehen, bei maligner Hyperthermie auf Fieber warten.</p>
+<p class="kt"><b>Merke:</b> Bei jeder Narkosefrage zuerst den Atemweg nennen, dann den Kreislauf, dann alles andere.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ASA</dt><dd>Risikoklassen vor der Narkose (American Society of Anesthesiologists)</dd><dt>CO₂</dt><dd>Kohlendioxid</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>i.v.</dt><dd>intravenös, in die Vene</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>PDA</dt><dd>Periduralanästhesie</dd><dt>PONV</dt><dd>Übelkeit und Erbrechen nach der Operation</dd><dt>RSI</dt><dd>Rapid Sequence Induction, Schnelleinleitung</dd><dt>TIVA</dt><dd>totale intravenöse Anästhesie</dd></dl>` }
+  ],
   summary: [
     { h: 'Definition & Komponenten', points: [
       'Allgemeinanästhesie = reversible, medikamentös herbeigeführte Ausschaltung von Bewusstsein und Schmerzempfinden mit Dämpfung vegetativer Reflexe',
@@ -29,7 +153,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Ablauf: Einleitung bis Extubation', points: [
       'Monitoring: EKG, nicht invasiver Blutdruck, SpO₂, Kapnographie, ggf. Relaxometrie, Temperatur; sicherer i. v.-Zugang; Team-Time-out',
-      'Präoxygenierung mit 100 % O₂ über dicht sitzende Maske (ca. 3–5 min, bis endtidale O₂-Konzentration > 90 %) → Opioid → Hypnotikum → Maskenbeatmung → Muskelrelaxans → Laryngoskopie und Intubation',
+      'Präoxygenierung mit 100 % O₂ über dicht sitzende Maske (mindestens 3–4 min, möglichst bis endtidale O₂-Konzentration > 90 %) → Opioid → Hypnotikum → Maskenbeatmung → Muskelrelaxans → Laryngoskopie und Intubation',
       'Intubation: Kopf in Schnüffelposition, Laryngoskop in der linken Hand, Zunge nach links, Tubus mit rechts durch die Stimmritze, Cuff blocken, Lage prüfen, fixieren; Tubusgröße (Innendurchmesser) Frauen ca. 7,0–7,5 mm, Männer ca. 8,0–8,5 mm',
       'Monitoring-Stufen: Basis (EKG, nicht invasiver Blutdruck, SpO₂, Kapnometrie, Narkosegasmessung, Temperatur); erweitert bei großen Eingriffen (invasive arterielle Druckmessung, ZVK, BGA); speziell z. B. Herzchirurgie/Polytrauma (PiCCO, Pulmonalarterienkatheter, Hirndruckmessung)',
       'Lagekontrolle: sicher = Kapnographie (CO₂-Kurve über mehrere Atemzüge) bzw. Sicht der Tubuspassage; unsicher = Thoraxbewegung, Auskultation, beschlagener Tubus',
@@ -37,10 +161,10 @@ STUDY_CONTENT.add({
       'Extubationskriterien: wach und kooperativ, suffiziente Spontanatmung, Schutzreflexe vorhanden, Relaxanswirkung beendet (Relaxometrie), stabiler Kreislauf, Normothermie; danach Aufwachraum'
     ] },
     { h: 'Rapid Sequence Induction (RSI)', points: [
-      'Indikation: nicht nüchterne bzw. aspirationsgefährdete Patienten – Notfall-OP, Ileus, akutes Abdomen, obere GI-Blutung, Schwangerschaft ab 2. Trimenon, ausgeprägter Reflux, Polytrauma',
+      'Indikation: nicht nüchterne bzw. aspirationsgefährdete Patienten – Notfall-OP, Ileus, akutes Abdomen, obere GI-Blutung, Schwangerschaft ab 2. Trimenon (etwa ab der 20. Woche), ausgeprägter Reflux, Polytrauma',
       'Vorbereitung: großlumige Absaugung bereit, Oberkörper erhöht, vorhandene Magensonde absaugen; gründliche Präoxygenierung; Säureschutz z. B. Natriumcitrat p. o. kurz vorher (wirkt sofort) bzw. Protonenpumpenhemmer',
       'Zügige Gabe von Opioid, Hypnotikum und schnell wirkendem Muskelrelaxans: Succinylcholin 1–1,5 mg/kgKG oder Rocuronium 1–1,2 mg/kgKG (antagonisierbar mit Sugammadex)',
-      'Intubation ohne Zwischenbeatmung (bei Hypoxiegefahr sanfte Maskenbeatmung mit niedrigem Druck zulässig); Krikoiddruck wird nicht mehr routinemäßig empfohlen'
+      'Intubation ohne Zwischenbeatmung (bei Hypoxiegefahr sanfte Maskenbeatmung mit niedrigem Druck zulässig); Krikoiddruck hat laut DGAI 2023 keinen Stellenwert mehr'
     ] },
     { h: 'Komplikationen', points: [
       'Atemweg: schwierige Intubation/Maskenbeatmung → Algorithmus mit Videolaryngoskop und supraglottischem Atemweg; „cannot intubate, cannot oxygenate“ → Koniotomie; Fehlintubation (ösophageal) erkennen mit Kapnographie',
@@ -65,16 +189,33 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Krikoiddruck (Sellick-Manöver) bei der RSI wird nicht mehr routinemäßig empfohlen; bei Hypoxiegefahr ist eine vorsichtige Zwischenbeatmung erlaubt.', ref: 'S1-Leitlinie Atemwegsmanagement (DGAI 2023)' },
-    { text: 'Präoperativ keine routinemäßigen Labor-, EKG- oder Röntgenuntersuchungen bei gesunden Patienten; Untersuchungen nur nach Anamnese und Eingriff.', ref: 'DGAI/DGCH/DGIM 2017' }
+    { text: 'Krikoiddruck (Sellick-Manöver) hat bei der RSI keinen Stellenwert mehr; bei Hypoxiegefahr ist eine vorsichtige Zwischenbeatmung erlaubt.', ref: 'S1-Leitlinie Atemwegsmanagement (DGAI 2023)' },
+    { text: 'Präoperativ keine routinemäßigen Labor-, EKG- oder Röntgenuntersuchungen bei gesunden Patienten; Untersuchungen nur nach Anamnese und Eingriff.', ref: 'DGAI/DGCH/DGIM 2017' },
+    { text: 'Das Lehrbuch nennt für die Kontrolle der Tubuslage an einer Stelle nur das Abhören von Magen und Lunge. Verlangt wird die Kapnographie; Abhören dient dazu, eine zu tiefe Lage zu erkennen.', ref: 'S1-Leitlinie Atemwegsmanagement (DGAI 2023)' },
+    { text: 'Klare Flüssigkeit kurz vor Ablauf der 2 Stunden: Die europäische Arbeitsgruppe rät, einen Eingriff nicht allein deshalb abzusagen, und warnt vor unnötig langem Dursten. Eine neue Leitlinie für Erwachsene ist angekündigt.', ref: 'ESAIC-Arbeitsgruppe Nüchternheit; ESAIC 2011' },
+    { text: 'Adipositas allein ist laut Leitlinie keine Pflichtindikation für eine RSI, wenn sonst kein Aspirationsrisiko besteht.', ref: 'S1-Leitlinie Atemwegsmanagement (DGAI 2023)' }
   ],
+  fall: {
+    titel: 'Appendektomie in der Nacht: Das CO₂ steigt und steigt',
+    grund: 'Herr L., 24 Jahre, kommt um 23 Uhr mit akuter Appendizitis zur dringlichen laparoskopischen Operation; Sie begleiten die Anästhesistin.',
+    anamnese: 'Prämedikation in der Notaufnahme: „Hatten Sie schon eine Narkose?“ – Nein, noch nie. „Gab es in der Familie Probleme bei einer Narkose?“ – Er weiß es nicht; ein Onkel sei jung „bei einer Operation gestorben“. „Wann haben Sie gegessen?“ – Um 18 Uhr, danach dreimal erbrochen. „Nehmen Sie Medikamente, haben Sie Allergien?“ – Nein. „Schaffen Sie zwei Stockwerke?“ – Problemlos, er spielt Fußball. Der Hinweis auf den Onkel wird zunächst nicht weiterverfolgt.',
+    befunde: 'Gewicht 80 kg, Größe 182 cm. Blutdruck 128/76 mmHg, Puls 96/min, SpO₂ 98 %, Temperatur 37,9 °C. Mundöffnung normal, Mallampati I, Hals gut beweglich, Zähne fest. Herz und Lunge unauffällig. Druckschmerz im rechten Unterbauch. Risikoklasse ASA 1E.',
+    diagnostik: 'Einleitung als RSI, Tubuslage mit CO₂-Kurve gesichert, Narkose mit Sevofluran. 40 Minuten später: endtidales CO₂ 38 → 62 mmHg, obwohl die Beatmung schon erhöht wurde. Puls 142/min, Arme und Kiefer starr, Temperatur 38,4 °C. Arterielle Blutgasanalyse: pH 7,10, pCO₂ 68 mmHg, Base Excess −8 mmol/l, Laktat 5,2 mmol/l, Kalium 6,1 mmol/l. CK 1.200 U/l (der Gipfel kommt erst nach Stunden), der Urin wird dunkler.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Herrn L., 24 Jahre, vorstellen, der sich mit akuter Appendizitis vorgestellt hat und in Allgemeinanästhesie laparoskopisch operiert wurde. Wegen Erbrechen und Notfall wurde eine Rapid Sequence Induction durchgeführt, die Narkose lief mit Sevofluran. Nach 40 Minuten stieg das endtidale CO₂ trotz gesteigerter Beatmung auf 62 mmHg, dazu kamen Tachykardie, Muskelstarre, gemischte Azidose und Hyperkaliämie. Rückblickend ist ein Onkel jung bei einer Operation verstorben. Ich gehe von einer malignen Hyperthermie aus. Wir haben Sevofluran sofort beendet, Dantrolen gegeben und verlegen ihn auf die Intensivstation.',
+      diagnose: 'Maligne Hyperthermie unter Sevofluran bei Appendektomie',
+      ddx: 'Sepsis bei Appendizitis (Fieber vorher möglich, erklärt aber keine Starre und keinen so schnellen CO₂-Anstieg); CO₂-Aufnahme durch die Laparoskopie (steigt langsam und sinkt bei mehr Beatmung); zu flache Narkose (keine Azidose, kein hohes Kalium); Fehler am Beatmungsgerät (CO₂ normalisiert sich beim Wechsel); thyreotoxische Krise (Vorgeschichte, keine Muskelstarre).',
+      vorgehen: 'Vor der Operation: Er gilt trotz fünf Stunden Abstand als nicht nüchtern, weil Schmerz und Entzündung den Magen lähmen. Deshalb Magensonde absaugen, 4 Minuten Präoxygenierung, Fentanyl, Propofol, Rocuronium 1,2 mg/kg, Intubation mit Videolaryngoskop ohne Maskenbeatmung. Der Todesfall in der Familie hätte die Nachfrage „Weiß jemand, woran?“ und vorsichtshalber eine Narkose ohne Auslöser gerechtfertigt. In der Krise: 1. „Verdacht auf maligne Hyperthermie“ laut sagen, Oberarzt und zweites Team rufen, weil das Auflösen von Dantrolen Hände braucht. 2. Verdampfer vom Gerät nehmen, 100 % Sauerstoff mit hohem Frischgasfluss, Beatmung etwa verdoppeln. 3. Propofol statt Gas. 4. Chirurg beendet den Eingriff so rasch wie möglich. 5. Arterie und zweiter Zugang, Blutgase wiederholt. Alles wird mit Uhrzeit dokumentiert.',
+      therapie: 'Dantrolen 2,5 mg/kg = 200 mg i.v., das sind 10 klassische Ampullen zu 20 mg, jede in 60 ml Wasser für Injektionszwecke gelöst; wiederholen, bis CO₂, Puls und Starre zurückgehen. Hyperkaliämie: Calcium, Insulin mit Glukose. Keine Calciumantagonisten zusammen mit Dantrolen, weil Kalium und Kreislauf entgleisen können. Kühlen bis etwa 38,5 °C, dann aufhören, damit er nicht auskühlt. Viel Volumen, Urin mindestens 1–2 ml/kg pro Stunde wegen Myoglobin. Mindestens 24 Stunden Intensivstation, weil die Krise zurückkommen kann. Danach Gespräch mit Patient und Familie, Notfallausweis, Test in einem Zentrum für maligne Hyperthermie, Warnhinweis im Arztbrief.'
+    }
+  },
   notes: {
     'BGA': 'Blutgasanalyse: pH, pO₂, pCO₂, Base Excess, Laktat, Elektrolyte aus arteriellem Blut in Minuten.',
     'HWS': 'Halswirbelsäule; ihre Beweglichkeit (Kopf überstrecken) ist für die direkte Laryngoskopie wichtig.',
     'ZNS': 'Zentralnervensystem (Gehirn und Rückenmark); reagiert bei Lokalanästhetika-Vergiftung zuerst.',
     'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene mit Spitze vor dem rechten Vorhof, für Katecholamine und venenreizende Lösungen.',
-    'Mallampati': 'Einteilung, wie viel vom Rachen man bei geöffnetem Mund sieht. Je weniger sichtbar, desto größer meist die Zunge im Verhältnis zum Rachen und desto schwieriger die Laryngoskopie.',
-    'thyreomentaler Abstand': 'Abstand von der Kinnspitze zum Schildknorpel bei überstrecktem Kopf; unter etwa 6 cm (3 Querfinger) spricht für eine schwierige Sicht auf den Kehlkopf.',
+    'Mallampati': 'Einteilung nach der Sichtbarkeit von Gaumenbogen und Zäpfchen bei geöffnetem Mund und herausgestreckter Zunge. Je weniger man sieht (Klasse III–IV), desto schwieriger die Intubation.',
+    'thyreomentaler Abstand': 'Abstand vom Schildknorpel zur Kinnspitze bei überstrecktem Kopf. Unter etwa 6 cm spricht für schwierige Intubation.',
     'Anästhesie-Ausweis': 'Ausweis, den der Patient behält: dokumentiert z. B. schwierigen Atemweg und wie er gelöst wurde, Unverträglichkeiten oder maligne Hyperthermie – damit die nächste Narkose vorbereitet ist.',
     'Schnüffelposition': 'Kopf auf einem flachen Kissen leicht erhöht und im Atlantookzipitalgelenk überstreckt, wie beim Riechen an einer Blume. Bringt Mund-, Rachen- und Kehlkopfachse in eine Linie.',
     'Cuff': 'Aufblasbare Manschette am Tubusende. Sie dichtet die Trachea ab, damit die Beatmung nicht entweicht und Mageninhalt nicht in die Lunge läuft.',
@@ -97,9 +238,7 @@ STUDY_CONTENT.add({
     'Disposition': 'Veranlagung, hier: angeborene Anfälligkeit für maligne Hyperthermie.',
     'Larynxmaske': 'Atemwegshilfe, die über dem Kehlkopfeingang abdichtet. Schonender als Intubation, schützt aber nicht sicher vor Aspiration.',
     'Endotrachealtubus': 'Beatmungsschlauch in der Luftröhre mit Blockmanschette. Sicherer Schutz vor Aspiration.',
-    'Mallampati': 'Einteilung nach der Sichtbarkeit von Gaumenbogen und Zäpfchen bei geöffnetem Mund und herausgestreckter Zunge. Je weniger man sieht (Klasse III–IV), desto schwieriger die Intubation.',
     'Kopfreklination': 'Fähigkeit, den Kopf nach hinten zu beugen. Eingeschränkt (z. B. bei Morbus Bechterew) erschwert sie die Intubation.',
-    'thyreomentaler Abstand': 'Abstand vom Schildknorpel zur Kinnspitze bei überstrecktem Kopf. Unter etwa 6 cm spricht für schwierige Intubation.',
     'Zusatzbefunde': 'Labor, EKG oder Röntgen vor der OP. Bei Gesunden ändern sie das Vorgehen nicht, deshalb nur gezielt.',
     'moribund': 'Sterbend: Der Patient überlebt ohne Operation wahrscheinlich nicht.',
     'Nüchternheit': 'Leerer Magen vor der Narkose, damit bei aufgehobenen Schutzreflexen nichts in die Lunge gelangt.',
@@ -151,7 +290,20 @@ STUDY_CONTENT.add({
     'SpO₂': 'Pulsoxymetrisch gemessene Sauerstoffsättigung.',
     'TIVA': 'Totale intravenöse Anästhesie: Narkose nur mit Medikamenten über die Vene, ohne Narkosegas.',
     'etCO₂': 'Endtidales CO₂: Kohlendioxid am Ende der Ausatmung. Ein unerklärter Anstieg ist das früheste Zeichen der malignen Hyperthermie.',
-    'kgKG': 'Kilogramm Körpergewicht.'
+    'kgKG': 'Kilogramm Körpergewicht.',
+    'Prämedikationsvisite': 'Gespräch und Untersuchung durch die Anästhesie vor dem Eingriff: Risiken erkennen, Verfahren wählen, aufklären, Einwilligung holen. Der Name stammt vom früher üblichen Beruhigungsmittel vor der Narkose.',
+    'Vasopressor': 'Medikament, das Gefäße verengt und den Blutdruck hebt, z. B. Noradrenalin oder Cafedrin/Theodrenalin.',
+    'Koniotomie': 'Notfallschnitt durch das Band zwischen Schild- und Ringknorpel, um einen dünnen Tubus einzuführen. Letzter Ausweg, wenn weder Maske noch Larynxmaske noch Tubus Sauerstoff in die Lunge bringen.',
+    'Kapnographie': 'Messung und Kurve des CO₂ in der Ausatemluft. Aus der Speiseröhre kommt kein dauerhaftes CO₂, darum beweist die Kurve die richtige Tubuslage.',
+    'Blutpatch': 'Eigenes Blut wird neben die Punktionsstelle in den Periduralraum gespritzt und dichtet das Loch in der Dura ab.',
+    'Sign-in': 'Erster Teil der Sicherheits-Checkliste, vor der Narkose: Patient, Eingriff, Seite, Einwilligung, Allergien, Atemweg.',
+    'CO₂': 'Kohlendioxid: entsteht im Stoffwechsel und wird abgeatmet.',
+    'DGAI-Leitlinie': 'Leitlinie der Deutschen Gesellschaft für Anästhesiologie und Intensivmedizin.',
+    'Sevofluran': 'Narkosegas, das eingeatmet und wieder ausgeatmet wird. Es riecht mild und eignet sich deshalb auch zur Einleitung über die Maske, etwa bei Kindern. Wichtig für die Prüfung: Es kann eine maligne Hyperthermie auslösen.',
+    'Neostigmin': 'Hemmt den Abbau von Acetylcholin und hebt so die Wirkung von Muskelrelaxanzien wie Rocuronium auf. Weil Acetylcholin auch das Herz bremst, gibt man es zusammen mit einem Mittel wie Glycopyrronium oder Atropin.',
+    'Ausleitung': 'Ende der Narkose: Die Narkosemittel werden gestoppt, der Patient atmet wieder selbst, wird wach und extubiert. Neben der Einleitung ist das die gefährlichste Phase, zum Beispiel wegen Laryngospasmus oder Restlähmung.',
+    'Maskenbeatmung': 'Der Arzt drückt eine Maske dicht auf Mund und Nase und beatmet mit einem Beutel. Sie überbrückt die Zeit bis zum Tubus. Gelingt weder Maske noch Tubus, ist das ein lebensbedrohlicher Notfall.',
+    'Muskeldystrophie': 'Erbliche Krankheit, bei der Muskelfasern nach und nach zerfallen, z. B. Typ Duchenne. Succinylcholin kann hier plötzlich sehr viel Kalium aus dem Muskel freisetzen, bis zum Herzstillstand.'
   },
   flashcards: [
     { q: 'Komponenten der Allgemeinanästhesie?', a: 'Hypnose, Analgesie, Muskelrelaxation, Reflexdämpfung.' },
@@ -167,15 +319,36 @@ STUDY_CONTENT.add({
     { q: 'Unterschied Spinal- und Periduralanästhesie?', a: 'Spinal: in den Liquorraum, schneller, dichter Block, meist ohne Katheter. PDA: außerhalb der Dura, langsamer, über Katheter verlängerbar.' },
     { q: 'Spezifisches Antidot bei schwerer Lokalanästhetika-Intoxikation?', a: 'Lipidemulsion 20 % i. v.' },
     { q: 'Leitsymptom eines epiduralen Hämatoms nach rückenmarksnaher Anästhesie?', a: 'Neue oder zunehmende Beinschwäche/Taubheit, ggf. Rückenschmerz und Blasenstörung → sofort MRT.' },
-    { q: 'Faktoren des Apfel-Scores?', a: 'Weiblich, Nichtraucher, PONV/Reisekrankheit in der Vorgeschichte, postoperative Opioide.' }
+    { q: 'Faktoren des Apfel-Scores?', a: 'Weiblich, Nichtraucher, PONV/Reisekrankheit in der Vorgeschichte, postoperative Opioide.' },
+    { q: 'Warum präoxygeniert man vor der Einleitung?', a: 'Sauerstoff ersetzt den Stickstoff in der Lunge; so bleiben bei Atemstillstand mehrere Minuten bis zum Sättigungsabfall.' },
+    { q: 'Wie lange und womit wird präoxygeniert?', a: 'Mindestens 3–4 Minuten 100 % Sauerstoff über eine dicht sitzende Maske; in Eile acht tiefe Atemzüge in einer Minute.' },
+    { q: 'Reihenfolge der normalen Narkoseeinleitung?', a: 'Sauerstoff, Opioid, Hypnotikum, Maskenbeatmung, Relaxans, Intubation, CO₂-Kurve.' },
+    { q: 'Was ist bei der RSI anders?', a: 'Magen absaugen, schnelles Relaxans in hoher Dosis, keine Maskenbeatmung dazwischen, Videolaryngoskop.' },
+    { q: 'Rocuronium-Dosis bei normaler Einleitung und bei RSI?', a: 'Etwa 0,6 mg/kg normal, 1–1,2 mg/kg bei RSI.' },
+    { q: 'Welche Rolle hat der Krikoiddruck heute?', a: 'Keine mehr: Laut DGAI-Leitlinie 2023 schützt er nicht verlässlich vor Aspiration.' },
+    { q: 'Wie viele direkte Laryngoskopieversuche sind höchstens erlaubt, und warum?', a: 'Zwei. Jeder weitere Versuch lässt den Atemweg anschwellen und erhöht die Gefahr von Hypoxie und Aspiration.' },
+    { q: 'Weder Intubation noch Oxygenierung gelingt. Was jetzt?', a: 'Koniotomie: Schnitt durch das Band zwischen Schild- und Ringknorpel.' },
+    { q: 'Warum fällt der Blutdruck nach einer Spinalanästhesie?', a: 'Der Sympathikus wird mitbetäubt, die Gefäße werden weit. Hilfe: Volumen und Vasopressor.' },
+    { q: 'Kopfschmerz im Stehen zwei Tage nach Spinalanästhesie?', a: 'Postpunktioneller Kopfschmerz durch Liquorverlust; bei anhaltenden Beschwerden Blutpatch.' },
+    { q: 'Warum gibt man bei maligner Hyperthermie Dantrolen?', a: 'Es bremst die Calciumfreisetzung im Muskel und beendet so Starre, Hitze und CO₂-Bildung.' },
+    { q: 'Dosis der Lipidemulsion 20 % bei Lokalanästhetika-Vergiftung?', a: '1,5 ml/kg i.v. als Bolus, danach Infusion mit 15 ml/kg pro Stunde.' }
   ],
   pruefung: [
     { q: 'Wie läuft eine Narkoseeinleitung bei einem elektiven Patienten ab?', a: 'Nach Identitätsprüfung, Team-Time-out und Anschluss des Monitorings mit EKG, Blutdruck und Pulsoxymetrie lege ich einen sicheren venösen Zugang. Ich präoxygeniere über eine dicht sitzende Maske mit 100 % Sauerstoff. Dann gebe ich ein Opioid, zum Beispiel Fentanyl, und ein Hypnotikum wie Propofol, prüfe die Maskenbeatmung und relaxiere mit Rocuronium. Danach intubiere ich, kontrolliere die Tubuslage mit der Kapnographie und durch Auskultation und führe die Narkose zum Beispiel mit Sevofluran weiter.' },
     { q: 'Ein Patient mit Ileus muss notfallmäßig operiert werden. Was beachten Sie bei der Narkose?', a: 'Der Patient gilt als nicht nüchtern und hat ein hohes Aspirationsrisiko, deshalb wähle ich eine Rapid Sequence Induction. Vorher sauge ich über eine Magensonde ab, lagere den Oberkörper hoch und halte eine großlumige Absaugung bereit. Nach gründlicher Präoxygenierung gebe ich Opioid, Hypnotikum und ein schnell wirkendes Relaxans wie Rocuronium in hoher Dosis oder Succinylcholin und intubiere ohne Zwischenbeatmung, außer es droht eine Hypoxie. Die Tubuslage sichere ich sofort mit der Kapnographie.' },
-    { q: 'Während der Narkose steigen etCO₂ und Herzfrequenz stark an. Woran denken Sie?', a: 'Neben zu flacher Narkose, Sepsis oder Hypoventilation muss ich an eine maligne Hyperthermie denken, besonders nach Gabe eines volatilen Anästhetikums oder Succinylcholin. Ich stoppe sofort die Triggersubstanz, rufe Hilfe, beatme mit 100 % Sauerstoff und hohem Frischgasfluss und gebe Dantrolen 2,5 mg pro kg intravenös. Ich kühle den Patienten, kontrolliere BGA, Kalium und CK und behandle Hyperkaliämie und Azidose. Die Operation wird möglichst rasch beendet, die Narkose triggerfrei fortgeführt, und der Patient kommt auf die Intensivstation.' }
+    { q: 'Während der Narkose steigen etCO₂ und Herzfrequenz stark an. Woran denken Sie?', a: 'Neben zu flacher Narkose, Sepsis oder Hypoventilation muss ich an eine maligne Hyperthermie denken, besonders nach Gabe eines volatilen Anästhetikums oder Succinylcholin. Ich stoppe sofort die Triggersubstanz, rufe Hilfe, beatme mit 100 % Sauerstoff und hohem Frischgasfluss und gebe Dantrolen 2,5 mg pro kg intravenös. Ich kühle den Patienten, kontrolliere BGA, Kalium und CK und behandle Hyperkaliämie und Azidose. Die Operation wird möglichst rasch beendet, die Narkose triggerfrei fortgeführt, und der Patient kommt auf die Intensivstation.' },
+    { q: 'Was fragen und untersuchen Sie in der Prämedikationsvisite?', a: 'Ich frage nach früheren Narkosen und nach Narkosezwischenfällen in der Familie, nach Vorerkrankungen, Belastbarkeit, Medikamenten, Allergien, Reflux und Blutungsneigung. Dann beurteile ich den Atemweg mit Mundöffnung, Mallampati, Beweglichkeit des Halses, Abstand zwischen Kinn und Schildknorpel und Zahnstatus. Ich höre Herz und Lunge ab und lege die ASA-Klasse fest. Zusatzuntersuchungen ordne ich nur an, wenn Anamnese oder Eingriff sie begründen. Zum Schluss erkläre ich Verfahren, Risiken, Alternativen und Nüchternheit und hole die schriftliche Einwilligung ein.' },
+    { q: 'Sie können einen Patienten nach der Einleitung nicht intubieren. Wie gehen Sie vor?', a: 'Ich rufe sofort Hilfe, denn das Wichtigste ist die Oxygenierung, nicht der Tubus. Ich beatme mit der Maske und 100 Prozent Sauerstoff, verbessere die Lagerung und nehme ein Videolaryngoskop. Direkte Versuche begrenze ich auf zwei. Gelingt es nicht, lege ich eine Larynxmaske ein; ist die Oxygenierung gut, prüfe ich, ob der Patient wieder aufwachen kann. Kann ich weder intubieren noch oxygenieren, mache ich ohne Zögern eine Koniotomie. Später stelle ich einen Anästhesie-Ausweis aus.' },
+    { q: 'Erklären Sie den Unterschied zwischen Spinal- und Periduralanästhesie. Wann ist beides verboten?', a: 'Bei der Spinalanästhesie spritze ich das Lokalanästhetikum in den Liquorraum, sie wirkt nach wenigen Minuten sehr dicht und meist nur einmalig. Bei der Periduralanästhesie liegt das Mittel vor der Dura; sie wirkt langsamer, lässt sich aber über einen Katheter tagelang fortführen. Beide senken den Blutdruck, weil der Sympathikus mitbetäubt wird. Verboten sind sie bei Ablehnung, Infektion der Einstichstelle, Sepsis, erhöhtem Hirndruck, Gerinnungsstörung und ausgeprägtem Volumenmangel. Bei schwerer Aortenstenose bin ich sehr zurückhaltend.' },
+    { q: 'Ein Patient hat am Abend nach Entfernung des Periduralkatheters schwache Beine. Was tun Sie?', a: 'Ich denke sofort an ein epidurales Hämatom, das das Rückenmark zusammendrückt. Ich untersuche Kraft, Gefühl, Reflexe und Blasenfunktion und dokumentiere die Uhrzeit. Ich stoppe die Gerinnungshemmer und nehme Gerinnung und Thrombozyten ab. Gleichzeitig informiere ich Oberarzt, Anästhesie und Neurochirurgie und veranlasse ein sofortiges MRT. Bestätigt sich das Hämatom, muss innerhalb weniger Stunden entlastet werden, sonst bleibt die Lähmung.' }
   ],
   mcqs: [
     { q: 'Was ist eine Kontraindikation für eine Spinalanästhesie?', options: ['Alter über 80 Jahre', 'Infektion an der Einstichstelle', 'Leichtes Asthma bronchiale', 'Nichtnüchternheit bei Notfall-Sectio'], answer: 1, explain: 'B richtig: Keime könnten in den Liquorraum verschleppt werden. A falsch: Alter allein ist keine Kontraindikation. C falsch: eher Vorteil, da Atemweg nicht instrumentiert wird. D falsch: gerade bei Sectio wird die Spinalanästhesie wegen des Aspirationsrisikos einer Narkose oft bevorzugt.' },
-    { q: 'Welches Medikament kann eine maligne Hyperthermie auslösen?', options: ['Propofol', 'Sevofluran', 'Remifentanil', 'Rocuronium'], answer: 1, explain: 'B richtig: volatile Anästhetika (und Succinylcholin) sind Trigger. A, C und D falsch: Propofol, Opioide und nicht depolarisierende Relaxanzien sind triggerfrei und werden für die TIVA bei MH-Disposition genutzt.' }
+    { q: 'Welches Medikament kann eine maligne Hyperthermie auslösen?', options: ['Propofol', 'Sevofluran', 'Remifentanil', 'Rocuronium'], answer: 1, explain: 'B richtig: volatile Anästhetika (und Succinylcholin) sind Trigger. A, C und D falsch: Propofol, Opioide und nicht depolarisierende Relaxanzien sind triggerfrei und werden für die TIVA bei MH-Disposition genutzt.' },
+    { q: 'Nach der Intubation sehen Sie, dass sich der Brustkorb leicht hebt, aber die Kapnographie zeigt keine CO₂-Kurve. Was ist richtig?', options: ['Der Tubus liegt richtig, das Gerät ist defekt', 'Zuerst Röntgen-Thorax anfordern', 'Von ösophagealer Lage ausgehen, Tubus entfernen und mit Maske beatmen', 'Abwarten, bis die Sättigung fällt', 'Den Cuff stärker aufblasen'], answer: 2, explain: 'C richtig: Ohne CO₂-Kurve gilt der Tubus als falsch platziert, bis das Gegenteil bewiesen ist. A falsch: Brustkorbbewegung täuscht, auch Luft im Magen hebt ihn. B falsch: kostet Minuten. D falsch: Nach Präoxygenierung fällt die Sättigung erst spät. E falsch: ändert die Lage nicht. Merkhilfe: „Im Zweifel raus.“' },
+    { q: 'Welcher Patient braucht eine Rapid Sequence Induction?', options: ['Patient mit Ileus vor der Notoperation', 'Nüchterner Patient vor geplanter Leistenhernien-Operation', 'Patient mit gut eingestelltem Bluthochdruck', 'Raucher, der vor einer Stunde geraucht hat'], answer: 0, explain: 'A richtig: Beim Ileus staut sich Mageninhalt, die Aspirationsgefahr ist sehr hoch, egal wann zuletzt gegessen wurde. B falsch: normale Einleitung. C falsch: Blutdruck ändert die Aspirationsgefahr nicht. D falsch: Rauchen allein macht nicht „nicht nüchtern“. Merkhilfe: voller oder gelähmter Magen = RSI.' },
+    { q: 'Bei der Hautnaht spritzen Sie Lidocain. Der Patient klagt über Metallgeschmack und Kribbeln um den Mund, dann krampft er. Was gehört zur gezielten Therapie bei schwerem Verlauf?', options: ['Naloxon', 'Dantrolen', 'Sugammadex', 'Lipidemulsion 20 %'], answer: 3, explain: 'D richtig: Lokalanästhetikum im Kreislauf reizt erst das Gehirn, dann das Herz; die Fettlösung bindet es. Dazu Injektion stoppen, Sauerstoff, Benzodiazepin gegen den Krampf. A falsch: Antidot bei Opioiden. B falsch: bei maligner Hyperthermie. C falsch: hebt Rocuronium auf. Merkhilfe: fettlösliches Gift, Fett als Gegenmittel.' },
+    { q: 'Eine Nichtraucherin mit Reisekrankheit bekommt nach der Operation voraussichtlich Opioide. Was folgt aus ihrem Apfel-Score?', options: ['0 Punkte, keine Prophylaxe', '2 Punkte, Risiko etwa 40 %', '4 Punkte, Risiko etwa 80 %: mehrere Maßnahmen, z. B. TIVA, Dexamethason, Ondansetron', 'Narkose absagen'], answer: 2, explain: 'C richtig: weiblich, Nichtraucherin, Reisekrankheit, Opioide = 4 Punkte. A und B falsch: Es wurden Faktoren vergessen; jeder zählt einen Punkt. D falsch: Übelkeit ist unangenehm, aber vorzubeugen. Merkhilfe: 10, 20, 40, 60, 80 % für 0 bis 4 Punkte.' },
+    { q: 'Ein Patient mit hochgradiger Aortenstenose soll am Knie operiert werden. Warum ist die Spinalanästhesie riskant?', options: ['Sie macht bewusstlos', 'Der Gefäßwiderstand fällt plötzlich, das Herz kann sein Auswurfvolumen nicht steigern', 'Sie löst maligne Hyperthermie aus', 'Das Lokalanästhetikum verengt die Klappe weiter'], answer: 1, explain: 'B richtig: Durch die enge Klappe ist das Auswurfvolumen begrenzt; fällt der Widerstand, bricht der Blutdruck ein, und die Herzkranzgefäße werden schlecht durchblutet. A falsch: Der Patient bleibt wach. C falsch: Lokalanästhetika sind keine Auslöser. D falsch: Die Klappe bleibt unverändert. Merkhilfe: feste Enge, kein plötzlicher Druckabfall.' }
   ]
 });
