@@ -1043,8 +1043,8 @@ function withFigs(c, list) {
   (c.bilder || []).forEach(b => { const i = Math.max(0, list.findIndex(s => s.h === b.abschnitt)); if (list[i]) list[i].html += figHtml(b); });
   return list;
 }
-// --- Häppchen-Modus: ein Abschnitt nach dem anderen, Merksätze zuerst, danach eine kurze Frage
-let bite = { for: null, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false };
+// --- Häppchen-Modus: ein Schritt nach dem anderen, erst eine Frage, dann die Merksätze
+let bite = { for: null };
 function splitSec(html) {
   const d = document.createElement('div'); d.innerHTML = html;
   const kt = [...d.querySelectorAll('.kt')].map(e => { e.remove(); return e.innerHTML.replace(/^\s*<b>\s*Merke\s*:?\s*<\/b>\s*:?\s*/i, ''); });
@@ -1059,67 +1059,136 @@ function wordsOf(s) { return new Set(strip(s).toLowerCase().match(/[a-zäöüß0
 function quizFor(secs, packs) {
   const pool = packs.flatMap(c => (c.mcqs || []).filter(x => typeof x.answer === 'number' && Array.isArray(x.options)).map(x => ({ t: 'mcq', x, w: wordsOf(x.q + ' ' + x.options.join(' ') + ' ' + (x.explain || '')) }))
     .concat((c.flashcards || []).map(x => ({ t: 'fc', x, w: wordsOf(x.q + ' ' + x.a) }))));
+  // Heimat einer Frage = Abschnitt mit den meisten gemeinsamen Begriffen (seltene zählen mehr); aushelfen darf nur schon Gelesenes
   const used = new Set(), ws = secs.map(s => wordsOf(s.html.replace(/<svg[\s\S]*?<\/svg>/g, ''))), first = new Map();
   ws.forEach((w, i) => w.forEach(x => { if (!first.has(x)) first.set(x, i); }));
+  const selten = x => 1 / ws.filter(w => w.has(x)).length, teil = (p, w) => [...p.w].filter(x => w.has(x));
+  pool.forEach(p => { const t = ws.map(w => teil(p, w).reduce((a, x) => a + selten(x), 0)); p.heim = t.indexOf(Math.max(...t)); });
   return secs.map((s, i) => {
     const w = ws[i]; let best = -1, bs = 0;
     pool.forEach((p, j) => {
-      if (used.has(j)) return;
+      if (used.has(j) || p.heim > i) return;
       // nichts abfragen, was erst in einem späteren Abschnitt erklärt wird
       for (const x of p.w) if (first.get(x) > i) return;
-      let sc = p.t === 'mcq' ? .5 : 0; p.w.forEach(x => { if (w.has(x)) sc++; }); if (sc > bs) { bs = sc; best = j; } });
-    if (best < 0 || bs < 2) return null; used.add(best); return pool[best];
+      const n = teil(p, w).length, sc = n + (p.t === 'mcq' ? .5 : 0) + (p.heim === i ? 100 : 0); if (n >= 2 && sc > bs) { bs = sc; best = j; } });
+    if (best < 0) return null; used.add(best); return pool[best];
   });
 }
-function biteHtml(it, secs, packs, rd, st, nC, nA, pf) {
-  const n = secs.length, i = Math.min(bite.i, n - 1), cleanH = h => esc(h.replace(/^\d+\.\s*/, ''));
+// Vier Stationen: raten → kurz lesen → Fall lösen → aus dem Kopf aufschreiben. Gilt für Lektionen mit den 12 nummerierten Schritten,
+// kompakte Pakete (ohne Nummern) bleiben eine einfache Folge von Abschnitten.
+const STATIONEN = [['Verstehen', 1, 3], ['Patient erkennen', 4, 6], ['Entscheiden', 7, 9], ['Klinik und Prüfung', 10, 12]];
+const ABRUF = [4, 6, 7, 9, 11];   // Klinik, Untersuchung, Diagnostik, Therapie, Komplikationen
+function lessonSteps(secs, falls) {
+  const steps = [];
+  falls.forEach((f, p) => {
+    const own = secs.map((s, i) => ({ k: 'lesen', i, p, nr: +(/^(\d+)\./.exec(s.h) || [])[1] || 0, abk: /^Abkürz/.test(s.h) })).filter(x => secs[x.i].p === p);
+    if (own.filter(x => x.nr).length < 8) { own.forEach(x => steps.push({ ...x, st: 0 })); return; }
+    STATIONEN.forEach(([, von, bis], n) => {
+      const st = n + 1, fall = t => { if (f) steps.push({ k: 'fall', t, p, st }); };
+      if (st === 2) fall(1);
+      if (st === 3) fall(2);
+      own.filter(x => x.nr ? x.nr >= von && x.nr <= bis : st === 4 && !x.abk).forEach(x => steps.push({ ...x, st }));
+      if (st === 3) fall(3);
+      if (st === 4) { fall(4); steps.push({ k: 'abruf', p, st, von: own.filter(x => ABRUF.includes(x.nr)).map(x => x.i) }); }
+    });
+  });
+  return steps;
+}
+// Beim ersten ungelesenen Abschnitt weitermachen, samt Fallfrage direkt davor
+function resumeStep(steps, rd) {
+  const f = steps.findIndex(x => x.k === 'lesen' && !rd[x.i]);
+  return f > 0 && steps[f - 1].k === 'fall' && steps[f - 1].st === steps[f].st ? f - 1 : Math.max(0, f);
+}
+const newBite = (id, i) => ({ for: id, i, ans: {}, open: {}, txt: {}, chk: {}, xp: 0, ok: 0, asked: 0, fin: false });
+// Fallschritt: [Überschrift, was man sieht, Frage, Auflösung [Titel, Text, eingeklappt]]
+function fallStepOf(f, t) {
+  const L = f.loesung || {};
+  return [['Notaufnahme', f.grund, 'Woran denkst du? Was fragst du zuerst?', [['So antwortet der Patient', f.anamnese]]],
+    ['Untersuchung', f.befunde, 'Was ist deine Verdachtsdiagnose? Was ordnest du an?', [['Verdachtsdiagnose', L.diagnose], ['Labor und Bildgebung', f.diagnostik], ['Andere Möglichkeiten', L.ddx, 1]]],
+    ['Entscheidung', f.diagnostik, 'Wie behandelst du? Wen rufst du an?', [['Therapie', L.therapie], ['Vorgehen Schritt für Schritt', L.vorgehen, 1]]],
+    ['Fallvorstellung', 'Der Prüfer sagt: „Stellen Sie mir den Fall vor.“', 'Sprich laut: Alter und Beschwerden, Befund, Diagnose, Plan.', [['Musterlösung', L.vorstellung]]]][t - 1];
+}
+function biteHtml(it, secs, packs, rd, st, nC, nA, pf, steps) {
+  const n = steps.length, i = Math.min(bite.i, n - 1), cleanH = h => esc(h.replace(/^\d+\.\s*/, ''));
   const mins = secs.map(s => { const x = splitSec(s.html); return lesMin(x.kt.join(' ') + ' ' + x.kern); });
   if (bite.fin) {
-    const nr = secs.filter((_, k) => rd[k]).length;
+    const les = steps.filter(x => x.k === 'lesen'), nr = les.filter(x => rd[x.i]).length;
     return `<div class="bite"><div class="bite-done">
       <div class="ring"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><path d="M15 27l7 7 15-16"/></svg></div>
       <h2>Geschafft: ${esc(it.t)}</h2>
-      <p class="muted">${nr} von ${n} Häppchen gelesen${bite.asked ? ` · ${bite.ok} von ${bite.asked} Fragen richtig` : ''} · <b class="xpn">${bite.xp} Punkte</b></p>
+      <p class="muted">${nr} von ${les.length} Abschnitten gelesen${bite.asked ? ` · ${bite.ok} von ${bite.asked} Fragen richtig` : ''} · <b class="xpn">${bite.xp} Punkte</b></p>
       <div class="row" style="justify-content:center;margin-top:1rem">${st ? '' : '<button class="btn primary" id="study2">Heute gelernt</button>'}
         ${nC || nA ? `<button class="btn ${st ? 'primary' : ''}" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? '<button class="btn" data-tabgo="pf">Prüferfragen</button>' : ''}
         <button class="btn ghost" id="bAgain">Nochmal von vorn</button></div></div></div>`;
   }
-  const s = secs[i], { kt, kern, mehr } = splitSec(s.html), q = (quizFor(secs, packs))[i], a = bite.ans[i];
-  const left = mins.slice(i).reduce((x, y) => x + y, 0);
-  let quiz = '';
-  if (q && q.t === 'mcq') {
-    quiz = `<div class="quiz"><div class="quiz-h">Kurz gecheckt</div><div class="qstem">${q.x.q}</div>
+  const cur = steps[i], own = steps.map((x, k) => ({ x, k })).filter(o => o.x.p === cur.p);
+  const left = steps.slice(i).reduce((a, x) => a + (x.k === 'lesen' ? mins[x.i] : 2), 0);
+  const nav = cur.st ? `<div class="stns">${STATIONEN.map(([name], k) => { const mine = own.filter(o => o.x.st === k + 1), les = mine.filter(o => o.x.k === 'lesen'), d = les.filter(o => rd[o.x.i]).length;
+    return mine.length ? `<button class="stn ${cur.st === k + 1 ? 'cur' : ''}" data-st="${k + 1}" data-bj="${mine[0].k}" title="${name}" aria-label="Station ${k + 1}: ${name}, ${d} von ${les.length} gelesen" ${cur.st === k + 1 ? 'aria-current="step"' : ''}><span class="stn-t"><b>${d === les.length ? '✓' : k + 1}</b><span>${name}</span></span><span class="stn-b"><i style="width:${Math.round(d / les.length * 100)}%"></i></span></button>` : ''; }).join('')}</div>`
+    : `<div class="dots">${own.map(({ x, k }) => `<button class="dot ${rd[x.i] ? 'ok' : ''} ${k === i ? 'cur' : ''}" data-bj="${k}" title="${cleanH(secs[x.i].h)}" aria-label="Abschnitt ${k + 1}: ${cleanH(secs[x.i].h)}"></button>`).join('')}</div>`;
+  let card, nextL = i === n - 1 ? 'Fertig' : 'Weiter →';
+  const txt = (val, ph) => `<textarea id="bTxt" aria-label="Deine Antwort" placeholder="${ph}">${esc(val || '')}</textarea>`;
+  if (cur.k === 'lesen') {
+    const s = secs[cur.i], { kt, kern, mehr } = splitSec(s.html), q = quizFor(secs, packs)[cur.i], a = bite.ans[i];
+    const offen = !q || rd[cur.i] || bite.open[i] || a != null, zuerst = !rd[cur.i];
+    let quiz = '';
+    if (q) {
+      const kopf = `<div class="quiz ${zuerst ? 'vor' : ''}"><div class="quiz-h">${zuerst ? 'Erst raten – falsch ist erlaubt' : 'Kurz gecheckt'}</div><div class="qstem">${q.x.q}</div>`;
+      quiz = q.t === 'mcq' ? `${kopf}
       ${q.x.options.map((o, k) => `<button class="opt ${a != null ? (k === q.x.answer ? 'right' : k === a ? 'wrong' : '') : ''}" data-qo="${k}" ${a != null ? 'disabled' : ''}>${String.fromCharCode(65 + k)}. ${o}</button>`).join('')}
-      ${a != null ? `<div class="why">${a === q.x.answer ? '<b>Richtig, +10 Punkte.</b>' : '<b>Nicht ganz.</b>'} ${q.x.explain || ''}</div>` : ''}</div>`;
-  } else if (q) {
-    quiz = `<div class="quiz"><div class="quiz-h">Kurz gecheckt</div><div class="qstem">${q.x.q}</div>
+      ${a != null ? `<div class="why">${a === q.x.answer ? '<b>Richtig, +10 Punkte.</b>' : '<b>Nicht ganz.</b>'} ${q.x.explain || ''}</div>` : ''}</div>` : `${kopf}
       ${a == null ? '<button class="btn small" data-qf="show">Antwort zeigen</button>'
         : `<div class="quiz-a">${q.x.a}</div>${a === 'shown' ? '<div class="row"><button class="btn small primary" data-qf="1">Wusste ich</button><button class="btn small" data-qf="0">Noch nicht</button></div>' : `<div class="why"><b>${a === 1 ? 'Stark, +10 Punkte.' : 'Kommt in den Karteikarten wieder.'}</b></div>`}`}</div>`;
+    }
+    if (!offen) nextL = 'Weiß ich nicht, zeigen';
+    const text = offen ? `${kt.length ? `<div class="tldr"><div class="tldr-h">Das Wichtigste in 10 Sekunden</div><ul>${kt.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}
+      <div class="bite-body">${kern}${mehr ? `<details class="mehr" id="bMehr" ${bite.mehr === i ? 'open' : ''}><summary>Genauer erklären <span class="small muted">≈ ${lesMin(mehr)} Min.</span></summary>${mehr}</details>` : ''}</div>` : '';
+    card = `<div class="rh"><div class="num">${cur.nr || i + 1}</div><h3>${cleanH(s.h)}</h3><span class="bmin">≈ ${mins[cur.i]} Min.</span></div>${zuerst ? quiz + text : text + quiz}`;
+  } else if (cur.k === 'fall') {
+    const f = packs[cur.p].fall, [h, seh, frage, los] = fallStepOf(f, cur.t), offen = bite.open[i];
+    if (!offen) nextL = 'Vergleichen';
+    card = `<div class="rh"><div class="num">${icon('mic', 18)}</div><h3>Dein Patient: ${h}</h3></div>
+      <div class="fallbox">${seh}</div><p><b>${frage}</b></p>${txt(cur.t === 4 ? S.faelle[it.id] : bite.txt[i], 'Stichwörter schreiben oder laut sagen …')}
+      ${offen ? los.filter(x => x[1]).map(([t, x, zu]) => zu ? `<details class="mehr"><summary>${t}</summary><p>${x}</p></details>` : `<div class="quiz-a"><div class="quiz-h">${t}</div>${x}</div>`).join('') : ''}`;
+  } else {
+    const offen = bite.open[i], pts = cur.von.map(k => ({ k, m: splitSec(secs[k].html).kt[0] })).filter(x => x.m);
+    if (!offen) nextL = 'Vergleichen';
+    card = `<div class="rh"><div class="num">${icon('brain', 18)}</div><h3>Alles aus dem Kopf</h3></div>
+      <p>Was weißt du noch über <b>${esc(it.t)}</b>? Beschwerden, Untersuchung, Diagnostik, Therapie, Gefahren. Nicht zurückblättern.</p>${txt(bite.txt[i], 'Stichwörter genügen …')}
+      ${offen ? `<div class="quiz-a"><div class="quiz-h">Hattest du das? Hake ab, was dir eingefallen ist.</div>${pts.map(({ k, m }) => `<div class="chk"><label><input type="checkbox" data-chk="${k}" ${bite.chk[k] ? 'checked' : ''}><span><b>${cleanH(secs[k].h)}:</b> ${m}</span></label>${bite.chk[k] ? '' : `<button class="btn small ghost" data-bj="${steps.findIndex(x => x.k === 'lesen' && x.i === k)}">Nachlesen</button>`}</div>`).join('')}</div>` : ''}`;
   }
-  return `<div class="bite">
-    <div class="bite-top"><div class="dots">${secs.map((x, k) => `<button class="dot ${rd[k] ? 'ok' : ''} ${k === i ? 'cur' : ''}" data-bj="${k}" title="${cleanH(x.h)}" aria-label="Häppchen ${k + 1}: ${cleanH(x.h)}"></button>`).join('')}</div>
-      <div class="bite-meta"><span>Häppchen ${i + 1} von ${n}</span><span>noch ≈ ${left} Min.</span><span id="exhint" class="exhint" hidden>Unterstrichenes antippen = Erklärung</span><span class="xpn">${bite.xp} Punkte</span></div></div>
-    <article class="rsec bite-card ${rd[i] ? 'read' : ''}" id="biteCard"><div class="rh"><div class="num">${i + 1}</div><h3>${cleanH(s.h)}</h3><span class="bmin">≈ ${mins[i]} Min.</span></div>
-      ${kt.length ? `<div class="tldr"><div class="tldr-h">Das Wichtigste in 10 Sekunden</div><ul>${kt.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}
-      <div class="bite-body">${kern}${mehr ? `<details class="mehr" id="bMehr" ${bite.mehr === i ? 'open' : ''}><summary>Genauer erklären <span class="small muted">≈ ${lesMin(mehr)} Min.</span></summary>${mehr}</details>` : ''}</div>${quiz}</article>
+  return `<div class="bite" ${cur.st ? `data-st="${cur.st}"` : ''}>
+    <div class="bite-top">${nav}
+      <div class="bite-meta"><span>Schritt ${i + 1} von ${n}</span><span>noch ≈ ${left} Min.</span><span id="exhint" class="exhint" hidden>Unterstrichenes antippen = Erklärung</span><span class="xpn">${bite.xp} Punkte</span></div></div>
+    <article class="rsec bite-card ${(cur.k === 'lesen' ? rd[cur.i] : bite.open[i]) ? 'read' : ''}" id="biteCard">${card}</article>
     <div class="bite-nav"><button class="btn" id="bPrev" ${i ? '' : 'disabled'}>← Zurück</button>
-      <button class="btn primary" id="bNext">${i === n - 1 ? 'Fertig' : 'Verstanden, weiter →'}</button></div>
+      <button class="btn primary" id="bNext">${nextL}</button></div>
     <p class="small muted" style="text-align:center">Pfeiltasten ← → blättern · <a href="#" id="bAll">Alles ausführlich auf einer Seite lesen</a></p></div>`;
 }
-function bindBite(m, it, secs, packs) {
-  const n = secs.length, rd = () => (S.read[it.id] = S.read[it.id] || {});
+function bindBite(m, it, secs, packs, steps) {
+  const n = steps.length, cur = steps[bite.i], rd = () => (S.read[it.id] = S.read[it.id] || {});
   const top = () => { const c = $('.bite'); if (c && c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: 'start' }); };
+  const stay = () => { const y = scrollY; render(); scrollTo(0, y); };
   const goI = k => { bite.i = Math.max(0, Math.min(n - 1, k)); bite.fin = false; render(); top(); };
-  const next = () => { const r = rd(); if (!r[bite.i]) { r[bite.i] = 1; bite.xp += 5; save(); } if (bite.i >= n - 1) { bite.fin = true; render(); top(); } else goI(bite.i + 1); };
+  const q = !bite.fin && cur.k === 'lesen' ? quizFor(secs, packs)[cur.i] : null;
+  const zu = !bite.fin && !bite.open[bite.i] && (cur.k !== 'lesen' || (q && !rd()[cur.i] && bite.ans[bite.i] == null));   // Auflösung noch verdeckt
+  const next = () => {
+    if (zu) { bite.open[bite.i] = 1; if (cur.k !== 'lesen') bite.xp += 5; return stay(); }
+    if (cur.k === 'lesen' && !rd()[cur.i]) { rd()[cur.i] = 1; bite.xp += 5; save(); }
+    if (bite.i < n - 1) return goI(bite.i + 1);
+    secs.forEach((s, k) => { if (/^Abkürz/.test(s.h)) rd()[k] = 1; }); save();   // stehen als Antipp-Erklärung im Text, nicht als Schritt
+    bite.fin = true; render(); top();
+  };
   m.querySelectorAll('[data-bj]').forEach(b => b.onclick = () => goI(+b.dataset.bj));
   if ($('#bMehr')) $('#bMehr').ontoggle = e => { bite.mehr = e.target.open ? bite.i : null; };   // bleibt nach der Kurzfrage offen
+  if ($('#bTxt')) $('#bTxt').oninput = e => { if (cur.t === 4) { S.faelle[it.id] = e.target.value; save(); } else bite.txt[bite.i] = e.target.value; };
+  m.querySelectorAll('[data-chk]').forEach(b => b.onchange = () => { bite.chk[b.dataset.chk] = b.checked; stay(); });
   if ($('#bNext')) $('#bNext').onclick = next;
   if ($('#bPrev')) $('#bPrev').onclick = () => goI(bite.i - 1);
-  if ($('#bAgain')) $('#bAgain').onclick = () => { bite = { for: it.id, i: 0, ans: {}, xp: 0, ok: 0, asked: 0, fin: false }; render(); top(); };
+  if ($('#bAgain')) $('#bAgain').onclick = () => { bite = newBite(it.id, 0); render(); top(); };
   if ($('#bAll')) $('#bAll').onclick = e => { e.preventDefault(); S.settings.readMode = 'all'; save(); render(); };
-  const q = (quizFor(secs, packs))[bite.i];
-  m.querySelectorAll('[data-qo]').forEach(b => b.onclick = () => { const k = +b.dataset.qo; bite.ans[bite.i] = k; bite.asked++; if (k === q.x.answer) { bite.ok++; bite.xp += 10; } const y = scrollY; render(); scrollTo(0, y); });
-  m.querySelectorAll('[data-qf]').forEach(b => b.onclick = () => { const v = b.dataset.qf; if (v === 'show') bite.ans[bite.i] = 'shown'; else { bite.ans[bite.i] = +v; bite.asked++; if (v === '1') { bite.ok++; bite.xp += 10; } } const y = scrollY; render(); scrollTo(0, y); });
+  m.querySelectorAll('[data-qo]').forEach(b => b.onclick = () => { const k = +b.dataset.qo; bite.ans[bite.i] = k; bite.asked++; if (k === q.x.answer) { bite.ok++; bite.xp += 10; } stay(); });
+  m.querySelectorAll('[data-qf]').forEach(b => b.onclick = () => { const v = b.dataset.qf; if (v === 'show') bite.ans[bite.i] = 'shown'; else { bite.ans[bite.i] = +v; bite.asked++; if (v === '1') { bite.ok++; bite.xp += 10; } } stay(); });
   if (!bite.fin) document.onkeydown = e => {
     if (e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test((e.target || {}).tagName || '')) return;
     if (e.key === 'ArrowRight') { e.preventDefault(); next(); } else if (e.key === 'ArrowLeft' && bite.i) { e.preventDefault(); goI(bite.i - 1); }
@@ -1138,8 +1207,8 @@ function vUnit(m) {
   const pf = packs.flatMap(c => (c.pruefung || []).map((x, i) => ({ x, cid: canon(c.units[0]) + ':p' + i })));
   const fall = (packs.find(c => c.fall) || {}).fall;
   // Abschnitte: ausführliche Zusammenfassung, sonst die Kurzfassung als Abschnitte
-  const secs = packs.flatMap(c => withFigs(c, c.lecture ? c.lecture.map(s => ({ h: s.h, html: s.html }))
-    : (c.summary || []).map(s => ({ h: s.h, html: `<ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>` }))));
+  const secs = packs.flatMap((c, p) => withFigs(c, c.lecture ? c.lecture.map(s => ({ p, h: s.h, html: s.html }))
+    : (c.summary || []).map(s => ({ p, h: s.h, html: `<ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>` }))));
   const guide = [...new Set(packs.flatMap(c => c.guidelines || []))];
   const words = secs.map(s => strip(s.html.replace(/<svg[\s\S]*?<\/svg>/g, ''))).join(' ').split(/\s+/).length;
   const kurz = S.settings.readMode !== 'all' && secs.length > 1;
@@ -1163,9 +1232,10 @@ function vUnit(m) {
       ${PUBLIC ? '' : '<button class="btn ghost small" id="report" title="Fehler oder veraltete Angabe in diesem Thema melden">Fehler melden</button>'}</div>`;
   let body = '';
   const biteOn = unitTab === 'read' && secs.length > 1 && S.settings.readMode !== 'all';
-  if (biteOn && bite.for !== it.id) { const f = secs.findIndex((_, i) => !rd[i]); bite = { for: it.id, i: f < 0 ? 0 : f, ans: {}, xp: 0, ok: 0, asked: 0, fin: false }; }
+  const steps = biteOn ? lessonSteps(secs, packs.map(c => c.fall)) : [];
+  if (biteOn && bite.for !== it.id) bite = newBite(it.id, resumeStep(steps, rd));
   if (biteOn) {
-    body = biteHtml(it, secs, packs, rd, st, nC, nA, pf);
+    body = biteHtml(it, secs, packs, rd, st, nC, nA, pf, steps);
   } else if (unitTab === 'read') {
     body = `<div class="reader-wrap"><div>
       <div class="callout good"><div><b>Diese Zusammenfassung vereint alle drei Quellen</b> und folgt den aktuellen Leitlinien${guide.length ? `:<span class="glist">${guide.map(g => `<span>${esc(g)}</span>`).join('')}</span>` : '. '}<span class="tag new">Neu</span> markiert, wo sich etwas gegenüber älteren Quellen geändert hat.${verified ? ` Geprüft am ${fmtDate(verified)}.` : ''} Hake jeden Abschnitt ab, wenn du ihn gelesen hast.<span id="exhint" hidden> Gepunktet unterstrichene Begriffe antippen: kurze Erklärung.</span>${secs.length > 1 ? ' <a href="#" id="bOn">Lieber in Häppchen lernen</a>' : ''}</div></div>
@@ -1218,7 +1288,7 @@ function vUnit(m) {
   });
   m.querySelectorAll('[data-toc]').forEach(a => a.onclick = e => { e.preventDefault(); $('#sec' + a.dataset.toc).scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   if (unitTab === 'fall') bindFall(m, fall, it);
-  if (biteOn) bindBite(m, it, secs, packs);
+  if (biteOn) bindBite(m, it, secs, packs, steps);
   if ($('#bOn')) $('#bOn').onclick = e => { e.preventDefault(); S.settings.readMode = 'bite'; bite.for = null; save(); render(); };
   if ($('#study2')) $('#study2').onclick = () => $('#study').click();
   if ($('#uc2')) $('#uc2').onclick = () => go('cards', { item: it.id });
@@ -1602,7 +1672,7 @@ function vSettings(m) {
     <div class="grid g2">
       <label>Farbschema<br><select id="thSel">${THEMES.map(t => `<option value="${t[0]}" ${st.theme === t[0] ? 'selected' : ''}>${t[2]}</option>`).join('')}</select></label>
       <label>Schriftgröße: <b id="zLbl">${Math.round(st.zoom * 100)}%</b><br><input type="range" id="zRange" min="0.8" max="1.8" step="0.05" value="${st.zoom}" style="width:100%"></label>
-      <label>Lesen<br><select id="rmSel"><option value="bite" ${st.readMode !== 'all' ? 'selected' : ''}>Häppchen: kurz, ein Abschnitt nach dem anderen, mit Kurzfrage</option><option value="all" ${st.readMode === 'all' ? 'selected' : ''}>Alles auf einer Seite</option></select></label>
+      <label>Lesen<br><select id="rmSel"><option value="bite" ${st.readMode !== 'all' ? 'selected' : ''}>Vier Stationen: erst raten, kurz lesen, Fall lösen, aus dem Kopf aufschreiben</option><option value="all" ${st.readMode === 'all' ? 'selected' : ''}>Alles auf einer Seite</option></select></label>
       <label>Schrift beim Lesen<br><select id="rfSel"><option value="serif" ${st.readFont === 'serif' ? 'selected' : ''}>Buchschrift (Serifen), angenehm bei langen Texten</option><option value="sans" ${st.readFont === 'sans' ? 'selected' : ''}>Schlicht (serifenlos)</option></select></label>
       <label>Zeilenbreite: <b id="rwLbl">${st.readWidth}</b><br><input type="range" id="rwRange" min="34" max="60" step="2" value="${st.readWidth}" style="width:100%"></label>
     </div>

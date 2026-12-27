@@ -26,26 +26,27 @@
   --ui:"Segoe UI Variable Text","Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,system-ui,sans-serif;
   --mono:ui-monospace,"Cascadia Mono","Cascadia Code",Consolas,"Roboto Mono","Droid Sans Mono",monospace;
   --read:"Literata",Georgia,"Noto Serif","Times New Roman",serif;
+  --st-l:34%; --st-sl:93%;   /* Helligkeit der Stationsfarben: Schrift/Knopf und Fläche */
   --radius:.75rem; --ease:cubic-bezier(.22,1,.36,1);
 }
 :root[data-theme="sepia"]{
   --bg:#f2e8d5; --bg2:#ebdfc8; --panel:#faf3e5; --panel2:#efe4cf; --text:#33281c; --text2:#5f4f3d; --muted:#7a6a56;
   --line:rgba(51,40,28,.13); --line2:rgba(51,40,28,.24);
-  --accent:#8a5226; --accent2:#6f411d; --accent-soft:#f0dcc6; --mark:#efd58a; --gold-soft:#f2e0b3;
+  --accent:#8a5226; --accent2:#6f411d; --accent-soft:#f0dcc6; --mark:#efd58a; --gold-soft:#f2e0b3; --st-l:30%; --st-sl:87%;
 }
 :root[data-theme="dark"]{
   --bg:#161513; --bg2:#121110; --panel:#1d1b19; --panel2:#272522; --text:#eee8dd; --text2:#aba498; --muted:#8c857a;
   --line:rgba(238,232,221,.09); --line2:rgba(238,232,221,.18);
   --accent:#62b8aa; --accent2:#7fcabd; --accent-soft:#1e3330; --on-accent:#0e1d1a;
   --ok:#6fbf80; --ok-soft:#1c2d20; --warn:#d8a54d; --warn-soft:#322819; --bad:#e6766c; --bad-soft:#38201d;
-  --gold:#d8a54d; --gold-soft:#332a19; --mark:rgba(216,165,77,.30); --shadow:none; --shadow-lg:0 8px 24px rgba(0,0,0,.45);
+  --gold:#d8a54d; --gold-soft:#332a19; --mark:rgba(216,165,77,.30); --shadow:none; --shadow-lg:0 8px 24px rgba(0,0,0,.45); --st-l:72%; --st-sl:18%;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme]){
   --bg:#161513; --bg2:#121110; --panel:#1d1b19; --panel2:#272522; --text:#eee8dd; --text2:#aba498; --muted:#8c857a;
   --line:rgba(238,232,221,.09); --line2:rgba(238,232,221,.18);
   --accent:#62b8aa; --accent2:#7fcabd; --accent-soft:#1e3330; --on-accent:#0e1d1a;
   --ok:#6fbf80; --ok-soft:#1c2d20; --warn:#d8a54d; --warn-soft:#322819; --bad:#e6766c; --bad-soft:#38201d;
-  --gold:#d8a54d; --gold-soft:#332a19; --mark:rgba(216,165,77,.30); --shadow:none; --shadow-lg:0 8px 24px rgba(0,0,0,.45); }}
+  --gold:#d8a54d; --gold-soft:#332a19; --mark:rgba(216,165,77,.30); --shadow:none; --shadow-lg:0 8px 24px rgba(0,0,0,.45); --st-l:72%; --st-sl:18%; }}
 
 /* ---------- Grundlagen ---------- */
 *{box-sizing:border-box}
@@ -286,6 +287,19 @@ ul.hy{margin:.5rem 0;padding-left:1.25rem} ul.hy li{margin:.25rem 0}
 .bite .dot{flex:1;height:.4375rem;min-width:.5rem;padding:0;border:0;border-radius:99px;background:var(--panel2);cursor:pointer;transition:background-color .2s var(--ease),transform .2s var(--ease)}
 .bite .dot.ok{background:var(--ok)} .bite .dot.cur{background:var(--accent);transform:scaleY(1.45)}
 .bite .dot:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Vier Stationen: jede mit eigener Farbe, die den Akzent im ganzen Schritt ersetzt */
+[data-st]{--accent:hsl(var(--h) 55% var(--st-l));--accent2:hsl(var(--h) 55% calc(var(--st-l) - 6%));--accent-soft:hsl(var(--h) 45% var(--st-sl))}
+[data-st="1"]{--h:212} [data-st="2"]{--h:20} [data-st="3"]{--h:268} [data-st="4"]{--h:172}
+.stns{display:flex;gap:.375rem}
+.stn{flex:1 1 0;min-width:0;border:1px solid transparent;border-radius:.625rem;background:var(--accent-soft);color:var(--accent);padding:.5rem .625rem;cursor:pointer;text-align:left;font-size:.8125rem;font-weight:600;line-height:1.25;min-height:2.75rem}
+.stn.cur{border-color:var(--accent);flex-grow:1.4} .stn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.stn-t{display:flex;gap:.375rem} .stn-t span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stn-b{display:block;height:.25rem;margin-top:.375rem;border-radius:99px;background:var(--panel);overflow:hidden} .stn-b i{display:block;height:100%;background:var(--accent)}
+.quiz.vor{margin:.5rem 0 1rem;padding:0;border:0} .quiz.vor .quiz-h,.quiz-a .quiz-h{color:var(--accent)}
+.fallbox{background:var(--accent-soft);border-radius:.75rem;padding:.875rem 1.125rem;margin:.75rem 0;font-family:var(--ui);line-height:1.6}
+.bite-card textarea{min-height:5rem} .bite-card .num svg{display:block}
+.chk{display:flex;gap:.5rem;align-items:flex-start;padding:.5rem 0;border-top:1px solid var(--line);font-size:.9375rem;line-height:1.5} .chk label{display:flex;gap:.625rem;flex:1;cursor:pointer} .chk input{margin-top:.25rem;flex-shrink:0;width:1.125rem;height:1.125rem}
+@media (max-width:560px){.chk{flex-wrap:wrap} .chk label{flex-basis:100%} .stn:not(.cur){flex:0 0 2.75rem} .stn:not(.cur) .stn-t span{display:none} .stn-t{justify-content:center} .stn.cur .stn-t{justify-content:flex-start}}
 .bite-meta{display:flex;gap:1rem;margin-top:.5rem;font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .xpn{margin-left:auto;color:var(--gold);font-weight:600}
 .bite-done .xpn{margin:0}
