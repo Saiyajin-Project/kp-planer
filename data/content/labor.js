@@ -1,15 +1,139 @@
 STUDY_CONTENT.add({
   units: ['labor'],
   title: 'Laboratoriumsmedizin',
-  verified: '2026-12-05',
-  tiefe: 'kompakt',
+  verified: '2026-12-27',
+  tiefe: 'voll',
   guidelines: [
-    'Richtlinie der Bundesärztekammer zur Qualitätssicherung laboratoriumsmedizinischer Untersuchungen (RiliBÄK, Neufassung 2019, Änderung 2023)',
+    'Richtlinie der Bundesärztekammer zur Qualitätssicherung laboratoriumsmedizinischer Untersuchungen (RiliBÄK 2026)',
     'S3-Leitlinie Pankreatitis (DGVS, AWMF 021-003, 2021)',
     'KDIGO-Leitlinie Evaluation und Management der chronischen Nierenkrankheit (KDIGO 2024)',
-    'ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023)'
+    'ESC-Leitlinie Akutes Koronarsyndrom (ESC 2023)',
+    'S2k-Leitlinie Venenthrombose und Lungenembolie (AWMF 065-002, 2023)',
+    'Querschnitts-Leitlinien zur Therapie mit Blutkomponenten und Plasmaderivaten (Bundesärztekammer 2020)',
+    'Gendiagnostikgesetz (GenDG 2009)'
   ],
   sources: ['Amboss-Zusammenfassung S. 569–570', '444 S. 766 und 783 (Bilirubin, De-Ritis-Quotient)', '444 S. 794 (Prüfungsfragen Labor)', 'Lehrbuch KP Medizin S. 113–114 und 329–333', 'Laborwerte-Tabelle S. 1–4'],
+  lecture: [
+    { h: '1. Einführung', html: `<p>Das Telefon klingelt: „Labor hier. Kalium 6,4 bei Frau K.“ Ist sie in Lebensgefahr, oder ist nur das Röhrchen schlecht? Diese Frage müssen Sie als Stationsarzt in Minuten beantworten.</p>
+<ul><li><b>Was leistet das Labor?</b> Es bestätigt oder widerlegt einen Verdacht, zeigt die Schwere und kontrolliert die Therapie.</li>
+<li><b>Was leistet es nicht?</b> Es ersetzt weder Anamnese noch Untersuchung.</li>
+<li><b>Warum wichtig?</b> Die meisten Fehler entstehen vor der Messung, also am Bett und nicht im Gerät.</li></ul>
+<p class="kt"><b>Merke:</b> Bei jedem auffälligen Wert drei Fragen: Geht es dem Patienten schlecht? Kann der Wert stimmen? Wie war er vorher?</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Referenzbereich:</b> Dort liegen etwa 95 % der Gesunden. Von 20 Werten eines Gesunden ist im Schnitt einer „auffällig“. Darum nie wahllos alles anordnen.</li>
+<li><b>Verlauf:</b> Kreatinin 1,1 mg/dl wirkt normal. War es gestern 0,6, ist die Niere akut geschädigt.</li>
+<li><b>Ausschließen oder beweisen:</b> Ein normales D-Dimer schließt bei niedrigem Risiko eine Thrombose aus. Ein hohes beweist nichts.</li></ul>
+<table><tr><th>Röhrchen</th><th>Wofür?</th><th>Warum dieser Zusatz?</th></tr>
+<tr><td><b>EDTA</b></td><td>Blutbild, HbA1c</td><td>hält die Zellen ungeronnen und intakt</td></tr>
+<tr><td><b>Citrat</b></td><td>Quick/INR, aPTT, D-Dimer</td><td>bindet Calcium; nur bei genauer Füllung richtig</td></tr>
+<tr><td><b>Serum</b></td><td>Elektrolyte, Leber, Niere, CRP, Hormone</td><td>Blut gerinnt, der flüssige Teil wird gemessen</td></tr>
+<tr><td><b>Fluorid</b></td><td>Glukose, Laktat</td><td>stoppt den Zuckerverbrauch der Blutzellen</td></tr></table>
+<p>Die Kappenfarben hängen vom Hersteller ab. Lernen Sie den Zusatz, nicht die Farbe.</p>
+<p class="kt"><b>Merke:</b> EDTA = Blutbild. Citrat = Gerinnung, exakt füllen. Serum = klinische Chemie. Fluorid = Glukose und Laktat.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p>Fast jeder veränderte Wert lässt sich mit fünf Mechanismen erklären:</p>
+<table><tr><th>Mechanismus</th><th>Beispiel</th></tr>
+<tr><td><b>Zellen gehen kaputt</b>, Inhalt tritt aus</td><td>ALT und AST bei Hepatitis, Troponin beim Infarkt, Creatinkinase beim Muskelschaden</td></tr>
+<tr><td><b>Abfluss gestört</b></td><td>AP, γ-GT und direktes Bilirubin beim Gallenstein</td></tr>
+<tr><td><b>Ausscheidung gestört</b></td><td>Kreatinin, Kalium und Phosphat bei Nierenversagen</td></tr>
+<tr><td><b>Herstellung gestört</b></td><td>Quick und Albumin niedrig bei Zirrhose, Hb niedrig bei Eisenmangel</td></tr>
+<tr><td><b>Körper reagiert</b></td><td>CRP und Leukozyten bei Entzündung</td></tr></table>
+<p><b>Warum steigt Kreatinin so spät?</b> Gesunde Nephrone springen ein. Erst wenn etwa die Hälfte der Filterleistung fehlt, reicht das nicht mehr.</p>
+<p class="kt"><b>Merke:</b> Hohe Transaminasen zeigen den Schaden, Quick und Albumin die Leistung der Leber. Fallende Transaminasen bei fallendem Quick sind kein gutes Zeichen: Es gibt kaum noch Leberzellen.</p>` },
+    { h: '4. Klinik', html: `<p>Das Symptom bestimmt die Anforderung:</p>
+<table><tr><th>Patient hat …</th><th>Sie fordern an</th><th>Warum?</th></tr>
+<tr><td>Brustschmerz</td><td>hs-Troponin sofort und nach 1–2 Stunden</td><td>die Änderung beweist den akuten Schaden</td></tr>
+<tr><td>Oberbauchschmerz</td><td>Lipase, Leberwerte, Troponin</td><td>Pankreatitis, Gallenstein, Hinterwandinfarkt</td></tr>
+<tr><td>Fieber, krank</td><td>Blutbild, CRP, Laktat, Kreatinin, Blutkulturen</td><td>Sepsis erkennen</td></tr>
+<tr><td>Verwirrtheit</td><td>Blutzucker sofort, Natrium, Calcium, Kreatinin, Blutgase</td><td>schnell behandelbare Ursachen</td></tr>
+<tr><td>Blässe, Schwäche</td><td>Blutbild mit MCV, Ferritin, Retikulozyten</td><td>Art der Anämie</td></tr>
+<tr><td>Unterbauchschmerz, Frau im gebärfähigen Alter</td><td>β-hCG</td><td>Eileiterschwangerschaft nicht übersehen</td></tr>
+<tr><td>langes Liegen nach Sturz</td><td>Creatinkinase, Kalium, Kreatinin</td><td>Muskelzerfall</td></tr></table>
+<p class="kt"><b>Merke:</b> Erst die Verdachtsdiagnose, dann das Labor. Bei Verwirrtheit immer zuerst den Blutzucker messen – das dauert Sekunden.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>So fragen Sie</th><th>Warum?</th></tr>
+<tr><td>„Haben Sie heute schon etwas gegessen oder getrunken?“</td><td>Glukose und Triglyzeride steigen nach dem Essen</td></tr>
+<tr><td>„Welche Medikamente nehmen Sie, auch Vitamine?“</td><td>ACE-Hemmer: Kalium; Diuretika: Natrium, Kalium; Biotin stört manche Tests, auch Troponin</td></tr>
+<tr><td>„Nehmen Sie Blutverdünner?“</td><td>erklärt Gerinnungswerte; länger auf die Einstichstelle drücken</td></tr>
+<tr><td>„Wie viel Alkohol trinken Sie in einer Woche?“</td><td>γ-GT, AST, MCV steigen</td></tr>
+<tr><td>„Haben Sie in den letzten Tagen schwer trainiert oder eine Spritze in den Muskel bekommen?“</td><td>Creatinkinase und AST steigen</td></tr>
+<tr><td>„Ist Ihnen beim Blutabnehmen schon einmal schlecht geworden?“</td><td>dann im Liegen abnehmen</td></tr>
+<tr><td>„An welchem Arm wurde operiert? Haben Sie einen Dialyse-Shunt?“</td><td>diesen Arm nicht benutzen</td></tr></table>
+<p class="kt"><b>Merke:</b> Vor der Deutung die Medikamentenliste lesen. Sie erklärt viele „unklare“ Werte.</p>` },
+    { h: '6. Körperliche Untersuchung und Blutentnahme', html: `<p>Der Patient zeigt, ob der Wert passt: Blässe (Hb), gelbe Skleren (Bilirubin), Punktblutungen (Thrombozyten), Ödeme (Albumin), stehende Hautfalten (Harnstoff, Hämatokrit).</p>
+<p><b>Blutentnahme Schritt für Schritt:</b></p>
+<ol><li>Vorstellen, aufklären, Einverständnis einholen. Ohne Zustimmung ist der Stich eine Körperverletzung.</li>
+<li>Patienten <b>selbst</b> Namen und Geburtsdatum sagen lassen, mit den Etiketten vergleichen.</li>
+<li>Hände desinfizieren, Handschuhe anziehen, Stauschlauch handbreit über der Ellenbeuge. Der Puls bleibt tastbar.</li>
+<li>Vene tasten, Haut desinfizieren, Einwirkzeit abwarten, nicht mehr tasten.</li>
+<li>Flach einstechen (etwa 30°). Stauung lösen, sobald Blut fließt, spätestens nach 1 Minute.</li>
+<li>Röhrchen füllen, mehrmals sanft schwenken, nicht schütteln.</li>
+<li>Tupfer auflegen, Nadel ziehen, drücken lassen. Nadel sofort in den Abwurfbehälter, nie zurück in die Kappe.</li></ol>
+<p><b>Reihenfolge:</b> Blutkultur → Serum oder Citrat → Heparin → EDTA → Fluorid. Reste von Kalium-EDTA im Serumröhrchen würden Kalium falsch erhöhen und Calcium senken.</p>
+<p class="kt"><b>Merke:</b> Patient sagt seinen Namen selbst, Röhrchen am Bett beschriften. Eine Verwechslung bei der Blutgruppe kann töten.</p>
+<p class="kt"><b>Merke:</b> Kurz stauen, keine Faust pumpen, nicht aus dem Arm mit laufender Infusion abnehmen.</p>` },
+    { h: '7. Diagnostik', html: `<p><b>Leber – in drei Gruppen lesen:</b></p>
+<table><tr><th>Gruppe</th><th>Werte</th><th>Bedeutung</th></tr>
+<tr><td>Zellschaden</td><td>ALT, AST, GLDH</td><td>AST/ALT unter 1: leichter Schaden, z. B. Virus; über 1: Alkohol, Zirrhose, schwere Nekrose</td></tr>
+<tr><td>Gallestau</td><td>AP, γ-GT, direktes Bilirubin</td><td>nächster Schritt Ultraschall; nur AP hoch: Knochen?</td></tr>
+<tr><td>Leistung</td><td>Quick/INR, Albumin</td><td>Quick fällt in Tagen, Albumin in Wochen</td></tr></table>
+<p><b>Weitere Wegweiser:</b></p>
+<ul><li><b>Niere:</b> Kreatinin mit eGFR. Harnstoff steigt auch durch Flüssigkeitsmangel und obere Magen-Darm-Blutung.</li>
+<li><b>Entzündung:</b> CRP steigt nach 6–12 Stunden. Zu Beginn kann es normal sein. PCT spricht eher für Bakterien.</li>
+<li><b>Pankreas:</b> Lipase über das Dreifache plus typischer Schmerz. Die Höhe zeigt nicht die Schwere.</li>
+<li><b>Gerinnung:</b> Quick/INR prüft Leber, Vitamin K und Phenprocoumon; aPTT unfraktioniertes Heparin und Hämophilie.</li>
+<li><b>Herz:</b> Troponin ist auch bei Lungenembolie, Myokarditis, Sepsis und Nierenschwäche erhöht.</li>
+<li><b>Blutbild:</b> Hb → MCV → Retikulozyten. Alle drei Zellreihen niedrig: an das Knochenmark denken.</li></ul>
+<p>Blutgase, Elektrolyte, Ikterus und Urin haben eigene Themen.</p>
+<p class="kt"><b>Merke:</b> Leberwerte nie einzeln lesen, sondern als Muster: Zellschaden, Gallestau oder Leistungsverlust.</p>
+<p class="kt"><b>Merke:</b> D-Dimer nur bei niedriger oder mittlerer Wahrscheinlichkeit bestimmen. Bei hoher Wahrscheinlichkeit sofort Bildgebung.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Viele Werte sehen gleich aus. Das Begleitmuster trennt echt von falsch:</p>
+<table class="mix"><tr><th>Befund</th><th>Möglichkeit A</th><th>Möglichkeit B</th><th>So trennen Sie</th></tr>
+<tr><td>Kalium hoch</td><td>echte Hyperkaliämie</td><td>Hämolyse im Röhrchen</td><td>EKG sofort, Kontrolle in der Blutgasanalyse, Hämolyse-Hinweis des Labors</td></tr>
+<tr><td>Thrombozyten niedrig</td><td>echter Mangel</td><td>Verklumpung durch EDTA</td><td>Punktblutungen? Kontrolle im Citratblut, Ausstrich</td></tr>
+<tr><td>AST hoch</td><td>Leber</td><td>Muskel</td><td>ALT und GLDH hoch: Leber; Creatinkinase hoch: Muskel</td></tr>
+<tr><td>AP hoch</td><td>Gallenwege</td><td>Knochen</td><td>γ-GT hoch: Gallenwege; γ-GT normal: Knochen</td></tr>
+<tr><td>Kreatinin hoch</td><td>akut</td><td>chronisch</td><td>Vorwert; kleine Nieren im Ultraschall: chronisch</td></tr>
+<tr><td>CRP hoch</td><td>Bakterien</td><td>Operation, Rheuma, Tumor</td><td>Klinik, PCT, Verlauf</td></tr>
+<tr><td>Hämatokrit hoch</td><td>zu viele Erythrozyten</td><td>zu wenig Plasma (Exsikkose)</td><td>nach Flüssigkeit wieder normal: Exsikkose</td></tr>
+<tr><td>Glukose niedrig</td><td>echte Hypoglykämie</td><td>Röhrchen stand zu lange</td><td>Symptome, sofort Schnelltest am Finger</td></tr></table>
+<p class="kt"><b>Merke:</b> Einen Messfehler darf man erst annehmen, wenn der Patient gesehen und die Gefahr ausgeschlossen ist – nie umgekehrt.</p>` },
+    { h: '9. Therapie', html: `<p>Man behandelt nicht die Zahl, sondern den Patienten. Diese Werte dulden aber keinen Aufschub:</p>
+<table><tr><th>Befund</th><th>Erste Maßnahme</th><th>Achten auf</th></tr>
+<tr><td>Kalium ab 6,5 mmol/l oder EKG verändert</td><td>Monitor; Calciumgluconat 10 % 30 ml über 10 Minuten i. v., dann Insulin mit Glukose</td><td>Vorsicht unter Digitalis; Blutzucker</td></tr>
+<tr><td>Glukose unter 70 mg/dl</td><td>wach: 20 g Traubenzucker; bewusstlos: 50 ml Glukose 40 % i. v.</td><td>Zugang muss sicher liegen; nach 15 Minuten messen</td></tr>
+<tr><td>Natrium niedrig mit Krampfanfall</td><td>150 ml NaCl 3 % über 20 Minuten i. v.</td><td>höchstens 10 mmol/l Anstieg in 24 Stunden</td></tr>
+<tr><td>Hb unter 7 g/dl</td><td>Blutung suchen, in der Regel transfundieren</td><td>Aufklärung, Bedside-Test, Überwachung</td></tr>
+<tr><td>INR hoch und Blutung</td><td>Prothrombinkomplex (PPSB) plus Vitamin K i. v.</td><td>Thrombosegefahr; Oberarzt vorher</td></tr>
+<tr><td>Laktat über 2 mmol/l und Infekt</td><td>Blutkulturen, Antibiotikum, Volumen</td><td>Laktat kontrollieren</td></tr></table>
+<p>Die vollständigen Schemata stehen in den Themen Elektrolyte, Diabetes, Transfusion, Antikoagulation und Sepsis.</p>
+<p class="kt"><b>Merke:</b> Kalium ab 6,5 mmol/l oder EKG-Veränderung: zuerst das Herz mit Calcium schützen. Die Kontrollprobe läuft parallel, sie verzögert nichts.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Anordnen:</b> Sie fordern im Krankenhausinformationssystem (KIS) an: Routine, eilig oder Notfall. Das System druckt die Etiketten.</li>
+<li><b>Abnehmen:</b> oft morgens vor der Visite durch Pflege, Medizinische Fachangestellte oder Studierende. Der Arzt darf das delegieren, bleibt aber für die Anordnung verantwortlich.</li>
+<li><b>Transport:</b> rasch und ohne Kühlung, wenn nichts anderes gilt. Kälte lässt Kalium aus den Zellen treten.</li>
+<li><b>Ansehen:</b> am selben Tag jeden angeforderten Wert, mit Vorwert. Abends übergeben Sie offene Befunde an den Dienst.</li>
+<li><b>Anruf aus dem Labor:</b> Name, Wert und Uhrzeit wiederholen, notieren, sofort zum Patienten.</li>
+<li><b>Dokumentieren:</b> „14:10 Uhr telefonisch Kalium 6,4 mmol/l, Probe hämolytisch. EKG unauffällig. Kontrolle Blutgasanalyse 4,3.“</li>
+<li><b>Arztbrief:</b> nur wichtige Werte mit Verlauf und klare Bitte: „Kontrolle von Kreatinin und Kalium in einer Woche.“</li></ol>
+<p><b>Besondere Zustimmung:</b> Ein HIV-Test braucht das Einverständnis des Patienten. Für Gentests verlangt das Gendiagnostikgesetz Aufklärung und schriftliche Einwilligung.</p>
+<p><b>Patientengerecht:</b> „Ihre Leberwerte sind erhöht. Das heißt, die Leber ist gereizt. Warum, klären wir jetzt mit einem Ultraschall.“</p>
+<p class="kt"><b>Merke:</b> Wer einen Wert anfordert, muss ihn ansehen und handeln. Ein übersehener Befund ist ein Behandlungsfehler.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Patient wird bei der Abnahme blass und schwitzt:</b> Nadel raus, flach hinlegen, Beine hoch, Puls und Blutdruck messen. Meist ist es eine harmlose vasovagale Synkope.</li>
+<li><b>Hellrotes, pulsierendes Blut:</b> Arterie getroffen. Nadel entfernen, mindestens 5 Minuten fest drücken, unter Blutverdünnern länger.</li>
+<li><b>Blitzartiger Schmerz bis in die Finger:</b> Nerv berührt. Sofort beenden, dokumentieren, kontrollieren.</li>
+<li><b>Sie stechen sich selbst:</b> bluten lassen, desinfizieren, sofort zum Durchgangsarzt. Er entscheidet über HIV-Prophylaxe, am besten innerhalb von 2 Stunden.</li></ul>
+<p class="kt"><b>Merke:</b> Oberarzt sofort informieren bei Kalium ab 6,5, Hb-Abfall mit Kreislaufproblemen, neuen Blasten oder Fragmentozyten im Ausstrich und steigendem Laktat.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p>Der Prüfer legt einen Laborzettel hin. So antworten Sie:</p>
+<ol><li>„Auffällig sind …“ – nur Abweichungen nennen, die gefährlichste zuerst.</li>
+<li>Muster bilden: „Das passt zu einer Cholestase.“</li>
+<li>Verdacht und zwei Differenzialdiagnosen.</li>
+<li>Fehlende Werte und nächste Untersuchung.</li>
+<li>Sofortmaßnahme, falls nötig.</li></ol>
+<p><b>Typische Fallen:</b></p>
+<ul><li>„Kreatinin normal, also Niere gesund?“ → Nein. Alter, Muskelmasse und eGFR beachten.</li>
+<li>„CRP normal, also keine Sepsis?“ → Nein, es hinkt hinterher.</li>
+<li>„Lipase 3000, also schwere Pankreatitis?“ → Nein, die Höhe sagt nichts über die Schwere.</li>
+<li>„Großes Blutbild?“ → Kleines Blutbild plus Differenzialblutbild.</li></ul>
+<p class="kt"><b>Merke:</b> Der Satz, den Prüfer hören wollen: „Ich beurteile den Wert zusammen mit Klinik und Vorwert und kontrolliere ihn, wenn er nicht passt.“</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ALT / AST</dt><dd>Alanin- / Aspartat-Aminotransferase (GPT / GOT)</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>aPTT</dt><dd>aktivierte partielle Thromboplastinzeit</dd><dt>β-hCG</dt><dd>humanes Choriongonadotropin</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>EDTA</dt><dd>Ethylendiamintetraessigsäure</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>γ-GT</dt><dd>Gamma-Glutamyl-Transferase</dd><dt>GLDH</dt><dd>Glutamat-Dehydrogenase</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>INR</dt><dd>International Normalized Ratio</dd><dt>KIS</dt><dd>Krankenhausinformationssystem</dd><dt>MCV</dt><dd>mittleres Erythrozytenvolumen</dd><dt>PCT</dt><dd>Procalcitonin</dd><dt>PPSB</dt><dd>Prothrombinkomplex-Konzentrat</dd></dl>` }
+  ],
   summary: [
     { h: 'Grundlagen und Präanalytik', points: [
       'Referenzbereiche sind methoden- und laborabhängig: immer den Referenzbereich auf dem Befund lesen; Werte unten sind Richtwerte für Erwachsene',
@@ -70,7 +194,8 @@ STUDY_CONTENT.add({
     { text: 'Die Quelle nennt bei „Chlorid erniedrigt“ die metabolische Azidose als Ursache. Richtig ist: Hypochlorämie geht typischerweise mit metabolischer Alkalose (Erbrechen, Diuretika) einher; Azidosen mit normaler Anionenlücke sind hyperchlorämisch.', ref: 'Physiologie des Säure-Basen-Haushalts' },
     { text: 'Das Lehrbuch KP nennt für die CKD-EPI-Formel noch den Faktor Hauttyp/Ethnie. Die aktuelle CKD-EPI-Gleichung von 2021 kommt ohne diesen Faktor aus (nur Kreatinin, Alter, Geschlecht; ggf. mit Cystatin C) und wird von KDIGO empfohlen.', ref: 'KDIGO-Leitlinie CKD 2024' },
     { text: 'Im Lehrbuch KP steht beim indirekten Coombs-Test, ein positiver Test zeige eine „Antikoagulation“ – gemeint ist eine Agglutination (Verklumpung) der Erythrozyten.', ref: 'Druckfehler der Quelle' },
-    { text: 'Für die Diagnose der akuten Pankreatitis gilt die Lipase (> 3-fach der Norm) als Labormarker der Wahl; die Amylase ist entbehrlich.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' }
+    { text: 'Für die Diagnose der akuten Pankreatitis gilt die Lipase (> 3-fach der Norm) als Labormarker der Wahl; die Amylase ist entbehrlich.', ref: 'S3-Leitlinie Pankreatitis (DGVS 2021)' },
+    { text: 'Das Lehrbuch KP nennt Procalcitonin den sensitivsten Wert bei bakteriellen Infektionen. PCT ist kein Suchtest: Ein normaler Wert schließt eine bakterielle Infektion nicht aus. Sein Hauptnutzen ist, eine Antibiotikatherapie früher zu beenden.', ref: 'S3-Leitlinie Sepsis (DSG 2025)' }
   ],
   notes: {
     'Referenzbereiche': 'Bereich, in dem etwa 95 % der gesunden Menschen liegen. 5 % der Gesunden liegen also außerhalb. Ein leicht abweichender Wert ist darum nicht automatisch krank.',
@@ -156,7 +281,32 @@ STUDY_CONTENT.add({
     'Extrauteringravidität': 'Schwangerschaft außerhalb der Gebärmutter, meist im Eileiter. Reißt er, verblutet die Patientin schnell nach innen. Darum bei Unterbauchschmerz immer β-hCG und Ultraschall.',
     'LDH': 'Laktatdehydrogenase: Enzym aus fast allen Zellen. Hoch heißt nur: Irgendwo gehen Zellen kaputt, z. B. bei Hämolyse, Infarkt, Leberschaden oder Tumor.',
     'CT': 'Computertomographie: Schnittbilder mit Röntgenstrahlen. Wegen der Strahlung schließt man bei Frauen im gebärfähigen Alter vorher eine Schwangerschaft aus.',
-    'EKG': 'Elektrokardiogramm. Bei unerwartet hohem Kalium schreibt man es sofort: Veränderungen beweisen, dass der Wert echt und gefährlich ist. Ein normales EKG schließt die Gefahr nicht sicher aus.'
+    'EKG': 'Elektrokardiogramm. Bei unerwartet hohem Kalium schreibt man es sofort: Veränderungen beweisen, dass der Wert echt und gefährlich ist. Ein normales EKG schließt die Gefahr nicht sicher aus.',
+    'KIS': 'Krankenhausinformationssystem: das Computerprogramm der Klinik. Darin fordern Sie Labor und Röntgen an, lesen Befunde und schreiben Verlauf und Arztbrief.',
+    'PPSB': 'Prothrombinkomplex-Konzentrat: enthält die Gerinnungsfaktoren II, VII, IX und X. Es wirkt in Minuten, Vitamin K erst nach Stunden. Darum gibt man bei schwerer Blutung unter Phenprocoumon beides.',
+    'ACE-Hemmer': 'Blutdruckmittel wie Ramipril. Sie senken Aldosteron, die Niere scheidet weniger Kalium aus. Darum kontrolliert man Kalium und Kreatinin nach Beginn und Dosiserhöhung.',
+    'ERCP': 'Endoskopisch retrograde Cholangiopankreatikographie: Über ein Endoskop stellt man Gallen- und Pankreasgang dar und entfernt Steine. Eingriff mit Risiko einer Pankreatitis, darum nur bei klarem Grund.',
+    'HIV': 'Humanes Immundefizienz-Virus. Der Test darf in Deutschland nur mit Einverständnis des Patienten erfolgen. Das Gespräch und die Zustimmung werden dokumentiert.',
+    'Kalium-EDTA': 'Der Zusatz im Blutbild-Röhrchen ist ein Kaliumsalz. Schon kleine Reste verfälschen die Elektrolyte. Darum kommt EDTA nach dem Serumröhrchen.',
+    'NaCl 3 %': 'Konzentrierte Kochsalzlösung für den Notfall bei sehr niedrigem Natrium mit Krampf oder Bewusstseinsstörung. Sie zieht Wasser aus den Hirnzellen. Zu schneller Anstieg schädigt den Hirnstamm.',
+    'Biotin': 'Vitamin B7, oft hoch dosiert in Präparaten für Haare und Nägel. Es stört manche Labortests: Troponin kann falsch niedrig, Schilddrüsenwerte können falsch sein. Bei Verdacht das Labor anrufen.',
+    'Creatinkinase': 'Enzym aus Muskelzellen (CK). Sie steigt nach Sport, Sturz, Krampfanfall oder Spritzen in den Muskel. Sehr hohe Werte bedeuten Muskelzerfall mit Gefahr für die Niere.',
+    'Retikulozyten': 'Junge rote Blutkörperchen. Hoch heißt: Das Knochenmark arbeitet, z. B. nach Blutung oder Hämolyse. Niedrig heißt: Es wird zu wenig gebildet.',
+    'vasovagale Synkope': 'Kurze Ohnmacht durch einen Reflex, z. B. beim Anblick von Blut. Puls und Blutdruck fallen, das Gehirn bekommt kurz zu wenig Blut. Im Liegen erholt sich der Patient schnell.',
+    'Durchgangsarzt': 'Unfallchirurg oder Orthopäde mit Zulassung der gesetzlichen Unfallversicherung (D-Arzt). Nach jedem Arbeitsunfall, auch nach einem Nadelstich, muss man zu ihm.',
+    'Bedside-Test': 'Blutgruppentest direkt am Bett unmittelbar vor der Transfusion. Der transfundierende Arzt ist dafür verantwortlich. Er schützt vor einer Verwechslung.',
+    'Gendiagnostikgesetz': 'Deutsches Gesetz (GenDG) zu genetischen Untersuchungen. Es verlangt Aufklärung durch einen Arzt, Bedenkzeit und schriftliche Einwilligung, denn das Ergebnis betrifft auch Verwandte.',
+    'Pseudothrombozytopenie': 'Die Plättchen verkleben nur im EDTA-Röhrchen, das Gerät zählt zu wenige. Der Patient ist gesund. Beweis: normaler Wert im Citratblut und Plättchenhaufen im Ausstrich.',
+    'Transaminasen': 'Sammelname für ALT und AST. Sie liegen in den Zellen und treten bei Schaden ins Blut aus. Sie zeigen, dass Zellen leiden, nicht wie gut die Leber noch arbeitet.',
+    'Referenzbereich': 'Werte, zwischen denen etwa 95 % der Gesunden liegen. Jedes Labor hat eigene Grenzen, sie stehen auf dem Befund.',
+    'Laktat': 'Entsteht, wenn Gewebe zu wenig Sauerstoff bekommt. Steigt es bei einem kranken Patienten, denken Sie an Schock, Sepsis oder Darmischämie. Fällt es unter Therapie, ist das ein gutes Zeichen.',
+    'Dialyse-Shunt': 'Operative Verbindung von Arterie und Vene am Arm für die Dialyse. Stauen, stechen oder Blutdruck messen kann ihn verschließen. Der Arm ist dafür tabu.',
+    'Ferritin': 'Speichereiweiß für Eisen. Ein niedriger Wert beweist Eisenmangel. Bei Entzündung steigt es unabhängig vom Eisen, darum kann ein normaler Wert dann täuschen: CRP und Transferrinsättigung mit ansehen.',
+    'Ausstrich': 'Ein Tropfen Blut wird dünn auf Glas verteilt, gefärbt und unter dem Mikroskop angesehen. So erkennt man Zellformen, Blasten, Fragmentozyten und verklumpte Thrombozyten, die das Gerät falsch zählt.',
+    'Phenprocoumon': 'Tablette zur Gerinnungshemmung, in Deutschland als Marcumar bekannt. Es blockiert Vitamin K, das die Leber für Gerinnungsfaktoren braucht. Kontrolliert wird mit der INR. Die Wirkung hält nach dem Absetzen noch Tage an.',
+    'Exsikkose': 'Austrocknung des Körpers: trockene Zunge, stehende Hautfalten, wenig dunkler Urin. Weil Wasser fehlt, wirken Hämatokrit, Harnstoff und Eiweiß zu hoch. Nach Flüssigkeit sinken die Werte wieder.',
+    'Blasten': 'Unreife Vorstufen der Blutzellen, die normalerweise nur im Knochenmark vorkommen. Im Blut sprechen sie vor allem für eine akute Leukämie. Noch am selben Tag die Hämatologie anrufen.',
+    'Medizinische Fachangestellte': 'Ausgebildeter Beruf in Praxen und Kliniken, abgekürzt MFA. Sie nehmen auf ärztliche Anordnung Blut ab, schreiben EKGs und organisieren Termine. Die Diagnose und die Aufklärung bleiben Aufgabe des Arztes.'
   },
   flashcards: [
     { q: 'Welcher Leberwert ist leberspezifischer: AST oder ALT?', a: 'ALT (GPT).' },
@@ -172,17 +322,43 @@ STUDY_CONTENT.add({
     { q: 'Welches Röhrchen für Quick und aPTT?', a: 'Citrat, exakt gefüllt (Mischung 1 : 9).' },
     { q: 'Direkter vs. indirekter Coombs-Test?', a: 'Direkt: Antikörper auf den Erythrozyten (Autoimmunhämolyse); indirekt: freie Antikörper im Serum (Antikörpersuchtest).' },
     { q: 'Was ist das große Blutbild?', a: 'Kleines Blutbild plus Differenzialblutbild.' },
-    { q: 'Wann ist die eGFR nicht verwertbar?', a: 'Beim akuten Nierenversagen und bei extremer Muskelmasse; dann 24-h-Kreatinin-Clearance oder Cystatin C.' }
+    { q: 'Wann ist die eGFR nicht verwertbar?', a: 'Beim akuten Nierenversagen und bei extremer Muskelmasse; dann 24-h-Kreatinin-Clearance oder Cystatin C.' },
+    { q: 'Warum darf EDTA-Blut nicht in das Serumröhrchen gelangen?', a: 'Es enthält Kalium und bindet Calcium: Kalium wird falsch hoch, Calcium falsch niedrig gemessen.' },
+    { q: 'Thrombozyten 30/nl ohne jede Blutung – was prüfen Sie zuerst?', a: 'Pseudothrombozytopenie: Kontrolle im Citratblut (Wert × 1,1) und Ausstrich auf Plättchenhaufen.' },
+    { q: 'AP erhöht, γ-GT normal – woher kommt die AP eher?', a: 'Aus dem Knochen, z. B. Wachstum, Fraktur, Metastasen oder Morbus Paget.' },
+    { q: 'Warum kann das CRP bei beginnender Sepsis normal sein?', a: 'Die Leber braucht 6–12 Stunden, um es zu bilden; es hinkt der Krankheit hinterher.' },
+    { q: 'AST erhöht, ALT normal, Patient war gestern im Fitnessstudio. Welcher Wert klärt das?', a: 'Die Creatinkinase: Ist sie hoch, stammt die AST aus dem Muskel.' },
+    { q: 'Warum ist ein Kreatinin von 1,0 mg/dl bei einer sehr dünnen 85-Jährigen verdächtig?', a: 'Sie hat wenig Muskeln und bildet wenig Kreatinin. Die eGFR kann trotzdem deutlich vermindert sein.' }
   ],
   pruefung: [
     { q: 'Sie sehen erhöhte Leberwerte. Wie ordnen Sie diese ein?', a: 'Ich unterscheide zuerst das Muster: Erhöhte Transaminasen (ALT, AST) sprechen für einen Leberzellschaden, erhöhte AP, γ-GT und direktes Bilirubin für eine Cholestase, und Quick, Albumin sowie Cholinesterase zeigen die Syntheseleistung. Ein De-Ritis-Quotient über 1 spricht für eine schwere oder alkoholische Schädigung, unter 1 eher für eine leichte, z. B. virale Hepatitis. Eine erhöhte GLDH weist auf eine schwere Nekrose, etwa eine Schockleber oder Intoxikation, hin. Bei Cholestase würde ich sonographisch nach erweiterten Gallengängen suchen, um intra- von posthepatisch zu trennen. Dazu kommen Anamnese mit Alkohol, Medikamenten und Reisen sowie Hepatitisserologie.' },
     { q: 'Was sagen CRP und PCT aus?', a: 'Das CRP ist ein Akute-Phase-Protein, das die Leber unter Einfluss von Interleukin-6 bildet; es steigt nach etwa 6 bis 12 Stunden an und erreicht nach etwa zwei Tagen sein Maximum. Es ist unspezifisch und auch bei Trauma, nach Operationen, bei Tumoren und Autoimmunerkrankungen erhöht. Das Procalcitonin steigt vor allem bei bakteriellen Infektionen und Sepsis und weniger bei viralen Infekten. Ich nutze PCT vor allem im Verlauf, um eine Antibiotikatherapie zu steuern und früher beenden zu können. Beide Werte ersetzen aber nie die klinische Beurteilung.' },
     { q: 'Ein Kaliumwert von 6,8 mmol/l wird Ihnen telefonisch mitgeteilt. Wie gehen Sie vor?', a: 'Zuerst gehe ich zum Patienten, prüfe die Vitalzeichen und schreibe sofort ein EKG, denn bei Hyperkaliämie drohen Rhythmusstörungen. Gleichzeitig frage ich nach Hinweisen auf eine Fehlbestimmung: Hämolyse, lange Stauung, lange Transportzeit oder Abnahme aus dem Infusionsarm. Bei EKG-Veränderungen oder plausiblem Wert behandle ich sofort, ansonsten kontrolliere ich den Wert umgehend, am besten per BGA. Außerdem prüfe ich Nierenfunktion und Medikamente wie ACE-Hemmer, Sartane, Spironolacton oder Kaliumpräparate.' },
     { q: 'Wie nehmen Sie Blutkulturen ab?', a: 'Ich nehme die Blutkulturen möglichst vor der ersten Antibiotikagabe ab, aber ohne die Antibiose dadurch zu verzögern. Ich desinfiziere die Punktionsstelle großflächig, lasse das Mittel einwirken und taste danach nicht mehr. Auch die Gummisepten der Flaschen desinfiziere ich. Dann punktiere ich eine periphere Vene und fülle je etwa 10 ml in eine aerobe und eine anaerobe Flasche, beim Butterfly zuerst die aerobe. Mindestens zwei Paare aus getrennten Punktionen schicke ich beschriftet mit Begleitschein sofort ins Labor; aus liegenden Kathetern nehme ich nur ab, wenn ich eine Katheterinfektion vermute, und dann zusätzlich peripher.' },
-    { q: 'Wie interpretieren Sie eine Blutgasanalyse?', a: 'Ich gehe schrittweise vor: Zuerst beurteile ich den pH-Wert – unter 7,35 liegt eine Azidose, über 7,45 eine Alkalose vor. Dann schaue ich, ob die Ursache respiratorisch (pCO₂) oder metabolisch (Bikarbonat, Base Excess) ist und ob eine Kompensation stattfindet. Bei metabolischer Azidose berechne ich die Anionenlücke, um z. B. Laktat- oder Ketoazidose von einer hyperchlorämischen Azidose zu unterscheiden. Zuletzt beurteile ich die Oxygenierung mit pO₂ und Sättigung sowie Laktat, Elektrolyte und Glukose.' }
+    { q: 'Wie interpretieren Sie eine Blutgasanalyse?', a: 'Ich gehe schrittweise vor: Zuerst beurteile ich den pH-Wert – unter 7,35 liegt eine Azidose, über 7,45 eine Alkalose vor. Dann schaue ich, ob die Ursache respiratorisch (pCO₂) oder metabolisch (Bikarbonat, Base Excess) ist und ob eine Kompensation stattfindet. Bei metabolischer Azidose berechne ich die Anionenlücke, um z. B. Laktat- oder Ketoazidose von einer hyperchlorämischen Azidose zu unterscheiden. Zuletzt beurteile ich die Oxygenierung mit pO₂ und Sättigung sowie Laktat, Elektrolyte und Glukose.' },
+    { q: 'Erklären Sie Schritt für Schritt, wie Sie einem Patienten Blut abnehmen.', a: 'Ich stelle mich vor, erkläre den Zweck und hole das Einverständnis ein. Dann lasse ich den Patienten Namen und Geburtsdatum selbst nennen und vergleiche sie mit den Etiketten. Ich desinfiziere die Hände, ziehe Handschuhe an, staue handbreit über der Ellenbeuge, taste die Vene und desinfiziere die Haut. Nach der Einwirkzeit punktiere ich flach und löse die Stauung, sobald Blut fließt. Die Röhrchen fülle ich in der vorgegebenen Reihenfolge und schwenke sie. Danach drücke ich die Einstichstelle ab, werfe die Nadel sofort in den Abwurfbehälter und dokumentiere.' },
+    { q: 'Das Labor meldet Thrombozyten von 28/nl bei einem beschwerdefreien Patienten vor einer Operation. Wie gehen Sie vor?', a: 'Ich gehe zuerst zum Patienten und suche nach Petechien, Schleimhautblutungen und Hämatomen. Dann vergleiche ich mit dem Vorwert und frage nach Heparin und neuen Medikamenten. Ohne Blutungszeichen denke ich an eine Pseudothrombozytopenie durch EDTA und lasse die Thrombozyten im Citratblut und im Ausstrich kontrollieren. Im Ausstrich lasse ich auch nach Fragmentozyten und Blasten suchen, denn beides wäre ein Notfall. Bis zur Klärung wird nicht operiert, und ich informiere Oberarzt und Anästhesie. Bestätigt sich die Pseudothrombozytopenie, ist keine Behandlung nötig; ich vermerke sie im Arztbrief.' }
   ],
   mcqs: [
     { q: 'Welcher Befund spricht am ehesten für eine posthepatische Cholestase?', options: ['Isoliert erhöhtes indirektes Bilirubin', 'AP, γ-GT und direktes Bilirubin erhöht, erweiterter DHC im Ultraschall', 'ALT 1200 U/l bei normaler AP', 'Erniedrigte Cholinesterase und Albumin', 'Erhöhte GLDH nach Schock'], answer: 1, explain: 'A falsch: spricht für Hämolyse oder Gilbert. B richtig: Cholestasemuster plus erweiterter Gallengang = Abflusshindernis. C falsch: hepatozellulärer Schaden. D falsch: Synthesestörung, z. B. Zirrhose. E falsch: Nekrose (Schockleber).' },
-    { q: 'Welche Aussage zur Präanalytik ist richtig?', options: ['Hämolyse senkt das Kalium', 'Für die Gerinnung reicht ein halb gefülltes Citratröhrchen', 'Lange Stauung und Faustschluss können Kalium falsch erhöhen', 'Blutkulturen werden nach allen anderen Röhrchen abgenommen'], answer: 2, explain: 'A falsch: Hämolyse erhöht Kalium. B falsch: Citrat muss exakt 1 : 9 gefüllt sein, sonst falsche Gerinnungswerte. C richtig. D falsch: Blutkulturen werden zuerst abgenommen, um Kontamination zu vermeiden.' }
-  ]
+    { q: 'Welche Aussage zur Präanalytik ist richtig?', options: ['Hämolyse senkt das Kalium', 'Für die Gerinnung reicht ein halb gefülltes Citratröhrchen', 'Lange Stauung und Faustschluss können Kalium falsch erhöhen', 'Blutkulturen werden nach allen anderen Röhrchen abgenommen'], answer: 2, explain: 'A falsch: Hämolyse erhöht Kalium. B falsch: Citrat muss exakt 1 : 9 gefüllt sein, sonst falsche Gerinnungswerte. C richtig. D falsch: Blutkulturen werden zuerst abgenommen, um Kontamination zu vermeiden.' },
+    { q: 'Eine beschwerdefreie Patientin hat Kalium 6,6 mmol/l, das Labor vermerkt „hämolytisch“. Was tun Sie als Erstes?', options: ['Wert ignorieren, Kontrolle am nächsten Morgen', 'Zur Patientin gehen, EKG schreiben und Kalium sofort in der Blutgasanalyse kontrollieren', 'Sofort dialysieren', 'Kaliumtabletten absetzen und abwarten', 'Kontrolle anordnen und auf den Laborwert in zwei Stunden warten'], answer: 1, explain: 'A falsch: Eine Hämolyse macht den Fehler wahrscheinlich, beweist ihn aber nicht. B richtig: Das EKG zeigt die Gefahr, das Blutgasgerät liefert in Minuten den echten Wert. C falsch: Dialyse ist die letzte Stufe bei echter, therapieresistenter Hyperkaliämie. D falsch: Absetzen ist sinnvoll, ersetzt aber keine Abklärung. E falsch: zwei Stunden ohne EKG sind gefährlich. Merkhilfe: erst Patient, dann EKG, dann Probe.' },
+    { q: 'Ein 45-Jähriger hat ALT 38 U/l, AST 190 U/l, γ-GT normal, Bilirubin normal. Gestern lief er einen Marathon. Welche Untersuchung hilft am meisten?', options: ['Leberbiopsie', 'Hepatitisserologie', 'Creatinkinase', 'ERCP', 'Cholinesterase'], answer: 2, explain: 'A falsch: Ein invasiver Eingriff ohne Hinweis auf eine Leberkrankheit. B falsch: Bei Virushepatitis wäre vor allem die ALT hoch. C richtig: Isoliert erhöhte AST nach Sport stammt aus dem Muskel, die Creatinkinase beweist es. D falsch: Es gibt keine Cholestase. E falsch: Sie zeigt die Leberleistung und erklärt die AST nicht. Merkhilfe: ALT = Leber, AST = auch Muskel und Herz.' },
+    { q: 'Eine 50-Jährige kommt nach zwei Tagen mit Schwellung des ganzen Beins, aktivem Tumorleiden und hoher klinischer Wahrscheinlichkeit für eine Venenthrombose. Was ist richtig?', options: ['D-Dimer bestimmen; ist es normal, kann sie nach Hause', 'Direkt Kompressionssonographie der Beinvenen', 'CRP bestimmen, um die Thrombose zu beweisen', 'Troponin abwarten', 'D-Dimer beweist die Thrombose, wenn es erhöht ist'], answer: 1, explain: 'A falsch: Bei hoher Wahrscheinlichkeit schließt ein normales D-Dimer die Thrombose nicht sicher aus. B richtig: Hohe Wahrscheinlichkeit führt direkt zur Bildgebung. C falsch: CRP ist unspezifisch. D falsch: Troponin gehört zur Risikoeinschätzung der Lungenembolie. E falsch: D-Dimer steigt auch durch Tumor, Infekt und Operation. Merkhilfe: D-Dimer schließt aus, es beweist nicht.' },
+    { q: 'Ein Patient mit akuter Hepatitis hat gestern ALT 3200 U/l und INR 1,4, heute ALT 900 U/l und INR 2,9. Er ist schläfrig. Wie deuten Sie das?', options: ['Besserung, weil die ALT fällt', 'Drohendes Leberversagen, weil die Syntheseleistung zusammenbricht', 'Messfehler der ALT', 'Reine Cholestase', 'Normale Schwankung'], answer: 1, explain: 'A falsch: Die ALT fällt hier, weil kaum noch Leberzellen übrig sind. B richtig: Steigende INR und Bewusstseinsstörung bedeuten akutes Leberversagen; Intensivstation und Kontakt zu einem Transplantationszentrum. C falsch: Beide Werte und die Klinik passen zusammen. D falsch: Dafür bräuchte man hohe AP und γ-GT. E falsch: Die INR hat sich verdoppelt. Merkhilfe: Transaminasen zeigen den Schaden, die INR zeigt die Leistung.' }
+  ],
+  fall: {
+    titel: 'Zwei Alarmwerte am Abend vor der Operation',
+    grund: 'Frau K., 58 Jahre, ist für eine geplante Entfernung der Gallenblase aufgenommen. Um 17 Uhr ruft das Labor wegen zweier kritischer Werte an.',
+    anamnese: 'Sie wiederholen am Telefon Name, Werte und Uhrzeit und gehen sofort zur Patientin. „Wie fühlen Sie sich gerade? Haben Sie Herzstolpern, Muskelschwäche oder Brustschmerzen?“ – nein. „Bluten Sie leicht, zum Beispiel aus der Nase oder dem Zahnfleisch? Haben Sie neue blaue Flecken?“ – nein. „Welche Medikamente nehmen Sie?“ – Ramipril 5 mg, seit Jahren. Kein Heparin, kein neues Medikament. „War die Blutabnahme schwierig?“ – „Ja, dreimal gestochen, der Schlauch war lange fest und ich sollte pumpen.“ Seit Monaten Koliken nach fettem Essen, sonst gesund.',
+    befunde: 'Blutdruck 134/82 mmHg, Puls 74/min regelmäßig, Temperatur 36,6 °C, SpO₂ 98 %. Keine Petechien an Beinen und Mundschleimhaut, keine Hämatome außer an der Einstichstelle, Milz nicht tastbar, keine Muskelschwäche, Bauch weich.',
+    diagnostik: 'Labor 16:40 Uhr: Kalium 6,4 mmol/l, Thrombozyten 34/nl, LDH 410 U/l, AST 62 U/l, ALT 24 U/l, Kreatinin 0,8 mg/dl, Hb 13,4 g/dl, Leukozyten 6,8/nl. Vermerke: „Probe hämolytisch“, „Thrombozytenaggregate möglich“. Vorwerte vom Hausarzt vor drei Wochen: Kalium 4,2 mmol/l, Thrombozyten 241/nl. EKG: Sinusrhythmus, normale T-Wellen, schmaler QRS-Komplex. Neue Abnahme mit kurzer Stauung: Kalium in der Blutgasanalyse 4,3 mmol/l; Thrombozyten im EDTA-Blut 41/nl, im Citratblut 218/nl (× 1,1 wegen der Verdünnung = 240/nl); Ausstrich: Plättchenhaufen, keine Fragmentozyten, keine Blasten.',
+    loesung: {
+      vorstellung: 'Ich möchte Ihnen Frau K., 58 Jahre, vorstellen, die zur geplanten Cholezystektomie aufgenommen wurde und bei der das Labor ein Kalium von 6,4 mmol/l und Thrombozyten von 34/nl gemeldet hat. Die Patientin ist beschwerdefrei und kreislaufstabil, es gibt keine Blutungszeichen, das EKG ist unauffällig. Die Abnahme war schwierig, mit langer Stauung, und die Probe war hämolytisch. In der Kontrolle beträgt das Kalium 4,3 mmol/l. Die Thrombozyten sind im EDTA-Blut verklumpt, im Citratblut liegen sie korrigiert bei 240/nl. Ich gehe daher von einer Pseudohyperkaliämie und einer EDTA-bedingten Pseudothrombozytopenie aus. Die Operation kann aus meiner Sicht wie geplant stattfinden; ich habe Oberarzt und Anästhesie informiert.',
+      diagnose: 'Pseudohyperkaliämie durch Hämolyse bei der Abnahme und EDTA-induzierte Pseudothrombozytopenie; keine Erkrankung der Patientin.',
+      ddx: 'Echte Hyperkaliämie durch Ramipril (Kreatinin, EKG und Kontrolle normal); Hämolyse im Körper (Hb normal, Kontrolle unauffällig, kein Ikterus); Immunthrombozytopenie (Citratwert wäre ebenfalls niedrig); heparininduzierte Thrombozytopenie (kein Heparin); thrombotische Mikroangiopathie oder Leukämie (keine Fragmentozyten, keine Blasten, übriges Blutbild normal).',
+      vorgehen: 'Schritt 1: zur Patientin, Vitalwerte und EKG, denn ein echtes Kalium von 6,4 könnte tödlich sein. Schritt 2: nach Blutungszeichen suchen; ohne sie bleibt Zeit für die Kontrolle. Schritt 3: neu abnehmen, kurz stauen, ohne Faustpumpen; Kalium sofort im Blutgasgerät, weil das Ergebnis in Minuten vorliegt. Schritt 4: Blutbild gleichzeitig in EDTA und Citrat, dazu ein Ausstrich. Schritt 5: Oberarzt und Anästhesie informieren, weil beide Werte die Operation betreffen. Dokumentation: „17:05 Uhr telefonisch kritische Werte erhalten, Patientin gesehen, EKG unauffällig, Kontrolle veranlasst.“ Wäre das EKG verändert gewesen, hätten Sie sofort Calciumgluconat gegeben und nicht auf die Kontrolle gewartet.',
+      therapie: 'Keine Behandlung nötig: kein Calcium, kein Insulin, kein Thrombozytenkonzentrat. Insulin hätte bei normalem Kalium eine gefährliche Hypokaliämie und Hypoglykämie auslösen können. Die Operation findet statt. In Akte und Arztbrief steht: „EDTA-Pseudothrombozytopenie – Thrombozyten bitte immer im Citratblut bestimmen.“ Sie erklären: „Ihr Blut ist in Ordnung. Die Blutplättchen kleben nur in einem bestimmten Röhrchen zusammen. Bitte zeigen Sie diesen Hinweis bei jeder Blutabnahme.“ Mit der Pflege besprechen Sie die Abnahmetechnik ohne Vorwurf.'
+    }
+  }
 });

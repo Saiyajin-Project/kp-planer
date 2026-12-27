@@ -17,10 +17,10 @@ const DOW = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
 const n_ = (n, one, many) => n + ' ' + (n === 1 ? one : many);
 // kleiner Konfetti-Gruß, wenn alle Aufgaben des Tages erledigt sind (nicht bei „weniger Bewegung“)
 function celebrate() {
-  toast('Alles für heute erledigt!');
+  toast('Alles für heute erledigt');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const box = document.createElement('div'); box.className = 'confetti'; box.setAttribute('aria-hidden', 'true');
-  for (let i = 0; i < 40; i++) { const c = document.createElement('i'); c.style.cssText = `left:${Math.random() * 100}%;--h:${Math.floor(Math.random() * 360)};--d:${(Math.random() * .8).toFixed(2)}s;--x:${Math.round(Math.random() * 160 - 80)}px`; box.appendChild(c); }
+  for (let i = 0; i < 40; i++) { const c = document.createElement('i'); c.style.cssText = `left:${Math.random() * 100}%;--h:${Object.values(BEREICH)[i % 7]};--d:${(Math.random() * .8).toFixed(2)}s;--x:${Math.round(Math.random() * 160 - 80)}px`; box.appendChild(c); }
   document.body.appendChild(box); setTimeout(() => box.remove(), 2600);
 }
 function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
@@ -704,6 +704,8 @@ const CH_ICON = {
 const chIcon = (chId, px) => { const [n, h] = CH_ICON[chId] || ['book', 170]; return `<span class="chic" style="--h:${h}">${icon(n, px || 18)}</span>`; };
 const icon = (n, px) => `<svg class="i" viewBox="0 0 24 24" width="${px || 18}" height="${px || 18}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SVG[n]}</svg>`;
 const ICONS = { today: 'sun', plan: 'calendar', library: 'book', cards: 'cards', pruefung: 'mic', mcq: 'check', sim: 'timer', vorlagen: 'clipboard', search: 'search', tips: 'bulb', settings: 'sliders' };
+// feste Farbe (Farbton) je Lernbereich; Werkzeuge wie Suche und Einstellungen bleiben neutral
+const BEREICH = { today: 290, plan: 100, library: 335, cards: 48, pruefung: 28, mcq: 165, sim: 205 };
 const THEMES = [['auto', 'contrast', 'Wie das System'], ['light', 'sun', 'Hell'], ['sepia', 'paper', 'Sepia'], ['dark', 'moon', 'Dunkel']];
 const RATE = { 1: 'Nochmal', 2: 'Schwer', 3: 'Gut', 4: 'Leicht' };
 const RATE_REV = { again: 'Nochmal', hard: 'Schwer', good: 'Gut', easy: 'Leicht' };
@@ -792,7 +794,7 @@ function renderNav() {
     const b = document.createElement('button');
     b.className = 'nav' + (view === k || (k === 'library' && view === 'unit') ? ' active' : '');
     b.title = label; b.setAttribute('aria-label', label);
-    b.innerHTML = `<span class="ic">${icon(ICONS[k])}</span><span class="lbl">${label}</span>${n[k] !== undefined && n[k] !== '' ? `<span class="pill${k === 'library' ? ' soft' : ''}">${n[k]}</span>` : ''}`;
+    b.innerHTML = `<span class="ic${BEREICH[k] ? ' b' : ''}" style="--h:${BEREICH[k]}">${icon(ICONS[k], 16)}</span><span class="lbl">${label}</span>${n[k] !== undefined && n[k] !== '' ? `<span class="pill${k === 'library' ? ' soft' : ''}">${n[k]}</span>` : ''}`;
     b.onclick = () => go(k);
     $('#nav').appendChild(b);
   }
@@ -822,19 +824,19 @@ function vToday(m) {
   if (PUBLIC && !S.settings.hinweisOk) banners += `<div class="banner info">Lernhilfe zur Kenntnisprüfung, mit KI aus Lernmaterial zusammengestellt und an deutschen/europäischen Leitlinien ausgerichtet, aber <b>nicht ärztlich geprüft</b>. Dosierungen und Grenzwerte vor der Prüfung in der aktuellen Leitlinie nachlesen. Dein Fortschritt bleibt nur in diesem Browser. <a href="#" id="hinweisOk">Verstanden</a></div>`;
   if (!S.settings.examDate) banners += `<div class="banner info">Sobald dein Prüfungstermin feststeht, trage ihn in den <a href="#" data-go="settings">Einstellungen</a> ein. Dann prüft der Planer, ob dein Tempo reicht.</div>`;
   if (p.tasks.some(x => x.carried)) banners += `<div class="banner warn">Einige Aufgaben von früheren Tagen sind offen geblieben. Sie stehen jetzt im heutigen Plan (markiert mit <span class="tag late">übertragen</span>), damit nichts verloren geht.</div>`;
-  if (p.remainingDue) banners += `<div class="banner warn">${p.remainingDue} weitere Wiederholung(en) sind fällig, passten aber nicht mehr in die heutige Zeit. Sie stehen morgen ganz vorn.</div>`;
+  if (p.remainingDue) banners += `<div class="banner warn">Für ${n_(p.remainingDue, 'weitere fällige Wiederholung', 'weitere fällige Wiederholungen')} reicht die Zeit heute nicht mehr. Morgen steht das ganz vorn.</div>`;
   if (fc.neededPerDay && fc.neededPerDay > avgCap() * 1.1) banners += `<div class="banner warn">Um den ersten Durchgang zwei Wochen vor der Prüfung abzuschließen, brauchst du etwa <b>${fc.neededPerDay} Min./Tag</b>. Geplant sind im Schnitt ${avgCap()} Min./Tag. Erhöhe die Lernzeit an einigen Tagen in den Einstellungen oder überspringe weniger wichtige Themen.</div>`;
   const ccp = cc ? chapterProgress(cc) : null;
   m.innerHTML = `
   <div class="today-head"><div class="eyebrow">Heute · ${done}/${p.tasks.length} erledigt</div>
     <h1>${parse(t).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' })}</h1>
-    <div class="lead">${done === p.tasks.length && p.tasks.length ? 'Alles für heute erledigt' : p.cap === 0 ? 'Lernfreier Tag. Erhol dich und mach morgen weiter.' : `Noch ${left} Aufgabe(n), etwa ${leftMin} Minuten`}</div>
+    <div class="lead">${done === p.tasks.length && p.tasks.length ? 'Alles für heute erledigt' : p.cap === 0 ? 'Lernfreier Tag. Erhol dich und mach morgen weiter.' : `Noch ${n_(left, 'Aufgabe', 'Aufgaben')}, etwa ${leftMin} Minuten`}</div>
     ${p.tasks.length ? `<div class="dayline" title="${done} von ${p.tasks.length} Aufgaben erledigt">${p.tasks.map(x => `<i class="${d.done[x.k] ? 'on' : ''}"></i>`).join('')}</div>` : ''}</div>
   <div id="syncBanner">${syncBannerHtml()}</div>
   ${banners}
   ${cc ? `<div class="card ch-card"><div class="row" style="justify-content:space-between"><div class="row" style="flex-wrap:nowrap;gap:.75rem">${chIcon(cc.id, 22)}<div><span class="small muted">Aktuelles Kapitel · <bdi>${esc(cc.track)}</bdi></span><div class="ttl">${esc(cc.title)}</div></div></div>
     <a href="#" data-go="library" class="small">Alle Themen →</a></div>
-    <div class="bar" style="margin-top:12px"><i style="width:${Math.round(ccp.done / ccp.total * 100)}%"></i></div><div class="small muted" style="margin-top:8px">${ccp.done} von ${ccp.total} Themen dieses Kapitels gelernt</div></div>` : ''}
+    <div class="bar hbar" style="margin-top:12px;--h:${(CH_ICON[cc.id] || [])[1] || 170}"><i style="width:${Math.round(ccp.done / ccp.total * 100)}%"></i></div><div class="small muted" style="margin-top:8px">${ccp.done} von ${ccp.total} Themen dieses Kapitels gelernt</div></div>` : ''}
   <div class="card">
     <div class="row" style="justify-content:space-between">
       <div><b>Lernzeit pro Tag</b><div class="small muted" style="margin-top:2px">${capOnlyToday ? 'Gilt <b>nur heute</b> (einmalige Änderung).' : 'Gilt <b>ab heute für jeden Tag</b>; Plan und voraussichtliches Ende passen sich an.'} Unterschiedliche Zeiten je Wochentag: <a href="#" data-go="settings">Einstellungen</a>.</div></div>
@@ -846,10 +848,10 @@ function vToday(m) {
     </div>
   </div>
   <div class="grid g4">
-    <div class="card stat"><div class="l">${icon('check', 16)}Aufgaben heute</div><div class="n">${done}/${p.tasks.length}</div></div>
-    <div class="card stat"><div class="l">${icon('book', 16)}Themen gelernt</div><div class="n">${studiedIds().length}<span class="muted" style="font-size:.875rem"> von ${ITEMS.length}</span></div></div>
-    <div class="card stat"><div class="l">${icon('cards', 16)}Karteikarten · Prüferfragen fällig</div><div class="n">${fcn.due.length + fcn.fresh.length} · ${pfn.due.length + pfn.fresh.length}</div></div>
-    <div class="card stat"><div class="l">${icon('flag', 16)}Erster Durchgang fertig</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
+    <div class="card stat" style="--h:${BEREICH.today}"><div class="l">${icon('check', 16)}Aufgaben heute</div><div class="n">${done}/${p.tasks.length}</div></div>
+    <div class="card stat" style="--h:${BEREICH.library}"><div class="l">${icon('book', 16)}Themen gelernt</div><div class="n">${studiedIds().length}<span class="muted" style="font-size:.875rem"> von ${ITEMS.length}</span></div></div>
+    <div class="card stat" style="--h:${BEREICH.cards}"><div class="l">${icon('cards', 16)}Karteikarten · Prüferfragen fällig</div><div class="n">${fcn.due.length + fcn.fresh.length} · ${pfn.due.length + pfn.fresh.length}</div></div>
+    <div class="card stat" style="--h:${BEREICH.plan}"><div class="l">${icon('flag', 16)}Erster Durchgang fertig</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
   </div>
   <div class="card">
     <h2 style="margin-top:0">Aufgaben für heute</h2>
@@ -857,7 +859,7 @@ function vToday(m) {
     <div id="tasks">${p.tasks.map(taskRow).join('') || (p.cap ? '<p class="muted">Alle Themen sind gelernt und nichts ist fällig. Mach eine Simulation oder einen gemischten MCQ-Test.</p>' : '')}</div>
     <div class="small muted" style="margin-top:12px">Geplant ≈ ${p.tasks.reduce((a, x) => a + x.min, 0)} von ${p.cap} Min. <a href="#" id="rebuild">Plan neu erstellen</a></div>
   </div>
-  ${ms.missedDays ? `<p class="small muted">Verlauf: ${ms.missedTasks} Aufgabe(n) an ${ms.missedDays} früheren Tag(en) blieben offen und wurden automatisch neu eingeplant.</p>` : ''}`;
+  ${ms.missedDays ? `<p class="small muted">Verlauf: ${n_(ms.missedTasks, 'Aufgabe', 'Aufgaben')} an ${n_(ms.missedDays, 'früheren Tag', 'früheren Tagen')} offen geblieben und automatisch neu eingeplant.</p>` : ''}`;
   m.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => setCap(+b.dataset.cap));
   $('#capIn').onchange = e => setCap(Math.max(0, +e.target.value || 0));
   $('#capOnly').onchange = e => { capOnlyToday = e.target.checked; render(); };
@@ -876,6 +878,7 @@ function setCap(v) {
   }
   todayPlan(true); save(); render();
 }
+const TASK_B = { new: 'library', rev: 'plan', cards: 'cards', pruefung: 'pruefung', mcq: 'mcq' };   // Aufgabe -> Bereich
 function taskRow(x) {
   const d = S.days[today()], done = !!d.done[x.k];
   let title = '', meta = '', act = '';
@@ -886,20 +889,20 @@ function taskRow(x) {
     act = `<button class="btn small" data-open="${x.id}">Thema öffnen</button> ${hasPack ? '' : fundstellenHtml(it)}`;
   } else if (x.type === 'rev') {
     title = `<span class="tag rev">Wiederholen</span> <b>${itemName(x.id)}</b>`;
-    meta = itemMeta(x.id) + ` · ~${x.min} Min.` + (x.late > 0 ? ` · <span class="tag late">${x.late} Tag(e) überfällig</span>` : '');
+    meta = itemMeta(x.id) + ` · ~${x.min} Min.` + (x.late > 0 ? ` · <span class="tag late">${n_(x.late, 'Tag', 'Tage')} überfällig</span>` : '');
     act = done ? '' : `<span class="small muted">Wie gut saß es?</span> ${['again', 'hard', 'good', 'easy'].map(r => `<button class="btn small" data-rate="${r}" data-id="${x.id}">${RATE_REV[r]}</button>`).join(' ')} <button class="btn small ghost" data-open="${x.id}">Öffnen</button>`;
   } else if (x.type === 'cards') {
-    title = `<b>Karteikarten</b> · ${x.n} Karte(n)`; meta = `~${x.min} Min.`;
+    title = `<b>Karteikarten</b> · ${n_(x.n, 'Karte', 'Karten')}`; meta = `~${x.min} Min.`;
     act = `<button class="btn small primary" data-goto="cards">Starten</button>`;
   } else if (x.type === 'pruefung') {
-    title = `<b>Prüferfragen</b> · ${x.n} Frage(n) laut beantworten`; meta = `~${x.min} Min. · antworte laut wie in der Prüfung, dann Musterantwort aufdecken`;
+    title = `<b>Prüferfragen</b> · ${n_(x.n, 'Frage', 'Fragen')} laut beantworten`; meta = `~${x.min} Min. · antworte laut wie in der Prüfung, dann Musterantwort aufdecken`;
     act = `<button class="btn small primary" data-goto="pruefung">Starten</button>`;
   } else if (x.type === 'mcq') {
     title = `<b>MCQs</b> · ${x.n} Fragen aus gelernten Themen`; meta = `~${x.min} Min. · schwache und falsch beantwortete Fragen zuerst`;
     act = `<button class="btn small primary" data-goto="mcq">Starten</button>`;
   }
   return `<div class="task ${done ? 'done' : ''}"><input type="checkbox" data-k="${esc(x.k)}" ${done ? 'checked' : ''} title="Als erledigt markieren">
-    <div class="t">${title}${x.carried ? ' <span class="tag late">übertragen</span>' : ''}<div class="small muted">${meta}</div><div class="row" style="margin-top:8px">${act}</div></div></div>`;
+    <span class="chic" style="--h:${BEREICH[TASK_B[x.type]]}">${icon(ICONS[TASK_B[x.type]])}</span><div class="t">${title}${x.carried ? ' <span class="tag late">übertragen</span>' : ''}<div class="small muted">${meta}</div><div class="row" style="margin-top:8px">${act}</div></div></div>`;
 }
 function bindTaskRows(m, tasks) {
   m.querySelectorAll('.task input[type=checkbox]').forEach(cb => cb.onchange = () => {
@@ -961,7 +964,7 @@ function vLibrary(m) {
     return `<div class="card" ${isCur ? 'style="border-color:var(--accent)"' : ''}><details ${q || isCur ? 'open' : ''}><summary>
       <span class="row" style="justify-content:space-between;display:inline-flex;width:calc(100% - 20px)"><span class="row" style="flex-wrap:nowrap;gap:.625rem">${chIcon(c.id)}<span>${n ? `<span class="muted">${n}.</span> ` : ''}${esc(c.title)} ${isCur ? '<span class="tag new">aktuell</span>' : ''}</span></span>
       <span class="small muted"><bdi>${esc(c.track)}</bdi> · ${p.done}/${p.total}</span></span></summary>
-      <div class="bar" style="margin:6px 0"><i style="width:${Math.round(p.done / p.total * 100)}%"></i></div>
+      <div class="bar hbar" style="margin:8px 0;--h:${(CH_ICON[c.id] || [])[1] || 170}"><i style="width:${Math.round(p.done / p.total * 100)}%"></i></div>
       ${its.map(itemLine).join('')}</details></div>`;
   };
   const nPacks = ITEMS.filter(it => itemPacks(it).length).length;
