@@ -55,6 +55,7 @@ for (const c of CUR.chapters) {
 }
 const CHAPTER = Object.fromEntries(CHAPTERS.map(c => [c.id, c]));
 const CONTENT = {};
+const fehlt = new Set();   // Freunde-Version: Themen, deren Paket noch nicht geladen ist
 const TIPS = window.STUDY_TIPS || [];
 
 // PDFs: auf dem PC liefert der Server sie unter pdf/<datei>; die Tablet-App setzt window.STUDY_PDF_BASE
@@ -653,7 +654,14 @@ function chapterOrder() {
 }
 function sequence() {
   const ok = new Set(activeItems().map(i => i.id));
-  return chapterOrder().flatMap(c => c.items.filter(it => ok.has(it.id) && !S.units[it.id]));
+  const seq = chapterOrder().flatMap(c => c.items.filter(it => ok.has(it.id) && !S.units[it.id])), pp = S.settings.pruefplan;
+  return pp ? seq.sort((a, b) => (pp.stufe[a.id] || 9) - (pp.stufe[b.id] || 9)) : seq;
+}
+// Prüfungsplan (nur im eigenen Fortschritt gesetzt): { stufe: { Thema: 1|2 }, rev: Anteil der Lernzeit für Wiederholungen }.
+// Wichtige Themen zuerst; in den letzten 14 Tagen vor dem Termin nur noch wiederholen.
+function nurWiederholen(date) {
+  const ex = S.settings.examDate, n = ex ? diffDays(date, ex) : -1;
+  return !!S.settings.pruefplan && n >= 0 && n <= 14;
 }
 function itemMinutes() { return S.settings.unitMin.theory; }
 function currentChapter() { const s = sequence(); return s.length ? CHAPTER[s[0].ch] : null; }
@@ -667,7 +675,7 @@ function pickNew(seq, startIdx, left, cap) {
   const picked = []; let i = startIdx;
   while (i < seq.length) {
     const it = seq[i], m = itemMinutes(it);
-    if (picked.length && it.ch !== picked[picked.length - 1].ch) {
+    if (!S.settings.pruefplan && picked.length && it.ch !== picked[picked.length - 1].ch) {
       const next2 = seq.slice(i, i + 2).filter(x => x.ch === it.ch).reduce((a, x) => a + itemMinutes(x), 0);
       if (left < next2 * 0.9) break;
     }
@@ -693,7 +701,8 @@ function buildPlan(date) {
   const cap = capacity(date), tasks = [];
   let used = 0;
   const due = studiedIds().map(id => ({ id, u: S.units[id] })).filter(x => x.u.next <= date).sort((a, b) => a.u.next.localeCompare(b.u.next));
-  const revBudget = cap === 0 ? 0 : Math.max(S.settings.reviewMin, cap * 0.35);
+  const pp = S.settings.pruefplan, ende = nurWiederholen(date);
+  const revBudget = cap === 0 ? 0 : Math.max(S.settings.reviewMin, cap * (ende ? 0.5 : pp ? pp.rev : 0.35));
   let revUsed = 0;
   for (const x of due) {
     if (revUsed + S.settings.reviewMin > revBudget && revUsed > 0) break;
@@ -704,7 +713,7 @@ function buildPlan(date) {
   for (const k of ['cards', 'pruefung']) { const f = faellig(k, cap); if (f.n && cap > 0) { tasks.push({ k, type: k, ...f }); used += f.min; } }
   const pool = dueMcqs();
   if (pool.length && cap > 0) { const n = Math.min(pool.length, S.settings.mcqPerDay, Math.max(5, Math.floor(cap * 0.12 / 1.5))); tasks.push({ k: 'mcq', type: 'mcq', n, min: Math.round(n * 1.5) }); used += Math.round(n * 1.5); }
-  if (cap > 0) pickNew(sequence(), 0, cap - used, cap).picked.forEach(it => tasks.push({ k: 'new:' + it.id, type: 'new', id: it.id, min: itemMinutes(it) }));
+  if (cap > 0 && !ende) pickNew(sequence(), 0, cap - used, cap).picked.forEach(it => tasks.push({ k: 'new:' + it.id, type: 'new', id: it.id, min: itemMinutes(it) }));
   return { cap, tasks, built: new Date().toISOString(), remainingDue: Math.max(0, due.length - tasks.filter(t => t.type === 'rev').length) };
 }
 function dayRec(date) { return (S.days[date] = S.days[date] || { done: {} }); }
@@ -746,17 +755,18 @@ function completeTask(task, on) {
   save();
 }
 function forecast() {
-  const remainMin = sequence().reduce((a, it) => a + itemMinutes(it), 0);
+  const pp = S.settings.pruefplan, anteil = pp ? 0.42 : 0.5;   // Anteil der Lernzeit für neue Themen
+  const remainMin = sequence().filter(it => !pp || pp.stufe[it.id]).reduce((a, it) => a + itemMinutes(it), 0);
   const ex = S.settings.examDate;
   let t = today(), mins = 0, finish = null;
   for (let i = 0; i < 730; i++) {
-    mins += capacity(t) * 0.5;
+    mins += capacity(t) * anteil;
     if (mins >= remainMin && !finish) { finish = t; if (!ex) break; }
     t = addDays(t, 1);
     if (ex && t > ex && finish) break;
   }
   let neededPerDay = null;
-  if (ex) { const left = Math.max(1, diffDays(today(), ex) - 14); neededPerDay = Math.ceil(remainMin / 0.5 / left); }
+  if (ex) { const left = Math.max(1, diffDays(today(), ex) - 14); neededPerDay = Math.ceil(remainMin / anteil / left); }
   return { remainMin, finish, neededPerDay };
 }
 
@@ -923,6 +933,7 @@ function render() {
   const mEl = $('#main'), key = view + '|' + arg;  // Einblend-Animation nur beim Seitenwechsel, nicht bei jedem Klick
   mEl.classList.toggle('enter', key !== lastRenderKey); lastRenderKey = key;
   ({ today: vToday, plan: vPlan, library: vLibrary, unit: vUnit, cards: m => vCards(m, 'cards'), pruefung: m => vCards(m, 'pruefung'), mcq: vMcq, sim: vSim, vorlagen: vVorlagen, search: vSearch, tips: vTips, settings: vSettings }[view] || vToday)($('#main'));
+  if (fehlt.size && ['library', 'search', 'mcq', 'sim'].includes(view)) mEl.insertAdjacentHTML('afterbegin', `<div class="banner info" id="ladeInfo">${ladeText()}</div>`);
   if (!navDepth) histSync(false);
 }
 function itemName(id) { const it = ITEM[id] || ITEM[UNIT_ITEM[id]]; return it ? esc(it.t) : '(entferntes Thema)'; }
@@ -966,7 +977,7 @@ function vToday(m) {
     <div class="card stat" style="--h:${BEREICH.today}"><div class="l">${icon('check', 16)}Aufgaben heute</div><div class="n">${done}/${p.tasks.length}</div></div>
     <div class="card stat" style="--h:${BEREICH.library}"><div class="l">${icon('book', 16)}Themen gelernt</div><div class="n">${studiedIds().length}<span class="muted" style="font-size:.875rem"> von ${ITEMS.length}</span></div></div>
     <div class="card stat" style="--h:${BEREICH.cards}"><div class="l">${icon('cards', 16)}Karteikarten · Prüferfragen fällig</div><div class="n">${fcn.due.length + fcn.fresh.length} · ${pfn.due.length + pfn.fresh.length}</div></div>
-    <div class="card stat" style="--h:${BEREICH.plan}"><div class="l">${icon('flag', 16)}Erster Durchgang fertig</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
+    <div class="card stat" style="--h:${BEREICH.plan}"><div class="l">${icon('flag', 16)}${S.settings.pruefplan ? 'Wichtige Themen fertig' : 'Erster Durchgang fertig'}</div><div class="n">${fc.finish ? fmtDate(fc.finish) : '—'}</div></div>
   </div>
   <div class="card">
     <h2 style="margin-top:0">Aufgaben für heute</h2>
@@ -1049,7 +1060,7 @@ function vPlan(m) {
   for (let i = 0; i < 28; i++) {
     const dte = addDays(t, i), cap = capacity(dte), revs = (revDue[dte] || []).length;
     let news = todays;
-    if (i > 0) { const r = cap > 0 ? pickNew(seq, si, cap * 0.55 - revs * S.settings.reviewMin, cap) : { picked: [], next: si }; news = r.picked; si = r.next; }
+    if (i > 0) { const r = cap > 0 && !nurWiederholen(dte) ? pickNew(seq, si, cap * 0.55 - revs * S.settings.reviewMin, cap) : { picked: [], next: si }; news = r.picked; si = r.next; }
     const chs = [...new Set(news.map(it => it.ch))].map(c => CHAPTER[c] ? CHAPTER[c].title : '');
     cells.push(`<div class="d ${i === 0 ? 'today' : ''} ${cap === 0 ? 'rest' : ''}"><b>${fmtDate(dte)}</b>
       <span class="muted">${cap ? Math.round(cap / 6) / 10 + ' Std.' : 'frei'}</span><br>
@@ -1058,7 +1069,7 @@ function vPlan(m) {
       ${S.settings.examDate === dte ? '<span class="tag bad">Prüfung</span>' : ''}</div>`);
   }
   const hist = Object.entries(S.days).filter(([d, r]) => d < t && r.plan).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 21);
-  m.innerHTML = `<h1>Wochenplan</h1><p class="sub">Die nächsten 4 Wochen nach heutigem Stand, Kapitel für Kapitel. Der Plan passt sich von selbst an, wenn du etwas erledigst, verpasst oder die Lernzeit eines Tages änderst.</p>
+  m.innerHTML = `<h1>Wochenplan</h1><p class="sub">Die nächsten 4 Wochen nach heutigem Stand, ${S.settings.pruefplan ? 'wichtige Prüfungsthemen zuerst' : 'Kapitel für Kapitel'}. Der Plan passt sich von selbst an, wenn du etwas erledigst, verpasst oder die Lernzeit eines Tages änderst.</p>
   <div class="card"><div class="row"><b>Einen Tag ändern</b><input type="date" id="dDate" value="${addDays(t, 1)}"><input type="number" id="dMin" min="0" step="15" placeholder="Minuten" style="width:110px"><button class="btn" id="dSet">Übernehmen</button><button class="btn ghost" id="dClr">Standard des Wochentags</button></div>
   <div class="small muted" style="margin-top:6px">Beispiel: an einem Arbeitstag 120, an einem freien Tag 0. Die Themen verschieben sich automatisch.</div></div>
   <div class="cal">${cells.join('')}</div>
@@ -1084,7 +1095,7 @@ function vLibrary(m) {
       ${its.map(itemLine).join('')}</details></div>`;
   };
   const nPacks = ITEMS.filter(it => itemPacks(it).length).length;
-  const ordTxt = S.settings.order === 'alternate' ? 'Innere Medizin und Chirurgie im Wechsel, dazwischen Querschnittsthemen' : esc(S.settings.order) + ' zuerst';
+  const ordTxt = (S.settings.pruefplan ? 'wichtige Prüfungsthemen zuerst, sonst ' : '') + (S.settings.order === 'alternate' ? 'Innere Medizin und Chirurgie im Wechsel, dazwischen Querschnittsthemen' : esc(S.settings.order) + ' zuerst');
   m.innerHTML = `<h1>Themen</h1><p class="sub">${ITEMS.length} Themen in ${CHAPTERS.length} Kapiteln, gelernt in dieser Reihenfolge (${ordTxt}; änderbar in den Einstellungen). Jedes Thema fasst alle Fundstellen aus den Quellen-PDFs (Amboss-Zusammenfassung, „444“, Lernkarten, Lehrbücher, EKG-, Pharmakologie- und Rechtsskripte) zusammen. Für ${nPacks} Themen gibt es schon ein Inhaltspaket.</p>
     <input type="search" id="lf" placeholder="Themen filtern …" value="${esc(libFilter)}"><div style="height:12px"></div>
     ${order.map((c, i) => chCard(c, i + 1)).join('')}
@@ -1098,7 +1109,7 @@ function itemLine(it) {
   const tief = packs.some(c => c.tiefe === 'voll') ? 'voll' : packs.length ? 'kompakt' : '';
   const tag = S.skip[it.id] ? '<span class="tag">übersprungen</span>' : st ? `<span class="tag rev">gelernt · nächste ${fmtDate(st.next)}</span>` : '<span class="tag">offen</span>';
   return `<div class="unit" data-unit="${it.id}"><span class="nm">${esc(it.t)}</span>
-    <span class="row" style="flex-shrink:0">${tief ? `<span class="pk" title="Inhaltspaket: ${tief}">${nC} Karten · ${nP} Prüferfragen${tief === 'kompakt' ? ' · kompakt' : ''}</span>` : '<span class="pk" title="Noch kein Inhaltspaket: lerne aus den PDF-Seiten">nur PDF</span>'}${tag}</span></div>`;
+    <span class="row" style="flex-shrink:0">${tief ? `<span class="pk" title="Inhaltspaket: ${tief}">${nC} Karten · ${nP} Prüferfragen${tief === 'kompakt' ? ' · kompakt' : ''}</span>` : it.units.some(u => fehlt.has(u)) ? '<span class="pk">wird geladen</span>' : '<span class="pk" title="Noch kein Inhaltspaket: lerne aus den PDF-Seiten">nur PDF</span>'}${tag}</span></div>`;
 }
 
 // Erklär-Notizen: Pakete können `notes: { 'Begriff im Text': 'Erklärung' }` mitbringen.
@@ -1319,6 +1330,17 @@ let unitTab = 'read', unitTabFor = null, unitTabNext = null, fallStep = 0;
 function vUnit(m) {
   const it = ITEM[arg] || ITEM[UNIT_ITEM[arg]]; if (!it) return go('library');
   if (unitTabFor !== it.id) { unitTab = 'read'; unitTabFor = it.id; fallStep = 0; }
+  if (it.units.some(u => fehlt.has(u))) {
+    const box = t => { m.innerHTML = `<h1>${esc(it.t)}</h1><div class="card"><p>${t}</p></div>`; };
+    box('Thema wird geladen …');
+    Promise.all(it.units.map(packLaden)).then(() => {
+      if (view !== 'unit' || (ITEM[arg] || ITEM[UNIT_ITEM[arg]]) !== it) return;
+      if (!it.units.some(u => fehlt.has(u))) return render();
+      box('Das Thema konnte nicht geladen werden. Prüfe deine Internetverbindung.</p><p><button class="btn primary" id="nochmal">Nochmal versuchen</button>');
+      $('#nochmal').onclick = render;
+    });
+    return;
+  }
   if (unitTabNext) { unitTab = unitTabNext; unitTabNext = null; }
   const st = S.units[it.id], packs = itemPacks(it);
   const nC = packs.reduce((a, c) => a + (c.flashcards || []).length, 0), nQ = packs.reduce((a, c) => a + (c.mcqs || []).length, 0);
@@ -1869,6 +1891,35 @@ document.addEventListener('click', e => { if (e.target && e.target.id === 'hinwe
 window.STUDY_CONTENT = { add(pack) { for (const id of pack.units) CONTENT[id] = pack; } };
 window.STUDY_ANKI = { add(uid, cards) { if (typeof uid === 'string' && Array.isArray(cards)) ANKI[uid] = cards; } };
 load();
+// Freunde-Version, oft mit langsamem Netz: erst nur die gelernten und die nächsten Themen, dann öffnen, der Rest im Hintergrund.
+// Eine hängende Datei hält nie alles auf (20 s, danach weiter und später noch einmal).
+function packLaden(id) {
+  if (!fehlt.has(id)) return Promise.resolve();
+  return new Promise(ok => {
+    const fertig = () => { if (CONTENT[id]) fehlt.delete(id); ok(); };
+    setTimeout(fertig, 20000); addScript('data/content/' + id + '.js', fertig);
+  });
+}
+async function packsLaden(ids, melden) {
+  const q = ids.slice(), einer = async () => { while (q.length) { await packLaden(q.shift()); melden(); } };
+  await Promise.all([1, 2, 3, 4].map(einer));
+}
+function ladeText() { return fehlt.size ? `Noch ${n_(fehlt.size, 'Thema wird', 'Themen werden')} im Hintergrund geladen. Du kannst schon lernen.` : 'Alle Themen sind geladen. <a href="#" id="ladeNeu">Ansicht aktualisieren</a>'; }
+async function startOeffentlich() {
+  (window.CONTENT_FILES || []).forEach(f => fehlt.add(f.replace(/\.js$/, '')));
+  const offen = ids => [...new Set(ids)].filter(id => fehlt.has(id)), next = () => itemUnits(sequence().map(it => it.id));
+  const plan = (S.days[today()] || {}).plan, zuerst = offen([...itemUnits([...studiedIds(), ...(plan ? plan.tasks.map(t => t.id) : [])]), ...next().slice(0, 4)]);
+  let n = 0;
+  $('#main').innerHTML = '<div class="card"><p id="ladeStart">Lernplan wird geladen …</p></div>';
+  const erste = packsLaden(zuerst, () => { const el = $('#ladeStart'); if (el) el.textContent = `Lernplan wird geladen … ${++n} von ${zuerst.length}`; });
+  await Promise.race([erste, new Promise(ok => setTimeout(ok, 30000))]);
+  await start();
+  const info = () => { const el = $('#ladeInfo'); if (el) { el.innerHTML = ladeText(); if ($('#ladeNeu')) $('#ladeNeu').onclick = e => { e.preventDefault(); render(); }; } };
+  for (let i = 0; i < 5 && fehlt.size; i++) {
+    if (i) await new Promise(ok => setTimeout(ok, 15000));
+    await packsLaden(offen([...next(), ...fehlt]), info);
+  }
+}
 const files = (window.CONTENT_FILES || []).map(f => 'data/content/' + f);
 if (BG) files.length = 0;      // Hintergrund-Abgleich braucht keine Inhalte
 let pending = files.length + 1;
@@ -1889,7 +1940,8 @@ async function start() {
   // neue Inhaltspakete vom PC (nur Tablet-App): nach dem Laden neu anzeigen
   if (window.STUDY_SYNC) setTimeout(async () => { try { if (await fetchPacks()) { toast('Neue Inhalte geladen'); setTimeout(() => location.reload(), 1500); } } catch (e) {} }, 4000);
 }
-files.forEach(f => addScript(f, done));
+if (PUBLIC && !BG) startOeffentlich();
+else files.forEach(f => addScript(f, done));
 // private Anki-Karten (gibt es nur auf PC und Tablet; die Freunde-Version lädt sie nie)
 if (BG || PUBLIC) done();
 else addScript('data/anki/manifest.js', () => { const af = (window.ANKI_FILES || []).filter(f => /^[\w-]+\.js$/.test(f)).map(f => 'data/anki/' + f); pending += af.length; af.forEach(f => addScript(f, done)); done(); });
