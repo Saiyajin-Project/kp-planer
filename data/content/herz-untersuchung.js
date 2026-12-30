@@ -213,7 +213,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Mitralklappe wird über der Herzspitze (5. ICR links medioklavikulär) auskultiert, nicht parasternal (Angabe auf der Lernkarte ungenau).', ref: 'Standardlehre Auskultation; ESC/EACTS Herzklappen (2025)' },
-    { text: 'Knöchel-Arm-Index: pAVK bei ABI ≤ 0,90; nicht verwertbar (Mediasklerose) erst über 1,40 – ältere Angabe „> 1,3“.', ref: 'ESC-Leitlinie PAVK und Aortenerkrankungen (2024)' },
+    { text: 'Knöchel-Arm-Index: pAVK bei ABI ≤ 0,90; nicht verwertbar (Mediasklerose) nach ESC über 1,4, nach deutscher S3-Leitlinie schon über 1,3.', ref: 'ESC-Leitlinie PAVK und Aortenerkrankungen (2024)' },
     { text: 'Zentrale Zyanose wird meist schon unter einer Sättigung von etwa 85 % sichtbar (abhängig vom Hämoglobin); die Lernkarte nennt „< 80 %“.', ref: 'Standardlehre Physiologie' }
   ],
   bilder: [

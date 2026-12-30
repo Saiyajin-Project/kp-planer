@@ -127,7 +127,7 @@ STUDY_CONTENT.add({
 <ul><li><b>PCI</b> (Ballon, beschichteter Stent): einfache 1- bis 2-Gefäß-KHK.</li>
 <li><b>Bypass:</b> komplexe 3-Gefäß-KHK, komplexer Hauptstamm, Diabetes mit mehreren Gefäßen, eingeschränkte EF. Beste Brücke: A. mammaria interna auf die RIVA, sie bleibt länger offen als Venen.</li>
 <li><b>DAPT nach geplantem Stent:</b> ASS plus Clopidogrel 75 mg (Ladedosis 600 mg) meist 6 Monate, bei hohem Blutungsrisiko 1–3; danach ein Mittel lebenslang.</li>
-<li><b>Mit Antikoagulation:</b> Dreifachtherapie meist nur bis 1 Woche, dann Antikoagulans plus Clopidogrel.</li></ul>
+<li><b>Mit Antikoagulation:</b> Dreifachtherapie meist nur bis 1 Woche, dann Antikoagulans plus Clopidogrel bis 6 Monate (nach Infarkt bis 12), danach Antikoagulans allein.</li></ul>
 <p class="kt"><b>Merke:</b> ASS und Statin verlängern das Leben, Nitrate lindern nur die Beschwerden.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<p>Hausarzt und Kardiologe betreuen die stabile KHK ambulant (DMP). Klinikaufnahme meist zum geplanten Herzkatheter:</p>
 <ol><li><b>Aufnahme:</b> CCS-Grad, Pulsstatus, EKG, Blutbild, Gerinnung, eGFR, Kalium, TSH. ASS weitergeben; Antikoagulanzien und Metformin nach Hausstandard.</li>

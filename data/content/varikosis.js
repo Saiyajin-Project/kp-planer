@@ -70,7 +70,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Trendelenburg prüft die Klappen, Perthes die tiefen Venen („P wie Passage“).</p>` },
     { h: '7. Diagnostik', html: `<ul><li><b>Farbkodierte Duplexsonographie</b> (Goldstandard): Der Arzt drückt im Stehen die Wade und lässt los. Fließt das Blut in der Stammvene länger als 0,5 Sekunden zurück, besteht ein <b>Reflux</b>.</li>
 <li><b>Drei Fragen an den Ultraschall:</b> Wo beginnt der Reflux, wo endet er? Sind die tiefen Venen offen? Gibt es Thromben?</li>
-<li><b>Knöchel-Arm-Index (ABI)</b> bei Ulkus oder unsicheren Pulsen: Knöcheldruck geteilt durch Oberarmdruck. Normal 0,9–1,3; über 1,3 bei verkalkten Arterien (oft Diabetes) nicht verwertbar.</li>
+<li><b>Knöchel-Arm-Index (ABI)</b> bei Ulkus oder unsicheren Pulsen: Knöcheldruck geteilt durch Oberarmdruck. Normal 0,9–1,3; über 1,3 (ESC: über 1,4) bei verkalkten Arterien (oft Diabetes) nicht verwertbar.</li>
 <li><b>CT- oder MR-Phlebographie</b> nur bei Sonderfragen, z. B. Verschluss der Beckenvenen.</li>
 <li><b>Bei Ulkus:</b> Blutbild, HbA1c, Eiweiß. Abstrich nur bei Infektzeichen, denn Bakterien liegen auf jeder chronischen Wunde.</li></ul>
 <p><b>Stammvarikosis nach Hach</b> (V. saphena magna) beschreibt, wie weit der Reflux reicht: I Leiste, II Oberschenkel, III unterhalb des Knies, IV Knöchel. Behandelt wird nur der kranke Abschnitt.</p>
@@ -263,7 +263,8 @@ STUDY_CONTENT.add({
     'NT-proBNP': 'Hormonvorstufe, die das Herz bei Überdehnung ausschüttet. Ein normaler Wert macht eine Herzinsuffizienz als Ursache der Beinödeme unwahrscheinlich.',
     'Hb': 'Hämoglobin, der rote Blutfarbstoff. Nach einer Blutung sinkt der Wert erst mit Verzögerung, ein normaler Anfangswert schließt eine starke Blutung also nicht aus.',
     'Reflux früh ausschalten': 'Eine Hitzebehandlung kurz nach Beginn der Kompression lässt das Ulkus schneller heilen, als wenn man erst die Abheilung abwartet. Die europäische Leitlinie von 2022 empfiehlt das ausdrücklich.',
-    'Gerinnsel an der Mündung': 'Nach der Hitzebehandlung kann ein Thrombus aus der verschlossenen Vene in die tiefe Vene ragen. Deshalb kontrolliert man nach einigen Tagen mit Ultraschall. Je nach Ausdehnung genügt Kontrolle oder man gibt Gerinnungshemmer.'
+    'Gerinnsel an der Mündung': 'Nach der Hitzebehandlung kann ein Thrombus aus der verschlossenen Vene in die tiefe Vene ragen. Deshalb kontrolliert man nach einigen Tagen mit Ultraschall. Je nach Ausdehnung genügt Kontrolle oder man gibt Gerinnungshemmer.',
+    'ESC': 'European Society of Cardiology: europäische Fachgesellschaft für Herz- und Gefäßkrankheiten. Ihre Leitlinien gelten auch in Deutschland als Maßstab, manche Grenzwerte weichen aber leicht von deutschen Leitlinien ab.'
   },
   flashcards: [
     { q: 'Goldstandard der Diagnostik bei Varikosis?', a: 'Farbkodierte Duplexsonographie.' },

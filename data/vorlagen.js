@@ -7,13 +7,18 @@ der deutschen ärztlichen Abschlussprüfung, Schwerpunkt Innere Medizin und Chir
 Fächern, Notfallmedizin, klinischer Pharmakologie, Bildgebung, Strahlenschutz und Rechtsfragen der ärztlichen Berufsausübung.</p>
 <p>Alles an einem Tag, in drei Stationen (§ 37 ÄApprO, Format der Bayerischen Landesärztekammer):</p>
 <ol>
-<li><b>Praxis, 20 Minuten</b>: Anamnese und körperliche Untersuchung bei einer Simulationsperson, ohne vorher die Akte zu sehen.</li>
+<li><b>Praxis, 20 Minuten</b>: Anamnese und körperliche Untersuchung bei einem echten Patienten oder einem Simulationspatienten,
+ohne vorher die Akte zu sehen. Ein Prüfer schaut zu.</li>
 <li><b>Bericht, 30 Minuten</b>: Anamnese, Diagnose, Prognose, Behandlungsplan und Epikrise schreiben
-(Epikrise siehe Vorlage „Arztbrief“). Der Bericht wird mitbewertet.</li>
-<li><b>Fachgespräch, 60 Minuten</b>: zuerst den Fall vorstellen, dann Fragen dazu und aus den anderen Fächern
-(„Ein Patient kommt mit … Wie gehen Sie vor?“).</li>
+(Epikrise siehe Vorlage „Arztbrief“). Dafür bekommst du den Rest der Akte, z. B. Labor und Bildgebung.
+Bewertet werden auch Aufbau, Struktur und Verständlichkeit.</li>
+<li><b>Fachgespräch, 60 Minuten</b> (Gesetz: 60–90 Minuten je Person): zuerst den Fall vorstellen, dann Fragen dazu und aus den anderen Fächern
+(„Ein Patient kommt mit … Wie gehen Sie vor?“). Praktische Aufgaben an Modellen sind möglich.</li>
 </ol>
-<p>Die Kommission hat drei Mitglieder und vergibt Punkte. Es gibt keine Noten, nur „bestanden“ oder „nicht bestanden“;
+<p>Ebenfalls Pflichtinhalt: Gespräche mit Patienten, Angehörigen und anderen Berufsgruppen (Thema „Kommunikation“) und
+Besonderheiten von Kindern, Schwangeren und älteren Menschen (Thema „Besondere Patientengruppen“).</p>
+<p>Üben: „Simulation“ → „Prüfungstag starten“.</p>
+<p>Die Kommission hat drei Mitglieder und bewertet Gespräch und Bericht zusammen. Es gibt keine Noten, nur „bestanden“ oder „nicht bestanden“;
 zwei Wiederholungen sind möglich. Zeitplan und erlaubte Hilfsmittel vorab beim Prüfungsort erfragen.</p>
 <p>Antrag bis 31.10.2026 gestellt? Dann gilt noch die alte Fassung der ÄApprO (§ 42 Abs. 2): den Ablauf unbedingt nachfragen.</p>
 <p class="kt"><b>Merke:</b> Immer strukturiert antworten: zuerst das Gefährliche ausschließen, dann Verdachtsdiagnose,

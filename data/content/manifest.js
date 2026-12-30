@@ -221,5 +221,14 @@ window.CONTENT_FILES = [
   'wirbelkoerper.js',
   'wunde.js',
   'zoeliakie.js',
-  'zytostatika.js'
+  'zytostatika.js',
+  'drainagen-katheter.js',
+  'gelenkinfektion.js',
+  'hauttumoren.js',
+  'nierentumoren.js',
+  'akutes-skrotum.js',
+  'hitze-kaelte.js',
+  'kommunikation.js',
+  'patientengruppen.js',
+  'kollagenosen.js'
 ];

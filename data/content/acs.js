@@ -99,7 +99,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Mittel</th><th>Dosis</th><th>Achtung</th></tr>
 <tr><td><b>ASS</b></td><td>150–300 mg zerkaut oder 75–250 mg i.v., dann 75–100 mg/d</td><td>Nicht bei aktiver schwerer Blutung, echter Allergie</td></tr>
 <tr><td><b>Unfraktioniertes Heparin</b></td><td>70–100 IE/kg i.v. als Bolus zur PCI</td><td>Nicht bei Verdacht auf Dissektion, aktiver Blutung, früherer HIT (dann Bivalirudin)</td></tr>
-<tr><td><b>Sauerstoff</b></td><td>Nur bei SpO₂ unter 90 %, Ziel meist 94–98 %</td><td>Bei chronisch hohem CO₂ 88–92 %</td></tr>
+<tr><td><b>Sauerstoff</b></td><td>Nur bei SpO₂ unter 90 %, Ziel 92–96 %</td><td>Bei chronisch hohem CO₂ 88–92 %</td></tr>
 <tr><td><b>Nitrat</b></td><td>Glyceroltrinitrat 0,4 mg Spray; i.v. 1–6 mg/h</td><td>Nicht bei systolisch unter 90 mmHg, Infarkt der rechten Kammer, schwerer Aortenstenose, Sildenafil (24 h), Tadalafil (48 h)</td></tr>
 <tr><td><b>Morphin</b></td><td>2–5 mg langsam i.v., nach 5–10 Minuten wiederholen</td><td>Nur bei starkem Schmerz; Atmung überwachen; verzögert P2Y12-Hemmer</td></tr>
 <tr><td><b>Betablocker</b></td><td>Metoprolol 2,5–5 mg langsam i.v.</td><td>Nur stabil mit Tachykardie oder Hypertonie; nicht bei Lungenstauung, Schock, Bradykardie, AV-Block, schwerem Asthma, Kokain</td></tr></table>

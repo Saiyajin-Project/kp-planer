@@ -137,7 +137,7 @@ STUDY_CONTENT.add({
 <tr><td>Verdacht auf frühen Krebs</td><td>in einem Stück: ESD, Vollwandresektion oder OP</td><td>nur so sind Tiefe und Rand beurteilbar</td></tr></table>
 <p><b>Blutverdünner vor der Polypektomie:</b> ASS läuft weiter.</p>
 <ul><li><b>DOAK</b> (z. B. Apixaban): letzte Dosis etwa 3 Tage vorher, bei schwacher Niere und Dabigatran länger. Kein Bridging mit Heparin.</li>
-<li><b>Clopidogrel:</b> etwa 7 Tage Pause. Bei frischem Stent nie ohne Kardiologen: Eingriff eher verschieben.</li>
+<li><b>Clopidogrel:</b> etwa 7 Tage Pause (Endoskopie-Leitlinie; vor Operationen meist 5). Bei frischem Stent nie ohne Kardiologen: Eingriff eher verschieben.</li>
 <li><b>Phenprocoumon:</b> Pause, bis die INR unter 1,5 liegt. Heparin nur bei sehr hohem Thromboserisiko.</li></ul>
 <p><b>Krebs im Polypen (pT1):</b></p>
 <ul><li><b>Low-Risk:</b> G1/2, L0, R0. Die Abtragung reicht. Stelle nach 6 Monaten kontrollieren, ganze Koloskopie nach 3 Jahren.</li>

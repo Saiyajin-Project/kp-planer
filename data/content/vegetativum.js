@@ -164,7 +164,7 @@ STUDY_CONTENT.add({
       'Überdosierung/Organophosphate → cholinerges Syndrom (Miosis, Bradykardie, Bronchorrhö, Speichelfluss, Durchfall, Muskelfaszikulationen) → Atropin hoch dosiert nach Wirkung (wirkt nur muskarinerg), Obidoxim nur früh wirksam (vor der „Alterung“ des phosphorylierten Enzyms); Diagnose: Cholinesterase-Aktivität im Serum ↓'
     ] },
     { h: 'Parasympatholytika', points: [
-      'Atropin: Bradykardie (0,5–1 mg i.v., max. 3 mg), Organophosphatvergiftung, Prämedikation (Speichelfluss)',
+      'Atropin: Bradykardie (0,5 mg i.v., wiederholbar bis max. 3 mg), Organophosphatvergiftung, Prämedikation (Speichelfluss)',
       'Butylscopolamin (quartär, nicht ZNS-gängig): Spasmolyse bei Koliken; Scopolamin-Pflaster: Reisekrankheit',
       'Ipratropium (SAMA), Tiotropium/Glycopyrronium (LAMA): COPD, Asthma; Oxybutynin, Solifenacin: Dranginkontinenz (Alternative ohne anticholinerge NW: β₃-Agonist Mirabegron); Biperiden: medikamentös induzierter Parkinsonismus',
       'Mydriatika zur Funduskopie: Tropicamid (Stunden) – Atropin am Auge wirkt bis 2 Wochen',

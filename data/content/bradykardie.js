@@ -98,7 +98,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Hypothermie</b></td><td><b>Osborn-Welle</b> (J-Welle)</td><td>Wärmen, nicht schrittmachen</td></tr></table>
 <p class="kt"><b>Merke:</b> Vor der Diagnose „AV-Block“ prüfen: Kam die P-Welle pünktlich?</p>` },
     { h: '9. Therapie', html: `<p>Behandelt wird der Patient, nicht die Zahl. <b>Instabile Bradykardie (ERC 2025), in dieser Reihenfolge:</b></p>
-<ol><li><b>ABCDE,</b> Monitor mit Defibrillator, Zugang, 12-Kanal-EKG. Klebeelektroden (Pads) gleich aufkleben. Sauerstoff nur bei niedriger Sättigung (Ziel 94–98 %).</li>
+<ol><li><b>ABCDE,</b> Monitor mit Defibrillator, Zugang, 12-Kanal-EKG. Klebeelektroden (Pads) gleich aufkleben. Sauerstoff nur bei niedriger Sättigung (Ziel 92–96 %).</li>
 <li><b>Atropin 0,5 mg i. v.</b>, alle 3–5 Minuten, maximal 3 mg. <b>Nicht</b> bei hochgradigem AV-Block mit breitem QRS: gleich Schritt 3 und 4.</li>
 <li><b>Wirkt das nicht: Adrenalin 2–10 µg/min i. v.</b> über Perfusor, oder Isoprenalin 5 µg/min, alternativ Dopamin. Nur am Monitor, weil Tachyarrhythmien und Ischämie drohen.</li>
 <li><b>Transkutanes Pacing</b>, wenn Medikamente nicht reichen, oder früh bei Mobitz II und AV-Block III. Grades mit breitem QRS.</li>

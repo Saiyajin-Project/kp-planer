@@ -105,7 +105,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Situation</th><th>Mittel und Dosis</th></tr>
 <tr><td>Reanimation</td><td>Adrenalin 1 mg i. v. alle 3–5 Minuten</td></tr>
 <tr><td>Anaphylaxie</td><td>Adrenalin 0,5 mg i. m. in den äußeren Oberschenkel</td></tr>
-<tr><td>Bradykardie mit Kreislaufproblem</td><td>Atropin 0,5–1 mg i. v., höchstens 3 mg</td></tr>
+<tr><td>Bradykardie mit Kreislaufproblem</td><td>Atropin 0,5 mg i. v., wiederholen,, höchstens 3 mg</td></tr>
 <tr><td>Septischer Schock</td><td>Noradrenalin über Perfusor, mittlerer Druck mindestens 65 mmHg</td></tr>
 <tr><td>Kardiogener Schock mit schwacher Pumpe</td><td>Dobutamin 2–10 µg/kg/min</td></tr></table>
 <p><b>Betablocker immer einschleichen und ausschleichen.</b> Plötzliches Absetzen löst Tachykardie, Angina oder einen Infarkt aus, weil der Körper mehr Rezeptoren gebildet hat.</p>
@@ -171,7 +171,7 @@ STUDY_CONTENT.add({
       'Adrenalin: Reanimation (1 mg i.v. alle 3–5 min), Anaphylaxie (0,5 mg i.m.)',
       'Noradrenalin (v. a. α₁): Vasopressor der Wahl im septischen Schock (Ziel-MAP ≥ 65 mmHg)',
       'Dobutamin (v. a. β₁): Inotropikum bei kardiogenem Schock mit Low Output; Dopamin heute kaum noch',
-      'Atropin (Parasympatholytikum) bei symptomatischer Bradykardie: 0,5–1 mg i.v., wiederholbar bis max. 3 mg; nicht bei hochgradigem AV-Block mit breitem QRS (ERC 2025); NW Tachykardie, Mundtrockenheit, Harnverhalt, Delir; Antidot Physostigmin'
+      'Atropin (Parasympatholytikum) bei symptomatischer Bradykardie: 0,5 mg i.v., wiederholbar bis max. 3 mg; nicht bei hochgradigem AV-Block mit breitem QRS (ERC 2025); NW Tachykardie, Mundtrockenheit, Harnverhalt, Delir; Antidot Physostigmin'
     ] },
     { h: 'Statine', points: [
       'Kompetitive Hemmung der HMG-CoA-Reduktase → LDL-Cholesterin ↓↓, leichter HDL-Anstieg, pleiotrope Plaquestabilisierung',
@@ -275,7 +275,7 @@ STUDY_CONTENT.add({
     { q: 'Die vier prognoseverbessernden Säulen bei HFrEF?', a: 'ACE-Hemmer bzw. ARNI, Betablocker, MRA, SGLT2-Hemmer.' },
     { q: 'LDL-Ziel bei sehr hohem kardiovaskulärem Risiko (z. B. KHK)?', a: '< 55 mg/dl (1,4 mmol/l) und ≥ 50 % Senkung vom Ausgangswert.' },
     { q: 'Vasopressor der Wahl im septischen Schock?', a: 'Noradrenalin (Ziel-MAP ≥ 65 mmHg).' },
-    { q: 'Atropin-Dosis bei symptomatischer Bradykardie?', a: '0,5–1 mg i.v., wiederholbar bis maximal 3 mg.' },
+    { q: 'Atropin-Dosis bei symptomatischer Bradykardie?', a: '0,5 mg i.v., alle 3–5 Minuten wiederholbar bis maximal 3 mg.' },
     { q: 'Gefährliche Kombination mit Betablockern?', a: 'Verapamil oder Diltiazem (AV-Block, Bradykardie).' },
     { q: 'Wann sind Nitrate kontraindiziert?', a: 'Hypotonie (RR systolisch < 90 mmHg), PDE-5-Hemmer-Einnahme, rechtsventrikulärer Infarkt, schwere Aortenstenose.' },
     { q: 'Hauptnebenwirkung von Statinen?', a: 'Myalgien bis Myopathie/Rhabdomyolyse; außerdem Transaminasenanstieg.' },

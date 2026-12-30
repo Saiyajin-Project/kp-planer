@@ -602,6 +602,12 @@ window.CURRICULUM = {
      ]
     },
     {
+     "t": "Kollagenosen und Spondyloarthritis (Lupus, Sklerodermie, Bechterew)",
+     "u": [
+      "kollagenosen"
+     ]
+    },
+    {
      "t": "Polymyalgia rheumatica und Riesenzellarteriitis",
      "u": [
       "pmr"
@@ -1019,6 +1025,12 @@ window.CURRICULUM = {
      ]
     },
     {
+     "t": "Septische Arthritis und Osteomyelitis",
+     "u": [
+      "gelenkinfektion"
+     ]
+    },
+    {
      "t": "Orthopädische Untersuchung",
      "u": [
       "ortho-untersuchung"
@@ -1057,15 +1069,33 @@ window.CURRICULUM = {
      ]
     },
     {
+     "t": "Hitzschlag, Unterkühlung und Stromunfall",
+     "u": [
+      "hitze-kaelte"
+     ]
+    },
+    {
      "t": "Mammakarzinom",
      "u": [
       "mammakarzinom"
      ]
     },
     {
+     "t": "Hauttumoren (Melanom, Basalzell- und Plattenepithelkarzinom)",
+     "u": [
+      "hauttumoren"
+     ]
+    },
+    {
      "t": "Peri- und postoperatives Management",
      "u": [
       "periop"
+     ]
+    },
+    {
+     "t": "Drainagen, Sonden und Katheter am Krankenbett",
+     "u": [
+      "drainagen-katheter"
      ]
     },
     {
@@ -1112,9 +1142,21 @@ window.CURRICULUM = {
      ]
     },
     {
+     "t": "Nierenzellkarzinom und Harnblasenkarzinom",
+     "u": [
+      "nierentumoren"
+     ]
+    },
+    {
      "t": "Urolithiasis",
      "u": [
       "urolithiasis"
+     ]
+    },
+    {
+     "t": "Akutes Skrotum, Hodentorsion und Hodentumor",
+     "u": [
+      "akutes-skrotum"
      ]
     }
    ]
@@ -1213,6 +1255,18 @@ window.CURRICULUM = {
      "t": "Fallvorstellung, Arztbrief und Prüfungsablauf",
      "u": [
       "fallvorstellung"
+     ]
+    },
+    {
+     "t": "Kommunikation mit Angehörigen, Pflege und Kollegen",
+     "u": [
+      "kommunikation"
+     ]
+    },
+    {
+     "t": "Besondere Patientengruppen (Kinder, Schwangere, ältere Menschen, Behinderung)",
+     "u": [
+      "patientengruppen"
      ]
     }
    ]

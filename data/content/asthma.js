@@ -3,10 +3,10 @@ STUDY_CONTENT.add({
     "asthma"
   ],
   title: "Asthma bronchiale",
-  verified: "2026-12-18",
-  tiefe: "voll",
+  verified: "2026-12-30",
+  tiefe: 'voll',
   guidelines: [
-    "Nationale VersorgungsLeitlinie Asthma (4. Auflage, 2020)",
+    "Nationale VersorgungsLeitlinie Asthma (Version 5.0, AWMF nvl-002, 2024)",
     "S2k-Leitlinie zur fachärztlichen Diagnostik und Therapie von Asthma (DGP, AWMF 020-009, 2023)",
     "S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, 2021)",
     "GINA-Report (2024) – ergänzend, soweit von der S2k-Leitlinie übernommen"
@@ -20,225 +20,128 @@ STUDY_CONTENT.add({
     "Medikamentenprofile S. 30"
   ],
   lecture: [
-    { h: '1. Einführung', html: `<p><b>Asthma bronchiale</b> ist eine chronische Entzündung der Bronchien. Die entzündeten Bronchien sind überempfindlich (hyperreagibel): Auf Reize wie Pollen, kalte Luft, Anstrengung oder einen Infekt ziehen sie sich zusammen, schwellen an und bilden zähen Schleim. Der Patient bekommt dann anfallsweise schlecht Luft, es pfeift beim Ausatmen, und er hustet. Typisch ist, dass die Verengung (Obstruktion) <b>wechselt</b>: An manchen Tagen ist die Lunge fast normal, an anderen deutlich eng – und sie bessert sich mit Medikamenten oder von selbst. In Deutschland haben etwa 5 % der Erwachsenen und etwa 10 % der Kinder Asthma; bei Kindern ist es die häufigste chronische Krankheit überhaupt.</p>
-<p class="kt"><b>Merke:</b> Asthma = chronische Entzündung + überempfindliche Bronchien + wechselnde, rückbildungsfähige Verengung.</p>
-<p><b>Warum das Thema für Sie so wichtig ist:</b> Sie werden Asthma in zwei Situationen sehen. Erstens im <b>Notfall</b>: Ein junger Mensch kommt mit schwerer Atemnot in die Notaufnahme, und Sie müssen in Minuten den Schweregrad einschätzen und richtig behandeln – ein Asthmaanfall kann auch heute noch tödlich sein. Zweitens als <b>Dauerpatient</b>: Fast jeder zehnte Patient auf einer internistischen Station hat Asthma oder COPD als Nebendiagnose, und Sie müssen seine Sprays weiterführen, die Inhalationstechnik prüfen und an Wechselwirkungen denken (z. B. keine nichtselektiven Betablocker). In der Kenntnisprüfung ist Asthma ein Klassiker: Diagnose, Stufentherapie, Anfallsbehandlung und die Abgrenzung zur COPD.</p>
-<p class="kt"><b>Merke:</b> Drei Prüfungsfragen beim Asthma: Wie sichere ich die Diagnose? Wie behandle ich dauerhaft (Stufenschema)? Wie behandle ich den akuten Anfall?</p>` },
-    { h: '2. Grundlagen', html: `<p><b>Aufbau der Atemwege:</b> Die Luftröhre teilt sich in die beiden Hauptbronchien, diese in Lappen- und Segmentbronchien und immer weiter bis zu den kleinsten Bronchiolen und schließlich den Alveolen. Die Wand der Bronchien besteht von innen nach außen aus Schleimhaut (Flimmerepithel mit schleimbildenden Becherzellen), einer Basalmembran, einer Schicht <b>glatter Muskulatur</b> und – in den größeren Bronchien – Knorpelspangen. Die kleinen Bronchiolen haben keinen Knorpel mehr; ihre Weite hängt allein von der Muskulatur und vom Zug des umgebenden Lungengewebes ab. Genau dort spielt sich das Asthma vor allem ab.</p>
-<p class="kt"><b>Merke:</b> Kleine Atemwege ohne Knorpel werden allein durch Muskeltonus und Gewebezug offengehalten – deshalb verengen sie sich beim Asthma so leicht.</p>
-<p><b>Wer stellt die Bronchien eng oder weit?</b> Das vegetative Nervensystem. Der <b>Parasympathikus</b> (Nervus vagus, Botenstoff Acetylcholin an M₃-Rezeptoren) verengt die Bronchien und steigert die Schleimbildung; nachts ist er besonders aktiv. Die <b>β₂-Rezeptoren</b> der Bronchialmuskulatur werden vor allem durch Adrenalin aus dem Blut erregt und erweitern die Bronchien. Daraus folgen direkt die Medikamente: β₂-Mimetika (z. B. Salbutamol) erregen die β₂-Rezeptoren, Anticholinergika (z. B. Ipratropium, Tiotropium) blockieren die Wirkung des Vagus. Umgekehrt erklärt das, warum <b>Betablocker</b> – vor allem nichtselektive wie Propranolol oder als Augentropfen Timolol – einen Asthmaanfall auslösen können.</p>
-<p class="kt"><b>Merke:</b> β₂-Rezeptor erregen oder Vagus blockieren = Bronchien weit. β-Blockade = Bronchien eng.</p>
-<p><b>Warum das Ausatmen schwerer ist als das Einatmen:</b> Beim Einatmen zieht das Lungengewebe die Bronchien auf, sie werden weiter. Beim Ausatmen steigt der Druck im Brustkorb und drückt die Bronchien zusammen. Sind sie schon entzündet und verengt, schließen sie sich beim Ausatmen zu früh. Folge: Die Luft kommt schwer heraus (verlängerte Ausatmung, Giemen), es bleibt Luft in der Lunge gefangen (<b>Air Trapping</b>), die Lunge wird überbläht. Die Atemmuskulatur muss dann aus einer ungünstigen, schon „vollen“ Stellung arbeiten und ermüdet. Die <b>Lippenbremse</b> (gegen locker geschlossene Lippen ausatmen) hält den Druck in den Bronchien etwas höher und verhindert so, dass sie zu früh kollabieren.</p>
-<p class="kt"><b>Merke:</b> Asthma ist eine Störung des Ausatmens: Air Trapping → Überblähung → ermüdete Atemmuskulatur. Die Lippenbremse hilft, weil sie die Bronchien beim Ausatmen offenhält.</p>
-<p><b>Gasaustausch im Anfall – die wichtigste Physiologie für den Notfall:</b> Im Anfall werden manche Lungenbezirke kaum belüftet, aber weiter durchblutet; der Sauerstoff im Blut (paO₂) sinkt. Der Patient atmet schnell und atmet dabei viel CO₂ ab: Der paCO₂ ist im Anfall zunächst <b>erniedrigt</b>, die BGA zeigt eine respiratorische Alkalose. Wird der paCO₂ trotz schneller Atmung „normal“ (um 40 mmHg) oder steigt er an, kann die Atemmuskulatur nicht mehr – das ist ein Erschöpfungszeichen und kündigt den Atemstillstand an.</p>
+    { h: '1. Einführung', html: `<p>Nachts um drei: Eine junge Frau sitzt vornübergebeugt im Bett, ringt nach Luft, beim Ausatmen pfeift es. Am Mittag war ihre Lunge fast normal. Dieses Wechselhafte ist typisch für <b>Asthma bronchiale</b>.</p>
+<p>Etwa 5 % der Erwachsenen und 10 % der Kinder haben Asthma. Sie sehen es als Notfall oder als Nebendiagnose: Dann Sprays weiterführen, Technik prüfen.</p>
+<p class="kt"><b>Merke:</b> Asthma = chronische Entzündung + überempfindliche Bronchien + wechselnde, rückbildungsfähige Verengung (Obstruktion).</p>` },
+    { h: '2. Grundlagen', html: `<ul><li><b>Kleine Bronchien haben keinen Knorpel.</b> Nur Muskelspannung und Gewebezug bestimmen ihre Weite – deshalb werden sie beim Asthma so leicht eng.</li>
+<li><b>Eng:</b> Der Vagus wirkt mit Acetylcholin auf M₃-Rezeptoren. Anticholinergika (Ipratropium, Tiotropium) blockieren das.</li>
+<li><b>Weit:</b> β₂-Rezeptoren entspannen den Muskel. β₂-Mimetika (Salbutamol) nutzen das; nichtselektive Betablocker bewirken das Gegenteil und können einen Anfall auslösen.</li>
+<li><b>Ausatmen fällt schwer:</b> Der Druck im Brustkorb steigt und drückt enge Bronchien zu. Luft bleibt gefangen (Air Trapping), die Lunge überbläht, die Atemmuskeln ermüden.</li>
+<li><b>Lippenbremse:</b> Sie hält den Druck in den Bronchien höher, sodass sie später zufallen.</li></ul>
+<p><b>CO₂ im Anfall:</b> Der Patient atmet schnell und atmet viel CO₂ ab; der paCO₂ ist zuerst <b>niedrig</b> (respiratorische Alkalose). Steigt er auf „normale“ 40 mmHg, schafft die Muskulatur die Arbeit nicht mehr.</p>
 <p class="kt"><b>Merke:</b> Im Asthmaanfall muss der paCO₂ niedrig sein. Ein normaler oder steigender paCO₂ bedeutet Erschöpfung = Lebensgefahr.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Zuerst einfach:</b> Beim Asthma sind die Bronchien dauerhaft „gereizt“, ähnlich wie die Haut bei einem Ekzem. Kommt ein Auslöser hinzu, entsteht ein Anfall aus drei Teilen: Die Muskulatur verkrampft sich (<b>Bronchospasmus</b>), die Schleimhaut schwillt an (<b>Ödem</b>), und es bildet sich zäher Schleim (<b>Dyskrinie</b>). Alle drei engen das Lumen ein. Medikamente, die nur die Muskulatur lösen (β₂-Mimetika), helfen schnell, behandeln aber nicht die Entzündung darunter – dafür braucht man Kortison.</p>
-<p class="kt"><b>Merke:</b> Bronchospasmus, Schleimhautödem und zäher Schleim engen die Bronchien ein; gegen den Spasmus hilft das β₂-Mimetikum, gegen die Entzündung das Kortison.</p>
-<p><b>Jetzt genauer (Prüfungsniveau) – die Typ-2-Entzündung:</b> Bei den meisten Patienten, besonders beim allergischen Asthma, steuern T-Helferzellen vom Typ 2 und angeborene lymphatische Zellen die Entzündung. Sie schütten Botenstoffe (Interleukine) aus: <b>IL-4</b> und <b>IL-13</b> lassen B-Zellen IgE bilden und regen die Schleimbildung an; <b>IL-5</b> lässt eosinophile Granulozyten im Knochenmark heranreifen und in die Bronchien wandern. Ganz am Anfang setzt die geschädigte Schleimhaut Alarmstoffe frei, z. B. TSLP. Das erklärt die Laborbefunde (Eosinophile im Blut, erhöhtes IgE, erhöhtes FeNO in der Ausatemluft) und die modernen Antikörper-Medikamente (Biologika), die genau an diesen Stellen ansetzen.</p>
-<p class="kt"><b>Merke:</b> Typ-2-Entzündung: IL-4/IL-13 → IgE und Schleim, IL-5 → Eosinophile. Diese Marker zeigen, dass Kortison und Biologika wirken.</p>
-<p><b>Die allergische Reaktion im Ablauf:</b> Beim ersten Kontakt mit einem Allergen (z. B. Hausstaubmilbe) bildet der Körper spezifisches IgE, das sich an Mastzellen setzt (Sensibilisierung). Beim nächsten Kontakt vernetzt das Allergen die IgE-Moleküle, die Mastzelle entleert sich (Degranulation) und setzt Histamin, Leukotriene und Prostaglandine frei. Innerhalb von Minuten verengen sich die Bronchien (<b>Sofortreaktion</b>). Nach 4–8 Stunden folgt bei vielen Patienten eine zweite Verschlechterung durch einwandernde Eosinophile (<b>Spätreaktion</b>). Deshalb kann ein Patient nach scheinbarer Besserung in der Nacht erneut einen Anfall bekommen.</p>
-<p class="kt"><b>Merke:</b> Allergisches Asthma = Typ-I-Reaktion (IgE, Mastzellen): Sofortreaktion in Minuten, Spätreaktion nach Stunden.</p>
-<p><b>Remodeling:</b> Bleibt die Entzündung über Jahre unbehandelt, baut sich die Bronchialwand um: Die Basalmembran verdickt, die Muskulatur nimmt zu, es entstehen mehr Becherzellen. Dann bildet sich die Verengung nicht mehr vollständig zurück (fixierte Obstruktion), und das Bild ähnelt einer COPD. Das ist ein Hauptgrund, warum man Asthma früh mit inhalativem Kortison behandelt.</p>
-<p class="kt"><b>Merke:</b> Unbehandelte Entzündung → Umbau der Bronchialwand (Remodeling) → bleibende Verengung. ICS früh einsetzen.</p>
-<p><b>Formen des Asthmas:</b></p>
-<table><tr><th>Form</th><th>Typisch</th><th>Was daraus folgt</th></tr>
-<tr><td><b>Allergisches (extrinsisches) Asthma</b></td><td>Beginn in Kindheit oder Jugend, oft mit Heuschnupfen und Neurodermitis (Atopie), Auslöser Pollen, Hausstaubmilben, Tierhaare, Schimmelpilze; IgE erhöht, Prick-Test positiv</td><td>Allergenkarenz, ggf. spezifische Immuntherapie (Hyposensibilisierung); bei schwerem Verlauf Anti-IgE möglich</td></tr>
-<tr><td><b>Nicht-allergisches (intrinsisches) Asthma</b></td><td>Beginn oft im Erwachsenenalter (häufig nach dem 40. Lebensjahr), nach Atemwegsinfekten; kein Allergienachweis; häufig chronische Rhinosinusitis mit Nasenpolypen</td><td>oft schwerer zu kontrollieren; nach Analgetika-Unverträglichkeit fragen</td></tr>
-<tr><td><b>Mischform</b></td><td>Merkmale beider Formen – bei Erwachsenen am häufigsten</td><td>Behandlung nach Kontrolle, nicht nach Form</td></tr>
-<tr><td><b>Analgetika-Asthma (AERD, Samter-Trias)</b></td><td>Asthma + chronische Rhinosinusitis mit Nasenpolypen + Anfälle nach ASS oder anderen NSAR</td><td>ASS/NSAR meiden; Paracetamol in üblicher Dosis meist verträglich; ggf. ASS-Desaktivierung beim Spezialisten</td></tr>
-<tr><td><b>Belastungsasthma</b></td><td>Atemnot wenige Minuten <i>nach</i> körperlicher Anstrengung, besonders in kalter, trockener Luft</td><td>vor dem Sport Bedarfsspray; Zeichen, dass die Grundtherapie verbessert werden muss</td></tr>
-<tr><td><b>Berufsasthma</b></td><td>Beschwerden an Arbeitstagen, Besserung im Urlaub (z. B. Bäcker – Mehlstaub, Friseure, Lackierer – Isocyanate, Tierpfleger)</td><td>Verdacht muss als Berufskrankheit angezeigt werden (Abschnitt 10)</td></tr></table>
-<p>Warum das Analgetika-Asthma entsteht: ASS und andere NSAR hemmen die Cyclooxygenase. Die Arachidonsäure wird dann vermehrt über den anderen Weg (Lipoxygenase) zu Leukotrienen verarbeitet, und Leukotriene verengen die Bronchien stark.</p>
-<p class="kt"><b>Merke:</b> Junge Allergiker → allergisches Asthma; Erwachsener nach Infekt mit Nasenpolypen → nicht-allergisch, an Analgetika-Asthma denken; besser im Urlaub → Berufsasthma.</p>
-<p><b>Auslöser (Trigger)</b> eines Anfalls oder einer Verschlechterung (Exazerbation): Allergene, virale Atemwegsinfekte (der häufigste Auslöser schwerer Exazerbationen), kalte Luft, Anstrengung, Tabakrauch, Duftstoffe und Luftschadstoffe, Medikamente (Betablocker, ASS/NSAR bei AERD), starke Gefühle (Lachen, Weinen, Stress) und Reflux. Eine Asthmaverschlechterung ist fast immer die Folge eines Auslösers <i>plus</i> einer zu schwachen Grundtherapie.</p>
-<p class="kt"><b>Merke:</b> Der häufigste Auslöser einer schweren Exazerbation ist ein Virusinfekt – meist bei Patienten ohne ausreichendes ICS.</p>` },
-    { h: '4. Klinik', html: `<p>Die Leitsymptome lassen sich aus der Pathophysiologie ableiten:</p>
-<table><tr><th>Symptom/Befund</th><th>Warum es entsteht</th></tr>
-<tr><td>Anfallsartige Atemnot, Engegefühl in der Brust</td><td>Bronchospasmus und Ödem verengen die Bronchien; Überblähung macht das Atmen anstrengend.</td></tr>
-<tr><td>Pfeifende Ausatmung (Giemen, Brummen)</td><td>Luft strömt schnell durch enge Bronchien und bringt die Wände zum Schwingen – vor allem beim Ausatmen.</td></tr>
-<tr><td>Trockener Husten, manchmal zäher, glasiger Schleim</td><td>gereizte Schleimhaut; Becherzellen bilden zähen Schleim.</td></tr>
-<tr><td>Beschwerden nachts und frühmorgens (typisch: Erwachen gegen 4 Uhr)</td><td>Nachts überwiegt der Vagus, und der körpereigene Kortisolspiegel ist am niedrigsten.</td></tr>
-<tr><td>Beschwerdefreie Zeiten zwischen den Anfällen</td><td>Die Verengung ist variabel und bildet sich zurück – Unterschied zur COPD.</td></tr></table>
-<p>Eine Sonderform ist das <b>Husten-Variante-Asthma</b> (cough-variant asthma): chronischer, trockener Husten, vor allem nachts, ohne deutliche Atemnot. Es gehört zu den häufigen Ursachen eines chronischen Hustens.</p>
-<p class="kt"><b>Merke:</b> Asthma = Atemnot, Giemen, Engegefühl und trockener Husten, wechselnd, nachts betont – mit beschwerdefreien Intervallen.</p>
-<p><b>Asthmakontrolle statt Schweregrad:</b> Früher teilte man Asthma nach dem Schweregrad ein. Heute beurteilt die Nationale VersorgungsLeitlinie (NVL) die <b>Asthmakontrolle</b> der letzten 4 Wochen anhand von vier Fragen: Symptome tagsüber mehr als 2-mal pro Woche? Nächtliches Erwachen durch Asthma? Bedarfsspray mehr als 2-mal pro Woche? Einschränkung im Alltag? Keine Frage mit „ja“ = <b>kontrolliert</b>; 1–2 = <b>teilweise kontrolliert</b>; 3–4 = <b>unkontrolliert</b>. Zusätzlich zählt das Risiko: Exazerbationen im letzten Jahr, eingeschränkte Lungenfunktion, Rauchen. Viele Praxen nutzen dafür den Asthma-Kontroll-Test (ACT), einen Fragebogen mit 5 Fragen: 25 Punkte = voll kontrolliert, 20–24 = gut kontrolliert, unter 20 = nicht kontrolliert.</p>
-<p class="kt"><b>Merke:</b> Vier Kontrollfragen (Tag, Nacht, Bedarfsspray, Alltag): 0 × ja = kontrolliert, 1–2 = teilweise, 3–4 = unkontrolliert. Die Kontrolle bestimmt die Therapiestufe.</p>
-<p><b>Der akute Anfall – Schweregrad am Bett erkennen</b> (Erwachsene, NVL Asthma):</p>
-<table><tr><th>Leicht bis mittelschwer</th><th>Schwer</th><th>Lebensbedrohlich</th></tr>
-<tr><td>Sprechen normal möglich<br>Atemfrequenz &lt; 25/min<br>Herzfrequenz &lt; 110/min<br>PEF ≥ 50 % des Soll- oder Bestwerts</td><td>Sprechdyspnoe (nur Satzteile oder einzelne Wörter)<br>Atemfrequenz ≥ 25/min<br>Herzfrequenz ≥ 110/min<br>PEF &lt; 50 %</td><td>SpO₂ &lt; 92 %, PEF &lt; 33 %<br>„stille Lunge“ (silent chest), flache, frustrane Atmung<br>Zyanose<br>Bradykardie oder Hypotonie<br>Erschöpfung, Verwirrtheit, Bewusstseinstrübung<br>paCO₂ normal oder erhöht</td></tr></table>
-<p>Warum die <b>stille Lunge</b> so gefährlich ist: Wenn kaum noch Luft durch die Bronchien strömt, entsteht auch kein Giemen mehr. Ein leiser Thorax bei einem Patienten mit schwerer Atemnot ist deshalb kein Zeichen der Besserung, sondern der fast vollständigen Verlegung. Weitere Zeichen der Schwere sind der Einsatz der Atemhilfsmuskulatur (Hals- und Schultermuskeln, aufgestützte Arme = Kutschersitz) und ein <b>Pulsus paradoxus</b> (der systolische Blutdruck fällt beim Einatmen um mehr als 10 mmHg ab).</p>
-<p class="kt"><b>Merke:</b> Schwer = AF ≥ 25, HF ≥ 110, PEF &lt; 50 %, Sprechdyspnoe. Lebensbedrohlich = stille Lunge, Zyanose, Bradykardie, Erschöpfung, SpO₂ &lt; 92 %, paCO₂ nicht mehr niedrig.</p>` },
-    { h: '5. Anamnese', html: `<p>Die Diagnose Asthma wird zu einem großen Teil in der Anamnese gestellt – im Intervall ist die Untersuchung oft normal. Fragen Sie in einfacher Sprache und gezielt nach Mustern, Auslösern und Risiko.</p>
-<table><tr><th>Thema</th><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
-<tr><td>Beschwerden</td><td>„Bekommen Sie manchmal schlecht Luft? Pfeift oder brummt es beim Atmen? Fühlt sich die Brust eng an? Husten Sie, auch ohne erkältet zu sein?“</td><td>Atemnot + Giemen + Engegefühl + Husten = typisches Bild</td></tr>
-<tr><td>Zeitmuster</td><td>„Wann ist es am schlimmsten – tagsüber, nachts, frühmorgens? Wachen Sie nachts deswegen auf? Gibt es Zeiten, in denen Sie gar keine Beschwerden haben?“</td><td>nächtlich, wechselnd, beschwerdefreie Intervalle → Asthma; ständig und langsam zunehmend → eher COPD</td></tr>
-<tr><td>Auslöser</td><td>„Was löst die Beschwerden aus? Wird es schlimmer bei Kälte, beim Sport, bei Erkältungen, beim Staubsaugen, in der Nähe von Katzen oder Hunden, zu bestimmten Jahreszeiten?“</td><td>Allergene, Infekte, Anstrengung, Kälte → Trigger meiden</td></tr>
-<tr><td>Atopie und Familie</td><td>„Haben Sie Heuschnupfen, eine Allergie oder Neurodermitis? Hat jemand in Ihrer Familie Asthma oder Allergien?“</td><td>Atopie spricht für allergisches Asthma</td></tr>
-<tr><td>Beruf und Wohnung</td><td>„Was arbeiten Sie genau? Sind die Beschwerden am Wochenende oder im Urlaub besser? Haben Sie Haustiere? Gibt es Schimmel in der Wohnung?“</td><td>Besserung im Urlaub → Berufsasthma (Anzeigepflicht)</td></tr>
-<tr><td>Medikamente</td><td>„Welche Medikamente nehmen Sie? Auch Augentropfen? Hatten Sie nach Schmerzmitteln wie Aspirin oder Ibuprofen schon einmal Atemnot? Nehmen Sie Blutdruckmittel?“</td><td>Betablocker (auch Augentropfen), ASS/NSAR, ACE-Hemmer (Husten)</td></tr>
-<tr><td>Bisherige Therapie und Technik</td><td>„Welche Sprays benutzen Sie, und wie oft? Wie oft brauchen Sie Ihr Notfallspray? Wie viele Packungen davon brauchen Sie im Jahr? Zeigen Sie mir bitte einmal, wie Sie inhalieren.“</td><td>häufiger Bedarf = unkontrolliert; ≥ 3 SABA-Packungen pro Jahr = erhöhtes Risiko schwerer Anfälle; Technikfehler sind häufig</td></tr>
-<tr><td>Frühere schwere Anfälle</td><td>„Mussten Sie wegen Asthma schon einmal ins Krankenhaus? Auf die Intensivstation? Wurden Sie schon einmal beatmet? Wie oft brauchten Sie im letzten Jahr Kortisontabletten?“</td><td>frühere Intubation/Intensivstation = höchstes Risiko für einen tödlichen Anfall</td></tr>
-<tr><td>Begleiterkrankungen, Gewohnheiten</td><td>„Ist Ihre Nase oft verstopft? Haben Sie Sodbrennen? Rauchen Sie oder jemand in Ihrem Haushalt?“</td><td>Rhinosinusitis/Polypen, Reflux, Adipositas und Rauchen verschlechtern die Kontrolle</td></tr></table>
-<p class="kt"><b>Merke:</b> Immer fragen: nachts? Auslöser? Atopie? Beruf/Urlaub? Betablocker/NSAR? Wie oft Notfallspray? Je früher schwere Anfälle (Intensivstation), desto gefährlicher.</p>
-<p><b>Im akuten Anfall</b> fragen Sie wenig und gezielt, denn der Patient kann kaum sprechen. Stellen Sie Ja/Nein-Fragen: „Haben Sie Asthma? Nicken reicht.“ – „Haben Sie Ihr Spray schon genommen? Wie oft?“ – „Seit wann ist es so schlimm?“ – „Waren Sie deswegen schon einmal auf der Intensivstation?“ Die ausführliche Anamnese holen Sie nach, wenn es dem Patienten besser geht, oder Sie fragen Begleitpersonen.</p>
-<p><b>Fachsprache und Patientensprache:</b> „Dyspnoe“ → „Luftnot“; „exspiratorisches Giemen“ → „Pfeifen beim Ausatmen“; „Exazerbation“ → „Verschlechterung“, „Asthmaanfall“; „inhalatives Kortikosteroid“ → „Kortisonspray, das man jeden Tag nimmt“; „Bedarfsmedikation“ → „Notfallspray“. Dokumentiert wird z. B.: „Seit 2 Tagen zunehmende Dyspnoe mit exspiratorischem Giemen nach viralem Infekt, nächtliches Erwachen, Salbutamol-Bedarf 8×/Tag. Bekanntes allergisches Asthma (Hausstaubmilbe, Katze), bisher keine ICS-Dauertherapie. Keine Intensivaufenthalte. Nichtraucherin.“</p>
-<p class="kt"><b>Merke:</b> Im Anfall nur kurze Ja/Nein-Fragen – Behandlung geht vor ausführlicher Anamnese.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<p><b>Vitalparameter zuerst:</b> Atemfrequenz (selbst zählen, 30 Sekunden mal zwei), Herzfrequenz, Blutdruck, SpO₂, Temperatur, Bewusstsein. Beobachten Sie, ob der Patient ganze Sätze sprechen kann – das ist die schnellste Schweregrad-Einschätzung überhaupt.</p>
-<p><b>Inspektion:</b> Sitzt der Patient aufrecht und stützt die Arme ab (Kutschersitz)? Arbeiten die Halsmuskeln mit? Ziehen sich die Zwischenrippenräume beim Einatmen ein? Ist er blass oder blau an Lippen und Fingern (Zyanose)? Ist er unruhig – oder schon auffallend ruhig und schläfrig (Erschöpfung)? Bei lange bestehendem, schlecht kontrolliertem Asthma kann der Brustkorb fassförmig sein. Achten Sie auch auf Neurodermitis an Ellenbeugen und Kniekehlen und auf eine verstopfte Nase.</p>
-<p class="kt"><b>Merke:</b> Kann der Patient ganze Sätze sprechen? Wenn nicht, ist der Anfall mindestens schwer.</p>
-<p><b>Die Lungenuntersuchung beim Asthmaanfall</b> (Patient sitzt, seitenvergleichend):</p>
-<table><tr><th>Schritt</th><th>So wird es gemacht</th><th>Befund beim Asthma und warum</th></tr>
-<tr><td>Inspektion der Atmung</td><td>Verhältnis Ein- zu Ausatmung beobachten</td><td><b>verlängerte Ausatmung</b> – die Luft kommt durch die engen Bronchien nur langsam heraus</td></tr>
-<tr><td>Perkussion</td><td>seitenvergleichend klopfen; Atemverschieblichkeit der Lungengrenzen prüfen (in tiefer Ein- und Ausatmung)</td><td><b>hypersonorer Klopfschall</b>, tiefstehende, wenig verschiebliche Lungengrenzen – die Lunge ist überbläht</td></tr>
-<tr><td>Auskultation</td><td>mit offenem Mund atmen lassen, vorn und hinten</td><td><b>exspiratorisches Giemen, Pfeifen und Brummen</b> (trockene Rasselgeräusche) über beiden Lungen; im schweren Anfall leiser bis zur <b>stillen Lunge</b></td></tr>
-<tr><td>Herz</td><td>Frequenz und Rhythmus</td><td>Tachykardie durch Stress, Hypoxie und β₂-Mimetika; Bradykardie ist ein Spätzeichen</td></tr></table>
-<p><b>Im beschwerdefreien Intervall</b> ist der Befund oft völlig normal. Lassen Sie den Patienten dann kräftig und schnell ausatmen (forcierte Ausatmung) – dabei wird ein leichtes Giemen manchmal hörbar. Ein normaler Befund schließt Asthma nicht aus.</p>
-<p class="kt"><b>Merke:</b> Asthmaanfall = verlängertes Exspirium, beidseitiges Giemen/Brummen, hypersonorer Klopfschall. Im Intervall ist die Lunge oft unauffällig.</p>
-<p><b>Worauf Sie zusätzlich achten (Differenzialdiagnosen und Komplikationen):</b> <b>Einseitig</b> fehlendes Atemgeräusch mit hypersonorem Klopfschall → Pneumothorax. Knistern unter der Haut am Hals → Hautemphysem bei Pneumomediastinum. Feuchte Rasselgeräusche basal, Beinödeme, gestaute Halsvenen → Herzinsuffizienz (Asthma cardiale). Lauter Ton beim <b>Einatmen</b> über dem Hals (inspiratorischer Stridor) → Problem im Kehlkopf, nicht in den Bronchien. Urtikaria, Lippenschwellung, Blutdruckabfall → Anaphylaxie.</p>
-<p><b>So wird es dokumentiert:</b> „AF 28/min, spricht nur in Satzteilen, Einsatz der Atemhilfsmuskulatur. Pulmo: hypersonorer Klopfschall bds., verlängertes Exspirium, ubiquitäres exspiratorisches Giemen und Brummen, AG seitengleich. Cor: tachykard, rhythmisch, keine Geräusche. Kein Hautemphysem, keine Ödeme.“</p>
-<p class="kt"><b>Merke:</b> Bei jedem Asthmaanfall Seitenvergleich (Pneumothorax?), Hals (Hautemphysem, Stridor) und Haut (Anaphylaxie) prüfen.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Wie wird die Diagnose gesichert?</b> Nach der NVL braucht man zwei Bausteine: <b>typische Anamnese</b> und den <b>objektiven Nachweis einer variablen Obstruktion</b> oder einer bronchialen Überempfindlichkeit. Warum der objektive Nachweis so wichtig ist: Viele Patienten mit „Asthma“ haben in Wahrheit etwas anderes (Herzinsuffizienz, Übergewicht mit Belastungsdyspnoe, Kehlkopfproblem) – und würden dann jahrelang unnötig Kortison inhalieren.</p>
-<p class="kt"><b>Merke:</b> Asthma = typische Klinik + Nachweis variabler Obstruktion (oder Hyperreagibilität) in der Lungenfunktion.</p>
-<p><b>Schritt 1 – Spirometrie mit Bronchospasmolysetest</b> (meist in der Lungenfunktion der Klinik oder beim Pneumologen; Durchführung und Kurvenlesen → Thema Lungenfunktion). Der Patient atmet tief ein und mit voller Kraft aus. Gemessen werden die Einsekundenkapazität (FEV₁) und die forcierte Vitalkapazität (FVC). Eine Obstruktion liegt vor, wenn das Verhältnis FEV₁/FVC unter der unteren Normgrenze (LLN) liegt (vereinfacht: unter 70 %). Dann inhaliert der Patient ein kurzwirksames β₂-Mimetikum (z. B. 200–400 µg Salbutamol), und nach 15 Minuten wird erneut gemessen. Steigt die FEV₁ um <b>mindestens 12 % und mindestens 200 ml</b>, ist die Obstruktion reversibel – das spricht für Asthma. <i>Notiz aus den Lernkarten: „Anstieg um mindestens 15 %“ – laut NVL gilt ≥ 12 % und ≥ 200 ml.</i> Vorher beachten: Bedarfsspray einige Stunden und lang wirkende Bronchodilatatoren je nach Präparat 12–48 Stunden vorher pausieren (Anweisung des Lungenfunktionslabors), sonst ist die Reversibilität nicht mehr messbar.</p>
-<p>Ist die Obstruktion nach Salbutamol nicht reversibel, kann ein <b>Therapieversuch</b> mit inhalativem Kortison über etwa 4 Wochen folgen; bessert sich die FEV₁ dann deutlich (≥ 12 % und ≥ 200 ml), ist Asthma ebenfalls wahrscheinlich. Eine Bodyplethysmographie (Messung in einer geschlossenen Kabine) zeigt zusätzlich den Atemwegswiderstand (Resistance) und die Überblähung (erhöhtes Residualvolumen).</p>
-<p class="kt"><b>Merke:</b> Bronchospasmolysetest positiv = FEV₁ + ≥ 12 % und + ≥ 200 ml nach SABA. Vorher Bronchodilatatoren pausieren.</p>
-<p><b>Schritt 2 – wenn die Lungenfunktion normal ist:</b> Gerade beim allergischen Asthma ist die Spirometrie im beschwerdefreien Intervall oft normal. Dann gibt es zwei Wege:</p>
-<ul><li><b>Bronchiale Provokation mit Methacholin</b> (unspezifische Provokation): Der Patient inhaliert steigende Dosen Methacholin, eines Stoffes, der wie Acetylcholin die Bronchien verengt. Fällt die FEV₁ um <b>≥ 20 %</b> (oder verdoppelt sich die Resistance), sind die Bronchien überempfindlich. Praktisch: nur im beschwerdefreien Intervall, nur bei weitgehend normaler Ausgangslungenfunktion, Notfallausrüstung bereit, ein Arzt ist erreichbar; am Ende bekommt der Patient Salbutamol, bis die FEV₁ wieder normal ist. Ein negativer Test spricht deutlich gegen Asthma.</li>
-<li><b>Peak-Flow-Protokoll</b>: Der Patient misst zu Hause 2–4 Wochen lang morgens und abends seinen höchsten Ausatemstoß (PEF) mit einem kleinen Peak-Flow-Meter, jeweils dreimal, und notiert den besten Wert. Große Schwankungen von Tag zu Tag oder zwischen morgens und abends sprechen für Asthma (je nach Berechnung nennen die Leitlinien Grenzwerte von &gt; 10 % bzw. &gt; 20 %). Der Peak-Flow wird außerdem lebenslang zur Selbstkontrolle genutzt.</li></ul>
-<p class="kt"><b>Merke:</b> Normale Lungenfunktion schließt Asthma nicht aus → Methacholin-Provokation (FEV₁-Abfall ≥ 20 %) oder Peak-Flow-Variabilität.</p>
-<p><b>Schritt 3 – Entzündungstyp und Allergie bestimmen:</b></p>
-<table><tr><th>Untersuchung</th><th>Warum</th><th>Typischer Befund</th></tr>
-<tr><td>Differenzialblutbild</td><td>Eosinophile zeigen eine Typ-2-Entzündung; wichtig für die Auswahl der Biologika</td><td>Eosinophile erhöht (z. B. ≥ 300/µl)</td></tr>
-<tr><td>FeNO (Stickstoffmonoxid in der Ausatemluft)</td><td>schnelle Messung der eosinophilen Entzündung in den Bronchien; sagt Ansprechen auf ICS voraus</td><td>bei Erwachsenen &gt; 50 ppb deutlich erhöht, &lt; 25 ppb niedrig</td></tr>
-<tr><td>Gesamt-IgE und spezifisches IgE</td><td>allergische Sensibilisierung (z. B. gegen Hausstaubmilbe, Katze)</td><td>erhöht bei allergischem Asthma</td></tr>
-<tr><td>Prick-Test (Haut)</td><td>Typ-I-Allergie: Allergenlösung als Tropfen auf den Unterarm, mit einer Lanzette leicht anstechen, nach 15 Minuten ablesen; Kontrolle mit Histamin (positiv) und Kochsalz (negativ)</td><td>Quaddel ≥ 3 mm = positiv; vorher Antihistaminika einige Tage absetzen</td></tr>
-<tr><td>Röntgen-Thorax</td><td>nicht für die Diagnose, sondern zum Ausschluss anderer Ursachen (Herz, Tumor, Pneumonie)</td><td>meist normal; im Anfall evtl. Überblähung (flache Zwerchfelle, vermehrte Strahlentransparenz)</td></tr></table>
-<p>Wichtig: Ein positiver Allergietest zeigt nur eine Sensibilisierung. Er beweist nicht, dass genau dieses Allergen die Beschwerden auslöst – das muss zur Anamnese passen.</p>
-<p class="kt"><b>Merke:</b> Eosinophile, FeNO und IgE beschreiben den Entzündungstyp; der Prick-Test zeigt eine Sensibilisierung, die zur Anamnese passen muss. Röntgen nur zum Ausschluss.</p>
-<p><b>Diagnostik im akuten Anfall (Notaufnahme):</b> Hier geht es nicht um die Diagnose, sondern um den Schweregrad und um Komplikationen:</p>
-<ul><li><b>PEF</b> vor und 15–30 Minuten nach der ersten Inhalation (nur wenn der Patient es schafft – im lebensbedrohlichen Anfall nicht erzwingen). Er zeigt objektiv, ob die Therapie wirkt.</li>
-<li><b>Pulsoxymetrie</b> kontinuierlich am Monitor.</li>
-<li><b>Blutgasanalyse</b> (arteriell oder kapillär aus dem Ohrläppchen) bei SpO₂ &lt; 92 %, bei schwerem Anfall oder fehlendem Ansprechen. Erwartet wird paO₂ ↓ mit paCO₂ ↓ (respiratorische Alkalose); paCO₂ ≥ 45 mmHg ist ein Alarmzeichen. Immer notieren, unter wie viel Sauerstoff abgenommen wurde.</li>
-<li><b>Labor</b>: Blutbild, CRP, Elektrolyte (<b>Kalium</b> – β₂-Mimetika senken es), Blutzucker (Kortison, β₂-Mimetika erhöhen ihn), Kreatinin; bei Fieber an Infekt denken.</li>
-<li><b>Röntgen-Thorax</b> nur, wenn der Verdacht auf Pneumothorax, Pneumonie oder Fremdkörper besteht oder der Patient nicht anspricht – nicht routinemäßig.</li>
-<li><b>EKG</b> bei Tachykardie, Brustschmerz, älteren Patienten oder Kaliummangel.</li></ul>
-<p class="kt"><b>Merke:</b> Im Anfall: PEF vor/nach Therapie, SpO₂, BGA bei Schwere, Kalium kontrollieren. Röntgen nur bei Verdacht auf Pneumothorax, Pneumonie oder fehlendem Ansprechen.</p>` },
-    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p><b>Nicht verwechseln:</b> „Es pfeift“ ist nicht immer Asthma. Denken Sie besonders an andere Ursachen, wenn die Beschwerden erst im höheren Alter beginnen, der Patient raucht, das Pfeifen nur beim Einatmen auftritt oder die Therapie nicht wirkt.</p>
-<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td>COPD</td><td>Raucher, meist &gt; 40 Jahre, schleichend zunehmende Belastungsdyspnoe ohne beschwerdefreie Intervalle; Obstruktion nach Bronchospasmolyse <b>nicht</b> normalisiert; Eosinophile meist normal. Ausführliche Gegenüberstellung → Thema COPD.</td></tr>
-<tr><td>Herzinsuffizienz (Asthma cardiale)</td><td>älterer Patient, Herzvorgeschichte, Orthopnoe, feuchte basale Rasselgeräusche, Beinödeme; NT-proBNP erhöht, Lungenstauung im Röntgen, Echo.</td></tr>
-<tr><td>Induzierbare laryngeale Obstruktion (Vocal Cord Dysfunction)</td><td>Enge im <b>Kehlkopf</b>: inspiratorischer Stridor, Engegefühl am Hals, plötzlicher Beginn und Ende, SpO₂ meist normal, kein Ansprechen auf Asthmasprays; Nachweis mit Laryngoskopie im Anfall.</td></tr>
-<tr><td>Fremdkörper, Tumor, Trachealstenose</td><td>einseitiges oder an einer Stelle lokalisiertes Giemen, keine Reversibilität, ggf. Hämoptysen; Bronchoskopie/CT.</td></tr>
-<tr><td>Lungenembolie</td><td>plötzliche Atemnot ohne Giemen, Tachykardie, Thrombose-Zeichen; D-Dimer, CT-Angiographie.</td></tr>
-<tr><td>Pneumothorax</td><td>plötzlicher einseitiger Schmerz, einseitig abgeschwächtes Atemgeräusch; Sonographie/Röntgen. Kann auch Komplikation eines Anfalls sein.</td></tr>
-<tr><td>Anaphylaxie</td><td>Bronchospasmus <b>plus</b> Haut (Urtikaria, Schwellung), Kreislauf (Hypotonie) oder Magen-Darm, nach Allergenkontakt; Adrenalin i.m. ist das erste Mittel (→ Thema Anaphylaxie).</td></tr>
-<tr><td>Hyperventilation (psychogen)</td><td>Kribbeln an Mund und Händen, Pfötchenstellung, Lunge frei, SpO₂ normal, paCO₂ ↓ ohne Hypoxie.</td></tr>
-<tr><td>Akute Bronchitis mit postinfektiöser Hyperreagibilität</td><td>Husten und leichtes Giemen für einige Wochen nach einem Infekt, danach verschwunden (→ Thema Akute Bronchitis); bleibt es, an Asthma denken.</td></tr>
-<tr><td>Chronischer Husten anderer Ursache</td><td>ACE-Hemmer (trockener Reizhusten), Reflux, Sekret aus der Nase (Postnasal-Drip); Lungenfunktion und Provokation normal.</td></tr>
-<tr><td>Eosinophile Granulomatose mit Polyangiitis (EGPA), allergische bronchopulmonale Aspergillose (ABPA)</td><td>schweres Asthma mit sehr hohen Eosinophilen (oft &gt; 1500/µl) plus Organbefall (Neuropathie, Niere, Haut) bzw. wandernde Infiltrate und sehr hohes IgE – Spezialistenfrage.</td></tr></table>
-<p class="kt"><b>Merke:</b> Pfeifen beim Ausatmen + Reversibilität + junger Patient = Asthma. Pfeifen beim Einatmen = Kehlkopf. Einseitig = Fremdkörper, Tumor oder Pneumothorax. Haut + Kreislauf = Anaphylaxie.</p>` },
-    { h: '9. Therapie', html: `<p><b>Ziele der Behandlung:</b> Der Patient soll ein normales Leben ohne Einschränkung führen (auch Sport), nachts durchschlafen, kaum Notfallspray brauchen und keine schweren Anfälle mehr haben – mit so wenig Medikamenten wie nötig. Die Therapie hat zwei Säulen: <b>Medikamente</b> nach dem Stufenschema und <b>Nicht-medikamentöses</b> (Schulung, Inhalationstechnik, Auslöser meiden, Rauchstopp, Sport, Notfallplan).</p>
-<p class="kt"><b>Merke:</b> Ziel ist ein kontrolliertes Asthma mit der niedrigsten wirksamen Therapie.</p>
-<p><b>Die zwei Arten von Asthmamitteln:</b> <b>Bedarfsmedikation</b> (englisch „Reliever“, Notfallspray) wirkt in Minuten, löst den Bronchospasmus und wird bei Beschwerden genommen – klassisch ein kurzwirksames β₂-Mimetikum (SABA, z. B. Salbutamol). <b>Langzeittherapie</b> (englisch „Controller“) wird täglich genommen, auch wenn es dem Patienten gut geht, und behandelt die Entzündung – Grundlage ist das inhalative Kortikosteroid (ICS, z. B. Budesonid, Beclometason, Fluticason). ICS wirken erst nach Tagen bis Wochen voll; der Patient muss wissen, dass er sie nicht „bei Bedarf“ nimmt und nicht absetzt, nur weil es ihm besser geht.</p>
-<p class="kt"><b>Merke:</b> Notfallspray (SABA) = schnell, gegen den Spasmus. Dauerspray (ICS) = langsam, gegen die Entzündung – täglich, auch wenn es gut geht.</p>
-<p><b>Das Stufenschema für Erwachsene</b> (vereinfacht nach NVL Asthma 2020 und der fachärztlichen S2k-Leitlinie 2023):</p>
-<table><tr><th>Stufe</th><th>Langzeittherapie (bevorzugt)</th><th>Alternativen/Zusatz</th><th>Bedarf</th></tr>
-<tr><td>1</td><td>keine tägliche Therapie; Bedarfstherapie <b>ICS-haltig</b>: niedrig dosiertes ICS/Formoterol bei Bedarf</td><td>niedrig dosiertes ICS täglich erwägen</td><td>ICS/Formoterol oder SABA</td></tr>
-<tr><td>2</td><td><b>niedrig dosiertes ICS</b> täglich</td><td>ICS/Formoterol nur bei Bedarf; Montelukast (schwächer, nachrangig)</td><td>SABA oder ICS/Formoterol</td></tr>
-<tr><td>3</td><td><b>niedrig dosiertes ICS + LABA</b> (fixe Kombination)</td><td>mittel dosiertes ICS; ICS + Montelukast</td><td>SABA oder ICS/Formoterol</td></tr>
-<tr><td>4</td><td><b>mittel bis hoch dosiertes ICS + LABA</b></td><td>zusätzlich LAMA (Tiotropium) oder Montelukast</td><td>SABA oder ICS/Formoterol</td></tr>
-<tr><td>5</td><td><b>hoch dosiertes ICS + LABA + LAMA</b>, Vorstellung in einer Spezialambulanz; bei Typ-2-Entzündung <b>Biologika</b></td><td>orale Kortikosteroide (OCS) nur als letzte Möglichkeit, so niedrig und kurz wie möglich</td><td>SABA oder ICS/Formoterol</td></tr></table>
-<p><span class="tag new">NEU</span> In älteren Darstellungen (auch in den Lernkarten) steht in Stufe 1 „nur SABA bei Bedarf“. Heute gilt: <b>keine SABA-Monotherapie ohne ICS</b>. Wer nur ein Notfallspray benutzt, behandelt die Entzündung nicht und hat mehr schwere und tödliche Anfälle. Die S2k-Leitlinie 2023 und der internationale GINA-Bericht bevorzugen deshalb schon ab Stufe 1 eine ICS-haltige Bedarfstherapie (ICS/Formoterol); die NVL 2020 lässt in Stufe 1 noch SABA bei Bedarf zu, empfiehlt aber früh ein ICS. Abweichend sind die Stufenpläne für Kinder (6 Stufen).</p>
-<p class="kt"><b>Merke:</b> ICS ist die Basis jeder Stufe. LABA nie ohne ICS. Kein Asthmatiker mehr nur mit SABA.</p>
-<p><b>Wie man die Stufe wählt und anpasst:</b> Bei neu diagnostiziertem Asthma beginnt man bei teilweise kontrolliertem Asthma in Stufe 2, bei unkontrolliertem Asthma mindestens in Stufe 3. Danach wird alle 1–3 Monate die Kontrolle geprüft. <b>Bevor Sie eskalieren</b>, prüfen Sie immer vier Dinge, denn sie sind viel häufiger die Ursache als „zu wenig Medikament“: (1) Inhalationstechnik, (2) Therapietreue (nimmt der Patient das ICS wirklich täglich?), (3) Auslöser (Allergene, Rauch, Beruf, Medikamente), (4) Begleiterkrankungen (Rhinosinusitis, Reflux, Übergewicht, Angst). Ist das Asthma <b>≥ 3 Monate kontrolliert</b>, wird deeskaliert: ICS-Dosis schrittweise um 25–50 % senken; bei Erwachsenen das ICS nicht ganz absetzen, weil dann das Risiko für Exazerbationen steigt.</p>
-<p class="kt"><b>Merke:</b> Vor jeder Eskalation: Technik, Therapietreue, Auslöser, Begleiterkrankungen. Nach ≥ 3 Monaten Kontrolle vorsichtig reduzieren, ICS bei Erwachsenen nicht ganz absetzen.</p>
-<p><b>Die MART-Strategie</b> (Erhaltungs- und Bedarfstherapie mit einem Inhalator): Der Patient nimmt ein Kombinationsspray aus ICS und <b>Formoterol</b> morgens und abends (z. B. Budesonid/Formoterol 160/4,5 µg 1–2 Inhalationen 2×/Tag) und <b>dasselbe Spray</b> zusätzlich bei Beschwerden (je 1 Inhalation, in der Regel insgesamt nicht mehr als 8, kurzzeitig bis 12 Inhalationen pro Tag – genaue Grenzen nach Fachinformation). Das funktioniert nur mit Formoterol, weil es innerhalb von 1–3 Minuten wirkt (wie ein SABA) und trotzdem lange anhält. Salmeterol wirkt zu langsam und ist für den Bedarf ungeeignet. Vorteil: Bei jeder Verschlechterung bekommt der Patient automatisch auch mehr Kortison, und er muss nur ein Gerät beherrschen.</p>
-<p class="kt"><b>Merke:</b> MART nur mit ICS/Formoterol – Formoterol wirkt schnell und lang; Salmeterol nie als Bedarfsmittel.</p>
-<p><b>ICS-Dosisbereiche bei Erwachsenen</b> (Tagesdosis, Anhalt nach NVL; je nach Präparat verschieden):</p>
-<table><tr><th>Wirkstoff</th><th>niedrig</th><th>mittel</th><th>hoch</th></tr>
-<tr><td>Budesonid</td><td>≤ 400 µg</td><td>&gt; 400–800 µg</td><td>&gt; 800 µg</td></tr>
-<tr><td>Fluticasonpropionat</td><td>≤ 250 µg</td><td>&gt; 250–500 µg</td><td>&gt; 500 µg</td></tr></table>
-<p class="kt"><b>Merke:</b> Hohe ICS-Dosen nur so lange wie nötig – mit der Dosis steigen die systemischen Nebenwirkungen.</p>
-<p><b>Inhalationstechnik – praktisch, Schritt für Schritt.</b> Bis zu zwei Drittel der Patienten inhalieren fehlerhaft; dann kommt das Medikament im Mund und Magen statt in den Bronchien an. Lassen Sie sich die Technik bei jedem Kontakt <b>vorführen</b> („Zeigen Sie mir bitte, wie Sie Ihr Spray nehmen“) und korrigieren Sie sie. Es gibt drei Gerätetypen, und jeder braucht eine <b>andere Atmung</b>:</p>
-<table><tr><th>Gerät</th><th>So wird es richtig gemacht</th><th>Häufige Fehler</th></tr>
-<tr><td><b>Dosieraerosol</b> (Treibgas-Spray, „Pumpspray“)</td><td>Kappe ab, kräftig schütteln. Ruhig ausatmen – nicht in das Gerät. Mundstück mit den Lippen fest umschließen. <b>Gleichzeitig</b> auslösen und <b>langsam und tief</b> einatmen (etwa 3–5 Sekunden). Luft <b>5–10 Sekunden anhalten</b>, dann langsam ausatmen. Für einen zweiten Hub etwa eine halbe bis eine Minute warten und neu schütteln.</td><td>Auslösen und Einatmen nicht abgestimmt; zu schnell eingeatmet; nicht geschüttelt; Luft nicht angehalten</td></tr>
-<tr><td><b>Dosieraerosol mit Spacer</b> (Vorschaltkammer)</td><td>Spray in den Spacer stecken, schütteln, <b>einen</b> Hub in die Kammer sprühen, dann sofort ruhig ein- und ausatmen (4–5 Atemzüge) oder einmal langsam tief einatmen und die Luft anhalten. Jeden Hub einzeln. Bei Kindern und im Notfall mit Maske.</td><td>mehrere Hübe auf einmal in die Kammer; zu lange gewartet; Spacer nie gereinigt</td></tr>
-<tr><td><b>Pulverinhalator</b> (Trockenpulver, z. B. Drehgeräte oder Klappgeräte)</td><td>Gerät laden (drehen oder öffnen, je nach Modell) und dabei so halten, wie die Anleitung es vorgibt. Vom Gerät weg ausatmen – <b>nie hinein</b> (Feuchtigkeit verklumpt das Pulver). Mundstück umschließen und <b>kräftig, schnell und tief</b> einatmen. Luft 5–10 Sekunden anhalten.</td><td>zu schwach eingeatmet; ins Gerät geatmet; Dosis nicht geladen</td></tr></table>
-<p>Warum die Technik so verschieden ist: Beim Dosieraerosol kommt das Medikament mit hoher Geschwindigkeit aus dem Gerät; atmet der Patient zu schnell ein, prallt es hinten im Rachen auf. Beim Pulverinhalator dagegen muss der Patient das Pulver mit seinem eigenen kräftigen Atemzug aus dem Gerät reißen und zerstäuben. Deshalb eignen sich Pulverinhalatoren <b>nicht</b> im schweren Anfall, für kleine Kinder und für sehr schwache oder ältere Patienten, die nicht kräftig genug einatmen können – dann Dosieraerosol mit Spacer oder Vernebler. Möglichst bekommt ein Patient für alle Medikamente denselben Gerätetyp.</p>
-<p>Nach jedem <b>ICS</b>: Mund ausspülen, Zähne putzen oder etwas essen – das verringert Mundsoor und Heiserkeit. Der Spacer wird etwa einmal pro Woche mit Spülwasser gereinigt und an der Luft getrocknet (nicht abreiben, sonst lädt er sich elektrostatisch auf und hält das Medikament fest).</p>
-<p class="kt"><b>Merke:</b> Dosieraerosol = langsam und tief einatmen, gleichzeitig auslösen, Luft anhalten. Pulverinhalator = kräftig und schnell einatmen, nie ins Gerät ausatmen. Nach ICS Mund spülen. Technik immer vorführen lassen.</p>
-<p><b>Die Medikamente im Einzelnen – Wirkung, Nebenwirkungen, Vorsicht:</b></p>
-<table><tr><th>Wirkstoffgruppe</th><th>Beispiel und Dosis</th><th>Wichtige Nebenwirkungen</th><th>Kontraindikation/Vorsicht, Überwachung</th></tr>
-<tr><td>SABA (kurzwirksame β₂-Mimetika)</td><td>Salbutamol Dosieraerosol 100 µg/Hub, 1–2 Hübe bei Bedarf; Wirkung in Minuten, 4–6 Stunden</td><td>Tremor, Herzrasen, Unruhe, Hypokaliämie, Hyperglykämie (vor allem hoch dosiert)</td><td>Vorsicht bei Tachyarrhythmie, hypertropher obstruktiver Kardiomyopathie, Hyperthyreose; häufiger Bedarf = schlechte Kontrolle</td></tr>
-<tr><td>LABA (langwirksame β₂-Mimetika)</td><td>Formoterol, Salmeterol; Wirkung etwa 12 Stunden; beim Asthma nur in fester Kombination mit ICS</td><td>wie SABA, schwächer</td><td>nie als Monotherapie beim Asthma (unter LABA allein traten mehr Todesfälle auf)</td></tr>
-<tr><td>ICS (inhalative Kortikosteroide)</td><td>Budesonid, Beclometason, Fluticason, Ciclesonid, Mometason; täglich</td><td>Mundsoor, Heiserkeit; hoch dosiert über Jahre: Osteoporose, grauer Star (Katarakt), Glaukom, Nebennierensuppression, bei Kindern leicht verminderte Wachstumsgeschwindigkeit</td><td>systemisch wenig Nebenwirkungen, weil das verschluckte Kortison in der Leber großteils abgebaut wird (hoher First-Pass-Effekt); bei hoher Dauerdosis Augenarzt und Knochendichte</td></tr>
-<tr><td>LAMA (langwirksame Anticholinergika)</td><td>Tiotropium ab Stufe 4</td><td>Mundtrockenheit, selten Harnverhalt</td><td>Vorsicht bei Engwinkelglaukom und Prostatavergrößerung</td></tr>
-<tr><td>Leukotrienrezeptor-Antagonist</td><td>Montelukast 10 mg abends als Tablette</td><td>Kopfschmerz; neuropsychiatrische Nebenwirkungen (Albträume, Unruhe, Depression, sehr selten Suizidgedanken)</td><td>Patienten darüber aufklären (Rote-Hand-Brief); nicht im Anfall</td></tr>
-<tr><td>Theophyllin</td><td>kaum noch eingesetzt</td><td>Herzrasen, Unruhe, Schlafstörung, Krampfanfälle</td><td>enge therapeutische Breite, Spiegelkontrollen; Rauchen und Rifampicin senken, Makrolide und Chinolone erhöhen den Spiegel</td></tr>
-<tr><td>Biologika (Antikörper, subkutan alle 2–8 Wochen)</td><td>Anti-IgE: Omalizumab (allergisch); Anti-IL-5/IL-5-Rezeptor: Mepolizumab, Reslizumab, Benralizumab (eosinophil); Anti-IL-4-Rezeptor: Dupilumab; Anti-TSLP: Tezepelumab</td><td>Reaktionen an der Einstichstelle, selten Anaphylaxie; Dupilumab: Bindehautentzündung, vorübergehende Eosinophilie</td><td>nur im schweren Asthma (Stufe 5) nach Phänotyp, verordnet von Spezialisten; Wurminfektionen vorher behandeln</td></tr>
-<tr><td>Orale Kortikosteroide (OCS)</td><td>Prednisolon; im Anfall kurz (5–7 Tage), dauerhaft nur als letzte Möglichkeit</td><td>Blutzucker ↑, Bluthochdruck, Osteoporose, Infekte, Gewichtszunahme, Magenulkus, Stimmung</td><td>Dauertherapie vermeiden (deshalb Biologika); Knochenschutz bei längerer Gabe</td></tr></table>
-<p><b>Nicht-medikamentöse Therapie:</b> strukturierte <b>Asthmaschulung</b> (in Deutschland Teil des Disease-Management-Programms, siehe Abschnitt 10), schriftlicher <b>Notfall- bzw. Selbstmanagementplan</b>, Auslöser meiden (Milbenschutzbezüge bei Hausstaubmilbenallergie, Haustier abgeben bei Tierhaarallergie), <b>Rauchstopp</b> (Rauchen verschlechtert das Ansprechen auf ICS), regelmäßiger Sport (mit Bedarfsspray vorher), Gewichtsreduktion bei Adipositas, Atemphysiotherapie (Lippenbremse, atemerleichternde Haltungen). Bei allergischem Asthma mit eindeutigem Allergen und kontrolliertem Asthma kann eine <b>spezifische Immuntherapie</b> (Hyposensibilisierung, über etwa 3 Jahre) die einzige ursächliche Behandlung sein. Impfungen: jährlich Influenza, Pneumokokken und COVID-19 nach STIKO für chronisch Kranke.</p>
-<p class="kt"><b>Merke:</b> Schulung, Notfallplan, Auslöser meiden, Rauchstopp und Sport gehören zu jeder Asthmatherapie – Medikamente allein reichen nicht.</p>
-<p><b>Betablocker beim Asthmatiker:</b> Nichtselektive Betablocker (Propranolol, Carvedilol, Sotalol, auch Timolol-Augentropfen) sind kontraindiziert. <b>Kardioselektive</b> Betablocker (Bisoprolol, Metoprolol) sind bei einer klaren Indikation (z. B. nach Herzinfarkt, bei Herzinsuffizienz) nicht grundsätzlich verboten: niedrig beginnen, langsam steigern und die Atemwege beobachten. NSAR/ASS nur meiden, wenn eine Unverträglichkeit bekannt ist oder ein Analgetika-Asthma vorliegt.</p>
-<p class="kt"><b>Merke:</b> Nichtselektive Betablocker (auch Augentropfen) nie beim Asthma; kardioselektive bei klarer Indikation vorsichtig möglich.</p>
-<p><b>Akuttherapie des Asthmaanfalls (Erwachsene)</b> – was zuerst kommt und warum:</p>
-<ol><li><b>Lagerung und Beruhigung:</b> aufrecht sitzen, Arme aufstützen, Lippenbremse anleiten; ruhig und bestimmt sprechen. Warum: Die Atemhilfsmuskulatur arbeitet so besser, Angst steigert den Sauerstoffbedarf.</li>
-<li><b>Sauerstoff</b>, wenn die SpO₂ unter 92 % liegt, mit Ziel-SpO₂ <b>92–96 %</b> (S3-Leitlinie Sauerstoff) über Nasenbrille oder Maske. Warum ein Ziel: Hypoxie tötet, aber unnötig hohe Sauerstoffgaben haben keinen Nutzen.</li>
-<li><b>SABA sofort und wiederholt:</b> Salbutamol 2–4 Hübe (100 µg/Hub) mit Spacer alle 10–20 Minuten in der ersten Stunde, oder über den <b>Vernebler</b> 2,5–5 mg (bei Erwachsenen). Warum: SABA sind die schnellsten Bronchienerweiterer.</li>
-<li><b>Ipratropiumbromid</b> zusätzlich im schweren Anfall: 0,5 mg über den Vernebler (zusammen mit Salbutamol) oder 4 Hübe à 20 µg aus dem Dosieraerosol, Wiederholung nach etwa 4–6 Stunden. Warum: Es erweitert über einen zweiten Weg (Vagusblockade) und verstärkt die Wirkung.</li>
-<li><b>Systemisches Kortikosteroid früh:</b> Prednisolon 40–50 mg p.o. (leichter bis mittelschwerer Anfall: 20–50 mg; Tabletten wirken genauso gut wie i.v., wenn der Patient schlucken kann) bzw. 50–100 mg i.v. im schweren Anfall, danach 40–50 mg täglich für 5–7 Tage; nach so kurzer Gabe ist kein Ausschleichen nötig. Warum früh: Die Wirkung beginnt erst nach etwa 4–6 Stunden, verhindert aber die Spätreaktion und den Rückfall.</li>
-<li><b>Bei unzureichendem Ansprechen nach etwa 1 Stunde:</b> <b>Magnesiumsulfat 2 g i.v. über 20 Minuten</b> (entspannt die glatte Muskulatur; Nebenwirkungen: Wärmegefühl, Blutdruckabfall; Vorsicht bei Niereninsuffizienz). Parenterales β₂-Mimetikum: <b>Terbutalin 0,25–0,5 mg s.c.</b> (Wiederholung nach frühestens 20 Minuten bzw. nach Fachinformation) oder <b>Reproterol 0,09 mg langsam i.v.</b> (ggf. gefolgt von einer Dauerinfusion auf der Intensivstation) – unter Monitor, Kalium kontrollieren.</li>
-<li><b>Lebensbedrohlicher Anfall:</b> Intensivstation, Anästhesie früh dazuholen, ggf. Intubation (Abschnitt 11).</li></ol>
-<p><b>Was Sie im Anfall nicht geben:</b> Beruhigungsmittel (Sedativa wie Benzodiazepine oder Opioide) ohne Intubationsbereitschaft – sie dämpfen den Atemantrieb des erschöpften Patienten; Betablocker; schleimlösende Mittel (Mukolytika) und große Flüssigkeitsmengen ohne Grund; Antibiotika routinemäßig (nur bei klarer bakterieller Infektion, z. B. Pneumonie); ICS als alleinige Akuttherapie; Montelukast; Theophyllin wird von der NVL wegen geringen Zusatznutzens und vieler Nebenwirkungen nicht mehr empfohlen.</p>
-<p class="kt"><b>Merke:</b> Anfall: Sitzen + O₂ (92–96 %) + Salbutamol wiederholt (+ Ipratropium) + Prednisolon früh; bei Versagen Magnesium 2 g i.v. und parenterales β₂-Mimetikum. Keine Sedativa, keine Betablocker.</p>
-<p><b>Besondere Situationen:</b> <b>Schwangerschaft</b> – Asthmatherapie unverändert weiterführen; ein unkontrolliertes Asthma gefährdet das Kind mehr als die Medikamente (SABA, ICS – besonders Budesonid – und LABA gelten als sicher), Anfälle wie sonst behandeln. <b>Operation</b> – Asthma sollte vorher gut kontrolliert sein; Dauersprays am OP-Tag weiter nehmen, Bedarfsspray mitgeben; wer in den letzten Monaten längere Zeit systemisch Kortison bekam, braucht eventuell eine perioperative Kortisonabdeckung (mit der Anästhesie absprechen).</p>
-<p class="kt"><b>Merke:</b> In der Schwangerschaft Asthmatherapie fortsetzen – das unkontrollierte Asthma ist die größere Gefahr.</p>` },
-    { h: '10. Klinischer Ablauf in Deutschland', html: `<p>So läuft ein schwerer Asthmaanfall typischerweise in einer deutschen Klinik ab – von der Ankunft in der Notaufnahme bis zur Nachsorge beim Hausarzt. Die genauen Abläufe regeln die Hausstandards (SOP) jeder Klinik; fragen Sie in Ihren ersten Tagen danach.</p>
-<p><b>Schritt 1 – Ankunft und Triage (Minute 0):</b> Der Patient kommt mit dem Rettungsdienst oder selbst. Die Pflege in der Zentralen Notaufnahme (ZNA) stuft ihn nach dem Manchester-Triage-System (MTS) ein: Wer nicht in ganzen Sätzen sprechen kann oder eine SpO₂ unter 92 % hat, wird mindestens <b>orange</b> (Arztkontakt innerhalb von 10 Minuten), bei Erschöpfung oder stiller Lunge <b>rot</b> (sofort). Die Pflege setzt den Patienten in den Schockraum oder ein Überwachungsbett, schließt den Monitor an (EKG, SpO₂, Blutdruck) und gibt nach Hausstandard schon Sauerstoff. Hat der Rettungsdienst bereits Salbutamol oder Prednisolon gegeben, lassen Sie sich Dosis und Uhrzeit sagen und dokumentieren sie.</p>
-<p><b>Schritt 2 – Erster Arztkontakt (Minute 0–10):</b> Sie schauen sich den Patienten nach dem ABCDE-Schema an (→ Thema Notfall) und schätzen den Schweregrad ein (Sprechen, AF, HF, SpO₂, Atemgeräusch, Bewusstsein). Dann ordnen Sie klar und laut an, z. B.: „Bitte Salbutamol 2,5 Milligramm plus Ipratropium 0,5 Milligramm über den Vernebler mit 6 bis 8 Litern Sauerstoff, Ziel-Sättigung 92 bis 96 Prozent. Einen Zugang, Blut für Blutbild, CRP, Elektrolyte, Blutzucker, und 100 Milligramm Prednisolon i.v.“ Der Vernebler wird mit Sauerstoff betrieben, weil er einen Gasfluss von 6–8 l/min braucht und der Patient ohnehin Sauerstoff benötigt (bei COPD-Patienten mit CO₂-Retention dagegen mit Druckluft vernebeln). Wenn möglich, misst die Pflege den <b>PEF vor der ersten Inhalation</b>.</p>
-<p class="kt"><b>Merke:</b> Erst Schweregrad, dann sofort behandeln: Vernebler (Salbutamol + Ipratropium), Sauerstoff nach Ziel, Prednisolon – Anordnung mit Dosis und Ziel aussprechen und dokumentieren.</p>
-<p><b>Schritt 3 – Kurze Anamnese und Untersuchung (Minute 10–20):</b> Ja/Nein-Fragen (Abschnitt 5), Auskultation mit Seitenvergleich (Pneumothorax?), Zeichen einer Anaphylaxie oder Pneumonie. Bei SpO₂ &lt; 92 % trotz Sauerstoff oder bei schwerem Anfall nehmen Sie eine <b>BGA</b> ab.</p>
-<p><b>Schritt 4 – Neubewertung nach 15–30 und nach 60 Minuten:</b> Sie gehen selbst wieder zum Patienten: Kann er besser sprechen? Atemfrequenz, Herzfrequenz, SpO₂, Giemen, PEF nach der Inhalation? Das Ergebnis bestimmt das weitere Vorgehen:</p>
-<table><tr><th>Befund nach 1 Stunde</th><th>Bedeutung</th><th>Vorgehen</th></tr>
-<tr><td>PEF &gt; 70 % des Bestwerts, kaum Beschwerden, stabile Werte</td><td>gutes Ansprechen</td><td>noch einige Stunden beobachten (z. B. 1–3 h), dann Entlassung mit Plan möglich – Oberarzt nach Hausstandard</td></tr>
-<tr><td>PEF 50–70 %, weiter Beschwerden</td><td>unvollständiges Ansprechen</td><td>Inhalationen wiederholen, stationäre Aufnahme erwägen</td></tr>
-<tr><td>PEF &lt; 50 %, weiter Sprechdyspnoe oder SpO₂ &lt; 92 %</td><td>schwerer Anfall ohne ausreichendes Ansprechen</td><td>Magnesium i.v., parenterales β₂-Mimetikum, stationäre Aufnahme (Überwachungsstation), Oberarzt</td></tr>
-<tr><td>Erschöpfung, stille Lunge, paCO₂ ≥ 45 mmHg, Bewusstseinstrübung</td><td>lebensbedrohlich</td><td>sofort Oberarzt und Intensivmediziner, Intensivstation</td></tr></table>
-<p class="kt"><b>Merke:</b> Nach 15–30 und 60 Minuten selbst neu bewerten (Sprechen, AF, HF, SpO₂, PEF). Die Antwort auf die Therapie entscheidet: nach Hause, Station, Überwachung oder Intensiv.</p>
-<p><b>Schritt 5 – Wann Sie den Oberarzt informieren:</b> sofort bei Zeichen eines lebensbedrohlichen Anfalls (stille Lunge, Zyanose, Erschöpfung, Bradykardie, Verwirrtheit), bei paCO₂ ≥ 45 mmHg oder steigendem CO₂, bei SpO₂ &lt; 92 % trotz Sauerstoff, wenn Sie Magnesium oder ein parenterales β₂-Mimetikum geben wollen, wenn sich nach einer Stunde nichts bessert, bei Verdacht auf Pneumothorax, bei Patienten mit früherer Intubation und vor jeder Entlassung nach einem schweren Anfall. Am Telefon nach <b>SBAR</b>: „Hier ist … aus der Notaufnahme. <i>Situation:</i> Ich rufe an wegen Frau K., 24 Jahre, mit schwerem Asthmaanfall. <i>Hintergrund:</i> Bekanntes allergisches Asthma, bisher nur Salbutamol bei Bedarf, seit zwei Tagen Infekt. <i>Einschätzung:</i> Nach zwei Verneblern mit Salbutamol und Ipratropium und 100 Milligramm Prednisolon weiter Sprechdyspnoe, Atemfrequenz 28, Herzfrequenz 122, SpO₂ 91 Prozent unter 4 Litern, PEF 38 Prozent, paCO₂ 41 – also nicht mehr erniedrigt. <i>Empfehlung:</i> Ich möchte 2 Gramm Magnesium i.v. geben und sie auf der Überwachungsstation aufnehmen. Kommen Sie bitte dazu?“</p>
-<p class="kt"><b>Merke:</b> Ein „normaler“ paCO₂ im schweren Anfall, fehlendes Ansprechen nach 1 Stunde oder geplante i.v.-Eskalation → Oberarzt sofort, nach SBAR.</p>
-<p><b>Schritt 6 – Gespräch mit dem Patienten:</b> In einfacher Sprache, beruhigend und ehrlich: „Frau K., Sie haben einen starken Asthmaanfall. Die Bronchien sind eng und entzündet, deshalb bekommen Sie so schlecht Luft. Wir geben Ihnen Medikamente zum Einatmen, die die Bronchien weiten, und Kortison gegen die Entzündung. Das Kortison braucht ein paar Stunden. Sie bleiben heute Nacht bei uns, damit wir Sie gut überwachen können.“ Für die Medikamentengabe genügt die mündliche Aufklärung. Für eine geplante Intubation oder eine arterielle Kanüle wird – wenn die Zeit es erlaubt – nach § 630e BGB aufgeklärt; im echten Notfall gilt der mutmaßliche Wille.</p>
-<p><b>Schritt 7 – Stationäre Aufnahme und Anordnungen:</b> Aufnahmebefund (Anamnese, Befund, Schweregrad, Verdachtsdiagnose, Procedere) und schriftliche Anordnungen in der Kurve: Sauerstoff mit Zielbereich; Salbutamol (z. B. 2,5 mg über den Vernebler alle 4–6 Stunden und bei Bedarf), Ipratropium 0,5 mg 3–4×/Tag in den ersten Tagen; Prednisolon 50 mg morgens bis einschließlich Tag 5–7; <b>ICS-haltige Dauertherapie</b> beginnen bzw. fortführen; Vitalwerte und SpO₂ in festgelegten Abständen; PEF 2×/Tag (morgens und abends) ins Protokoll; Kalium und Blutzucker kontrollieren; bei Immobilität Thromboseprophylaxe. Der Patient bekommt eine Einweisung in die Inhalationstechnik durch Pflege oder Physiotherapie.</p>
-<p><b>Schritt 8 – Übergabe an den Spät- oder Nachtdienst:</b> „Frau K., Zimmer 7, schwerer Asthmaanfall bei Infekt, Tag 1, hat Magnesium bekommen, jetzt PEF 55 Prozent, Sättigung 94 Prozent unter 2 Litern. Bitte nachts Vernebler bei Bedarf; wenn die Atemfrequenz über 25 steigt oder sie schläfrig wird, BGA und Oberarzt anrufen.“</p>
-<p class="kt"><b>Merke:</b> Aufnahme = Sauerstoffziel + Bronchodilatator nach Plan + Prednisolon 5–7 Tage + ICS-Dauertherapie + PEF-Protokoll + Kalium; in der Übergabe klare Warnzeichen nennen.</p>
-<p><b>Schritt 9 – Visite und Entlassung:</b> Bei der täglichen Visite prüfen Sie Atemfrequenz, Sprechfähigkeit, SpO₂ ohne Sauerstoff, Auskultation, PEF-Verlauf und Bedarf an Inhalationen. Entlassen wird, wenn der Patient seit etwa 24 Stunden stabil ist, der <b>PEF über 70–80 % des Bestwerts</b> liegt, die nächtlichen Beschwerden verschwunden sind, der Bedarf an SABA nicht mehr als alle 4 Stunden besteht und er sein Gerät sicher beherrscht. Vor der Entlassung: Inhalationstechnik vorführen lassen, schriftlichen <b>Notfallplan</b> mitgeben (z. B. als Ampel nach PEF: grün &gt; 80 % des Bestwerts = weiter wie bisher, gelb 50–80 % = Bedarfsspray und Plan für Steigerung, Arzt kontaktieren, rot &lt; 50 % = Notfallmedikamente nehmen und 112 rufen), Auslöser besprechen, Entlassrezept für die ersten Tage, Arbeitsunfähigkeitsbescheinigung bei Bedarf, Termin beim Hausarzt oder Pneumologen <b>innerhalb weniger Tage, spätestens nach einer Woche</b>.</p>
-<p><b>Schritt 10 – Arztbrief:</b> Diagnose mit Form und Schwere, z. B. „Schwere Exazerbation eines allergischen Asthma bronchiale (Sensibilisierung gegen Hausstaubmilbe und Katze) bei viralem Atemwegsinfekt“ mit ICD-10-Code (J45.0 allergisches, J45.1 nicht-allergisches, J45.8 Mischform, J45.9 nicht näher bezeichnetes Asthma, J46 Status asthmaticus); Verlauf mit PEF bei Aufnahme und Entlassung; Entlassmedikation mit Enddatum des Prednisolons; Procedere, z. B.: „Neueinstellung auf Budesonid/Formoterol 160/4,5 µg 2-0-2 und bei Bedarf (MART). Prednisolon 50 mg bis einschließlich [Datum], danach absetzen. Kontrolle der Asthmakontrolle und der Inhalationstechnik in 4–6 Wochen; Lungenfunktion im stabilen Intervall; Einschreibung in das DMP Asthma und Asthmaschulung empfohlen; Influenza- und Pneumokokkenimpfung prüfen.“</p>
-<p class="kt"><b>Merke:</b> Entlassung erst bei PEF &gt; 70–80 % und sicherer Technik; mitgeben: Notfallplan, Prednisolon mit Enddatum, ICS-Dauertherapie, Termin in wenigen Tagen.</p>
-<p><b>Ambulante Versorgung in Deutschland:</b> Die meisten Asthmapatienten werden vom Hausarzt betreut, schwere Verläufe vom niedergelassenen Pneumologen. Für Asthma gibt es ein <b>Disease-Management-Programm (DMP Asthma bronchiale)</b> der Krankenkassen: regelmäßige strukturierte Kontrolltermine, Schulung, Dokumentation der Kontrolle und der Inhalationstechnik. Bei <b>Verdacht auf Berufsasthma</b> ist jeder Arzt verpflichtet, eine ärztliche Anzeige über eine Berufskrankheit an die Berufsgenossenschaft bzw. den Unfallversicherungsträger zu schicken (§ 202 SGB VII; Berufskrankheit Nr. 4301 allergisch, Nr. 4302 chemisch-irritativ bzw. toxisch) – mit Einverständnis des Patienten ist dafür keine Diagnosesicherung nötig, der begründete Verdacht genügt. Nach schweren Verläufen kann eine pneumologische <b>Rehabilitation</b> beantragt werden.</p>
-<p class="kt"><b>Merke:</b> Berufsasthma-Verdacht → ärztliche Anzeige an die Unfallversicherung (§ 202 SGB VII, BK 4301/4302). Dauerbetreuung über Hausarzt/Pneumologen und DMP Asthma.</p>` },
-    { h: '11. Komplikationen und Notfälle', html: `<p><b>Lebensbedrohlicher Anfall und Status asthmaticus:</b> Als Status asthmaticus bezeichnet man einen schweren Anfall, der auf die Standardtherapie (wiederholte SABA, systemisches Kortison) nicht anspricht. <i>Notiz aus den Lernkarten: „mindestens 24 Stunden anhaltend“ – heute ist nicht die Dauer entscheidend, sondern das fehlende Ansprechen; die Leitlinien sprechen vom lebensbedrohlichen bzw. therapierefraktären Anfall.</i> Vorgehen: Intensivstation, Anästhesie oder Intensivmedizin sofort dazuholen, alle Maßnahmen aus Abschnitt 9 ausschöpfen (Salbutamol, Ipratropium, Prednisolon i.v., Magnesium, Reproterol bzw. Terbutalin).</p>
-<p class="kt"><b>Merke:</b> Status asthmaticus = Anfall, der auf die Standardtherapie nicht anspricht → Intensivstation, nicht abwarten.</p>
-<p><b>Beatmung im Asthmaanfall – was Sie wissen müssen:</b> Eine nichtinvasive Beatmung (NIV) über eine Maske wird beim Asthma – anders als bei der COPD – nicht routinemäßig empfohlen; sie kann in erfahrenen Zentren versucht werden, darf eine nötige Intubation aber nicht verzögern. Die <b>Intubation</b> ist schwierig und gefährlich und wird vom Erfahrensten im Team durchgeführt. Für die Narkoseeinleitung eignet sich <b>Ketamin</b>, weil es die Bronchien zusätzlich erweitert. Bei der Beatmung braucht der Patient eine niedrige Atemfrequenz und eine lange Ausatemzeit, sonst wird immer mehr Luft in der Lunge gefangen (Auto-PEEP, dynamische Überblähung) – mit der Gefahr von Pneumothorax und Kreislaufversagen. Ein etwas höherer CO₂-Wert wird dafür bewusst in Kauf genommen (permissive Hyperkapnie).</p>
-<p class="kt"><b>Merke:</b> Intubation im Asthmaanfall = Hochrisikosituation: der Erfahrenste intubiert, Ketamin zur Einleitung, niedrige Frequenz und lange Ausatmung.</p>
-<p><b>Pneumothorax und Pneumomediastinum:</b> Durch die Überblähung können Alveolen platzen. Plötzlich einseitiger Brustschmerz, einseitig fehlendes Atemgeräusch und rascher Abfall von SpO₂ und Blutdruck → an einen (Spannungs-)Pneumothorax denken; Sonographie, Entlastung, Thoraxdrainage (→ Thema Pneumothorax). Knistern unter der Haut am Hals (Hautemphysem) und Halsschmerzen sprechen für Luft im Mediastinum; meist harmlos, aber Röntgen und Beobachtung.</p>
-<p><b>Nebenwirkungen der Notfalltherapie:</b> Hohe Dosen β₂-Mimetika führen zu <b>Hypokaliämie</b> (Kalium wandert in die Zellen; Gefahr von Herzrhythmusstörungen → Kalium kontrollieren und ersetzen), Tachykardie und Rhythmusstörungen, Hyperglykämie und manchmal zu einer <b>Laktaterhöhung</b> ohne Gewebsmangel (sie kann eine Erschöpfung vortäuschen und die Atemarbeit steigern). Kortison erhöht den Blutzucker.</p>
-<p class="kt"><b>Merke:</b> Plötzliche Verschlechterung im Anfall → Pneumothorax ausschließen. Unter Hochdosis-Salbutamol Kalium und Blutzucker kontrollieren.</p>
-<p><b>Weitere Komplikationen:</b> Schleimpfropfen mit Atelektase (Lungenteil fällt zusammen), Pneumonie, respiratorische Erschöpfung mit Atemstillstand und Herz-Kreislauf-Stillstand (dann Reanimation nach ERC; → Thema Reanimation). Langfristig: Remodeling mit bleibender Obstruktion, Folgen häufiger Kortisonstöße (Osteoporose, Diabetes, Katarakt) und psychische Belastung (Angst, Depression).</p>
-<p><b>Wer ist besonders gefährdet (Risiko für einen tödlichen Anfall)?</b> Frühere Intubation oder Intensivaufenthalt wegen Asthma; Krankenhausaufnahme oder Notfallbehandlung im letzten Jahr; hoher SABA-Verbrauch (mehr als eine Packung pro Monat); keine oder unregelmäßige ICS-Therapie; aktuelle oder kürzlich beendete orale Kortisontherapie; psychiatrische Erkrankung oder schwierige soziale Lage; Nahrungsmittelallergie. Diese Patienten brauchen eine besonders enge Anbindung und einen sehr klaren Notfallplan.</p>
-<p class="kt"><b>Merke:</b> Frühere Intubation, häufige Notfallbehandlungen, hoher SABA-Verbrauch und fehlendes ICS = höchstes Risiko für einen tödlichen Anfall.</p>` },
-    { h: '12. Kenntnisprüfung', html: `<p><b>Wie das Thema geprüft wird:</b> Typisch ist ein Fall wie: Eine junge Frau mit Neurodermitis hat seit Wochen trockenen, nächtlichen Husten und hatte nachts kurz Atemnot. Der Prüfer fragt nach der Verdachtsdiagnose, der Definition, den Formen, der Diagnosesicherung, den Befunden der Spirometrie, dem Stufenschema und dem Anfall. Oder Sie bekommen einen Notfall: „Ein Patient mit Asthma kommt mit schwerer Atemnot. Was tun Sie?“ Antworten Sie strukturiert und mit Dosierungen.</p>
-<table><tr><th>Typische Frage</th><th>Gerüst Ihrer Antwort</th></tr>
-<tr><td>„Wie definieren Sie Asthma?“</td><td>chronische Entzündung + Hyperreagibilität + variable, reversible Obstruktion</td></tr>
-<tr><td>„Wie sichern Sie die Diagnose?“</td><td>Anamnese + Spirometrie mit Bronchospasmolyse (FEV₁ + ≥ 12 % und ≥ 200 ml); bei normaler Lufu Methacholin (FEV₁ − ≥ 20 %) oder PEF-Variabilität; Allergie- und Typ-2-Diagnostik</td></tr>
-<tr><td>„Erklären Sie das Stufenschema.“</td><td>ICS ist die Basis; Stufe 1–2 ICS-haltig (ICS/Formoterol bei Bedarf oder ICS täglich), 3 ICS + LABA, 4 mittel/hoch ICS + LABA ± LAMA, 5 Spezialambulanz, Biologika; vor Eskalation Technik und Therapietreue prüfen</td></tr>
-<tr><td>„Wie erkennen Sie einen schweren Anfall?“</td><td>Sprechdyspnoe, AF ≥ 25, HF ≥ 110, PEF &lt; 50 %; lebensbedrohlich: stille Lunge, Zyanose, Bradykardie, Erschöpfung, SpO₂ &lt; 92 %, paCO₂ normal/↑</td></tr>
-<tr><td>„Wie behandeln Sie den Anfall?“</td><td>Sitzen, O₂ 92–96 %, Salbutamol wiederholt (+ Ipratropium), Prednisolon 50 mg; bei Versagen Magnesium 2 g i.v., Terbutalin/Reproterol, Intensivstation</td></tr>
-<tr><td>„Asthma oder COPD?“</td><td>Alter, Rauchen, Verlauf (episodisch vs. progredient), Reversibilität, Eosinophilie (Details → Thema COPD)</td></tr></table>
-<p class="kt"><b>Merke:</b> Zu jeder Asthma-Antwort gehören Zahlen: 12 % und 200 ml, 20 % bei Methacholin, AF 25 und HF 110, PEF 50 % und 33 %, Magnesium 2 g.</p>
-<p><b>Typische Prüfungsfallen:</b> SABA allein als Dauertherapie nennen; LABA ohne ICS geben; Salmeterol als Bedarfsmittel nennen; ICS als Akutmittel im Anfall; die stille Lunge für eine Besserung halten; einen normalen paCO₂ im Anfall als „gut“ bewerten; Beruhigungsmittel geben; Betablocker-Augentropfen übersehen; vor einer Eskalation die Inhalationstechnik nicht prüfen; den Reversibilitätsgrenzwert mit 15 % angeben; den Pulverinhalator im schweren Anfall verordnen.</p>
-<p><b>Aktiver Abruf:</b> Decken Sie die Tabellen ab und beantworten Sie laut: Welche vier Fragen prüfen die Asthmakontrolle? Wie atmet man bei einem Dosieraerosol, wie bei einem Pulverinhalator? Was geben Sie in welcher Reihenfolge im schweren Anfall – mit Dosis? Warum ist ein paCO₂ von 42 mmHg im Anfall gefährlich?</p>
-<p class="kt"><b>Merke:</b> Wer die Pathophysiologie versteht (Entzündung → ICS, Spasmus → SABA, Erschöpfung → CO₂ steigt), kann auch unbekannte Prüferfragen herleiten.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Untersuchungsschema)</dd><dt>ABPA</dt><dd>allergische bronchopulmonale Aspergillose</dd><dt>ACT</dt><dd>Asthma-Kontroll-Test (Fragebogen)</dd><dt>AERD</dt><dd>Aspirin-Exacerbated Respiratory Disease (Analgetika-Asthma)</dd><dt>AF</dt><dd>Atemfrequenz</dd><dt>AG</dt><dd>Atemgeräusch</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>BGB</dt><dd>Bürgerliches Gesetzbuch</dd><dt>BK</dt><dd>Berufskrankheit</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DMP</dt><dd>Disease-Management-Programm</dd><dt>EGPA</dt><dd>eosinophile Granulomatose mit Polyangiitis</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>ERC</dt><dd>European Resuscitation Council</dd><dt>FeNO</dt><dd>fraktioniertes exhaliertes Stickstoffmonoxid</dd><dt>FEV₁</dt><dd>Einsekundenkapazität (forciertes exspiratorisches Volumen in 1 Sekunde)</dd><dt>FVC</dt><dd>forcierte Vitalkapazität</dd><dt>GINA</dt><dd>Global Initiative for Asthma</dd><dt>HF</dt><dd>Herzfrequenz</dd><dt>ICD-10</dt><dd>Internationale Klassifikation der Krankheiten, 10. Revision</dd><dt>ICS</dt><dd>inhalatives Kortikosteroid</dd><dt>IgE</dt><dd>Immunglobulin E</dd><dt>IL</dt><dd>Interleukin</dd><dt>LABA</dt><dd>langwirksames β₂-Mimetikum (long-acting beta-agonist)</dd><dt>LAMA</dt><dd>langwirksamer Muskarinrezeptor-Antagonist</dd><dt>LLN</dt><dd>untere Normgrenze (lower limit of normal)</dd><dt>MART</dt><dd>Maintenance And Reliever Therapy (ein Inhalator für Dauer- und Bedarfstherapie)</dd><dt>MTS</dt><dd>Manchester-Triage-System</dd><dt>NIV</dt><dd>nichtinvasive Beatmung</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>NVL</dt><dd>Nationale VersorgungsLeitlinie</dd><dt>OCS</dt><dd>orales Kortikosteroid</dd><dt>PEEP</dt><dd>positiver endexspiratorischer Druck</dd><dt>PEF</dt><dd>exspiratorischer Spitzenfluss (Peak Flow)</dd><dt>SABA</dt><dd>kurzwirksames β₂-Mimetikum (short-acting beta-agonist)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SGB VII</dt><dd>Sozialgesetzbuch, Siebtes Buch (Unfallversicherung)</dd><dt>SOP</dt><dd>Standard Operating Procedure (Hausstandard)</dd><dt>SpO₂</dt><dd>pulsoxymetrisch gemessene Sauerstoffsättigung</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd><dt>TSLP</dt><dd>thymisches stromales Lymphopoietin</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd></dl>` }
+    { h: '3. Krankheitsverständnis', html: `<p>Drei Dinge engen den Bronchus ein: verkrampfte Muskulatur (<b>Bronchospasmus</b>), geschwollene Schleimhaut (<b>Ödem</b>) und zäher Schleim (<b>Dyskrinie</b>). β₂-Mimetika lösen nur den Krampf; die Entzündung darunter behandelt Kortison.</p>
+<ul><li><b>Typ-2-Entzündung:</b> IL-4 und IL-13 fördern IgE und Schleim, IL-5 lockt Eosinophile an. Darum sind IgE, Eosinophile und FeNO oft erhöht, und genau hier greifen Biologika an.</li>
+<li><b>Allergischer Ablauf:</b> Allergen vernetzt IgE auf Mastzellen → Histamin und Leukotriene → Enge in Minuten (Sofortreaktion). Nach 4–8 Stunden folgt oft die Spätreaktion durch Eosinophile.</li>
+<li><b>Remodeling:</b> Jahrelange Entzündung baut die Bronchialwand um; die Enge bleibt. Deshalb inhalatives Kortison (ICS) früh geben.</li></ul>
+<table><tr><th>Form</th><th>Typisch</th></tr>
+<tr><td>Allergisch</td><td>Beginn in Kindheit/Jugend, Atopie, IgE hoch; Pollen, Milben, Tierhaare, Schimmel</td></tr>
+<tr><td>Nicht-allergisch</td><td>Beginn oft nach dem 40. Lebensjahr, nach Infekten; kein Allergienachweis</td></tr>
+<tr><td>Analgetika-Asthma (AERD)</td><td>Nasenpolypen + Anfall nach ASS/NSAR: Die COX-Hemmung lenkt Arachidonsäure zu verengenden Leukotrienen um</td></tr>
+<tr><td>Belastungsasthma</td><td>Atemnot kurz <i>nach</i> Anstrengung, besonders bei Kälte</td></tr>
+<tr><td>Berufsasthma</td><td>Besserung im Urlaub (Bäcker, Friseure, Lackierer)</td></tr></table>
+<p>Mischformen sind bei Erwachsenen am häufigsten. <b>Auslöser</b> schwerer Verschlechterungen (Exazerbationen) sind meist Virusinfekte, dazu Allergene, Kälte, Rauch, Betablocker und Stress.</p>
+<p class="kt"><b>Merke:</b> Krampf, Schwellung und zäher Schleim verengen die Bronchien. Gegen den Krampf wirkt das β₂-Mimetikum, gegen die Entzündung das Kortison.</p>` },
+    { h: '4. Klinik', html: `<ul><li><b>Atemnot in Anfällen, Engegefühl:</b> durch Krampf, Schwellung und Überblähung.</li>
+<li><b>Pfeifen (Giemen) beim Ausatmen:</b> Luft strömt durch enge Bronchien, die Wände schwingen.</li>
+<li><b>Trockener Husten:</b> gereizte Schleimhaut; bei der Husten-Variante das einzige Symptom.</li>
+<li><b>Nachts und frühmorgens schlimmer:</b> Der Vagus überwiegt, das körpereigene Kortisol ist niedrig.</li>
+<li><b>Beschwerdefreie Zeiten</b> – anders als bei COPD.</li></ul>
+<p><b>Asthmakontrolle</b> – vier Fragen zu den letzten 4 Wochen: Symptome tagsüber &gt; 2×/Woche? Nächtliches Erwachen? Bedarfsspray &gt; 2×/Woche? Alltag eingeschränkt? Praxen nutzen auch den Fragebogen ACT.</p>
+<p class="kt"><b>Merke:</b> Kontrollfragen: 0 × ja = gut kontrolliert, 1–2 = teilweise, 3–4 = unkontrolliert. Die Kontrolle bestimmt die Therapiestufe, nicht der frühere Schweregrad.</p>
+<table><tr><th>Anfall</th><th>Zeichen (Erwachsene, NVL 2024)</th></tr>
+<tr><td>leicht bis mittelschwer</td><td>Sprechen normal, AF &lt; 25/min, HF &lt; 110/min, PEF ≥ 50 % des Bestwerts</td></tr>
+<tr><td>schwer</td><td>Sprechdyspnoe, AF ≥ 25/min, HF ≥ 110/min, PEF &lt; 50 %, SpO₂ &lt; 92 %</td></tr>
+<tr><td>lebensbedrohlich</td><td>kein Atemgeräusch, Zyanose, Bradykardie, Hypotonie, Erschöpfung, Verwirrtheit, PEF &lt; 33 %, paO₂ &lt; 60 mmHg, paCO₂ normal/↑</td></tr></table>
+<p class="kt"><b>Merke:</b> Eine „stille Lunge“ (silent chest) ist keine Besserung: Es strömt kaum noch Luft, darum pfeift nichts mehr.</p>` },
+    { h: '5. Anamnese', html: `<table><tr><th>So fragen Sie</th><th>Warum</th></tr>
+<tr><td>„Wann ist es am schlimmsten? Wachen Sie nachts auf? Gibt es Zeiten ganz ohne Beschwerden?“</td><td>nachts und wechselnd → Asthma; ständig zunehmend → COPD</td></tr>
+<tr><td>„Was löst es aus: Kälte, Sport, Erkältung, Tiere, Staub?“</td><td>Auslöser meiden</td></tr>
+<tr><td>„Haben Sie oder Ihre Familie Heuschnupfen, Neurodermitis, Asthma?“</td><td>Atopie</td></tr>
+<tr><td>„Was arbeiten Sie? Ist es im Urlaub besser?“</td><td>Berufsasthma</td></tr>
+<tr><td>„Nehmen Sie Blutdruckmittel, Augentropfen, Aspirin oder Ibuprofen?“</td><td>Betablocker, AERD, ACE-Hemmer-Husten</td></tr>
+<tr><td>„Wie oft brauchen Sie Ihr Notfallspray? Zeigen Sie mir bitte, wie Sie inhalieren.“</td><td>≥ 3 SABA-Packungen/Jahr = Risiko; Technikfehler sind häufig</td></tr>
+<tr><td>„Waren Sie wegen Asthma auf der Intensivstation oder beatmet?“</td><td>höchstes Risiko für einen tödlichen Anfall</td></tr></table>
+<p><b>Im Anfall</b> nur Ja/Nein-Fragen: „Haben Sie Asthma? Nicken reicht.“</p>
+<p><b>Patientensprache:</b> Exazerbation = „Verschlechterung“; inhalatives Kortikosteroid = „Kortisonspray für jeden Tag“; Bedarfsmedikation = „Notfallspray“.</p>
+<p class="kt"><b>Merke:</b> Immer fragen: nachts? Auslöser? Atopie? Urlaub? Betablocker/NSAR? Wie oft Notfallspray? Je auf der Intensivstation?</p>` },
+    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Zuerst Vitalwerte:</b> Atemfrequenz selbst zählen, Herzfrequenz, Blutdruck, SpO₂, Bewusstsein.</li>
+<li><b>Ansehen:</b> Kutschersitz, Atemhilfsmuskulatur, Zyanose? Ein plötzlich ruhiger, schläfriger Patient ist erschöpft, nicht gebessert.</li>
+<li><b>Beklopfen:</b> hypersonorer Klopfschall, tiefe Lungengrenzen – die Lunge ist überbläht.</li>
+<li><b>Abhören:</b> verlängerte Ausatmung, beidseits Giemen und Brummen. Im Intervall kräftig ausatmen lassen, dann hört man es manchmal.</li>
+<li><b>Seitenvergleich:</b> einseitig leise → Pneumothorax. Knistern unter der Halshaut → Luft im Mediastinum.</li>
+<li><b>Hals und Haut:</b> Stridor beim <i>Einatmen</i> → Kehlkopf; Quaddeln mit Blutdruckabfall → Anaphylaxie.</li></ul>
+<p><b>Dokumentation:</b> „AF 28/min, spricht in Satzteilen. Pulmo: hypersonorer KS bds., verlängertes Exspirium, ubiquitäres Giemen, AG seitengleich.“</p>
+<p class="kt"><b>Merke:</b> Spricht der Patient keine ganzen Sätze, ist der Anfall mindestens schwer. Ein normaler Befund im Intervall schließt Asthma nicht aus.</p>` },
+    { h: '7. Diagnostik', html: `<p>Asthma braucht zwei Bausteine: typische Anamnese <b>und</b> objektiven Nachweis. Warum? Sonst inhalieren Menschen mit Herzinsuffizienz oder Kehlkopfproblem jahrelang unnötig Kortison.</p>
+<ol><li><b>Spirometrie:</b> Obstruktion = FEV₁/FVC unter der Normgrenze (LLN; vereinfacht &lt; 70 %). Bronchienerweiternde Sprays nach Laboranweisung vorher pausieren, sonst ist der Test verfälscht.</li>
+<li><b>Bronchospasmolysetest:</b> Salbutamol inhalieren, nach 15 Minuten erneut messen. FEV₁ + ≥ 12 % und + ≥ 200 ml = reversibel → Asthma. Sonst Therapieversuch mit mittlerer ICS-Dosis über 4 Wochen.</li>
+<li><b>Lungenfunktion normal?</b> Provokation mit Methacholin: FEV₁-Abfall ≥ 20 % = überempfindlich. Nur im beschwerdefreien Intervall, mit Notfallbereitschaft; danach Salbutamol geben.</li>
+<li><b>Entzündungstyp und Allergie:</b> Eosinophile, FeNO, IgE, Prick-Test. Ein positiver Allergietest zählt nur, wenn er zur Anamnese passt. Röntgen dient nur dem Ausschluss anderer Ursachen.</li></ol>
+<p><span class="tag new">NEU</span> Der <b>Peak-Flow (PEF)</b> allein sichert die Diagnose nicht mehr (NVL 2024). Er bleibt wichtig für Selbstkontrolle und Schweregrad.</p>
+<p class="kt"><b>Merke:</b> Asthma = typische Klinik + variable Obstruktion: FEV₁ + ≥ 12 % und ≥ 200 ml nach Salbutamol. Bei normaler Lungenfunktion Methacholin-Provokation (FEV₁ − ≥ 20 %).</p>
+<p><b>Im Anfall</b> klären Sie Schweregrad und Komplikationen: PEF vor und nach Inhalation, SpO₂, BGA bei schwerem Anfall, Kalium, Blutzucker, CRP. Röntgen nur bei Verdacht auf Pneumothorax oder Pneumonie oder fehlendem Ansprechen.</p>` },
+    { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Unterscheidendes Merkmal</th></tr>
+<tr><td>COPD</td><td>Raucher &gt; 40 Jahre, langsam zunehmend, Obstruktion bleibt nach Salbutamol (→ Thema COPD)</td></tr>
+<tr><td>Herzinsuffizienz („Asthma cardiale“)</td><td>Orthopnoe, feuchte Rasselgeräusche, Ödeme, NT-proBNP ↑</td></tr>
+<tr><td>Kehlkopf-Enge (induzierbare laryngeale Obstruktion)</td><td>Stridor beim Einatmen, SpO₂ normal, Sprays helfen nicht</td></tr>
+<tr><td>Fremdkörper, Tumor</td><td>einseitiges, ortsfestes Giemen → CT, Bronchoskopie</td></tr>
+<tr><td>Pneumothorax</td><td>plötzlicher einseitiger Schmerz, Atemgeräusch einseitig leise</td></tr>
+<tr><td>Lungenembolie</td><td>plötzliche Atemnot, meist ohne Giemen, Thrombosezeichen</td></tr>
+<tr><td>Anaphylaxie</td><td>zusätzlich Haut oder Kreislauf → Adrenalin i.m.</td></tr>
+<tr><td>Hyperventilation</td><td>Kribbeln, Pfötchenstellung, Lunge frei, SpO₂ normal</td></tr>
+<tr><td>Husten anderer Ursache</td><td>ACE-Hemmer, Reflux, Postnasal-Drip, nach Infekt (→ Thema Akute Bronchitis)</td></tr></table>
+<p class="kt"><b>Merke:</b> Pfeifen beim Ausatmen + reversibel + jung = Asthma. Beim Einatmen = Kehlkopf. Einseitig = Fremdkörper, Tumor, Pneumothorax. Haut + Kreislauf = Anaphylaxie.</p>` },
+    { h: '9. Therapie', html: `<p><b>Zwei Arten von Sprays:</b> Das Notfallspray (SABA, Salbutamol) löst in Minuten den Krampf. Das Dauerspray (ICS, Budesonid) dämpft über Tage bis Wochen die Entzündung – täglich, auch wenn es gut geht.</p>
+<table><tr><th>Stufe</th><th>Erwachsene, NVL 2024</th></tr>
+<tr><td>1</td><td>nur bei Bedarf: ICS niedrig/Formoterol (oder SABA)</td></tr>
+<tr><td>2</td><td>ICS niedrig täglich + SABA bei Bedarf <b>oder</b> nur ICS/Formoterol bei Bedarf</td></tr>
+<tr><td>3</td><td>ICS niedrig + LABA (oder ICS mittel)</td></tr>
+<tr><td>4</td><td>ICS mittel bis hoch + LABA, ggf. + LAMA (Tiotropium)</td></tr>
+<tr><td>5</td><td>ICS hoch + LABA + LAMA, Pneumologe, <b>Biologika</b>; Kortisontabletten (OCS) nur als letzte Wahl</td></tr></table>
+<p><span class="tag new">NEU</span> Ab Stufe 1 bevorzugt ICS-haltig: Wer nur SABA nimmt, lässt die Entzündung unbehandelt und riskiert schwere Anfälle. ICS/Formoterol nur bei Bedarf ist in Stufe 1–2 in Deutschland nicht zugelassen (Off-Label, Stand 2024).</p>
+<ul><li><b>Start:</b> teilweise kontrolliert → Stufe 2; unkontrolliert → mindestens Stufe 3.</li>
+<li><b>Vor jeder Steigerung prüfen:</b> Diagnose, Technik, Therapietreue, Auslöser, Begleiterkrankungen. Dort liegt meist der Fehler.</li>
+<li><b>Nach ≥ 3 Monaten Kontrolle:</b> ICS-Dosis um 25–50 % senken, bei Erwachsenen nicht ganz absetzen.</li>
+<li><b>MART:</b> ein Spray aus ICS/Formoterol für jeden Tag und den Bedarf. Es geht nur mit Formoterol, weil es schnell und lange wirkt; Salmeterol ist zu langsam.</li></ul>
+<p class="kt"><b>Merke:</b> ICS ist die Basis. LABA nie ohne ICS. Vor jeder Steigerung zuerst Technik und Therapietreue prüfen.</p>
+<p><b>Inhalieren:</b> Dosieraerosol schütteln, ausatmen, beim Auslösen <b>langsam und tief</b> einatmen. Pulverinhalator laden, <b>kräftig und schnell</b> einatmen, nie hineinatmen. Danach 5–10 Sekunden Luft anhalten; nach ICS Mund spülen.</p>
+<table><tr><th>Mittel</th><th>Nebenwirkung</th><th>Vorsicht</th></tr>
+<tr><td>β₂-Mimetika</td><td>Zittern, Herzrasen, Kalium ↓, Blutzucker ↑</td><td>Tachyarrhythmie, obstruktive Kardiomyopathie, Hyperthyreose</td></tr>
+<tr><td>ICS</td><td>Mundsoor, Heiserkeit; hoch dosiert Osteoporose, Katarakt</td><td>Dosis so niedrig wie möglich</td></tr>
+<tr><td>LAMA</td><td>Mundtrockenheit</td><td>Engwinkelglaukom, Harnverhalt</td></tr>
+<tr><td>Montelukast</td><td>Albträume, Depression</td><td>aufklären; nicht im Anfall</td></tr></table>
+<p><b>Dazu immer:</b> Schulung, schriftlicher Notfallplan, Rauchstopp, Sport, Auslöser meiden, Impfungen. Hyposensibilisierung bei klarem Allergen und kontrolliertem Asthma. Nichtselektive Betablocker sind verboten, auch als Augentropfen.</p>
+<p><b>Akuter Anfall – Reihenfolge:</b></p>
+<ol><li><b>Aufrecht setzen</b>, Arme aufstützen, Lippenbremse, ruhig sprechen.</li>
+<li><b>Sauerstoff</b> bei SpO₂ &lt; 92 %, Ziel 92–96 % (bei Hyperkapnierisiko 88–92 %).</li>
+<li><b>Salbutamol</b> 2–4 Hübe mit Spacer, nach 10–15 Minuten wiederholen, oder 2,5–5 mg vernebelt.</li>
+<li><b>Prednisolon früh:</b> leicht 20–50 mg p.o., schwer 40–50 mg, lebensbedrohlich 50–100 mg i.v. Früh, weil es erst nach etwa 4 Stunden wirkt; es verhindert den Rückfall.</li>
+<li><b>Schwer:</b> zusätzlich Ipratropium 0,5 mg vernebelt – zweiter Weg über den Vagus.</li>
+<li><b>Kein Ansprechen:</b> Magnesiumsulfat 2 g i.v. über 20 Minuten (Blutdruck!), ggf. Terbutalin 0,25–0,5 mg s.c. oder Reproterol 0,09 mg langsam i.v. am Monitor, nicht bei Herzerkrankung.</li></ol>
+<p><b>Nicht geben:</b> Sedativa ohne Intubationsbereitschaft (Atemantrieb ↓), Betablocker, Theophyllin, Antibiotika ohne bakterielle Infektion.</p>
+<p class="kt"><b>Merke:</b> Anfall: Sitzen, O₂ (92–96 %), Salbutamol wiederholt, Prednisolon früh, schwer + Ipratropium; bei Versagen Magnesium 2 g i.v. Keine Sedativa.</p>` },
+    { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Triage nach MTS (Pflege, ZNA):</b> keine ganzen Sätze oder SpO₂ &lt; 92 % → orange (Arzt in 10 Minuten); Erschöpfung → rot. Monitor, Sauerstoff.</li>
+<li><b>Sie, Minute 0–10:</b> ABCDE, Schweregrad, klare Anordnung: „Salbutamol 2,5 mg plus Ipratropium 0,5 mg vernebeln, Ziel-Sättigung 92 bis 96 Prozent, Zugang, Blut, Prednisolon 50 mg i.v.“</li>
+<li><b>Rettungsdienst fragen:</b> Was wurde wann gegeben? Uhrzeit dokumentieren, Doppelgabe vermeiden.</li>
+<li><b>Nach 15–30 und 60 Minuten</b> selbst neu bewerten: Sprechen, AF, HF, SpO₂, PEF. Schwerer Anfall → BGA.</li>
+<li><b>Entscheiden:</b> anhaltend stabil → nach Hause mit Plan; keine nachhaltige Besserung → Station; SpO₂ weiter &lt; 92 %, pH &lt; 7,35, PEF &lt; 40 %, Erschöpfung oder Verwirrtheit → Intensivstation.</li>
+<li><b>Station:</b> Inhalationen nach Plan, Prednisolon 40–50 mg für 5–7 Tage (kein Ausschleichen nötig), ICS-Dauertherapie sofort beginnen, PEF 2×/Tag, Kalium.</li>
+<li><b>Entlassung:</b> etwa 24 Stunden stabil, PEF &gt; 70–80 %, Technik vorgeführt. Mitgeben: Notfallplan, Enddatum des Prednisolons, Arzttermin innerhalb einer Woche.</li></ol>
+<p><b>Oberarzt sofort:</b> lebensbedrohliche Zeichen, paCO₂ nicht mehr niedrig, keine Besserung nach 1 Stunde, vor Magnesium oder β₂-Mimetikum i.v., frühere Intubation. Am Telefon nach SBAR; Details regelt die SOP der Klinik.</p>
+<p><b>Zum Patienten:</b> „Ihre Bronchien sind eng und entzündet. Sie bekommen Medikamente zum Einatmen und Kortison. Das Kortison braucht ein paar Stunden. Wir bleiben bei Ihnen.“</p>
+<p><b>Danach ambulant:</b> Hausarzt oder Pneumologe, DMP Asthma mit Schulung. Verdacht auf Berufsasthma müssen Sie der Unfallversicherung anzeigen (§ 202 SGB VII), auch ohne gesicherte Diagnose.</p>
+<p class="kt"><b>Merke:</b> Schweregrad → sofort behandeln → nach 15–30 und 60 Minuten neu bewerten. Die Antwort auf die Therapie entscheidet: nach Hause, Station oder Intensivstation.</p>` },
+    { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Status asthmaticus:</b> Der Anfall spricht auf die Standardtherapie nicht an → Intensivstation, Anästhesie früh rufen. Die alte 24-Stunden-Grenze zählt nicht mehr: Warten wäre gefährlich.</li>
+<li><b>Pneumothorax:</b> Überblähte Alveolen platzen. Plötzlich einseitig kein Atemgeräusch, SpO₂ und Blutdruck fallen → Spannungspneumothorax sofort entlasten.</li>
+<li><b>Intubation:</b> Hochrisiko, der Erfahrenste intubiert, Ketamin erweitert die Bronchien. Lange Ausatemzeit, sonst staut sich Luft (Auto-PEEP).</li>
+<li><b>Hypokaliämie</b> durch viel Salbutamol: Gefahr von Rhythmusstörungen → Kalium kontrollieren und ersetzen.</li></ul>
+<p class="kt"><b>Merke:</b> Plötzliche Verschlechterung im Anfall → Pneumothorax ausschließen. Kein Ansprechen → Intensivstation, nicht abwarten.</p>` },
+    { h: '12. Kenntnisprüfung', html: `<p><b>Typischer Fall:</b> Junge Frau mit Neurodermitis, seit drei Wochen nachts trockener Husten, einmal Atemnot. Antworten Sie in dieser Reihenfolge: Definition → Formen → Diagnosesicherung → Stufenschema → Anfall.</p>
+<ul><li><b>„Der paCO₂ ist normal – gut?“</b> Nein, im schweren Anfall ein Erschöpfungszeichen.</li>
+<li><b>Fallen:</b> LABA ohne ICS, Salmeterol als Notfallspray, stille Lunge als Besserung, Beruhigungsmittel, Pulverinhalator im schweren Anfall, 15 % statt 12 % und 200 ml.</li></ul>
+<p class="kt"><b>Merke:</b> Diese Zahlen sicher nennen: 12 % und 200 ml, 20 % bei Methacholin, AF 25, HF 110, PEF 50 und 33 %, SpO₂ 92–96 %, Magnesium 2 g.</p>` },
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure (Notfall-Untersuchungsschema)</dd><dt>ACT</dt><dd>Asthma-Kontroll-Test (Fragebogen)</dd><dt>AERD</dt><dd>Aspirin-Exacerbated Respiratory Disease (Analgetika-Asthma)</dd><dt>AF</dt><dd>Atemfrequenz</dd><dt>AG</dt><dd>Atemgeräusch</dd><dt>ASS</dt><dd>Acetylsalicylsäure</dd><dt>BGA</dt><dd>Blutgasanalyse</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>COX</dt><dd>Cyclooxygenase</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DMP</dt><dd>Disease-Management-Programm</dd><dt>FeNO</dt><dd>fraktioniertes exhaliertes Stickstoffmonoxid</dd><dt>FEV₁</dt><dd>Einsekundenkapazität (forciertes exspiratorisches Volumen in 1 Sekunde)</dd><dt>FVC</dt><dd>forcierte Vitalkapazität</dd><dt>HF</dt><dd>Herzfrequenz</dd><dt>ICS</dt><dd>inhalatives Kortikosteroid</dd><dt>IgE</dt><dd>Immunglobulin E</dd><dt>IL</dt><dd>Interleukin</dd><dt>KS</dt><dd>Klopfschall</dd><dt>LABA</dt><dd>langwirksames β₂-Mimetikum (long-acting beta-agonist)</dd><dt>LAMA</dt><dd>langwirksamer Muskarinrezeptor-Antagonist</dd><dt>LLN</dt><dd>untere Normgrenze (lower limit of normal)</dd><dt>MART</dt><dd>Maintenance And Reliever Therapy (ein Inhalator für Dauer- und Bedarfstherapie)</dd><dt>MTS</dt><dd>Manchester-Triage-System</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>NVL</dt><dd>Nationale VersorgungsLeitlinie</dd><dt>OCS</dt><dd>orales Kortikosteroid</dd><dt>PEEP</dt><dd>positiver endexspiratorischer Druck</dd><dt>PEF</dt><dd>exspiratorischer Spitzenfluss (Peak Flow)</dd><dt>SABA</dt><dd>kurzwirksames β₂-Mimetikum (short-acting beta-agonist)</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation</dd><dt>SGB VII</dt><dd>Sozialgesetzbuch, Siebtes Buch (Unfallversicherung)</dd><dt>SOP</dt><dd>Standard Operating Procedure (Hausstandard)</dd><dt>SpO₂</dt><dd>pulsoxymetrisch gemessene Sauerstoffsättigung</dd><dt>ZNA</dt><dd>Zentrale Notaufnahme</dd></dl>` }
   ],
   summary: [
     {
@@ -257,7 +160,7 @@ STUDY_CONTENT.add({
         "Anfallsartige Atemnot, Giemen/Pfeifen, Engegefühl, trockener Husten, v. a. nachts und frühmorgens; beschwerdefreie Intervalle",
         "Untersuchung: verlängertes Exspirium, exspiratorisches Giemen/Brummen, hypersonorer Klopfschall; im schweren Anfall „silent chest“",
         "Spirometrie: Obstruktion (FEV₁/FVC < LLN) + Reversibilität (FEV₁-Anstieg ≥ 12 % und ≥ 200 ml nach SABA) oder Besserung nach ICS-Versuch",
-        "Bei normaler Lufu: Methacholin-Provokation (FEV₁-Abfall ≥ 20 %) oder PEF-Variabilität (Peak-Flow-Tagebuch)",
+        "Bei normaler Lufu: Methacholin-Provokation (FEV₁-Abfall ≥ 20 %); PEF-Variabilität (Peak-Flow-Tagebuch) nur ergänzend, nie allein beweisend (NVL 2024)",
         "Typ-2-Marker: Blut-Eosinophile, FeNO, Gesamt-/spezifisches IgE; Allergietest (Prick, spezifisches IgE); Röntgen nur zum Ausschluss anderer Ursachen"
       ]
     },
@@ -273,10 +176,10 @@ STUDY_CONTENT.add({
     {
       "h": "Langzeittherapie (Stufenschema Erwachsene)",
       "points": [
-        "Grundprinzip: ICS ist die Basis; SABA-Monotherapie ohne ICS wird nicht mehr empfohlen (S2k 2023)",
-        "Stufe 1–2: niedrig dosiertes ICS bei Bedarf als ICS/Formoterol oder als tägliches ICS (z. B. Budesonid, Beclometason)",
+        "Grundprinzip: ICS ist die Basis; SABA-Monotherapie ohne ICS wird nicht mehr empfohlen (S2k 2023); die NVL 2024 lässt SABA in Stufe 1 noch als Möglichkeit zu",
+        "Stufe 1–2: niedrig dosiertes ICS bei Bedarf als ICS/Formoterol (in Deutschland Off-Label, Stand 2024) oder als tägliches ICS (z. B. Budesonid, Beclometason)",
         "Stufe 3: niedrig dosiertes ICS + LABA (Formoterol, Salmeterol)",
-        "Montelukast (Tablette, Leukotrienrezeptor-Antagonist): schwächer als ICS, Zusatz ab Stufe 3 oder Belastungsasthma, nie im Anfall; Cromoglicinsäure nicht mehr im Stufenschema; Theophyllin kaum noch (enge therapeutische Breite, Spiegelkontrolle; Rauchen/Rifampicin senken, Makrolide/Chinolone erhöhen den Spiegel)",
+        "Montelukast (Tablette, Leukotrienrezeptor-Antagonist): schwächer als ICS, Ersatz in Stufe 2 nur in begründeten Fällen, Zusatz ab Stufe 3 oder Belastungsasthma, nie im Anfall; Cromoglicinsäure nicht mehr im Stufenschema; Theophyllin kaum noch (enge therapeutische Breite, Spiegelkontrolle; Rauchen/Rifampicin senken, Makrolide/Chinolone erhöhen den Spiegel)",
         "Stufe 4: mittel/hoch dosiertes ICS + LABA, ggf. + LAMA (Tiotropium)",
         "Stufe 5 (schweres Asthma, Spezialambulanz): Biologika nach Phänotyp – Anti-IgE (Omalizumab), Anti-IL-5/-IL-5R (Mepolizumab, Reslizumab, Benralizumab), Anti-IL-4R (Dupilumab), Anti-TSLP (Tezepelumab); orale Steroide nur als letzte Option",
         "Bedarf: SABA (Salbutamol) oder – bevorzugt bei ICS/Formoterol-Erhaltung – dasselbe ICS/Formoterol (MART); Allergenkarenz, ggf. spezifische Immuntherapie, Schulung, Notfallplan"
@@ -310,7 +213,7 @@ STUDY_CONTENT.add({
     },
     {
       "text": "Reversibilitätskriterium FEV₁ ≥ 12 % und ≥ 200 ml (nicht ≥ 15 % wie in den Lernkarten).",
-      "ref": "NVL Asthma 2020"
+      "ref": "NVL Asthma 2024"
     },
     {
       "text": "Stufe 5: Biologika vor oralen Dauersteroiden; neben Anti-IgE/Anti-IL-5 auch Dupilumab und Tezepelumab.",
@@ -318,11 +221,15 @@ STUDY_CONTENT.add({
     },
     {
       "text": "Status asthmaticus wird nicht mehr über eine Dauer (≥ 24 h, Lernkarten) definiert, sondern über das fehlende Ansprechen auf die Standardtherapie (lebensbedrohlicher/therapierefraktärer Anfall).",
-      "ref": "NVL Asthma 2020"
+      "ref": "NVL Asthma 2024"
     },
     {
       "text": "Theophyllin wird im akuten Anfall nicht mehr empfohlen (geringer Zusatznutzen, viele Nebenwirkungen).",
       "ref": "NVL Asthma 2020"
+    },
+    {
+      "text": "Der Peak-Flow allein soll die Diagnose Asthma nicht mehr sichern; bei normaler Spirometrie wird die unspezifische Provokation bevorzugt. Für Selbstkontrolle und Schweregrad im Anfall bleibt er wichtig.",
+      "ref": "NVL Asthma (Version 5.0, 2024)"
     }
   ],
   bilder: [
@@ -420,7 +327,19 @@ STUDY_CONTENT.add({
     'Pulverinhalator': 'Inhalationsgerät mit Trockenpulver ohne Treibgas; der Patient muss kräftig einatmen, um das Pulver herauszuziehen.',
     'Dosieraerosol': 'Spray mit Treibgas, das bei jedem Druck eine abgemessene Dosis freisetzt; braucht langsame, tiefe Einatmung im richtigen Moment.',
     'Bronchospasmolysetest': 'Lungenfunktion vor und 15 Minuten nach einem bronchienerweiternden Spray. Deutliche Besserung zeigt, dass die Verengung rückbildungsfähig ist.',
-    'Hyposensibilisierung': 'Andere Bezeichnung für die spezifische Immuntherapie: Das Allergen wird über etwa 3 Jahre regelmäßig gegeben, bis das Immunsystem es toleriert.'
+    'Hyposensibilisierung': 'Andere Bezeichnung für die spezifische Immuntherapie: Das Allergen wird über etwa 3 Jahre regelmäßig gegeben, bis das Immunsystem es toleriert.',
+    'Off-Label': 'Einsatz außerhalb der Zulassung: medizinisch begründet und erlaubt, aber der Patient muss darüber aufgeklärt werden, und die Kostenübernahme kann fraglich sein.',
+    'Dyskrinie': 'Die Drüsen bilden zu viel und zu zähen Schleim, der die Bronchien verstopft.',
+    'PEF': 'Peak Expiratory Flow, exspiratorischer Spitzenfluss: der stärkste Ausatemstoß in l/min. Verglichen wird mit dem persönlichen Bestwert des Patienten.',
+    'SABA': 'Kurzwirksames β₂-Mimetikum (short-acting beta-agonist), z. B. Salbutamol: Notfallspray, wirkt in Minuten für 4–6 Stunden.',
+    'ICS': 'Inhalatives Kortikosteroid (Kortisonspray), z. B. Budesonid: hemmt die Entzündung in den Bronchien, volle Wirkung erst nach Tagen bis Wochen.',
+    'KS': 'Klopfschall bei der Perkussion (sonor = normal, hypersonor = zu viel Luft).',
+    'COX': 'Cyclooxygenase: Enzym, das aus Arachidonsäure Prostaglandine bildet. ASS und NSAR hemmen es.',
+    'Mediastinum': 'Raum in der Brustmitte zwischen den Lungen. Luft dort (Pneumomediastinum) knistert unter der Haut am Hals; meist harmlos, aber röntgen und beobachten.',
+    'Biologika': 'Antikörper gegen einzelne Botenstoffe der Entzündung, als Spritze alle 2–8 Wochen. Nur bei schwerem Asthma, vom Spezialisten; Wurminfektionen vorher behandeln.',
+    'Montelukast': 'Tablette (10 mg abends), blockiert den Leukotrien-Rezeptor. Schwächer als ICS. Vor Beginn über Albträume, Unruhe, Depression und seltene Suizidgedanken aufklären (Rote-Hand-Brief).',
+    'Terbutalin': 'β₂-Mimetikum, das man unter die Haut spritzen kann (0,25–0,5 mg s.c., Wiederholung frühestens nach 20 Minuten). Herzfrequenz und Kalium überwachen.',
+    'Reproterol': 'β₂-Mimetikum zur langsamen i.v.-Gabe (0,09 mg), nur am Monitor. Nicht bei Herzerkrankung, Gefahr von Rhythmusstörungen.'
   },
   flashcards: [
     {
@@ -497,7 +416,91 @@ STUDY_CONTENT.add({
     },
     {
       "q": "Was muss ein Arzt bei Verdacht auf Berufsasthma tun?",
-      "a": "Ärztliche Anzeige einer Berufskrankheit an die Unfallversicherung (§ 202 SGB VII; BK 4301/4302)."
+      "a": "Ärztliche Anzeige einer Berufskrankheit an die Unfallversicherung (§ 202 SGB VII; BK 4301/4302) – schon bei begründetem Verdacht und auch ohne Einverständnis; den Patienten darüber informieren."
+    },
+    {
+      "q": "Budesonid beim Erwachsenen: Was ist eine niedrige, mittlere, hohe Tagesdosis?",
+      "a": "Niedrig 200–400 µg, mittel > 400–800 µg, hoch > 800 µg (NVL 2024). Fluticasonpropionat: 100–250 / > 250–500 / > 500 µg."
+    },
+    {
+      "q": "Wie dosiert man MART mit Budesonid/Formoterol 160/4,5 µg?",
+      "a": "1–2 Inhalationen 2×/Tag, dazu je 1 bei Beschwerden; meist höchstens 8, kurzzeitig 12 pro Tag (Fachinformation beachten)."
+    },
+    {
+      "q": "Welches Biologikum passt zu schwerem allergischem Asthma?",
+      "a": "Omalizumab: Es fängt freies IgE ab, sodass Mastzellen nicht mehr ausgelöst werden. Alternative bei Typ-2-Entzündung: Anti-IL-4-Rezeptor (Dupilumab)."
+    },
+    {
+      "q": "Was sagt der FeNO-Wert beim Erwachsenen?",
+      "a": "> 50 ppb stützt die Diagnose und sagt gutes Ansprechen auf ICS voraus. Ein niedriger Wert schließt Asthma nicht aus."
+    },
+    {
+      "q": "Warum kein Pulverinhalator im schweren Anfall?",
+      "a": "Der Patient muss das Pulver mit eigenem kräftigem Atemzug herausziehen; das schafft er nicht. Besser Dosieraerosol mit Spacer oder Vernebler."
+    },
+    {
+      "q": "Wie benutzt man den Spacer richtig?",
+      "a": "Immer nur einen Hub hineinsprühen, sofort langsam einatmen und Luft anhalten (oder 4–5 ruhige Atemzüge). Nach dem Waschen an der Luft trocknen, nicht reiben."
+    },
+    {
+      "q": "Warum macht ICS viel weniger systemische Nebenwirkungen als Kortisontabletten?",
+      "a": "Kleine Dosis direkt am Ort; der verschluckte Teil wird in der Leber größtenteils abgebaut (First-Pass-Effekt)."
+    },
+    {
+      "q": "Asthma in der Schwangerschaft: Sprays absetzen?",
+      "a": "Nein, weiterführen (SABA, ICS besonders Budesonid, LABA). Unkontrolliertes Asthma und Sauerstoffmangel gefährden das Kind mehr als die Medikamente."
+    },
+    {
+      "q": "Was ist beim Asthmatiker vor einer Operation wichtig?",
+      "a": "Asthma vorher gut einstellen, Dauersprays auch am OP-Tag nehmen, Notfallspray mitgeben. Nach längerer systemischer Kortisongabe Kortisonabdeckung mit der Anästhesie klären."
+    },
+    {
+      "q": "Wie ist ein Notfallplan nach PEF aufgebaut (Ampel)?",
+      "a": "Grün > 80 % des Bestwerts: weiter so. Gelb 50–80 %: Bedarfsspray, Plan steigern, Arzt anrufen. Rot < 50 %: Notfallmedikamente nehmen, 112 rufen."
+    },
+    {
+      "q": "Wer hat das höchste Risiko für einen tödlichen Asthmaanfall?",
+      "a": "Frühere Intubation oder Intensivstation, Notfallbehandlung im letzten Jahr, hoher SABA-Verbrauch, fehlendes ICS, kürzlich OCS, psychische oder soziale Probleme, Nahrungsmittelallergie."
+    },
+    {
+      "q": "Warum braucht ein beatmeter Asthmapatient eine lange Ausatemzeit?",
+      "a": "Sonst bleibt mit jedem Atemzug Luft in der Lunge (Auto-PEEP): Gefahr von Pneumothorax und Kreislaufversagen. Dafür nimmt man etwas mehr CO₂ in Kauf (permissive Hyperkapnie)."
+    },
+    {
+      "q": "Ist NIV beim Asthmaanfall Standard wie bei der COPD?",
+      "a": "Nein. Nur ein Versuch in erfahrenen Zentren; sie darf eine nötige Intubation nicht verzögern."
+    },
+    {
+      "q": "Wie klären Sie vor einer Intubation im Asthmaanfall auf?",
+      "a": "Wenn die Zeit reicht, kurz mündlich (§ 630e BGB). Im echten Notfall gilt der mutmaßliche Wille. Bei Kreislaufstillstand Reanimation nach ERC."
+    },
+    {
+      "q": "Pulsus paradoxus im Asthmaanfall – was ist das?",
+      "a": "Der systolische Blutdruck fällt beim Einatmen um > 10 mmHg: Zeichen eines schweren Anfalls."
+    },
+    {
+      "q": "Laktat steigt unter viel Salbutamol – immer Schock?",
+      "a": "Nein, hoch dosierte β₂-Mimetika erhöhen Laktat auch ohne Sauerstoffmangel im Gewebe. Trotzdem Kreislauf, Kalium und EKG prüfen."
+    },
+    {
+      "q": "Womit vernebeln Sie bei Asthma, womit bei COPD mit CO₂-Retention?",
+      "a": "Asthmaanfall: mit Sauerstoff (6–8 l/min). COPD mit CO₂-Retention: mit Druckluft, Sauerstoff getrennt nach Zielwert."
+    },
+    {
+      "q": "Schweres Asthma + sehr hohe Eosinophile + Nerven-, Nieren- oder Hautbefall: woran denken?",
+      "a": "EGPA (Gefäßentzündung). Bei sehr hohem IgE und wandernden Infiltraten: ABPA (Reaktion auf Aspergillus)."
+    },
+    {
+      "q": "ICD-10-Codes beim Asthma für den Arztbrief?",
+      "a": "J45.0 allergisch, J45.1 nicht-allergisch, J45.8 Mischform, J45.9 nicht näher bezeichnet, J46 Status asthmaticus."
+    },
+    {
+      "q": "Welche Impfungen braucht ein Asthmapatient?",
+      "a": "Influenza jährlich, Pneumokokken und COVID-19 nach STIKO: Atemwegsinfekte sind der häufigste Auslöser schwerer Anfälle."
+    },
+    {
+      "q": "Peak-Flow zur Diagnose: Worin unterscheiden sich NVL 2024 und GINA?",
+      "a": "GINA akzeptiert die PEF-Schwankung weiter; die NVL lehnt den Peak-Flow als alleinigen Beweis ab, weil in Deutschland die Provokation breit verfügbar ist."
     }
   ],
   mcqs: [
@@ -603,7 +606,7 @@ STUDY_CONTENT.add({
     },
     {
       "q": "Wie sichern Sie die Diagnose Asthma?",
-      "a": "Grundlage sind die typische Anamnese mit anfallsartiger Atemnot, Giemen und nächtlichem Husten sowie Auslösern und Atopie. Objektiv weise ich in der Spirometrie eine Obstruktion nach, die sich nach Salbutamol um mindestens 12 % und 200 ml FEV₁ bessert. Ist die Lungenfunktion im Intervall normal, führe ich eine Methacholin-Provokation durch oder lasse ein Peak-Flow-Tagebuch führen. Ergänzend bestimme ich Eosinophile, FeNO und IgE und mache eine Allergiediagnostik."
+      "a": "Grundlage sind die typische Anamnese mit anfallsartiger Atemnot, Giemen und nächtlichem Husten sowie Auslösern und Atopie. Objektiv weise ich in der Spirometrie eine Obstruktion nach, die sich nach Salbutamol um mindestens 12 % und 200 ml FEV₁ bessert. Ist die Lungenfunktion im Intervall normal, führe ich eine Methacholin-Provokation durch; ein Peak-Flow-Tagebuch ergänzt den Verlauf, beweist die Diagnose aber nicht allein. Ergänzend bestimme ich Eosinophile, FeNO und IgE und mache eine Allergiediagnostik."
     },
     {
       "q": "Der Patient ist unter niedrig dosiertem ICS nicht kontrolliert. Was tun Sie?",
@@ -611,7 +614,7 @@ STUDY_CONTENT.add({
     },
     {
       "q": "Eine 19-jährige Patientin mit Neurodermitis hustet seit drei Wochen trocken, vor allem nachts, und hatte nachts kurz Atemnot. Woran denken Sie und wie gehen Sie vor?",
-      "a": "Ich denke in erster Linie an ein allergisches Asthma bronchiale, eventuell als Husten-Variante nach einem Infekt. In der Anamnese frage ich nach Auslösern, Zeitmuster, weiteren atopischen Erkrankungen, Familie, Haustieren, Beruf und Medikamenten. Die Diagnose sichere ich mit einer Spirometrie mit Bronchospasmolysetest; ist die Lungenfunktion normal, folgt eine Methacholin-Provokation oder ein Peak-Flow-Protokoll. Ergänzend bestimme ich Eosinophile, FeNO, Gesamt- und spezifisches IgE und mache einen Prick-Test. Differenzialdiagnostisch denke ich an postinfektiösen Husten, Pertussis, Reflux und eine Sinusitis mit Postnasal-Drip."
+      "a": "Ich denke in erster Linie an ein allergisches Asthma bronchiale, eventuell als Husten-Variante nach einem Infekt. In der Anamnese frage ich nach Auslösern, Zeitmuster, weiteren atopischen Erkrankungen, Familie, Haustieren, Beruf und Medikamenten. Die Diagnose sichere ich mit einer Spirometrie mit Bronchospasmolysetest; ist die Lungenfunktion normal, folgt eine Methacholin-Provokation, ergänzend ein Peak-Flow-Protokoll. Ergänzend bestimme ich Eosinophile, FeNO, Gesamt- und spezifisches IgE und mache einen Prick-Test. Differenzialdiagnostisch denke ich an postinfektiösen Husten, Pertussis, Reflux und eine Sinusitis mit Postnasal-Drip."
     },
     {
       "q": "Erklären Sie dem Patienten, wie er sein Dosieraerosol und sein Notfallspray richtig benutzt.",
@@ -624,6 +627,14 @@ STUDY_CONTENT.add({
     {
       "q": "Wann und wie entlassen Sie einen Patienten nach einem schweren Asthmaanfall?",
       "a": "Ich entlasse erst, wenn er seit etwa 24 Stunden stabil ist, nachts keine Beschwerden mehr hat, der PEF über 70 bis 80 Prozent seines Bestwerts liegt und er das Notfallspray nicht häufiger als etwa alle vier Stunden braucht. Er bekommt Prednisolon bis zum fünften bis siebten Tag ohne Ausschleichen und eine ICS-haltige Dauertherapie, zum Beispiel Budesonid/Formoterol als MART. Vor der Entlassung prüfe ich die Inhalationstechnik und gebe ihm einen schriftlichen Notfallplan mit. Im Arztbrief empfehle ich eine Kontrolle beim Hausarzt oder Pneumologen innerhalb einer Woche, die Teilnahme am DMP Asthma mit Schulung und die Impfungen."
+    },
+    {
+      "q": "Erläutern Sie das Stufenschema der Asthmatherapie beim Erwachsenen.",
+      "a": "Das Schema hat fünf Stufen, die Basis ist das inhalative Kortison, und die Asthmakontrolle bestimmt die Stufe. In Stufe 1 inhaliert der Patient nur bei Bedarf, bevorzugt niedrig dosiertes ICS mit Formoterol. In Stufe 2 nimmt er täglich niedrig dosiertes ICS oder weiter nur die Fixkombination bei Bedarf. In Stufe 3 kommt ein LABA dazu, in Stufe 4 steigt die ICS-Dosis, gegebenenfalls ergänzt um Tiotropium. In Stufe 5 gebe ich hoch dosiertes ICS, LABA und LAMA und überweise zum Pneumologen, der Biologika prüft; Kortisontabletten sind die letzte Wahl. Vor jeder Steigerung prüfe ich Diagnose, Inhalationstechnik, Therapietreue, Auslöser und Begleiterkrankungen."
+    },
+    {
+      "q": "Rufen Sie den Oberarzt wegen Ihrer Patientin mit schwerem Asthmaanfall an. Was sagen Sie?",
+      "a": "Ich strukturiere nach SBAR. Situation: „Ich rufe aus der Notaufnahme an wegen Frau K., 24 Jahre, mit schwerem Asthmaanfall.“ Hintergrund: „Allergisches Asthma, bisher nur Salbutamol bei Bedarf, seit drei Tagen ein Infekt.“ Einschätzung: „Nach zwei Verneblern und Prednisolon weiter Sprechdyspnoe, Atemfrequenz 28, Sättigung 91 Prozent unter 4 Litern, PEF 38 Prozent, paCO₂ 41, also nicht mehr erniedrigt – sie erschöpft sich.“ Empfehlung: „Ich möchte 2 Gramm Magnesium i.v. geben und sie auf die Überwachungsstation aufnehmen. Kommen Sie bitte dazu?“"
     }
   ],
   fall: {

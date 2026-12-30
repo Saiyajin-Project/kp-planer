@@ -4763,6 +4763,30 @@ window.STUDY_LIBRARY = {
    ]
   },
   {
+   "id": "kollagenosen",
+   "subject": "Innere Medizin",
+   "chapter": "Rheumatologie",
+   "title": "Kollagenosen und Spondyloarthritis (Lupus, Sklerodermie, Bechterew)",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "kpbuch",
+     "von": 234,
+     "bis": 234
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 59,
+     "bis": 59
+    },
+    {
+     "quelle": "pharma",
+     "von": 138,
+     "bis": 138
+    }
+   ]
+  },
+  {
    "id": "pmr",
    "subject": "Innere Medizin",
    "chapter": "Rheumatologie",
@@ -5834,6 +5858,35 @@ window.STUDY_LIBRARY = {
    ]
   },
   {
+   "id": "hitze-kaelte",
+   "subject": "Chirurgie",
+   "chapter": "Allgemeinchirurgie",
+   "title": "Hitzschlag, Unterkühlung und Stromunfall",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "ekg50",
+     "von": 191,
+     "bis": 191
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 294,
+     "bis": 294
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 92,
+     "bis": 92
+    },
+    {
+     "quelle": "amboss",
+     "von": 325,
+     "bis": 325
+    }
+   ]
+  },
+  {
    "id": "anaesthesie",
    "subject": "Querschnitt",
    "chapter": "Notfall- und Intensivmedizin",
@@ -6879,6 +6932,25 @@ window.STUDY_LIBRARY = {
    ]
   },
   {
+   "id": "hauttumoren",
+   "subject": "Chirurgie",
+   "chapter": "Allgemeinchirurgie",
+   "title": "Hauttumoren (Melanom, Basalzell- und Plattenepithelkarzinom)",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "kpbuch",
+     "von": 243,
+     "bis": 243
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 62,
+     "bis": 62
+    }
+   ]
+  },
+  {
    "id": "frakturlehre",
    "subject": "Chirurgie",
    "chapter": "Unfallchirurgie und Orthopädie",
@@ -7588,6 +7660,30 @@ window.STUDY_LIBRARY = {
    ]
   },
   {
+   "id": "gelenkinfektion",
+   "subject": "Chirurgie",
+   "chapter": "Unfallchirurgie und Orthopädie",
+   "title": "Septische Arthritis und Osteomyelitis",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "kpbuch",
+     "von": 233,
+     "bis": 233
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 236,
+     "bis": 236
+    },
+    {
+     "quelle": "pharma",
+     "von": 186,
+     "bis": 186
+    }
+   ]
+  },
+  {
    "id": "ortho-untersuchung",
    "subject": "Chirurgie",
    "chapter": "Unfallchirurgie und Orthopädie",
@@ -7657,6 +7753,35 @@ window.STUDY_LIBRARY = {
      "quelle": "kpbuch",
      "von": 284,
      "bis": 286
+    }
+   ]
+  },
+  {
+   "id": "drainagen-katheter",
+   "subject": "Chirurgie",
+   "chapter": "Allgemeinchirurgie",
+   "title": "Drainagen, Sonden und Katheter am Krankenbett",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "karten",
+     "von": 205,
+     "bis": 205
+    },
+    {
+     "quelle": "amboss",
+     "von": 500,
+     "bis": 500
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 245,
+     "bis": 245
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 63,
+     "bis": 63
     }
    ]
   },
@@ -7860,6 +7985,30 @@ window.STUDY_LIBRARY = {
    ]
   },
   {
+   "id": "nierentumoren",
+   "subject": "Chirurgie",
+   "chapter": "Urologie",
+   "title": "Nierenzellkarzinom und Harnblasenkarzinom",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "fua",
+     "von": 81,
+     "bis": 81
+    },
+    {
+     "quelle": "fua",
+     "von": 82,
+     "bis": 82
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 205,
+     "bis": 205
+    }
+   ]
+  },
+  {
    "id": "urolithiasis",
    "subject": "Chirurgie",
    "chapter": "Urologie",
@@ -7875,6 +8024,35 @@ window.STUDY_LIBRARY = {
      "quelle": "kpbuch",
      "von": 201,
      "bis": 201
+    }
+   ]
+  },
+  {
+   "id": "akutes-skrotum",
+   "subject": "Chirurgie",
+   "chapter": "Urologie",
+   "title": "Akutes Skrotum, Hodentorsion und Hodentumor",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "karten",
+     "von": 270,
+     "bis": 270
+    },
+    {
+     "quelle": "amboss",
+     "von": 424,
+     "bis": 424
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 201,
+     "bis": 201
+    },
+    {
+     "quelle": "444",
+     "von": 688,
+     "bis": 688
     }
    ]
   },
@@ -9714,6 +9892,54 @@ window.STUDY_LIBRARY = {
      "quelle": "kp-ablauf",
      "von": 1,
      "bis": 2
+    }
+   ]
+  },
+  {
+   "id": "kommunikation",
+   "subject": "Querschnitt",
+   "chapter": "Prüfung und Dokumentation",
+   "title": "Kommunikation mit Angehörigen, Pflege und Kollegen",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "kpbuch",
+     "von": 367,
+     "bis": 367
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 368,
+     "bis": 368
+    },
+    {
+     "quelle": "fua",
+     "von": 33,
+     "bis": 33
+    }
+   ]
+  },
+  {
+   "id": "patientengruppen",
+   "subject": "Querschnitt",
+   "chapter": "Prüfung und Dokumentation",
+   "title": "Besondere Patientengruppen (Kinder, Schwangere, ältere Menschen, Behinderung)",
+   "kind": "thema",
+   "files": [
+    {
+     "quelle": "kpbuch",
+     "von": 368,
+     "bis": 368
+    },
+    {
+     "quelle": "kpbuch",
+     "von": 297,
+     "bis": 297
+    },
+    {
+     "quelle": "pharma",
+     "von": 196,
+     "bis": 196
     }
    ]
   },

@@ -96,7 +96,7 @@ STUDY_CONTENT.add({
 <tr><td><b>IIb</b></td><td>mehr als Zehen, Ruheschmerz</td><td>Schwäche</td><td>nur Vene hörbar</td><td><b>sofort</b> eröffnen, möglichst innerhalb von 6 Stunden</td></tr>
 <tr><td><b>III</b></td><td>keines</td><td>gelähmt, Muskel starr</td><td>beide stumm</td><td>Amputation, Eröffnen vergiftet den Körper</td></tr></table>
 <p>Dazu EKG, Kalium, Kreatinin, CK, Laktat, Gerinnung, Blutgruppe. Emboliequelle (TTE, ggf. TEE) erst <b>nach</b> der Rettung des Beins suchen.</p>
-<p class="kt"><b>Merke:</b> ABI ≤ 0,9 = pAVK, über 1,3 = nicht verwertbar. Rutherford IIb wartet nicht auf Bilder.</p>` },
+<p class="kt"><b>Merke:</b> ABI ≤ 0,9 = pAVK, über 1,3 (ESC: über 1,4) = nicht verwertbar. Rutherford IIb wartet nicht auf Bilder.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Auslöser und Besserung</th><th>Pulse und Haut</th><th>Beweis</th></tr>
 <tr><td><b>pAVK</b></td><td>Gehstrecke; besser im <b>Stehen</b></td><td>Pulse fehlen, kühl, blass</td><td>ABI, Duplex</td></tr>
 <tr><td><b>Claudicatio spinalis</b></td><td>Gehen, langes Stehen; besser im <b>Sitzen, Vorbeugen</b></td><td>Pulse normal</td><td>MRT der Lendenwirbelsäule</td></tr>
@@ -326,7 +326,7 @@ STUDY_CONTENT.add({
   flashcards: [
     { q: 'Fontaine-Stadien der pAVK?', a: 'I beschwerdefrei, IIa Gehstrecke > 200 m, IIb < 200 m, III Ruheschmerz, IV Nekrose/Gangrän/Ulkus.' },
     { q: 'Wie wird der ABI berechnet und ab wann liegt eine pAVK vor?', a: 'Niedrigster Knöcheldruck / höherer systolischer Armdruck; ≤ 0,9 = pAVK, < 0,5 schwer.' },
-    { q: 'Was bedeutet ein ABI > 1,3?', a: 'Nicht komprimierbare, verkalkte Arterien (Mediasklerose, v. a. Diabetes, CKD) – Wert nicht verwertbar.' },
+    { q: 'Was bedeutet ein ABI > 1,3?', a: 'Nicht komprimierbare, verkalkte Arterien (Mediasklerose, v. a. Diabetes, CKD) – Wert nicht verwertbar (ESC-Grenze: über 1,4).' },
     { q: 'Bildgebung der ersten Wahl bei pAVK?', a: 'Farbkodierte Duplexsonographie.' },
     { q: 'Wichtigste Therapie im Stadium IIa?', a: 'Rauchstopp, strukturiertes Gehtraining, Statin, Plättchenhemmer.' },
     { q: 'Was sind die 6 P nach Pratt?', a: 'Pain, Paleness, Pulselessness, Paresthesia, Paralysis, Prostration.' },

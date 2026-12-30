@@ -143,7 +143,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Mittel</th><th>Dosis</th><th>Beachten</th></tr>
 <tr><td><b>Glukose 40 %</b></td><td>20–60 ml i. v.</td><td>Sicherer Zugang (Gewebeschaden); Blutzucker nach 5 Minuten prüfen</td></tr>
 <tr><td><b>Thiamin</b></td><td>mindestens 100 mg i. v., bei Alkohol oder Mangelernährung</td><td>vor oder mit Glukose; Glukose nie verzögern; selten Anaphylaxie</td></tr>
-<tr><td><b>Naloxon</b></td><td>0,4–2 mg langsam i. v., bei Abhängigen kleinere Schritte; alle 2–3 Minuten wiederholbar</td><td>Wirkt kürzer als viele Opioide: überwachen. Entzug möglich</td></tr></table>
+<tr><td><b>Naloxon</b></td><td>0,04–0,4 mg langsam i. v., alle 2–3 Minuten wiederholen, bis die Atmung reicht (Fachinformation: 0,4–2 mg)</td><td>Wirkt kürzer als viele Opioide: überwachen. Entzug möglich</td></tr></table>
 <p><b>Hirndruck – Stufen:</b></p>
 <ol><li><b>Basis:</b> Oberkörper 30° hoch, Kopf gerade (Venenabfluss), Schmerz und Unruhe behandeln, Sauerstoff, Temperatur, Zucker und Natrium normal halten. CO₂ 35–40 mmHg, weil CO₂ Hirngefäße weitet.</li>
 <li><b>Blutdruck sichern:</b> Ziel CPP etwa 60–70 mmHg.</li>

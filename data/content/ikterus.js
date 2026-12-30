@@ -125,7 +125,7 @@ STUDY_CONTENT.add({
 <p><b>Cholangitis:</b> Antibiotika allein reichen nicht, weil sie schlecht in den gestauten Gang kommen.</p>
 <ul><li><b>Standard:</b> Ceftriaxon 2 g i. v. 1×/Tag plus Metronidazol 500 mg i. v. 3×/Tag; bei Sepsis innerhalb der ersten Stunde.</li>
 <li><b>Sepsis, Stent oder Krankenhausinfektion:</b> Piperacillin/Tazobactam 4,5 g i. v. 3–4×/Tag. An die Niere anpassen; nicht bei schwerer Penicillinallergie.</li>
-<li><b>ERCP im septischen Schock:</b> so früh wie möglich, spätestens etwa 12 Stunden nach Stabilisierung.</li>
+<li><b>ERCP im septischen Schock:</b> so früh wie möglich, spätestens innerhalb von 12 Stunden. Volumen, Antibiotikum und Noradrenalin laufen parallel.</li>
 <li><b>ERCP sonst:</b> möglichst innerhalb von 24 Stunden (deutsche S3-Leitlinie); die ESGE erlaubt je nach Schwere bis 72 Stunden.</li>
 <li><b>ERCP gelingt nicht:</b> Drainage durch die Haut (PTCD).</li>
 <li><b>Pankreatitis vorbeugen:</b> Diclofenac oder Indometacin 100 mg rektal zur ERCP. Nicht bei Allergie, schwerer Nierenschwäche, blutendem Ulkus.</li></ul>

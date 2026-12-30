@@ -502,10 +502,27 @@ function gradeMcq(id, ok) {
 }
 function studiedIds() { return Object.keys(S.units).filter(id => S.units[id].st === 'done' && ITEM[id]); }
 // fällige Karten (kind 'karten') oder Prüferfragen (kind 'pruefung') der gelernten Themen
+// Gleiche Frage in mehreren Themen: nur die zuerst gelernte Karte läuft in der Wiederholung mit, die anderen kommen nicht mehr als „neu“.
+// (Karten löschen geht nicht: der Fortschritt hängt an der Position.)
+const DOPPELT = `dyspnoe:f5 peri-myokarditis:f3 thoraxschmerz:f5 thoraxtrauma:f5|betablocker:f11 kardio-medikamente:f5|bronchitis:f6 copd:f1|demenz:f5 vigilanz:f9
+frakturlehre:f3 unterschenkel:f1|glykoside-amiodaron:f5 notfallmedikamente:f2 reanimation:f4|instrumente:f7 wunde:f9|kardio-medikamente:f3 notfallmedikamente:f8
+neuro-pharmaka:f2 parkinson:f6|patientenverfuegung:f5 schweigepflicht:f19|kardio-medikamente:f2 lipidsenker:f0 dyslipidaemie:f0|haemorrhoiden:f3 reizdarm:f7
+haemorrhoiden:f2 reizdarm:f8|ppi:f2 thrombozytenhemmer:f4 gerd:f17|arthrose:f8 periop:f10|asthma:f1 lungenfunktion:f4|hyperthyreose:f14 thyreostatika:f10
+acs:f6 thrombozytenhemmer:f2|epilepsie:f4 neuro-pharmaka:f4|galle:f0 ikterus:f4|herz-untersuchung:f8 peri-myokarditis:f4|nephrotisches-syndrom:f0 oedeme:f4
+bradykardie:f6 schrittmacher:f8 notfallmedikamente:f3|herzinsuffizienz:f1 kardio-medikamente:f1|abdomen-untersuchung:f5 appendizitis:f0|abdomen-untersuchung:f6 appendizitis:f1
+abdomen-untersuchung:f3 galle:f2|abdomen-untersuchung:f4 pankreaskarzinom:f3 galle:f3 ikterus:f3|abdomen-untersuchung:f2 ileus:f2|abdomen-untersuchung:f10 akute-pankreatitis:f10
+anaesthesie:f7 anaesthetika:f8|herz-untersuchung:f3 klappen:f2|herz-untersuchung:f4 klappen:f4|herz-untersuchung:f15 oedeme:f12|kardio-medikamente:f9 raas:f10 analgetika:f6
+notfallmedikamente:f0 vegetativum:f0|schrittmacher:f5 tachykardie:f19|ekg:f9 peri-myokarditis:f1 thoraxschmerz:f3|peri-myokarditis:f2 thoraxschmerz:f4|hwi:f4 urindiagnostik:f2
+men:f6 sd-karzinom:f2|hcc:f1 leberzirrhose:f8|hiv:f10 meldepflicht:f4|meldepflicht:f7 norovirus:f3|leberzirrhose:f2 peritonitis:f2|pharma-grundlagen:f8 zytostatika:f5
+meningitis:f4 neuro-diagnostik:f7|herzinsuffizienz:f7 schrittmacher:f4|anaemie:f13 milzruptur:f10 akutes-abdomen:f16 schock:f12|asthma:f2 thrombozytenhemmer:f10
+antidiabetika:f9 herzinsuffizienz:f19|bradykardie:f8 schrittmacher:f3|glykoside-amiodaron:f11 vhf:f8|anv:f14 prostata:f18|elektrolyte:f11 hyperparathyreoidismus:f7
+weichteilinfektion:f4 wunde:f17|acs:p2 kardio-medikamente:p0|frakturlehre:p0 unterschenkel:p0|frakturlehre:p2 unterschenkel:p1|epilepsie:p2 synkope:p1|epilepsie:p3 neuro-pharmaka:p1|drainagen-katheter:f16 infusionen:f8|drainagen-katheter:f15 infusionen:f14|kommunikation:f16 organspende-haftung:f16|gelenkinfektion:f10 ortho-untersuchung:f16|pleuraerguss:f12 roe-thorax:f12`;
+const TWINS = {}; DOPPELT.split(/[|\n]/).forEach(g => { const ids = g.trim().split(' '); ids.forEach(id => { TWINS[id] = ids.filter(x => x !== id); }); });
+const twinSeen = cid => (TWINS[cid] || []).some(x => S.cards[x]);
 function dueOf(kind, limitNew) {
   const t = today(), due = [], fresh = [], freshAnki = [], isP = kind === 'pruefung', ids = isP ? pruefIds : cardIds;
   for (const uid of uniqCanon(itemUnits(studiedIds()))) {
-    for (const cid of ids(uid)) { const c = S.cards[cid]; if (!c) fresh.push(cid); else if (!c.due || c.due <= t) due.push(cid); }
+    for (const cid of ids(uid)) { const c = S.cards[cid]; if (!c) { if (!twinSeen(cid)) fresh.push(cid); } else if (!c.due || c.due <= t) due.push(cid); }
     if (!isP) ankiIds(uid).forEach((cid, i) => { const c = S.cards[cid]; if (!c) freshAnki.push([cid, ANKI[canon(uid)][i].y ? 0 : 1, freshAnki.length]); else if (!c.due || c.due <= t) due.push(cid); });
   }
   // neue Karten: erst die eigenen der Themenpakete, dann Anki (prüfungsrelevante zuerst)
@@ -1536,7 +1553,16 @@ function mcqHome(m) {
   m.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { const c = CHAPTER[b.dataset.c]; startQuiz(allMcqs(c.items.flatMap(it => it.units)), c.title, false); go('mcq'); });
 }
 
-// --- Prüfungssimulation: Fall vorstellen (mit Timer), danach 5 Prüferfragen, am Ende Selbstbewertung
+// --- Prüfungssimulation: Fall vorstellen (mit Timer), danach 5 Prüferfragen, am Ende Selbstbewertung.
+// Prüfungstag (§ 37 ÄApprO): Praxis 20 min (Befunde erst auf Nachfrage), Bericht 30 min (Rest der Akte), Fachgespräch 60 min gemischt
+const BERICHT = 'Anamnese:\n\nDiagnose:\n\nPrognose:\n\nBehandlungsplan:\n\nEpikrise:\n';
+const packQs = packs => packs.flatMap(c => (c.pruefung || []).map((x, i) => ({ x, cid: canon(c.units[0]) + ':p' + i })));
+// je eine Frage aus Notfall, Pharmakologie, Bildgebung, Recht und dem anderen großen Fach
+function mixedQs(it) {
+  const other = it.track === 'Chirurgie' ? 'Innere Medizin' : 'Chirurgie';
+  return [x => x.chTitle === 'Notfall- und Intensivmedizin', x => x.chTitle === 'Pharmakologie', x => x.chTitle === 'Diagnostik und Radiologie', x => x.chTitle === 'Recht und Berufskunde', x => x.track === other]
+    .flatMap(ok => shuffle(ITEMS.filter(x => x.id !== it.id && ok(x)).flatMap(x => packQs(itemPacks(x)).map(q => ({ ...q, t: x.t })))).slice(0, 1));
+}
 let sim = null, simTimer = 0;
 function simRunning() { return view === 'sim' && sim && sim.phase !== 'ende'; }
 function stopSimTimer() { clearInterval(simTimer); simTimer = 0; }
@@ -1552,32 +1578,61 @@ function vSim(m) {
     <div class="card"><div class="row"><label>Dauer der Fallvorstellung <input type="number" id="simMin" min="3" max="60" value="${S.settings.simMin}" style="width:70px"> Min.</label></div>
       <div class="row" style="margin-top:.8rem"><button class="btn primary" id="simS" ${nS ? '' : 'disabled'}>Fall aus gelernten Themen (${nS})</button><button class="btn" id="simA" ${nA ? '' : 'disabled'}>Fall aus allen Themen (${nA})</button></div>
       ${!nA ? '<p class="small muted">Noch keine Themen mit Übungsfall vorhanden.</p>' : ''}</div>
+    <div class="card"><b>Ganzer Prüfungstag</b><p class="small">Wie im neuen § 37 ÄApprO, etwa 2 Stunden: <b>20 Min.</b> Anamnese und Untersuchung (Befunde siehst du erst, wenn du danach gefragt hast), <b>30 Min.</b> Bericht schreiben, <b>60 Min.</b> Fachgespräch mit 10 Fragen aus mehreren Fächern.</p>
+      <div class="row"><button class="btn primary" id="simTag" ${nA ? '' : 'disabled'}>Prüfungstag starten</button></div></div>
     <div class="card"><b>Tipps für den Ablauf</b><ul class="hy small"><li>Sprich laut und in ganzen Sätzen, wie vor der Prüfungskommission.</li><li>Gliederung: Patient, Vorstellungsgrund, Anamnese, Befunde, Verdachtsdiagnose, Differenzialdiagnosen, Diagnostik, Therapie.</li><li>Formulierungshilfen findest du unter „Vorlagen“.</li></ul></div>`;
     $('#simMin').onchange = e => { S.settings.simMin = Math.max(3, Math.min(60, +e.target.value || 15)); save(); };
-    const startSim = only => { const pool = simPool(only); const it = pool[Math.floor(Math.random() * pool.length)]; const packs = itemPacks(it), fall = packs.find(p => p.fall).fall;
-      const qs = shuffle(packs.flatMap(c => (c.pruefung || []).map((x, i) => ({ x, cid: canon(c.units[0]) + ':p' + i })))).slice(0, 5);
-      sim = { it: it.id, fall, qs, phase: 'fall', end: Date.now() + S.settings.simMin * 60000, text: '', qi: 0, show: false, grades: [] }; render(); };
-    $('#simS').onclick = () => startSim(true); $('#simA').onclick = () => startSim(false);
+    const startSim = (only, tag) => { const pool = simPool(only); const it = pool[Math.floor(Math.random() * pool.length)]; const packs = itemPacks(it), fall = packs.find(p => p.fall).fall;
+      const qs = shuffle(packQs(packs)).slice(0, 5).concat(tag ? mixedQs(it) : []);
+      sim = { it: it.id, fall, qs, tag, step: 0, phase: 'fall', end: Date.now() + (tag ? 20 : S.settings.simMin) * 60000, text: '', qi: 0, show: false, grades: [] }; render(); };
+    $('#simS').onclick = () => startSim(true); $('#simA').onclick = () => startSim(false); $('#simTag').onclick = () => startSim(false, true);
     return;
   }
   const it = ITEM[sim.it], f = sim.fall, L = f.loesung || {};
   const clock = () => { const s = Math.max(0, Math.round((sim.end - Date.now()) / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+  const tick = () => { simTimer = setInterval(() => { const el = $('#clk'); if (!el || view !== 'sim') return stopSimTimer(); el.textContent = clock(); if (Date.now() >= sim.end) { el.textContent = 'Zeit ist um'; el.classList.add('bad'); } }, 1000); };
+  const uhr = t => `<div class="card row" style="justify-content:space-between"><b>${t}</b><span class="tag late clock" id="clk">${clock()}</span></div>`;
+  const next = (phase, min) => { sim.phase = phase; sim.qi = 0; if (min) sim.end = Date.now() + min * 60000; render(); window.scrollTo(0, 0); };
+  const quit = () => { sim = null; render(); };
+  if (sim.tag && sim.phase === 'fall') {
+    const st = FALL_STEPS.slice(0, 3).filter(([k]) => f[k]), more = st[sim.step + 1];
+    m.innerHTML = `<h1>Prüfungstag</h1>${uhr('Station 1 von 3: Anamnese und Untersuchung')}
+      ${st.slice(0, sim.step + 1).map(([k, l]) => `<div class="card"><h3 style="margin-top:0">${l}</h3>${f[k]}</div>`).join('')}
+      <div class="card"><p>${more ? `Sprich laut: ${more[0] === 'anamnese' ? 'Stell dich vor und stelle alle Fragen der Anamnese.' : 'Erkläre jeden Schritt der Untersuchung: was du tust, was du suchst und warum.'} Decke erst danach auf.` : 'Fasse kurz zusammen und erkläre dem Patienten in einfachen Worten, wie es weitergeht.'}</p>
+      <div class="row"><button class="btn primary" id="simDone">${more ? 'Aufdecken: ' + more[1] : 'Weiter zum Bericht'}</button><button class="btn ghost" id="simQuit">Abbrechen</button></div></div>`;
+    tick();
+    $('#simDone').onclick = () => { if (more) { sim.step++; render(); } else { sim.text = BERICHT; next('bericht', 30); } };
+    $('#simQuit').onclick = quit;
+    return;
+  }
+  if (sim.phase === 'bericht') {
+    m.innerHTML = `<h1>Prüfungstag</h1>${uhr('Station 2 von 3: Bericht schreiben')}
+      ${FALL_STEPS.filter(([k]) => f[k]).map(([k, l]) => `<div class="card"><details ${k === 'diagnostik' ? 'open' : ''}><summary><b>${l}</b></summary>${f[k]}</details></div>`).join('')}
+      <div class="card"><label for="simTxt"><b>Ihr Bericht</b></label><p class="small muted">Der Bericht wird mitbewertet, auch Aufbau und Verständlichkeit.</p><textarea id="simTxt" style="min-height:20rem">${esc(sim.text)}</textarea>
+      <div class="row" style="margin-top:.6rem"><button class="btn primary" id="simDone">Bericht abgeben, zum Fachgespräch</button><button class="btn ghost" id="simQuit">Abbrechen</button></div></div>`;
+    tick();
+    $('#simTxt').oninput = e => { sim.text = e.target.value; };
+    $('#simDone').onclick = () => next(sim.qs.length ? 'fragen' : 'ende', 60);
+    $('#simQuit').onclick = quit;
+    return;
+  }
   if (sim.phase === 'fall') {
     m.innerHTML = `<h1>Prüfungssimulation</h1><div class="card row" style="justify-content:space-between"><b>Fall: Bitte stellen Sie den Patienten vor.</b><span class="tag late clock" id="clk">${clock()}</span></div>
       ${FALL_STEPS.filter(([k]) => f[k]).map(([k, l]) => `<div class="card"><h3 style="margin-top:0">${l}</h3>${f[k]}</div>`).join('')}
       <div class="card"><h3 style="margin-top:0">Ihre Fallvorstellung</h3><textarea id="simTxt" style="min-height:12rem" placeholder="Laut sprechen und/oder Stichpunkte notieren …">${esc(sim.text)}</textarea>
       <div class="row" style="margin-top:.6rem"><button class="btn primary" id="simDone">Fertig, weiter zu den Prüferfragen</button><button class="btn ghost" id="simQuit">Abbrechen</button></div></div>`;
     $('#simTxt').oninput = e => { sim.text = e.target.value; };
-    simTimer = setInterval(() => { const el = $('#clk'); if (!el || view !== 'sim') return stopSimTimer(); el.textContent = clock(); if (Date.now() >= sim.end) { el.textContent = 'Zeit ist um'; el.classList.add('bad'); } }, 1000);
-    $('#simDone').onclick = () => { sim.phase = sim.qs.length ? 'fragen' : 'ende'; sim.qi = 0; render(); window.scrollTo(0, 0); };
-    $('#simQuit').onclick = () => { sim = null; render(); };
+    tick();
+    $('#simDone').onclick = () => next(sim.qs.length ? 'fragen' : 'ende');
+    $('#simQuit').onclick = quit;
     return;
   }
   if (sim.phase === 'fragen') {
     const q = sim.qs[sim.qi];
-    m.innerHTML = `<h1>Prüfungssimulation</h1><p class="sub">Prüferfrage ${sim.qi + 1} von ${sim.qs.length} · Thema bleibt verborgen bis zum Schluss</p>
+    m.innerHTML = `${sim.tag ? `<h1>Prüfungstag</h1>${uhr('Station 3 von 3: Fachgespräch')}` : '<h1>Prüfungssimulation</h1>'}<p class="sub">Prüferfrage ${sim.qi + 1} von ${sim.qs.length} · ${q.t ? 'anderes Fach: ' + esc(q.t) : 'Thema bleibt verborgen bis zum Schluss'}</p>
       <div class="card flash" style="max-width:var(--readw);margin:0 auto 1rem"><div><span class="tag">Prüfer fragt:</span> ${q.x.q}</div>${sim.show ? `<div class="a">${q.x.a}</div>` : '<div class="small muted" style="margin-top:18px">Antworten Sie laut, dann aufdecken.</div>'}</div>
       <div class="row rates">${sim.show ? [1, 2, 3, 4].map(n => `<button class="btn ${n === 1 ? 'bad' : n === 4 ? 'primary' : n === 3 ? 'ok' : ''}" data-sq="${n}">${RATE[n]}</button>`).join('') : '<button class="btn primary" id="simFlip">Musterantwort zeigen</button>'}</div>`;
+    if (sim.tag) tick();
     if ($('#simFlip')) $('#simFlip').onclick = () => { sim.show = true; render(); };
     m.querySelectorAll('[data-sq]').forEach(b => b.onclick = () => { const g = +b.dataset.sq; sim.grades[sim.qi] = g; gradeCard(q.cid, g); save(); sim.show = false; sim.qi++; if (sim.qi >= sim.qs.length) sim.phase = 'ende'; render(); });
     return;
@@ -1587,8 +1642,8 @@ function vSim(m) {
       <p>${sim.grades.length ? `Prüferfragen: ${sim.grades.map(g => RATE[g]).join(' · ')} (Durchschnitt ${avg.toFixed(1)} von 4)` : ''}</p></div>
     <div class="card" style="border-color:var(--ok)"><h3 style="margin-top:0">Musterlösung zum Fall</h3>
       ${L.vorstellung ? `<h4>Fallvorstellung</h4><div class="pq-m">${L.vorstellung}</div>` : ''}${L.diagnose ? `<h4>Verdachtsdiagnose</h4><div>${L.diagnose}</div>` : ''}${L.ddx ? `<h4>Differenzialdiagnosen</h4><div>${L.ddx}</div>` : ''}${L.vorgehen ? `<h4>Weiteres Vorgehen</h4><div>${L.vorgehen}</div>` : ''}${L.therapie ? `<h4>Therapie</h4><div>${L.therapie}</div>` : ''}</div>
-    ${sim.text ? `<div class="card"><h3 style="margin-top:0">Ihre Vorstellung</h3><div style="white-space:pre-wrap">${esc(sim.text)}</div></div>` : ''}
-    <div class="row rates"><span class="small muted">Wie gut war die Fallvorstellung?</span>${[1, 2, 3, 4].map(n => `<button class="btn" data-fg="${n}">${RATE[n]}</button>`).join('')}</div>
+    ${sim.text ? `<div class="card"><h3 style="margin-top:0">${sim.tag ? 'Ihr Bericht' : 'Ihre Vorstellung'}</h3><div style="white-space:pre-wrap">${esc(sim.text)}</div></div>` : ''}
+    <div class="row rates"><span class="small muted">Wie gut war ${sim.tag ? 'der Bericht' : 'die Fallvorstellung'}?</span>${[1, 2, 3, 4].map(n => `<button class="btn" data-fg="${n}">${RATE[n]}</button>`).join('')}</div>
     <div class="row" style="justify-content:center;margin-top:1rem"><button class="btn primary" id="simNew">Neue Simulation</button><button class="btn" id="simOpen">Thema öffnen</button></div>`;
   m.querySelectorAll('[data-fg]').forEach(b => b.onclick = () => { gradeCard(canon(it.units[0]) + ':fall', +b.dataset.fg); if (sim.text) S.faelle[it.id] = sim.text; save(); toast('Bewertung gespeichert'); });
   $('#simNew').onclick = () => { sim = null; render(); };
