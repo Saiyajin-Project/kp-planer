@@ -676,6 +676,19 @@ function pickNew(seq, startIdx, left, cap) {
   }
   return { picked, next: i, left };
 }
+// Anzahl und Minuten der jetzt fälligen Karten (k 'cards') oder Prüferfragen (k 'pruefung')
+function faellig(k, cap) {
+  const isP = k === 'pruefung', f = dueOf(isP ? k : 'karten'), n = f.due.length + f.fresh.length;
+  return { n, min: Math.max(isP ? 5 : 3, Math.min(Math.ceil(n * (isP ? 2 : 0.4)), Math.round(cap * 0.15))) };
+}
+// Der Plan entsteht morgens; offene Karten-Aufgaben zeigen, was jetzt wirklich noch fällig ist
+function zahlenAuffrischen(d) {
+  for (const x of d.plan.tasks) {
+    if (d.done[x.k]) continue;
+    if (x.k === 'cards' || x.k === 'pruefung') Object.assign(x, faellig(x.k, d.plan.cap));
+    else if (x.k === 'mcq') x.jetzt = Math.min(x.n, dueMcqs().length);
+  }
+}
 function buildPlan(date) {
   const cap = capacity(date), tasks = [];
   let used = 0;
@@ -688,10 +701,7 @@ function buildPlan(date) {
     revUsed += S.settings.reviewMin;
   }
   used += revUsed;
-  const fc = dueCards(), nCards = fc.due.length + fc.fresh.length;
-  if (nCards && cap > 0) { const m = Math.min(Math.ceil(nCards * 0.4), Math.round(cap * 0.15)); tasks.push({ k: 'cards', type: 'cards', n: nCards, min: Math.max(3, m) }); used += Math.max(3, m); }
-  const pf = dueOf('pruefung'), nPf = pf.due.length + pf.fresh.length;
-  if (nPf && cap > 0) { const m = Math.min(nPf * 2, Math.round(cap * 0.15)); tasks.push({ k: 'pruefung', type: 'pruefung', n: nPf, min: Math.max(5, m) }); used += Math.max(5, m); }
+  for (const k of ['cards', 'pruefung']) { const f = faellig(k, cap); if (f.n && cap > 0) { tasks.push({ k, type: k, ...f }); used += f.min; } }
   const pool = dueMcqs();
   if (pool.length && cap > 0) { const n = Math.min(pool.length, S.settings.mcqPerDay, Math.max(5, Math.floor(cap * 0.12 / 1.5))); tasks.push({ k: 'mcq', type: 'mcq', n, min: Math.round(n * 1.5) }); used += Math.round(n * 1.5); }
   if (cap > 0) pickNew(sequence(), 0, cap - used, cap).picked.forEach(it => tasks.push({ k: 'new:' + it.id, type: 'new', id: it.id, min: itemMinutes(it) }));
@@ -921,7 +931,7 @@ function chapterProgress(ch) { const done = ch.items.filter(it => S.units[it.id]
 
 // --- Heute
 function vToday(m) {
-  const t = today(), d = todayPlan(), p = d.plan;
+  const t = today(), d = todayPlan(), p = d.plan; zahlenAuffrischen(d);
   const done = p.tasks.filter(x => d.done[x.k]).length;
   const ms = missedSummary(), fc = forecast(), cc = currentChapter(), fcn = dueCards(), pfn = dueOf('pruefung');
   const left = p.tasks.length - done, leftMin = p.tasks.filter(x => !d.done[x.k]).reduce((a, x) => a + x.min, 0);
@@ -987,6 +997,7 @@ const TASK_B = { new: 'library', rev: 'plan', cards: 'cards', pruefung: 'pruefun
 function taskRow(x) {
   const d = S.days[today()], done = !!d.done[x.k];
   let title = '', meta = '', act = '';
+  const start = n => n || done ? `<button class="btn small primary" data-goto="${x.type}">Starten</button>` : '<span class="small muted">Für heute ist nichts mehr fällig – du kannst den Haken setzen.</span>';
   if (x.type === 'new') {
     const it = ITEM[x.id], hasPack = it && itemPacks(it).length;
     title = `<span class="tag new">Neu</span> <b>${itemName(x.id)}</b>`;
@@ -998,13 +1009,13 @@ function taskRow(x) {
     act = done ? '' : `<span class="small muted">Wie gut saß es?</span> ${['again', 'hard', 'good', 'easy'].map(r => `<button class="btn small" data-rate="${r}" data-id="${x.id}">${RATE_REV[r]}</button>`).join(' ')} <button class="btn small ghost" data-open="${x.id}">Öffnen</button>`;
   } else if (x.type === 'cards') {
     title = `<b>Karteikarten</b> · ${n_(x.n, 'Karte', 'Karten')}`; meta = `~${x.min} Min.`;
-    act = `<button class="btn small primary" data-goto="cards">Starten</button>`;
+    act = start(x.n);
   } else if (x.type === 'pruefung') {
     title = `<b>Prüferfragen</b> · ${n_(x.n, 'Frage', 'Fragen')} laut beantworten`; meta = `~${x.min} Min. · antworte laut wie in der Prüfung, dann Musterantwort aufdecken`;
-    act = `<button class="btn small primary" data-goto="pruefung">Starten</button>`;
+    act = start(x.n);
   } else if (x.type === 'mcq') {
-    title = `<b>MCQs</b> · ${x.n} Fragen aus gelernten Themen`; meta = `~${x.min} Min. · schwache und falsch beantwortete Fragen zuerst`;
-    act = `<button class="btn small primary" data-goto="mcq">Starten</button>`;
+    title = `<b>MCQs</b> · ${x.jetzt ?? x.n} Fragen aus gelernten Themen`; meta = `~${x.min} Min. · schwache und falsch beantwortete Fragen zuerst`;
+    act = start(x.jetzt ?? x.n);
   }
   return `<div class="task ${done ? 'done' : ''}"><input type="checkbox" data-k="${esc(x.k)}" ${done ? 'checked' : ''} title="Als erledigt markieren">
     <span class="chic" style="--h:${BEREICH[TASK_B[x.type]]}">${icon(ICONS[TASK_B[x.type]])}</span><div class="t">${title}${x.carried ? ' <span class="tag late">übertragen</span>' : ''}<div class="small muted">${meta}</div><div class="row" style="margin-top:8px">${act}</div></div></div>`;
