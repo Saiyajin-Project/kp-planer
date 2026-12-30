@@ -250,26 +250,26 @@ STUDY_CONTENT.add({
     'Durvalumab': 'Antikörper gegen PD-L1, also eine Immuntherapie. Er löst eine Bremse der T-Zellen. Achten auf Autoimmunentzündungen, z. B. Durchfall, Atemnot oder Schilddrüsenstörung.'
   },
   flashcards: [
-    { q: 'Hauptrisikofaktoren des Plattenepithelkarzinoms?', a: 'Alkohol und Rauchen (synergistisch), außerdem Achalasie, Laugenverätzung, Nitrosamine.' },
-    { q: 'Präkanzerose des Adenokarzinoms?', a: 'Barrett-Ösophagus (bei GERD).' },
-    { q: 'Typische Lokalisation von Plattenepithel- vs. Adenokarzinom?', a: 'Plattenepithel: mittleres Drittel; Adeno: distales Drittel/gastroösophagealer Übergang.' },
-    { q: 'Leitsymptom?', a: 'Progrediente Dysphagie (erst fest, dann flüssig) mit Gewichtsverlust.' },
+    { q: 'Was sind die Hauptrisikofaktoren des Plattenepithelkarzinoms der Speiseröhre?', a: 'Alkohol und Rauchen (synergistisch), außerdem Achalasie, Laugenverätzung, Nitrosamine.' },
+    { q: 'Welche Krebsvorstufe (Präkanzerose) geht dem Adenokarzinom der Speiseröhre voraus?', a: 'Barrett-Ösophagus (bei GERD).' },
+    { q: 'Wo in der Speiseröhre liegen Plattenepithelkarzinom und Adenokarzinom typischerweise?', a: 'Plattenepithel: mittleres Drittel; Adeno: distales Drittel/gastroösophagealer Übergang.' },
+    { q: 'Was ist das Leitsymptom des Ösophaguskarzinoms?', a: 'Progrediente Dysphagie (erst fest, dann flüssig) mit Gewichtsverlust.' },
     { q: 'Warum metastasiert das Ösophaguskarzinom früh lymphogen?', a: 'Lymphgefäßreiche Submukosa und fehlende Serosa.' },
-    { q: 'Welche Untersuchung bestimmt die T-Kategorie?', a: 'Endosonographie.' },
-    { q: 'Therapie des Frühkarzinoms T1a ohne Risiko?', a: 'Endoskopische Resektion (EMR/ESD).' },
-    { q: 'Was ist das FLOT-Schema?', a: '5-FU, Leucovorin, Oxaliplatin, Docetaxel – perioperativ beim Adenokarzinom.' },
-    { q: 'Standard-OP beim intrathorakalen Karzinom?', a: 'Transthorakale subtotale Ösophagektomie (Ivor Lewis) mit Zwei-Feld-Lymphadenektomie und Magenhochzug.' },
-    { q: 'Therapie des zervikalen Plattenepithelkarzinoms?', a: 'Definitive Radiochemotherapie.' },
+    { q: 'Welche Untersuchung zeigt beim Ösophaguskarzinom am besten, wie tief der Tumor wächst (T-Kategorie)?', a: 'Endosonographie.' },
+    { q: 'Wie behandelt man ein Ösophagus-Frühkarzinom T1a ohne Risikofaktoren?', a: 'Endoskopische Resektion (EMR/ESD).' },
+    { q: 'Welche Mittel gehören zum FLOT-Schema, und wann gibt man es beim Ösophaguskarzinom?', a: '5-FU, Leucovorin, Oxaliplatin, Docetaxel – perioperativ beim Adenokarzinom.' },
+    { q: 'Welche Operation ist beim Ösophaguskarzinom im Brustkorb (intrathorakal) Standard?', a: 'Transthorakale subtotale Ösophagektomie (Ivor Lewis) mit Zwei-Feld-Lymphadenektomie und Magenhochzug.' },
+    { q: 'Wie behandelt man ein Plattenepithelkarzinom der Speiseröhre im Halsbereich (zervikal)?', a: 'Definitive Radiochemotherapie.' },
     { q: 'Was zeigt Heiserkeit beim Ösophaguskarzinom an?', a: 'Infiltration des N. laryngeus recurrens (Rekurrensparese).' },
-    { q: 'Ab welcher Lumeneinengung wird die Dysphagie meist bemerkt?', a: 'Wenn etwa zwei Drittel des Lumens verlegt sind – daher Diagnose meist spät.' },
+    { q: 'Wie stark muss ein Tumor die Speiseröhre einengen, bis die Dysphagie meist auffällt?', a: 'Wenn etwa zwei Drittel des Lumens verlegt sind – daher Diagnose meist spät.' },
     { q: 'Wie wird ein Befall supraklavikulärer Lymphknoten beim intrathorakalen Ösophaguskarzinom eingestuft?', a: 'Als Fernmetastase (M1), nicht als regionärer Befall.' },
-    { q: 'Warum bemerken Patienten den Tumor so spät?', a: 'Die Speiseröhre ist dehnbar. Erst eine starke Enge behindert das Schlucken.' },
-    { q: 'Warum ist T1a endoskopisch heilbar, T1b meist nicht?', a: 'Bei T1b hat der Tumor die lymphgefäßreiche Submukosa erreicht. Lymphknotenmetastasen sind dann deutlich häufiger.' },
+    { q: 'Warum bemerken Patienten ein Ösophaguskarzinom so spät?', a: 'Die Speiseröhre ist dehnbar. Erst eine starke Enge behindert das Schlucken.' },
+    { q: 'Warum ist ein Ösophaguskarzinom im Stadium T1a endoskopisch heilbar, im Stadium T1b meist nicht?', a: 'Bei T1b hat der Tumor die lymphgefäßreiche Submukosa erreicht. Lymphknotenmetastasen sind dann deutlich häufiger.' },
     { q: 'Was prüfen Sie vor der ersten Gabe von 5-FU und warum?', a: 'Den Abbau über DPD. Bei einem Mangel sammelt sich 5-FU an und macht lebensgefährliche Nebenwirkungen.' },
     { q: 'Warum legt man vor geplanter Ösophagektomie nicht einfach eine PEG?', a: 'Der Magen wird als Ersatz für die Speiseröhre gebraucht. Deshalb erst mit der Chirurgie sprechen.' },
     { q: 'Tag 6 nach Ösophagektomie: Fieber und neues Vorhofflimmern. Woran denken Sie zuerst?', a: 'An eine Anastomoseninsuffizienz mit Mediastinitis.' },
-    { q: 'Kontrollen nach endoskopischer Resektion eines Frühkarzinoms?', a: 'ÖGD nach 3 Monaten, dann 2 Jahre halbjährlich, danach jährlich.' },
-    { q: 'Wann kommt Durvalumab infrage?', a: 'Zusätzlich zu FLOT beim resektablen Adenokarzinom des Magens und des gastroösophagealen Übergangs (EU-Zulassung März 2026).' }
+    { q: 'Welche Kontrollen sind nach endoskopischer Resektion eines Ösophagus-Frühkarzinoms nötig?', a: 'ÖGD nach 3 Monaten, dann 2 Jahre halbjährlich, danach jährlich.' },
+    { q: 'Wann kommt Durvalumab beim Karzinom von Speiseröhre oder Magen infrage?', a: 'Zusätzlich zu FLOT beim resektablen Adenokarzinom des Magens und des gastroösophagealen Übergangs (EU-Zulassung März 2026).' }
   ],
   pruefung: [
     { q: 'Ein 62-jähriger Raucher mit Alkoholkonsum hat seit zwei Monaten zunehmende Schluckbeschwerden für feste Speisen und 8 kg abgenommen. Wie gehen Sie vor?', a: 'Die progrediente Dysphagie mit Gewichtsverlust ist ein Alarmsymptom; ich vermute ein Ösophaguskarzinom, bei diesen Risikofaktoren am ehesten ein Plattenepithelkarzinom. Nach Anamnese und Untersuchung inklusive Lymphknotenstatus veranlasse ich zeitnah eine ÖGD mit Biopsien. Bestätigt sich der Verdacht, folgt das Staging mit Endosonographie, CT Hals, Thorax und Abdomen sowie HNO-Untersuchung und ggf. Bronchoskopie. Parallel prüfe ich die Operabilität und den Ernährungsstatus. Die Therapie wird in der interdisziplinären Tumorkonferenz festgelegt.' },
@@ -277,7 +277,7 @@ STUDY_CONTENT.add({
     { q: 'Welche palliativen Maßnahmen gibt es bei tumorbedingter Dysphagie?', a: 'Zur raschen Wiederherstellung der Passage eignet sich ein selbstexpandierender Metallstent, bei Fisteln ein gecoverter Stent. Längerfristig wirksam ist die Brachytherapie, ergänzend Argon-Plasma- oder Laserabtragung. Zur Ernährung kommen eine PEG, wenn der Tumor passierbar ist, oder ein Port mit parenteraler Ernährung infrage. Zusätzlich wird eine palliative Systemtherapie mit Chemotherapie und je nach PD-L1- oder HER2-Status Immun- bzw. Antikörpertherapie besprochen.' },
     { q: 'Was unterscheidet Plattenepithel- und Adenokarzinom des Ösophagus?', a: 'Das Plattenepithelkarzinom entsteht vor allem durch Alkohol und Rauchen und liegt meist im mittleren Drittel. Das Adenokarzinom entsteht über Reflux und Barrett-Ösophagus und liegt im unteren Drittel oder am Übergang zum Magen. Die Unterscheidung bestimmt die Behandlung: Lokal fortgeschrittene Adenokarzinome behandelt man bevorzugt perioperativ mit FLOT. Plattenepithelkarzinome sprechen gut auf Radiochemotherapie an, danach folgt die Operation, oder die Radiochemotherapie bleibt die alleinige Behandlung. Beim Plattenepithelkarzinom suche ich außerdem nach einem Zweittumor im HNO-Bereich.' },
     { q: 'Ihr Patient hat am sechsten Tag nach Ösophagektomie Fieber, Puls 118 und neues Vorhofflimmern. Was tun Sie?', a: 'Ich gehe von einer Anastomoseninsuffizienz aus, bis das Gegenteil bewiesen ist. Zuerst untersuche ich nach ABCDE, gebe Sauerstoff, lasse den Patienten nüchtern und informiere sofort Oberarzt und Chirurgie. Ich nehme Blutkulturen und Laktat ab und beginne mit Volumen und einem Breitbandantibiotikum. Zur Sicherung folgen CT mit Kontrastmittel und Endoskopie. Behandelt wird je nach Befund mit Drainage, endoskopischer Vakuumtherapie, Stent oder Reoperation. Lungenembolie, Pneumonie und Myokardinfarkt bedenke ich parallel.' },
-    { q: 'Wie teilen Sie dem Patienten die Diagnose mit?', a: 'Ich sorge für einen ruhigen Raum und genug Zeit und frage, ob eine vertraute Person dabei sein soll. Zuerst frage ich, was der Patient schon weiß und wissen möchte. Dann sage ich klar: „Die Gewebeprobe hat leider Krebs in der Speiseröhre ergeben.“ Ich mache eine Pause und gehe auf Gefühle ein. Danach erkläre ich die nächsten Schritte: Wir prüfen die Ausbreitung, dann berät die Tumorkonferenz. Ich biete psychoonkologische Hilfe und einen festen Folgetermin an und dokumentiere das Gespräch.' }
+    { q: 'Wie teilen Sie einem Patienten die Diagnose Ösophaguskarzinom mit?', a: 'Ich sorge für einen ruhigen Raum und genug Zeit und frage, ob eine vertraute Person dabei sein soll. Zuerst frage ich, was der Patient schon weiß und wissen möchte. Dann sage ich klar: „Die Gewebeprobe hat leider Krebs in der Speiseröhre ergeben.“ Ich mache eine Pause und gehe auf Gefühle ein. Danach erkläre ich die nächsten Schritte: Wir prüfen die Ausbreitung, dann berät die Tumorkonferenz. Ich biete psychoonkologische Hilfe und einen festen Folgetermin an und dokumentiere das Gespräch.' }
   ],
   mcqs: [
     { q: 'Welche Aussage zum Ösophaguskarzinom trifft zu?', options: ['CEA ist ein guter Screeningmarker', 'Das Adenokarzinom liegt typischerweise im oberen Drittel', 'Das zervikale Plattenepithelkarzinom wird bevorzugt definitiv radiochemotherapiert', 'Ein T1b-Karzinom wird immer nur endoskopisch behandelt', 'Lymphknotenmetastasen treten spät auf'], answer: 2, explain: 'C richtig (Larynxerhalt). A falsch (Tumormarker nicht sinnvoll), B falsch (distal), D falsch (in der Regel OP), E falsch (früh lymphogen).' },

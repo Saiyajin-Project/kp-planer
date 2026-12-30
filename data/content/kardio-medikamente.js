@@ -105,7 +105,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Situation</th><th>Mittel und Dosis</th></tr>
 <tr><td>Reanimation</td><td>Adrenalin 1 mg i. v. alle 3–5 Minuten</td></tr>
 <tr><td>Anaphylaxie</td><td>Adrenalin 0,5 mg i. m. in den äußeren Oberschenkel</td></tr>
-<tr><td>Bradykardie mit Kreislaufproblem</td><td>Atropin 0,5 mg i. v., wiederholen,, höchstens 3 mg</td></tr>
+<tr><td>Bradykardie mit Kreislaufproblem</td><td>Atropin 0,5 mg i. v., wiederholen, höchstens 3 mg</td></tr>
 <tr><td>Septischer Schock</td><td>Noradrenalin über Perfusor, mittlerer Druck mindestens 65 mmHg</td></tr>
 <tr><td>Kardiogener Schock mit schwacher Pumpe</td><td>Dobutamin 2–10 µg/kg/min</td></tr></table>
 <p><b>Betablocker immer einschleichen und ausschleichen.</b> Plötzliches Absetzen löst Tachykardie, Angina oder einen Infarkt aus, weil der Körper mehr Rezeptoren gebildet hat.</p>
@@ -271,24 +271,24 @@ STUDY_CONTENT.add({
     'Ezetimib': 'Tablette, die im Darm die Aufnahme von Cholesterin bremst. Man gibt sie zusätzlich zum Statin, wenn der LDL-Zielwert allein mit dem Statin nicht erreicht wird.'
   },
   flashcards: [
-    { q: 'Welche Substanzklassen sind Erstlinie bei Hypertonie?', a: 'ACE-Hemmer/Sartane, Calciumantagonisten, Thiazid(-artige) Diuretika; Betablocker bei spezieller Indikation.' },
-    { q: 'Die vier prognoseverbessernden Säulen bei HFrEF?', a: 'ACE-Hemmer bzw. ARNI, Betablocker, MRA, SGLT2-Hemmer.' },
-    { q: 'LDL-Ziel bei sehr hohem kardiovaskulärem Risiko (z. B. KHK)?', a: '< 55 mg/dl (1,4 mmol/l) und ≥ 50 % Senkung vom Ausgangswert.' },
-    { q: 'Vasopressor der Wahl im septischen Schock?', a: 'Noradrenalin (Ziel-MAP ≥ 65 mmHg).' },
-    { q: 'Atropin-Dosis bei symptomatischer Bradykardie?', a: '0,5 mg i.v., alle 3–5 Minuten wiederholbar bis maximal 3 mg.' },
-    { q: 'Gefährliche Kombination mit Betablockern?', a: 'Verapamil oder Diltiazem (AV-Block, Bradykardie).' },
+    { q: 'Welche Substanzklassen sind erste Wahl bei arterieller Hypertonie?', a: 'ACE-Hemmer/Sartane, Calciumantagonisten, Thiazid(-artige) Diuretika; Betablocker bei spezieller Indikation.' },
+    { q: 'Welche vier Medikamentengruppen („Säulen“) verlängern bei HFrEF (Herzschwäche mit schwacher Pumpe) das Leben?', a: 'ACE-Hemmer bzw. ARNI, Betablocker, MRA, SGLT2-Hemmer.' },
+    { q: 'Welches LDL-Ziel gilt bei sehr hohem kardiovaskulärem Risiko (z. B. KHK)?', a: '< 55 mg/dl (1,4 mmol/l) und ≥ 50 % Senkung vom Ausgangswert.' },
+    { q: 'Welcher Vasopressor ist im septischen Schock erste Wahl, und welcher mittlere Blutdruck (MAP) ist das Ziel?', a: 'Noradrenalin; Ziel ist ein MAP von mindestens 65 mmHg.' },
+    { q: 'Wie dosiert man Atropin bei symptomatischer Bradykardie?', a: '0,5 mg i.v., alle 3–5 Minuten wiederholbar bis maximal 3 mg.' },
+    { q: 'Welche Medikamente sind zusammen mit einem Betablocker gefährlich und warum?', a: 'Verapamil und Diltiazem: Es drohen AV-Block, schwere Bradykardie und Asystolie.' },
     { q: 'Wann sind Nitrate kontraindiziert?', a: 'Hypotonie (RR systolisch < 90 mmHg), PDE-5-Hemmer-Einnahme, rechtsventrikulärer Infarkt, schwere Aortenstenose.' },
-    { q: 'Hauptnebenwirkung von Statinen?', a: 'Myalgien bis Myopathie/Rhabdomyolyse; außerdem Transaminasenanstieg.' },
-    { q: 'Antidot bei anticholinergem Syndrom durch Atropin?', a: 'Physostigmin.' },
-    { q: 'Was ist der „Triple Whammy“?', a: 'ACE-Hemmer/Sartan + Diuretikum + NSAR → akutes Nierenversagen.' },
+    { q: 'Was ist die wichtigste Nebenwirkung der Statine?', a: 'Myalgien bis Myopathie/Rhabdomyolyse; außerdem Transaminasenanstieg.' },
+    { q: 'Welches Antidot gibt man bei einem anticholinergen Syndrom durch Atropin?', a: 'Physostigmin.' },
+    { q: 'Was ist der „Triple Whammy“ bei Medikamenten, und was droht?', a: 'ACE-Hemmer/Sartan + Diuretikum + NSAR → akutes Nierenversagen.' },
     { q: 'Warum macht ein ACE-Hemmer Reizhusten, ein Sartan aber kaum?', a: 'ACE baut Bradykinin ab. Wird es gehemmt, sammelt sich Bradykinin an. Sartane blockieren nur den AT₁-Rezeptor.' },
     { q: 'Was kontrollieren Sie 1–2 Wochen nach Beginn von Ramipril oder Spironolacton?', a: 'Kalium und Kreatinin (und den Blutdruck).' },
     { q: 'Warum helfen Diuretika kaum gegen Knöchelödeme unter Amlodipin?', a: 'Es ist keine Überwässerung: Weite Arteriolen erhöhen den Druck in den Kapillaren, Flüssigkeit tritt aus. Besser Dosis senken oder ACE-Hemmer/Sartan kombinieren.' },
     { q: 'Warum darf man Betablocker nicht plötzlich absetzen?', a: 'Rebound: Der Körper hat mehr β-Rezeptoren gebildet. Es drohen Tachykardie, Angina und Infarkt. Immer ausschleichen.' },
-    { q: 'Plättchenhemmer oder Antikoagulans bei Vorhofflimmern? Warum?', a: 'Antikoagulans: Das Gerinnsel entsteht durch stehendes Blut im Vorhofohr. ASS schützt nicht ausreichend.' },
+    { q: 'Braucht ein Patient mit Vorhofflimmern einen Plättchenhemmer oder ein Antikoagulans, und warum?', a: 'Antikoagulans: Das Gerinnsel entsteht durch stehendes Blut im Vorhofohr. ASS schützt nicht ausreichend.' },
     { q: 'Welches Antihypertensivum meiden Sie bei Gicht, welches ist günstig?', a: 'Thiazide (und Schleifendiuretika) meiden, sie erhöhen die Harnsäure. Losartan senkt sie leicht.' },
-    { q: 'Wie lange Pause zwischen ACE-Hemmer und Sacubitril/Valsartan? Warum?', a: 'Mindestens 36 Stunden, sonst staut sich Bradykinin und es droht ein Angioödem.' },
-    { q: 'Noradrenalin oder Dobutamin: Wann was?', a: 'Noradrenalin bei zu weiten Gefäßen (septischer Schock), Dobutamin bei zu schwacher Pumpe (kardiogener Schock mit niedrigem Herzzeitvolumen).' }
+    { q: 'Wie lange muss die Pause zwischen ACE-Hemmer und Sacubitril/Valsartan sein, und warum?', a: 'Mindestens 36 Stunden, sonst staut sich Bradykinin und es droht ein Angioödem.' },
+    { q: 'Wann geben Sie im Schock Noradrenalin, wann Dobutamin?', a: 'Noradrenalin bei zu weiten Gefäßen (septischer Schock), Dobutamin bei zu schwacher Pumpe (kardiogener Schock mit niedrigem Herzzeitvolumen).' }
   ],
   pruefung: [
     { q: 'Welche Medikamente bekommt ein Patient nach einem Myokardinfarkt dauerhaft?', a: 'Nach einem Myokardinfarkt bekommt der Patient eine duale Plättchenhemmung aus ASS und Prasugrel oder Ticagrelor für in der Regel zwölf Monate, danach ASS lebenslang. Dazu kommt ein hoch dosiertes Statin mit dem Ziel eines LDL-Cholesterins unter 55 mg/dl. Bei eingeschränkter Pumpfunktion, Hypertonie oder Diabetes gebe ich einen ACE-Hemmer, bei reduzierter EF außerdem einen Betablocker, einen MRA und einen SGLT2-Hemmer. Zusätzlich gehören Nikotinverzicht, Bewegung und eine kardiologische Rehabilitation dazu.' },

@@ -230,15 +230,15 @@ STUDY_CONTENT.add({
     'paCO₂': 'Kohlendioxid-Druck im arteriellen Blut, normal etwa 35–45 mmHg.'
   },
   flashcards: [
-    { q: 'Häufigste Ursache der Hypothyreose in Deutschland?', a: 'Hashimoto-Thyreoiditis (Autoimmunthyreoiditis).' },
-    { q: 'Laborkonstellation der primären manifesten Hypothyreose?', a: 'TSH ↑, fT4 ↓.' },
-    { q: 'Laborkonstellation der latenten Hypothyreose?', a: 'TSH ↑, fT4 normal.' },
+    { q: 'Was ist in Deutschland die häufigste Ursache der Hypothyreose?', a: 'Hashimoto-Thyreoiditis (Autoimmunthyreoiditis).' },
+    { q: 'Wie sind TSH und fT4 bei der primären manifesten Hypothyreose verändert?', a: 'TSH ↑, fT4 ↓.' },
+    { q: 'Wie sind TSH und fT4 bei der latenten Hypothyreose verändert?', a: 'TSH ↑, fT4 normal.' },
     { q: 'Warum ist fT3 zur Diagnose der Hypothyreose wenig geeignet?', a: 'Durch gesteigerte Konversion von T4 zu T3 bleibt fT3 lange normal.' },
-    { q: 'Leitantikörper der Hashimoto-Thyreoiditis?', a: 'TPO-Antikörper (ca. 90 %).' },
-    { q: 'Wie nimmt man Levothyroxin ein?', a: 'Morgens nüchtern, ca. 30 min vor dem Frühstück, Abstand zu Calcium, Eisen, PPI.' },
-    { q: 'Wann wird das TSH nach Dosisänderung kontrolliert?', a: 'Frühestens nach 8 Wochen (ältere Angabe: 6–8 Wochen).' },
+    { q: 'Welcher Antikörper ist typisch für die Hashimoto-Thyreoiditis?', a: 'TPO-Antikörper (ca. 90 %).' },
+    { q: 'Wie nimmt man Levothyroxin ein?', a: 'Morgens nüchtern, ca. 30 min vor dem Frühstück, mit etwa 4 Stunden Abstand zu Calcium, Eisen und Antazida.' },
+    { q: 'Wann kontrolliert man das TSH nach einer Änderung der Levothyroxin-Dosis?', a: 'Frühestens nach 8 Wochen (ältere Angabe: 6–8 Wochen).' },
     { q: 'Ab welchem TSH wird eine latente Hypothyreose in der Regel behandelt?', a: 'TSH > 10 mU/l (bis 75 Jahre; darüber ist bis TSH < 20 mU/l Verzicht möglich, in der Schwangerschaft Einzelfallentscheidung).' },
-    { q: 'Leitsymptome des Myxödemkomas?', a: 'Hypothermie, Bewusstseinsstörung, Hypoventilation/Hyperkapnie, Bradykardie, Hyponatriämie.' },
+    { q: 'Welche Leitsymptome hat das Myxödemkoma?', a: 'Hypothermie, Bewusstseinsstörung, Hypoventilation/Hyperkapnie, Bradykardie, Hyponatriämie.' },
     { q: 'Was gibt man beim Myxödemkoma vor Levothyroxin?', a: 'Hydrocortison i. v.' },
     { q: 'Wie dosiert man Levothyroxin bei älteren KHK-Patienten?', a: 'Einschleichend, z. B. 12,5–25 µg/d, langsame Steigerung.' },
     { q: 'Warum steigt das TSH bei der primären Hypothyreose?', a: 'Die negative Rückkopplung fällt weg: Wenig fT4 bremst die Hypophyse nicht mehr.' },
@@ -246,9 +246,9 @@ STUDY_CONTENT.add({
     { q: 'Ab welchem TSH gilt der Wert bei einem 85-Jährigen als erhöht?', a: 'Über 6,0 mU/l (18–70 Jahre über 4,0; bis 80 Jahre über 5,0).' },
     { q: 'Welcher Wert steuert die Therapie bei zentraler Hypothyreose?', a: 'fT4, nicht TSH.' },
     { q: 'Warum wird beim Myxödemkoma nur passiv erwärmt?', a: 'Aktive Wärme weitet die Hautgefäße, der Blutdruck kann zusammenbrechen.' },
-    { q: 'TSH bleibt trotz ausreichender Dosis hoch – woran denken Sie zuerst?', a: 'An Einnahmefehler: vergessene Tabletten, Einnahme mit Frühstück, Eisen oder Calcium; danach an Zöliakie oder Autoimmungastritis.' },
+    { q: 'Das TSH bleibt trotz ausreichender Levothyroxin-Dosis hoch. Woran denken Sie zuerst?', a: 'An Einnahmefehler: vergessene Tabletten, Einnahme mit Frühstück, Eisen oder Calcium; danach an Zöliakie oder Autoimmungastritis.' },
     { q: 'Welche Medikamente beeinflussen sich mit Levothyroxin?', a: 'Phenytoin, Carbamazepin, Rifampicin und Östrogene erhöhen den Bedarf. Levothyroxin verstärkt Phenprocoumon (INR kontrollieren) und kann den Insulinbedarf erhöhen.' },
-    { q: 'Warum vor einem Statin das TSH bestimmen?', a: 'Eine Hypothyreose erhöht das LDL und macht Muskeln empfindlicher für Statine; mit Levothyroxin sinkt das LDL oft von selbst.' },
+    { q: 'Warum bestimmt man vor Beginn eines Statins das TSH?', a: 'Eine Hypothyreose erhöht das LDL und macht Muskeln empfindlicher für Statine; mit Levothyroxin sinkt das LDL oft von selbst.' },
     { q: 'Welche Zeichen hat ein Neugeborenes mit Hypothyreose?', a: 'Oft zunächst keine; sonst Trinkschwäche, schlaffe Muskeln, verlängerter Ikterus, Obstipation, Nabelhernie.' }
   ],
   pruefung: [
@@ -275,7 +275,7 @@ STUDY_CONTENT.add({
     }
   },
   mcqs: [
-    { q: 'Patientin nach Hypophysen-OP: TSH 1,2 mU/l (normal), fT4 deutlich erniedrigt. Interpretation?', options: ['Euthyreose', 'Latente primäre Hypothyreose', 'Zentrale (sekundäre) Hypothyreose', 'Laborfehler, keine Konsequenz'], answer: 2, explain: 'A falsch: fT4 ist erniedrigt. B falsch: bei primärer Hypothyreose wäre TSH erhöht. C richtig: niedriges fT4 mit inadäquat normalem TSH spricht für eine zentrale Hypothyreose; Therapiesteuerung dann über fT4. D falsch: die Konstellation ist typisch nach Hypophysen-OP und muss behandelt werden (vorher Cortisolachse prüfen).' },
+    { q: 'Eine Patientin hat nach einer Hypophysen-OP ein TSH von 1,2 mU/l (normal) und ein deutlich erniedrigtes fT4. Was liegt vor?', options: ['Euthyreose', 'Latente primäre Hypothyreose', 'Zentrale (sekundäre) Hypothyreose', 'Laborfehler, keine Konsequenz'], answer: 2, explain: 'A falsch: fT4 ist erniedrigt. B falsch: bei primärer Hypothyreose wäre TSH erhöht. C richtig: niedriges fT4 mit inadäquat normalem TSH spricht für eine zentrale Hypothyreose; Therapiesteuerung dann über fT4. D falsch: die Konstellation ist typisch nach Hypophysen-OP und muss behandelt werden (vorher Cortisolachse prüfen).' },
     { q: 'Eine beschwerdefreie 79-jährige Frau hat in zwei Messungen ein TSH von 7,2 mU/l, fT4 ist normal. Was ist richtig?', options: ['Levothyroxin 100 µg täglich', 'Keine Therapie, TSH in 6 bis 12 Monaten kontrollieren', 'TPO-Antikörper alle 3 Monate', 'Szintigraphie', 'Radiojodtherapie'], answer: 1, explain: 'B richtig: latente Hypothyreose mit TSH unter 10 mU/l, keine Beschwerden, hohes Alter. A falsch: Eine volle Dosis bringt keinen Nutzen und kann Vorhofflimmern auslösen; richtig wäre Beobachten. C falsch: Antikörper werden höchstens einmal bestimmt, ihr Verlauf ändert nichts. D falsch: Die Szintigraphie klärt Knoten und Überfunktion. E falsch: Radiojod zerstört Schilddrüsengewebe und behandelt die Überfunktion. Merkhilfe: Unter 10 und ohne Beschwerden – abwarten.' },
     { q: 'Eine 82-jährige Patientin ist schläfrig, Temperatur 33,1 °C, Puls 42/min, Blutdruck 85/50 mmHg, paCO₂ 68 mmHg. Am Hals sehen Sie eine alte Operationsnarbe. Was geben Sie zuerst als Hormontherapie?', options: ['Levothyroxin als Tablette', 'Levothyroxin i. v. ohne weitere Hormone', 'Hydrocortison i. v., danach Levothyroxin i. v.', 'Thiamazol i. v.', 'Trijodthyronin und eine Heizdecke'], answer: 2, explain: 'C richtig: Verdacht auf Myxödemkoma. Eine Nebennierenschwäche kann mitbestehen, darum kommt Hydrocortison vor dem Schilddrüsenhormon; parallel wird die Atmung unterstützt. A falsch: Der Darm nimmt im Koma zu wenig auf, richtig ist i. v. B falsch: Ohne Cortisolschutz droht eine Addison-Krise. D falsch: Thiamazol bremst die Schilddrüse und gehört zur Überfunktion. E falsch: T3 belastet das Herz, aktives Wärmen senkt den Blutdruck. Merkhilfe: erst C wie Cortisol, dann T wie Thyroxin.' },
     { q: 'Ein Patient nimmt 125 µg Levothyroxin. Das TSH war stabil bei 2,1 mU/l und beträgt jetzt 11 mU/l. Seit zwei Monaten nimmt er morgens zusätzlich Eisentabletten. Was tun Sie zuerst?', options: ['Dosis verdoppeln', 'Einnahme trennen und TSH nach etwa 8 Wochen kontrollieren', 'Auf T3 umstellen', 'Levothyroxin absetzen'], answer: 1, explain: 'B richtig: Eisen bindet Levothyroxin im Darm. Mit etwa vier Stunden Abstand wirkt die alte Dosis meist wieder. A falsch: Endet die Eisentherapie, wäre er stark überdosiert; Änderungen erfolgen in Schritten von 12,5–25 µg. C falsch: T3 löst das Problem nicht und belastet das Herz. D falsch: Er braucht das Hormon. Merkhilfe: Neues TSH-Problem → erst nach neuen Tabletten fragen.' },

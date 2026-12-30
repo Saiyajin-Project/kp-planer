@@ -111,7 +111,7 @@ STUDY_CONTENT.add({
 <p><b>Spätfolgen:</b> eitriger Erguss (Empyem) nach nicht entleertem Blut, Schmerzen über Monate, übersehener Zwerchfellriss mit eingeklemmtem Darm noch nach Jahren.</p>
 <p class="kt"><b>Merke:</b> Neue Luftnot nach Thoraxtrauma: zuerst Hand und Stethoskop, dann das Gerät. Sinkt dabei der Blutdruck, denken Sie zuerst an Spannung, dann an Blutung.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> stumpf oder penetrierend → ABCDE → lebensbedrohliche Verletzungen nennen → eFAST, CT, EKG und Troponin → Drainage, Analgesie, selten Operation → Überwachung.</p>
-<ul><li>„Was ist ein instabiler Thorax?“ – Definition, paradoxe Atmung, Gefahr für die Atmung.</li><li>„Wo reißt die Aorta?“ – am Isthmus, hinter dem Abgang der linken Armarterie.</li><li>„Warum ist das Zwerchfell meist links gerissen?“ – rechts schützt die Leber.</li><li>„Röntgenbild: Was sehen Sie?“ – Seite, welche Rippen, Pneumothorax, Erguss, Emphysem, Mediastinum.</li></ul>
+<ul><li>„Was ist ein instabiler Thorax?“ – Definition, paradoxe Atmung, Gefahr für die Atmung.</li><li>„Wo reißt die Aorta?“ – am Isthmus, direkt nach dem Abgang der linken A. subclavia.</li><li>„Warum ist das Zwerchfell meist links gerissen?“ – rechts schützt die Leber.</li><li>„Röntgenbild: Was sehen Sie?“ – Seite, welche Rippen, Pneumothorax, Erguss, Emphysem, Mediastinum.</li></ul>
 <p><b>Typische Fehler:</b> Röntgen vor der Entlastung, Messer herausziehen, Bauchorgane vergessen, Analgesie nur nebenbei erwähnen, Rippenbrüche beim alten Menschen nach Hause schicken.</p>
 <p class="kt"><b>Merke:</b> In einem Satz: Spannung lösen, Blut ableiten, Schmerz nehmen, Begleitverletzungen suchen und die Lunge überwachen.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ABCDE</dt><dd>Airway, Breathing, Circulation, Disability, Exposure</dd><dt>COPD</dt><dd>chronisch obstruktive Lungenerkrankung</dd><dt>CT</dt><dd>Computertomographie</dd><dt>eFAST</dt><dd>erweiterter Ultraschall beim Unfallpatienten (extended Focused Assessment with Sonography for Trauma)</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>ICR</dt><dd>Interkostalraum</dd><dt>i. v.</dt><dd>intravenös</dd><dt>OP</dt><dd>Operation, Operationssaal</dd><dt>PEEP</dt><dd>positiver Druck am Ende der Ausatmung</dd><dt>SpO₂</dt><dd>Sauerstoffsättigung am Finger</dd><dt>TEVAR</dt><dd>Stentprothese der Brustaorta (Thoracic Endovascular Aortic Repair)</dd></dl>` }
@@ -221,20 +221,20 @@ STUDY_CONTENT.add({
     'Bronchoskopie': 'Spiegelung der Atemwege mit einem dünnen Schlauch. Zeigt den Riss in Luftröhre oder Bronchus.'
   },
   flashcards: [
-    { q: 'Definition Rippenserienfraktur?', a: 'Fraktur von ≥ 3 benachbarten Rippen auf einer Seite.' },
+    { q: 'Wie ist eine Rippenserienfraktur definiert?', a: 'Fraktur von ≥ 3 benachbarten Rippen auf einer Seite.' },
     { q: 'Was ist ein instabiler Thorax (flail chest)?', a: 'Mehrere benachbarte Rippen jeweils an ≥ 2 Stellen gebrochen → frei bewegliches Segment mit paradoxer Atmung.' },
-    { q: 'Häufigste Lokalisation der traumatischen Aortenruptur?', a: 'Aortenisthmus distal des Abgangs der A. subclavia sinistra.' },
-    { q: 'Therapie der Wahl bei traumatischer Aortenruptur heute?', a: 'Endovaskuläre Stentprothese (TEVAR).' },
+    { q: 'Wo reißt die Aorta bei einer traumatischen Aortenruptur am häufigsten?', a: 'Aortenisthmus distal des Abgangs der A. subclavia sinistra.' },
+    { q: 'Was ist heute die Therapie der Wahl bei traumatischer Aortenruptur?', a: 'Endovaskuläre Stentprothese (TEVAR).' },
     { q: 'Wo legt man eine Thoraxdrainage beim Trauma?', a: '4./5. ICR vordere bis mittlere Axillarlinie, am Oberrand der Rippe.' },
-    { q: 'Beck-Trias der Perikardtamponade?', a: 'Hypotonie, gestaute Halsvenen, leise Herztöne.' },
+    { q: 'Welche drei Zeichen gehören zur Beck-Trias der Perikardtamponade?', a: 'Hypotonie, gestaute Halsvenen, leise Herztöne.' },
     { q: 'Welche Seite ist bei der traumatischen Zwerchfellruptur meist betroffen und warum?', a: 'Links – rechts schützt die Leber.' },
-    { q: 'Wie schließt man eine relevante Contusio cordis aus?', a: 'Normales EKG und normales Troponin.' },
-    { q: 'Woran denken Sie bei Fraktur der unteren Rippen?', a: 'Leber- bzw. Milzverletzung (Sonographie/CT Abdomen).' },
-    { q: 'Hinweis auf Tracheobronchialruptur?', a: 'Massives Haut-/Mediastinalemphysem und persistierende Luftleckage trotz Thoraxdrainage.' },
+    { q: 'Wie schließt man nach einem Thoraxtrauma eine relevante Herzprellung (Contusio cordis) aus?', a: 'Normales EKG und normales Troponin.' },
+    { q: 'Woran denken Sie bei Frakturen der unteren Rippen (9.–12.)?', a: 'Leber- bzw. Milzverletzung (Sonographie/CT Abdomen).' },
+    { q: 'Welche Befunde weisen nach einem Thoraxtrauma auf einen Riss von Luftröhre oder Bronchus (Tracheobronchialruptur) hin?', a: 'Massives Haut-/Mediastinalemphysem und persistierende Luftleckage trotz Thoraxdrainage.' },
     { q: 'Warum kann aus einem einfachen Rippenbruch eine Pneumonie werden?', a: 'Schmerz → flache Atmung, kein Husten → Sekret bleibt liegen → Atelektase → Infektion.' },
     { q: 'Warum überwacht man eine Lungenkontusion auch bei gutem Anfangsbefund?', a: 'Blut und Ödem in den Alveolen nehmen über Stunden zu, die Sättigung sinkt verzögert.' },
-    { q: 'Schock nach Thoraxtrauma: Was sagen die Halsvenen?', a: 'Leer: Blutung. Gestaut: Spannungspneumothorax oder Perikardtamponade. Bei großem Blutverlust kann die Stauung fehlen.' },
-    { q: 'Welche Drainagegröße beim Hämatothorax nach S3 2022?', a: 'Instabil 24–32 Charrière, stabil ab 14 Charrière.' },
+    { q: 'Was sagen die Halsvenen über die Ursache eines Schocks nach Thoraxtrauma?', a: 'Leer: Blutung. Gestaut: Spannungspneumothorax oder Perikardtamponade. Bei großem Blutverlust kann die Stauung fehlen.' },
+    { q: 'Welche Größe der Thoraxdrainage wählt man beim Hämatothorax (S3-Leitlinie 2022)?', a: 'Instabil 24–32 Charrière, stabil ab 14 Charrière.' },
     { q: 'Ein Messer steckt im Brustkorb. Was tun Sie?', a: 'Stecken lassen und fixieren, Entfernung erst im OP: Es kann ein Gefäß abdichten.' },
     { q: 'Wann versorgt man eine traumatische Aortenverletzung, wenn sie stabil ist?', a: 'Mit Stentprothese (TEVAR), möglichst erst nach den ersten 24 Stunden.' },
     { q: 'Wer muss einen Patienten nach Arbeitsunfall sehen?', a: 'Ein Durchgangsarzt; Kostenträger ist die gesetzliche Unfallversicherung.' }

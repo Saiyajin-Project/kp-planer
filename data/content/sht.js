@@ -40,7 +40,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Bruch</th><th>Zeichen</th></tr>
 <tr><td>vorn (frontobasal)</td><td>Brillen- oder Monokelhämatom, klare Flüssigkeit aus der Nase, Riechverlust</td></tr>
 <tr><td>seitlich (Felsenbein)</td><td>Bluterguss hinter dem Ohr, Blut oder Liquor aus dem Ohr, Hörverlust, Gesichtslähmung</td></tr></table>
-<p><b>Einklemmung:</b> Oben drückt der Schläfenlappen auf den Augennerv: Pupille weit, Patient bewusstlos. Unten drückt das Kleinhirn auf das Atemzentrum: Atemstillstand.</p>
+<p><b>Einklemmung:</b> Oben drückt der Schläfenlappen auf den Augenmuskelnerv (N. oculomotorius): Pupille weit, Patient bewusstlos. Unten drückt das Kleinhirn auf das Atemzentrum: Atemstillstand.</p>
 <p class="kt"><b>Merke:</b> Gefährlich ist die Richtung: Wer nach einem Kopftrauma schläfriger wird, hat Hirndruck, bis das Gegenteil bewiesen ist.</p>
 <p class="kt"><b>Merke:</b> Brillenhämatom, Battle-Zeichen oder Liquor aus Nase und Ohr = Schädelbasisbruch. Dann keinen Schlauch durch die Nase schieben.</p>` },
     { h: '5. Anamnese', html: `<p>Fragen Sie den Patienten und zusätzlich Zeugen, Angehörige oder Rettungsdienst (Fremdanamnese).</p>
@@ -216,7 +216,7 @@ STUDY_CONTENT.add({
     'Otoliquorrhö': 'Hirnwasser läuft aus dem Ohr (Rhinoliquorrhö = aus der Nase). Nicht tamponieren und keine Sonde durch die Nase schieben.',
     'β2-Transferrin': 'Eiweiß, das fast nur im Hirnwasser vorkommt. Ist es im Nasensekret, läuft Liquor aus. Der Zuckertest ist dafür zu ungenau.',
     'Hämatotympanon': 'Blut hinter dem Trommelfell, in der Ohrspiegelung dunkelblau. Weist auf einen Bruch des Felsenbeins hin.',
-    'transtentorielle': 'Durch den Schlitz im Tentorium (Kleinhirnzelt) hindurch. Der Schläfenlappen drückt dort auf Augennerv und Mittelhirn.',
+    'transtentorielle': 'Durch den Schlitz im Tentorium (Kleinhirnzelt) hindurch. Der Schläfenlappen drückt dort auf den Augenmuskelnerv (N. oculomotorius) und das Mittelhirn.',
     'Mydriasis': 'Weite Pupille. Einseitig weit und lichtstarr nach Kopfverletzung heißt: Einklemmung droht, sofort CT und Neurochirurgie.',
     'Streck-/Beugesynergismen': 'Unwillkürliche Haltung auf Schmerz: Arme gebeugt oder alle Glieder gestreckt. Der Hirnstamm ist gestört; Strecken ist das schlechtere Zeichen.',
     'Foramen magnum': 'Großes Loch in der Schädelbasis, durch das das Rückenmark austritt. Werden die Kleinhirntonsillen hineingedrückt, fallen Atmung und Kreislauf aus.',
@@ -266,24 +266,24 @@ STUDY_CONTENT.add({
     'HNO': 'Hals-Nasen-Ohren-Heilkunde. Sie wird bei Brüchen der Schädelbasis mit Liquorfluss oder Hörverlust hinzugezogen.'
   },
   flashcards: [
-    { q: 'Einteilung des SHT nach GCS?', a: 'Leicht 13–15, mittelschwer 9–12, schwer ≤ 8.' },
-    { q: 'Maximale Punktzahlen der GCS-Komponenten?', a: 'Augen 4, Sprache 5, Motorik 6 (gesamt 3–15).' },
+    { q: 'Wie teilt man das Schädel-Hirn-Trauma (SHT) nach der Glasgow Coma Scale (GCS) ein?', a: 'Leicht 13–15, mittelschwer 9–12, schwer ≤ 8.' },
+    { q: 'Wie viele Punkte gibt es in der Glasgow Coma Scale (GCS) höchstens für Augen, Sprache und Motorik?', a: 'Augen 4, Sprache 5, Motorik 6 (gesamt 3–15).' },
     { q: 'Was unterscheidet ein offenes von einem geschlossenen SHT?', a: 'Beim offenen SHT ist die Dura verletzt.' },
-    { q: 'Zeichen der Schädelbasisfraktur?', a: 'Brillen-/Monokelhämatom, Battle-Zeichen, Rhino-/Otoliquorrhö, Hämatotympanon.' },
-    { q: 'Wie weist man Liquor im Nasensekret nach?', a: 'β2-Transferrin.' },
-    { q: 'Zeichen der oberen Einklemmung?', a: 'Ipsilaterale Mydriasis, Bewusstseinsverlust, Streck-/Beugesynergismen.' },
+    { q: 'Welche klinischen Zeichen sprechen für eine Schädelbasisfraktur?', a: 'Brillen-/Monokelhämatom, Battle-Zeichen, Rhino-/Otoliquorrhö, Hämatotympanon.' },
+    { q: 'Mit welchem Laborwert weist man Liquor im Nasensekret nach?', a: 'Mit β2-Transferrin; es kommt im Liquor, aber nicht im normalen Nasensekret vor.' },
+    { q: 'Welche Zeichen hat die obere (transtentorielle) Einklemmung bei Hirndruck?', a: 'Ipsilaterale Mydriasis, Bewusstseinsverlust, Streck-/Beugesynergismen.' },
     { q: 'Was ist der Cushing-Reflex?', a: 'Hypertonie + Bradykardie (+ unregelmäßige Atmung) bei steigendem Hirndruck.' },
-    { q: 'Ziel-paCO₂ beim beatmeten SHT-Patienten?', a: 'Normokapnie, ca. 35–40 mmHg.' },
+    { q: 'Welcher paCO₂-Zielwert gilt beim beatmeten Patienten mit schwerem Schädel-Hirn-Trauma?', a: 'Normokapnie, ca. 35–40 mmHg.' },
     { q: 'Sind Glukokortikoide beim SHT indiziert?', a: 'Nein – sie erhöhen die Letalität (CRASH-Studie).' },
-    { q: 'Ab welchem GCS wird intubiert?', a: 'GCS ≤ 8 (Schutzreflexe gefährdet).' },
+    { q: 'Ab welchem GCS-Wert wird ein Patient mit Schädel-Hirn-Trauma intubiert?', a: 'GCS ≤ 8 (Schutzreflexe gefährdet).' },
     { q: 'Wie berechnet man den Hirndurchblutungsdruck (CPP)?', a: 'Mittlerer arterieller Druck minus Hirndruck (ICP). Ziel beim schweren SHT etwa 60–70 mmHg.' },
-    { q: 'Unterschied zwischen Primär- und Sekundärschaden?', a: 'Primär: entsteht im Moment des Unfalls, nicht mehr beeinflussbar. Sekundär: durch Sauerstoffmangel, Schock, Schwellung oder Blutung danach, vermeidbar.' },
+    { q: 'Worin unterscheiden sich Primär- und Sekundärschaden beim Schädel-Hirn-Trauma?', a: 'Primär: entsteht im Moment des Unfalls, nicht mehr beeinflussbar. Sekundär: durch Sauerstoffmangel, Schock, Schwellung oder Blutung danach, vermeidbar.' },
     { q: 'Welcher systolische Blutdruck soll beim erwachsenen SHT-Patienten mindestens erreicht werden?', a: '110 mmHg (S3-Leitlinie Polytrauma 2022).' },
     { q: 'Warum hält man den Blutdruck beim schweren SHT nicht bewusst niedrig wie bei anderen Blutungen?', a: 'Weil der Hirndruck erhöht ist und das Gehirn sonst zu wenig Durchblutungsdruck bekommt.' },
-    { q: 'Was ist ein Contrecoup?', a: 'Hirnquetschung gegenüber der Stoßstelle, weil das Gehirn an der anderen Seite des Schädels anprallt.' },
-    { q: 'Wann erfolgt nach auffälligem ersten CT oder bei bewusstlosen Patienten das Kontroll-CT?', a: 'Innerhalb von 8 Stunden, bei Verschlechterung sofort.' },
-    { q: 'Warum keine Magensonde durch die Nase bei Verdacht auf Schädelbasisbruch?', a: 'Sie kann durch den Bruch in das Gehirn gelangen. Man legt sie durch den Mund.' },
-    { q: 'CT fast normal, Patient bleibt nach Hochgeschwindigkeitsunfall tief bewusstlos: Verdacht und nächste Untersuchung?', a: 'Diffuse axonale Schädigung; MRT, sobald der Patient stabil ist.' },
+    { q: 'Was ist beim Schädel-Hirn-Trauma ein Contrecoup?', a: 'Hirnquetschung gegenüber der Stoßstelle, weil das Gehirn an der anderen Seite des Schädels anprallt.' },
+    { q: 'Wann folgt nach einem Schädel-Hirn-Trauma das Kontroll-CT, wenn das erste CT auffällig oder der Patient bewusstlos ist?', a: 'Innerhalb von 8 Stunden, bei Verschlechterung sofort.' },
+    { q: 'Warum legt man bei Verdacht auf Schädelbasisbruch keine Magensonde durch die Nase?', a: 'Sie kann durch den Bruch in das Gehirn gelangen. Man legt sie durch den Mund.' },
+    { q: 'Ein Patient bleibt nach einem schnellen Unfall tief bewusstlos, das CT ist fast normal. Woran denken Sie, was folgt?', a: 'Diffuse axonale Schädigung; MRT, sobald der Patient stabil ist.' },
     { q: 'Welche Warnzeichen nennen Sie bei der Entlassung nach leichtem SHT?', a: 'Stärkerer Kopfschmerz, Erbrechen, Schläfrigkeit, Verwirrtheit, Krampfanfall, Lähmung oder Sehstörung: sofort zurückkommen.' },
     { q: 'Soll jeder SHT-Patient Tranexamsäure bekommen?', a: 'Nein. Nur bei lebensbedrohlicher Blutung oder Schock (oder nachgewiesener Hyperfibrinolyse), Beginn innerhalb von 3 Stunden.' }
   ],
@@ -296,7 +296,7 @@ STUDY_CONTENT.add({
     { q: 'Was bedeutet klare Flüssigkeit aus der Nase nach einem Autounfall?', a: 'Ich vermute eine Liquorfistel bei frontobasaler Schädelfraktur. Damit ist die harte Hirnhaut verletzt, es ist also ein offenes SHT, und Keime können eine Meningitis auslösen. Ich lasse β2-Transferrin im Sekret bestimmen und veranlasse ein CT mit Dünnschicht der Schädelbasis. Der Patient soll nicht schnäuzen oder pressen, und ich lege keine Sonde durch die Nase. Ich ziehe Neurochirurgie und HNO hinzu. Vorbeugende Antibiotika sind nicht gut belegt, bei Fieber oder Nackensteife handle ich aber sofort wie bei Meningitis.' }
   ],
   mcqs: [
-    { q: 'Ein Patient öffnet die Augen auf Schmerzreiz, gibt unverständliche Laute von sich und zeigt eine gezielte Schmerzabwehr. GCS?', options: ['7', '8', '9', '10'], answer: 2, explain: 'C richtig: Augen auf Schmerz 2 + Laute 2 + gezielte Abwehr 5 = 9, also mittelschwer. A falsch: 7 erhält, wer die Motorik als Beugen (3) zählt. B falsch: 8 entsteht mit ungezielter Abwehr (4); hier greift die Hand aber gezielt zum Reiz. D falsch: 10 entsteht, wenn man Augen auf Ansprache (3) zählt. Merkhilfe: Jede Reihe einzeln laut nennen, dann addieren.' },
+    { q: 'Ein Patient öffnet die Augen auf Schmerzreiz, gibt unverständliche Laute von sich und zeigt eine gezielte Schmerzabwehr. Wie hoch ist der GCS-Wert?', options: ['7', '8', '9', '10'], answer: 2, explain: 'C richtig: Augen auf Schmerz 2 + Laute 2 + gezielte Abwehr 5 = 9, also mittelschwer. A falsch: 7 erhält, wer die Motorik als Beugen (3) zählt. B falsch: 8 entsteht mit ungezielter Abwehr (4); hier greift die Hand aber gezielt zum Reiz. D falsch: 10 entsteht, wenn man Augen auf Ansprache (3) zählt. Merkhilfe: Jede Reihe einzeln laut nennen, dann addieren.' },
     { q: 'Welche Maßnahme ist beim schweren SHT nicht empfohlen?', options: ['Oberkörperhochlagerung 30°', 'Gabe von Dexamethason', 'Normoventilation', 'Osmotherapie bei erhöhtem Hirndruck'], answer: 1, explain: 'B ist die gesuchte Antwort: Glukokortikoide erhöhen beim SHT die Sterblichkeit (CRASH-Studie); sie helfen nur beim Ödem um einen Tumor. A wird empfohlen: Venöses Blut fließt besser ab. C wird empfohlen: Normales CO₂ hält die Hirngefäße normal weit. D wird empfohlen: Sie zieht Wasser aus dem Gehirn. Merkhilfe: Kortison für den Tumor, nicht für das Trauma.' },
     { q: 'Ein 45-Jähriger riecht nach Alkohol (1,8 Promille), GCS 13, Platzwunde an der Stirn. Bestes Vorgehen?', options: ['Ausschlafen lassen und morgens untersuchen', 'Blutzucker messen und natives CT veranlassen', 'Diazepam gegen die Unruhe geben', 'Nach Wundnaht mit dem Taxi entlassen'], answer: 1, explain: 'B richtig: GCS unter 15 nach Kopfverletzung ist ein Grund für ein CT, Unterzucker ist bei Alkohol häufig. A falsch: Eine Blutung bleibt so bis zum Morgen unerkannt. C falsch: Es verschleiert die Bewusstseinslage und dämpft die Atmung. D falsch: Er ist nicht wach und nicht beaufsichtigt. Merkhilfe: Erst Zucker und CT, dann Rausch.' },
     { q: 'Schweres SHT, mittlerer arterieller Druck 70 mmHg, Hirndruck 30 mmHg. Was stimmt?', options: ['CPP 100 mmHg, alles in Ordnung', 'CPP 40 mmHg: Hirndruck senken und Blutdruck anheben', 'Blutdruck senken, weil es blutet', 'Hyperventilation über 24 Stunden'], answer: 1, explain: 'B richtig: 70 − 30 = 40 mmHg, Ziel sind etwa 60–70 mmHg. A falsch: Man zieht ab, man addiert nicht. C falsch: Dann sinkt die Hirndurchblutung weiter. D falsch: Dauerhaft enge Gefäße verursachen einen Infarkt. Merkhilfe: Was ankommt = Druck vom Herzen minus Druck im Kopf.' },

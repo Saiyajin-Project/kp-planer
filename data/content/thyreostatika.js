@@ -204,29 +204,29 @@ STUDY_CONTENT.add({
     'Jodkontrastmittel': 'Jodhaltige Flüssigkeit für CT und Gefäßdarstellung. Eine Gabe enthält viel mehr Jod als der Tagesbedarf und kann bei Autonomie eine Überfunktion auslösen. Darum vor dem CT nach der Schilddrüse fragen.'
   },
   flashcards: [
-    { q: 'Zielenzym von Thiamazol?', a: 'Thyreoperoxidase.' },
-    { q: 'Gefährlichste Nebenwirkung der Thionamide?', a: 'Agranulozytose.' },
-    { q: 'Wirkmechanismus von Perchlorat?', a: 'Hemmung der Jodidaufnahme über den Natrium-Jodid-Symporter.' },
-    { q: 'Thyreostatikum im 1. Trimenon?', a: 'Propylthiouracil (Thiamazol dort teratogen).' },
+    { q: 'Welches Enzym der Schilddrüse hemmt Thiamazol?', a: 'Thyreoperoxidase.' },
+    { q: 'Was ist die gefährlichste Nebenwirkung der Thionamide (z. B. Thiamazol)?', a: 'Agranulozytose.' },
+    { q: 'Wie wirkt Perchlorat an der Schilddrüse?', a: 'Hemmung der Jodidaufnahme über den Natrium-Jodid-Symporter.' },
+    { q: 'Welches Thyreostatikum gibt man bei Hyperthyreose im ersten Schwangerschaftsdrittel?', a: 'Propylthiouracil (Thiamazol dort teratogen).' },
     { q: 'Welches Thyreostatikum hemmt zusätzlich die T4→T3-Konversion?', a: 'Propylthiouracil.' },
     { q: 'Warum kann unter Thiamazol eine Struma wachsen?', a: 'Überdosierung → Hypothyreose → TSH↑ → Wachstumsreiz.' },
-    { q: 'Therapie der Amiodaron-induzierten Hyperthyreose Typ 2?', a: 'Glucocorticoide (Prednisolon).' },
-    { q: 'Prophylaxe vor jodhaltigem KM bei Autonomie?', a: 'Natriumperchlorat (± Thiamazol).' },
+    { q: 'Womit behandelt man eine Hyperthyreose Typ 2 durch Amiodaron (Entzündung der Schilddrüse)?', a: 'Glucocorticoide (Prednisolon).' },
+    { q: 'Was gibt man bei Schilddrüsenautonomie vorbeugend vor jodhaltigem Kontrastmittel?', a: 'Natriumperchlorat (± Thiamazol).' },
     { q: 'Warum wirken Thionamide nach Kontrastmittelgabe schlechter?', a: 'Die Jodbelastung füllt das Hormonlager und schwächt die Peroxidase-Hemmung ab.' },
     { q: 'Welches Thionamid wirkt stärker und länger: Thiamazol oder PTU?', a: 'Thiamazol.' },
     { q: 'Warum wirkt Thiamazol erst nach 1–2 Wochen?', a: 'Es stoppt nur die Neubildung; der Hormonvorrat der Drüse läuft weiter aus.' },
-    { q: 'Neutrophilen-Grenze der Agranulozytose?', a: 'Unter 500/µl.' },
+    { q: 'Unter welchem Neutrophilenwert spricht man von einer Agranulozytose?', a: 'Unter 500/µl.' },
     { q: 'Wie häufig ist eine Agranulozytose unter Thiamazol, und wann tritt sie meist auf?', a: 'Etwa 0,3–0,6 %, meist in den ersten drei Monaten.' },
     { q: 'Nach welchen Werten dosieren Sie Thiamazol am Anfang?', a: 'Nach fT4 und fT3. Das TSH bleibt oft monatelang niedrig.' },
     { q: 'Agranulozytose unter Thiamazol: Darf man auf PTU wechseln?', a: 'Nein. Alle Thionamide sind dann verboten, sie können dasselbe auslösen.' },
     { q: 'Wie viel Thiamazol entsprechen 15 mg Carbimazol?', a: 'Etwa 10 mg.' },
     { q: 'Warum hilft Thiamazol nicht bei Thyreoiditis de Quervain?', a: 'Die entzündete Drüse verliert fertiges Hormon; es wird nicht zu viel neu gebildet.' },
     { q: 'Warum gibt man vor einer Radiojodtherapie kein Perchlorat?', a: 'Es sperrt die Jodaufnahme, das Radiojod käme nicht in die Schilddrüse.' },
-    { q: 'Warum kein Levothyroxin zum Thyreostatikum in der Schwangerschaft?', a: 'Das Thyreostatikum erreicht das Kind, Levothyroxin kaum: Das Kind bekäme eine Unterfunktion.' },
+    { q: 'Warum gibt man in der Schwangerschaft kein Levothyroxin zusätzlich zum Thyreostatikum?', a: 'Das Thyreostatikum erreicht das Kind, Levothyroxin kaum: Das Kind bekäme eine Unterfunktion.' },
     { q: 'Wie verändert sich die INR unter Phenprocoumon, wenn Thiamazol wirkt?', a: 'Sie sinkt eher, weil Gerinnungsfaktoren langsamer abgebaut werden. Öfter kontrollieren.' },
-    { q: 'Patientin unter PTU mit blutigem Husten und blutigem Urin. Verdacht?', a: 'Medikamentös ausgelöste ANCA-Vaskulitis: PTU stoppen, Niere und ANCA prüfen.' },
+    { q: 'Eine Patientin unter Propylthiouracil (PTU) hat blutigen Husten und blutigen Urin. Woran denken Sie?', a: 'Medikamentös ausgelöste ANCA-Vaskulitis: PTU stoppen, Niere und ANCA prüfen.' },
     { q: 'Warum misst man bei Agranulozytose nicht rektal Fieber?', a: 'Kleine Schleimhautverletzungen lassen Keime ins Blut.' },
-    { q: 'Struma hinter dem Brustbein: Welches Thyreostatikum ist verboten?', a: 'Perchlorat, denn die Drüse kann wachsen und die Luftröhre einengen.' }
+    { q: 'Welches Thyreostatikum ist bei einer Struma hinter dem Brustbein verboten, und warum?', a: 'Perchlorat, denn die Drüse kann wachsen und die Luftröhre einengen.' }
   ],
   pruefung: [
     { q: 'Sie beginnen bei einer Patientin mit Morbus Basedow eine Therapie mit Thiamazol. Worüber klären Sie auf?', a: 'Ich erkläre, dass Thiamazol die Hormonbildung in der Schilddrüse hemmt und die Wirkung erst nach ein bis zwei Wochen eintritt; bis dahin lindert ein Betablocker Herzrasen und Zittern. Die wichtigste seltene Nebenwirkung ist eine Agranulozytose, meist in den ersten drei Monaten. Deshalb muss die Patientin bei Fieber, Halsschmerzen oder Mundschleimhautentzündungen das Medikament sofort absetzen und ein Blutbild machen lassen. Außerdem können Hautausschlag, Gelenkschmerzen, Leberschäden und selten eine Pankreatitis auftreten. Da Thiamazol im ersten Trimenon fruchtschädigend ist, bespreche ich eine sichere Verhütung und das Vorgehen bei Kinderwunsch.' },
@@ -241,7 +241,7 @@ STUDY_CONTENT.add({
     { q: 'Eine 29-Jährige unter Thiamazol 10 mg ist in der 6. Schwangerschaftswoche. fT4 ist noch leicht erhöht. Was tun Sie?', options: ['Rasch auf Propylthiouracil in niedrigster wirksamer Dosis umstellen', 'Thiamazol weitergeben und Levothyroxin ergänzen', 'Radiojodtherapie planen', 'Dauerhaft Perchlorat geben'], answer: 0, explain: 'A richtig: Thiamazol kann im ersten Drittel Fehlbildungen auslösen, Propylthiouracil ist hier weniger riskant. B falsch: Die Kombination braucht mehr Thyreostatikum, das beim Kind eine Unterfunktion macht. C falsch: Radiojod zerstört die kindliche Schilddrüse. D falsch: Es fehlen Erfahrungen in der Schwangerschaft. Merkhilfe: PTU für den Anfang (Propyl = primäres Drittel).' },
     { q: 'Eine 52-Jährige hatte unter Thiamazol eine Agranulozytose. Die Neutrophilen sind wieder normal, die Hyperthyreose besteht weiter. Was ist der beste Weg?', options: ['Thiamazol in halber Dosis', 'Carbimazol', 'Propylthiouracil', 'Endgültige Therapie mit Radiojod oder Operation, bis dahin Betablocker'], answer: 3, explain: 'D richtig: Kein Thionamid darf mehr gegeben werden, also wird die Ursache endgültig behandelt. A falsch: Auch kleine Dosen können sie wieder auslösen. B falsch: Carbimazol wird im Körper zu Thiamazol. C falsch: Kreuzreaktionen sind möglich. Merkhilfe: einmal Agranulozytose, nie wieder Thionamid.' },
     { q: 'Ein 70-Jähriger mit bekannter Autonomie und latenter Hyperthyreose braucht wegen Verdacht auf Darmverschluss dringend ein CT mit Kontrastmittel. Was ist sinnvoll?', options: ['CT um vier Wochen verschieben', 'Perchlorat möglichst vorher geben, danach weiter, das CT nicht unnötig verzögern', 'Levothyroxin zum Schutz geben', 'Nichts tun, Kontrastmittel enthält kein Jod', 'Vorher eine Radiojodtherapie durchführen'], answer: 1, explain: 'B richtig: Perchlorat sperrt die Jodaufnahme; im Notfall geht das CT vor, und die Gabe folgt sofort danach. A falsch: Ein Darmverschluss kann nicht warten. C falsch: Zusätzliches Hormon schadet. D falsch: Röntgenkontrastmittel enthält sehr viel Jod. E falsch: Sie wirkt erst nach Wochen. Merkhilfe: Tür zu, bevor das Jod kommt.' },
-    { q: 'Eine 38-Jährige unter Thiamazol 30 mg seit drei Monaten friert und ist müde, der Kropf ist größer. TSH 14 mU/l, fT4 erniedrigt. Ursache und Maßnahme?', options: ['Rückfall des Basedow, Dosis erhöhen', 'Schilddrüsenkrebs, sofort operieren', 'Überdosierung, Dosis senken', 'Jodmangel, hochdosiert Jod geben'], answer: 2, explain: 'C richtig: Zu viel Thiamazol macht eine Unterfunktion, das hohe TSH lässt die Drüse wachsen. A falsch: Beim Rückfall wäre das fT4 hoch und das TSH niedrig. B falsch: Der Laborbefund erklärt das Wachstum; ein Ultraschall klärt Knoten. D falsch: Jod kann den Basedow anfachen. Merkhilfe: TSH hoch = Bremse zu fest.' },
+    { q: 'Eine 38-Jährige unter Thiamazol 30 mg seit drei Monaten friert und ist müde, der Kropf ist größer. TSH 14 mU/l, fT4 erniedrigt. Was ist die Ursache, und was tun Sie?', options: ['Rückfall des Basedow, Dosis erhöhen', 'Schilddrüsenkrebs, sofort operieren', 'Überdosierung, Dosis senken', 'Jodmangel, hochdosiert Jod geben'], answer: 2, explain: 'C richtig: Zu viel Thiamazol macht eine Unterfunktion, das hohe TSH lässt die Drüse wachsen. A falsch: Beim Rückfall wäre das fT4 hoch und das TSH niedrig. B falsch: Der Laborbefund erklärt das Wachstum; ein Ultraschall klärt Knoten. D falsch: Jod kann den Basedow anfachen. Merkhilfe: TSH hoch = Bremse zu fest.' },
     { q: 'Eine 45-Jährige nimmt Thiamazol und hat seit heute gürtelförmige Oberbauchschmerzen. Lipase 9-fach erhöht, keine Gallensteine, kein Alkohol. Was gilt?', options: ['Thiamazol stoppen und nie wieder geben', 'Thiamazol pausieren, nach einer Woche neu beginnen', 'Auf Carbimazol wechseln', 'Thiamazol weitergeben, ein Zusammenhang ist unmöglich'], answer: 0, explain: 'A richtig: Eine akute Pankreatitis ist als Nebenwirkung bekannt (Rote-Hand-Brief 2019), eine erneute Gabe ist verboten. B falsch: Beim zweiten Mal kommt die Entzündung oft schneller zurück. C falsch: Carbimazol wird zu Thiamazol. D falsch: Der Zusammenhang ist beschrieben. Merkhilfe: Bauchschmerz unter Thiamazol = Lipase.' }
   ]
 });

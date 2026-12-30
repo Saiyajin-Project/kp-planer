@@ -248,16 +248,16 @@ STUDY_CONTENT.add({
     'Immunfixation': 'Labortest, der ein einzelnes, von einem Zellklon gebildetes Antikörper-Eiweiß nachweist, z. B. beim Multiplen Myelom.'
   },
   flashcards: [
-    { q: 'Grenzen Oligurie und Anurie?', a: 'Oligurie < 500 ml/d, Anurie < 100 ml/d.' },
-    { q: 'Stix: Blut positiv, im Sediment keine Erythrozyten – Ursachen?', a: 'Hämoglobinurie (Hämolyse) oder Myoglobinurie (Rhabdomyolyse).' },
-    { q: 'Welche Erreger bilden kein Nitrit?', a: 'Enterokokken, Staphylokokken (auch Pseudomonas oft negativ).' },
-    { q: 'Was zeigen Akanthozyten und Erythrozytenzylinder?', a: 'Glomeruläre Hämaturie (Glomerulonephritis).' },
-    { q: 'Was zeigen Leukozytenzylinder?', a: 'Pyelonephritis oder interstitielle Nephritis.' },
-    { q: 'Ursachen der sterilen Leukozyturie?', a: 'Urogenitaltuberkulose, Chlamydien, interstitielle Nephritis, anbehandelter HWI.' },
-    { q: 'Nierenschwelle für Glucose?', a: 'Ca. 160–180 mg/dl Blutzucker.' },
-    { q: 'Albuminurie A3?', a: 'Albumin-Kreatinin-Quotient > 300 mg/g.' },
-    { q: 'Was ist der kreatininblinde Bereich?', a: 'Kreatinin steigt erst nach Verlust von ca. 50 % der GFR.' },
-    { q: 'Was erfasst der Protein-Stix nicht?', a: 'Leichtketten (Bence-Jones-Proteine).' },
+    { q: 'Ab welchen Urinmengen pro Tag spricht man von Oligurie und von Anurie?', a: 'Oligurie < 500 ml/d, Anurie < 100 ml/d.' },
+    { q: 'Der Urinstix zeigt Blut, im Sediment sind keine Erythrozyten. Was sind die Ursachen?', a: 'Hämoglobinurie (Hämolyse) oder Myoglobinurie (Rhabdomyolyse).' },
+    { q: 'Bei welchen Erregern eines Harnwegsinfekts bleibt das Nitrit im Stix negativ?', a: 'Enterokokken, Staphylokokken (auch Pseudomonas oft negativ).' },
+    { q: 'Was zeigen Akanthozyten und Erythrozytenzylinder im Urinsediment?', a: 'Glomeruläre Hämaturie (Glomerulonephritis).' },
+    { q: 'Was zeigen Leukozytenzylinder im Urinsediment?', a: 'Pyelonephritis oder interstitielle Nephritis.' },
+    { q: 'Was sind Ursachen einer sterilen Leukozyturie (Leukozyten im Urin, aber kein Keim in der Kultur)?', a: 'Urogenitaltuberkulose, Chlamydien, interstitielle Nephritis, anbehandelter HWI.' },
+    { q: 'Ab welchem Blutzucker erscheint Glucose im Urin (Nierenschwelle)?', a: 'Ca. 160–180 mg/dl Blutzucker.' },
+    { q: 'Welcher Albumin-Kreatinin-Quotient im Urin entspricht der Albuminurie-Kategorie A3?', a: 'Albumin-Kreatinin-Quotient > 300 mg/g.' },
+    { q: 'Was bedeutet „kreatininblinder Bereich“?', a: 'Kreatinin steigt erst nach Verlust von ca. 50 % der GFR.' },
+    { q: 'Welche Eiweiße erfasst der Protein-Stix im Urin nicht?', a: 'Leichtketten (Bence-Jones-Proteine).' },
     { q: 'Ab welcher Menge spricht man von Proteinurie?', a: 'Über 150 mg Eiweiß pro Tag (in zwei Proben bestätigt).' },
     { q: 'Welches Protein zeigt eine tubuläre Proteinurie an?', a: 'α1-Mikroglobulin.' },
     { q: 'Hämaturie nur zu Beginn der Miktion – wo liegt die Blutungsquelle?', a: 'In der Harnröhre (z. B. Urethritis).' },
@@ -265,10 +265,10 @@ STUDY_CONTENT.add({
     { q: 'Was sind die drei Basiswerte jeder Nierendiagnostik?', a: 'Kreatinin mit eGFR, Albumin-Kreatinin-Quotient (ACR) und Urinstatus.' },
     { q: 'Warum muss Urin für die Kultur schnell verarbeitet oder gekühlt werden?', a: 'Bei Zimmertemperatur vermehren sich Keime, die Keimzahl wird falsch hoch. Verarbeitung in 2–4 Stunden, sonst 2–8 °C.' },
     { q: 'Warum schließt ein negativer Protein-Stix ein Myelom nicht aus?', a: 'Er erkennt vor allem Albumin. Freie Leichtketten brauchen einen eigenen Test (Serum-Leichtketten, Immunfixation).' },
-    { q: 'Hämaturie unter Marcumar oder Apixaban: abklären?', a: 'Ja. Der Blutverdünner macht eine Blutungsquelle nur sichtbar; Tumor ausschließen.' },
+    { q: 'Muss man eine Hämaturie unter Marcumar oder Apixaban abklären?', a: 'Ja. Der Blutverdünner macht eine Blutungsquelle nur sichtbar; Tumor ausschließen.' },
     { q: 'Wie sammelt man einen 24-Stunden-Urin?', a: 'Ersten Morgenurin verwerfen, Uhrzeit notieren, danach alles sammeln bis einschließlich zum Urin am nächsten Morgen zur selben Zeit.' },
-    { q: 'Hämaturie mit Gerinnseln und plötzlich kein Urin mehr – Diagnose und erster Schritt?', a: 'Blasentamponade: sofort Urologie, Spülkatheter und Gerinnsel ausspülen.' },
-    { q: 'Akanthozyten und in zwei Wochen verdoppeltes Kreatinin – was droht?', a: 'Rapid-progressive Glomerulonephritis (RPGN): noch am selben Tag Nephrologie, Biopsie und Immunsuppression.' }
+    { q: 'Ein Patient mit Hämaturie und Gerinnseln kann plötzlich keinen Urin mehr lassen. Woran denken Sie, und was tun Sie zuerst?', a: 'Blasentamponade: sofort Urologie, Spülkatheter und Gerinnsel ausspülen.' },
+    { q: 'Im Urin sind Akanthozyten, das Kreatinin hat sich in zwei Wochen verdoppelt. Was droht, und was tun Sie?', a: 'Rapid-progressive Glomerulonephritis (RPGN): noch am selben Tag Nephrologie, Biopsie und Immunsuppression.' }
   ],
 
   pruefung: [

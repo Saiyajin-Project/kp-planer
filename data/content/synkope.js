@@ -84,8 +84,8 @@ STUDY_CONTENT.add({
 <table><tr><th>Untersuchung</th><th>Wann?</th><th>Achtung</th></tr>
 <tr><td><b>Echokardiographie</b></td><td>Systolikum, Herzkrankheit, auffälliges EKG</td><td>Vor der Ergometrie</td></tr>
 <tr><td><b>Ergometrie</b></td><td>Synkope bei oder nach Belastung</td><td>Verboten bei symptomatischer hochgradiger Aortenstenose</td></tr>
-<tr><td><b>Langzeit-EKG</b></td><td>Mindestens wöchentlich</td><td>Beweist nur bei gleichzeitigen Beschwerden</td></tr>
-<tr><td><b>Loop-Recorder</b></td><td>Selten, wiederholt, ungeklärt</td><td>Implantat, bis etwa 3 Jahre</td></tr>
+<tr><td><b>Langzeit-EKG</b></td><td>Beschwerden mindestens einmal pro Woche</td><td>Beweist nur bei gleichzeitigen Beschwerden</td></tr>
+<tr><td><b>Loop-Recorder</b></td><td>Seltene, wiederholte, ungeklärte Synkopen</td><td>Implantat, bis etwa 3 Jahre</td></tr>
 <tr><td><b>Kipptisch</b></td><td>Verdacht auf Reflexsynkope</td><td>Nüchtern, Zugang, Monitor</td></tr>
 <tr><td><b>Karotissinusmassage</b></td><td>Über 40 Jahre, ungeklärt</td><td>Vorher Karotis auskultieren. 10 s je Seite, nie beide gleichzeitig, mit EKG und Blutdruck. Nicht in 3 Monaten nach TIA/Schlaganfall. Positiv: Pause &gt; 3 s oder Abfall &gt; 50 mmHg mit Beschwerden</td></tr>
 <tr><td><b>Elektrophysiologische Untersuchung</b></td><td>Alter Infarkt, bifaszikulärer Block</td><td>Durch Kardiologen</td></tr></table>
@@ -277,25 +277,25 @@ STUDY_CONTENT.add({
     'ASS': 'Acetylsalicylsäure: hemmt die Blutplättchen, erhöht das Risiko für Magenblutungen.'
   },
   flashcards: [
-    { q: 'Häufigste Form der Synkope?', a: 'Reflexsynkope (vasovagal).' },
-    { q: 'Grenzwerte der orthostatischen Hypotonie?', a: 'Abfall systolisch ≥ 20 mmHg oder diastolisch ≥ 10 mmHg oder systolisch < 90 mmHg innerhalb von 3 min Stehen.' },
+    { q: 'Was ist die häufigste Form der Synkope?', a: 'Reflexsynkope (vasovagal).' },
+    { q: 'Ab welchen Blutdruckwerten spricht man von einer orthostatischen Hypotonie?', a: 'Abfall systolisch ≥ 20 mmHg oder diastolisch ≥ 10 mmHg oder systolisch < 90 mmHg innerhalb von 3 min Stehen.' },
     { q: 'Wie unterscheidet sich neurogene von nicht-neurogener orthostatischer Hypotonie im Stehtest?', a: 'Neurogen: Blutdruck fällt, Puls steigt kaum; nicht-neurogen (Volumenmangel): Blutdruck fällt, Puls steigt deutlich.' },
-    { q: 'Positives Ergebnis der Karotissinusmassage?', a: 'Asystolie > 3 s und/oder Blutdruckabfall > 50 mmHg mit Reproduktion der Symptome.' },
-    { q: 'Kontraindikation der Karotissinusmassage?', a: 'Strömungsgeräusch über der Karotis, TIA/Schlaganfall in den letzten 3 Monaten.' },
+    { q: 'Wann ist eine Karotissinusmassage positiv?', a: 'Asystolie > 3 s und/oder Blutdruckabfall > 50 mmHg mit Reproduktion der Symptome.' },
+    { q: 'Wann darf man keine Karotissinusmassage machen?', a: 'Strömungsgeräusch über der Karotis, TIA/Schlaganfall in den letzten 3 Monaten.' },
     { q: 'Welche Untersuchung bekommt jeder Synkopenpatient außer Anamnese und körperlicher Untersuchung?', a: '12-Kanal-EKG (plus Orthostase-Test).' },
     { q: 'Synkope unter körperlicher Belastung – woran denken Sie?', a: 'Kardiale Ursache: Aortenstenose, HOCM, ventrikuläre Arrhythmie.' },
     { q: 'Welche Befunde sprechen für einen epileptischen Anfall statt Synkope?', a: 'Lateraler Zungenbiss, Zuckungen von Beginn an, Dauer > 1 min, postiktale Verwirrtheit, Aura, CK/Laktat ↑.' },
-    { q: 'Diagnostik bei seltenen rezidivierenden unklaren Synkopen?', a: 'Implantierbarer Loop-Recorder.' },
-    { q: 'Medikament bei symptomatischer orthostatischer Hypotonie?', a: 'Midodrin (α1-Agonist), alternativ Fludrocortison.' },
+    { q: 'Mit welchem Gerät klärt man seltene, wiederholte, ungeklärte Synkopen ab?', a: 'Implantierbarer Loop-Recorder.' },
+    { q: 'Welches Medikament gibt man bei symptomatischer orthostatischer Hypotonie, wenn Allgemeinmaßnahmen nicht reichen?', a: 'Midodrin (α1-Agonist), alternativ Fludrocortison.' },
     { q: 'Welche vier Merkmale gehören zur Definition der Synkope?', a: 'Plötzlicher Beginn, kurze Dauer, spontane Erholung, vollständige Erholung – durch globale Minderdurchblutung des Gehirns.' },
-    { q: 'Warum hilft Hinlegen mit erhöhten Beinen?', a: 'Das Blut fließt zurück zum Herzen, Auswurf und Hirndurchblutung steigen.' },
+    { q: 'Warum hilft bei drohender Ohnmacht das Hinlegen mit erhöhten Beinen?', a: 'Das Blut fließt zurück zum Herzen, Auswurf und Hirndurchblutung steigen.' },
     { q: 'Warum kommt es bei Aortenstenose unter Belastung zur Synkope?', a: 'Die Muskelgefäße weiten sich, aber der Auswurf kann durch die enge Klappe nicht steigen: Der Blutdruck fällt.' },
     { q: 'Wann beginnen Zuckungen bei Synkope, wann beim epileptischen Anfall?', a: 'Synkope: erst nach dem Bewusstseinsverlust, kurz. Anfall: gleichzeitig mit dem Bewusstseinsverlust.' },
-    { q: 'Welche Untersuchung kommt bei Belastungssynkope vor der Ergometrie und warum?', a: 'Echokardiographie – bei symptomatischer hochgradiger Aortenstenose ist die Ergometrie kontraindiziert.' },
+    { q: 'Welche Untersuchung kommt nach einer Synkope unter Belastung vor der Ergometrie und warum?', a: 'Echokardiographie – bei symptomatischer hochgradiger Aortenstenose ist die Ergometrie kontraindiziert.' },
     { q: 'Wann ist nach einer Synkope ein cCT nötig?', a: 'Bei Kopfverletzung (besonders unter Blutverdünnern), neurologischen Ausfällen oder starkem Kopfschmerz.' },
-    { q: 'Welche Gegenmanöver empfehlen Sie bei Vorboten?', a: 'Beine kreuzen und anspannen, Hände verhaken und ziehen, Faust ballen – oder sofort hinlegen.' },
-    { q: 'Warum die letzte Midodrin-Dosis mindestens 4 h vor dem Hinlegen?', a: 'Sonst steigt der Blutdruck im Liegen gefährlich an.' },
-    { q: 'Pkw fahren nach wiederholter ungeklärter Synkope?', a: 'Mindestens 6 Monate nicht, neue Abklärung, dann Einzelfallbeurteilung.' }
+    { q: 'Welche Gegenmanöver empfehlen Sie bei Vorboten einer Reflexsynkope?', a: 'Beine kreuzen und anspannen, Hände verhaken und ziehen, Faust ballen – oder sofort hinlegen.' },
+    { q: 'Warum nimmt man die letzte Midodrin-Dosis mindestens 4 h vor dem Hinlegen?', a: 'Sonst steigt der Blutdruck im Liegen gefährlich an.' },
+    { q: 'Wie lange darf man nach wiederholter ungeklärter Synkope keinen Pkw fahren?', a: 'Mindestens 6 Monate. Danach erneute Abklärung und Entscheidung im Einzelfall.' }
   ],
   pruefung: [
     { q: 'Ein 72-jähriger Patient ist beim Treppensteigen kurz bewusstlos geworden. Wie gehen Sie vor?', a: 'Eine Synkope unter Belastung ist ein Hochrisikomerkmal und spricht für eine kardiale Ursache, deshalb nehme ich den Patienten stationär mit Monitor-EKG auf. Ich erhebe eine genaue Anamnese inklusive Fremdanamnese, untersuche ihn mit Augenmerk auf ein Systolikum und Sturzverletzungen und messe die Vitalparameter einschließlich Orthostase-Test. Es folgen ein 12-Kanal-EKG, Labor mit Blutbild, Elektrolyten, Troponin und Kreatinin sowie eine Echokardiographie, vor allem zum Ausschluss einer Aortenklappenstenose oder HOCM. Je nach Befund ergänze ich Langzeit-EKG, Ergometrie oder eine elektrophysiologische Untersuchung.' },

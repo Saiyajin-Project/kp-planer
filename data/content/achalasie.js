@@ -149,7 +149,7 @@ STUDY_CONTENT.add({
       'Endstadium mit Megaösophagus: ggf. Ösophagektomie'
     ] },
     { h: 'Komplikationen', points: [
-      'Perforation bei Ballondilatation (ca. 1–4 %, gefürchtet; nach Dilatation oft Wiederholung nötig) →nach Dilatation auf Schmerzen, Fieber, Hautemphysem achten; Gastrografin-Schluck/CT',
+      'Perforation bei Ballondilatation (ca. 1–4 %, gefürchtet; nach Dilatation oft Wiederholung nötig) → danach auf Schmerzen, Fieber, Hautemphysem achten; Gastrografin-Schluck/CT',
       'Gastroösophagealer Reflux nach POEM häufig (keine Fundoplicatio) → PPI und endoskopische Kontrolle',
       'Aspirationspneumonie, Mangelernährung, Megaösophagus',
       'Erhöhtes Risiko für Plattenepithelkarzinom des Ösophagus (chronische Stase/Retentionsösophagitis), meist erst nach über 10 Jahren; systematische Kontrollspiegelungen empfiehlt die Leitlinie nicht'
@@ -224,30 +224,30 @@ STUDY_CONTENT.add({
     'rasche Einleitung': 'Narkoseeinleitung, bei der die Atemwege sehr schnell mit einem Tubus gesichert werden. So bleibt wenig Zeit, in der Speise in die Lunge laufen kann.'
   },
   flashcards: [
-    { q: 'Pathophysiologie der Achalasie?', a: 'Untergang hemmender Neurone im Plexus myentericus → fehlende UÖS-Erschlaffung und fehlende Peristaltik.' },
-    { q: 'Typische Dysphagie bei Achalasie?', a: 'Gleichzeitig für feste und flüssige Speisen von Beginn an.' },
-    { q: 'Goldstandard der Diagnostik?', a: 'Hochauflösende Manometrie (erhöhter IRP, fehlende Peristaltik).' },
-    { q: 'Röntgenzeichen im Breischluck?', a: 'Sektglas- bzw. Vogelschnabelform mit prästenotischer Dilatation.' },
-    { q: 'Welche Untersuchung muss vor der Therapie immer erfolgen?', a: 'ÖGD mit Biopsie zum Ausschluss einer Pseudoachalasie (Kardiakarzinom).' },
+    { q: 'Wie entsteht eine Achalasie (Pathophysiologie)?', a: 'Untergang hemmender Neurone im Plexus myentericus → fehlende UÖS-Erschlaffung und fehlende Peristaltik.' },
+    { q: 'Welche Speisen bleiben bei der Achalasie typischerweise stecken, und ab wann?', a: 'Feste und flüssige Speisen gleichzeitig, von Beginn an.' },
+    { q: 'Welche Untersuchung ist der Goldstandard zum Nachweis einer Achalasie?', a: 'Hochauflösende Manometrie (erhöhter IRP, fehlende Peristaltik).' },
+    { q: 'Welche typische Form zeigt die Speiseröhre bei Achalasie im Röntgen-Breischluck?', a: 'Sektglas- bzw. Vogelschnabelform mit prästenotischer Dilatation.' },
+    { q: 'Welche Untersuchung muss bei Achalasie vor der Therapie immer erfolgen, und warum?', a: 'ÖGD mit Biopsie zum Ausschluss einer Pseudoachalasie (Kardiakarzinom).' },
     { q: 'Welcher Achalasie-Typ nach Chicago hat die beste Prognose?', a: 'Typ II (panösophageale Druckerhöhung).' },
-    { q: 'Bevorzugte Therapie bei Typ III (spastisch)?', a: 'POEM (perorale endoskopische Myotomie).' },
-    { q: 'Warum wird die Heller-Myotomie mit einer partiellen Fundoplicatio kombiniert?', a: 'Als Schutz vor postoperativem Reflux.' },
-    { q: 'Häufigste Nebenwirkung nach POEM?', a: 'Gastroösophagealer Reflux.' },
+    { q: 'Welche Therapie wird bei der Achalasie Typ III (spastisch) bevorzugt?', a: 'POEM (perorale endoskopische Myotomie).' },
+    { q: 'Warum wird die Heller-Myotomie bei Achalasie mit einer partiellen Fundoplicatio kombiniert?', a: 'Als Schutz vor postoperativem Reflux.' },
+    { q: 'Was ist die häufigste Nebenwirkung nach einer peroralen endoskopischen Myotomie (POEM)?', a: 'Gastroösophagealer Reflux.' },
     { q: 'Welche infektiöse Ursache einer sekundären Achalasie gibt es?', a: 'Chagas-Krankheit (Trypanosoma cruzi).' },
     { q: 'Warum betrifft die Dysphagie bei Achalasie auch Flüssigkeiten?', a: 'Der Schließmuskel bleibt für alles geschlossen, und die Peristaltik fehlt. Bei einer Tumorenge passt Flüssiges anfangs noch durch.' },
     { q: 'Warum schmeckt die Regurgitation bei Achalasie nicht sauer?', a: 'Die Speise war nie im Magen.' },
-    { q: 'Welche vier Beschwerden zählt der Eckardt-Score?', a: 'Dysphagie, Regurgitation, Brustschmerz und Gewichtsverlust, je 0–3 Punkte.' },
+    { q: 'Welche vier Beschwerden zählt der Eckardt-Score bei der Achalasie?', a: 'Dysphagie, Regurgitation, Brustschmerz und Gewichtsverlust, je 0–3 Punkte.' },
     { q: 'Wann denken Sie an eine Pseudoachalasie?', a: 'Bei höherem Alter, kurzer Dauer und raschem Gewichtsverlust. Dann Endosonographie oder CT, auch bei unauffälligen Biopsien.' },
     { q: 'Was ist vor einer Narkose bei Achalasie besonders gefährlich?', a: 'Speisereste in der Speiseröhre trotz Nüchternzeit: Aspirationsgefahr. Daher vorher Flüssigkost und rasche Einleitung mit Atemwegsschutz.' },
     { q: 'Warum legt man bei der Heller-Myotomie keine volle Manschette (360°) an?', a: 'Ohne Peristaltik kann die Speiseröhre den Bissen nicht durch eine enge Manschette drücken.' },
-    { q: 'Brustschmerz und Hautknistern nach Ballondilatation: Diagnose und erste Schritte?', a: 'Perforation: nüchtern lassen, Oberarzt rufen, CT mit wasserlöslichem Kontrastmittel, Antibiotikum.' },
-    { q: 'Warum soll Botulinumtoxin bei jungen, operablen Patienten vermieden werden?', a: 'Die Wirkung hält nur Monate, und wiederholte Injektionen können eine spätere Myotomie erschweren.' }
+    { q: 'Brustschmerz und Hautknistern nach Ballondilatation der Speiseröhre: Was vermuten Sie, was tun Sie zuerst?', a: 'Perforation: nüchtern lassen, Oberarzt rufen, CT mit wasserlöslichem Kontrastmittel, Antibiotikum.' },
+    { q: 'Warum soll Botulinumtoxin bei jungen, operablen Patienten mit Achalasie vermieden werden?', a: 'Die Wirkung hält nur Monate, und wiederholte Injektionen können eine spätere Myotomie erschweren.' }
   ],
   pruefung: [
     { q: 'Ein 40-jähriger Patient klagt über Schluckbeschwerden für Brot und Wasser und erbricht nachts unverdaute Speisen. Woran denken Sie und wie gehen Sie vor?', a: 'Die gleichzeitige Dysphagie für feste und flüssige Speisen mit Regurgitation unverdauter Nahrung spricht für eine Achalasie. Zuerst veranlasse ich eine Ösophagogastroduodenoskopie mit Biopsien, um ein Kardiakarzinom als Ursache einer Pseudoachalasie und eine Ösophagitis auszuschließen. Die Diagnose sichere ich mit der hochauflösenden Manometrie, die eine fehlende Erschlaffung des unteren Ösophagussphinkters und eine fehlende Peristaltik zeigt und den Typ nach Chicago-Klassifikation festlegt. Ergänzend kann ein Breischluck die typische Sektglasform zeigen. Danach bespreche ich die Therapieoptionen Ballondilatation, Heller-Myotomie oder POEM.' },
-    { q: 'Welche Therapieoptionen gibt es und wie wählen Sie aus?', a: 'Gleichwertige Erstlinienverfahren sind die pneumatische Ballondilatation, die laparoskopische Heller-Myotomie mit partieller Fundoplicatio und die perorale endoskopische Myotomie. Die Wahl hängt vom Manometrie-Typ, vom Alter, von Begleiterkrankungen, von der lokalen Expertise und vom Patientenwunsch ab. Beim spastischen Typ III bevorzuge ich die POEM, weil die Myotomie weit nach oral reichen kann. Nach POEM tritt häufig Reflux auf, deshalb sind PPI und Kontrollen nötig. Botulinumtoxin setze ich nur bei Patienten ein, die für ein definitives Verfahren nicht geeignet sind. Kalziumantagonisten und Nitrate empfiehlt die europäische Leitlinie nicht mehr.' },
+    { q: 'Welche Therapieoptionen gibt es bei der Achalasie, und wie wählen Sie aus?', a: 'Gleichwertige Erstlinienverfahren sind die pneumatische Ballondilatation, die laparoskopische Heller-Myotomie mit partieller Fundoplicatio und die perorale endoskopische Myotomie. Die Wahl hängt vom Manometrie-Typ, vom Alter, von Begleiterkrankungen, von der lokalen Expertise und vom Patientenwunsch ab. Beim spastischen Typ III bevorzuge ich die POEM, weil die Myotomie weit nach oral reichen kann. Nach POEM tritt häufig Reflux auf, deshalb sind PPI und Kontrollen nötig. Botulinumtoxin setze ich nur bei Patienten ein, die für ein definitives Verfahren nicht geeignet sind. Kalziumantagonisten und Nitrate empfiehlt die europäische Leitlinie nicht mehr.' },
     { q: 'Welche Differenzialdiagnosen bedenken Sie bei Dysphagie mit Regurgitation?', a: 'Am wichtigsten ist die Pseudoachalasie durch ein Kardia- oder Ösophaguskarzinom, typischerweise bei älteren Patienten mit kurzer Anamnese und raschem Gewichtsverlust. Weiter kommen eine Refluxkrankheit mit peptischer Stenose, eine eosinophile Ösophagitis, ein distaler Ösophagusspasmus und ein Zenker-Divertikel infrage. Die Abgrenzung gelingt durch Endoskopie mit Biopsien, Manometrie und Breischluck.' },
-    { q: 'Zwei Stunden nach einer Ballondilatation hat Ihr Patient starke Brustschmerzen und Puls 115. Was tun Sie?', a: 'Ich gehe von einer Ösophagusperforation aus, bis das Gegenteil bewiesen ist. Ich untersuche nach ABCDE, taste den Hals auf ein Hautemphysem ab und lasse den Patienten nüchtern. Oberarzt, Endoskopie und Chirurgie informiere ich sofort. Ein EKG schließt parallel einen Infarkt aus. Die Diagnose sichert die CT mit wasserlöslichem Kontrastmittel. Ich beginne mit einem Breitbandantibiotikum, Schmerzmittel und Volumen; das Leck wird je nach Größe endoskopisch oder operativ verschlossen.' },
+    { q: 'Zwei Stunden nach einer Ballondilatation wegen Achalasie hat Ihr Patient starke Brustschmerzen und Puls 115. Was tun Sie?', a: 'Ich gehe von einer Ösophagusperforation aus, bis das Gegenteil bewiesen ist. Ich untersuche nach ABCDE, taste den Hals auf ein Hautemphysem ab und lasse den Patienten nüchtern. Oberarzt, Endoskopie und Chirurgie informiere ich sofort. Ein EKG schließt parallel einen Infarkt aus. Die Diagnose sichert die CT mit wasserlöslichem Kontrastmittel. Ich beginne mit einem Breitbandantibiotikum, Schmerzmittel und Volumen; das Leck wird je nach Größe endoskopisch oder operativ verschlossen.' },
     { q: 'Wie klären Sie eine Patientin über die Behandlung der Achalasie auf?', a: 'Ich erkläre zuerst einfach: „Der Muskel am Ende der Speiseröhre öffnet sich nicht. Die Nerven können wir nicht heilen, aber wir können den Muskel weiten.“ Dann stelle ich Ballondilatation, Operation und POEM mit Vor- und Nachteilen gegenüber. Als Risiken nenne ich Perforation, Blutung, Infektion, Reflux und Rückfall. Ich sage auch, dass nach POEM oft dauerhaft Säureblocker nötig sind. Ich lasse Zeit für Fragen, prüfe das Verständnis und dokumentiere das Gespräch mit Unterschrift.' }
   ],
   mcqs: [

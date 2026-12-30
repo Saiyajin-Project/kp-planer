@@ -219,26 +219,26 @@ STUDY_CONTENT.add({
     'ST-Senkung': 'Die Linie zwischen QRS-Komplex und T-Welle liegt im EKG zu tief; hier durch Kaliummangel, sonst oft Durchblutungsstörung.'
   },
   flashcards: [
-    { q: 'Häufigste Ursache des primären Hyperaldosteronismus?', a: 'Bilaterale idiopathische NNR-Hyperplasie (vor dem Adenom).' },
-    { q: 'Screeningtest?', a: 'Aldosteron-Renin-Quotient (ARQ).' },
-    { q: 'Welches Medikament muss vor dem ARQ am längsten pausiert werden?', a: 'Mineralokortikoid-Rezeptorantagonisten (Spironolacton/Eplerenon), ca. 4 Wochen.' },
-    { q: 'Wie verfälschen Betablocker den ARQ?', a: 'Sie senken Renin → ARQ falsch hoch (falsch positiv).' },
-    { q: 'Bestätigungstest?', a: 'Kochsalzbelastungstest: Aldosteron wird nicht supprimiert.' },
-    { q: 'Wie trennt man vor OP Adenom und Hyperplasie?', a: 'Seitengetrennte Nebennierenvenenkatheterisierung.' },
-    { q: 'Therapie bei bilateraler Hyperplasie?', a: 'Spironolacton oder Eplerenon.' },
-    { q: 'Säure-Basen-Störung beim Conn-Syndrom?', a: 'Metabolische Alkalose.' },
-    { q: 'Labor bei sekundärem Hyperaldosteronismus?', a: 'Aldosteron ↑, Renin ↑.' },
+    { q: 'Was ist die häufigste Ursache des primären Hyperaldosteronismus (Conn-Syndrom)?', a: 'Bilaterale idiopathische NNR-Hyperplasie (vor dem Adenom).' },
+    { q: 'Mit welchem Screeningtest sucht man nach einem Conn-Syndrom (primärer Hyperaldosteronismus)?', a: 'Aldosteron-Renin-Quotient (ARQ).' },
+    { q: 'Welche Medikamente muss man vor dem Aldosteron-Renin-Quotienten (ARQ) am längsten pausieren, und wie lange?', a: 'Mineralokortikoid-Rezeptorantagonisten (Spironolacton/Eplerenon), ca. 4 Wochen.' },
+    { q: 'Wie verfälschen Betablocker den Aldosteron-Renin-Quotienten (ARQ)?', a: 'Sie senken Renin → ARQ falsch hoch (falsch positiv).' },
+    { q: 'Mit welchem Test bestätigt man einen unklaren Verdacht auf Conn-Syndrom, und welches Ergebnis spricht dafür?', a: 'Kochsalzbelastungstest: Aldosteron wird nicht supprimiert.' },
+    { q: 'Wie unterscheidet man beim Conn-Syndrom vor der Operation sicher einseitiges Adenom und beidseitige Hyperplasie?', a: 'Seitengetrennte Nebennierenvenenkatheterisierung.' },
+    { q: 'Wie behandelt man ein Conn-Syndrom durch bilaterale Nebennierenrindenhyperplasie?', a: 'Mit einem Mineralokortikoid-Rezeptorantagonisten: Spironolacton, alternativ Eplerenon.' },
+    { q: 'Welche Säure-Basen-Störung ist typisch für das Conn-Syndrom?', a: 'Metabolische Alkalose.' },
+    { q: 'Wie sind Aldosteron und Renin beim sekundären Hyperaldosteronismus?', a: 'Aldosteron ↑, Renin ↑.' },
     { q: 'Was macht Aldosteron in der Niere?', a: 'Es holt Natrium und Wasser zurück und scheidet dafür Kalium und H⁺ aus.' },
     { q: 'Warum ist Renin beim Conn-Syndrom niedrig?', a: 'Aldosteron erhöht das Volumen; die Niere spürt genug Druck und bremst die Reninausschüttung.' },
     { q: 'Warum haben Conn-Patienten keine Ödeme?', a: 'Escape-Phänomen: Nach einigen Tagen scheidet die Niere wieder mehr Natrium aus.' },
-    { q: 'Warum muss Kalium vor dem ARQ normal sein?', a: 'Hypokaliämie bremst die Aldosteronbildung – der Test kann falsch negativ werden.' },
-    { q: 'ACE-Hemmer und ARQ: Welcher Fehler droht, und was bedeutet ein trotzdem niedriges Renin?', a: 'Falsch negativ, weil Renin steigt. Ist Renin trotz ACE-Hemmer niedrig, spricht das besonders stark für ein Conn-Syndrom.' },
-    { q: 'Wann ist kein Bestätigungstest nötig?', a: 'Bei Hypokaliämie, kaum messbarem Renin (unter 2 mU/l) und sehr hohem Aldosteron (über 554 pmol/l im Immunoassay).' },
+    { q: 'Warum muss das Kalium normal sein, bevor man den Aldosteron-Renin-Quotienten (ARQ) bestimmt?', a: 'Hypokaliämie bremst die Aldosteronbildung – der Test kann falsch negativ werden.' },
+    { q: 'Wie verfälschen ACE-Hemmer den Aldosteron-Renin-Quotienten (ARQ), und was bedeutet ein trotzdem niedriges Renin?', a: 'Falsch negativ, weil Renin steigt. Ist Renin trotz ACE-Hemmer niedrig, spricht das besonders stark für ein Conn-Syndrom.' },
+    { q: 'Wann ist beim Verdacht auf Conn-Syndrom kein Bestätigungstest nötig?', a: 'Bei Hypokaliämie, kaum messbarem Renin (unter 2 mU/l) und sehr hohem Aldosteron (über 554 pmol/l im Immunoassay).' },
     { q: 'Wann ist der Kochsalzbelastungstest kontraindiziert?', a: 'Bei Herzinsuffizienz, schwerer Nierenkrankheit und unkontrolliertem Blutdruck (Gefahr des Lungenödems).' },
-    { q: 'Wann darf man ohne Nebennierenvenenkatheter operieren?', a: 'Unter 35 Jahre, Hypokaliämie, eindeutige Hormonwerte und einseitiger Knoten über 1 cm in der CT.' },
-    { q: 'Startdosis Spironolacton beim Conn-Syndrom?', a: '12,5–25 mg/Tag, bei schwerer Form 50 mg; alle 8–12 Wochen steigern, meist bis 50–100 mg/Tag.' },
-    { q: 'Kontraindikationen von Spironolacton?', a: 'Hyperkaliämie, schwere Niereninsuffizienz (Kreatinin-Clearance unter 30 ml/min), Anurie, Hyponatriämie, Schwangerschaft und Stillzeit.' },
-    { q: 'Welche Elektrolytstörung droht nach der Adrenalektomie?', a: 'Hyperkaliämie, weil die andere Nebenniere noch unterdrückt ist. MRA und Kalium absetzen, Kalium wöchentlich messen.' }
+    { q: 'Wann darf man beim Conn-Syndrom ohne Nebennierenvenenkatheter operieren?', a: 'Unter 35 Jahre, Hypokaliämie, eindeutige Hormonwerte und einseitiger Knoten über 1 cm in der CT.' },
+    { q: 'Welche Startdosis und welche Zieldosis hat Spironolacton beim Conn-Syndrom?', a: '12,5–25 mg/Tag, bei schwerer Form 50 mg; alle 8–12 Wochen steigern, meist bis 50–100 mg/Tag.' },
+    { q: 'Wann ist Spironolacton kontraindiziert?', a: 'Hyperkaliämie, schwere Niereninsuffizienz (Kreatinin-Clearance unter 30 ml/min), Anurie, Hyponatriämie, Schwangerschaft und Stillzeit.' },
+    { q: 'Welche Elektrolytstörung droht nach der Adrenalektomie wegen Conn-Syndrom, und warum?', a: 'Hyperkaliämie, weil die andere Nebenniere noch unterdrückt ist. MRA und Kalium absetzen, Kalium wöchentlich messen.' }
   ],
 
   pruefung: [
@@ -266,11 +266,11 @@ STUDY_CONTENT.add({
   },
 
   mcqs: [
-    { q: 'Hypertonie, Hypokaliämie, Aldosteron ↓, Renin ↓. Wahrscheinlichste Ursache?', options: ['Aldosteronproduzierendes Adenom', 'Nierenarterienstenose', 'Hoher Lakritzkonsum', 'Bilaterale NNR-Hyperplasie'], answer: 2, explain: 'A und D falsch: Beim primären Hyperaldosteronismus ist Aldosteron erhöht. B falsch: Nierenarterienstenose → Renin und Aldosteron ↑. C richtig: Glycyrrhizin hemmt die 11β-HSD2, Cortisol wirkt am Mineralokortikoidrezeptor – Pseudohyperaldosteronismus.' },
+    { q: 'Ein Patient hat Hypertonie und Hypokaliämie; Aldosteron und Renin sind beide erniedrigt. Was ist die wahrscheinlichste Ursache?', options: ['Aldosteronproduzierendes Adenom', 'Nierenarterienstenose', 'Hoher Lakritzkonsum', 'Bilaterale NNR-Hyperplasie'], answer: 2, explain: 'A und D falsch: Beim primären Hyperaldosteronismus ist Aldosteron erhöht. B falsch: Nierenarterienstenose → Renin und Aldosteron ↑. C richtig: Glycyrrhizin hemmt die 11β-HSD2, Cortisol wirkt am Mineralokortikoidrezeptor – Pseudohyperaldosteronismus.' },
     { q: 'Ein 52-jähriger Mann hat trotz drei Medikamenten 164/98 mmHg. Kalium 4,1 mmol/l. Der Kollege sagt: „Normales Kalium, also kein Conn-Syndrom.“ Was antworten Sie?', options: ['Er hat recht, Hypokaliämie ist Voraussetzung', 'Probatorisch eine Nebenniere entfernen', 'Sofort eine CT der Nebennieren', 'Aldosteron und Renin trotzdem bestimmen'], answer: 3, explain: 'D richtig: Die Mehrheit der Patienten hat normales Kalium, und therapieresistente Hypertonie ist ein klarer Testgrund. A falsch: Hypokaliämie ist nur ein Hinweis. C falsch: Ohne Hormonwerte weiß man nicht, ob ein Knoten Bedeutung hat. B falsch: Operiert wird erst nach gesicherter Diagnose und Seite. Merkhilfe: Der Druck stellt die Frage, nicht das Kalium.' },
     { q: 'Welche Medikamentengruppe kann den Aldosteron-Renin-Quotienten falsch positiv machen?', options: ['ACE-Hemmer', 'Thiaziddiuretika', 'Betablocker', 'Spironolacton'], answer: 2, explain: 'C richtig: Betablocker hemmen die Reninausschüttung; der Nenner wird klein, der Quotient groß. A, B und D falsch: Sie erhöhen Renin und machen den Quotienten eher falsch niedrig. Merkhilfe: Betablocker bremsen Renin.' },
     { q: '58-jährige Frau, gesicherter primärer Hyperaldosteronismus, CT: 1,2 cm großer Knoten rechts. Sie wünscht eine Operation. Nächster Schritt?', options: ['Sofort Adrenalektomie rechts', 'Orthostasetest', 'Biopsie des Knotens', 'Nebennierenvenenkatheterisierung', 'Beidseitige Adrenalektomie'], answer: 3, explain: 'D richtig: Im Alter sind hormonell stumme Knoten häufig; nur der Katheter zeigt, welche Seite Aldosteron bildet. A falsch: Das geht höchstens unter 35 Jahren bei eindeutigem Bild. C falsch: Die Biopsie zeigt keine Hormonfunktion und ist riskant. B falsch: gilt als überholt. E falsch: führt zu lebenslangem Hormonmangel. Merkhilfe: CT zeigt den Knoten, der Katheter den Täter.' },
     { q: 'Ein Patient mit bilateraler Hyperplasie nimmt seit 10 Tagen Spironolacton 50 mg, dazu Ramipril und noch Kaliumtabletten. Jetzt ist er schwach, Kalium 6,4 mmol/l. Was ist richtig?', options: ['EKG, Spironolacton, Ramipril und Kaliumtabletten stoppen, Hyperkaliämie behandeln', 'Spironolacton verdoppeln', 'Kontrolle in vier Wochen', 'Kochsalzbelastungstest durchführen'], answer: 0, explain: 'A richtig: Drei kaliumerhöhende Mittel zusammen; ein Wert von 6,4 mmol/l kann tödliche Rhythmusstörungen auslösen, deshalb sofort EKG und Behandlung. B falsch: verschlimmert die Lage. C falsch: gefährliche Verzögerung. D falsch: hilft hier nicht. Merkhilfe: MRA begonnen → Kaliumtabletten überprüfen.' },
-    { q: 'Hypertonie, Aldosteron ↑, Renin ↑, Strömungsgeräusch neben dem Nabel; das Kreatinin stieg nach Beginn von Ramipril. Wahrscheinlichste Ursache?', options: ['Nierenarterienstenose', 'Aldosteronproduzierendes Adenom', 'Lakritzkonsum', 'Liddle-Syndrom'], answer: 0, explain: 'A richtig: Die schlecht durchblutete Niere schüttet Renin aus, Aldosteron folgt. B falsch: Renin wäre unterdrückt. C und D falsch: Aldosteron und Renin wären beide niedrig. Merkhilfe: Beide hoch → die Niere ruft um Hilfe.' }
+    { q: 'Ein Patient hat Hypertonie, Aldosteron ↑, Renin ↑ und ein Strömungsgeräusch neben dem Nabel; das Kreatinin stieg nach Beginn von Ramipril. Was ist die wahrscheinlichste Ursache?', options: ['Nierenarterienstenose', 'Aldosteronproduzierendes Adenom', 'Lakritzkonsum', 'Liddle-Syndrom'], answer: 0, explain: 'A richtig: Die schlecht durchblutete Niere schüttet Renin aus, Aldosteron folgt. B falsch: Renin wäre unterdrückt. C und D falsch: Aldosteron und Renin wären beide niedrig. Merkhilfe: Beide hoch → die Niere ruft um Hilfe.' }
   ]
 });

@@ -81,7 +81,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Akute / chronische Vergiftung</b></td><td>Kalium hoch, oft Suizidversuch</td><td>Kalium oft niedrig, alter Mensch mit Diuretikum</td></tr>
 <tr><td><b>Amiodaron-Hyperthyreose Typ 1 / Typ 2</b></td><td>Zu viel Hormon gebildet: Thiamazol</td><td>Gewebe zerstört, Hormon läuft aus: Prednisolon</td></tr>
 <tr><td><b>Amiodaron-Lunge / Lungenstauung</b></td><td>Trockener Husten, Diuretikum hilft nicht</td><td>Orthopnoe, Ödeme, Diuretikum hilft</td></tr>
-<tr><td><b>Amiodaron / Dronedaron</b></td><td>Jod, erlaubt bei schwachem Herzen</td><td>Kein Jod, verboten bei schwerer Herzinsuffizienz</td></tr></table>
+<tr><td><b>Amiodaron / Dronedaron</b></td><td>Jod, erlaubt bei schwachem Herzen</td><td>Kein Jod, verboten bei Herzinsuffizienz</td></tr></table>
 <p class="kt"><b>Merke:</b> Digoxin – Niere. Digitoxin – Leber. Bei schwankender Nierenfunktion deshalb Digitoxin.</p>` },
     { h: '9. Therapie', html: `<table><tr><th>Situation</th><th>Mittel und Dosis</th></tr>
 <tr><td><b>Vorhofflimmern, Frequenz</b></td><td>Digitoxin 0,07 mg/Tag oder Digoxin 0,0625–0,25 mg/Tag nach Nierenfunktion, meist zum Betablocker dazu</td></tr>
@@ -141,7 +141,7 @@ STUDY_CONTENT.add({
       'Indikation: Frequenzkontrolle bei Vorhofflimmern (v. a. mit HFrEF oder wenn Betablocker nicht ausreichen – senkt die Frequenz nur in Ruhe, daher meist mit Betablocker kombiniert); HFrEF mit EF ≤ 40 % und Beschwerden trotz vier Säulen: erwägen, senkt Krankenhausaufenthalte, nicht die Sterblichkeit (ESC 2026); Digitoxin 0,07 mg/d, dann nach Spiegel',
       'KI: AV-Block II°/III°, Sinusknotensyndrom ohne Schrittmacher, WPW mit Vorhofflimmern, HOCM, ventrikuläre Tachykardien, Hypokaliämie, Hyperkalzämie; Digoxin bei Niereninsuffizienz nur reduziert bzw. Digitoxin',
       'Spiegel ↑ durch Verapamil, Amiodaron, Chinidin, Clarithromycin (P-gp); Toxizität ↑ durch Hypokaliämie/Hypomagnesiämie (Diuretika, Laxanzien), Hyperkalzämie, Hypothyreose, Alter, Exsikkose mit prärenalem Nierenversagen (Digoxin)',
-      'Wirkung ↓ bei Hyperkaliämie und Hyperthyreose (Kalium konkurriert an der Na⁺/K⁺-ATPase); Resorption ↓ durch Colestyramin, Antazida; Spiegel ↓ durch Rifampicin, Johanniskraut; digitalisierten Patienten kein Calcium i.v.',
+      'Wirkung ↓ bei Hyperkaliämie und Hyperthyreose (Kalium konkurriert an der Na⁺/K⁺-ATPase); Resorption ↓ durch Colestyramin, Antazida; Spiegel ↓ durch Rifampicin, Johanniskraut; digitalisierten Patienten kein Calcium i.v. (Ausnahme: lebensbedrohliche Hyperkaliämie, langsam am Monitor)',
       'Muldenförmige ST-Senkung, kurzes QT = Digitaliswirkung, kein Intoxikationszeichen'
     ] },
     { h: 'Digitalis-Intoxikation', points: [
@@ -275,20 +275,20 @@ STUDY_CONTENT.add({
     'zentralen Katheter': 'Dünner Schlauch in einer großen Vene nahe am Herzen (zentraler Venenkatheter, ZVK), meist über den Hals gelegt. Dort verdünnt viel Blut das Mittel, deshalb reizt es die Venenwand weniger.'
   },
   flashcards: [
-    { q: 'Wirkmechanismus der Herzglykoside?', a: 'Hemmung der Na⁺/K⁺-ATPase → intrazelluläres Ca²⁺ ↑ (positiv inotrop); Vagusaktivierung (negativ chrono-/dromotrop).' },
-    { q: 'Was erhöht die Digitalistoxizität?', a: 'Hypokaliämie, Hypomagnesiämie, Hyperkalzämie, Niereninsuffizienz (Digoxin), Verapamil, Amiodaron.' },
-    { q: 'Typisches Sehsymptom der Digitalisintoxikation?', a: 'Gelb-Grün-Sehen (Xanthopsie).' },
-    { q: 'Antidot bei Digitalisintoxikation?', a: 'Digoxin-spezifische Antikörperfragmente (Digitalis-Antitoxin).' },
-    { q: 'Was bedeutet eine muldenförmige ST-Senkung unter Digitalis?', a: 'Normale Digitaliswirkung, kein Intoxikationsbeweis.' },
-    { q: 'Amiodaron bei der Reanimation?', a: '300 mg i.v. nach dem 3. Schock, 150 mg nach dem 5. Schock.' },
-    { q: 'Warum Schilddrüse vor Amiodaron prüfen?', a: 'Hoher Jodgehalt → Hyper- oder Hypothyreose.' },
-    { q: 'Organtoxizitäten von Amiodaron?', a: 'Schilddrüse, Lunge (Fibrose), Leber, Augen (Kornea), Haut (Photosensibilität, Grauverfärbung), Nerven.' },
-    { q: 'Welches Herzglykosid bei schwankender Nierenfunktion?', a: 'Digitoxin (hepatisch eliminiert, keine Kumulation bei Niereninsuffizienz).' },
+    { q: 'Wie wirken Herzglykoside?', a: 'Hemmung der Na⁺/K⁺-ATPase → intrazelluläres Ca²⁺ ↑ (positiv inotrop); Vagusaktivierung (negativ chrono-/dromotrop).' },
+    { q: 'Was macht Digitalis giftiger?', a: 'Hypokaliämie, Hypomagnesiämie, Hyperkalzämie, Niereninsuffizienz (Digoxin), Verapamil, Amiodaron.' },
+    { q: 'Welche Sehstörung ist für die Digitalisvergiftung typisch?', a: 'Gelb-Grün-Sehen (Xanthopsie).' },
+    { q: 'Welches Antidot gibt es bei einer Digitalisvergiftung?', a: 'Digoxin-spezifische Antikörperfragmente (Digitalis-Antitoxin).' },
+    { q: 'Was bedeutet eine muldenförmige ST-Senkung im EKG unter Digitalis?', a: 'Normale Digitaliswirkung, kein Intoxikationsbeweis.' },
+    { q: 'Wie dosieren Sie Amiodaron bei der Reanimation (Kammerflimmern)?', a: '300 mg i.v. nach dem 3. Schock, 150 mg nach dem 5. Schock.' },
+    { q: 'Warum prüft man vor Amiodaron die Schilddrüse?', a: 'Hoher Jodgehalt → Hyper- oder Hypothyreose.' },
+    { q: 'Welche Organe kann Amiodaron schädigen?', a: 'Schilddrüse, Lunge (Fibrose), Leber, Augen (Kornea), Haut (Photosensibilität, Grauverfärbung), Nerven.' },
+    { q: 'Welches Herzglykosid wählen Sie bei schwankender Nierenfunktion?', a: 'Digitoxin (hepatisch eliminiert, keine Kumulation bei Niereninsuffizienz).' },
     { q: 'Welche QT-Verlängerung ist unter Amiodaron tolerabel?', a: 'Bis etwa 125 % des Normwerts; darüber pausieren/absetzen und überwachen.' },
-    { q: 'Therapie einer Torsade-de-pointes-Tachykardie?', a: 'Magnesium i.v., QT-verlängernde Mittel absetzen, Kalium hochnormal; bei Instabilität Defibrillation.' },
+    { q: 'Wie behandelt man eine Torsade-de-pointes-Tachykardie?', a: 'Magnesium i.v., QT-verlängernde Mittel absetzen, Kalium hochnormal; bei Instabilität Defibrillation.' },
     { q: 'Wann sind Klasse-I-Antiarrhythmika kontraindiziert?', a: 'Nach Myokardinfarkt und bei struktureller Herzerkrankung/HFrEF.' },
-    { q: 'Mittel der Wahl bei AV-Knoten-Reentrytachykardie nach vagalem Manöver?', a: 'Adenosin 6 mg rasch i.v., dann 12 mg.' },
-    { q: 'Digoxin und Digitoxin: Wer geht über die Niere?', a: 'Digoxin über die Niere, Digitoxin über Leber und Darm.' },
+    { q: 'Welches Mittel ist bei AV-Knoten-Reentrytachykardie nach erfolglosem vagalem Manöver erste Wahl?', a: 'Adenosin 6 mg rasch i.v., dann 12 mg.' },
+    { q: 'Welches Herzglykosid wird über die Niere ausgeschieden: Digoxin oder Digitoxin?', a: 'Digoxin über die Niere, Digitoxin über Leber und Darm.' },
     { q: 'Warum macht Hypokaliämie Digitalis giftiger?', a: 'Kalium und Digitalis konkurrieren um dieselbe Stelle der Na⁺/K⁺-ATPase; bei wenig Kalium bindet mehr Digitalis.' },
     { q: 'Wann nimmt man den Digitalis-Spiegel ab?', a: 'Morgens vor der Tablette, frühestens 6–8 Stunden nach der letzten Einnahme.' },
     { q: 'Vorhofflimmern unter Digitalis wird langsam und regelmäßig. Was bedeutet das?', a: 'Verdacht auf kompletten AV-Block mit Ersatzrhythmus, also auf eine Digitalisvergiftung.' },

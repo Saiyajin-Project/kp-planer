@@ -14,7 +14,7 @@ STUDY_CONTENT.add({
   lecture: [
     { h: '1. Einführung', html: `<p>Juli, 36 °C, Dachwohnung im vierten Stock. Die Nachbarin findet eine 81-Jährige verwirrt im Bett, die Haut ist heiß und trocken. Was tun Sie zuerst: Blut abnehmen oder kühlen?</p>
 <p>Kühlen. Beim Hitzschlag zählt jede Minute. Hitze, Kälte und Strom haben etwas gemeinsam: Außen sieht man wenig, innen drohen Herz, Gehirn und Muskeln zu versagen.</p>
-<ul><li><b>Hitze:</b> Im Sommer 2026 starben in Deutschland nach Schätzung rund 14.000 Menschen durch Hitze, vor allem Hochbetagte.</li>
+<ul><li><b>Hitze:</b> Im Sommer 2026 starben in Deutschland nach Schätzung rund 16.000 Menschen durch Hitze, vor allem Hochbetagte.</li>
 <li><b>Kälte:</b> trifft Obdachlose, Betrunkene, Gestürzte, Wintersportler.</li>
 <li><b>Strom:</b> trifft Handwerker und Kinder.</li></ul>
 <p class="kt"><b>Merke:</b> Hitzschlag: sofort kühlen. Unterkühlung: vorsichtig bewegen und wärmen. Strom: zuerst abschalten, dann EKG.</p>` },
@@ -248,7 +248,7 @@ STUDY_CONTENT.add({
     { q: 'Woran erkennen Sie einen Sonnenstich?', a: 'Heißer roter Kopf, Kopfschmerz, Übelkeit und Nackensteife nach Sonne, Körpertemperatur meist normal. Meningitis ausschließen.' },
     { q: 'Ab welcher Kerntemperatur spricht man von Unterkühlung?', a: 'Unter 35 °C.' },
     { q: 'Was zeigt an, dass eine Unterkühlung gefährlich wird?', a: 'Das Zittern hört auf und der Patient wird schläfrig (Stadium II, etwa 32–28 °C).' },
-    { q: 'Was ist der Bergungstod, und wie verhindern Sie ihn?', a: 'Kreislaufstillstand bei der Rettung eines Unterkühlten. Waagerecht lagern, sanft bewegen, Rumpf zuerst wärmen.' },
+    { q: 'Was ist der Bergungstod bei Unterkühlung, und wie verhindern Sie ihn?', a: 'Kreislaufstillstand bei der Rettung eines Unterkühlten. Waagerecht lagern, sanft bewegen, Rumpf zuerst wärmen.' },
     { q: 'Welche EKG-Zeichen passen zur Unterkühlung?', a: 'Bradykardie, Vorhofflimmern und die J-Welle (Osborn-Welle) nach dem QRS.' },
     { q: 'Wie lange suchen Sie beim bewusstlosen Unterkühlten nach Lebenszeichen?', a: 'Bis zu 1 Minute, weil Puls und Atmung sehr langsam sein können.' },
     { q: 'Kammerflimmern bei 27 °C Kerntemperatur: Wie oft schocken Sie?', a: 'Höchstens 3-mal, weitere Schocks erst über 30 °C. Weiter drücken und ins ECMO-Zentrum.' },
@@ -256,10 +256,10 @@ STUDY_CONTENT.add({
     { q: 'Warum beurteilt man den Grad einer Erfrierung erst nach dem Auftauen?', a: 'Gefroren sieht alles weiß und taub aus. Erst danach zeigen sich Rötung, klare oder blutige Blasen oder Nekrose.' },
     { q: 'Was ist beim Stromunfall der allererste Schritt?', a: 'Eigenschutz: Strom abschalten. Bei Hochspannung Abstand, bis Fachleute gesichert haben.' },
     { q: 'Wer braucht nach einem Stromunfall eine EKG-Überwachung?', a: 'Hochspannung oder Blitz, Bewusstlosigkeit, EKG-Veränderung, Herzkrankheit oder erhöhtes Troponin.' },
-    { q: 'Warum ist eine kleine Strommarke kein gutes Zeichen?', a: 'Der Strom verbrennt Muskeln, Nerven und Gefäße in der Tiefe. Die Haut zeigt das Ausmaß nicht.' },
+    { q: 'Warum ist eine kleine Strommarke nach einem Stromunfall kein Zeichen für eine harmlose Verletzung?', a: 'Der Strom verbrennt Muskeln, Nerven und Gefäße in der Tiefe. Die Haut zeigt das Ausmaß nicht.' },
     { q: 'Mehrere Menschen vom Blitz getroffen: Wem helfen Sie zuerst?', a: 'Den scheinbar Toten, denn oft ist nur die Atmung gelähmt. Beatmung kann sie retten.' },
-    { q: 'Welche Medikamente erhöhen bei Hitze das Risiko?', a: 'Diuretika, ACE-Hemmer, SGLT2-Hemmer, Anticholinergika, Neuroleptika, trizyklische Antidepressiva, Lithium, Opioidpflaster.' },
-    { q: 'Marathonläufer krampft, Temperatur 38 °C, hat 6 Liter Wasser getrunken. Verdacht?', a: 'Schwere Hyponatriämie. Sofort Natrium messen.' }
+    { q: 'Welche Medikamente erhöhen bei einer Hitzewelle das Gesundheitsrisiko?', a: 'Diuretika, ACE-Hemmer, SGLT2-Hemmer, Anticholinergika, Neuroleptika, trizyklische Antidepressiva, Lithium, Opioidpflaster.' },
+    { q: 'Ein Marathonläufer krampft, Temperatur 38 °C, er hat 6 Liter Wasser getrunken. Welcher Verdacht?', a: 'Schwere Hyponatriämie. Sofort Natrium messen.' }
   ],
   pruefung: [
     { q: 'Eine 81-Jährige wird bei 36 °C Außentemperatur verwirrt aus ihrer Wohnung gebracht. Wie gehen Sie vor?', a: 'Ich gehe nach ABCDE vor und messe sofort Blutzucker und rektale Kerntemperatur. Bei Hitze und Bewusstseinsstörung gehe ich von einem klassischen Hitzschlag aus. Ich warte nicht auf das Labor, sondern beginne sofort zu kühlen: Kleidung weg, Haut besprühen, Ventilator, dazu Kühlpacks. Ziel ist eine Kerntemperatur unter 39 °C. Parallel gebe ich vorsichtig Kristalloide und bestimme Elektrolyte, Nieren- und Leberwerte, CK, Gerinnung und Blutgase. Eine Sepsis und einen Schlaganfall schließe ich aus. Ich rufe den Oberarzt und melde die Patientin auf der Intensivstation an.' },

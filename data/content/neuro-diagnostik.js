@@ -134,7 +134,7 @@ STUDY_CONTENT.add({
       'Diagnostisch: Meningitis/Enzephalitis, Subarachnoidalblutung bei negativem CT, Guillain-Barré-Syndrom, Multiple Sklerose, Neuroborreliose, Meningeosis carcinomatosa, Demenzdiagnostik (Amyloid, Tau); Druckmessung (idiopathische intrakranielle Hypertension, Normaldruckhydrozephalus – Liquorablassversuch)',
       'Therapeutisch: intrathekale Gabe (Chemotherapie, Antibiotika, Nusinersen), Liquorentlastung',
       'Kontraindikationen: Zeichen erhöhten Hirndrucks bzw. raumfordernde Läsion mit Massenverschiebung (Einklemmungsgefahr) – vorher cCT (Raumforderung mit Mittellinienverlagerung, Hydrozephalus, Hirnödem?) bei Bewusstseinsstörung, fokalen Defiziten, Krampfanfall, Stauungspapille, Immunsuppression; Infektion an der Punktionsstelle; Gerinnungsstörung',
-      'Gerinnung: Thrombozyten < 10.000/µl absolute, 10.000–50.000/µl relative Kontraindikation (Amboss-Zusammenfassung nennt noch < 20.000/µl als absolut); INR > 1,8; DOAK vor geplanter LP meist 2–3 Tage pausieren, Clopidogrel zusätzlich zu ASS etwa 1 Woche; ASS allein ist kein Hindernis',
+      'Gerinnung: Thrombozyten < 10.000/µl absolute, 10.000–50.000/µl relative Kontraindikation; INR > 1,8; DOAK vor geplanter LP meist 2–3 Tage pausieren, Clopidogrel zusätzlich zu ASS etwa 1 Woche; ASS allein ist kein Hindernis',
       'Bei Verdacht auf bakterielle Meningitis die Antibiotikatherapie nie wegen CT oder LP verzögern: Blutkulturen → Dexamethason + Antibiotika → dann CT/LP'
     ] },
     { h: 'Durchführung & Komplikationen', points: [
@@ -227,25 +227,25 @@ STUDY_CONTENT.add({
     'mutmaßlicher Wille': 'Was der Patient wahrscheinlich wollen würde, wenn er sprechen könnte. Hinweise geben Patientenverfügung und Angehörige. Im Notfall darf danach gehandelt werden (§ 630d BGB).'
   },
   flashcards: [
-    { q: 'ENG: Was zeigt eine verminderte Nervenleitgeschwindigkeit an?', a: 'Demyelinisierung.' },
-    { q: 'ENG: Was zeigt eine verminderte Amplitude bei normaler NLG an?', a: 'Axonale Schädigung.' },
-    { q: 'Typischer EMG-Befund bei Neuropathie?', a: 'Pathologische Spontanaktivität, große polyphasische Potenziale, gelichtetes Interferenzmuster.' },
-    { q: 'Typischer EMG-Befund bei Myopathie?', a: 'Kleine, kurze, polyphasische Potenziale, dichtes Interferenzmuster mit niedriger Amplitude.' },
-    { q: 'Frequenz des Alpha-Rhythmus?', a: '8–13 Hz, wach mit geschlossenen Augen, okzipital.' },
-    { q: 'Wo wird lumbal punktiert und warum dort?', a: 'LWK 3/4 oder 4/5 – unterhalb des Conus medullaris (LWK 1/2).' },
-    { q: 'Was muss vor einer LP bei Bewusstseinsstörung oder fokalen Defiziten erfolgen?', a: 'cCT zum Ausschluss erhöhten Hirndrucks (Einklemmungsgefahr).' },
-    { q: 'Liquor bei bakterieller Meningitis?', a: 'Trüb, granulozytär > 1000/µl, Eiweiß ↑, Laktat > 3,5 mmol/l, Glukosequotient ↓.' },
-    { q: 'Was ist die zytoalbuminäre Dissoziation?', a: 'Eiweiß stark erhöht bei normaler Zellzahl – typisch für Guillain-Barré-Syndrom.' },
-    { q: 'Typischer Liquorbefund bei MS?', a: 'Liquorspezifische oligoklonale Banden, leichte lymphozytäre Pleozytose.' },
-    { q: 'Klinik des postpunktionellen Syndroms?', a: 'Orthostatischer Kopfschmerz (besser im Liegen), Übelkeit, ggf. Tinnitus; Therapie bei Persistenz Blutpatch.' },
+    { q: 'Was zeigt eine verminderte Nervenleitgeschwindigkeit in der Elektroneurographie (ENG) an?', a: 'Eine Demyelinisierung (Schaden am Myelin).' },
+    { q: 'Was zeigt eine verminderte Amplitude bei normaler Nervenleitgeschwindigkeit (NLG) in der Elektroneurographie an?', a: 'Eine axonale Schädigung.' },
+    { q: 'Welchen Befund zeigt die Elektromyographie (EMG) typischerweise bei einer Nervenschädigung (neurogen)?', a: 'Pathologische Spontanaktivität, große polyphasische Potenziale, gelichtetes Interferenzmuster.' },
+    { q: 'Welchen Befund zeigt die Elektromyographie (EMG) typischerweise bei einer Muskelkrankheit (Myopathie)?', a: 'Kleine, kurze, polyphasische Potenziale, dichtes Interferenzmuster mit niedriger Amplitude.' },
+    { q: 'Welche Frequenz hat der Alpha-Rhythmus im EEG, und wann sieht man ihn?', a: '8–13 Hz, wach mit geschlossenen Augen, okzipital.' },
+    { q: 'Auf welcher Höhe wird die Lumbalpunktion gemacht und warum dort?', a: 'LWK 3/4 oder 4/5 – unterhalb des Conus medullaris (LWK 1/2).' },
+    { q: 'Was muss vor einer Lumbalpunktion bei Bewusstseinsstörung oder fokalen Defiziten erfolgen?', a: 'cCT zum Ausschluss erhöhten Hirndrucks (Einklemmungsgefahr).' },
+    { q: 'Wie sieht der Liquor bei bakterieller Meningitis aus?', a: 'Trüb, granulozytär > 1000/µl, Eiweiß ↑, Laktat > 3,5 mmol/l, Glukosequotient ↓.' },
+    { q: 'Was ist die zytoalbuminäre Dissoziation im Liquor?', a: 'Eiweiß stark erhöht bei normaler Zellzahl – typisch für Guillain-Barré-Syndrom.' },
+    { q: 'Welcher Liquorbefund ist für die Multiple Sklerose (MS) typisch?', a: 'Liquorspezifische oligoklonale Banden, leichte lymphozytäre Pleozytose.' },
+    { q: 'Welche Beschwerden macht das postpunktionelle Syndrom, und was hilft, wenn es anhält?', a: 'Orthostatischer Kopfschmerz (besser im Liegen), Übelkeit, ggf. Tinnitus; Therapie bei Persistenz Blutpatch.' },
     { q: 'Warum macht ein Myelinschaden den Nerv langsam, ein Axonschaden aber schwach?', a: 'Myelin bestimmt das Tempo (NLG), die Zahl der Axone die Stärke des Signals (Amplitude).' },
     { q: 'Ab wann ist im EMG nach einer Nervenverletzung Spontanaktivität zu erwarten?', a: 'Frühestens nach etwa 2–3 Wochen.' },
     { q: 'Schließt ein normales EEG eine Epilepsie aus?', a: 'Nein. Bei Verdacht Schlafentzugs-EEG oder Langzeit-EEG.' },
-    { q: 'Thrombozytengrenzen für die Lumbalpunktion?', a: 'Unter 10.000/µl absolut kontraindiziert, 10.000–50.000/µl relativ, darüber möglich (deutsche Leitlinie 2019).' },
+    { q: 'Welche Thrombozytengrenzen gelten für die Lumbalpunktion?', a: 'Unter 10.000/µl absolut kontraindiziert, 10.000–50.000/µl relativ, darüber möglich (deutsche Leitlinie 2019).' },
     { q: 'Muss ASS vor einer Lumbalpunktion pausiert werden?', a: 'Nein, ASS allein ist kein Hindernis.' },
     { q: 'Warum wird bei der Lumbalpunktion gleichzeitig Blut abgenommen?', a: 'Für die Liquor-/Serum-Quotienten von Glukose, Albumin und Antikörpern.' },
     { q: 'In welcher Lage misst man den Liquordruck, und was ist normal?', a: 'Im Liegen (Seitenlage); etwa 10–25 cm Wassersäule.' },
-    { q: 'Was unterscheidet artifizielles Blut von einer Subarachnoidalblutung im Liquor?', a: 'Artifiziell: klart von Glas zu Glas auf, Überstand klar. Blutung: gleichmäßig blutig, später Überstand xanthochrom.' }
+    { q: 'Wie unterscheiden Sie im Liquor eine artifizielle Blutbeimengung von einer Subarachnoidalblutung?', a: 'Artifiziell: klart von Glas zu Glas auf, Überstand klar. Blutung: gleichmäßig blutig, später Überstand xanthochrom.' }
   ],
   pruefung: [
     { q: 'Sie sollen eine Lumbalpunktion durchführen. Wie gehen Sie vor?', a: 'Zuerst kläre ich die Indikation und schließe Kontraindikationen aus, also Hirndruckzeichen per cCT bei entsprechendem Verdacht, Gerinnungsstörungen über Thrombozyten und Gerinnungswerte sowie Infektionen an der Einstichstelle. Ich kläre den Patienten auf und hole die Einwilligung ein. Der Patient sitzt oder liegt auf der Seite mit maximalem Rundrücken; ich taste die Beckenkämme und punktiere zwischen LWK 3/4 oder 4/5 unter sterilen Bedingungen mit einer atraumatischen Nadel. Ich entnehme Liquor in mehrere Röhrchen für Zellzahl, Chemie und Mikrobiologie und nehme gleichzeitig Serum ab für Glukose- und Albuminquotient. Danach lege ich einen sterilen Verband an und kläre über ein mögliches postpunktionelles Kopfschmerzsyndrom auf.' },

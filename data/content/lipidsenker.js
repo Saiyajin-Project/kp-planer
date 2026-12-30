@@ -73,7 +73,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Evolocumab, Alirocumab</b></td><td>↓↓↓↓ (etwa 60 %)</td><td>↓</td><td>Antikörper, Spritze alle 2–4 Wochen</td></tr>
 <tr><td><b>Inclisiran</b></td><td>↓↓↓ (etwa 50 %)</td><td>kaum</td><td>siRNA, Spritze alle 6 Monate</td></tr>
 <tr><td><b>Bempedoinsäure</b></td><td>↓ (etwa 20 %)</td><td>kaum</td><td>Schont den Muskel, Gichtgefahr</td></tr>
-<tr><td><b>Gallensäurebinder</b></td><td>↓↓</td><td>↑</td><td>Bindet auch andere Tabletten</td></tr>
+<tr><td><b>Gallensäurebinder</b></td><td>↓ (15–25 %)</td><td>↑</td><td>Bindet auch andere Tabletten</td></tr>
 <tr><td><b>Fibrat</b></td><td>↓</td><td>↓↓↓↓</td><td>Nur bei hohen Triglyceriden</td></tr></table>
 <p>Muskelschmerz ist nicht immer das Statin: Hypothyreose, Polymyalgia rheumatica, Vitamin-D-Mangel, Überlastung oder Thrombose kommen ebenso infrage.</p>
 <p class="kt"><b>Merke:</b> LDL hoch → Statin. Triglyceride sehr hoch → Fibrat. Gallensäurebinder nie bei hohen Triglyceriden, sie steigern sie weiter.</p>` },
@@ -226,30 +226,30 @@ STUDY_CONTENT.add({
     'Hypothyreose': 'Unterfunktion der Schilddrüse. Sie erhöht das LDL und macht selbst Muskelschmerzen. Deshalb TSH bestimmen, bevor man ein Statin beginnt oder beschuldigt.'
   },
   flashcards: [
-    { q: 'LDL-Ziel bei sehr hohem kardiovaskulärem Risiko?', a: '< 55 mg/dl (1,4 mmol/l) und ≥ 50 % Senkung vom Ausgangswert.' },
-    { q: 'Zielenzym der Statine?', a: 'HMG-CoA-Reduktase.' },
-    { q: 'Ab welchem CK-Wert Statin absetzen?', a: 'CK > 10-fach der oberen Norm (oder unerträgliche Symptome).' },
-    { q: 'Wirkmechanismus Ezetimib?', a: 'Hemmung der intestinalen Cholesterinresorption (NPC1L1).' },
+    { q: 'Welches LDL-Ziel gilt bei sehr hohem kardiovaskulärem Risiko, z. B. nach Herzinfarkt?', a: '< 55 mg/dl (1,4 mmol/l) und ≥ 50 % Senkung vom Ausgangswert.' },
+    { q: 'Welches Enzym hemmen die Statine?', a: 'HMG-CoA-Reduktase.' },
+    { q: 'Ab welchem Wert der Creatinkinase (CK) setzt man ein Statin sofort ab?', a: 'CK > 10-fach der oberen Norm (oder unerträgliche Symptome).' },
+    { q: 'Wie senkt Ezetimib das LDL?', a: 'Hemmung der intestinalen Cholesterinresorption (NPC1L1).' },
     { q: 'Welches Statin wird abends eingenommen?', a: 'Simvastatin (kurze Halbwertszeit).' },
     { q: 'Welche Antibiotika erhöhen das Myopathie-Risiko unter Simvastatin?', a: 'Makrolide wie Clarithromycin/Erythromycin (CYP3A4-Hemmung).' },
-    { q: 'Was ist Inclisiran?', a: 'siRNA gegen PCSK9, s.c. zweimal jährlich nach Aufsättigung.' },
+    { q: 'Was für ein Mittel ist Inclisiran, und wie oft wird es gespritzt?', a: 'siRNA gegen PCSK9, s.c. zweimal jährlich nach Aufsättigung.' },
     { q: 'Welches Fibrat soll nicht mit Statinen kombiniert werden?', a: 'Gemfibrozil.' },
     { q: 'Was wird bei Statinen in der Schwangerschaft gemacht?', a: 'Absetzen – kontraindiziert.' },
     { q: 'Welches Statin wird nicht über CYP abgebaut?', a: 'Pravastatin (renal eliminiert).' },
     { q: 'Warum verstärken Fibrate die Wirkung von Cumarinen und Sulfonylharnstoffen?', a: 'Verdrängung aus der Albuminbindung.' },
-    { q: 'Wie wirkt Inclisiran?', a: 'siRNA: hemmt die Translation der PCSK9-mRNA in der Leber → mehr LDL-Rezeptoren.' },
+    { q: 'Wie wirkt Inclisiran in der Leberzelle?', a: 'siRNA: hemmt die Translation der PCSK9-mRNA in der Leber → mehr LDL-Rezeptoren.' },
     { q: 'Warum sinkt das LDL im Blut, wenn das Statin die Leber hemmt?', a: 'Der Leberzelle fehlt Cholesterin. Sie bildet mehr LDL-Rezeptoren und holt LDL aus dem Blut.' },
     { q: 'Wie viel LDL-Senkung bringt die Verdopplung der Statindosis?', a: 'Nur etwa 6 % zusätzlich. Ezetimib bringt 20–25 %.' },
-    { q: 'Höchstdosis Simvastatin zusammen mit Amlodipin?', a: '20 mg pro Tag (ebenso mit Verapamil, Diltiazem, Amiodaron).' },
+    { q: 'Wie viel Simvastatin pro Tag ist zusammen mit Amlodipin höchstens erlaubt?', a: '20 mg pro Tag (ebenso mit Verapamil, Diltiazem, Amiodaron).' },
     { q: 'Patient unter Simvastatin braucht Clarithromycin. Was tun?', a: 'Die Kombination ist kontraindiziert: anderes Antibiotikum wählen oder Simvastatin für die Dauer pausieren.' },
-    { q: 'Welche Blutwerte vor Beginn eines Statins?', a: 'Lipide, ALT, CK, Kreatinin, TSH, Blutzucker.' },
+    { q: 'Welche Blutwerte bestimmt man vor Beginn eines Statins?', a: 'Lipide, ALT, CK, Kreatinin, TSH, Blutzucker.' },
     { q: 'ALT unter Statin über dem 3-Fachen der Norm und bestätigt: Was tun?', a: 'Pausieren und nach der Ursache suchen. Darunter weitergeben und kontrollieren.' },
     { q: 'Warum macht Bempedoinsäure kaum Muskelschmerzen?', a: 'Sie ist eine Vorstufe, die nur in der Leber aktiviert wird; im Muskel fehlt das Enzym.' },
     { q: 'Welcher Lipidsenker ist bei sehr hohen Triglyceriden falsch?', a: 'Gallensäurebinder wie Colestyramin: Sie erhöhen die Triglyceride.' },
     { q: 'Urinteststreifen „Blut“ positiv, im Mikroskop keine Erythrozyten: Woran denken Sie?', a: 'Myoglobinurie bei Rhabdomyolyse (auch Hämoglobinurie möglich).' },
     { q: 'Was gefährdet das Leben bei Rhabdomyolyse zuerst?', a: 'Die Hyperkaliämie. Darum sofort EKG und Kalium.' },
-    { q: 'Muskelschwäche bleibt Monate nach Absetzen des Statins. Verdacht?', a: 'Immunvermittelte nekrotisierende Myopathie; Antikörper gegen HMG-CoA-Reduktase bestimmen, Neurologie einbeziehen.' },
-    { q: 'Welches Statin bei Kreatinin-Clearance unter 30 ml/min?', a: 'Atorvastatin (keine Anpassung). Rosuvastatin ist dann kontraindiziert.' }
+    { q: 'Die Muskelschwäche bleibt noch Monate nach dem Absetzen eines Statins. Woran denken Sie?', a: 'Immunvermittelte nekrotisierende Myopathie; Antikörper gegen HMG-CoA-Reduktase bestimmen, Neurologie einbeziehen.' },
+    { q: 'Welches Statin wählt man bei einer Kreatinin-Clearance unter 30 ml/min?', a: 'Atorvastatin (keine Anpassung). Rosuvastatin ist dann kontraindiziert.' }
   ],
   pruefung: [
     { q: 'Ein Patient nach Myokardinfarkt hat unter Atorvastatin 80 mg ein LDL von 85 mg/dl. Wie gehen Sie vor?', a: 'Nach Myokardinfarkt hat der Patient ein sehr hohes kardiovaskuläres Risiko, das Ziel nach ESC/EAS ist ein LDL unter 55 mg/dl und eine Senkung um mindestens 50 Prozent. Zuerst prüfe ich die Adhärenz und Nebenwirkungen. Da er bereits ein hochintensives Statin erhält, ergänze ich Ezetimib, das das LDL um weitere 20 bis 25 Prozent senkt. Wird das Ziel nach 4 bis 6 Wochen trotzdem nicht erreicht, kommt ein PCSK9-Hemmer wie Evolocumab oder Alirocumab beziehungsweise Inclisiran hinzu. Parallel behandle ich die übrigen Risikofaktoren und kontrolliere Lipide, Transaminasen und bei Beschwerden die CK.' },
@@ -265,6 +265,6 @@ STUDY_CONTENT.add({
     { q: 'Warum ist Ezetimib zusätzlich zum Statin wirksamer als die doppelte Statindosis?', options: ['Es hemmt dasselbe Enzym noch stärker', 'Es greift an einer anderen Stelle an, der Aufnahme im Darm', 'Es erhöht den Statinspiegel', 'Es löst Plaques direkt auf'], answer: 1, explain: 'B richtig: Zwei verschiedene Wege ergänzen sich, das bringt 20–25 % statt etwa 6 %. A falsch: Ezetimib hemmt den Transporter NPC1L1, nicht die HMG-CoA-Reduktase. C falsch: Das täte ein CYP3A4-Hemmer, und das wäre gefährlich. D falsch: Es senkt LDL, Plaques werden dadurch höchstens langsam stabiler. Merkhilfe: zwei Türen schließen statt eine doppelt.' },
     { q: 'Ein 58-Jähriger unter Atorvastatin hat Muskelschmerzen. CK 12-fach erhöht, Urin braun. Was tun Sie zuerst?', options: ['Dosis halbieren und in vier Wochen kontrollieren', 'Magnesium verordnen', 'Auf Simvastatin wechseln', 'Atorvastatin stoppen, sofort EKG, Kalium und Kreatinin, Infusion beginnen'], answer: 3, explain: 'D richtig: CK über dem 10-Fachen und brauner Urin sprechen für eine Rhabdomyolyse; Kalium und Niere sind in Gefahr. A falsch: Das Mittel wirkt weiter, vier Wochen sind lebensgefährlich. B falsch: Magnesium hilft nicht und verzögert die Diagnose. C falsch: Auch Simvastatin schädigt den Muskel. Merkhilfe: brauner Urin = heute handeln.' },
     { q: 'Ein 62-Jähriger mit Gicht verträgt drei verschiedene Statine nicht. LDL trotz Ezetimib 118 mg/dl nach Schlaganfall. Welches Mittel ist am besten geeignet?', options: ['Bempedoinsäure', 'Evolocumab', 'Gemfibrozil', 'Colestyramin'], answer: 1, explain: 'B richtig: Nötig sind mehr als 50 % Senkung, das schafft ein PCSK9-Hemmer, und er belastet die Harnsäure nicht. A falsch: senkt nur um etwa 20 % und kann Gicht auslösen. C falsch: wirkt vor allem auf Triglyceride. D falsch: zu schwach, dazu Verstopfung und Wechselwirkungen. Merkhilfe: Bempedoinsäure und Gicht passen schlecht zusammen.' },
-    { q: 'Ein 49-Jähriger hat Triglyceride von 1.600 mg/dl. Welches Mittel ist falsch?', options: ['Colestyramin', 'Fenofibrat', 'Alkoholverzicht als Teil der Therapie', 'Behandlung eines entgleisten Diabetes'], answer: 0, explain: 'A ist falsch und damit die Antwort: Gallensäurebinder regen die Leber zu mehr VLDL an, die Triglyceride steigen weiter, und eine Pankreatitis droht. B sinnvoll: Fibrate senken Triglyceride am stärksten. C sinnvoll: Alkohol ist eine Hauptursache. D sinnvoll: Insulinmangel treibt die Triglyceride hoch. Merkhilfe: Binder binden Galle, aber heben Triglyceride.' }
+    { q: 'Ein 49-Jähriger hat Triglyceride von 1.600 mg/dl. Welche Maßnahme ist falsch?', options: ['Colestyramin', 'Fenofibrat', 'Alkoholverzicht als Teil der Therapie', 'Behandlung eines entgleisten Diabetes'], answer: 0, explain: 'A ist falsch und damit die Antwort: Gallensäurebinder regen die Leber zu mehr VLDL an, die Triglyceride steigen weiter, und eine Pankreatitis droht. B sinnvoll: Fibrate senken Triglyceride am stärksten. C sinnvoll: Alkohol ist eine Hauptursache. D sinnvoll: Insulinmangel treibt die Triglyceride hoch. Merkhilfe: Binder binden Galle, aber heben Triglyceride.' }
   ]
 });

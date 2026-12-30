@@ -65,7 +65,7 @@ STUDY_CONTENT.add({
 <p><b>Kein Puls oder taub?</b> Sofort Oberarzt rufen und grob achsengerecht einrichten. Der geknickte Knochen drückt oft nur die Arterie ab.</p>
 <p class="kt"><b>Merke:</b> pDMS vor und nach jeder Reposition, Schiene oder Gipsanlage prüfen und mit Uhrzeit dokumentieren.</p>
 <p class="kt"><b>Merke:</b> Fehlen Puls oder Gefühl, wird sofort eingerichtet. Auf das Röntgen wartet man dann nicht.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>1. Röntgen in zwei Ebenen mit beiden Nachbargelenken.</b> Sie ordnen es an, nachdem Schmerzmittel wirkt und die Schiene sitzt. Eine Ebene reicht nicht: Von vorn kann ein verschobener Bruch gerade aussehen.</p>
+    { h: '7. Diagnostik', html: `<p><b>1. Röntgen in zwei Ebenen mit beiden Nachbargelenken.</b> Sie ordnen es an, nachdem das Schmerzmittel wirkt und die Schiene sitzt. Eine Ebene reicht nicht: Von vorn kann ein verschobener Bruch gerade aussehen.</p>
 <p><b>Darauf achten Sie im Bild:</b> dunkle Linie, Stufe in der Kortikalis, gestörte Bälkchen, verdichtete Spongiosa bei Stauchung, einzelne Fragmente.</p>
 <p><b>2. CT:</b> bei Gelenkbeteiligung, Becken, Wirbelsäule oder unklarem Röntgen. Es zeigt Stufen im Gelenk und hilft bei der OP-Planung.</p>
 <p><b>3. MRT:</b> Röntgen unauffällig, Verdacht bleibt. Typisch sind Kahnbein, Schenkelhals und Ermüdungsfraktur.</p>
@@ -279,26 +279,26 @@ STUDY_CONTENT.add({
     'Triage': 'Ersteinschätzung durch die Pflege: Wer muss sofort behandelt werden, wer kann warten? In Deutschland oft nach dem Manchester-System mit Farben.'
   },
   flashcards: [
-    { q: 'Sichere Frakturzeichen?', a: 'Achsfehlstellung, abnorme Beweglichkeit, Krepitation, sichtbare Fragmente, radiologischer Nachweis.' },
-    { q: 'Was bedeutet AO 32-B?', a: 'Femur (3), Schaft (2), Keilfraktur (B).' },
-    { q: 'Was bedeuten A, B, C bei gelenknahen AO-Frakturen?', a: 'A extraartikulär, B partiell intraartikulär, C vollständig intraartikulär.' },
-    { q: 'Gustilo-Anderson Typ IIIC?', a: 'Offene Fraktur mit rekonstruktionspflichtiger Gefäßverletzung.' },
-    { q: 'Definition Pseudarthrose?', a: 'Ausbleibende knöcherne Heilung nach 6 Monaten.' },
-    { q: 'Prinzip der Zuggurtung und typische Indikation?', a: 'Umwandlung von Zug- in Druckkräfte; Olekranon- und Patellaquerfraktur.' },
-    { q: 'Prinzip der Zugschraube?', a: 'Interfragmentäre Kompression, Gewinde fasst nur das Gegenfragment.' },
-    { q: 'Wann primäre Frakturheilung?', a: 'Anatomische Reposition und absolute Stabilität (Spalt < 1 mm) – ohne Kallus.' },
-    { q: 'Was muss vor und nach jeder Reposition dokumentiert werden?', a: 'pDMS: periphere Durchblutung, Motorik, Sensibilität.' },
-    { q: 'Dauer der Thromboseprophylaxe nach Hüft- bzw. Knie-TEP?', a: 'Hüfte 28–35 Tage, Knie 10–14 Tage (S3-Leitlinie 2026, früher 11–14).' },
-    { q: 'Typische Lokalisation einer Marschfraktur?', a: 'Os metatarsale II.' },
-    { q: 'Unterschied Zugschraube – Stellschraube?', a: 'Zugschraube komprimiert Fragmente; Stellschraube fixiert zwei Knochen in Stellung ohne Kompression (z. B. Syndesmose).' },
-    { q: 'Radiologische Frakturzeichen?', a: 'Aufhellungslinie, Kortikalisunterbrechung/-stufe, Trabekelstörung, Spongiosaverdichtung bei Impression, Fragmente.' },
+    { q: 'Welche sicheren Frakturzeichen gibt es?', a: 'Achsfehlstellung, abnorme Beweglichkeit, Krepitation, sichtbare Fragmente, radiologischer Nachweis.' },
+    { q: 'Welche Fraktur bezeichnet der AO-Code 32-B?', a: 'Femur (3), Schaft (2), Keilfraktur (B).' },
+    { q: 'Was bedeuten die Typen A, B und C der AO-Klassifikation bei gelenknahen Frakturen?', a: 'A extraartikulär, B partiell intraartikulär, C vollständig intraartikulär.' },
+    { q: 'Was kennzeichnet eine offene Fraktur vom Typ IIIC nach Gustilo-Anderson?', a: 'Offene Fraktur mit rekonstruktionspflichtiger Gefäßverletzung.' },
+    { q: 'Wann spricht man nach einer Fraktur von einer Pseudarthrose?', a: 'Ausbleibende knöcherne Heilung nach 6 Monaten.' },
+    { q: 'Wie wirkt die Zuggurtung, und bei welchen Frakturen setzt man sie typischerweise ein?', a: 'Umwandlung von Zug- in Druckkräfte; Olekranon- und Patellaquerfraktur.' },
+    { q: 'Wie wirkt eine Zugschraube bei der Osteosynthese?', a: 'Interfragmentäre Kompression, Gewinde fasst nur das Gegenfragment.' },
+    { q: 'Unter welchen Bedingungen heilt eine Fraktur primär (direkt)?', a: 'Anatomische Reposition und absolute Stabilität (Spalt < 1 mm) – ohne Kallus.' },
+    { q: 'Was muss vor und nach jeder Reposition einer Fraktur dokumentiert werden?', a: 'pDMS: periphere Durchblutung, Motorik, Sensibilität.' },
+    { q: 'Wie lange gibt man nach einer Hüft- bzw. Knie-Totalendoprothese (TEP) eine Thromboseprophylaxe?', a: 'Hüfte 28–35 Tage, Knie 10–14 Tage (S3-Leitlinie 2026, früher 11–14).' },
+    { q: 'An welchem Knochen sitzt eine Marschfraktur typischerweise?', a: 'Os metatarsale II.' },
+    { q: 'Worin unterscheiden sich Zugschraube und Stellschraube?', a: 'Zugschraube komprimiert Fragmente; Stellschraube fixiert zwei Knochen in Stellung ohne Kompression (z. B. Syndesmose).' },
+    { q: 'An welchen Zeichen erkennt man eine Fraktur im Röntgenbild?', a: 'Aufhellungslinie, Kortikalisunterbrechung/-stufe, Trabekelstörung, Spongiosaverdichtung bei Impression, Fragmente.' },
     { q: 'In welcher Reihenfolge beschreiben Sie ein Frakturbild?', a: 'Knochen und Abschnitt – Haut offen oder geschlossen – Verlauf – Gelenkbeteiligung – Dislokation.' },
     { q: 'Warum schließt ein tastbarer Puls ein Kompartmentsyndrom nicht aus?', a: 'Der Druck verschließt zuerst die kleinen Gefäße. Die große Arterie pulsiert weiter, während Muskel und Nerv schon zu wenig Blut bekommen.' },
     { q: 'Wann richten Sie eine Fraktur ein, ohne auf das Röntgen zu warten?', a: 'Wenn Puls oder Gefühl jenseits der Fraktur fehlen oder die Haut über dem Knochen abzusterben droht.' },
-    { q: 'Welches Antibiotikum bei offener Fraktur Gustilo I/II und III?', a: 'I und II: Cefazolin oder Cefuroxim. III: Piperacillin/Tazobactam, höchstens 72 h. Beginn möglichst in der ersten Stunde.' },
-    { q: 'Wie lange Thromboseprophylaxe, wenn das Bein nach einer Fraktur entlastet werden muss?', a: 'Bis zur Vollbelastung (S3-Leitlinie 2026).' },
-    { q: 'Hypertrophe und atrophe Pseudarthrose: Was ist die Ursache?', a: 'Hypertroph: zu viel Bewegung, viel Kallus. Atroph: zu wenig Durchblutung, kaum Kallus.' },
-    { q: 'Wie entsprechen sich Aitken und Salter-Harris?', a: 'Aitken I = Salter-Harris II, Aitken II = III, Aitken III = IV. Ab Aitken II ist die Gelenkfläche betroffen, meist wird operiert.' }
+    { q: 'Welches Antibiotikum geben Sie bei einer offenen Fraktur Gustilo-Anderson Typ I/II und welches bei Typ III?', a: 'I und II: Cefazolin oder Cefuroxim. III: Piperacillin/Tazobactam, höchstens 72 h. Beginn möglichst in der ersten Stunde.' },
+    { q: 'Wie lange gibt man Thromboseprophylaxe, wenn das Bein nach einer Fraktur entlastet werden muss?', a: 'Bis zur Vollbelastung (S3-Leitlinie 2026).' },
+    { q: 'Welche Ursache hat eine hypertrophe, welche eine atrophe Pseudarthrose?', a: 'Hypertroph: zu viel Bewegung, viel Kallus. Atroph: zu wenig Durchblutung, kaum Kallus.' },
+    { q: 'Wie entsprechen sich die Aitken- und die Salter-Harris-Einteilung der Wachstumsfugenverletzungen beim Kind?', a: 'Aitken I = Salter-Harris II, Aitken II = III, Aitken III = IV. Ab Aitken II ist die Gelenkfläche betroffen, meist wird operiert.' }
   ],
   pruefung: [
     { q: 'Ein Patient hat nach Motorradunfall eine offene Unterschenkelfraktur mit 12 cm langer, verschmutzter Wunde. Wie gehen Sie vor?', a: 'Zuerst versorge ich den Patienten nach ABCDE und schließe lebensbedrohliche Verletzungen aus. Die Fraktur entspricht einer offenen Fraktur Gustilo-Anderson Typ III. Ich prüfe und dokumentiere pDMS, decke die Wunde steril ab, reponiere grob achsengerecht und schiene. So früh wie möglich gebe ich ein i.v. Antibiotikum mit erweitertem Spektrum, nach der S3-Leitlinie von 2024 Piperacillin/Tazobactam für höchstens 72 Stunden; viele Kliniken geben auch Ampicillin/Sulbactam. Ich prüfe den Tetanusschutz und frische ihn wenn nötig auf. Im OP folgen Débridement, Spülung und meist eine temporäre Stabilisierung mit Fixateur externe; die definitive Osteosynthese und Weichteildeckung erfolgen zweizeitig.' },

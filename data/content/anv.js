@@ -225,26 +225,26 @@ STUDY_CONTENT.add({
     'Kompartmentsyndrom': 'Druckanstieg in einer Muskelloge durch Schwellung. Der Muskel bekommt kein Blut mehr. Zeichen: harter Muskel, starker Schmerz beim Dehnen, Taubheit. Notfall-Operation (Faszienspaltung).'
   },
   flashcards: [
-    { q: 'KDIGO-Kriterien des ANV?', a: 'Kreatinin +0,3 mg/dl in 48 h, oder ≥ 1,5-fach in 7 Tagen, oder Urin < 0,5 ml/kg/h über 6 h.' },
-    { q: 'Häufigste Form des ANV?', a: 'Prärenal (ca. 60 %).' },
-    { q: 'Häufigste intrarenale Ursache?', a: 'Akute Tubulusnekrose (ischämisch oder toxisch).' },
-    { q: 'FENa bei prärenalem ANV?', a: '< 1 %.' },
-    { q: 'Was bei FENa unter Diuretika?', a: 'Fraktionelle Harnstoffexkretion (< 35 % = prärenal).' },
-    { q: 'Erste Bildgebung beim ANV?', a: 'Sonographie (Harnstau, Nierengröße).' },
-    { q: 'Akutdialyse-Indikationen?', a: 'AEIOU: Azidose, Elektrolyte (K⁺), Intoxikation, Overload, Urämie.' },
-    { q: 'Rolle von Furosemid beim ANV?', a: 'Nur bei Überwässerung; keine Prävention, keine Verbesserung der Nierenfunktion.' },
-    { q: 'Kontrastmittelprophylaxe bei Risikopatienten?', a: 'Hydratation mit NaCl 0,9 %, wenig KM, Nephrotoxine pausieren; kein ACC.' },
-    { q: 'Gefahr in der polyurischen Phase?', a: 'Hypokaliämie und Volumenmangel.' },
-    { q: 'Einfachste tägliche Bilanzkontrolle beim ANV?', a: 'Tägliches Wiegen.' },
-    { q: 'Häufigste Ursache eines ANV im Kindesalter?', a: 'Hämolytisch-urämisches Syndrom (meist nach EHEC-Enteritis).' },
+    { q: 'Welche drei Kriterien nennt KDIGO für das akute Nierenversagen (ANV)? Eines genügt.', a: 'Kreatinin +0,3 mg/dl in 48 h, oder ≥ 1,5-fach in 7 Tagen, oder Urin < 0,5 ml/kg/h über 6 h.' },
+    { q: 'Was ist die häufigste Form des akuten Nierenversagens (ANV)?', a: 'Prärenal (ca. 60 %).' },
+    { q: 'Was ist die häufigste intrarenale Ursache eines akuten Nierenversagens?', a: 'Akute Tubulusnekrose (ischämisch oder toxisch).' },
+    { q: 'Wie hoch ist die fraktionelle Natriumexkretion (FENa) beim prärenalen Nierenversagen?', a: 'Unter 1 %: Die gesunden Tubuli sparen Natrium.' },
+    { q: 'Welcher Urinwert ersetzt unter Diuretika die fraktionelle Natriumexkretion (FENa)?', a: 'Fraktionelle Harnstoffexkretion (< 35 % = prärenal).' },
+    { q: 'Welche Bildgebung macht man beim akuten Nierenversagen zuerst, und was sucht man?', a: 'Sonographie (Harnstau, Nierengröße).' },
+    { q: 'Bei welchen fünf Komplikationen eines akuten Nierenversagens ist eine Akutdialyse nötig?', a: 'AEIOU, wenn Medikamente nicht reichen: Azidose, Elektrolyte (Hyperkaliämie), Intoxikation, Overload (Überwässerung), Urämie.' },
+    { q: 'Wann gibt man Furosemid beim akuten Nierenversagen?', a: 'Nur bei Überwässerung; keine Prävention, keine Verbesserung der Nierenfunktion.' },
+    { q: 'Wie schützt man bei hohem Risiko die Niere vor einer Kontrastmittelgabe?', a: 'Hydratation mit NaCl 0,9 %, wenig Kontrastmittel, nierenschädliche Medikamente pausieren; kein Acetylcystein (ACC).' },
+    { q: 'Welche Gefahr droht in der polyurischen Phase des akuten Nierenversagens?', a: 'Hypokaliämie und Volumenmangel.' },
+    { q: 'Mit welcher einfachen Maßnahme kontrolliert man beim akuten Nierenversagen täglich den Wasserhaushalt?', a: 'Tägliches Wiegen.' },
+    { q: 'Was ist die häufigste Ursache eines akuten Nierenversagens im Kindesalter?', a: 'Hämolytisch-urämisches Syndrom (meist nach EHEC-Enteritis).' },
     { q: 'Warum schadet Ibuprofen der Niere bei Volumenmangel?', a: 'Es hemmt Prostaglandine, die das zuführende Gefäß weit halten; die Durchblutung des Glomerulus fällt.' },
-    { q: 'Warum erhöhen ACE-Hemmer bei Volumenmangel das ANV-Risiko?', a: 'Angiotensin II fehlt, das abführende Gefäß wird weit, der Filterdruck sinkt.' },
+    { q: 'Warum erhöhen ACE-Hemmer bei Volumenmangel das Risiko für ein akutes Nierenversagen?', a: 'Angiotensin II fehlt, das abführende Gefäß wird weit, der Filterdruck sinkt.' },
     { q: 'Wie unterscheiden Sie Anurie und Harnverhalt am Bett?', a: 'Bladder-Scan: Blase leer = Anurie, Blase voll = Harnverhalt.' },
     { q: 'Worauf deuten kleine Nieren in der Sonographie hin?', a: 'Auf eine chronische Nierenkrankheit, kein rein akutes Geschehen.' },
-    { q: 'Urinstix „Blut“ positiv, im Sediment keine Erythrozyten – woran denken Sie?', a: 'Myoglobin bei Rhabdomyolyse (CK bestimmen); auch Hämoglobin bei Hämolyse.' },
-    { q: 'Fieber und Harnstau: Was ist zuerst nötig?', a: 'Notfall-Entlastung durch die Urologie (Schiene oder Nephrostomie) plus Antibiotika i. v.' },
-    { q: 'Welche Kontrolle ist 3 Monate nach einem ANV nötig?', a: 'Kreatinin/eGFR und Albumin im Urin, um eine chronische Nierenkrankheit zu erkennen.' },
-    { q: 'Hydratation vor Kontrastmittel i. v. bei eGFR unter 30?', a: 'NaCl 0,9 % 1 ml/kg/h, 3–4 h vorher bis 4–6 h nachher (ESUR 2018); nicht bei Überwässerung.' }
+    { q: 'Der Urinstix zeigt „Blut“ positiv, im Sediment sind keine Erythrozyten. Woran denken Sie?', a: 'Myoglobin bei Rhabdomyolyse (CK bestimmen); auch Hämoglobin bei Hämolyse.' },
+    { q: 'Ein Patient hat Fieber und einen Harnstau. Was ist zuerst nötig?', a: 'Notfall-Entlastung durch die Urologie (Schiene oder Nephrostomie) plus Antibiotika i. v.' },
+    { q: 'Welche Kontrolle ist 3 Monate nach einem akuten Nierenversagen nötig?', a: 'Kreatinin/eGFR und Albumin im Urin, um eine chronische Nierenkrankheit zu erkennen.' },
+    { q: 'Wie hydriert man vor Kontrastmittel i. v., wenn die eGFR unter 30 liegt?', a: 'NaCl 0,9 % 1 ml/kg/h, 3–4 h vorher bis 4–6 h nachher (ESUR 2018); nicht bei Überwässerung.' }
   ],
 
   pruefung: [
@@ -272,7 +272,7 @@ STUDY_CONTENT.add({
   },
 
   mcqs: [
-    { q: 'Welche Maßnahme ist beim oligurischen ANV ohne Überwässerung nicht empfohlen?', options: ['Pausieren von NSAR', 'Furosemid zur Steigerung der Diurese', 'Sonographie der Nieren', 'Anpassung der Medikamentendosen'], answer: 1, explain: 'A falsch: Nephrotoxine absetzen ist richtig. B richtig: Diuretika verbessern die Nierenfunktion nicht und sind nur bei Überwässerung indiziert. C falsch: Sonographie ist Standard. D falsch: Dosisanpassung ist Pflicht.' },
+    { q: 'Welche Maßnahme ist beim oligurischen akuten Nierenversagen (ANV) ohne Überwässerung nicht empfohlen?', options: ['Pausieren von NSAR', 'Furosemid zur Steigerung der Diurese', 'Sonographie der Nieren', 'Anpassung der Medikamentendosen'], answer: 1, explain: 'Gesucht ist die nicht empfohlene Maßnahme. B richtig: Diuretika verbessern die Nierenfunktion nicht und sind nur bei Überwässerung indiziert. A falsch: NSAR schaden der Niere, das Pausieren ist also empfohlen. C falsch: Die Sonographie ist empfohlen, sie sucht einen Harnstau. D falsch: Die Dosisanpassung ist Pflicht, weil sich Medikamente anstauen.' },
     { q: 'Eine 80-jährige Frau hat seit drei Tagen Durchfall. Kreatinin 2,4 (früher 0,9) mg/dl, Zunge trocken, Halsvenen leer. FENa 0,4 %. Welche Aussage stimmt?', options: ['Akute Tubulusnekrose, Dialyse vorbereiten', 'Prärenales ANV, balancierte Vollelektrolytlösung geben', 'Postrenales ANV, Nephrostomie', 'Glomerulonephritis, sofort Cortison', 'Chronische Nierenkrankheit, keine Therapie'], answer: 1, explain: 'B richtig: Sie ist trocken, und gesunde Tubuli sparen Natrium (FENa unter 1 %). A falsch: Bei Tubulusnekrose läge die FENa meist über 2 %. C falsch: Dafür bräuchte es einen Harnstau in der Sonographie. D falsch: Es fehlen Erythrozytenzylinder und Eiweiß. E falsch: Der frühere Wert war normal. Merkhilfe: Durstige Niere spart Salz.' },
     { q: 'Ein Patient mit ANV hat seit 8 Stunden keinen Urin im Katheterbeutel. Was prüfen Sie zuerst?', options: ['Nierenbiopsie', 'Ob der Katheter verstopft oder abgeknickt ist, dazu Bladder-Scan', 'Furosemid-Dauerinfusion', 'CT mit Kontrastmittel', 'ANCA-Titer'], answer: 1, explain: 'B richtig: Ein verstopfter Katheter ist häufig und sofort zu beheben; der Scan zeigt, ob die Blase voll ist. A falsch: Die Biopsie kommt erst nach Ausschluss einfacher Ursachen. C falsch: Bei verstopftem Abfluss oder Volumenmangel schadet Furosemid. D falsch: Kontrastmittel ist hier unnötig; Sonographie genügt. E falsch: Antikörper sucht man bei aktivem Sediment. Merkhilfe: erst der Schlauch, dann die Niere.' },
     { q: 'Welcher Befund ist eine Indikation zur Akutdialyse?', options: ['Kreatinin 5 mg/dl ohne Beschwerden', 'Harnstoff 180 mg/dl ohne Beschwerden', 'Lungenödem mit Anurie trotz Furosemid', 'Kalium 5,4 mmol/l bei normalem EKG', 'Oligurie seit 6 Stunden bei Exsikkose'], answer: 2, explain: 'C richtig: Overload, der auf Medikamente nicht anspricht; das Wasser muss heraus. A und B falsch: Laborwerte allein reichen nicht, entscheidend sind Komplikationen. D falsch: leichte Hyperkaliämie, zuerst Medikamente und Ernährung prüfen. E falsch: Hier fehlt Volumen, keine Dialyse. Merkhilfe: AEIOU und „trotz Therapie“.' },

@@ -249,7 +249,7 @@ STUDY_CONTENT.add({
   },
   flashcards: [
     {
-      "q": "Häufigste Ursache der akuten Bronchitis?",
+      "q": "Was ist die häufigste Ursache der akuten Bronchitis?",
       "a": "Viren (ca. 90 %)."
     },
     {
@@ -257,27 +257,27 @@ STUDY_CONTENT.add({
       "a": "Nein, beim sonst Gesunden mit unkompliziertem Verlauf nicht."
     },
     {
-      "q": "Beweist grüner Auswurf eine bakterielle Infektion?",
+      "q": "Beweist grüner Auswurf bei Husten eine bakterielle Infektion?",
       "a": "Nein (Farbe durch Peroxidase der Leukozyten)."
     },
     {
-      "q": "Wie lange dauert der Husten typischerweise?",
+      "q": "Wie lange dauert der Husten bei einer akuten Bronchitis typischerweise?",
       "a": "1–3 Wochen, bis 8 Wochen gilt als subakut."
     },
     {
-      "q": "Wann Röntgen-Thorax bei Husten?",
+      "q": "Wann brauchen Sie bei Husten ein Röntgen-Thorax?",
       "a": "Bei Pneumonieverdacht, Red Flags oder Husten > 8 Wochen."
     },
     {
-      "q": "Wann sind Antitussiva sinnvoll?",
+      "q": "Wann sind Hustenstiller (Antitussiva) sinnvoll?",
       "a": "Kurzfristig bei quälendem, schlafstörendem trockenem Reizhusten."
     },
     {
-      "q": "Definition chronische Bronchitis?",
+      "q": "Wie ist die chronische Bronchitis definiert?",
       "a": "Produktiver Husten ≥ 3 Monate in 2 aufeinanderfolgenden Jahren."
     },
     {
-      "q": "Hinweis auf Pertussis beim Erwachsenen?",
+      "q": "Welcher Husten spricht beim Erwachsenen für Keuchhusten (Pertussis)?",
       "a": "Wochenlanger anfallsartiger Stakkatohusten, ggf. mit Erbrechen."
     },
     {
@@ -301,7 +301,7 @@ STUDY_CONTENT.add({
       "a": "Der Schleimlöser bildet mehr Schleim, der Hustenstiller verhindert das Abhusten → Sekretstau."
     },
     {
-      "q": "Hustenstiller: Dosis von Dextromethorphan und wichtigste Wechselwirkung?",
+      "q": "Wie dosiert man Dextromethorphan als Hustenstiller, und was ist die wichtigste Wechselwirkung?",
       "a": "15–30 mg, bis 3–4×/Tag, nur wenige Tage. Nicht mit SSRI oder MAO-Hemmern: Gefahr des Serotonin-Syndroms."
     },
     {
@@ -309,11 +309,11 @@ STUDY_CONTENT.add({
       "a": "Kinder unter 12 Jahren und Stillende: Der Körper wandelt es unterschiedlich stark in Morphin um, dann droht eine Atemdepression."
     },
     {
-      "q": "Schleimlöser bei akuter Bronchitis: Was sagen die Leitlinien?",
+      "q": "Was sagen die Leitlinien zu Schleimlösern bei akuter Bronchitis?",
       "a": "DEGAM 2021: nicht routinemäßig. DGP 2025: bei Therapiewunsch möglich. Einig: keine Antibiotika, Basis ist die Aufklärung."
     },
     {
-      "q": "Influenza beim Risikopatienten: Welches Mittel, welche Dosis?",
+      "q": "Welches Mittel gibt man einem Risikopatienten mit Influenza, in welcher Dosis?",
       "a": "Oseltamivir 75 mg 2×/Tag für 5 Tage, möglichst innerhalb von 48 Stunden nach Beginn."
     },
     {

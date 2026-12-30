@@ -308,22 +308,22 @@ STUDY_CONTENT.add({
     'Katecholaminen': 'Kreislaufmittel wie Noradrenalin und Adrenalin. Sie verengen die Gefäße oder stärken das Herz und werden über eine Spritzenpumpe unter ständiger Blutdruckkontrolle gegeben, also auf der Intensivstation.'
   },
   flashcards: [
-    { q: 'Definition Sepsis nach Sepsis-3?', a: 'Lebensbedrohliche Organdysfunktion (SOFA-Anstieg ≥ 2) durch fehlregulierte Wirtsantwort auf eine Infektion.' },
-    { q: 'Kriterien des septischen Schocks?', a: 'Vasopressorbedarf für MAP ≥ 65 mmHg trotz Volumen plus Laktat > 2 mmol/l.' },
-    { q: 'Die drei qSOFA-Kriterien?', a: 'AF ≥ 22/min, RR sys ≤ 100 mmHg, veränderter Bewusstseinszustand.' },
-    { q: 'Wie viele Blutkulturen vor der Antibiose?', a: 'Mindestens 2 Paare (aerob und anaerob) aus getrennten Punktionen.' },
-    { q: 'Zeitziel für die Antibiose?', a: 'Septischer Schock: innerhalb von 1 h. Sepsis ohne Schock: so schnell wie möglich. Sepsis nur möglich und kein Schock: erst rasch weiter abklären; bleibt der Verdacht auf eine Infektion, Antibiose innerhalb von 3 h.' },
-    { q: 'Initiale Volumenmenge bei Sepsis mit Hypotonie?', a: 'Ca. 30 ml/kgKG balancierte Kristalloide in den ersten 3 h, dann nach Reagibilität.' },
-    { q: 'Vasopressor der ersten Wahl?', a: 'Noradrenalin, Ziel-MAP ≥ 65 mmHg.' },
-    { q: 'Wann Hydrocortison?', a: 'Bei steigendem Vasopressorbedarf im septischen Schock, 200 mg/d.' },
-    { q: 'Blutzuckerziel bei Sepsis?', a: '144–180 mg/dl, Insulin ab > 180 mg/dl.' },
-    { q: 'Kalkulierte Standardantibiose bei Sepsis unklaren Fokus?', a: 'Piperacillin/Tazobactam oder Meropenem, bei MRSA-Risiko plus Vancomycin/Linezolid.' },
+    { q: 'Wie ist die Sepsis nach Sepsis-3 definiert?', a: 'Lebensbedrohliche Organdysfunktion (SOFA-Anstieg ≥ 2) durch fehlregulierte Wirtsantwort auf eine Infektion.' },
+    { q: 'Welche zwei Kriterien machen aus einer Sepsis einen septischen Schock?', a: 'Trotz ausreichend Volumen ist ein Vasopressor für einen MAP ≥ 65 mmHg nötig, und das Laktat liegt über 2 mmol/l.' },
+    { q: 'Welche drei Kriterien hat der qSOFA?', a: 'AF ≥ 22/min, RR sys ≤ 100 mmHg, veränderter Bewusstseinszustand.' },
+    { q: 'Wie viele Blutkulturen nehmen Sie bei Sepsisverdacht vor dem Antibiotikum ab?', a: 'Mindestens 2 Paare (aerob und anaerob) aus getrennten Punktionen.' },
+    { q: 'Wie schnell muss bei Sepsis das Antibiotikum laufen?', a: 'Septischer Schock: innerhalb von 1 h. Sepsis ohne Schock: so schnell wie möglich. Sepsis nur möglich und kein Schock: erst rasch weiter abklären; bleibt der Verdacht auf eine Infektion, Antibiose innerhalb von 3 h.' },
+    { q: 'Wie viel Volumen geben Sie zu Beginn bei Sepsis mit Hypotonie?', a: 'Ca. 30 ml/kgKG balancierte Kristalloide in den ersten 3 h, dann nach Reagibilität.' },
+    { q: 'Welcher Vasopressor ist im septischen Schock erste Wahl?', a: 'Noradrenalin, Ziel-MAP ≥ 65 mmHg.' },
+    { q: 'Wann gibt man im septischen Schock Hydrocortison, und wie viel?', a: '200 mg/d, wenn der Vasopressorbedarf weiter steigt (z. B. Noradrenalin ≥ 0,25 µg/kgKG/min über mindestens 4 h).' },
+    { q: 'Welcher Blutzuckerbereich ist bei Sepsis das Ziel?', a: '144–180 mg/dl, Insulin ab > 180 mg/dl.' },
+    { q: 'Welche Antibiotika gibt man kalkuliert bei Sepsis, wenn der Infektionsherd unklar ist?', a: 'Piperacillin/Tazobactam oder Meropenem, bei MRSA-Risiko plus Vancomycin/Linezolid.' },
     { q: 'Warum atmet ein Patient mit Sepsis schnell, auch ohne Pneumonie?', a: 'Er atmet CO₂ ab, um die Säure auszugleichen, die durch Laktat entsteht.' },
     { q: 'Wie berechnen Sie den MAP?', a: 'Diastolisch + ⅓ × (systolisch − diastolisch). Beispiel 90/60 mmHg: 70 mmHg.' },
     { q: 'Welche sechs Organe bewertet der SOFA-Score?', a: 'Lunge, Kreislauf, Gehirn, Niere, Leber, Gerinnung – je 0 bis 4 Punkte.' },
-    { q: 'Welche Blutkulturflasche füllen Sie zuerst?', a: 'Mit Butterfly-Kanüle zuerst die aerobe, weil noch Luft im Schlauch ist. Mit der Spritze zuerst die anaerobe, damit keine Luft hineinkommt.' },
+    { q: 'Welche Blutkulturflasche füllen Sie zuerst, die aerobe oder die anaerobe?', a: 'Mit Butterfly-Kanüle zuerst die aerobe, weil noch Luft im Schlauch ist. Mit der Spritze zuerst die anaerobe, damit keine Luft hineinkommt.' },
     { q: 'Warum darf bei Sepsis kein HES gegeben werden?', a: 'Es schädigt die Niere und erhöht die Sterblichkeit.' },
-    { q: 'Unterschied Bakteriämie und Sepsis?', a: 'Bakteriämie: nur Bakterien im Blut. Sepsis: Infektion mit Organdysfunktion, auch ohne Erregernachweis im Blut.' },
+    { q: 'Was unterscheidet Bakteriämie und Sepsis?', a: 'Bakteriämie: nur Bakterien im Blut. Sepsis: Infektion mit Organdysfunktion, auch ohne Erregernachweis im Blut.' },
     { q: 'Woran erkennen Sie eine DIC im Labor?', a: 'Thrombozyten, Fibrinogen und Antithrombin niedrig, D-Dimere hoch, Quick niedrig.' }
   ],
   pruefung: [
@@ -335,7 +335,7 @@ STUDY_CONTENT.add({
     { q: 'Der Sohn eines Patienten mit septischem Schock fragt: „Wird mein Vater sterben?“ Was sagen Sie?', a: 'Ich bitte ihn in einen ruhigen Raum, nehme mir Zeit und frage zuerst, was er schon weiß. Dann sage ich ehrlich und einfach: „Ihr Vater ist lebensgefährlich krank. Eine Infektion hat seinen Kreislauf und seine Nieren angegriffen.“ Ich erkläre, was wir gerade tun, also Antibiotikum, Kreislaufmedikament und Suche nach dem Infektionsherd. Ich verspreche keinen Ausgang, sage aber, dass die nächsten ein bis zwei Tage entscheidend sind. Ich frage nach Patientenverfügung, Vorsorgevollmacht und nach dem, was der Vater gewollt hätte. Zum Schluss vereinbare ich das nächste Gespräch und dokumentiere es.' }
   ],
   mcqs: [
-    { q: 'Welche Aussage zur Sepsis ist richtig?', options: ['Ein Erregernachweis ist für die Diagnose zwingend', 'Antibiose erst nach Eintreffen der Blutkulturergebnisse', 'Noradrenalin ist der Vasopressor der ersten Wahl', 'HES ist das Volumenmittel der Wahl'], answer: 2, explain: 'C richtig. A falsch: der Verdacht auf Infektion genügt. B falsch: Antibiose gleich nach Abnahme der Kulturen (bei Schock innerhalb 1 h), nicht erst nach dem Ergebnis. D falsch: HES ist bei Sepsis kontraindiziert.' },
+    { q: 'Welche Aussage zur Sepsis ist richtig?', options: ['Ein Erregernachweis ist für die Diagnose zwingend', 'Antibiose erst nach Eintreffen der Blutkulturergebnisse', 'Noradrenalin ist der Vasopressor der ersten Wahl', 'HES ist das Volumenmittel der Wahl'], answer: 2, explain: 'C richtig: Noradrenalin verengt die weiten Gefäße und hebt so den Blutdruck. A falsch: der Verdacht auf Infektion genügt. B falsch: Antibiose gleich nach Abnahme der Kulturen (bei Schock innerhalb 1 h), nicht erst nach dem Ergebnis. D falsch: HES ist bei Sepsis kontraindiziert.' },
     { q: 'Welcher Wert gehört nicht zum qSOFA?', options: ['Atemfrequenz ≥ 22/min', 'Laktat > 2 mmol/l', 'RR sys ≤ 100 mmHg', 'Veränderter Bewusstseinszustand'], answer: 1, explain: 'B richtig: Laktat gehört zur Definition des septischen Schocks, nicht zum qSOFA. A, C und D sind die drei qSOFA-Kriterien.' },
     { q: 'Eine 80-jährige Patientin ist seit heute verwirrt: Atemfrequenz 24/min, RR 96/54 mmHg, Temperatur 36,1 °C, übel riechender Urin. Was ist richtig?', options: ['Ohne Fieber ist eine Sepsis ausgeschlossen', 'Es ist eine Demenz, neurologisches Konsil in den nächsten Tagen', 'Verdacht auf Sepsis, sofort Laktat, Blutkulturen und Antibiotikum', 'Erst Urinkultur abwarten, dann gezielt behandeln'], answer: 2, explain: 'C richtig: Drei qSOFA-Punkte und ein möglicher Harnwegsfokus. A falsch: Ältere bleiben oft fieberfrei oder werden kühl. B falsch: Demenz entwickelt sich über Monate, nicht seit heute. D falsch: Die Kultur dauert Tage, die Organe versagen in Stunden. Merkhilfe: neu verwirrt plus schnelle Atmung = Sepsis prüfen.' },
     { q: 'Nach 2 Litern Vollelektrolytlösung hat ein Patient (68 kg) mit Pneumonie und Sepsis einen MAP von 55 mmHg und neue Rasselgeräusche über beiden Lungen. Nächster Schritt?', options: ['Weitere 2 Liter Infusion', 'Noradrenalin beginnen, notfalls über eine periphere Vene', 'Dobutamin als erstes Mittel', 'Furosemid und abwarten', 'Warten, bis der ZVK liegt'], answer: 1, explain: 'B richtig: Etwa 30 ml/kgKG sind gegeben, die Lunge wird nass, die Gefäße sind zu weit. A falsch: Mehr Flüssigkeit verschlechtert die Atmung. C falsch: Dobutamin hilft bei schwachem Herzen und kann Gefäße erweitern. D falsch: Furosemid senkt den Druck weiter. E falsch: Der Zeitverlust schadet den Organen. Merkhilfe: Weites Gefäß braucht Noradrenalin.' },

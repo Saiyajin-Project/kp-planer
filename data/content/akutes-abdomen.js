@@ -30,7 +30,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Verschluss</b></td><td>Muskel arbeitet gegen ein Hindernis; Wellen</td><td>Ileus, Gallen- oder Harnleiterstein</td></tr>
 <tr><td><b>Blutung</b></td><td>Blut fehlt im Kreislauf und reizt das Bauchfell</td><td>Aortenaneurysma, Eileiterschwangerschaft, Milzruptur</td></tr>
 <tr><td><b>Ischämie</b></td><td>Darm bekommt kein Blut und stirbt in Stunden ab</td><td>Mesenterialischämie, Strangulation, Torsion</td></tr></table>
-<p><b>Der gemeinsame Endweg:</b> Bakterien gelangen ins Bauchfell → Flüssigkeit tritt in den Bauch aus → Blutdruck fällt → Sepsis und Organversagen. Deshalb zählt jede Stunde.</p>
+<p><b>Der gemeinsame Endweg:</b> Bakterien gelangen in die Bauchhöhle, das Bauchfell entzündet sich →  Flüssigkeit tritt in den Bauch aus → Blutdruck fällt → Sepsis und Organversagen. Deshalb zählt jede Stunde.</p>
 <p class="kt"><b>Merke:</b> Fünf Mechanismen: Entzündung, Perforation, Verschluss, Blutung, Ischämie. Blutung und Ischämie töten am schnellsten.</p>` },
     { h: '4. Klinik', html: `<p>Der Ort des Schmerzes führt zur ersten Vermutung:</p>
 <table><tr><th>Ort</th><th>Zuerst denken an</th></tr>
@@ -238,24 +238,24 @@ STUDY_CONTENT.add({
     'MRT': 'Magnetresonanztomographie: Schichtbilder mit Magnetfeld statt Röntgenstrahlen. Sie dauert lange und ist beim instabilen Patienten ungeeignet.'
   },
   flashcards: [
-    { q: 'Klassische Trias des akuten Abdomens?', a: 'Starke Bauchschmerzen, Abwehrspannung, Kreislaufbeeinträchtigung/schlechter Allgemeinzustand.' },
+    { q: 'Welche drei Leitbefunde (klassische Trias) kennzeichnen das akute Abdomen?', a: 'Starke Bauchschmerzen, Abwehrspannung, Kreislaufbeeinträchtigung/schlechter Allgemeinzustand.' },
     { q: 'Welche Laboruntersuchung ist bei jeder Frau im gebärfähigen Alter mit akutem Abdomen Pflicht?', a: 'β-HCG (Ausschluss Extrauteringravidität).' },
-    { q: 'Erste bildgebende Untersuchung beim akuten Abdomen?', a: 'Abdomensonographie.' },
-    { q: 'Schmerzbeginn schlagartig – welche Ursachen?', a: 'Perforation, Mesenterialinfarkt, Aortenruptur/-dissektion, Torsion (Hoden, Ovar).' },
-    { q: 'Schmerzausstrahlung in die rechte Schulter spricht für …?', a: 'Gallenblasenerkrankung (Cholezystitis, Gallenkolik) bzw. subphrenischen Prozess.' },
-    { q: 'Was bedeutet „Totenstille“ bei der Auskultation?', a: 'Fehlende Darmgeräusche → paralytischer Ileus/Peritonitis.' },
+    { q: 'Welche bildgebende Untersuchung macht man beim akuten Abdomen zuerst?', a: 'Abdomensonographie.' },
+    { q: 'An welche Ursachen denken Sie, wenn starke Bauchschmerzen schlagartig in Sekunden beginnen?', a: 'Perforation, Mesenterialinfarkt, Aortenruptur/-dissektion, Torsion (Hoden, Ovar).' },
+    { q: 'Bauchschmerzen strahlen in die rechte Schulter aus. Für welche Erkrankungen spricht das?', a: 'Gallenblasenerkrankung (Cholezystitis, Gallenkolik) bzw. subphrenischen Prozess.' },
+    { q: 'Was bedeutet „Totenstille“ beim Abhören des Bauches?', a: 'Fehlende Darmgeräusche → paralytischer Ileus/Peritonitis.' },
     { q: 'Welche extraabdominellen Ursachen imitieren ein akutes Abdomen?', a: 'Hinterwandinfarkt, Unterlappenpneumonie, Lungenembolie, Ketoazidose, Addison-Krise, Hyperkalzämie, Porphyrie, Hodentorsion.' },
     { q: 'Darf man beim akuten Abdomen vor der Diagnose Analgetika geben?', a: 'Ja, frühe Analgesie wird empfohlen; sie verschleiert die Diagnose nicht.' },
-    { q: 'Labor-Hinweis auf Mesenterialischämie?', a: 'Laktat ↑ mit metabolischer Azidose (spät und unspezifisch; normales Laktat schließt sie nicht aus).' },
+    { q: 'Welcher Laborbefund kann auf eine Mesenterialischämie hinweisen, und wie sicher ist er?', a: 'Laktat ↑ mit metabolischer Azidose (spät und unspezifisch; normales Laktat schließt sie nicht aus).' },
     { q: 'Nennen Sie die fünf Mechanismen des akuten Abdomens.', a: 'Entzündung, Perforation, Verschluss, Blutung, Ischämie.' },
     { q: 'Warum liegt ein Patient mit Peritonitis still, ein Patient mit Kolik aber nicht?', a: 'Bei Peritonitis reizt jede Bewegung das entzündete Bauchfell. Bei der Kolik krampft das Hohlorgan, Bewegung schadet nicht.' },
     { q: 'Warum strahlt ein Prozess unter dem Zwerchfell in die Schulter aus?', a: 'Der N. phrenicus (C3–C5) versorgt das Zwerchfell; das Gehirn ordnet den Reiz der Schulter zu.' },
-    { q: 'Was bedeutet „fauler Frieden“?', a: 'Vorübergehende Schmerzbesserung trotz fortschreitender Krankheit, z. B. bei Mesenterialischämie oder nach Perforation.' },
-    { q: 'Welches Schmerzmittel ist bei Hypotonie oder Schock kontraindiziert?', a: 'Metamizol – es kann den Blutdruck weiter senken.' },
+    { q: 'Was bedeutet „fauler Frieden“ beim akuten Abdomen?', a: 'Vorübergehende Schmerzbesserung trotz fortschreitender Krankheit, z. B. bei Mesenterialischämie oder nach Perforation.' },
+    { q: 'Welches gängige Schmerzmittel ist beim akuten Abdomen mit Hypotonie oder Schock kontraindiziert?', a: 'Metamizol – es kann den Blutdruck weiter senken.' },
     { q: 'Wann ist Butylscopolamin beim Bauchschmerz verboten?', a: 'Bei mechanischem Ileus, außerdem bei Engwinkelglaukom und Tachyarrhythmie.' },
     { q: 'Wann muss das Antibiotikum bei intraabdomineller Sepsis laufen?', a: 'Im septischen Schock möglichst innerhalb 1 Stunde, ohne Schock so schnell wie möglich (S3-Leitlinie 2025); vorher 2 Blutkultur-Sets.' },
     { q: 'Warum ist der Hb-Wert am Anfang einer starken Blutung oft normal?', a: 'Zellen und Plasma gehen gleichzeitig verloren; erst die nachströmende Flüssigkeit verdünnt das Blut.' },
-    { q: 'Patient mit Vorhofflimmern, stärkster Bauchschmerz, weicher Bauch – nächster Schritt?', a: 'Sofort CT-Angiographie (Mesenterialischämie), Chirurgie und Gefäßchirurgie informieren.' },
+    { q: 'Ein Patient mit Vorhofflimmern hat stärkste Bauchschmerzen, aber einen weichen Bauch. Was ist Ihr nächster Schritt?', a: 'Sofort CT-Angiographie (Mesenterialischämie), Chirurgie und Gefäßchirurgie informieren.' },
     { q: 'Welche zwei Untersuchungsschritte werden beim akuten Abdomen am häufigsten vergessen?', a: 'Bruchpforten und digital-rektale Untersuchung.' }
   ],
   pruefung: [

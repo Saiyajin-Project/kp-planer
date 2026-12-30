@@ -257,24 +257,24 @@ STUDY_CONTENT.add({
     'externe Ventrikeldrainage': 'Dünner Schlauch, den die Neurochirurgie durch ein kleines Loch im Schädel in die Hirnkammer legt. Er leitet Nervenwasser ab und misst den Hirndruck. Größte Gefahr ist eine Infektion.'
   },
   flashcards: [
-    { q: 'Häufigste Ursache der ICB?', a: 'Arterielle Hypertonie (hypertensive Mikroangiopathie).' },
-    { q: 'Typische Lage der hypertensiven Blutung?', a: 'Stammganglien/Putamen („loco typico“), Thalamus, Pons, Kleinhirn.' },
-    { q: 'Typische Lage bei Amyloidangiopathie?', a: 'Lobär, kortexnah, beim älteren Menschen.' },
-    { q: 'Blutdruckziel bei akuter ICB?', a: 'Systolisch ≤ 140 mmHg (möglichst innerhalb von 2 h, aber nicht zu abrupt).' },
-    { q: 'Welches Antihypertensivum ist bei ICB zu vermeiden?', a: 'Nitrate (Vasodilatation → Hirndruck ↑).' },
-    { q: 'Antagonisierung von Phenprocoumon bei ICB?', a: 'PPSB (mindestens 30 IE/kg) + Vitamin K 10 mg i.v., Ziel-INR < 1,3.' },
-    { q: 'Antidot für Dabigatran?', a: 'Idarucizumab 5 g i.v.' },
-    { q: 'Welche ICB wird dringend operiert?', a: 'Raumfordernde Kleinhirnblutung (> 15 ml bzw. etwa 3 cm, Hirnstammkompression, Hydrozephalus).' },
-    { q: 'Was bedeutet das „Spot Sign“ in der CT-Angiographie?', a: 'Kontrastmittelaustritt im Hämatom → hohes Risiko für Hämatomwachstum.' },
-    { q: 'Therapie des Verschlusshydrozephalus nach Ventrikeleinbruch?', a: 'Externe Ventrikeldrainage.' },
-    { q: 'Warum senkt man den Blutdruck bei der ICB früh, beim Infarkt aber nicht?', a: 'Bei der ICB fördert hoher Druck das Hämatomwachstum; beim Infarkt braucht die Penumbra den Druck.' },
-    { q: 'Welche Grenzen gelten bei der Blutdrucksenkung bei ICB?', a: 'Nicht unter 110 mmHg systolisch und nicht mehr als 90 mmHg Senkung.' },
-    { q: 'Gegenmittel und Dosis bei ICB unter Edoxaban?', a: 'PPSB 50 IE/kg i. v.' },
-    { q: 'Warum gibt man Vitamin K zusätzlich zu PPSB?', a: 'PPSB wirkt sofort, aber nur Stunden; mit Vitamin K bildet die Leber wieder eigene Gerinnungsfaktoren.' },
-    { q: 'Leitzeichen der Kleinhirnblutung?', a: 'Plötzlich Schwindel, Erbrechen, Stand- und Gangataxie, oft ohne Lähmung.' },
-    { q: 'Wie schätzen Sie das Hämatomvolumen im CT?', a: 'Länge × Breite × Höhe (cm) geteilt durch 2 = ml.' },
-    { q: 'ICB-Patient trübt ein, eine Pupille wird weit – was tun?', a: 'Einklemmung: Atemweg sichern, Oberkörper 30°, Osmotherapie, sofort CT und Neurochirurgie.' },
-    { q: 'Wann frühestens wieder Antikoagulation nach ICB?', a: 'Etwa 4–8 Wochen nach der Blutung, bei klarer Indikation und gut eingestelltem Blutdruck (Teamentscheidung).' }
+    { q: 'Was ist die häufigste Ursache der intrazerebralen Blutung (ICB)?', a: 'Arterielle Hypertonie (hypertensive Mikroangiopathie).' },
+    { q: 'Wo liegt eine hypertensive Hirnblutung typischerweise?', a: 'Stammganglien/Putamen („loco typico“), Thalamus, Pons, Kleinhirn.' },
+    { q: 'Wo liegt eine Hirnblutung bei Amyloidangiopathie typischerweise, und wen trifft sie?', a: 'Lobär, kortexnah, beim älteren Menschen.' },
+    { q: 'Welches Blutdruckziel gilt bei akuter intrazerebraler Blutung (ICB)?', a: 'Systolisch ≤ 140 mmHg (möglichst innerhalb von 2 h, aber nicht zu abrupt).' },
+    { q: 'Welche Blutdrucksenker meiden Sie bei intrazerebraler Blutung (ICB), und warum?', a: 'Nitrate (Vasodilatation → Hirndruck ↑).' },
+    { q: 'Antagonisierung: Wie heben Sie die Wirkung von Phenprocoumon bei einer Hirnblutung auf?', a: 'PPSB (mindestens 30 IE/kg) + Vitamin K 10 mg i.v., Ziel-INR < 1,3.' },
+    { q: 'Welches Gegenmittel geben Sie bei einer Hirnblutung unter Dabigatran?', a: 'Idarucizumab 5 g i.v.' },
+    { q: 'Welche intrazerebrale Blutung wird dringend operiert?', a: 'Raumfordernde Kleinhirnblutung (> 15 ml bzw. etwa 3 cm, Hirnstammkompression, Hydrozephalus).' },
+    { q: 'Was bedeutet das „Spot Sign“ in der CT-Angiographie bei Hirnblutung?', a: 'Kontrastmittelaustritt im Hämatom → hohes Risiko für Hämatomwachstum.' },
+    { q: 'Eine Hirnblutung bricht in die Ventrikel ein, es entsteht ein Verschlusshydrozephalus. Wie behandeln Sie?', a: 'Externe Ventrikeldrainage.' },
+    { q: 'Warum senkt man den Blutdruck bei der Hirnblutung (ICB) früh, beim Infarkt aber nicht?', a: 'Bei der ICB fördert hoher Druck das Hämatomwachstum; beim Infarkt braucht die Penumbra den Druck.' },
+    { q: 'Welche Grenzen gelten für die Blutdrucksenkung bei intrazerebraler Blutung (ICB)?', a: 'Nicht unter 110 mmHg systolisch und nicht mehr als 90 mmHg Senkung.' },
+    { q: 'Welches Gegenmittel geben Sie in welcher Dosis bei einer Hirnblutung unter Edoxaban?', a: 'PPSB 50 IE/kg i. v.' },
+    { q: 'Warum gibt man bei einer Blutung unter Phenprocoumon Vitamin K zusätzlich zu PPSB?', a: 'PPSB wirkt sofort, aber nur Stunden; mit Vitamin K bildet die Leber wieder eigene Gerinnungsfaktoren.' },
+    { q: 'Was sind die Leitzeichen einer Kleinhirnblutung?', a: 'Plötzlich Schwindel, Erbrechen, Stand- und Gangataxie, oft ohne Lähmung.' },
+    { q: 'Wie schätzen Sie das Volumen einer Hirnblutung im CT?', a: 'Länge × Breite × Höhe (cm) geteilt durch 2 = ml.' },
+    { q: 'Ein Patient mit Hirnblutung trübt ein, eine Pupille wird weit. Was tun Sie?', a: 'Einklemmung: Atemweg sichern, Oberkörper 30°, Osmotherapie, sofort CT und Neurochirurgie.' },
+    { q: 'Wann darf man nach einer Hirnblutung frühestens wieder antikoagulieren?', a: 'Etwa 4–8 Wochen nach der Blutung, bei klarer Indikation und gut eingestelltem Blutdruck (Teamentscheidung).' }
   ],
 
   pruefung: [
@@ -291,7 +291,7 @@ STUDY_CONTENT.add({
     { q: 'Eine 79-Jährige unter Dabigatran hat eine Thalamusblutung. Welches Gegenmittel ist gezielt wirksam?', options: ['Vitamin K', 'Protamin', 'Andexanet alfa', 'Idarucizumab 5 g i. v.'], answer: 3, explain: 'D richtig: Der Antikörper bindet Dabigatran in Minuten. A falsch: Vitamin K hilft nur bei Vitamin-K-Antagonisten. B falsch: Protamin bindet Heparin. C falsch: Andexanet fängt Faktor-Xa-Hemmer ab, Dabigatran hemmt Thrombin. Merkhilfe: IDArucizumab gegen DAbigatran.' },
     { q: 'Eine 81-Jährige ohne Hochdruck hat eine kortexnahe Blutung im Okzipitallappen, im MRT viele kortikale Mikroblutungen. Wahrscheinlichste Ursache?', options: ['Hypertensive Mikroangiopathie', 'Geplatztes Aneurysma', 'Zerebrale Amyloidangiopathie', 'Sinusvenenthrombose'], answer: 2, explain: 'C richtig: Alter, lobäre Lage und kortikale Mikroblutungen passen zusammen. A falsch: Sie blutet typischerweise tief, zum Beispiel in den Stammganglien. B falsch: Das Blut läge vor allem im Subarachnoidalraum. D falsch: Sie betrifft eher jüngere Menschen mit Kopfschmerz über Tage. Merkhilfe: Alt und außen = Amyloid.' },
     { q: 'Ein Patient mit Stammganglienblutung kommt mit 230/120 mmHg. Welche Senkung in den ersten Stunden ist passend?', options: ['Gar nicht senken, das Gehirn braucht Druck', 'Auf etwa 140 mmHg systolisch, nicht mehr als 90 mmHg Abfall', 'In 10 Minuten auf 100 mmHg', 'Mit Nitroglycerin auf 160 mmHg'], answer: 1, explain: 'B richtig: 230 minus 90 ergibt genau 140 mmHg, das Ziel der deutschen Leitlinie. A falsch: Das gilt für den Infarkt ohne Lyse. C falsch: Unter 110 mmHg drohen Schäden an Gehirn und Nieren. D falsch: Nitrate erhöhen den Hirndruck. Merkhilfe: 140 anstreben, 110 nie unterschreiten, 90 höchstens abziehen.' },
-    { q: 'Welche Blutung ist am ehesten eine dringende Operationsindikation?', options: ['Thalamusblutung von 8 ml, wach', 'Ponsblutung mit Koma', 'Kleinhirnblutung von 20 ml, zunehmend schläfrig', 'Stammganglienblutung von 10 ml, stabil'], answer: 2, explain: 'C richtig: In der engen hinteren Schädelgrube drohen Hirnstammkompression und Verschlusshydrozephalus. A falsch: Der Zugang zum Thalamus schadet mehr, als er nützt. B falsch: Hirnstammblutungen werden nicht ausgeräumt. D falsch: Kleine, stabile, tiefe Blutungen behandelt man konservativ. Merkhilfe: Kleinhirn, kleiner Raum, schnelle Hilfe.' }
+    { q: 'Welche Hirnblutung ist am ehesten eine dringende Operationsindikation?', options: ['Thalamusblutung von 8 ml, wach', 'Ponsblutung mit Koma', 'Kleinhirnblutung von 20 ml, zunehmend schläfrig', 'Stammganglienblutung von 10 ml, stabil'], answer: 2, explain: 'C richtig: In der engen hinteren Schädelgrube drohen Hirnstammkompression und Verschlusshydrozephalus. A falsch: Der Zugang zum Thalamus schadet mehr, als er nützt. B falsch: Hirnstammblutungen werden nicht ausgeräumt. D falsch: Kleine, stabile, tiefe Blutungen behandelt man konservativ. Merkhilfe: Kleinhirn, kleiner Raum, schnelle Hilfe.' }
   ],
   fall: {
     titel: 'Lähmung im Garten unter Apixaban',

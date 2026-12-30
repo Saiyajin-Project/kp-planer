@@ -88,7 +88,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Epidural = Linse, subdural = Sichel, subarachnoidal = in den Furchen. Ein normales frühes CT schließt den Infarkt nicht aus, aber die große Blutung.</p>` },
     { h: '9. Therapie: Kontrastmittel sicher geben', html: `<table><tr><th>Problem</th><th>Was tun?</th><th>Warum?</th></tr>
 <tr><td><b>eGFR unter 30</b> oder akutes Nierenversagen</td><td>Alternative prüfen; sonst NaCl 0,9 % 1 ml/kg/h, 3–4 Stunden vorher bis 4–6 Stunden danach</td><td>Flüssigkeit schützt die Niere; nicht bei Überwässerung</td></tr>
-<tr><td><b>Metformin</b></td><td>unter 30: Pause, nach 48 Stunden Niere prüfen. 30–44: ESUR gibt weiter, DDG pausiert</td><td>Laktatazidose</td></tr>
+<tr><td><b>Metformin</b></td><td>unter 30: absetzen, nach 48 Stunden Niere prüfen, Neubeginn nur ab eGFR 30. 30–44: ESUR gibt weiter, DDG pausiert</td><td>Laktatazidose</td></tr>
 <tr><td><b>TSH niedrig</b>, fT4 normal</td><td>Natriumperchlorat 30 Tropfen (600 mg) 2–4 Stunden vorher und danach, dann 3 × 15–20 Tropfen für 7–14 Tage</td><td>sperrt die Jodaufnahme</td></tr>
 <tr><td><b>Manifeste Überfunktion</b></td><td>nur bei Lebensgefahr; Perchlorat plus Thiamazol 20–40 mg</td><td>thyreotoxische Krise</td></tr>
 <tr><td><b>Frühere Reaktion</b></td><td>anderes Verfahren oder anderes Präparat, Allergologie</td><td>Wechsel hilft mehr als vorbeugendes Kortison</td></tr></table>
@@ -155,7 +155,7 @@ STUDY_CONTENT.add({
     { h: 'Jodhaltiges Kontrastmittel', points: [
       'Vorher: Nierenfunktion (eGFR), Schilddrüse (TSH bei Risiko), Allergieanamnese, Metformin, geplante Radioiodtherapie/Szintigraphie (Jod blockiert die Schilddrüse für Wochen)',
       'Kontrastmittelassoziierte Nierenschädigung: Risiko v. a. bei eGFR < 30 ml/min (i.v.); Prophylaxe = Indikation prüfen, niedrigste Dosis, i.v. Hydratation (NaCl 0,9 % oder Bikarbonat) bei Risikopatienten; Acetylcystein wird nicht mehr empfohlen',
-      'Metformin: eGFR ≥ 45 → weitergeben; eGFR 30–44 → ESUR gibt bei i.v.-Gabe weiter, DDG pausiert 48 h vorher; eGFR < 30 oder akute Nierenschädigung → pausieren und erst nach Kontrolle der Nierenfunktion nach 48 h wieder beginnen',
+      'Metformin: eGFR ≥ 45 → weitergeben; eGFR 30–44 → ESUR gibt bei i.v.-Gabe weiter, DDG pausiert 48 h vorher; eGFR < 30 oder akute Nierenschädigung → absetzen; frühestens nach 48 h und nur bei stabiler eGFR ab 30 wieder beginnen',
       'Hyperthyreose/Autonomie: Gefahr der jodinduzierten Hyperthyreose bis thyreotoxischen Krise; bei manifester Hyperthyreose Kontrastmittel nur bei vitaler Indikation, dann Natriumperchlorat (blockiert die Jodaufnahme) plus Thiamazol; bei latenter Hyperthyreose/Autonomie Perchlorat-Prophylaxe',
       'Positive Kontrastmittel (mehr Absorption/Signal): Jod, Bariumsulfat, Gadolinium; negative: Luft, CO₂, Methylcellulose; Doppelkontrast = beides (Magen-Darm); CO₂-Angiographie als Ausweich bei Jod-Allergie',
       'Bariumsulfat bei Verdacht auf Perforation oder Ileus kontraindiziert (Barium-Peritonitis mit Granulomen und Verwachsungen) → wasserlösliches jodhaltiges Kontrastmittel; Magen-Darm-Breiuntersuchungen sind weitgehend durch Endoskopie ersetzt',
@@ -183,7 +183,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Das Lehrbuch KP rät, Metformin 48 h vor jeder i.v.-Kontrastmittelgabe abzusetzen. Nach ESUR wird Metformin bei eGFR ≥ 30 ohne akute Nierenschädigung weitergegeben; die DDG (2025) pausiert bei eGFR 30–44 schon 48 h vorher. Bei eGFR < 30 oder akuter Nierenschädigung zum Zeitpunkt der Gabe immer pausieren und nach 48 h mit Kontrolle der Nierenfunktion wieder beginnen.', ref: 'ESUR Guidelines on Contrast Agents (2018); DDG-Praxisempfehlung Diabetes im Krankenhaus (2025)' },
+    { text: 'Das Lehrbuch KP rät, Metformin 48 h vor jeder i.v.-Kontrastmittelgabe abzusetzen. Nach ESUR wird Metformin bei eGFR ≥ 30 ohne akute Nierenschädigung weitergegeben; die DDG (2025) pausiert bei eGFR 30–44 schon 48 h vorher. Bei eGFR < 30 oder akuter Nierenschädigung zum Zeitpunkt der Gabe immer absetzen und frühestens nach 48 h wieder beginnen, nur bei stabiler eGFR ab 30.', ref: 'ESUR Guidelines on Contrast Agents (2018); DDG-Praxisempfehlung Diabetes im Krankenhaus (2025)' },
     { text: 'Das Lehrbuch KP nennt 60 Tropfen Perchlorat (Irenat®) vor dem Kontrastmittel und 3 × 20 Tropfen für 14 Tage. Irenat® wird nicht mehr hergestellt. Die aktuelle Fachinformation nennt 30 Tropfen (600 mg) 2–4 h vorher und erneut danach, dann 3 × 15–20 Tropfen für 7–14 Tage. Die europäische Leitlinie empfiehlt eine Vorbeugung nicht für alle, sondern nur bei hohem Risiko.', ref: 'Fachinformation Natriumperchlorat (2025); ETA-Leitlinie Kontrastmittel (2021)' },
     { text: 'Nach einer früheren Kontrastmittelreaktion ist der Wechsel auf ein anderes Präparat wirksamer als eine Vorbehandlung mit Kortison und Antihistaminikum; am besten nach allergologischer Testung.', ref: 'ESUR Contrast Media Safety Committee (2025)' },
     { text: 'Acetylcystein zur Vorbeugung der Kontrastmittel-Nephropathie wird nicht mehr empfohlen; Prophylaxe = Hydratation bei Risikopatienten (v. a. eGFR < 30 ml/min).', ref: 'ESUR PC-AKI (2018)' },
@@ -249,7 +249,6 @@ STUDY_CONTENT.add({
     'basalen Zisternen': 'Mit Hirnwasser gefüllte Räume an der Unterseite des Gehirns. Dort liegen die großen Hirnarterien. Reißt ein Aneurysma, ist hier zuerst Blut zu sehen.',
     'eGFR': 'Geschätzte Filtrationsleistung der Nieren, berechnet aus Kreatinin, Alter und Geschlecht. Das Kontrastmittel wird über die Niere ausgeschieden, darum gehört der Wert auf jede Anmeldung.',
     'TSH': 'Hormon der Hypophyse, das die Schilddrüse antreibt. Ist es niedrig, arbeitet die Schilddrüse oft zu stark. Dann kann das Jod im Kontrastmittel eine gefährliche Überfunktion auslösen.',
-    'KM': 'Kontrastmittel: Stoff, der Gefäße und Organe im Bild besser sichtbar macht. Beim Röntgen und CT meist jodhaltig, beim MRT gadoliniumhaltig.',
     'Kontrastmittelassoziierte Nierenschädigung': 'Das Kreatinin steigt in den ersten 48–72 Stunden nach Kontrastmittel. „Assoziiert“, weil oft andere Ursachen wie Schock oder Medikamente mitspielen. Meist erholt sich die Niere wieder.',
     'NaCl': 'Natriumchlorid = Kochsalz. NaCl 0,9 % ist die übliche Kochsalzlösung zur Infusion. Genug Flüssigkeit in den Gefäßen schützt die Niere.',
     'ESUR': 'European Society of Urogenital Radiology. Ihre Empfehlungen zu Kontrastmitteln sind in Deutschland die übliche Grundlage, z. B. für Metformin und Nierenwerte.',
@@ -300,30 +299,30 @@ STUDY_CONTENT.add({
     'CT-Angiographie': 'CT, bei dem das Kontrastmittel genau dann fotografiert wird, wenn es die gesuchten Gefäße füllt. Ein Gerinnsel sieht man als dunkle Aussparung im hellen Gefäß. Nötig ist ein großer, sicher liegender Zugang.'
   },
   flashcards: [
-    { q: 'Welche HE-Werte haben Luft, Wasser und Fett?', a: 'Luft −1000, Wasser 0, Fett ca. −100.' },
-    { q: 'Normaler Herz-Thorax-Quotient?', a: '< 0,5 (p.a.-Aufnahme).' },
-    { q: 'Form der epiduralen Blutung im CCT?', a: 'Bikonvex/linsenförmig, überschreitet keine Suturen.' },
-    { q: 'Was ist in T2 hell?', a: 'Wasser: Liquor, Ödem, Entzündung, Zysten.' },
-    { q: 'Ab welcher eGFR ist Gadolinium besonders kritisch?', a: '< 30 ml/min (nephrogene systemische Fibrose).' },
+    { q: 'Welche Hounsfield-Werte (HE) haben Luft, Wasser und Fett im CT?', a: 'Luft −1000, Wasser 0, Fett ca. −100.' },
+    { q: 'Wie groß ist der normale Herz-Thorax-Quotient im Röntgenbild?', a: '< 0,5 (p.a.-Aufnahme).' },
+    { q: 'Welche Form hat eine epidurale Blutung im CT des Schädels?', a: 'Bikonvex/linsenförmig, überschreitet keine Suturen.' },
+    { q: 'Was erscheint im MRT in der T2-Wichtung hell?', a: 'Wasser: Liquor, Ödem, Entzündung, Zysten.' },
+    { q: 'Unter welcher eGFR ist das MRT-Kontrastmittel Gadolinium besonders kritisch, und warum?', a: '< 30 ml/min (nephrogene systemische Fibrose).' },
     { q: 'Was gibt man vor jodhaltigem Kontrastmittel bei Schilddrüsenautonomie?', a: 'Natriumperchlorat (ggf. plus Thiamazol).' },
-    { q: 'Wie geht man mit Metformin bei eGFR < 30 und KM-Gabe um?', a: 'Pausieren, nach 48 h Nierenfunktion kontrollieren, dann wieder ansetzen.' },
-    { q: 'Wo sieht man freie Luft, wenn der Patient nicht stehen kann?', a: 'In Linksseitenlage zwischen Leber und seitlicher Bauchwand.' },
-    { q: 'Unterschied Dünndarm- und Dickdarmspiegel im Röntgen?', a: 'Dünndarm zentral mit Kerckring-Falten, Dickdarm peripher mit Haustren.' },
-    { q: 'Warum Röntgen in zwei Ebenen?', a: 'Röntgen ist ein Summationsbild – erst zwei Ebenen erlauben räumliche Zuordnung und verhindern übersehene Frakturen.' },
-    { q: 'Was ist das Prinzip der DSA?', a: 'Leeraufnahme wird vom Kontrastbild subtrahiert, sodass nur die Gefäße bleiben; Intervention gleich möglich.' },
-    { q: 'Wann ist Bariumsulfat kontraindiziert?', a: 'Bei Verdacht auf Perforation oder Ileus – dann wasserlösliches jodhaltiges Kontrastmittel.' },
-    { q: 'Die „4 T“ des vorderen Mediastinums?', a: 'Thymom, Teratom, „terrible“ Lymphom, Thyreoidea (retrosternale Struma).' },
+    { q: 'Wie geht man bei einer eGFR < 30 ml/min mit Metformin um, wenn jodhaltiges Kontrastmittel nötig ist?', a: 'Nicht geben. Nach 48 h Nierenfunktion kontrollieren und nur wieder beginnen, wenn die eGFR stabil bei mindestens 30 liegt.' },
+    { q: 'Wo sieht man freie Luft im Bauch auf dem Röntgenbild, wenn der Patient nicht stehen kann?', a: 'In Linksseitenlage zwischen Leber und seitlicher Bauchwand.' },
+    { q: 'Wie unterscheidet man beim Ileus im Röntgenbild Dünndarm- von Dickdarmschlingen?', a: 'Dünndarm zentral mit Kerckring-Falten, Dickdarm peripher mit Haustren.' },
+    { q: 'Warum röntgt man Knochen in zwei Ebenen?', a: 'Röntgen ist ein Summationsbild – erst zwei Ebenen erlauben räumliche Zuordnung und verhindern übersehene Frakturen.' },
+    { q: 'Nach welchem Prinzip arbeitet die digitale Subtraktionsangiographie (DSA)?', a: 'Leeraufnahme wird vom Kontrastbild subtrahiert, sodass nur die Gefäße bleiben; Intervention gleich möglich.' },
+    { q: 'Wann ist Bariumsulfat als Kontrastmittel kontraindiziert, und was nimmt man dann?', a: 'Bei Verdacht auf Perforation oder Ileus – dann wasserlösliches jodhaltiges Kontrastmittel.' },
+    { q: 'Welche vier Raumforderungen im vorderen Mediastinum meint die Merkhilfe „4 T“?', a: 'Thymom, Teratom, „terrible“ Lymphom, Thyreoidea (retrosternale Struma).' },
     { q: 'Wie lange müssen Röntgenaufzeichnungen bei Erwachsenen aufbewahrt werden?', a: '10 Jahre.' },
     { q: 'Warum macht man beim Schlaganfall zuerst ein CT ohne Kontrastmittel?', a: 'Um eine Blutung auszuschließen, bevor man Lyse gibt. Frisches Blut ist nativ hell.' },
-    { q: 'Rückenschmerz, Beinschwäche und neue Blasenstörung: Welche Bildgebung?', a: 'Notfall-MRT der Wirbelsäule (Verdacht auf Cauda-equina-Syndrom oder Rückenmarkskompression).' },
+    { q: 'Ein Patient hat Rückenschmerz, Beinschwäche und eine neue Blasenstörung. Welche Bildgebung ordnen Sie an?', a: 'Notfall-MRT der Wirbelsäule (Verdacht auf Cauda-equina-Syndrom oder Rückenmarkskompression).' },
     { q: 'Wo liegt im axialen CT die Leber?', a: 'Links im Bild, denn man schaut von den Füßen her auf den Patienten.' },
-    { q: 'Kreislaufstillstand im MRT: erster Schritt?', a: 'Patienten sofort aus dem Magnetraum bringen; Defibrillator und Sauerstoffflasche dürfen nicht hinein.' },
+    { q: 'Ein Patient hat im MRT einen Kreislaufstillstand. Was ist der erste Schritt?', a: 'Patienten sofort aus dem Magnetraum bringen; Defibrillator und Sauerstoffflasche dürfen nicht hinein.' },
     { q: 'Welche Bildgebung zeigt einen frischen Hirninfarkt am frühesten?', a: 'Die Diffusions-MRT (DWI), oft schon nach Minuten.' },
-    { q: 'Hydratation vor Kontrastmittel: bei wem?', a: 'Bei eGFR unter 30 ml/min oder akuter Nierenschädigung, nicht bei Überwässerung.' }
+    { q: 'Welche Patienten bekommen vor jodhaltigem Kontrastmittel vorbeugend Flüssigkeit i. v.?', a: 'Bei eGFR unter 30 ml/min oder akuter Nierenschädigung, nicht bei Überwässerung.' }
   ],
   pruefung: [
     { q: 'Beschreiben Sie bitte dieses Röntgen-Thorax-Bild.', a: 'Es handelt sich um eine Röntgenaufnahme des Thorax im p.a.-Strahlengang von Patient X vom Datum Y; ich würde nach Voraufnahmen fragen. Die Aufnahme ist vollständig, nicht rotiert und in ausreichender Inspiration angefertigt. Ich gehe systematisch vor: Fremdmaterial, Weichteile und Knochen, Zwerchfell und freie Luft, Pleura und Randwinkel, Trachea und Lungenfelder, Hili und zuletzt Mediastinum und Herzgröße. Einen Befund beschreibe ich nach Seite, Lage, Größe, Dichte, Begrenzung und Muster und ordne ihn dann klinisch ein. Zum Schluss nenne ich die Verdachtsdiagnose und das weitere Vorgehen.' },
-    { q: 'Ein Patient mit Kreatinin-Erhöhung soll ein Kontrastmittel-CT bekommen. Worauf achten Sie?', a: 'Zuerst prüfe ich die Indikation und ob eine Alternative ohne jodhaltiges Kontrastmittel, z. B. Sonographie oder natives CT, die Frage ebenfalls beantwortet. Ich bestimme die eGFR: Unter 30 ml/min besteht ein relevantes Risiko einer kontrastmittelassoziierten Nierenschädigung. Dann hydriere ich den Patienten intravenös mit isotoner Lösung, verwende die niedrigste mögliche Dosis und pausiere nephrotoxische Medikamente. Metformin setze ich bei eGFR unter 30 ab und beginne erst wieder nach Kontrolle der Nierenfunktion nach 48 Stunden. Eine lebenswichtige Untersuchung darf aber nicht wegen der Nierenfunktion verzögert werden.' },
+    { q: 'Ein Patient mit Kreatinin-Erhöhung soll ein Kontrastmittel-CT bekommen. Worauf achten Sie?', a: 'Zuerst prüfe ich die Indikation und ob eine Alternative ohne jodhaltiges Kontrastmittel, z. B. Sonographie oder natives CT, die Frage ebenfalls beantwortet. Ich bestimme die eGFR: Unter 30 ml/min besteht ein relevantes Risiko einer kontrastmittelassoziierten Nierenschädigung. Dann hydriere ich den Patienten intravenös mit isotoner Lösung, verwende die niedrigste mögliche Dosis und pausiere nephrotoxische Medikamente. Metformin setze ich bei eGFR unter 30 ab und beginne frühestens nach 48 Stunden wieder, und nur bei stabiler eGFR ab 30. Eine lebenswichtige Untersuchung darf aber nicht wegen der Nierenfunktion verzögert werden.' },
     { q: 'Wie erklären Sie einem Patienten die Strahlenbelastung eines CT?', a: 'Ich erkläre, dass wir alle jedes Jahr natürliche Strahlung von etwa zwei bis drei Millisievert aufnehmen. Ein Thorax-CT entspricht etwa der natürlichen Strahlung von zwei bis drei Jahren, eine normale Röntgenaufnahme der Lunge nur einigen Tagen oder einem Langstreckenflug. Das zusätzliche Krebsrisiko durch eine einzelne Untersuchung ist sehr klein, deshalb überwiegt bei einer richtigen Indikation der Nutzen klar. Wir wählen die Untersuchung nur, wenn sie für die Behandlung notwendig ist, und verwenden die niedrigste ausreichende Dosis.' },
     { q: 'Bei einem Patienten mit erniedrigtem TSH und normalem fT3/fT4 ist ein Kontrastmittel-CT geplant. Wie gehen Sie vor?', a: 'Es liegt eine latente Hyperthyreose vor, meist durch eine Autonomie, und jodhaltiges Kontrastmittel kann eine manifeste Hyperthyreose bis zur thyreotoxischen Krise auslösen. Zuerst prüfe ich, ob eine Untersuchung ohne Jod, etwa Sonographie oder MRT, die Frage beantwortet. Ist das CT nötig, blockiere ich die Schilddrüse mit Natriumperchlorat: 30 Tropfen, also 600 Milligramm, zwei bis vier Stunden vorher und erneut danach, dann dreimal 15 bis 20 Tropfen täglich für ein bis zwei Wochen. Bei manifester Hyperthyreose gebe ich Kontrastmittel nur bei vitaler Indikation und dann zusätzlich Thiamazol. Danach kontrolliere ich Klinik und Schilddrüsenwerte.' },
     { q: 'Welche Kontraindikationen hat die MRT?', a: 'Die wichtigsten Kontraindikationen sind aktive Implantate, die nicht als MR-tauglich gekennzeichnet sind, also ältere Herzschrittmacher und Defibrillatoren, Cochlea-Implantate, Neurostimulatoren und Insulinpumpen. Gefährlich sind auch ferromagnetische Fremdkörper, besonders Metallsplitter im Auge, und ältere ferromagnetische Gefäßclips. Relative Einschränkungen sind Klaustrophobie, das erste Schwangerschaftsdrittel und schwere Niereninsuffizienz für Gadolinium. Viele moderne Implantate aus Titan oder MR-bedingt sichere Schrittmacher sind unter bestimmten Bedingungen erlaubt, deshalb prüfe ich immer den Implantatausweis.' },

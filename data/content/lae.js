@@ -293,51 +293,51 @@ STUDY_CONTENT.add({
   },
   flashcards: [
     {
-      "q": "Häufigste Emboliequelle?",
+      "q": "Woher stammt der Thrombus bei einer Lungenarterienembolie (LAE) am häufigsten?",
       "a": "Tiefe Bein- und Beckenvenenthrombose."
     },
     {
-      "q": "Typische BGA bei LAE?",
+      "q": "Welche BGA ist typisch für eine Lungenarterienembolie (LAE)?",
       "a": "pO₂ ↓, pCO₂ ↓ (respiratorische Alkalose)."
     },
     {
-      "q": "Wann sind D-Dimere sinnvoll?",
+      "q": "Wann sind D-Dimere bei Verdacht auf Lungenarterienembolie (LAE) sinnvoll?",
       "a": "Bei niedriger/unwahrscheinlicher klinischer Wahrscheinlichkeit zum Ausschluss."
     },
     {
-      "q": "Altersadaptierter D-Dimer-Grenzwert?",
+      "q": "Wie lautet der altersadaptierte D-Dimer-Grenzwert bei LAE-Verdacht?",
       "a": "Alter × 10 µg/l ab 50 Jahren."
     },
     {
-      "q": "Bildgebung der Wahl beim stabilen Patienten?",
+      "q": "Was ist beim stabilen Patienten mit LAE-Verdacht die Bildgebung der Wahl?",
       "a": "CT-Pulmonalisangiographie."
     },
     {
-      "q": "Diagnostik beim instabilen Patienten?",
+      "q": "Welche Untersuchung machen Sie beim instabilen Patienten mit LAE-Verdacht zuerst?",
       "a": "Echokardiographie am Bett (RV-Dilatation), dann sofortige Therapie."
     },
     {
-      "q": "Indikation zur systemischen Lyse?",
+      "q": "Wann ist bei einer LAE eine systemische Lyse indiziert?",
       "a": "Hochrisiko-LAE (hämodynamisch instabil, Reanimation); Rescue bei Dekompensation."
     },
     {
-      "q": "Lysedosis Alteplase bei LAE?",
+      "q": "Wie dosiert man Alteplase zur Lyse bei einer LAE?",
       "a": "100 mg über 2 h; beschleunigt 0,6 mg/kg über 15 min (max. 50 mg). Unter Reanimation: 50 mg als Bolus, ggf. weitere 50 mg nach 30 min."
     },
     {
-      "q": "Apixaban-Schema bei LAE?",
+      "q": "Wie dosiert man Apixaban bei einer LAE?",
       "a": "10 mg 2×/Tag für 7 Tage, dann 5 mg 2×/Tag."
     },
     {
-      "q": "Mindestdauer der Antikoagulation?",
+      "q": "Wie lange antikoaguliert man nach einer LAE mindestens?",
       "a": "3 Monate."
     },
     {
-      "q": "Welche Antikoagulation beim Antiphospholipid-Syndrom?",
+      "q": "Welche Antikoagulation gibt man nach einer LAE beim Antiphospholipid-Syndrom?",
       "a": "Vitamin-K-Antagonist, keine DOAK."
     },
     {
-      "q": "Spätkomplikation der LAE?",
+      "q": "Welche Spätkomplikation droht nach einer LAE?",
       "a": "CTEPH (chronisch-thromboembolische pulmonale Hypertonie)."
     },
     {
@@ -353,11 +353,11 @@ STUDY_CONTENT.add({
       "a": "Der Patient hyperventiliert wegen Luftnot und Angst und atmet viel CO₂ ab."
     },
     {
-      "q": "Welche Kriterien hat der sPESI?",
+      "q": "Welche Kriterien hat der Risiko-Score sPESI bei einer LAE?",
       "a": "Alter > 80, Krebs, chronische Herz-/Lungenerkrankung, HF ≥ 110/min, RR syst. < 100 mmHg, SpO₂ < 90 % – je 1 Punkt."
     },
     {
-      "q": "Unterschied intermediär-hoch und intermediär-niedrig?",
+      "q": "Was unterscheidet bei einer LAE das intermediär-hohe vom intermediär-niedrigen Risiko?",
       "a": "Intermediär-hoch: RV-Dysfunktion und erhöhtes Troponin; intermediär-niedrig: höchstens eines davon."
     },
     {
@@ -365,19 +365,19 @@ STUDY_CONTENT.add({
       "a": "Bei starkem vorübergehendem Auslöser (OP, Trauma, Gips)."
     },
     {
-      "q": "Wann UFH statt NMH?",
+      "q": "Wann gibt man bei einer LAE unfraktioniertes (UFH) statt niedermolekulares Heparin (NMH)?",
       "a": "Bei Instabilität, möglicher Lyse/Intervention, eGFR < 30 ml/min, extremem Übergewicht."
     },
     {
-      "q": "Welche Antikoagulation in der Schwangerschaft?",
+      "q": "Welche Antikoagulation gibt man bei einer LAE in der Schwangerschaft?",
       "a": "Nur NMH nach Gewicht, bis mind. 6 Wochen nach der Geburt (insgesamt ≥ 3 Monate)."
     },
     {
-      "q": "Wie lange nach Lyse bei Reanimation weiter reanimieren?",
+      "q": "Wie lange reanimieren Sie nach einer Lyse wegen LAE weiter?",
       "a": "60–90 Minuten."
     },
     {
-      "q": "Wichtigste Differenzialdiagnose vor Lyse oder Heparin?",
+      "q": "Welche Differenzialdiagnose müssen Sie bei LAE-Verdacht vor Lyse oder Heparin ausschließen?",
       "a": "Aortendissektion (reißender Schmerz, RR-Differenz) – Lyse wäre tödlich."
     },
     {
@@ -385,15 +385,15 @@ STUDY_CONTENT.add({
       "a": "Nein. Die venöse Thromboembolie ist gesichert, die Therapie ist dieselbe. Nützlich, wenn kein CT möglich ist."
     },
     {
-      "q": "Reihenfolge der Bildgebung bei LAE-Verdacht in der Schwangerschaft?",
+      "q": "Welche Bildgebung machen Sie bei LAE-Verdacht in der Schwangerschaft, in welcher Reihenfolge?",
       "a": "Bei Beinbeschwerden zuerst Kompressionssonographie, sonst Perfusionsszintigraphie oder CT. Nicht aus Angst vor Strahlung weglassen: Eine übersehene LAE ist gefährlicher. D-Dimere steigen in der Schwangerschaft von selbst, darum nur mit angepasstem Schema (YEARS-Kriterien)."
     },
     {
-      "q": "Wells-Score original: dreistufige Auswertung?",
+      "q": "Wie wertet man den originalen Wells-Score bei LAE-Verdacht dreistufig aus?",
       "a": "0–1 niedrig, 2–6 mittel, ≥ 7 hoch. Heute meist zweistufig: > 4 = LAE wahrscheinlich."
     },
     {
-      "q": "Fettembolie: Auslöser und Zeichen?",
+      "q": "Wodurch entsteht eine Fettembolie, und welche Zeichen hat sie?",
       "a": "1–3 Tage nach Fraktur langer Knochen: Luftnot, Verwirrtheit, punktförmige Hautblutungen. Behandlung unterstützend, keine Antikoagulation."
     },
     {
@@ -417,15 +417,15 @@ STUDY_CONTENT.add({
       "a": "Es wirkt erst nach Tagen und fördert zuerst sogar die Gerinnung, weil Protein C früh abfällt. Heparin mindestens 5 Tage und bis INR ≥ 2 an 2 Tagen."
     },
     {
-      "q": "LAE bei Magen-Darm-Tumor: Welches Antikoagulans eher?",
+      "q": "Welches Antikoagulans gibt man bei LAE und Magen-Darm-Tumor eher?",
       "a": "NMH oder Apixaban, weil andere DOAK dort häufiger bluten. Mindestens 6 Monate und so lange der Krebs aktiv ist."
     },
     {
-      "q": "Unprovozierte LAE: Welche Ursachensuche ist sinnvoll?",
+      "q": "Welche Ursachensuche ist nach einer unprovozierten LAE sinnvoll?",
       "a": "Anamnese, Untersuchung, Basislabor, altersgerechte Krebsvorsorge. Kein routinemäßiges Ganzkörper-CT; Thrombophilie-Tests nur gezielt und nicht in der Akutphase."
     },
     {
-      "q": "Fondaparinux-Dosis bei LAE nach Gewicht?",
+      "q": "Wie dosiert man Fondaparinux bei einer LAE nach Körpergewicht?",
       "a": "5 mg unter 50 kg, 7,5 mg bei 50–100 kg, 10 mg über 100 kg, je 1×/Tag s.c."
     },
     {
@@ -435,7 +435,7 @@ STUDY_CONTENT.add({
   ],
   mcqs: [
     {
-      "q": "Stabiler Patient, Wells-Score vereinfacht 0, D-Dimere negativ. Nächster Schritt?",
+      "q": "Ein stabiler Patient mit Verdacht auf Lungenarterienembolie (LAE) hat im vereinfachten Wells-Score 0 Punkte, die D-Dimere sind negativ. Was ist der nächste Schritt?",
       "options": [
         "CT-Angiographie",
         "LAE gilt als ausgeschlossen, andere Ursache suchen",

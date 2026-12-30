@@ -72,8 +72,8 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> 1 mg Dexamethason um 23 Uhr: Cortisol um 8 Uhr über 1,8 µg/dl (50 nmol/l) = auffällig. Bei Pille falsch positiv.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
 <tr><td>Exogenes Cushing-Syndrom</td><td>Cortison in der Anamnese, ACTH und eigenes Cortisol ↓</td></tr>
-<tr><td>Morbus Cushing</td><td>langsam über Jahre, meist Frauen, ACTH normal oder leicht ↑, Stimulation positiv</td></tr>
-<tr><td>Ektopes ACTH</td><td>schnell, Kalium stark ↓, dunkle Haut, Gewichtsverlust, Stimulation meist negativ</td></tr>
+<tr><td>Morbus Cushing</td><td>langsam über Jahre, meist Frauen, ACTH normal oder leicht ↑, steigt im Stimulationstest</td></tr>
+<tr><td>Ektopes ACTH</td><td>schnell, Kalium stark ↓, dunkle Haut, Gewichtsverlust, ACTH steigt im Stimulationstest meist nicht</td></tr>
 <tr><td>Nebennierentumor</td><td>ACTH ↓, Raumforderung im CT; rasche Vermännlichung = Karzinomverdacht</td></tr>
 <tr><td>Metabolisches Syndrom</td><td>kräftige Muskeln, normale Haut, Dexamethason bremst</td></tr>
 <tr><td>Pseudo-Cushing</td><td>Alkohol oder Depression, keine Muskelschwäche, Mitternachtswert niedrig, Besserung nach Behandlung</td></tr>
@@ -225,27 +225,27 @@ STUDY_CONTENT.add({
     'Spironolacton': 'Medikament, das den Aldosteronrezeptor blockiert. Es senkt den Blutdruck und hält Kalium im Körper.'
   },
   flashcards: [
-    { q: 'Häufigste Ursache eines Cushing-Syndroms?', a: 'Exogene Glucocorticoidtherapie.' },
-    { q: 'Häufigste Ursache des endogenen Cushing-Syndroms?', a: 'Morbus Cushing (ACTH-produzierendes Hypophysenmikroadenom).' },
-    { q: 'Cushing-Schwelle?', a: 'Ca. 7,5 mg Prednisolon-Äquivalent pro Tag.' },
-    { q: 'Screeningtests auf Hypercortisolismus?', a: '1-mg-Dexamethason-Hemmtest, Mitternachts-Speichelcortisol, freies Cortisol im 24-h-Urin.' },
-    { q: 'Grenzwert im 1-mg-Dexamethason-Test?', a: 'Cortisol morgens > 1,8 µg/dl (50 nmol/l) = fehlende Suppression.' },
-    { q: 'Plasma-ACTH bei adrenalem Cushing?', a: 'Supprimiert (niedrig).' },
-    { q: 'Goldstandard zur Unterscheidung zentral vs. ektop?', a: 'Sinus-petrosus-inferior-Katheter mit Stimulation (CRH oder Desmopressin).' },
-    { q: 'Therapie der Wahl beim Morbus Cushing?', a: 'Transsphenoidale Adenomentfernung.' },
+    { q: 'Was ist die häufigste Ursache eines Cushing-Syndroms überhaupt?', a: 'Exogene Glucocorticoidtherapie.' },
+    { q: 'Was ist die häufigste Ursache des endogenen (vom Körper selbst verursachten) Cushing-Syndroms?', a: 'Morbus Cushing (ACTH-produzierendes Hypophysenmikroadenom).' },
+    { q: 'Wie hoch ist die Cushing-Schwelle, also die Tagesdosis Prednisolon, ab der ein Cushing-Syndrom droht?', a: 'Ca. 7,5 mg Prednisolon-Äquivalent pro Tag.' },
+    { q: 'Mit welchen drei Screeningtests weist man einen Cortisolüberschuss (Hypercortisolismus) nach?', a: '1-mg-Dexamethason-Hemmtest, Mitternachts-Speichelcortisol, freies Cortisol im 24-h-Urin.' },
+    { q: 'Ab welchem Cortisolwert ist der 1-mg-Dexamethason-Hemmtest auffällig?', a: 'Cortisol morgens > 1,8 µg/dl (50 nmol/l) = fehlende Suppression.' },
+    { q: 'Wie ist das Plasma-ACTH, wenn ein Cortisol bildender Nebennierentumor das Cushing-Syndrom verursacht?', a: 'Supprimiert (niedrig).' },
+    { q: 'Was ist der Goldstandard, um beim ACTH-abhängigen Cushing-Syndrom Hypophyse und ektopen Tumor zu unterscheiden?', a: 'Sinus-petrosus-inferior-Katheter mit Stimulation (CRH oder Desmopressin).' },
+    { q: 'Was ist die Therapie der Wahl beim Morbus Cushing?', a: 'Transsphenoidale Adenomentfernung.' },
     { q: 'Was ist das Nelson-Syndrom?', a: 'Wachsender ACTH-bildender Hypophysentumor mit ACTH ↑ und Hyperpigmentierung nach bilateraler Adrenalektomie.' },
-    { q: 'Was spricht bei Hypercortisolismus-Verdacht für ein Pseudo-Cushing?', a: 'Fehlende proximale Muskelschwäche und niedriges Mitternachts-Cortisol (z. B. bei Depression, Alkohol).' },
-    { q: 'Was müssen Patienten nach Cushing-OP erhalten?', a: 'Hydrocortison-Substitution bis zur Erholung der Achse, sonst Addison-Krise.' },
-    { q: 'Unterschied zwischen Cushing-Syndrom und Morbus Cushing?', a: 'Syndrom = jedes Zuviel an Cortisol. Morbus = nur die Form durch ein ACTH-bildendes Hypophysenadenom.' },
+    { q: 'Was spricht bei Verdacht auf Cortisolüberschuss für ein Pseudo-Cushing-Syndrom?', a: 'Fehlende proximale Muskelschwäche und niedriges Mitternachts-Cortisol (z. B. bei Depression, Alkohol).' },
+    { q: 'Welches Medikament brauchen Patienten nach erfolgreicher Operation eines Cushing-Syndroms, und warum?', a: 'Hydrocortison, bis sich die eigene Achse erholt hat; sonst droht eine Addison-Krise.' },
+    { q: 'Was ist der Unterschied zwischen Cushing-Syndrom und Morbus Cushing?', a: 'Syndrom = jedes Zuviel an Cortisol. Morbus = nur die Form durch ein ACTH-bildendes Hypophysenadenom.' },
     { q: 'Warum ist Dexamethason für den Hemmtest geeignet?', a: 'Es bremst die Hypophyse wie Cortisol, wird im Labor aber nicht als Cortisol mitgemessen.' },
     { q: 'Warum ist ein normales ACTH bei bewiesenem Cortisolüberschuss auffällig?', a: 'Hohes Cortisol müsste ACTH unterdrücken. Ist es normal, liegt eine ACTH-abhängige Form vor.' },
     { q: 'Welche klinischen Zeichen sprechen eher für Cushing als für einfache Adipositas?', a: 'Breite violette Striae, blaue Flecken ohne Anlass, proximale Muskelschwäche, dünne Haut, Osteoporose in jungen Jahren.' },
     { q: 'Warum kommt es beim Cushing-Syndrom zu Hypertonie und Hypokaliämie?', a: 'Sehr viel Cortisol wirkt in der Niere wie Aldosteron: Natrium und Wasser bleiben, Kalium wird ausgeschieden.' },
     { q: 'Warum macht die Pille den Dexamethason-Hemmtest falsch positiv?', a: 'Östrogen erhöht das Transporteiweiß CBG; das gemessene Gesamtcortisol steigt, obwohl das freie normal ist.' },
     { q: 'Welcher Screeningtest ist bei Nachtarbeit ungeeignet, welcher besser?', a: 'Ungeeignet: Speichelcortisol spät abends (Rhythmus verschoben). Besser: 1-mg-Dexamethason-Hemmtest.' },
-    { q: 'ACTH-abhängiges Cushing-Syndrom, MRT zeigt 4 mm Adenom. Nächster Schritt?', a: 'Sinus-petrosus-inferior-Katheter. Erst ab 10 mm mit passenden Funktionstests ist er nicht nötig.' },
-    { q: 'Cortisol 1,2 µg/dl am Morgen nach Hypophysenoperation bei Morbus Cushing. Deutung?', a: 'Spricht für vollständige Entfernung (unter 2 µg/dl). Hydrocortison ist jetzt zwingend.' },
-    { q: 'Thromboseprophylaxe beim endogenen Cushing-Syndrom?', a: 'Niedermolekulares Heparin ab Diagnose erwägen, bis etwa 3 Monate nach Normalisierung des Cortisols (Konsens 2025).' }
+    { q: 'Bei ACTH-abhängigem Cushing-Syndrom zeigt das MRT ein 4 mm großes Hypophysenadenom. Was ist der nächste Schritt?', a: 'Sinus-petrosus-inferior-Katheter. Erst ab 10 mm mit passenden Funktionstests ist er nicht nötig.' },
+    { q: 'Am Morgen nach der Hypophysenoperation wegen Morbus Cushing ist Cortisol 1,2 µg/dl. Was bedeutet das?', a: 'Spricht für vollständige Entfernung (unter 2 µg/dl). Hydrocortison ist jetzt zwingend.' },
+    { q: 'Wie und wie lange beugt man beim endogenen Cushing-Syndrom einer Thrombose vor?', a: 'Niedermolekulares Heparin ab Diagnose erwägen, bis etwa 3 Monate nach Normalisierung des Cortisols (Konsens 2025).' }
   ],
 
   pruefung: [
@@ -273,7 +273,7 @@ STUDY_CONTENT.add({
   },
 
   mcqs: [
-    { q: 'Cushing-Klinik, Cortisol im 1-mg-Dexamethason-Test nicht supprimiert, Plasma-ACTH supprimiert. Nächster Schritt?', options: ['MRT der Hypophyse', 'CT der Nebennieren', 'Sinus-petrosus-Katheter', 'CT Thorax'], answer: 1, explain: 'A falsch: Bei supprimiertem ACTH ist die Ursache nicht hypophysär. B richtig: ACTH-unabhängig → adrenale Ursache suchen. C falsch: nur bei ACTH-abhängiger Form. D falsch: Suche nach ektoper ACTH-Quelle nur bei hohem ACTH.' },
+    { q: 'Eine Patientin sieht nach Cushing-Syndrom aus. Im 1-mg-Dexamethason-Hemmtest bleibt Cortisol hoch, das Plasma-ACTH ist supprimiert. Was ist der nächste Schritt?', options: ['MRT der Hypophyse', 'CT der Nebennieren', 'Sinus-petrosus-Katheter', 'CT Thorax'], answer: 1, explain: 'A falsch: Bei supprimiertem ACTH ist die Ursache nicht hypophysär. B richtig: ACTH-unabhängig → adrenale Ursache suchen. C falsch: nur bei ACTH-abhängiger Form. D falsch: Suche nach ektoper ACTH-Quelle nur bei hohem ACTH.' },
     { q: 'Eine 29-jährige Frau mit Adipositas nimmt die Pille. Im 1-mg-Dexamethason-Test ist Cortisol 4,2 µg/dl. Keine violetten Striae, normale Muskelkraft. Was ist sinnvoll?', options: ['MRT der Hypophyse', 'Sinus-petrosus-Katheter', 'Anderen Test wählen, z. B. Speichelcortisol, oder nach Pillenpause wiederholen', 'Metyrapon beginnen', 'CT der Nebennieren'], answer: 2, explain: 'C richtig: Östrogen erhöht das Transporteiweiß CBG, das Gesamtcortisol ist falsch hoch; Speichelcortisol misst das freie Hormon. A falsch: Ohne bewiesenen Cortisolüberschuss findet man nur Zufallsbefunde. B falsch: Der Katheter klärt die Quelle, nicht die Diagnose. D falsch: Therapie ohne Diagnose. E falsch: erst bei bewiesenem Überschuss und niedrigem ACTH. Merkhilfe: Pille → Speichel statt Dexamethason.' },
     { q: 'Ein 64-jähriger Raucher verliert in sechs Wochen 9 kg, ist sehr schwach, RR 185/105 mmHg, Kalium 2,3 mmol/l, neuer Diabetes, dunkle Haut. ACTH stark erhöht. Wahrscheinlichste Ursache?', options: ['Nebennierenadenom', 'Ektopes ACTH bei kleinzelligem Bronchialkarzinom', 'Morbus Addison', 'Cortisontabletten', 'Conn-Syndrom'], answer: 1, explain: 'B richtig: Schneller Verlauf, Gewichtsverlust, sehr niedriges Kalium und dunkle Haut bei einem Raucher passen zum ektopen ACTH. A falsch: ACTH wäre niedrig. C falsch: Addison macht dunkle Haut, aber niedrigen Blutdruck und hohes Kalium. D falsch: ACTH wäre unterdrückt. E falsch: erklärt Hypertonie und Kalium, nicht ACTH, Haut und Diabetes. Merkhilfe: schnell, dünn, dunkel, Kalium tief = ektop.' },
     { q: 'Cortisolüberschuss ist mit zwei Tests bewiesen, ACTH 62 pg/ml, das MRT der Hypophyse ist unauffällig. Was folgt?', options: ['Morbus Cushing ist ausgeschlossen', 'Adrenalektomie beidseits', 'Sinus-petrosus-inferior-Katheter im Zentrum', 'MRT in fünf Jahren wiederholen', 'Fludrocortison geben'], answer: 2, explain: 'C richtig: Die Form ist ACTH-abhängig, und der Katheter zeigt, ob das ACTH aus der Hypophyse kommt. A falsch: Etwa ein Drittel der Adenome ist im MRT nicht sichtbar. B falsch: letzte Möglichkeit, solange die Quelle nicht gesucht ist. D falsch: Das Risiko für Embolie und Infektion besteht jetzt. E falsch: verstärkt Hypertonie und Hypokaliämie. Merkhilfe: MRT leer, ACTH da → Katheter.' },

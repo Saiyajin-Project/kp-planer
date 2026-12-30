@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
     },
     {
       "h": "3. Krankheitsverständnis",
-      "html": "<p>Drei Wege führen zum hohen Druck, alle enden am rechten Herzen:</p>\n<ul><li><b>Rückstau (Gruppe 2):</b> Der Druck im linken Vorhof setzt sich rückwärts durch Lungenvenen und Kapillaren in die Lungenarterien fort.</li>\n<li><b>Hypoxische Gefäßverengung (Gruppe 3):</b> Schlecht belüftete Bezirke drosseln ihre Durchblutung (<b>Euler-Liljestrand-Mechanismus</b>). Ist die ganze Lunge hypoxisch, verengen sich alle Gefäße. Darum hilft Sauerstoff.</li>\n<li><b>Gefäßumbau (Gruppe 1):</b> zu viel verengendes <b>Endothelin-1</b>, zu wenig erweiterndes <b>Stickstoffmonoxid</b> (NO) und <b>Prostazyklin</b>. Genau hier greifen die PAH-Medikamente an.</li>\n<li><b>Mechanischer Verschluss (Gruppe 4):</b> Narbige Thromben verlegen die Strombahn.</li></ul>\n<p><b>Folge am Herzen:</b> Der rechte Ventrikel wird erst dick, dann weit. Die Trikuspidalklappe wird undicht, Blut staut sich in Halsvenen, Leber und Beinen.</p>\n<p>Das Septum wölbt sich nach links, das linke Herz füllt sich schlechter. Bei Belastung steigt das Herzzeitvolumen dann nicht genug: Luftnot, Schwindel, Synkope.</p>\n<p><b>Akut oder chronisch?</b> Bei der Lungenembolie versagt der untrainierte rechte Ventrikel in Minuten. Bei chronischer PH hat er Monate Zeit, Muskel aufzubauen.</p>\n<p class=\"kt\"><b>Merke:</b> Nicht der Druckwert tötet, sondern das Versagen des rechten Ventrikels. Drei Hauptwege: Rückstau, hypoxische Verengung, Umbau oder Verschluss der Gefäße.</p>"
+      "html": "<p>Vier Wege führen zum hohen Druck, alle enden am rechten Herzen:</p>\n<ul><li><b>Rückstau (Gruppe 2):</b> Der Druck im linken Vorhof setzt sich rückwärts durch Lungenvenen und Kapillaren in die Lungenarterien fort.</li>\n<li><b>Hypoxische Gefäßverengung (Gruppe 3):</b> Schlecht belüftete Bezirke drosseln ihre Durchblutung (<b>Euler-Liljestrand-Mechanismus</b>). Ist die ganze Lunge hypoxisch, verengen sich alle Gefäße. Darum hilft Sauerstoff.</li>\n<li><b>Gefäßumbau (Gruppe 1):</b> zu viel verengendes <b>Endothelin-1</b>, zu wenig erweiterndes <b>Stickstoffmonoxid</b> (NO) und <b>Prostazyklin</b>. Genau hier greifen die PAH-Medikamente an.</li>\n<li><b>Mechanischer Verschluss (Gruppe 4):</b> Narbige Thromben verlegen die Strombahn.</li></ul>\n<p><b>Folge am Herzen:</b> Der rechte Ventrikel wird erst dick, dann weit. Die Trikuspidalklappe wird undicht, Blut staut sich in Halsvenen, Leber und Beinen.</p>\n<p>Das Septum wölbt sich nach links, das linke Herz füllt sich schlechter. Bei Belastung steigt das Herzzeitvolumen dann nicht genug: Luftnot, Schwindel, Synkope.</p>\n<p><b>Akut oder chronisch?</b> Bei der Lungenembolie versagt der untrainierte rechte Ventrikel in Minuten. Bei chronischer PH hat er Monate Zeit, Muskel aufzubauen.</p>\n<p class=\"kt\"><b>Merke:</b> Nicht der Druckwert tötet, sondern das Versagen des rechten Ventrikels. Vier Wege: Rückstau, hypoxische Verengung, Umbau und Verschluss der Gefäße.</p>"
     },
     {
       "h": "4. Klinik",
@@ -269,43 +269,43 @@ STUDY_CONTENT.add({
   },
   flashcards: [
     {
-      "q": "Hämodynamische Definition der PH?",
+      "q": "Wie ist die pulmonale Hypertonie (PH) hämodynamisch definiert?",
       "a": "mPAP > 20 mmHg in Ruhe (Rechtsherzkatheter)."
     },
     {
-      "q": "Präkapilläre PH – Kriterien?",
-      "a": "PAWP ≤ 15 mmHg und PVR > 2 WU."
+      "q": "Welche Messwerte im Rechtsherzkatheter kennzeichnen eine präkapilläre pulmonale Hypertonie (PH)?",
+      "a": "mPAP > 20 mmHg, PAWP ≤ 15 mmHg und PVR > 2 WU."
     },
     {
-      "q": "Häufigste Ursache der PH?",
+      "q": "Was ist die häufigste Ursache einer pulmonalen Hypertonie (PH)?",
       "a": "Linksherzerkrankung (Gruppe 2)."
     },
     {
-      "q": "Welches Screeninginstrument bei PH-Verdacht?",
+      "q": "Mit welcher Untersuchung sucht man zuerst, wenn man eine pulmonale Hypertonie (PH) vermutet?",
       "a": "Echokardiographie (TR-Geschwindigkeit, RV-Funktion)."
     },
     {
-      "q": "Goldstandard der PH-Diagnose?",
+      "q": "Welche Untersuchung ist der Goldstandard, um eine pulmonale Hypertonie (PH) zu sichern?",
       "a": "Rechtsherzkatheter."
     },
     {
-      "q": "Bester Test zum Ausschluss einer CTEPH?",
+      "q": "Welcher Test schließt bei pulmonaler Hypertonie eine chronisch thromboembolische Ursache (CTEPH) am besten aus?",
       "a": "Ventilations-Perfusions-Szintigraphie."
     },
     {
-      "q": "Therapie der Wahl bei operabler CTEPH?",
+      "q": "Was ist die Therapie der Wahl bei operabler CTEPH (Lungenhochdruck durch alte Thromben)?",
       "a": "Pulmonale Endarteriektomie + lebenslange Antikoagulation."
     },
     {
-      "q": "Wann Kalziumantagonisten bei PAH?",
+      "q": "Wann gibt man bei pulmonal-arterieller Hypertonie (PAH) Kalziumantagonisten?",
       "a": "Nur bei positivem Vasoreagibilitätstest."
     },
     {
-      "q": "Auskultationsbefund bei PH?",
+      "q": "Welcher Auskultationsbefund ist typisch für eine pulmonale Hypertonie (PH)?",
       "a": "Betonter Pulmonalanteil des 2. Herztons."
     },
     {
-      "q": "Medikamentenklassen der PAH-Therapie?",
+      "q": "Welche Medikamentenklassen gibt es für die pulmonal-arterielle Hypertonie (PAH)?",
       "a": "Endothelin-Rezeptor-Antagonisten, PDE-5-Hemmer, sGC-Stimulator, Prostazyklin-Analoga/IP-Agonist, Sotatercept."
     },
     {
@@ -317,23 +317,23 @@ STUDY_CONTENT.add({
       "a": "Er hebt die hypoxische Gefäßverengung auf und senkt so den Lungendruck."
     },
     {
-      "q": "Welche drei Signalwege behandelt man bei PAH?",
+      "q": "Welche drei Signalwege behandelt man bei der pulmonal-arteriellen Hypertonie (PAH)?",
       "a": "Endothelin (ERA), NO/cGMP (PDE-5-Hemmer, Riociguat), Prostazyklin (Analoga, Selexipag)."
     },
     {
-      "q": "Wann ist ein Vasoreagibilitätstest positiv?",
+      "q": "Wann ist der Vasoreagibilitätstest bei pulmonal-arterieller Hypertonie (PAH) positiv?",
       "a": "mPAP-Abfall ≥ 10 mmHg auf ≤ 40 mmHg bei gleichem oder höherem Herzzeitvolumen."
     },
     {
-      "q": "Echo-Wert, ab dem eine PH hoch wahrscheinlich ist?",
+      "q": "Ab welchem Echo-Wert ist eine pulmonale Hypertonie (PH) hoch wahrscheinlich?",
       "a": "Trikuspidal-Regurgitationsgeschwindigkeit > 3,4 m/s."
     },
     {
-      "q": "Wichtigste Nebenwirkung der Endothelin-Rezeptor-Antagonisten?",
+      "q": "Was ist die wichtigste Nebenwirkung der Endothelin-Rezeptor-Antagonisten (z. B. Macitentan)?",
       "a": "Fruchtschädigung (sichere Verhütung, monatlicher Schwangerschaftstest); außerdem Leberwerte ↑."
     },
     {
-      "q": "Typische Lungenfunktion bei PAH?",
+      "q": "Welche Lungenfunktion ist typisch für die pulmonal-arterielle Hypertonie (PAH)?",
       "a": "Volumina nahezu normal, DLCO deutlich erniedrigt."
     },
     {
@@ -341,11 +341,11 @@ STUDY_CONTENT.add({
       "a": "Sie erweitern die Lungengefäße, mehr Blut staut sich vor dem schwachen linken Herzen → Lungenödem möglich."
     },
     {
-      "q": "Welche Werte sprechen bei PAH für ein günstiges, welche für ein ungünstiges Risiko?",
+      "q": "Welche Werte sprechen bei pulmonal-arterieller Hypertonie (PAH) für ein günstiges, welche für ein ungünstiges Risiko?",
       "a": "Günstig: 6-Minuten-Gehtest > 440 m, NT-proBNP < 300 ng/l. Ungünstig: < 165 m, > 1.100 ng/l, wiederholte Synkopen, Rechtsherzinsuffizienz."
     },
     {
-      "q": "Was bedeuten niedriges, mittleres und hohes Risiko bei PAH in Zahlen?",
+      "q": "Wie hoch ist die Sterblichkeit bei PAH mit niedrigem, mittlerem und hohem Risiko?",
       "a": "Sterblichkeit im nächsten Jahr: < 5 %, 5–20 %, > 20 %."
     },
     {
@@ -357,31 +357,31 @@ STUDY_CONTENT.add({
       "a": "Nein, nicht generell. Lebenslang nur bei CTEPH; sonst bei eigener Indikation, z. B. Vorhofflimmern."
     },
     {
-      "q": "Was kontrollieren Sie unter Bosentan monatlich?",
+      "q": "Was kontrollieren Sie unter Bosentan (PAH-Medikament) monatlich?",
       "a": "Leberwerte; bei Frauen im gebärfähigen Alter auch einen Schwangerschaftstest."
     },
     {
-      "q": "Typische Nebenwirkungen der Prostazyklin-Analoga?",
+      "q": "Was sind typische Nebenwirkungen der Prostazyklin-Analoga (z. B. Epoprostenol) bei PAH?",
       "a": "Kieferschmerz, Flush, Durchfall, Kopfschmerz; bei i.v. Pumpe Katheterinfektion."
     },
     {
-      "q": "Welche Verhütung ist bei PAH ungünstig?",
+      "q": "Welche Verhütung ist bei pulmonal-arterieller Hypertonie (PAH) ungünstig?",
       "a": "Östrogenhaltige Pillen, weil sie das Thromboserisiko erhöhen."
     },
     {
-      "q": "Flugreise bei PH: Wann braucht der Patient Sauerstoff?",
+      "q": "Wann braucht ein Patient mit pulmonaler Hypertonie (PH) auf einer Flugreise Sauerstoff?",
       "a": "Wenn der paO₂ in Ruhe unter 60 mmHg liegt, denn in der Kabine ist der Sauerstoffdruck niedriger."
     },
     {
-      "q": "Wann ergänzt man Sotatercept?",
+      "q": "Wann ergänzt man bei pulmonal-arterieller Hypertonie (PAH) Sotatercept?",
       "a": "Wenn eine vorbehandelte PAH im Verlauf nicht das niedrige Risiko erreicht (ERS 2026)."
     },
     {
-      "q": "Hämoptysen bei PH: Woher und was tun?",
+      "q": "Woher kommen Hämoptysen bei pulmonaler Hypertonie (PH), und was tun Sie?",
       "a": "Aus erweiterten Bronchialarterien. Bronchoskopie, ggf. Embolisation."
     },
     {
-      "q": "Heiserkeit bei PH: Wie erklären Sie das?",
+      "q": "Wie erklären Sie Heiserkeit bei pulmonaler Hypertonie (PH)?",
       "a": "Die erweiterte Lungenarterie drückt auf den Stimmbandnerv (N. laryngeus recurrens). Selten."
     }
   ],
@@ -493,7 +493,7 @@ STUDY_CONTENT.add({
       "diagnose": "Pulmonal-arterielle Hypertonie (Gruppe 1, assoziiert mit systemischer Sklerose), WHO-Funktionsklasse III, intermediäres Risiko (ESC/ERS 2022), mit beginnender Rechtsherzinsuffizienz und Eisenmangel.",
       "ddx": "Akute oder chronische Lungenembolie/CTEPH (CT und V/Q-Szintigraphie unauffällig); PH bei Lungenfibrose der systemischen Sklerose (Gruppe 3 – im CT keine relevante Fibrose, Lungenvolumina normal); PH bei Linksherzerkrankung/diastolischer Funktionsstörung (normale Linksherzfunktion, PAWP 9 mmHg); rhythmogene Synkope (Monitor ohne Rhythmusstörung); Perikarderkrankung (nur kleiner Erguss als Folge der Rechtsherzbelastung).",
       "vorgehen": "Notaufnahme: Vitalwerte, Monitor (Synkope), EKG, Labor mit Troponin und NT-proBNP, BGA. Wegen Synkope und Rechtsherzzeichen Aufnahme auf die Überwachungsstation; Oberarzt informiert. CT-Pulmonalisangiographie zum Ausschluss einer LAE (Kreatinin und TSH vorher normal). Tag 1: Kardiologie-Konsil mit Echo (hohe Wahrscheinlichkeit einer PH), Lungenfunktion mit DLCO. Nach Rücksprache mit dem Oberarzt telefonische Kontaktaufnahme mit dem PH-Zentrum; V/Q-Szintigraphie noch im eigenen Haus. Bedarfs-Nifedipin pausiert (Hypotonie-Risiko, keine Vasoreagibilitätstestung bei Kollagenose-PAH vorgesehen). Tag 3: Verlegung ins PH-Zentrum; Aufklärung am Vortag für den Rechtsherzkatheter mit schriftlicher Einwilligung. Rechtsherzkatheter bestätigt präkapilläre PH; 6-Minuten-Gehtest 310 m; Risikostratifizierung intermediär. Aufklärung über Fruchtschädigung des ERA (hier postmenopausal, dokumentiert), Leberwertkontrollen. Arztbrief mit Diagnose, Risikoklasse, Medikation und Termin zur Verlaufskontrolle nach 3–4 Monaten.",
-      "therapie": "Initiale Zweifachkombination: Macitentan 10 mg 1×/Tag + Tadalafil 40 mg 1×/Tag (Start oft 20 mg, dann 40 mg). Torasemid 10 mg 1×/Tag und Spironolacton 25 mg 1×/Tag nach Gewicht, Kalium und Kreatinin. Eisen i.v. (Ferritin 25 µg/l). Sauerstoff bei Belastung nach Messung. Impfungen gegen Influenza, Pneumokokken und COVID-19 prüfen, betreutes Training. Keine Nitrate (PDE-5-Hemmer). Kontrollen: Leberwerte und Hb, nach 3–4 Monaten Risikostratifizierung im Zentrum (Ziel: niedriges Risiko); bei unzureichendem Ansprechen Selexipag ergänzen oder auf Riociguat wechseln, bei hohem Risiko parenterales Prostazyklin und Transplantationsabklärung. Behandlung der systemischen Sklerose in der Rheumatologie weiter."
+      "therapie": "Initiale Zweifachkombination: Macitentan 10 mg 1×/Tag + Tadalafil 40 mg 1×/Tag (Start oft 20 mg, dann 40 mg). Torasemid 10 mg 1×/Tag und Spironolacton 25 mg 1×/Tag nach Gewicht, Kalium und Kreatinin. Eisen i.v. (Ferritin 25 µg/l). Sauerstoff bei Belastung nach Messung. Impfungen gegen Influenza, Pneumokokken und COVID-19 prüfen, betreutes Training. Keine Nitrate (PDE-5-Hemmer). Kontrollen: Leberwerte und Hb, nach 3–4 Monaten Risikostratifizierung im Zentrum (Ziel: niedriges Risiko); bei unzureichendem Ansprechen Sotatercept ergänzen (ERS 2026), sonst Selexipag dazu oder Tadalafil durch Riociguat ersetzen, bei hohem Risiko parenterales Prostazyklin und Transplantationsabklärung. Behandlung der systemischen Sklerose in der Rheumatologie weiter."
     }
   }
 });

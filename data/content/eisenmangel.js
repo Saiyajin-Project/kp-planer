@@ -149,7 +149,7 @@ STUDY_CONTENT.add({
       'Eisenmangel bei Männern oder postmenopausalen Frauen = gastrointestinales Karzinom ausschließen.',
       'Normales oder erhöhtes Ferritin schließt Eisenmangel bei Entzündung nicht aus (Akute-Phase-Protein).',
       'Mikrozytose ist nicht gleich Eisenmangel: bei Thalassaemia minor ist Eisengabe sinnlos und schädlich.',
-      'Bei Herzinsuffizienz mit HFrEF und Eisenmangel verbessert i.-v.-Eisen Symptome und senkt Hospitalisierungen – orales Eisen ist dort unwirksam.'
+      'Bei Herzinsuffizienz mit HFrEF und Eisenmangel bessert i.-v.-Eisen die Beschwerden (ob es Krankenhausaufenthalte senkt, ist weniger sicher) – orales Eisen ist dort unwirksam.'
     ]}
   ],
   updates: [
@@ -225,23 +225,23 @@ STUDY_CONTENT.add({
   flashcards: [
     { q: 'Welcher Laborwert beweist den Eisenmangel?', a: 'Erniedrigtes Ferritin.' },
     { q: 'Wie verhält sich Transferrin bei Eisenmangel?', a: 'Erhöht (Transferrinsättigung erniedrigt).' },
-    { q: 'Welcher Parameter hilft bei Eisenmangel plus Entzündung?', a: 'Löslicher Transferrinrezeptor (sTfR) ↑ bzw. Ferritin-Index.' },
+    { q: 'Welcher Laborwert hilft, einen Eisenmangel bei gleichzeitiger Entzündung zu erkennen?', a: 'Löslicher Transferrinrezeptor (sTfR) ↑ bzw. Ferritin-Index.' },
     { q: 'Was ist das Plummer-Vinson-Syndrom?', a: 'Eisenmangel mit Schleimhautatrophie von Mund, Pharynx und Ösophagus und Dysphagie (Präkanzerose).' },
-    { q: 'Täglicher Eisenbedarf beim Erwachsenen?', a: 'Ca. 1 mg (Mann) bzw. 2 mg (menstruierende Frau) resorbiertes Eisen.' },
-    { q: 'Welche Eisenform wird oral gegeben?', a: 'Zweiwertiges Eisen (Fe²⁺).' },
-    { q: 'Wie lange nach Hb-Normalisierung oral weiter substituieren?', a: 'Ca. 3 Monate (Speicherauffüllung).' },
-    { q: 'Erster Laborhinweis auf Therapieansprechen?', a: 'Retikulozytenanstieg nach ca. 1–2 Wochen.' },
-    { q: 'Wichtigste Gefahr der i.-v.-Eisengabe?', a: 'Anaphylaktische Reaktion (Überwachung ≥ 30 min).' },
-    { q: 'Typische Nebenwirkung von Eisencarboxymaltose im Labor?', a: 'Hypophosphatämie.' },
-    { q: 'Diagnostik bei Eisenmangelanämie eines 60-jährigen Mannes?', a: 'Gastroskopie und Koloskopie (GI-Tumor/Blutungsquelle ausschließen), Zöliakie-Serologie.' },
+    { q: 'Wie viel Eisen muss ein Erwachsener täglich aufnehmen (resorbieren)?', a: 'Ca. 1 mg (Mann) bzw. 2 mg (menstruierende Frau) resorbiertes Eisen.' },
+    { q: 'Welche Eisenform gibt man bei Eisenmangel als Tablette?', a: 'Zweiwertiges Eisen (Fe²⁺).' },
+    { q: 'Wie lange gibt man Eisentabletten weiter, nachdem das Hb wieder normal ist?', a: 'Ca. 3 Monate (Speicherauffüllung).' },
+    { q: 'Welcher Laborwert zeigt bei Eisenmangelanämie zuerst, dass die Eisentherapie wirkt?', a: 'Retikulozytenanstieg nach ca. 1–2 Wochen.' },
+    { q: 'Was ist die wichtigste Gefahr bei einer intravenösen Eisengabe?', a: 'Anaphylaktische Reaktion (Überwachung ≥ 30 min).' },
+    { q: 'Welche Elektrolytstörung ist nach Eisencarboxymaltose typisch?', a: 'Hypophosphatämie.' },
+    { q: 'Welche Diagnostik braucht ein 60-jähriger Mann mit Eisenmangelanämie?', a: 'Gastroskopie und Koloskopie (GI-Tumor/Blutungsquelle ausschließen), Zöliakie-Serologie.' },
     { q: 'Warum ist die Transferrinsättigung bei Eisenmangel niedrig, obwohl Transferrin hoch ist?', a: 'Die Leber bildet mehr Transportprotein, aber es ist zu wenig Eisen zum Beladen da.' },
     { q: 'Welche drei Stadien hat der Eisenmangel?', a: 'Speichereisenmangel → eisendefizitäre Erythropoese → Eisenmangelanämie. Das Hb fällt erst im dritten Stadium.' },
     { q: 'Warum gibt man orales Eisen nur einmal täglich oder jeden zweiten Tag?', a: 'Jede Dosis erhöht Hepcidin; weitere Dosen am selben Tag werden schlechter aufgenommen und verursachen mehr Bauchbeschwerden.' },
-    { q: 'Eisenmangelanämie, 70-jährige Frau, Stuhltest auf Blut negativ. Darf man auf die Koloskopie verzichten?', a: 'Nein. Der Test übersieht etwa die Hälfte der Kolonkarzinome.' },
+    { q: '70-jährige Frau mit Eisenmangelanämie, Stuhltest auf Blut negativ: Darf man auf die Koloskopie verzichten?', a: 'Nein. Der Test übersieht etwa die Hälfte der Kolonkarzinome.' },
     { q: 'Wann entnehmen Sie Blut für den Eisenstatus, wenn eine Transfusion geplant ist?', a: 'Vor der Transfusion, sonst sind die Werte verfälscht.' },
-    { q: 'Hb steigt nach 4 Wochen Eisentabletten nicht. Vier Fragen?', a: 'Wird die Tablette richtig eingenommen? Blutet es weiter? Wird Eisen aufgenommen (Zöliakie, PPI)? Stimmt die Diagnose?' },
+    { q: 'Das Hb steigt nach 4 Wochen Eisentabletten nicht. Welche vier Fragen klären Sie?', a: 'Wird die Tablette richtig eingenommen? Blutet es weiter? Wird Eisen aufgenommen (Zöliakie, PPI)? Stimmt die Diagnose?' },
     { q: 'Wann ist intravenöses Eisen in der Schwangerschaft kontraindiziert?', a: 'Im 1. Trimenon.' },
-    { q: 'Patientin, 52 Jahre, nach mehreren Infusionen Eisencarboxymaltose: Knochenschmerzen und Schwäche. Welcher Wert?', a: 'Phosphat im Serum (Hypophosphatämie, Gefahr der Osteomalazie).' },
+    { q: 'Eine 52-Jährige hat nach mehreren Infusionen Eisencarboxymaltose Knochenschmerzen und Schwäche. Welchen Laborwert bestimmen Sie?', a: 'Phosphat im Serum (Hypophosphatämie, Gefahr der Osteomalazie).' },
     { q: 'Warum ist die SpO₂ bei schwerer Anämie normal?', a: 'Sie misst den beladenen Anteil des Hämoglobins, nicht dessen Menge.' }
   ],
   pruefung: [
@@ -250,7 +250,7 @@ STUDY_CONTENT.add({
     { q: 'Wie unterscheiden Sie Eisenmangel, Anämie chronischer Erkrankungen und Thalassaemia minor?', a: 'Alle drei können mikrozytär sein. Beim Eisenmangel sind Ferritin und Transferrinsättigung erniedrigt und Transferrin sowie löslicher Transferrinrezeptor erhöht. Bei der Anämie chronischer Erkrankungen ist das Ferritin normal oder erhöht, die Transferrinsättigung niedrig, der lösliche Transferrinrezeptor normal und CRP oder BSG sind erhöht. Bei der Thalassaemia minor ist der Eisenstatus normal, die Erythrozytenzahl relativ hoch und das MCV sehr niedrig im Verhältnis zum Hb; die Hämoglobin-Elektrophorese zeigt ein erhöhtes HbA2. In diesem Fall darf kein Eisen gegeben werden.' },
     { q: 'Eine 24-jährige Frau ist müde, Hb 10,4 g/dl, Ferritin 7 µg/l. Muss sie zur Darmspiegelung?', a: 'Nicht automatisch. Bei jungen Frauen ist die Regelblutung die häufigste Ursache, deshalb frage ich zuerst nach Dauer, Stärke und Blutklumpen, nach Schwangerschaft, Ernährung und Blutspenden. Ich bestimme die Zöliakie-Antikörper mit Gesamt-IgA und bitte die Gynäkologie um Mitbeurteilung. Eine Endoskopie veranlasse ich bei Bauchbeschwerden, Blut im Stuhl, Gewichtsverlust, familiärem Risiko oder wenn der Mangel trotz Behandlung bleibt. Parallel beginne ich Eisen(II) 50 bis 100 mg einmal täglich und kontrolliere das Hb nach vier Wochen.' },
     { q: 'Wie klären Sie über eine Eiseninfusion auf und wie führen Sie sie durch?', a: 'Ich erkläre, dass die Infusion die leeren Speicher schneller füllt als Tabletten. Häufiger sind Wärmegefühl, Übelkeit und Kopfschmerz, selten ist eine schwere allergische Reaktion; außerdem kann neben der Vene ausgetretenes Eisen die Haut dauerhaft verfärben. Vorher frage ich nach früheren Reaktionen auf Eisen, Allergien, Asthma und Schwangerschaft. Ich prüfe den Zugang, halte die Notfallausrüstung bereit und beginne langsam. Der Patient wird während der Gabe und 30 Minuten danach beobachtet. Präparat, Charge, Dosis und Verträglichkeit dokumentiere ich.' },
-    { q: 'Ein 58-jähriger Patient mit HFrEF hat Hb 13,4 g/dl, Ferritin 80 µg/l und eine Transferrinsättigung von 14 %. Braucht er Eisen?', a: 'Ja, er hat trotz normalem Hb einen Eisenmangel, denn bei Herzinsuffizienz zählt nach der ESC-Leitlinie 2026 die Transferrinsättigung, und sie liegt unter 20 Prozent. Nach der alten Definition reicht auch das Ferritin unter 100 µg/l. Ich gebe Eisen intravenös, zum Beispiel Eisencarboxymaltose, weil Tabletten bei Herzinsuffizienz nicht wirken. Ziel sind weniger Beschwerden, bessere Belastbarkeit und weniger Krankenhausaufenthalte. Trotzdem suche ich nach einer Ursache wie einer Blutung, besonders wenn er Blutverdünner nimmt.' }
+    { q: 'Ein 58-jähriger Patient mit HFrEF hat Hb 13,4 g/dl, Ferritin 80 µg/l und eine Transferrinsättigung von 14 %. Braucht er Eisen?', a: 'Ja, er hat trotz normalem Hb einen Eisenmangel, denn bei Herzinsuffizienz zählt nach der ESC-Leitlinie 2026 die Transferrinsättigung, und sie liegt unter 20 Prozent. Nach der alten Definition reicht auch das Ferritin unter 100 µg/l. Ich gebe Eisen intravenös, zum Beispiel Eisencarboxymaltose, weil Tabletten bei Herzinsuffizienz nicht wirken. Ziel sind weniger Beschwerden und bessere Belastbarkeit; ob auch Krankenhausaufenthalte seltener werden, ist weniger sicher. Trotzdem suche ich nach einer Ursache wie einer Blutung, besonders wenn er Blutverdünner nimmt.' }
   ],
 
   fall: {
@@ -274,6 +274,6 @@ STUDY_CONTENT.add({
     { q: 'Ein 28-jähriger Mann aus Süditalien: Hb 12,1 g/dl, MCV 64 fl, Erythrozyten 6,1/pl, Ferritin 95 µg/l, CRP normal. Was ist richtig?', options: ['Eisen(II) 100 mg täglich', 'Hämoglobin-Elektrophorese veranlassen', 'Eiseninfusion wegen des niedrigen MCV', 'Sofortige Koloskopie'], answer: 1, explain: 'B richtig: Sehr kleines MCV, viele Erythrozyten und normales Ferritin sprechen für Thalassaemia minor. A und C falsch: Ohne Eisenmangel nützt Eisen nichts und kann die Organe überladen. D falsch: Es gibt keinen Eisenmangel, der eine Blutungssuche begründet. Merkhilfe: kleine Zellen, aber viele davon – an Thalassämie denken.' },
     { q: 'Welche Empfehlung zur Einnahme von Eisen(II)-Tabletten ist am besten?', options: ['Einmal täglich nüchtern, Abstand zu Kaffee und Milch', 'Dreimal täglich zu den Mahlzeiten', 'Zusammen mit einem Säureblocker', 'Absetzen, sobald das Hb normal ist'], answer: 0, explain: 'A richtig: So wird am meisten aufgenommen. B falsch: Essen hemmt die Aufnahme, und mehrere Dosen erhöhen Hepcidin. C falsch: Weniger Säure heißt weniger Aufnahme. D falsch: Dann sind die Speicher noch leer; mindestens 3 Monate weitergeben. Merkhilfe: einmal, nüchtern, lange genug.' },
     { q: 'Während der ersten Minuten einer Eiseninfusion bekommt eine Patientin Urtikaria, Giemen und RR 78/40 mmHg. Erste medikamentöse Maßnahme?', options: ['Prednisolon 250 mg intravenös', 'Clemastin intravenös', 'Salbutamol inhalativ', 'Adrenalin 0,5 mg intramuskulär'], answer: 3, explain: 'D richtig: Haut, Atemwege und Kreislauf sind betroffen – Anaphylaxie. Infusion stoppen und Adrenalin geben. A falsch: Kortison wirkt erst nach Stunden. B falsch: Ein Antihistaminikum hilft nur der Haut. C falsch: Salbutamol ergänzt bei Bronchospasmus, hebt aber den Blutdruck nicht. Merkhilfe: Adrenalin zuerst, alles andere danach.' },
-    { q: 'Welche Konstellation beschreibt die eisendefizitäre Erythropoese (Stadium 2)?', options: ['Ferritin normal, Hb ↓, MCV ↑', 'Ferritin ↓, Transferrinsättigung normal, Hb normal', 'Ferritin ↓, Transferrinsättigung ↓, Hb normal', 'Ferritin ↑, Transferrinsättigung ↑, Hb ↓'], answer: 2, explain: 'C richtig: Der Speicher ist leer und das Knochenmark bekommt zu wenig, das Hb hält sich noch. A falsch: Makrozytose passt zu Vitamin-B12- oder Folsäuremangel. B falsch: Das ist Stadium 1, reiner Speichereisenmangel. D falsch: Das passt zu Eisenverwertungsstörung oder Überladung. Merkhilfe: Lager leer → Nachschub fehlt → Hb fällt.' }
+    { q: 'Welche Konstellation beschreibt beim Eisenmangel die eisendefizitäre Erythropoese (Stadium 2)?', options: ['Ferritin normal, Hb ↓, MCV ↑', 'Ferritin ↓, Transferrinsättigung normal, Hb normal', 'Ferritin ↓, Transferrinsättigung ↓, Hb normal', 'Ferritin ↑, Transferrinsättigung ↑, Hb ↓'], answer: 2, explain: 'C richtig: Der Speicher ist leer und das Knochenmark bekommt zu wenig, das Hb hält sich noch. A falsch: Makrozytose passt zu Vitamin-B12- oder Folsäuremangel. B falsch: Das ist Stadium 1, reiner Speichereisenmangel. D falsch: Das passt zu Eisenverwertungsstörung oder Überladung. Merkhilfe: Lager leer → Nachschub fehlt → Hb fällt.' }
   ]
 });

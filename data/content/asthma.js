@@ -189,7 +189,7 @@ STUDY_CONTENT.add({
       "h": "Akuter Asthmaanfall (Erwachsene)",
       "points": [
         "Leicht/mittelschwer: Sprechen normal, AF < 25/min, HF < 110/min, PEF ≥ 50 % Soll/Bestwert",
-        "Schwer: Sprechdyspnoe, AF ≥ 25/min, HF ≥ 110/min, PEF < 50 %",
+        "Schwer: Sprechdyspnoe, AF ≥ 25/min, HF ≥ 110/min, PEF < 50 %, SpO₂ < 92 %",
         "Lebensbedrohlich: PEF < 33 %, SpO₂ < 92 %, paCO₂ normal oder ↑, „silent chest“, Zyanose, Bradykardie, Hypotonie, Erschöpfung, Verwirrtheit",
         "Therapie: sitzende Position, Lippenbremse; O₂ mit Ziel-SpO₂ 92–96 %; Salbutamol 2–4 Hübe (100 µg/Hub, mit Spacer) alle 10–20 min oder Vernebler (2,5–5 mg); Prednisolon 20–50 mg p.o. bzw. 50–100 mg i.v.; im schweren Anfall + Ipratropiumbromid inhalativ",
         "Bei unzureichendem Ansprechen: Magnesiumsulfat 2 g i.v. über 20 min, β₂-Mimetikum parenteral (Terbutalin s.c., Reproterol i.v.), Intensivstation, ggf. Intubation; keine Sedativa"
@@ -343,7 +343,7 @@ STUDY_CONTENT.add({
   },
   flashcards: [
     {
-      "q": "Definition Asthma bronchiale?",
+      "q": "Wie ist Asthma bronchiale definiert?",
       "a": "Chronische Atemwegsentzündung mit Hyperreagibilität und variabler, reversibler Obstruktion."
     },
     {
@@ -351,35 +351,35 @@ STUDY_CONTENT.add({
       "a": "FEV₁-Anstieg ≥ 12 % und ≥ 200 ml."
     },
     {
-      "q": "Samter-Trias?",
+      "q": "Welche drei Merkmale gehören zur Samter-Trias?",
       "a": "Asthma, Polyposis nasi/chronische Rhinosinusitis, Unverträglichkeit von ASS/NSAR."
     },
     {
-      "q": "Basis der Langzeittherapie?",
+      "q": "Was ist die Basis der Langzeittherapie bei Asthma?",
       "a": "Inhalatives Kortikosteroid (ICS)."
     },
     {
-      "q": "Kriterien des lebensbedrohlichen Asthmaanfalls?",
+      "q": "Woran erkennen Sie einen lebensbedrohlichen Asthmaanfall?",
       "a": "PEF < 33 %, SpO₂ < 92 %, paCO₂ normal/↑, silent chest, Zyanose, Bradykardie, Hypotonie, Erschöpfung."
     },
     {
-      "q": "Magnesium im Asthmaanfall – Dosis?",
+      "q": "Welche Dosis Magnesium gibt man im schweren Asthmaanfall, wenn die Inhalation nicht ausreicht?",
       "a": "Magnesiumsulfat 2 g i.v. über 20 min."
     },
     {
-      "q": "Welche Biologika bei schwerem eosinophilen Asthma?",
+      "q": "Welche Biologika gibt es bei schwerem eosinophilem Asthma?",
       "a": "Anti-IL-5/IL-5R (Mepolizumab, Reslizumab, Benralizumab), Anti-IL-4R (Dupilumab), Anti-TSLP (Tezepelumab)."
     },
     {
-      "q": "Wichtige ICS-Nebenwirkung und Prophylaxe?",
+      "q": "Welche Nebenwirkung macht inhalatives Kortison (ICS) oft, und wie beugt man vor?",
       "a": "Mundsoor/Heiserkeit – nach Inhalation Mund spülen."
     },
     {
-      "q": "Welchen Test bei Asthmaverdacht und normaler Spirometrie?",
+      "q": "Welchen Test machen Sie bei Asthmaverdacht und normaler Spirometrie?",
       "a": "Methacholin-Provokation (FEV₁-Abfall ≥ 20 %)."
     },
     {
-      "q": "Was bedeutet „silent chest“?",
+      "q": "Was bedeutet „silent chest“ im Asthmaanfall?",
       "a": "Kaum Atemgeräusch durch extreme Obstruktion/Erschöpfung – lebensbedrohlich."
     },
     {
@@ -399,7 +399,7 @@ STUDY_CONTENT.add({
       "a": "Dosis laden, vom Gerät weg ausatmen, kräftig und schnell tief einatmen, Luft anhalten."
     },
     {
-      "q": "Warum ist MART nur mit Formoterol möglich?",
+      "q": "Warum geht die Asthmatherapie mit einem Spray für Dauer und Bedarf (MART) nur mit Formoterol?",
       "a": "Formoterol wirkt schnell (1–3 min) und lang; Salmeterol wirkt zu langsam für den Bedarf."
     },
     {
@@ -423,7 +423,7 @@ STUDY_CONTENT.add({
       "a": "Niedrig 200–400 µg, mittel > 400–800 µg, hoch > 800 µg (NVL 2024). Fluticasonpropionat: 100–250 / > 250–500 / > 500 µg."
     },
     {
-      "q": "Wie dosiert man MART mit Budesonid/Formoterol 160/4,5 µg?",
+      "q": "Wie dosiert man Budesonid/Formoterol 160/4,5 µg als Dauer- und Bedarfsspray (MART)?",
       "a": "1–2 Inhalationen 2×/Tag, dazu je 1 bei Beschwerden; meist höchstens 8, kurzzeitig 12 pro Tag (Fachinformation beachten)."
     },
     {
@@ -431,7 +431,7 @@ STUDY_CONTENT.add({
       "a": "Omalizumab: Es fängt freies IgE ab, sodass Mastzellen nicht mehr ausgelöst werden. Alternative bei Typ-2-Entzündung: Anti-IL-4-Rezeptor (Dupilumab)."
     },
     {
-      "q": "Was sagt der FeNO-Wert beim Erwachsenen?",
+      "q": "Was sagt beim Asthmaverdacht der FeNO-Wert (Stickstoffmonoxid in der Ausatemluft)?",
       "a": "> 50 ppb stützt die Diagnose und sagt gutes Ansprechen auf ICS voraus. Ein niedriger Wert schließt Asthma nicht aus."
     },
     {
@@ -447,7 +447,7 @@ STUDY_CONTENT.add({
       "a": "Kleine Dosis direkt am Ort; der verschluckte Teil wird in der Leber größtenteils abgebaut (First-Pass-Effekt)."
     },
     {
-      "q": "Asthma in der Schwangerschaft: Sprays absetzen?",
+      "q": "Soll eine Schwangere mit Asthma ihre Sprays absetzen?",
       "a": "Nein, weiterführen (SABA, ICS besonders Budesonid, LABA). Unkontrolliertes Asthma und Sauerstoffmangel gefährden das Kind mehr als die Medikamente."
     },
     {
@@ -455,7 +455,7 @@ STUDY_CONTENT.add({
       "a": "Asthma vorher gut einstellen, Dauersprays auch am OP-Tag nehmen, Notfallspray mitgeben. Nach längerer systemischer Kortisongabe Kortisonabdeckung mit der Anästhesie klären."
     },
     {
-      "q": "Wie ist ein Notfallplan nach PEF aufgebaut (Ampel)?",
+      "q": "Wie ist ein Asthma-Notfallplan nach Peak-Flow (PEF) aufgebaut (Ampel)?",
       "a": "Grün > 80 % des Bestwerts: weiter so. Gelb 50–80 %: Bedarfsspray, Plan steigern, Arzt anrufen. Rot < 50 %: Notfallmedikamente nehmen, 112 rufen."
     },
     {
@@ -467,7 +467,7 @@ STUDY_CONTENT.add({
       "a": "Sonst bleibt mit jedem Atemzug Luft in der Lunge (Auto-PEEP): Gefahr von Pneumothorax und Kreislaufversagen. Dafür nimmt man etwas mehr CO₂ in Kauf (permissive Hyperkapnie)."
     },
     {
-      "q": "Ist NIV beim Asthmaanfall Standard wie bei der COPD?",
+      "q": "Ist die nicht-invasive Beatmung (NIV) beim Asthmaanfall Standard wie bei der COPD?",
       "a": "Nein. Nur ein Versuch in erfahrenen Zentren; sie darf eine nötige Intubation nicht verzögern."
     },
     {
@@ -475,11 +475,11 @@ STUDY_CONTENT.add({
       "a": "Wenn die Zeit reicht, kurz mündlich (§ 630e BGB). Im echten Notfall gilt der mutmaßliche Wille. Bei Kreislaufstillstand Reanimation nach ERC."
     },
     {
-      "q": "Pulsus paradoxus im Asthmaanfall – was ist das?",
+      "q": "Was ist ein Pulsus paradoxus im Asthmaanfall, und was zeigt er?",
       "a": "Der systolische Blutdruck fällt beim Einatmen um > 10 mmHg: Zeichen eines schweren Anfalls."
     },
     {
-      "q": "Laktat steigt unter viel Salbutamol – immer Schock?",
+      "q": "Im Asthmaanfall steigt das Laktat unter viel Salbutamol: Ist das immer ein Schock?",
       "a": "Nein, hoch dosierte β₂-Mimetika erhöhen Laktat auch ohne Sauerstoffmangel im Gewebe. Trotzdem Kreislauf, Kalium und EKG prüfen."
     },
     {
@@ -487,11 +487,11 @@ STUDY_CONTENT.add({
       "a": "Asthmaanfall: mit Sauerstoff (6–8 l/min). COPD mit CO₂-Retention: mit Druckluft, Sauerstoff getrennt nach Zielwert."
     },
     {
-      "q": "Schweres Asthma + sehr hohe Eosinophile + Nerven-, Nieren- oder Hautbefall: woran denken?",
+      "q": "Schweres Asthma, sehr hohe Eosinophile und Nerven-, Nieren- oder Hautbefall: Woran denken Sie?",
       "a": "EGPA (Gefäßentzündung). Bei sehr hohem IgE und wandernden Infiltraten: ABPA (Reaktion auf Aspergillus)."
     },
     {
-      "q": "ICD-10-Codes beim Asthma für den Arztbrief?",
+      "q": "Welche ICD-10-Codes für Asthma verwenden Sie im Arztbrief?",
       "a": "J45.0 allergisch, J45.1 nicht-allergisch, J45.8 Mischform, J45.9 nicht näher bezeichnet, J46 Status asthmaticus."
     },
     {
@@ -499,7 +499,7 @@ STUDY_CONTENT.add({
       "a": "Influenza jährlich, Pneumokokken und COVID-19 nach STIKO: Atemwegsinfekte sind der häufigste Auslöser schwerer Anfälle."
     },
     {
-      "q": "Peak-Flow zur Diagnose: Worin unterscheiden sich NVL 2024 und GINA?",
+      "q": "Worin unterscheiden sich NVL 2024 und GINA beim Peak-Flow für die Asthmadiagnose?",
       "a": "GINA akzeptiert die PEF-Schwankung weiter; die NVL lehnt den Peak-Flow als alleinigen Beweis ab, weil in Deutschland die Provokation breit verfügbar ist."
     }
   ],
@@ -609,7 +609,7 @@ STUDY_CONTENT.add({
       "a": "Grundlage sind die typische Anamnese mit anfallsartiger Atemnot, Giemen und nächtlichem Husten sowie Auslösern und Atopie. Objektiv weise ich in der Spirometrie eine Obstruktion nach, die sich nach Salbutamol um mindestens 12 % und 200 ml FEV₁ bessert. Ist die Lungenfunktion im Intervall normal, führe ich eine Methacholin-Provokation durch; ein Peak-Flow-Tagebuch ergänzt den Verlauf, beweist die Diagnose aber nicht allein. Ergänzend bestimme ich Eosinophile, FeNO und IgE und mache eine Allergiediagnostik."
     },
     {
-      "q": "Der Patient ist unter niedrig dosiertem ICS nicht kontrolliert. Was tun Sie?",
+      "q": "Ein Asthmapatient ist unter niedrig dosiertem ICS nicht kontrolliert. Was tun Sie?",
       "a": "Vor einer Eskalation überprüfe ich Inhalationstechnik, Therapietreue, Trigger wie Allergene oder Rauchen und Begleiterkrankungen wie Rhinosinusitis oder Reflux. Wenn das alles stimmt, eskaliere ich auf Stufe 3 mit einer Kombination aus niedrig dosiertem ICS und LABA, bevorzugt ICS/Formoterol auch als Bedarfsmedikation. Nach einigen Wochen beurteile ich die Asthmakontrolle erneut. Bei weiter unkontrolliertem Asthma folgen eine Dosissteigerung und gegebenenfalls LAMA, bei schwerem Asthma die Vorstellung in einer Spezialambulanz zur Biologika-Therapie."
     },
     {
@@ -617,7 +617,7 @@ STUDY_CONTENT.add({
       "a": "Ich denke in erster Linie an ein allergisches Asthma bronchiale, eventuell als Husten-Variante nach einem Infekt. In der Anamnese frage ich nach Auslösern, Zeitmuster, weiteren atopischen Erkrankungen, Familie, Haustieren, Beruf und Medikamenten. Die Diagnose sichere ich mit einer Spirometrie mit Bronchospasmolysetest; ist die Lungenfunktion normal, folgt eine Methacholin-Provokation, ergänzend ein Peak-Flow-Protokoll. Ergänzend bestimme ich Eosinophile, FeNO, Gesamt- und spezifisches IgE und mache einen Prick-Test. Differenzialdiagnostisch denke ich an postinfektiösen Husten, Pertussis, Reflux und eine Sinusitis mit Postnasal-Drip."
     },
     {
-      "q": "Erklären Sie dem Patienten, wie er sein Dosieraerosol und sein Notfallspray richtig benutzt.",
+      "q": "Erklären Sie einem Asthmapatienten, wie er sein Dosieraerosol und sein Notfallspray richtig benutzt.",
       "a": "Ich erkläre zuerst den Unterschied: Das Kortisonspray nimmt er jeden Tag, auch wenn es ihm gut geht, das Notfallspray nur bei Beschwerden. Beim Dosieraerosol soll er die Kappe abnehmen, kräftig schütteln, ruhig ausatmen, das Mundstück mit den Lippen fest umschließen, beim Auslösen langsam und tief einatmen und die Luft etwa zehn Sekunden anhalten. Für einen zweiten Hub wartet er kurz und schüttelt erneut; ein Spacer erleichtert die Abstimmung. Nach dem Kortisonspray soll er den Mund ausspülen, um Soor und Heiserkeit zu vermeiden. Zum Schluss lasse ich mir die Technik vorführen und korrigiere Fehler."
     },
     {

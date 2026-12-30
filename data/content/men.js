@@ -131,8 +131,8 @@ STUDY_CONTENT.add({
     ] },
     { h: 'MEN 1 – „3 P“', points: [
       'Parathyreoidea: primärer Hyperparathyreoidismus (ca. 90–95 %, meist Erstmanifestation, multiglandulär)',
-      'Pankreas/Duodenum: neuroendokrine Tumoren (ca. 30–70 %) – Gastrinom (Zollinger-Ellison-Syndrom), Insulinom, hormoninaktive NET',
-      'Pituitary (Hypophyse): Adenome (ca. 30–40 %), am häufigsten Prolaktinom',
+      'Pankreas/Duodenum: neuroendokrine Tumoren (ca. 30–80 %) – Gastrinom (Zollinger-Ellison-Syndrom), Insulinom, hormoninaktive NET',
+      'Pituitary (Hypophyse): Adenome (ca. 35–50 %), am häufigsten Prolaktinom',
       'Außerdem: NNR-Adenome, Thymus- und Bronchuskarzinoide, Angiofibrome/Kollagenome der Haut'
     ] },
     { h: 'MEN 2A und 2B', points: [
@@ -233,23 +233,23 @@ STUDY_CONTENT.add({
     'Codon 634': 'Häufigste Mutationsstelle bei klassischer MEN 2A: hohes Risiko, Operation bis zum 5. Lebensjahr.'
   },
   flashcards: [
-    { q: 'Gen bei MEN 1?', a: 'MEN1-Gen (Menin, Tumorsuppressor).' },
-    { q: 'Gen bei MEN 2?', a: 'RET-Protoonkogen.' },
-    { q: 'Häufigste Manifestation bei MEN 1?', a: 'Primärer Hyperparathyreoidismus (ca. 90–95 %).' },
-    { q: 'Leitmanifestation von MEN 2A und 2B?', a: 'Medulläres Schilddrüsenkarzinom.' },
+    { q: 'Welches Gen ist bei der multiplen endokrinen Neoplasie Typ 1 (MEN 1) mutiert, und welche Aufgabe hat es?', a: 'MEN1-Gen: Es kodiert das Protein Menin, einen Tumorsuppressor (Bremse des Zellwachstums).' },
+    { q: 'Welches Gen ist bei der multiplen endokrinen Neoplasie Typ 2 (MEN 2) mutiert?', a: 'RET-Protoonkogen.' },
+    { q: 'Welche Krankheit ist bei MEN 1 am häufigsten und meist das erste Zeichen?', a: 'Primärer Hyperparathyreoidismus (ca. 90–95 %).' },
+    { q: 'Welcher Tumor kommt bei MEN 2A und 2B fast immer vor?', a: 'Medulläres Schilddrüsenkarzinom.' },
     { q: 'Was unterscheidet MEN 2B klinisch von 2A?', a: 'Schleimhautneurinome, Ganglioneuromatose, marfanoider Habitus, kein pHPT.' },
-    { q: 'Häufigster pankreatischer Tumor bei MEN 1 mit Symptomen?', a: 'Gastrinom (Zollinger-Ellison-Syndrom).' },
-    { q: 'Tumormarker des medullären Schilddrüsenkarzinoms?', a: 'Calcitonin (und CEA).' },
-    { q: 'Was wird bei MEN 2 zuerst operiert?', a: 'Das Phäochromozytom (nach Alphablockade).' },
-    { q: 'Zeitpunkt der Thyreoidektomie bei MEN 2B?', a: 'Im 1. Lebensjahr.' },
-    { q: 'Erbgang der MEN-Syndrome und Risiko für jedes Kind?', a: 'Autosomal-dominant, 50 %.' },
-    { q: 'Warum betrifft der pHPT bei MEN 1 meist mehrere Drüsen?', a: 'Die Keimbahnmutation steckt in jeder Zelle, also in allen vier Nebenschilddrüsen.' },
+    { q: 'Welcher hormonbildende Tumor in Pankreas oder Duodenum ist bei MEN 1 am häufigsten?', a: 'Gastrinom (Zollinger-Ellison-Syndrom).' },
+    { q: 'Welche Tumormarker hat das medulläre Schilddrüsenkarzinom?', a: 'Calcitonin (und CEA).' },
+    { q: 'Bei MEN 2 liegen Schilddrüsenkarzinom und Phäochromozytom vor: Was wird zuerst operiert?', a: 'Das Phäochromozytom (nach Alphablockade).' },
+    { q: 'Wann entfernt man bei MEN 2B (RET Codon 918) vorbeugend die Schilddrüse?', a: 'So früh wie möglich, im 1. Lebensjahr.' },
+    { q: 'Wie werden die MEN-Syndrome vererbt, und wie hoch ist das Risiko für jedes Kind?', a: 'Autosomal-dominant, 50 %.' },
+    { q: 'Warum betrifft der primäre Hyperparathyreoidismus bei MEN 1 meist mehrere Nebenschilddrüsen?', a: 'Die Keimbahnmutation steckt in jeder Zelle, also in allen vier Nebenschilddrüsen.' },
     { q: 'Warum wirkt Radiojod beim medullären Schilddrüsenkarzinom nicht?', a: 'Es entsteht aus C-Zellen, und diese nehmen kein Jod auf.' },
-    { q: 'Früheste Zeichen einer MEN 2B beim Säugling?', a: 'Weinen ohne Tränen und Verstopfung.' },
+    { q: 'Was sind die frühesten Zeichen einer MEN 2B beim Säugling?', a: 'Weinen ohne Tränen und Verstopfung.' },
     { q: 'Wo sitzen Gastrinome bei MEN 1?', a: 'Fast immer im Duodenum, klein und mehrfach.' },
-    { q: 'Welche Laborwerte jährlich bei MEN 1?', a: 'Calcium, Gastrin, Prolaktin, IGF-1.' },
-    { q: 'Ab wann ist ein hormoninaktiver Pankreas-NET bei MEN 1 ein Fall für die Operation?', a: 'Über 2 cm oder bei Wachstum – Entscheidung in der Tumorkonferenz.' },
-    { q: 'Warum wird das TSH nach Operation eines medullären Karzinoms nicht unterdrückt?', a: 'C-Zellen reagieren nicht auf TSH; ein normales TSH genügt.' },
+    { q: 'Welche Laborwerte kontrolliert man bei MEN 1 jährlich?', a: 'Calcium, Gastrin, Prolaktin, IGF-1.' },
+    { q: 'Wann erwägt man bei MEN 1 die Operation eines hormoninaktiven neuroendokrinen Pankreastumors?', a: 'Über 2 cm oder bei Wachstum – Entscheidung in der Tumorkonferenz.' },
+    { q: 'Warum wird das TSH nach der Operation eines medullären Schilddrüsenkarzinoms nicht unterdrückt?', a: 'C-Zellen reagieren nicht auf TSH; ein normales TSH genügt.' },
     { q: 'Was verlangt das Gendiagnostikgesetz vor einem Gentest?', a: 'Ärztliche Aufklärung und schriftliche Einwilligung; bei Gesunden zusätzlich genetische Beratung vor und nach dem Test.' },
     { q: 'Wer informiert die Angehörigen über eine MEN-Mutation?', a: 'Der Patient selbst; der Arzt unterstützt mit einem Brief, denn es gilt die Schweigepflicht.' }
   ],
@@ -279,7 +279,7 @@ STUDY_CONTENT.add({
   },
 
   mcqs: [
-    { q: 'Welche Kombination passt zu MEN 2B?', options: ['pHPT, Gastrinom, Prolaktinom', 'Medulläres SD-Karzinom, Phäochromozytom, pHPT', 'Medulläres SD-Karzinom, Phäochromozytom, Schleimhautneurinome', 'Papilläres SD-Karzinom, Phäochromozytom, Hämangioblastom'], answer: 2, explain: 'A falsch: MEN 1. B falsch: MEN 2A. C richtig: MEN 2B mit Neurinomen und marfanoidem Habitus. D falsch: papilläres Karzinom gehört nicht dazu; Hämangioblastome sprechen für Von-Hippel-Lindau.' },
+    { q: 'Welche Kombination passt zur multiplen endokrinen Neoplasie Typ 2B (MEN 2B)?', options: ['pHPT, Gastrinom, Prolaktinom', 'Medulläres SD-Karzinom, Phäochromozytom, pHPT', 'Medulläres SD-Karzinom, Phäochromozytom, Schleimhautneurinome', 'Papilläres SD-Karzinom, Phäochromozytom, Hämangioblastom'], answer: 2, explain: 'A falsch: MEN 1. B falsch: MEN 2A. C richtig: MEN 2B mit Neurinomen und marfanoidem Habitus. D falsch: papilläres Karzinom gehört nicht dazu; Hämangioblastome sprechen für Von-Hippel-Lindau.' },
     { q: 'Eine 40-Jährige mit medullärem Schilddrüsenkarzinom soll morgen operiert werden. In der Akte fehlen die Metanephrine. Was tun Sie?', options: ['Operieren lassen, der Blutdruck ist heute normal', 'Oberarzt informieren und die Operation verschieben, bis das Ergebnis da ist', 'Vorsorglich Metoprolol geben und operieren', 'Statt der Operation Radiojod planen', 'Nur Thyreoglobulin nachbestimmen'], answer: 1, explain: 'B richtig: Bei MEN 2 kann ein stummes Phäochromozytom in Narkose eine tödliche Krise auslösen. A falsch: Zwischen den Anfällen ist der Blutdruck oft normal. C falsch: Ein Betablocker ohne Alphablocker verschlimmert die Krise. D falsch: C-Zellen speichern kein Jod. E falsch: Thyreoglobulin gehört zum papillären und follikulären Karzinom. Merkhilfe: Erst Nebenniere, dann Schilddrüse.' },
     { q: 'Ein 25-Jähriger hat Calcium 2,9 mmol/l und erhöhtes PTH. Der Sonographiebefund zeigt zwei vergrößerte Nebenschilddrüsen. Welche Operation passt, wenn sich MEN 1 bestätigt?', options: ['Entfernung nur der größten Drüse', 'Entfernung von 3 bis 3½ Drüsen plus Thymus', 'Entfernung aller Drüsen mit Verpflanzung als Standard', 'Thyreoidektomie', 'Keine Operation, lebenslang Cinacalcet'], answer: 1, explain: 'B richtig: Alle Drüsen sind gefährdet; der Rest verhindert einen dauerhaften Calciummangel, und im Thymus liegen oft überzählige Drüsen. A falsch: Das reicht beim einzelnen Adenom, bei MEN 1 kommt die Krankheit rasch wieder. C falsch: seit 2025 nicht mehr als Ersteingriff empfohlen, weil oft ein Hypoparathyreoidismus bleibt. D falsch: Die Schilddrüse wird bei MEN 2 entfernt. E falsch: Cinacalcet ist für Patienten, die nicht operiert werden können. Merkhilfe: MEN 1 = Mehrdrüsenkrankheit.' },
     { q: 'Ein 4 Monate alter Säugling weint ohne Tränen, hat hartnäckige Verstopfung und kleine Knötchen auf der Zunge. Welcher Schritt ist am wichtigsten?', options: ['Abwarten bis zur Einschulung', 'Calcitonin und RET-Test veranlassen', 'MRT der Hypophyse', 'Gastrin bestimmen', 'Nur Abführmittel geben'], answer: 1, explain: 'B richtig: Das Bild passt zu MEN 2B; die Schilddrüse muss im 1. Lebensjahr entfernt werden. A falsch: Nach dem 4. Lebensjahr ist das Karzinom meist nicht mehr heilbar. C und D falsch: Hypophyse und Gastrinom gehören zu MEN 1. E falsch: Das behandelt nur das Symptom. Merkhilfe: trockene Tränen und träger Darm = an 2B denken.' },

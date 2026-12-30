@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
 <li><b>Nerven:</b> Bewusstsein und Flattertremor.</li></ul>
 <p><b>Den Shunt untersuchen Sie in drei Schritten:</b></p>
 <ol><li><b>Sehen:</b> Rötung, Schwellung, Aussackung (Aneurysma)? Hand blass?</li>
-<li><b>Fühlen:</b> Hand auflegen. Ein weiches <b>Schwirren</b> ist normal. Nur harter Puls spricht für eine Enge im Abfluss.</li>
+<li><b>Fühlen:</b> Hand auflegen. Ein weiches <b>Schwirren</b> ist normal. Fühlen Sie statt des Schwirrens nur einen harten Puls, ist wahrscheinlich der Abfluss verengt.</li>
 <li><b>Hören:</b> ein durchgehendes Rauschen. Hoch und pfeifend: Stenose. Stille: Verschluss.</li></ol>
 <p><b>Katheter:</b> Austrittsstelle rot, eitrig, schmerzhaft? <b>PD:</b> Bauch weich oder druckschmerzhaft, Beutel klar?</p>
 <p class="kt"><b>Merke:</b> Kein Schwirren und kein Rauschen: Der Shunt ist zu. Das ist ein Notfall für die Gefäßchirurgie, möglichst am selben Tag.</p>
@@ -269,25 +269,25 @@ STUDY_CONTENT.add({
     'Knochenstoffwechselstörung': 'Die kranke Niere scheidet zu wenig Phosphat aus und aktiviert zu wenig Vitamin D. Das Calcium sinkt, das Parathormon steigt und baut Knochen ab. Folgen sind Knochenschmerzen, Brüche und Verkalkung der Gefäße.'
   },
   flashcards: [
-    { q: 'Wofür steht AEIOU?', a: 'Azidose, Elektrolyte (Hyperkaliämie), Intoxikation, Overload (Überwässerung), Urämie.' },
-    { q: 'Physikalisches Prinzip der Hämodialyse?', a: 'Diffusion entlang eines Konzentrationsgefälles.' },
-    { q: 'Physikalisches Prinzip der Hämofiltration?', a: 'Konvektion (Ultrafiltration mit Mitnahme gelöster Stoffe).' },
+    { q: 'Wofür steht das Merkwort AEIOU bei der Dialyseindikation?', a: 'Azidose, Elektrolyte (Hyperkaliämie), Intoxikation, Overload (Überwässerung), Urämie.' },
+    { q: 'Auf welchem physikalischen Prinzip beruht die Hämodialyse?', a: 'Diffusion entlang eines Konzentrationsgefälles.' },
+    { q: 'Auf welchem physikalischen Prinzip beruht die Hämofiltration?', a: 'Konvektion (Ultrafiltration mit Mitnahme gelöster Stoffe).' },
     { q: 'Was ist ein Cimino-Shunt?', a: 'AV-Fistel zwischen A. radialis und V. cephalica am distalen Unterarm.' },
     { q: 'Was ist das Dysäquilibrium-Syndrom?', a: 'Hirnödem durch zu schnellen Harnstoffentzug bei der Dialyse.' },
-    { q: 'Welches Nierenersatzverfahren bei instabilem Kreislauf?', a: 'Kontinuierliches Verfahren (z. B. CVVHDF).' },
-    { q: 'Bevorzugte Antikoagulation bei kontinuierlicher Nierenersatztherapie?', a: 'Regionale Citratantikoagulation, vor allem bei Blutungsgefahr; sonst ist Heparin laut S3-Leitlinie 2025 gleichwertig.' },
-    { q: 'Leitbefund der PD-Peritonitis?', a: 'Trübes Dialysat mit > 100 Zellen/µl, überwiegend Neutrophile.' },
-    { q: 'Beste Therapie der terminalen Niereninsuffizienz?', a: 'Nierentransplantation.' },
-    { q: 'Nenne zwei Vorteile der Peritonealdialyse gegenüber der Hämodialyse.', a: 'Unabhängigkeit im Alltag, kein Shunt (keine Herzbelastung, Armvenen geschont), Erhalt der Restdiurese.' },
+    { q: 'Welches Nierenersatzverfahren wählen Sie bei instabilem Kreislauf?', a: 'Kontinuierliches Verfahren (z. B. CVVHDF).' },
+    { q: 'Womit hemmt man die Gerinnung bei kontinuierlicher Nierenersatztherapie?', a: 'Regionale Citratantikoagulation, vor allem bei Blutungsgefahr; sonst ist Heparin laut S3-Leitlinie 2025 gleichwertig.' },
+    { q: 'Welcher Befund beweist die Peritonitis bei Peritonealdialyse (PD)?', a: 'Trübes Dialysat mit > 100 Zellen/µl, überwiegend Neutrophile.' },
+    { q: 'Was ist die beste Therapie der terminalen Niereninsuffizienz?', a: 'Nierentransplantation.' },
+    { q: 'Welche Vorteile hat die Peritonealdialyse gegenüber der Hämodialyse?', a: 'Unabhängigkeit im Alltag, kein Shunt (keine Herzbelastung, Armvenen geschont), Erhalt der Restdiurese.' },
     { q: 'Warum fließen Blut und Dialysat im Gegenstrom?', a: 'So bleibt das Konzentrationsgefälle über die ganze Membran erhalten, und es wird mehr entfernt.' },
     { q: 'Welches Verfahren wirkt bei lebensbedrohlicher Hyperkaliämie am schnellsten?', a: 'Hämodialyse mit hohem Dialysatfluss, denn Kalium wird am besten durch Diffusion entfernt.' },
     { q: 'Warum legt man den Shaldon-Katheter nicht in die V. subclavia?', a: 'Dort entsteht oft eine Venenstenose, die einen späteren Shunt am selben Arm gefährdet.' },
     { q: 'Wie prüfen Sie einen Dialyseshunt am Bett?', a: 'Sehen (Rötung, Aneurysma, Hand), fühlen (Schwirren), hören (durchgehendes Rauschen).' },
-    { q: 'Was ist das Trockengewicht?', a: 'Das Körpergewicht ohne überschüssiges Wasser; Ziel am Ende jeder Dialyse.' },
-    { q: 'Blutdruckabfall während der Hämodialyse: erste Maßnahmen?', a: 'Wasserentzug stoppen, Beine hoch, 100–250 ml NaCl 0,9 %, dann Ursache suchen.' },
+    { q: 'Was ist das Trockengewicht eines Dialysepatienten?', a: 'Das Körpergewicht ohne überschüssiges Wasser; Ziel am Ende jeder Dialyse.' },
+    { q: 'Der Blutdruck fällt während der Hämodialyse: Was tun Sie zuerst?', a: 'Wasserentzug stoppen, Beine hoch, 100–250 ml NaCl 0,9 %, dann Ursache suchen.' },
     { q: 'Wann ist bei Lithiumvergiftung eine Dialyse nötig?', a: 'Bei Bewusstseinsstörung, Krämpfen oder gefährlicher Rhythmusstörung; außerdem über 4 mmol/l bei eingeschränkter Nierenfunktion.' },
     { q: 'Warum wird die erste Antibiotikadosis unter Nierenersatz nicht reduziert?', a: 'Sie muss zuerst den Körper auffüllen; das hängt vom Verteilungsvolumen ab, nicht von der Niere.' },
-    { q: 'Wie wird eine PD-Peritonitis behandelt?', a: 'Nach Zellzahl und Kultur sofort intraperitoneal, z. B. Cefazolin 15–20 mg/kg plus Ceftazidim 1000–1500 mg pro Tag; bei MRSA-Risiko Vancomycin.' }
+    { q: 'Womit behandelt man eine Peritonitis bei Peritonealdialyse (PD)?', a: 'Nach Zellzahl und Kultur sofort intraperitoneal, z. B. Cefazolin 15–20 mg/kg plus Ceftazidim 1000–1500 mg pro Tag; bei MRSA-Risiko Vancomycin.' }
   ],
   pruefung: [
     { q: 'Wann ist beim akuten Nierenversagen eine Dialyse indiziert?', a: 'Eine Notfallindikation besteht, wenn lebensbedrohliche Komplikationen konservativ nicht beherrschbar sind. Ich merke mir das mit AEIOU: schwere Azidose, refraktäre Hyperkaliämie, Intoxikation mit dialysierbaren Stoffen, Überwässerung mit Lungenödem trotz Diuretika und Urämie mit Perikarditis oder Enzephalopathie. Ohne solche Komplikationen behandle ich zunächst konservativ und prüfe täglich neu; ist die Dialyse nach dem Verlauf absehbar, warte ich nicht unnötig. Bei instabilem Kreislauf wähle ich ein kontinuierliches Verfahren.' },

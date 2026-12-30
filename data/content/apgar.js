@@ -56,7 +56,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<p><b>Sofort, beim Abtrocknen:</b> Drei Fragen entscheiden über Hilfe.</p>
 <table><tr><th>Prüfen</th><th>Gut</th><th>Hilfe nötig</th></tr>
 <tr><td><b>Atmung</b> ansehen</td><td>Regelmäßig, schreit</td><td>Keine, Schnappen, Stöhnen</td></tr>
-<tr><td><b>Herzfrequenz</b> mit Stethoskop (6 Sekunden zählen, mal 10)</td><td>Über 100/min</td><td>60–100 prüfen, unter 60 Notfall</td></tr>
+<tr><td><b>Herzfrequenz</b> mit Stethoskop (6 Sekunden zählen, mal 10)</td><td>Über 100/min</td><td>Unter 100/min; unter 60/min Notfall</td></tr>
 <tr><td><b>Tonus</b></td><td>Beugt Arme und Beine</td><td>Schlaff</td></tr></table>
 <p>Die Hautfarbe zeigt den Sauerstoffgehalt nur unzuverlässig. Dafür gibt es die Pulsoxymetrie.</p>
 <p><b>Danach, bei der U1:</b> von Kopf bis Fuß, warm und mit den Eltern.</p>
@@ -263,29 +263,29 @@ STUDY_CONTENT.add({
   flashcards: [
     { q: 'Zu welchen Zeitpunkten wird der Apgar-Score erhoben?', a: '1, 5 und 10 Minuten nach der Geburt.' },
     { q: 'Welche fünf Kriterien hat der Apgar-Score?', a: 'Aussehen (Hautfarbe), Puls, Grimassieren (Reflexe), Aktivität (Tonus), Respiration.' },
-    { q: 'Wie viele Punkte gibt eine Herzfrequenz von 90/min?', a: '1 Punkt (< 100/min).' },
-    { q: 'Ab welchem Wert spricht man von einem lebensfrischen Neugeborenen?', a: 'Ab ca. 8–9 Punkten (Maximum 10).' },
-    { q: 'Normaler Nabelarterien-pH?', a: '> 7,20.' },
-    { q: 'Wie viele initiale Blähbeatmungen beim Neugeborenen?', a: '5 Beatmungen à 2–3 s.' },
-    { q: 'Wann Thoraxkompressionen beim Neugeborenen?', a: 'Herzfrequenz < 60/min trotz 30 s effektiver Beatmung; Verhältnis 3:1.' },
-    { q: 'Adrenalindosis beim Neugeborenen?', a: '10–30 µg/kgKG i. v. (Nabelvene) oder intraossär, alle 4 min wiederholen.' },
-    { q: 'Vitamin-K-Prophylaxe beim Neugeborenen?', a: '2 mg oral bei U1, U2 und U3.' },
+    { q: 'Wie viele Punkte gibt eine Herzfrequenz von 90/min im Apgar-Score?', a: '1 Punkt (< 100/min).' },
+    { q: 'Ab welchem Apgar-Wert spricht man von einem lebensfrischen Neugeborenen?', a: 'Ab ca. 8–9 Punkten (Maximum 10).' },
+    { q: 'Welcher pH-Wert in der Nabelarterie ist direkt nach der Geburt normal?', a: '> 7,20.' },
+    { q: 'Mit wie vielen Blähbeatmungen beginnt man, wenn ein Neugeborenes nicht atmet, und wie lang sind sie?', a: '5 Beatmungen à 2–3 s.' },
+    { q: 'Wann beginnt man beim Neugeborenen mit Thoraxkompressionen, und in welchem Verhältnis zur Beatmung?', a: 'Herzfrequenz < 60/min trotz 30 s effektiver Beatmung; Verhältnis 3:1.' },
+    { q: 'Welche Adrenalindosis bekommt ein Neugeborenes bei der Reanimation?', a: '10–30 µg/kgKG i. v. (Nabelvene) oder intraossär, alle 4 min wiederholen.' },
+    { q: 'Wie gibt man die Vitamin-K-Prophylaxe beim gesunden Neugeborenen (Dosis, Zeitpunkte)?', a: '2 mg oral bei U1, U2 und U3.' },
     { q: 'Warum schlägt das Herz eines Neugeborenen nach der Geburt zu langsam?', a: 'Fast immer wegen Sauerstoffmangel. Deshalb zuerst beatmen.' },
-    { q: 'Welche drei Befunde entscheiden sofort nach der Geburt über Hilfe?', a: 'Atmung, Herzfrequenz und Muskeltonus, nicht der Apgar-Score.' },
-    { q: 'Ab wann beginnen Sie mit der Atemhilfe?', a: 'Wenn das Kind nicht regelmäßig atmet oder der Puls unter 100/min liegt.' },
-    { q: 'Woran erkennen Sie, dass die Beatmung wirkt?', a: 'Der Brustkorb hebt sich, und der Puls steigt innerhalb von etwa 30 Sekunden.' },
-    { q: 'Warum misst man die Sättigung an der rechten Hand?', a: 'Sie liegt vor dem Ductus arteriosus und zeigt die Sauerstoffversorgung des Gehirns.' },
-    { q: 'Warum misst man den pH in der Nabelarterie und nicht in der Vene?', a: 'Die Nabelarterie führt Blut vom Kind weg und zeigt deshalb seinen Zustand.' },
-    { q: 'Mit wie viel Sauerstoff starten Sie die Beatmung?', a: 'Ab 32 SSW mit 21 %, darunter mit 30 %; bei Thoraxkompressionen 100 %.' },
-    { q: 'Wie viele Milliliter Adrenalin (0,1 mg/ml) bekommt ein Kind mit 3 kg?', a: '0,3–0,9 ml i.v. (10–30 µg/kg).' },
-    { q: 'Primäre oder terminale Apnoe: Was ist der Unterschied?', a: 'Bei der primären hilft Reiben, bei der terminalen nur noch Beatmung.' },
-    { q: 'Wann ist der beste Zeitpunkt für das Fersenblut?', a: 'Nach 48–72 Lebensstunden, nie vor 36 Stunden ohne Zweitabnahme.' }
+    { q: 'Welche drei Befunde entscheiden sofort nach der Geburt, ob das Kind Hilfe braucht?', a: 'Atmung, Herzfrequenz und Muskeltonus, nicht der Apgar-Score.' },
+    { q: 'Wann beginnen Sie beim Neugeborenen mit der Atemhilfe (Beatmung)?', a: 'Wenn das Kind nicht regelmäßig atmet oder der Puls unter 100/min liegt.' },
+    { q: 'Woran erkennen Sie, dass die Beatmung eines Neugeborenen wirkt?', a: 'Der Brustkorb hebt sich, und der Puls steigt innerhalb von etwa 30 Sekunden.' },
+    { q: 'Warum misst man die Sauerstoffsättigung beim Neugeborenen an der rechten Hand?', a: 'Sie liegt vor dem Ductus arteriosus und zeigt die Sauerstoffversorgung des Gehirns.' },
+    { q: 'Warum misst man den pH des Neugeborenen in der Nabelarterie und nicht in der Nabelvene?', a: 'Die Nabelarterie führt Blut vom Kind weg und zeigt deshalb seinen Zustand.' },
+    { q: 'Mit wie viel Prozent Sauerstoff starten Sie die Beatmung eines Neugeborenen?', a: 'Ab 32 SSW mit 21 %, darunter mit 30 %; bei Thoraxkompressionen 100 %.' },
+    { q: 'Wie viele Milliliter Adrenalin (0,1 mg/ml) bekommt ein Neugeborenes mit 3 kg bei der Reanimation?', a: '0,3–0,9 ml i.v. (10–30 µg/kg).' },
+    { q: 'Was ist beim Neugeborenen der Unterschied zwischen primärer und terminaler Apnoe (Atemstillstand)?', a: 'Bei der primären hilft Reiben, bei der terminalen nur noch Beatmung.' },
+    { q: 'Wann nimmt man das Fersenblut für das Neugeborenen-Screening am besten ab?', a: 'Nach 48–72 Lebensstunden, nie vor 36 Stunden ohne Zweitabnahme.' }
   ],
   pruefung: [
-    { q: 'Was ist der Apgar-Score und wie wird er erhoben?', a: 'Der Apgar-Score beurteilt die Anpassung des Neugeborenen an das extrauterine Leben 1, 5 und 10 Minuten nach der Geburt. Bewertet werden Hautfarbe, Herzfrequenz, Reflexe beim Absaugen bzw. Stimulieren, Muskeltonus und Atmung mit jeweils 0 bis 2 Punkten. Ein Wert ab etwa 8 bis 10 spricht für ein lebensfrisches Kind, niedrige Werte zeigen eine gestörte Anpassung. Der 5- und 10-Minuten-Wert sind prognostisch wichtiger; zusammen mit dem Nabelarterien-pH dokumentiert er den Geburtszustand.' },
+    { q: 'Was ist der Apgar-Score und wie wird er erhoben?', a: 'Der Apgar-Score beurteilt die Anpassung des Neugeborenen an das extrauterine Leben 1, 5 und 10 Minuten nach der Geburt. Bewertet werden Hautfarbe, Herzfrequenz, Reflexe beim Absaugen bzw. Stimulieren, Muskeltonus und Atmung mit jeweils 0 bis 2 Punkten. Ein Wert ab etwa 8 bis 10 spricht für ein lebensfrisches Kind, niedrige Werte zeigen eine gestörte Anpassung. Die Werte nach 5 und 10 Minuten sagen mehr über die Prognose als der erste Wert. Zusammen mit dem Nabelarterien-pH dokumentiert der Score den Geburtszustand.' },
     { q: 'Ein Neugeborenes atmet nach der Geburt nicht. Wie gehen Sie vor?', a: 'Ich trockne das Kind ab, halte es warm und stimuliere es, und beurteile Tonus, Atmung und Herzfrequenz. Atmet es nicht ausreichend, öffne ich den Atemweg in Neutralposition und gebe fünf Blähbeatmungen über je 2–3 Sekunden mit Raumluft. Danach beatme ich mit etwa 30 Atemzügen pro Minute und kontrolliere den Anstieg der Herzfrequenz. Bleibt sie trotz 30 Sekunden effektiver Beatmung unter 60 pro Minute, beginne ich Thoraxkompressionen im Verhältnis 3:1 mit 100 % Sauerstoff und rufe den Neonatologen; bei persistierender Bradykardie gebe ich Adrenalin über die Nabelvene.' },
     { q: 'Welche Untersuchungen erhält ein gesundes Neugeborenes in den ersten Tagen?', a: 'Direkt nach der Geburt erfolgt die U1 mit Apgar-Score, Reifezeichen und Suche nach Fehlbildungen; das Kind erhält die erste Vitamin-K-Gabe. Zwischen dem 3. und 10. Lebenstag folgt die U2 mit ausführlicher Untersuchung. Dazu kommen das erweiterte Neugeborenen-Screening aus Fersenblut, das Hörscreening und das Pulsoxymetrie-Screening auf kritische Herzfehler. Die Eltern werden zu Vitamin-D- und Fluoridprophylaxe und zur U3 beraten.' },
-    { q: 'Rechnen Sie den Apgar-Score: Körper rosig, Füße blau, Puls 90, Gesicht verzieht sich beim Reiz, leichte Beugung, unregelmäßige Atmung. Was tun Sie?', a: 'Ich zähle für Aussehen 1, Puls 1, Grimassieren 1, Aktivität 1 und Respiration 1, also 5 Punkte. Das ist eine gestörte Anpassung. Entscheidend ist aber nicht die Summe, sondern dass das Kind unregelmäßig atmet und der Puls unter 100 pro Minute liegt. Ich halte es warm, reibe es, bringe den Kopf in Neutralposition und gebe fünf Blähbeatmungen mit Raumluft. Danach prüfe ich, ob sich der Brustkorb hebt und der Puls steigt, und rufe das Kinderärzteteam.' },
+    { q: 'Rechnen Sie den Apgar-Score eines Neugeborenen: Körper rosig, Füße blau, Puls 90, Gesicht verzieht sich beim Reiz, leichte Beugung, unregelmäßige Atmung. Was tun Sie?', a: 'Ich zähle für Aussehen 1, Puls 1, Grimassieren 1, Aktivität 1 und Respiration 1, also 5 Punkte. Das ist eine gestörte Anpassung. Entscheidend ist aber nicht die Summe, sondern dass das Kind unregelmäßig atmet und der Puls unter 100 pro Minute liegt. Ich halte es warm, reibe es, bringe den Kopf in Neutralposition und gebe fünf Blähbeatmungen mit Raumluft. Danach prüfe ich, ob sich der Brustkorb hebt und der Puls steigt, und rufe das Kinderärzteteam.' },
     { q: 'Sie beatmen ein Neugeborenes, aber der Puls bleibt bei 50 pro Minute. Was prüfen Sie zuerst?', a: 'Zuerst prüfe ich, ob sich der Brustkorb überhaupt hebt. Wenn nicht, ist die Beatmung unwirksam, und Kompressionen würden nichts nützen. Ich korrigiere Kopfhaltung und Maske, halte sie zu zweit mit Esmarch-Handgriff, suche nach einer sichtbaren Verlegung und erhöhe dann den Druck. Hebt sich der Brustkorb und bleibt der Puls nach 30 Sekunden trotzdem unter 60, beginne ich mit Kompressionen 3:1 und 100 % Sauerstoff. Danach folgen Nabelvenenkatheter und Adrenalin 10 bis 30 Mikrogramm pro Kilogramm. Parallel denke ich an Pneumothorax und Blutverlust.' },
     { q: 'Welches Neugeborene wird gekühlt und warum?', a: 'Gekühlt werden Kinder ab etwa 36 Schwangerschaftswochen mit schwerem Sauerstoffmangel und Zeichen einer Hirnschädigung. Hinweise auf den Sauerstoffmangel sind ein pH unter 7,00, ein stark negativer Base Excess, ein niedriger 10-Minuten-Apgar oder lange Beatmung. Das Kind ist dabei schläfrig, schlaff oder krampft. Die Kühlung auf 33 bis 34 Grad bremst den zweiten Zelltod, der Stunden nach dem Ereignis beginnt. Sie muss innerhalb von 6 Stunden beginnen und dauert 72 Stunden. Deshalb rufe ich früh das Perinatalzentrum an.' },
     { q: 'Eltern möchten kein Vitamin K für ihr Baby. Wie sprechen Sie mit ihnen?', a: 'Ich frage zuerst nach ihren Sorgen und höre zu. Dann erkläre ich: „Ihr Baby hat noch wenig Vitamin K, und in der Muttermilch ist kaum etwas davon. Ohne Vitamin K kann es in den ersten Wochen zu Blutungen kommen, im schlimmsten Fall im Gehirn. Drei Gaben als Tropfen schützen sehr gut.“ Die Entscheidung treffen die Eltern. Lehnen sie nach dem Gespräch ab, dokumentiere ich Aufklärung und Ablehnung, nenne Warnzeichen wie Nabelbluten und informiere den Kinderarzt.' }

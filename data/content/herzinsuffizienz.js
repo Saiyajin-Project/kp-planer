@@ -86,10 +86,10 @@ STUDY_CONTENT.add({
 <tr><td><b>Kalt</b></td><td>Schock droht: Intensivstation, Inotropika/Vasopressoren, dann Diuretikum</td><td>Selten: Volumenmangel ausschließen, vorsichtig Flüssigkeit</td></tr></table>
 <p class="kt"><b>Merke:</b> Warm-feucht braucht Diuretika, kalt-feucht die Intensivstation.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Weg:</b> Verdacht → natriuretisches Peptid und EKG → Echokardiographie.</p>
-<table><tr><th>Situation</th><th>Unwahrscheinlich bei</th></tr>
+<table><tr><th>Situation</th><th>Herzinsuffizienz unwahrscheinlich bei</th></tr>
 <tr><td>Chronische Beschwerden</td><td>NT-proBNP &lt; 125 pg/ml oder BNP &lt; 35 pg/ml</td></tr>
 <tr><td>Akute Atemnot</td><td>NT-proBNP &lt; 300 pg/ml oder BNP &lt; 100 pg/ml</td></tr></table>
-<ul><li><b>Wahrscheinlich</b> ist sie nach Alter (unter 50, 50–74, ab 75 Jahren): ambulant ab NT-proBNP 125, 250, 500 pg/ml; bei akuter Atemnot über 450, 900, 1800.</li>
+<ul><li><b>Wahrscheinlich</b> ist eine Herzinsuffizienz je nach Alter (unter 50, 50–74, ab 75 Jahren): ambulant ab NT-proBNP 125, 250, 500 pg/ml; bei akuter Atemnot über 450, 900, 1800.</li>
 <li><b>Eilig:</b> über 2000 pg/ml Echo innerhalb von 2 Wochen.</li>
 <li><b>Auch erhöht</b> bei Niereninsuffizienz, Vorhofflimmern, Lungenembolie, Sepsis. <b>Falsch niedrig</b> bei Adipositas. Unter Sacubitril steigt BNP, daher NT-proBNP messen.</li>
 <li><b>Echokardiographie:</b> EF, Kammergröße, Wandbewegung (Infarktnarbe?), Klappen, Füllungsdruck, rechtes Herz. Anmeldung mit Frage: „LV-Funktion? Vitium? Rechtsherzbelastung?“</li>
@@ -224,7 +224,7 @@ STUDY_CONTENT.add({
     { text: 'SGLT2-Hemmer (Dapagliflozin/Empagliflozin) sind die vierte Säule der HFrEF-Therapie und auch bei HFpEF empfohlen – fehlen in allen Quellen.', ref: 'ESC (2026); NVL Herzinsuffizienz (2023)' },
     { text: 'Keine starre NYHA-Stufentherapie mehr („ab NYHA I ACE-Hemmer, ab II Betablocker …“): Bei HFrEF werden alle 4 Säulen zeitnah parallel begonnen; ARNI kann ACE-Hemmer auch primär ersetzen.', ref: 'ESC (2026); NVL Herzinsuffizienz (2023)' },
     { text: 'Grenzen nach ESC 2021: HFrEF ≤ 40 %, HFmrEF („mildly reduced“) 41–49 %, HFpEF ≥ 50 % (Quelle: ESC 2016 mit < 40 % / 40–49 %).', ref: 'ESC (2021)' },
-    { text: 'Akute Herzinsuffizienz: O₂ nur bei SpO₂ < 90 % (Quelle: Ziel > 95 %), Morphin nicht routinemäßig.', ref: 'ESC (2026)' },
+    { text: 'Akute Herzinsuffizienz: O₂ nur bei SpO₂ < 90 %, Morphin nicht routinemäßig.', ref: 'ESC (2026)' },
     { text: 'Bei Dekompensation keine längere Bettruhe (Quelle): frühe Mobilisation und Thromboseprophylaxe; Trinkmenge nicht pauschal begrenzen, nur bei Dekompensation mit Hyponatriämie erwägen.', ref: 'ESC (2026); NVL Herzinsuffizienz (2023)' },
     { text: 'Quelle nennt bei Tachykardie in der akuten Herzinsuffizienz „Metoprolol 2–5 mg/kg i.v.“ – die Einheit ist falsch (übliche Einzeldosis 2,5–5 mg absolut, langsam i.v.), und ein i.v.-Betablocker gehört nicht zum Lungenödem; bei tachykardem Vorhofflimmern mit Dekompensation Amiodaron oder Digoxin, bei Instabilität elektrische Kardioversion.', ref: 'ESC Herzinsuffizienz (2026); ESC Vorhofflimmern (2024)' },
     { text: 'Digitalis nicht „ab NYHA III“ als feste Stufe (Quelle), sondern zusätzlich bei EF ≤ 40 % und Beschwerden trotz vier Säulen oder zur Frequenzkontrolle bei Vorhofflimmern; Eisen i.v. bei Eisenmangel ist empfohlen.', ref: 'ESC (2026)' }
@@ -354,25 +354,25 @@ STUDY_CONTENT.add({
     'BMI': 'Body-Mass-Index: Gewicht in kg geteilt durch Größe in m zum Quadrat. Ab 30 kg/m² spricht man von Adipositas.'
   },
   flashcards: [
-    { q: 'EF-Grenzen von HFrEF, HFmrEF und HFpEF?', a: 'ESC 2026: HFrEF unter 50 %, HFpEF ab 50 %, HFmrEF entfällt. Früher und in der NVL: ≤ 40 %, 41–49 %, ≥ 50 %.' },
-    { q: 'Die 4 prognoseverbessernden Säulen der HFrEF-Therapie?', a: 'ACE-Hemmer/ARNI, Betablocker, MRA, SGLT2-Hemmer.' },
+    { q: 'Welche Grenzen der Ejektionsfraktion (EF) gelten für HFrEF, HFmrEF und HFpEF?', a: 'ESC 2026: HFrEF unter 50 %, HFpEF ab 50 %, HFmrEF entfällt. Früher und in der NVL: ≤ 40 %, 41–49 %, ≥ 50 %.' },
+    { q: 'Welche 4 Medikamentengruppen (Säulen) verbessern bei Herzinsuffizienz mit reduzierter EF (HFrEF) die Prognose?', a: 'ACE-Hemmer/ARNI, Betablocker, MRA, SGLT2-Hemmer.' },
     { q: 'Was muss beim Wechsel von ACE-Hemmer auf Sacubitril/Valsartan beachtet werden?', a: '36 Stunden Pause (Angioödemrisiko).' },
-    { q: 'NYHA III bedeutet?', a: 'Beschwerden bereits bei leichter Belastung (z. B. ein Stockwerk), in Ruhe beschwerdefrei.' },
+    { q: 'Was bedeutet NYHA-Stadium III bei Herzinsuffizienz?', a: 'Beschwerden bereits bei leichter Belastung (z. B. ein Stockwerk), in Ruhe beschwerdefrei.' },
     { q: 'Welcher NT-proBNP-Wert macht eine chronische Herzinsuffizienz unwahrscheinlich?', a: '< 125 pg/ml.' },
-    { q: 'Wichtigste Untersuchung zur Diagnose der Herzinsuffizienz?', a: 'Transthorakale Echokardiographie.' },
-    { q: 'Indikation für Ivabradin?', a: 'HFrEF mit EF ≤ 35 %, Sinusrhythmus, Ruhefrequenz ≥ 70/min trotz (maximal tolerierter) Betablocker-Therapie oder bei Betablocker-Unverträglichkeit.' },
-    { q: 'Indikation für eine CRT?', a: 'EF ≤ 35 %, Sinusrhythmus, LSB mit QRS ≥ 150 ms (130–149 ms erwägen) trotz optimaler Therapie.' },
-    { q: 'Primärprophylaktische ICD-Indikation?', a: 'EF ≤ 35 % und NYHA II–III trotz ≥ 3 Monaten optimaler medikamentöser Therapie (bei KHK empfohlen, sonst erwägen).' },
-    { q: 'Welche Medikamente können eine Dekompensation auslösen?', a: 'NSAR, Glitazone, Verapamil/Diltiazem, Kortikosteroide, Klasse-I-Antiarrhythmika.' },
-    { q: 'Bei welchem Blutdruck darf Nitroglycerin in der akuten HI gegeben werden?', a: 'Systolisch > 110 mmHg (sicher nicht < 90–100 mmHg).' },
-    { q: 'Was rät man Patienten zur Gewichtskontrolle?', a: 'Täglich wiegen; Zunahme > 2 kg in 3 Tagen → Arzt kontaktieren.' },
+    { q: 'Was ist die wichtigste Untersuchung, um eine Herzinsuffizienz zu diagnostizieren?', a: 'Transthorakale Echokardiographie.' },
+    { q: 'Wann ist Ivabradin bei Herzinsuffizienz indiziert?', a: 'HFrEF mit EF ≤ 35 %, Sinusrhythmus, Ruhefrequenz ≥ 70/min trotz (maximal tolerierter) Betablocker-Therapie oder bei Betablocker-Unverträglichkeit.' },
+    { q: 'Wann ist bei Herzinsuffizienz eine kardiale Resynchronisationstherapie (CRT) indiziert?', a: 'EF ≤ 35 %, Sinusrhythmus, LSB mit QRS ≥ 150 ms (130–149 ms erwägen) trotz optimaler Therapie.' },
+    { q: 'Wann ist bei Herzinsuffizienz ein ICD (implantierbarer Defibrillator) zur Primärprophylaxe indiziert?', a: 'EF ≤ 35 % und NYHA II–III trotz ≥ 3 Monaten optimaler medikamentöser Therapie (bei KHK empfohlen, sonst erwägen).' },
+    { q: 'Welche Medikamente können eine Herzinsuffizienz dekompensieren lassen?', a: 'NSAR, Glitazone, Verapamil/Diltiazem, Kortikosteroide, Klasse-I-Antiarrhythmika.' },
+    { q: 'Bei welchem Blutdruck darf man Nitroglycerin bei akuter Herzinsuffizienz geben?', a: 'Systolisch > 110 mmHg (sicher nicht < 90–100 mmHg).' },
+    { q: 'Was rät man Patienten mit Herzinsuffizienz zur Gewichtskontrolle?', a: 'Täglich wiegen; Zunahme > 2 kg in 3 Tagen → Arzt kontaktieren.' },
     { q: 'Wie berechnet sich die Ejektionsfraktion?', a: 'Schlagvolumen ÷ enddiastolisches Volumen × 100 (normal etwa 55–70 %).' },
-    { q: 'Warum verbessern Betablocker die Prognose, obwohl sie die Pumpkraft anfangs senken?', a: 'Sie bremsen den schädlichen Dauer-Sympathikus: längere Diastole, bessere Koronardurchblutung, weniger Rhythmusstörungen und Remodeling.' },
+    { q: 'Warum verbessern Betablocker bei Herzinsuffizienz die Prognose, obwohl sie die Pumpkraft anfangs senken?', a: 'Sie bremsen den schädlichen Dauer-Sympathikus: längere Diastole, bessere Koronardurchblutung, weniger Rhythmusstörungen und Remodeling.' },
     { q: 'Was ist das häufigste Profil der akuten Herzinsuffizienz, und wie wird es behandelt?', a: '„Warm und feucht“ (gut durchblutet, gestaut) – Diuretikum i.v., bei hohem Blutdruck zusätzlich Nitrat.' },
-    { q: 'Wie hoch dosieren Sie Furosemid i.v. bei akuter Dekompensation?', a: 'Ohne Vortherapie 40 mg; sonst das Doppelte der oralen Tagesdosis als i.v.-Dosis (ESC 2026).' },
+    { q: 'Wie hoch dosieren Sie Furosemid i.v. bei akut dekompensierter Herzinsuffizienz?', a: 'Ohne Vortherapie 40 mg; sonst das Doppelte der oralen Tagesdosis als i.v.-Dosis (ESC 2026).' },
     { q: 'Wann wird ein Eisenmangel bei Herzinsuffizienz angenommen?', a: 'Transferrinsättigung < 20 % (ESC 2026) – Therapie mit Eisen i.v. Früher: Ferritin < 100 ng/ml oder 100–299 ng/ml mit Sättigung < 20 %.' },
-    { q: 'Ab welchem Kaliumwert werden MRA/RAAS-Hemmer halbiert bzw. abgesetzt?', a: 'Über 5,5 mmol/l halbieren, über 6,0 mmol/l absetzen.' },
-    { q: 'Welche Therapie ist bei HFpEF prognostisch belegt?', a: 'SGLT2-Hemmer und MRA (weniger Krankenhausaufenthalte); dazu Diuretika bei Stauung und Behandlung der Begleiterkrankungen.' },
+    { q: 'Ab welchem Kaliumwert halbiert man bei Herzinsuffizienz MRA und RAAS-Hemmer, ab welchem setzt man sie ab?', a: 'Über 5,5 mmol/l halbieren, über 6,0 mmol/l absetzen.' },
+    { q: 'Welche Therapie ist bei Herzinsuffizienz mit erhaltener EF (HFpEF) durch Studien belegt?', a: 'SGLT2-Hemmer und MRA (weniger Krankenhausaufenthalte); dazu Diuretika bei Stauung und Behandlung der Begleiterkrankungen.' },
     { q: 'Wann pausiert man einen SGLT2-Hemmer?', a: '3 Tage vor Operationen und bei akuter schwerer Erkrankung oder Nahrungskarenz (Ketoazidose-Risiko).' }
   ],
   pruefung: [
@@ -385,7 +385,7 @@ STUDY_CONTENT.add({
   ],
   mcqs: [
     { q: 'Welches Medikament verbessert die Prognose bei HFrEF NICHT?', options: ['Dapagliflozin', 'Bisoprolol', 'Furosemid', 'Spironolacton'], answer: 2, explain: 'Furosemid bessert nur Symptome der Stauung. Dapagliflozin (SGLT2-Hemmer), Bisoprolol (Betablocker) und Spironolacton (MRA) senken Mortalität und Hospitalisierungen.' },
-    { q: 'Eine Patientin hat Belastungsdyspnoe beim Gehen in der Ebene, in Ruhe ist sie beschwerdefrei. NYHA-Stadium?', options: ['I', 'II', 'III', 'IV'], answer: 2, explain: 'Beschwerden bei leichter Belastung = NYHA III. I: keine Beschwerden, II: erst bei stärkerer Belastung, IV: in Ruhe.' },
+    { q: 'Eine Patientin mit Herzinsuffizienz hat Belastungsdyspnoe beim Gehen in der Ebene, in Ruhe ist sie beschwerdefrei. Welches NYHA-Stadium liegt vor?', options: ['I', 'II', 'III', 'IV'], answer: 2, explain: 'Beschwerden bei leichter Belastung = NYHA III. I: keine Beschwerden, II: erst bei stärkerer Belastung, IV: in Ruhe.' },
     { q: 'Ein Patient wird mit akutem Lungenödem gebracht: RR 175/100 mmHg, SpO₂ 86 %, Atemfrequenz 30/min. Was ist NICHT sinnvoll?', options: ['Sitzende Lagerung', 'Furosemid i.v.', 'Nitroglycerin sublingual', 'Routinemäßig Morphin 10 mg i.v.', 'Frühzeitig CPAP/NIV'], answer: 3, explain: 'D ist gesucht: Morphin wird nicht routinemäßig gegeben (Atemdepression, in Studien schlechterer Verlauf), höchstens niedrig dosiert bei starker Angst. A, B, C und E sind richtig: Sitzen senkt den venösen Rückstrom, Furosemid entzieht Volumen, Nitrat senkt bei hohem Blutdruck Vor- und Nachlast, CPAP/NIV drückt Ödemflüssigkeit aus den Alveolen. Merkhilfe: Lungenödem = Sitzen, Furosemid, Nitro, Maske.' },
     { q: 'Wie lange muss nach der letzten Ramipril-Dosis gewartet werden, bevor Sacubitril/Valsartan begonnen wird?', options: ['Keine Pause nötig', '12 Stunden', '36 Stunden', '7 Tage'], answer: 2, explain: 'C richtig: 36 Stunden Pause, weil die gleichzeitige Hemmung von ACE und Neprilysin den Abbau von Bradykinin blockiert und ein Angioödem auslösen kann. A und B falsch: zu kurz, Angioödem-Gefahr. D falsch: unnötig lang, die Patienten blieben ohne RAAS-Hemmung. Merkhilfe: „36 Stunden für das ARNI“.' },
     { q: 'Eine 68-jährige Patientin hat eine HFrEF mit EF 30 % und QRS 160 ms mit Linksschenkelblock im Sinusrhythmus – nach 3 Monaten optimaler Medikation unverändert NYHA III. Was ist die beste nächste Maßnahme?', options: ['Digoxin beginnen', 'CRT-Implantation (mit Defibrillatorfunktion erwägen)', 'Ivabradin beginnen', 'Verapamil zur Frequenzsenkung', 'Abwarten und in 1 Jahr erneut Echo'], answer: 1, explain: 'B richtig: EF ≤ 35 %, Sinusrhythmus, Linksschenkelblock mit QRS ≥ 150 ms trotz optimaler Therapie = klare CRT-Indikation; wegen EF ≤ 35 % wird meist ein CRT-D (mit ICD) erwogen. A falsch: Digoxin senkt die Sterblichkeit nicht und ersetzt keine CRT. C falsch: Ivabradin nur bei Ruhefrequenz ≥ 70/min. D falsch: Verapamil ist bei HFrEF kontraindiziert. E falsch: Die Indikation besteht jetzt. Merkhilfe: breiter Linksschenkelblock + schwaches Herz = CRT.' },

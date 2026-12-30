@@ -22,9 +22,9 @@ STUDY_CONTENT.add({
 <tr><td><b>Sehne des langen Daumenstreckers</b></td><td>Streckseite, in einer Knochenrinne</td><td>kann noch nach Wochen reißen</td></tr>
 <tr><td><b>Os scaphoideum</b> (Kahnbein)</td><td>unter der Tabatière</td><td>wird von seinem fingernahen Ende her durchblutet</td></tr></table>
 <p><b>Handwurzel, von der Daumenseite aus:</b> erste Reihe Kahnbein, Mondbein, Dreiecksbein, Erbsenbein. Zweite Reihe Trapezium, Trapezoideum, Capitatum, Hamatum.</p>
-<p><b>Normale Winkel im Röntgen:</b> Die Gelenkfläche der Speiche neigt sich etwa 22–25° zur Elle und etwa 10–12° zur Handfläche. Speiche und Elle sind fast gleich lang.</p>
+<p><b>Normale Winkel im Röntgen:</b> Die Gelenkfläche der Speiche neigt sich etwa 22–23° zur Elle und etwa 10–12° zur Handfläche. Speiche und Elle sind fast gleich lang.</p>
 <p><b>Warum brauchen Sie diese Zahlen?</b> Sie zeigen, wie weit der Bruch verschoben ist. Davon hängt die Behandlung ab.</p>
-<p class="kt"><b>Merke:</b> Normal sind etwa 22–25° Neigung zur Elle und 10–12° zur Handfläche. Kippt die Gelenkfläche zum Handrücken, ist der Bruch verschoben.</p>` },
+<p class="kt"><b>Merke:</b> Normal sind etwa 22–23° Neigung zur Elle und 10–12° zur Handfläche. Kippt die Gelenkfläche zum Handrücken, ist der Bruch verschoben.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Die Handstellung beim Sturz entscheidet:</b></p>
 <table><tr><th>Typ</th><th>Sturz auf</th><th>Bruchstück rutscht</th></tr>
 <tr><td><b>Colles</b> (häufig)</td><td>überstreckte Hand</td><td>zum Handrücken und zur Daumenseite</td></tr>
@@ -225,26 +225,26 @@ STUDY_CONTENT.add({
     'Nekrose': 'Absterben von Gewebe, hier Knochen ohne Blutversorgung. Der Knochen wird im Röntgen dichter und kann zusammenbrechen.'
   },
   flashcards: [
-    { q: 'Häufigste Fraktur des Menschen?', a: 'Distale Radiusfraktur.' },
-    { q: 'Colles- vs. Smith-Fraktur?', a: 'Colles: Extensionsfraktur, Fragment dorsoradial; Smith: Flexionsfraktur, Fragment palmar.' },
+    { q: 'Welche Fraktur ist beim Menschen die häufigste?', a: 'Distale Radiusfraktur.' },
+    { q: 'Worin unterscheiden sich Colles- und Smith-Fraktur des distalen Radius?', a: 'Colles: Extensionsfraktur, Fragment dorsoradial; Smith: Flexionsfraktur, Fragment palmar.' },
     { q: 'Was ist eine Barton-Fraktur?', a: 'Partiell intraartikuläre Radiusfraktur mit dorsalem Kantenfragment (reversed Barton: palmar).' },
-    { q: 'Normwert der palmaren Inklination der Radiusgelenkfläche?', a: 'Ca. 10–12°.' },
-    { q: 'Normwert der radioulnaren Inklination?', a: 'Ca. 22–23°.' },
-    { q: 'Standardosteosynthese der instabilen distalen Radiusfraktur?', a: 'Palmare winkelstabile Plattenosteosynthese.' },
-    { q: 'Typische Sehnenkomplikation nach distaler Radiusfraktur?', a: 'Ruptur der Extensor-pollicis-longus-Sehne.' },
-    { q: 'Klinisches Leitzeichen der Skaphoidfraktur?', a: 'Druckschmerz in der Tabatière, Stauchungsschmerz des Daumens.' },
+    { q: 'Wie stark ist die Gelenkfläche des distalen Radius normalerweise nach palmar geneigt?', a: 'Ca. 10–12°.' },
+    { q: 'Wie stark ist die Gelenkfläche des distalen Radius normalerweise zur Ulna geneigt (radioulnare Inklination)?', a: 'Ca. 22–23°.' },
+    { q: 'Mit welcher Osteosynthese versorgt man eine instabile distale Radiusfraktur üblicherweise?', a: 'Palmare winkelstabile Plattenosteosynthese.' },
+    { q: 'Welche Sehne reißt nach einer distalen Radiusfraktur typischerweise?', a: 'Ruptur der Extensor-pollicis-longus-Sehne.' },
+    { q: 'Welche Untersuchungsbefunde sprechen für eine Skaphoidfraktur?', a: 'Druckschmerz in der Tabatière, Stauchungsschmerz des Daumens.' },
     { q: 'Warum heilen proximale Skaphoidfrakturen schlecht?', a: 'Retrograde Blutversorgung von distal nach proximal → Pseudarthrose/Nekrose.' },
-    { q: 'Bildgebung bei Verdacht auf Skaphoidfraktur und negativem Röntgen?', a: 'CT oder MRT.' },
-    { q: 'Handwurzelknochen der proximalen Reihe von radial nach ulnar?', a: 'Scaphoideum, Lunatum, Triquetrum, Pisiforme.' },
-    { q: 'Handwurzelknochen der distalen Reihe von radial nach ulnar?', a: 'Trapezium, Trapezoideum, Capitatum, Hamatum.' },
+    { q: 'Welche Bildgebung folgt bei Verdacht auf Skaphoidfraktur, wenn das Röntgen unauffällig ist?', a: 'CT oder MRT.' },
+    { q: 'Wie heißen die Handwurzelknochen der proximalen Reihe von radial nach ulnar?', a: 'Scaphoideum, Lunatum, Triquetrum, Pisiforme.' },
+    { q: 'Wie heißen die Handwurzelknochen der distalen Reihe von radial nach ulnar?', a: 'Trapezium, Trapezoideum, Capitatum, Hamatum.' },
     { q: 'Warum ist die Smith-Fraktur meist eine Operationsindikation?', a: 'Die Beugemuskeln ziehen das Bruchstück nach palmar; im Gips rutscht es wieder ab.' },
     { q: 'Ab welcher Kippung nach dorsal gilt die distale Radiusfraktur laut Leitlinie als instabil?', a: 'Über 20° im seitlichen Röntgenbild.' },
     { q: 'Welcher Nerv ist bei der distalen Radiusfraktur am meisten gefährdet und wie prüfen Sie ihn?', a: 'N. medianus: Gefühl an der Zeigefingerkuppe, Daumen und Zeigefinger zum „O“ schließen.' },
-    { q: 'Bruch im Gips abgerutscht: Warum nicht noch einmal einrichten?', a: 'Wiederholte Reposition erhöht das Risiko für CRPS. Man wechselt das Verfahren, meist zur Platte.' },
+    { q: 'Eine distale Radiusfraktur ist im Gips abgerutscht. Warum richtet man sie nicht noch einmal ein?', a: 'Wiederholte Reposition erhöht das Risiko für CRPS. Man wechselt das Verfahren, meist zur Platte.' },
     { q: 'Wann wird nach konservativer Behandlung der distalen Radiusfraktur geröntgt?', a: 'Direkt nach Reposition und Gips, erneut innerhalb der ersten Woche, danach individuell.' },
     { q: 'Warum soll der Arm bei Radiusfraktur nicht dauerhaft im Tragetuch hängen?', a: 'Die Schulter wird steif. Frühes Bewegen von Fingern, Ellenbogen und Schulter beugt auch CRPS vor.' },
-    { q: 'Welche Gelenkstufe im Radius ist nicht mehr akzeptabel?', a: 'Ab etwa 2 mm, weil sonst eine Arthrose droht.' },
-    { q: 'Patientin über 70 mit verschobener distaler Radiusfraktur: Was sagt die Leitlinie?', a: 'Funktion mit und ohne Operation im Mittel gleich, deshalb eher konservativ; Anspruch und Wunsch entscheiden mit.' }
+    { q: 'Ab welcher Gelenkstufe ist eine distale Radiusfraktur nicht mehr akzeptabel?', a: 'Ab etwa 2 mm, weil sonst eine Arthrose droht.' },
+    { q: 'Was empfiehlt die Leitlinie bei verschobener distaler Radiusfraktur ab etwa 70 Jahren?', a: 'Funktion mit und ohne Operation im Mittel gleich, deshalb eher konservativ; Anspruch und Wunsch entscheiden mit.' }
   ],
   pruefung: [
     { q: 'Eine 68-jährige Frau ist auf die ausgestreckte Hand gestürzt; das Handgelenk zeigt eine Fourchette-Stellung. Wie gehen Sie vor?', a: 'Ich vermute eine distale Radiusextensionsfraktur vom Colles-Typ. Ich prüfe den Hautmantel und pDMS, besonders den N. medianus, und röntge das Handgelenk in zwei Ebenen. Bei Dislokation reponiere ich in Bruchspaltanästhesie unter Längszug und stelle in einer Unterarmschiene ruhig, mit Röntgenkontrolle nach Reposition und im Verlauf. Bei Instabilitätszeichen wie starker dorsaler Abkippung, Trümmerzone oder Gelenkstufe empfehle ich, abhängig von Anspruch und Allgemeinzustand, eine palmare winkelstabile Platte. Da es sich um eine typische Osteoporose-Indikatorfraktur handelt, veranlasse ich zusätzlich eine Osteoporosediagnostik.' },
@@ -270,7 +270,7 @@ STUDY_CONTENT.add({
   },
   mcqs: [
     { q: 'Eine 70-Jährige stürzt auf die überstreckte Hand. Von der Seite sieht das Handgelenk wie eine Gabel aus. Welche Fraktur ist am wahrscheinlichsten?', options: ['Smith-Fraktur', 'Colles-Fraktur', 'Skaphoidfraktur', 'Monteggia-Verletzung'], answer: 1, explain: 'B richtig: Das Bruchstück steht zum Handrücken, das ergibt die Gabelform. A falsch: Bei Smith fällt man auf die gebeugte Hand, das Stück rutscht zur Handfläche. C falsch: Das Kahnbein macht keine sichtbare Fehlstellung, sondern Tabatièreschmerz. D falsch: Hier bricht die Elle, und der Radiuskopf am Ellenbogen ist verrenkt. Merkhilfe: Colles – Gabel, häufig.' },
-    { q: 'Ein 24-Jähriger hat nach Sturz Druckschmerz in der Tabatière. Das Röntgen ist normal. Was tun Sie?', options: ['Entlassung mit Salbe', 'Sofortige Schraube', 'Ruhigstellung und CT oder MRT', 'Nur Physiotherapie'], answer: 2, explain: 'C richtig: Ein frischer Kahnbeinbruch ist im Röntgen oft unsichtbar. Bis zur Klärung wird ruhiggestellt. A falsch: Ein übersehener Bruch heilt schlecht und führt zur Arthrose. B falsch: Ohne gesicherten Bruch keine Operation. D falsch: Bewegung verschiebt einen möglichen Bruch. Merkhilfe: Tabatière tut weh – Bild muss mehr.' },
+    { q: 'Ein 24-Jähriger hat nach Sturz Druckschmerz in der Tabatière. Das Röntgen ist normal. Was tun Sie?', options: ['Entlassung mit Salbe', 'Sofortige Schraube', 'Ruhigstellung und CT oder MRT', 'Nur Physiotherapie'], answer: 2, explain: 'C richtig: Ein frischer Kahnbeinbruch ist im Röntgen oft unsichtbar. Bis zur Klärung wird ruhiggestellt. A falsch: Ein übersehener Bruch heilt schlecht und führt zur Arthrose. B falsch: Ohne gesicherten Bruch keine Operation. D falsch: Bewegung verschiebt einen möglichen Bruch. Merkhilfe: Tabatière tut weh – Röntgen reicht nicht.' },
     { q: 'Welcher Befund spricht am stärksten für eine instabile distale Radiusfraktur?', options: ['Bluterguss am Handrücken', 'Kippung nach dorsal um 5°', 'Schmerz beim Drehen der Hand', 'Kippung nach dorsal um 28° mit Trümmerzone'], answer: 3, explain: 'D richtig: Über 20° Kippung und eine Trümmerzone bedeuten, dass der Halt fehlt und der Bruch im Gips abrutscht. A und C falsch: Das kommt bei fast jeder Handgelenksverletzung vor. B falsch: Eine kleine Kippung ist oft noch annehmbar. Merkhilfe: über 20 Grad – kein Halt im Gips.' },
     { q: 'Eine Patientin kann sechs Wochen nach einer kaum verschobenen Radiusfraktur das Daumenendglied plötzlich nicht strecken. Gefühl normal. Ursache?', options: ['Ruptur der Extensor-pollicis-longus-Sehne', 'Karpaltunnelsyndrom', 'Schlaganfall', 'Skaphoidpseudarthrose', 'Kompartmentsyndrom'], answer: 0, explain: 'A richtig: Die Sehne läuft in einer engen Rinne an der Speiche und reißt oft erst nach Wochen. B falsch: Der N. medianus streckt den Daumen nicht, und das Gefühl wäre gestört. C falsch: Ein einzelnes Gelenk ohne weitere Ausfälle passt nicht. D falsch: Sie macht Schmerz, keinen Streckausfall. E falsch: Es tritt früh auf und ist sehr schmerzhaft. Merkhilfe: Daumen hängt – Sehne gesprengt.' },
     { q: 'Eine 82-jährige, wenig aktive Patientin hat eine verschobene, geschlossene Radiusfraktur ohne Nervenschaden. Was ist richtig?', options: ['Sie muss immer operiert werden', 'Ein Gips ist oft gleichwertig; man entscheidet gemeinsam nach Anspruch', 'Gips ist im Alter verboten', 'Man richtet so oft ein, bis das Bild perfekt ist', 'Osteoporose muss man nicht abklären'], answer: 1, explain: 'B richtig: Ab etwa 70 Jahren ist die Funktion im Mittel ähnlich, auch wenn das Röntgenbild schlechter aussieht. A falsch: Operationsrisiken ohne sicheren Nutzen. C falsch: Der Gips ist hier die häufige Lösung. D falsch: Wiederholtes Einrichten fördert CRPS. E falsch: Der Bruch ist ein Warnzeichen für Osteoporose. Merkhilfe: Man behandelt die Hand, nicht das Bild.' },

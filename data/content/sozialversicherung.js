@@ -119,7 +119,7 @@ STUDY_CONTENT.add({
 <li>„Wer legt den Pflegegrad fest?“ → Die Pflegekasse nach dem Gutachten, nicht der Hausarzt.</li>
 <li>„Müssen Sie sich an Leitlinien halten?“ → Sie sind nicht bindend, aber wer abweicht, begründet und dokumentiert es.</li>
 <li>„Wer ist Gesundheitsminister im Bund und in Bayern?“ → Kurz vor der Prüfung nachsehen, die Namen ändern sich.</li></ul>
-<p class="kt"><b>Merke:</b> Fünf Säulen, GKV gegen PKV, Kammer gegen KV, Approbation gegen Berufserlaubnis, Leitlinie gegen Richtlinie: Diese fünf Paare müssen sitzen.</p>` },
+<p class="kt"><b>Merke:</b> Das muss sitzen: die fünf Säulen und vier Paare: GKV und PKV, Kammer und KV, Approbation und Berufserlaubnis, Leitlinie und Richtlinie.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>BÄO</dt><dd>Bundesärzteordnung</dd><dt>BfArM</dt><dd>Bundesinstitut für Arzneimittel und Medizinprodukte</dd><dt>EU</dt><dd>Europäische Union</dd><dt>ePA</dt><dd>elektronische Patientenakte</dd><dt>G-BA</dt><dd>Gemeinsamer Bundesausschuss</dd><dt>GKV</dt><dd>gesetzliche Krankenversicherung</dd><dt>IGeL</dt><dd>individuelle Gesundheitsleistungen</dd><dt>KV</dt><dd>Kassenärztliche Vereinigung</dd><dt>PKV</dt><dd>private Krankenversicherung</dd><dt>SGB</dt><dd>Sozialgesetzbuch</dd><dt>StGB</dt><dd>Strafgesetzbuch</dd><dt>STIKO</dt><dd>Ständige Impfkommission</dd></dl>` }
   ],
   summary: [
@@ -245,23 +245,23 @@ STUDY_CONTENT.add({
   flashcards: [
     { q: 'Was sind die fünf Säulen der Sozialversicherung?', a: 'Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.' },
     { q: 'Wer bezahlt die gesetzliche Unfallversicherung?', a: 'Allein der Arbeitgeber.' },
-    { q: 'Solidaritäts- vs. Äquivalenzprinzip?', a: 'GKV: Beitrag nach Einkommen, Leistung nach Bedarf; PKV: Beitrag nach Risiko und Tarif.' },
+    { q: 'Was ist in der Krankenversicherung der Unterschied zwischen Solidaritäts- und Äquivalenzprinzip?', a: 'GKV: Beitrag nach Einkommen, Leistung nach Bedarf; PKV: Beitrag nach Risiko und Tarif.' },
     { q: 'Wann gilt jemand als pflegebedürftig?', a: 'Bei gesundheitlich bedingter Einschränkung der Selbstständigkeit für voraussichtlich mindestens 6 Monate; Pflegegrad 1–5 nach Begutachtung durch den Medizinischen Dienst.' },
-    { q: 'Unterschied Gemeinschaftspraxis und Praxisgemeinschaft?', a: 'Gemeinschaftspraxis: gemeinsame Patienten und Abrechnung; Praxisgemeinschaft: nur Räume/Geräte/Personal geteilt, getrennte Abrechnung.' },
+    { q: 'Was ist der Unterschied zwischen Gemeinschaftspraxis und Praxisgemeinschaft?', a: 'Gemeinschaftspraxis: gemeinsame Patienten und Abrechnung; Praxisgemeinschaft: nur Räume/Geräte/Personal geteilt, getrennte Abrechnung.' },
     { q: 'Wer erteilt die Approbation?', a: 'Die zuständige Landesbehörde; sie gilt unbefristet und bundesweit.' },
-    { q: 'Unterschied Approbation und Berufserlaubnis?', a: 'Berufserlaubnis ist befristet und eingeschränkt (meist unter Aufsicht), Approbation unbefristet und uneingeschränkt.' },
-    { q: 'Wie viele Fortbildungspunkte braucht ein Arzt?', a: '250 CME-Punkte in 5 Jahren.' },
-    { q: 'Was bedeutet S3-Leitlinie?', a: 'Höchste Stufe: systematische Evidenzrecherche und formaler Konsens.' },
-    { q: 'Unterschied Leitlinie und Richtlinie?', a: 'Richtlinie verbindlich, Leitlinie Empfehlung (begründete Abweichung erlaubt).' },
-    { q: 'Wofür steht 116 117?', a: 'Ärztlicher Bereitschaftsdienst der Kassenärztlichen Vereinigung (rund um die Uhr, auch Terminservice).' },
-    { q: 'Aufgaben der Landesärztekammer?', a: 'Berufsordnung, Berufsaufsicht, Weiter- und Fortbildung, Gutachter- und Schlichtungsstelle.' },
+    { q: 'Was ist der Unterschied zwischen Approbation und Berufserlaubnis?', a: 'Berufserlaubnis ist befristet und eingeschränkt (meist unter Aufsicht), Approbation unbefristet und uneingeschränkt.' },
+    { q: 'Wie viele Fortbildungspunkte muss ein Vertragsarzt oder Klinik-Facharzt nachweisen, und in welcher Zeit?', a: '250 CME-Punkte in 5 Jahren.' },
+    { q: 'Was bedeutet die Stufe S3 bei einer Leitlinie?', a: 'Höchste Stufe: systematische Evidenzrecherche und formaler Konsens.' },
+    { q: 'Was ist der Unterschied zwischen einer Leitlinie und einer Richtlinie?', a: 'Richtlinie verbindlich, Leitlinie Empfehlung (begründete Abweichung erlaubt).' },
+    { q: 'Wen erreicht man unter der Telefonnummer 116 117?', a: 'Den ärztlichen Bereitschaftsdienst der Kassenärztlichen Vereinigung (rund um die Uhr, auch Terminservice).' },
+    { q: 'Welche Aufgaben hat die Landesärztekammer?', a: 'Berufsordnung, Berufsaufsicht, Weiter- und Fortbildung, Gutachter- und Schlichtungsstelle.' },
     { q: 'Warum heißt die Finanzierung „Umlageverfahren“?', a: 'Die Beiträge von heute bezahlen sofort die Leistungen von heute. Niemand spart für sich selbst.' },
     { q: 'Warum ist eine alternde Gesellschaft ein Problem für das Umlageverfahren?', a: 'Weniger junge Beitragszahler müssen mehr Leistungen für alte und kranke Menschen bezahlen.' },
     { q: 'Wer stellt fest, ob jemand pflegebedürftig ist?', a: 'Der Medizinische Dienst begutachtet, die Pflegekasse entscheidet. Bei Privatversicherten begutachtet Medicproof.' },
-    { q: 'Wie schnell soll die Eilbegutachtung im Krankenhaus erfolgen?', a: 'Innerhalb von 5 Arbeitstagen, wenn die Versorgung nach der Entlassung sonst nicht gesichert ist.' },
-    { q: 'Unterschied Pflegegeld und Pflegesachleistung?', a: 'Pflegegeld: Angehörige pflegen selbst. Sachleistung: Ein ambulanter Pflegedienst kommt.' },
+    { q: 'Wie schnell soll die Eilbegutachtung für einen Pflegegrad im Krankenhaus erfolgen?', a: 'Innerhalb von 5 Arbeitstagen, wenn die Versorgung nach der Entlassung sonst nicht gesichert ist.' },
+    { q: 'Was ist der Unterschied zwischen Pflegegeld und Pflegesachleistung?', a: 'Pflegegeld: Angehörige pflegen selbst. Sachleistung: Ein ambulanter Pflegedienst kommt.' },
     { q: 'Wer entscheidet über die stationäre Aufnahme eines eingewiesenen Patienten?', a: 'Das Krankenhaus (§ 39 SGB V), nicht der einweisende Arzt.' },
-    { q: 'Unterschied Ärztekammer und Kassenärztliche Vereinigung?', a: 'Kammer: alle Ärzte, Beruf und Weiterbildung. KV: Vertragsärzte, ambulante Versorgung und Abrechnung.' },
+    { q: 'Was ist der Unterschied zwischen Ärztekammer und Kassenärztlicher Vereinigung?', a: 'Kammer: alle Ärzte, Beruf und Weiterbildung. KV: Vertragsärzte, ambulante Versorgung und Abrechnung.' },
     { q: 'Wann dürfen Sie eine Behandlung nicht ablehnen?', a: 'Im Notfall. Unterlassene Hilfeleistung ist strafbar (§ 323c StGB).' }
   ],
   pruefung: [

@@ -121,7 +121,7 @@ STUDY_CONTENT.add({
 <p><b>Oberarzt rufen</b> bei neuem Anfall, Ausschlag mit Fieber, neuer Verwirrtheit oder wenn Tabletten nicht gegeben werden können.</p>
 <p class="kt"><b>Merke:</b> „Nüchtern“ heißt nicht „ohne Tabletten“. Parkinson- und Epilepsiemittel gibt man auch am Operationstag.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Notfall</th><th>Was tun und warum?</th></tr>
-<tr><td><b>Status epilepticus</b></td><td>Lorazepam, dann Levetiracetam oder Valproat i.v., dann Narkose</td></tr>
+<tr><td><b>Status epilepticus</b></td><td>Lorazepam 0,1 mg/kg i.v. (höchstens 4 mg, einmal wiederholen), dann Levetiracetam oder Valproat i.v., dann Narkose</td></tr>
 <tr><td><b>Akinetische Krise</b></td><td>L-Dopa über Magensonde, Flüssigkeit, Auslöser suchen, Amantadin i.v.</td></tr>
 <tr><td><b>Schwere Hautreaktion</b> (SJS, TEN)</td><td>Mittel sofort stoppen, Klinik mit Hautabteilung oder Verbrennungszentrum. Anfallsschutz: Levetiracetam</td></tr>
 <tr><td><b>Fieber, Ausschlag, dicke Lymphknoten, hohe Leberwerte</b></td><td>DRESS: Mittel stoppen, stationär aufnehmen</td></tr>
@@ -245,24 +245,24 @@ STUDY_CONTENT.add({
   },
   flashcards: [
     { q: 'Warum wird L-Dopa mit Benserazid/Carbidopa kombiniert?', a: 'Hemmung der peripheren Decarboxylierung → mehr L-Dopa ins ZNS, weniger periphere NW.' },
-    { q: 'Typische NW der Dopaminagonisten?', a: 'Impulskontrollstörungen, Schlafattacken, Halluzinationen, Ödeme.' },
-    { q: 'Antiemetikum bei Parkinson?', a: 'Domperidon (kein Metoclopramid).' },
-    { q: 'Therapie der akinetischen Krise?', a: 'Amantadin i.v., Ursache behandeln, L-Dopa über Magensonde.' },
-    { q: '1. Wahl bei fokaler Epilepsie?', a: 'Lamotrigin; wenn ungeeignet Levetiracetam oder Lacosamid.' },
-    { q: 'Typische Elektrolytstörung unter Carbamazepin?', a: 'Hyponatriämie.' },
+    { q: 'Welche Nebenwirkungen sind für Dopaminagonisten wie Pramipexol typisch?', a: 'Impulskontrollstörungen, Schlafattacken, Halluzinationen, Ödeme.' },
+    { q: 'Welches Mittel gegen Übelkeit ist bei Morbus Parkinson geeignet, welches verboten?', a: 'Domperidon (kein Metoclopramid).' },
+    { q: 'Wie behandelt man die akinetische Krise bei Morbus Parkinson?', a: 'Amantadin i.v., Ursache behandeln, L-Dopa über Magensonde.' },
+    { q: 'Welches Medikament ist bei fokaler Epilepsie die erste Wahl?', a: 'Lamotrigin; wenn ungeeignet Levetiracetam oder Lacosamid.' },
+    { q: 'Welche Elektrolytstörung ist unter Carbamazepin typisch?', a: 'Hyponatriämie.' },
     { q: 'Welches Antiepileptikum verursacht Gingivahyperplasie?', a: 'Phenytoin.' },
-    { q: 'Erste Stufe beim Status epilepticus?', a: 'Benzodiazepin (z. B. Lorazepam i.v., Midazolam i.m./bukkal).' },
+    { q: 'Welche Medikamentengruppe gibt man beim Status epilepticus zuerst?', a: 'Benzodiazepin (z. B. Lorazepam i.v., Midazolam i.m./bukkal).' },
     { q: 'Welche Antibiotika senken den Valproat-Spiegel?', a: 'Carbapeneme.' },
-    { q: 'Warum Lamotrigin langsam eindosieren?', a: 'Risiko schwerer Hautreaktionen (SJS/TEN).' },
+    { q: 'Warum muss man Lamotrigin langsam eindosieren?', a: 'Risiko schwerer Hautreaktionen (SJS/TEN).' },
     { q: 'Welche Antiepileptika verschlechtern eine juvenile myoklonische Epilepsie?', a: 'Natriumkanalblocker wie Carbamazepin, Oxcarbazepin, Phenytoin.' },
     { q: 'Warum führt bei Phenytoin eine kleine Dosiserhöhung zu toxischen Spiegeln?', a: 'Sättigbarer Abbau (Kinetik 0. Ordnung).' },
-    { q: 'Welche Vitamine bauen Enzyminduktoren vermehrt ab?', a: 'Folsäure (Anämie) und Vitamin D (Osteomalazie/Osteoporose).' },
-    { q: 'Startdosis Lamotrigin, wenn der Patient schon Valproat nimmt?', a: '25 mg jeden zweiten Tag für 2 Wochen; Valproat hemmt den Abbau.' },
+    { q: 'Welche Vitamine werden unter Enzyminduktoren wie Carbamazepin schneller abgebaut?', a: 'Folsäure (Anämie) und Vitamin D (Osteomalazie/Osteoporose).' },
+    { q: 'Mit welcher Dosis beginnt man Lamotrigin, wenn der Patient schon Valproat nimmt?', a: '25 mg jeden zweiten Tag für 2 Wochen; Valproat hemmt den Abbau.' },
     { q: 'Verwirrtheit unter Valproat bei normalen Leberwerten: Welcher Wert fehlt?', a: 'Ammoniak (Hyperammonämie).' },
     { q: 'Welches Antikonvulsivum muss man bei Nierenschwäche deutlich reduzieren?', a: 'Levetiracetam, ebenso Gabapentin und Pregabalin.' },
     { q: 'Was gilt seit 2024 für Männer unter Valproat?', a: 'Während der Therapie und 3 Monate danach verhüten, keine Samenspende (mögliches Risiko für Entwicklungsstörungen beim Kind).' },
     { q: 'Warum kommt es nach Jahren unter L-Dopa zu Schwankungen?', a: 'Die Nervenzellen können Dopamin nicht mehr speichern; die Wirkung folgt direkt dem Blutspiegel.' },
-    { q: 'Rötlicher Urin unter Entacapon: Was tun?', a: 'Nichts, das ist harmlos. Vorher darüber aufklären.' }
+    { q: 'Ein Parkinson-Patient hat unter Entacapon rötlichen Urin. Was tun Sie?', a: 'Nichts, das ist harmlos. Vorher darüber aufklären.' }
   ],
   pruefung: [
     { q: 'Wie behandeln Sie einen Status epilepticus?', a: 'Ein Status liegt vor, wenn ein generalisierter Anfall länger als fünf Minuten dauert oder sich Anfälle ohne Erholung wiederholen. Ich sichere die Vitalfunktionen, schütze den Patienten vor Verletzungen, gebe Sauerstoff, lege einen Zugang und messe sofort den Blutzucker; bei Verdacht auf Alkoholabusus gebe ich Thiamin vor Glukose. Erste Stufe ist ein Benzodiazepin, zum Beispiel Lorazepam intravenös oder Midazolam intramuskulär, bukkal oder nasal, in ausreichender Dosis. Hält der Status an, folgt ein intravenöses Antikonvulsivum wie Levetiracetam, Valproat, Lacosamid oder Fosphenytoin. Bei refraktärem Status leite ich auf der Intensivstation eine Narkose ein, zum Beispiel mit Propofol oder Midazolam, unter EEG-Kontrolle.' },

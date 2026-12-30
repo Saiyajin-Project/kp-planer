@@ -231,32 +231,32 @@ STUDY_CONTENT.add({
     'BRCA2': 'Gen für die DNA-Reparatur. Eine geerbte Veränderung erhöht das Risiko für Pankreas-, Brust-, Eierstock- und Prostatakrebs. Platinhaltige Chemotherapie und Olaparib wirken dann besser, und auch Verwandte sollten beraten werden.'
   },
   flashcards: [
-    { q: 'Häufigste Histologie und Lokalisation?', a: 'Duktales Adenokarzinom, ca. 70 % im Pankreaskopf.' },
-    { q: 'Wichtigster beeinflussbarer Risikofaktor?', a: 'Rauchen.' },
-    { q: 'Leitsymptom des Pankreaskopfkarzinoms?', a: 'Schmerzloser Verschlussikterus.' },
-    { q: 'Courvoisier-Zeichen?', a: 'Prall tastbare, schmerzlose Gallenblase mit Ikterus.' },
-    { q: 'Trousseau-Syndrom?', a: 'Paraneoplastische Thrombophlebitis migrans/rezidivierende Thrombosen.' },
+    { q: 'Welcher Gewebetyp ist beim Pankreaskarzinom am häufigsten, und wo sitzt der Tumor meist?', a: 'Duktales Adenokarzinom, ca. 70 % im Pankreaskopf.' },
+    { q: 'Was ist der wichtigste beeinflussbare Risikofaktor des Pankreaskarzinoms?', a: 'Rauchen.' },
+    { q: 'Was ist das Leitsymptom des Pankreaskopfkarzinoms?', a: 'Schmerzloser Verschlussikterus.' },
+    { q: 'Was ist das Courvoisier-Zeichen?', a: 'Prall tastbare, schmerzlose Gallenblase mit Ikterus.' },
+    { q: 'Was ist das Trousseau-Syndrom bei Krebs?', a: 'Durch den Tumor ausgelöste (paraneoplastische) wiederkehrende Thrombosen oder wandernde Venenentzündungen (Thrombophlebitis migrans).' },
     { q: 'Was ist das Double-Duct-Sign?', a: 'Gleichzeitige Erweiterung von Ductus choledochus und Ductus pancreaticus durch Kopftumor.' },
-    { q: 'Standardoperation beim Pankreaskopfkarzinom?', a: 'Pyloruserhaltende partielle Duodenopankreatektomie (PPPD).' },
-    { q: 'Wann klassische Whipple-Operation?', a: 'Bei Infiltration von Pylorus/Bulbus duodeni (mit distaler Magenresektion).' },
-    { q: 'Adjuvante Chemotherapie bei fittem Patienten?', a: 'Modifiziertes FOLFIRINOX für 6 Monate.' },
+    { q: 'Welche Operation ist beim Pankreaskopfkarzinom Standard?', a: 'Pyloruserhaltende partielle Duodenopankreatektomie (PPPD).' },
+    { q: 'Wann wählt man beim Pankreaskopfkarzinom die klassische Whipple-Operation?', a: 'Bei Infiltration von Pylorus/Bulbus duodeni (mit distaler Magenresektion).' },
+    { q: 'Welche adjuvante Chemotherapie bekommt ein fitter Patient nach Resektion eines Pankreaskarzinoms?', a: 'Modifiziertes FOLFIRINOX für 6 Monate.' },
     { q: 'Wozu dient die diagnostische Laparoskopie beim Pankreaskarzinom?', a: 'Nachweis einer Peritonealkarzinose (z. B. bei Aszites), die im CT oft nicht sichtbar ist – dann keine Resektion.' },
-    { q: 'Rolle von CA 19-9?', a: 'Kein Screening-/Diagnosemarker; Prognose und Verlaufskontrolle.' },
+    { q: 'Wofür nutzt man CA 19-9 beim Pankreaskarzinom, wofür nicht?', a: 'Für Prognose und Verlaufskontrolle bei nachgewiesener Raumforderung. Nicht zum Screening und nicht als Beweis.' },
     { q: 'Warum ist der Ikterus beim Pankreaskopfkarzinom meist schmerzlos?', a: 'Der Tumor verschließt den Gallengang langsam; die Wand dehnt sich allmählich, ohne Kolik.' },
     { q: 'Warum fehlt beim Gallenstein meist das Courvoisier-Zeichen?', a: 'Die Gallenblase ist durch wiederholte Entzündung vernarbt und kann sich nicht mehr dehnen.' },
     { q: 'Wann ist vor der Operation eines Pankreaskopfkarzinoms ein Gallengangsstent sinnvoll?', a: 'Bei Cholangitis oder wenn die Operation nicht zeitnah möglich ist, z. B. vor neoadjuvanter Chemotherapie.' },
     { q: 'Wann ist beim Pankreaskarzinom eine Biopsie Pflicht?', a: 'Vor jeder Chemotherapie, die vor oder anstelle der Operation gegeben wird. Bei typischem, resektablem Tumor nicht zwingend.' },
-    { q: 'Was muss vor 5-FU oder Capecitabin geprüft werden?', a: 'Das Abbauenzym DPD, sonst drohen schwere Durchfälle und Neutropenie.' },
-    { q: 'Wie viele Lymphknoten sollen bei der Resektion mindestens entfernt werden?', a: 'Mindestens 12 regionäre Lymphknoten.' },
-    { q: 'Borderline resektables Pankreaskarzinom – was kommt zuerst?', a: 'Chemotherapie (meist FOLFIRINOX), dann erneute Bildgebung und operative Exploration.' },
-    { q: 'Kleine Blutung aus der Drainage am 6. Tag nach Whipple-Operation – was bedeutet das?', a: 'Mögliche Warnblutung bei Arrosion einer Arterie: sofort Oberarzt, CT-Angiographie, Embolisation bereithalten.' }
+    { q: 'Was muss vor einer Chemotherapie mit 5-Fluorouracil (5-FU) oder Capecitabin geprüft werden?', a: 'Das Abbauenzym DPD, sonst drohen schwere Durchfälle und Neutropenie.' },
+    { q: 'Wie viele Lymphknoten sollen bei der Resektion eines Pankreaskarzinoms mindestens entfernt werden?', a: 'Mindestens 12 regionäre Lymphknoten.' },
+    { q: 'Welche Behandlung kommt beim borderline resektablen Pankreaskarzinom zuerst?', a: 'Chemotherapie (meist FOLFIRINOX), dann erneute Bildgebung und operative Exploration.' },
+    { q: 'Kleine Blutung aus der Drainage am 6. Tag nach Whipple-Operation: Was bedeutet das, was tun Sie?', a: 'Mögliche Warnblutung bei Arrosion einer Arterie: sofort Oberarzt, CT-Angiographie, Embolisation bereithalten.' }
   ],
   pruefung: [
     { q: 'Ein 70-jähriger Patient hat einen schmerzlosen Ikterus und 6 kg Gewicht verloren. Wie gehen Sie vor?', a: 'Ein schmerzloser Ikterus mit Gewichtsverlust ist bis zum Beweis des Gegenteils verdächtig auf ein Malignom, am ehesten ein Pankreaskopfkarzinom. Ich untersuche den Patienten, achte auf ein Courvoisier-Zeichen und bestimme Cholestaseparameter, Lipase, Blutzucker, Gerinnung und CA 19-9. Danach folgen eine Sonographie und als zentrale Staging-Untersuchung ein Mehrphasen-CT von Abdomen und Thorax nach Pankreasprotokoll, bei unklarem Befund eine Endosonographie mit Feinnadelpunktion. Das Ergebnis bespreche ich in der Tumorkonferenz, um über Resektabilität und Therapie zu entscheiden.' },
     { q: 'Welche Operation führen Sie beim resektablen Pankreaskopfkarzinom durch?', a: 'Standard ist die pyloruserhaltende partielle Duodenopankreatektomie. Dabei werden Pankreaskopf, Duodenum, Gallenblase und distaler Gallengang mit den regionären Lymphknoten entfernt und die Passage durch Pankreatikojejunostomie, Hepatikojejunostomie und Duodenojejunostomie wiederhergestellt. Bei Infiltration des Pylorus oder Bulbus wird die klassische Whipple-Operation mit distaler Magenresektion gewählt. Danach erhält der Patient für sechs Monate eine adjuvante Chemotherapie, bei gutem Allgemeinzustand mit modifiziertem FOLFIRINOX.' },
     { q: 'Wie behandeln Sie einen Patienten mit metastasiertem Pankreaskarzinom palliativ?', a: 'Nach histologischer Sicherung biete ich bei gutem Allgemeinzustand eine Chemotherapie mit FOLFIRINOX oder Gemcitabin plus nab-Paclitaxel an, bei schlechtem Allgemeinzustand Gemcitabin allein oder rein supportive Therapie. Bei Cholestase lege ich per ERCP einen Metallstent, bei Magenausgangsstenose einen duodenalen Stent oder eine Gastroenterostomie an. Die Schmerzen behandle ich nach WHO-Stufenschema, gegebenenfalls mit einer Coeliacus-Neurolyse. Dazu kommen Pankreasenzyme, Diabeteseinstellung, Thromboseprophylaxe und frühzeitig die Einbindung der Palliativmedizin.' },
     { q: 'Wie entscheiden Sie, ob ein Pankreaskarzinom operabel ist?', a: 'Entscheidend sind drei Dinge: Metastasen, Gefäßkontakt und Zustand des Patienten. Im Kontrastmittel-CT nach Pankreasprotokoll beurteile ich Truncus coeliacus, A. hepatica communis, A. mesenterica superior sowie Pfortader und V. mesenterica superior. Ohne Arterienkontakt ist der Tumor resektabel; berührt er die A. mesenterica superior bis 180 Grad, ist er borderline resektabel, über 180 Grad lokal fortgeschritten. Zusätzlich zählen ein CA 19-9 über 500 U/ml ohne Gallenstau, befallene Lymphknoten und der ECOG-Status. Vor der Operation suche ich im Leber-MRT nach kleinen Metastasen. Die Entscheidung trifft die Tumorkonferenz eines erfahrenen Zentrums.' },
-    { q: 'Der Patient fragt Sie auf dem Flur: „Herr Doktor, habe ich Krebs?“ Wie reagieren Sie?', a: 'Ich bespreche das nicht im Vorbeigehen, weiche aber auch nicht aus. Ich sage zum Beispiel: „Das ist eine wichtige Frage. Kommen Sie, wir setzen uns in Ruhe hin.“ Dann frage ich, was er schon weiß und ob er jemanden dabeihaben möchte. Ich sage ehrlich: „Wir haben im Bild eine Veränderung an der Bauchspeicheldrüse gesehen. Es besteht der Verdacht auf einen Tumor, sicher ist es noch nicht.“ Ich warte seine Reaktion ab, nenne den nächsten Schritt und den Zeitpunkt des Gesprächs mit dem Oberarzt. Den Inhalt dokumentiere ich und informiere den Oberarzt und die Pflege.' }
+    { q: 'Ein Patient mit Verdacht auf Pankreaskarzinom fragt Sie auf dem Flur: „Herr Doktor, habe ich Krebs?“ Wie reagieren Sie?', a: 'Ich bespreche das nicht im Vorbeigehen, weiche aber auch nicht aus. Ich sage zum Beispiel: „Das ist eine wichtige Frage. Kommen Sie, wir setzen uns in Ruhe hin.“ Dann frage ich, was er schon weiß und ob er jemanden dabeihaben möchte. Ich sage ehrlich: „Wir haben im Bild eine Veränderung an der Bauchspeicheldrüse gesehen. Es besteht der Verdacht auf einen Tumor, sicher ist es noch nicht.“ Ich warte seine Reaktion ab, nenne den nächsten Schritt und den Zeitpunkt des Gesprächs mit dem Oberarzt. Den Inhalt dokumentiere ich und informiere den Oberarzt und die Pflege.' }
   ],
   fall: {
     titel: 'Gelbe Augen ohne Schmerzen und zu weite Hosen',

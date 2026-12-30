@@ -77,7 +77,7 @@ STUDY_CONTENT.add({
 <li><b>Bauch:</b> ansehen → abhören → abklopfen → abtasten. Meist gebläht und weich. Resistenz: Crohn, Tumor, Lymphom suchen.</li>
 <li><b>Lymphknoten, Milz:</b> Vergrößerung lässt an ein Lymphom denken.</li>
 <li><b>Beine:</b> 10 Sekunden drücken; eine Delle zeigt ein Eiweißmangelödem.</li>
-<li><b>Nerven:</b> Stimmgabel, Reflexe, Gang. Störungen sprechen für Vitamin B12-Mangel.</li>
+<li><b>Nerven:</b> Stimmgabel, Reflexe, Gang. Störungen sprechen für Vitamin-B12-Mangel.</li>
 <li><b>Schilddrüse:</b> Struma = Autoimmunthyreoiditis mitprüfen.</li>
 <li><b>Rektal</b> nach Einverständnis: Blut spricht für eine andere Ursache.</li></ol>
 <p><b>Kinder:</b> Größe und Gewicht in die Perzentilenkurve eintragen. Ein Knick nach unten zählt mehr als ein einzelner Wert.</p>
@@ -293,28 +293,28 @@ STUDY_CONTENT.add({
     'Notwendigkeitsbescheinigung': 'Kurzes ärztliches Formular, das eine Ernährungsberatung medizinisch begründet. Der Patient reicht es vor Beginn bei der Krankenkasse ein.',
     'Zöliakie-Krise': 'Seltener lebensbedrohlicher Verlauf mit massivem Durchfall, Austrocknung, Kaliummangel und Gerinnungsstörung.',
     'Refeeding-Syndrom': 'Gefährliche Elektrolytverschiebung, wenn stark Unterernährte zu schnell ernährt werden. Insulin zieht Phosphat, Kalium und Magnesium in die Zellen; das Herz kann aus dem Takt geraten.',
-    'Vitamin B12-Mangel': 'Führt zu großzelliger Anämie und zu Nervenschäden an den Hintersträngen des Rückenmarks. Das Vibrationsempfinden fällt früh aus.'
+    'Vitamin-B12-Mangel': 'Führt zu großzelliger Anämie und zu Nervenschäden an den Hintersträngen des Rückenmarks. Das Vibrationsempfinden fällt früh aus.'
   },
   flashcards: [
-    { q: 'Welcher Suchtest auf Zöliakie, und was wird immer mitbestimmt?', a: 'tTG-IgA, zusätzlich Gesamt-IgA (IgA-Mangel).' },
+    { q: 'Mit welchem Bluttest sucht man nach einer Zöliakie, und welcher Wert wird immer mitbestimmt?', a: 'Transglutaminase-Antikörper (tTG-IgA). Immer dazu das Gesamt-IgA, weil der Test bei IgA-Mangel falsch negativ ist.' },
     { q: 'Mit welchen HLA-Typen ist die Zöliakie assoziiert?', a: 'HLA-DQ2 (> 90 %) und HLA-DQ8.' },
-    { q: 'Histologische Kennzeichen der Zöliakie?', a: 'Intraepitheliale Lymphozytose, Kryptenhyperplasie, Zottenatrophie (Marsh-Oberhuber).' },
-    { q: 'Wie viele Duodenalbiopsien bei V. a. Zöliakie?', a: 'Mindestens 6: 4 aus mittlerem und distalem Duodenum (je 2) plus 2 aus dem Bulbus.' },
-    { q: 'Hauterkrankung bei Zöliakie?', a: 'Dermatitis herpetiformis Duhring.' },
-    { q: 'Einzige Therapie der Zöliakie?', a: 'Lebenslange strikt glutenfreie Diät.' },
-    { q: 'Häufigste Ursache für Therapieversagen?', a: 'Unbeabsichtigte Glutenaufnahme.' },
-    { q: 'Gefürchtete maligne Komplikation?', a: 'Enteropathie-assoziiertes T-Zell-Lymphom (EATL).' },
-    { q: 'Welche Bedeutung hat ein negativer HLA-DQ2/DQ8-Befund?', a: 'Schließt eine Zöliakie praktisch aus.' },
+    { q: 'Was sieht man bei der Zöliakie typischerweise in der Dünndarmbiopsie (Histologie)?', a: 'Intraepitheliale Lymphozytose, Kryptenhyperplasie, Zottenatrophie (Marsh-Oberhuber).' },
+    { q: 'Wie viele Duodenalbiopsien entnimmt man bei Verdacht auf Zöliakie, und wo?', a: 'Mindestens 6: 4 aus mittlerem und distalem Duodenum (je 2) plus 2 aus dem Bulbus.' },
+    { q: 'Welche Hauterkrankung gehört zur Zöliakie?', a: 'Dermatitis herpetiformis Duhring.' },
+    { q: 'Was ist die einzige ursächliche Therapie der Zöliakie?', a: 'Lebenslange strikt glutenfreie Diät.' },
+    { q: 'Was ist die häufigste Ursache, wenn die glutenfreie Diät bei Zöliakie nicht hilft?', a: 'Unbeabsichtigte Glutenaufnahme.' },
+    { q: 'Welchen bösartigen Tumor fürchtet man als Spätkomplikation der Zöliakie?', a: 'Enteropathie-assoziiertes T-Zell-Lymphom (EATL).' },
+    { q: 'Was bedeutet ein negativer HLA-DQ2/DQ8-Befund bei Verdacht auf Zöliakie?', a: 'Schließt eine Zöliakie praktisch aus.' },
     { q: 'Wann gilt eine Zöliakie als refraktär?', a: 'Persistierende Symptome und Zottenatrophie trotz ≥ 12 Monaten strikter glutenfreier Diät.' },
     { q: 'Welche Getreide sind bei Zöliakie verboten?', a: 'Weizen, Roggen, Gerste und Dinkel (auch Grünkern, Emmer, Einkorn, Triticale).' },
     { q: 'Warum ist gerade der Eisenmangel bei Zöliakie so häufig?', a: 'Eisen wird im Duodenum aufgenommen – dort ist der Zottenschaden am stärksten.' },
-    { q: 'Welche Rolle spielt die Gewebetransglutaminase?', a: 'Sie verändert Gliadin so, dass es besser an HLA-DQ2/DQ8 bindet, und ist selbst Ziel der Autoantikörper.' },
-    { q: 'Warum darf der Patient vor der Diagnostik nicht glutenfrei essen?', a: 'Antikörper sinken und Zotten heilen → Serologie und Biopsie werden falsch negativ.' },
-    { q: 'Wann ist bei Kindern und Jugendlichen eine Diagnose ohne Biopsie möglich?', a: 'tTG-IgA mindestens 10-fach über dem Grenzwert und EmA-IgA positiv in einer zweiten Blutprobe.' },
-    { q: 'Warum vertragen viele Patienten bei Diagnose keine Milch?', a: 'Mit dem Bürstensaum fehlt Laktase: sekundäre Laktoseintoleranz, meist vorübergehend.' },
-    { q: 'Wann wird tTG-IgA unter Diät kontrolliert?', a: 'Nach 6 Monaten, dann halbjährlich bis zum Normalwert, danach jährlich (stabil: alle 2 Jahre).' },
+    { q: 'Welche Rolle spielt die Gewebetransglutaminase bei der Zöliakie?', a: 'Sie verändert Gliadin so, dass es besser an HLA-DQ2/DQ8 bindet, und ist selbst Ziel der Autoantikörper.' },
+    { q: 'Warum darf der Patient vor der Zöliakie-Diagnostik nicht glutenfrei essen?', a: 'Antikörper sinken und Zotten heilen → Serologie und Biopsie werden falsch negativ.' },
+    { q: 'Wann kann man eine Zöliakie bei Kindern und Jugendlichen ohne Biopsie diagnostizieren?', a: 'tTG-IgA mindestens 10-fach über dem Grenzwert und EmA-IgA positiv in einer zweiten Blutprobe.' },
+    { q: 'Warum vertragen viele Patienten bei der Erstdiagnose einer Zöliakie keine Milch?', a: 'Mit dem Bürstensaum fehlt Laktase: sekundäre Laktoseintoleranz, meist vorübergehend.' },
+    { q: 'Wann kontrolliert man bei Zöliakie das tTG-IgA unter Diät?', a: 'Nach 6 Monaten, dann halbjährlich bis zum Normalwert, danach jährlich.' },
     { q: 'Welcher Blutdrucksenker kann eine Zöliakie nachahmen?', a: 'Olmesartan (Zottenatrophie, Antikörper negativ).' },
-    { q: 'Was muss vor Dapson bestimmt werden und warum?', a: 'G6PD: Bei Mangel droht eine schwere Hämolyse.' },
+    { q: 'Welchen Wert muss man vor einer Behandlung mit Dapson bestimmen und warum?', a: 'G6PD: Bei Mangel droht eine schwere Hämolyse.' },
     { q: 'Welche Impfung empfiehlt die S2k-Leitlinie zusätzlich bei Zöliakie?', a: 'Pneumokokken (Risiko durch Hyposplenismus).' }
   ],
   pruefung: [

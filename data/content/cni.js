@@ -87,7 +87,7 @@ STUDY_CONTENT.add({
 <p><b>Akut oder chronisch?</b> Für chronisch sprechen alte erhöhte Werte, kleine Nieren mit dünner Rinde, hohes Parathormon. Normal große Nieren schließen CKD nicht aus: Diabetes, Amyloidose, Zystennieren.</p>
 <p><b>Nierenbiopsie:</b> nur wenn das Ergebnis die Therapie ändert, etwa bei Verdacht auf Glomerulonephritis. Vorher Gerinnung und Blutdruck prüfen, Blutungsrisiko aufklären.</p>
 <p class="kt"><b>Merke:</b> Kreatinin allein reicht nicht. Immer eGFR <b>und</b> Albumin im Urin bestimmen, dazu einmal Ultraschall.</p>
-<p class="kt"><b>Merke:</b> Das eGFR täuscht bei viel oder wenig Muskeln. Dann Cystatin C bestimmen.</p>` },
+<p class="kt"><b>Merke:</b> Die eGFR täuscht bei viel oder wenig Muskeln. Dann Cystatin C bestimmen.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th></tr>
 <tr><td><b>Akutes Nierenversagen</b></td><td>Anstieg in Stunden bis Tagen, alte Werte normal, Nieren normal groß, oft umkehrbar</td></tr>
 <tr><td><b>Akut auf chronisch</b></td><td>alte Werte schon erhöht, jetzt plötzlich schlechter; Auslöser suchen: NSAR, Durchfall, Infekt, Harnstau</td></tr>
@@ -270,26 +270,26 @@ STUDY_CONTENT.add({
     'Shuntarm': 'Arm mit der operativen Verbindung von Arterie und Vene für die Hämodialyse. Druck oder Stiche können den Shunt verschließen.'
   },
   flashcards: [
-    { q: 'Definition CKD nach KDIGO?', a: 'Strukturelle/funktionelle Nierenauffälligkeit > 3 Monate, z. B. eGFR < 60 oder Albuminurie ≥ 30 mg/g.' },
-    { q: 'Häufigste Ursache der terminalen Niereninsuffizienz?', a: 'Diabetische Nephropathie.' },
-    { q: 'GFR-Bereich Stadium G3b?', a: '30–44 ml/min/1,73 m².' },
-    { q: 'Ab welcher eGFR können SGLT2-Hemmer begonnen werden?', a: 'eGFR ≥ 20 ml/min/1,73 m².' },
-    { q: 'Welchen Kreatininanstieg toleriert man nach Beginn von ACE-Hemmer/ARB?', a: 'Bis ca. 30 %.' },
-    { q: 'Ziel-Hb unter ESA-Therapie?', a: 'Ca. 10–11,5 g/dl, nicht darüber (ab 13 g/dl mehr Schlaganfälle).' },
-    { q: 'Pathomechanismus des sekundären Hyperparathyreoidismus bei CKD?', a: 'Phosphat ↑ und Calcitriol ↓ → Calcium ↓ → PTH ↑.' },
-    { q: 'Typische Anämie bei CKD?', a: 'Normochrom, normozytär (EPO-Mangel).' },
-    { q: 'Beste Nierenersatztherapie?', a: 'Nierentransplantation.' },
-    { q: 'Wann Metformin absetzen?', a: 'Bei eGFR < 30 ml/min/1,73 m².' },
-    { q: 'Gesunder Bodybuilder mit Kreatinin 1,6 mg/dl – Bedeutung?', a: 'Meist ohne Krankheitswert (hohe Muskelmasse); ggf. Cystatin C bestimmen.' },
-    { q: 'Standard-Immunsuppression nach Nierentransplantation?', a: 'Calcineurinhemmer (Tacrolimus) + Mycophenolat + Glukokortikoid.' },
-    { q: 'Warum schreitet eine CKD oft fort, obwohl die erste Ursache behandelt ist?', a: 'Die übrigen Nephrone müssen mehr filtern, der Druck in ihnen steigt, sie vernarben ebenfalls.' },
+    { q: 'Wann liegt nach KDIGO eine chronische Nierenkrankheit (CKD) vor?', a: 'Strukturelle/funktionelle Nierenauffälligkeit > 3 Monate, z. B. eGFR < 60 oder Albuminurie ≥ 30 mg/g.' },
+    { q: 'Was ist die häufigste Ursache der terminalen Niereninsuffizienz?', a: 'Diabetische Nephropathie.' },
+    { q: 'Welche GFR entspricht dem Stadium G3b der chronischen Nierenkrankheit?', a: '30–44 ml/min/1,73 m².' },
+    { q: 'Ab welcher eGFR darf man bei chronischer Nierenkrankheit einen SGLT2-Hemmer beginnen?', a: 'eGFR ≥ 20 ml/min/1,73 m².' },
+    { q: 'Welchen Kreatininanstieg toleriert man nach Beginn eines ACE-Hemmers oder Sartans?', a: 'Bis ca. 30 %.' },
+    { q: 'Welchen Hb-Zielwert hat die Therapie mit Erythropoese-stimulierenden Agenzien (ESA) bei renaler Anämie?', a: 'Ca. 10–11,5 g/dl, nicht darüber (ab 13 g/dl mehr Schlaganfälle).' },
+    { q: 'Wie entsteht der sekundäre Hyperparathyreoidismus bei chronischer Nierenkrankheit?', a: 'Phosphat ↑ und Calcitriol ↓ → Calcium ↓ → PTH ↑.' },
+    { q: 'Welche Form der Anämie ist typisch für die chronische Nierenkrankheit, und warum?', a: 'Normochrome, normozytäre Anämie, weil Erythropoetin (EPO) fehlt.' },
+    { q: 'Welche Nierenersatztherapie hat die beste Prognose?', a: 'Nierentransplantation.' },
+    { q: 'Ab welcher eGFR muss man Metformin absetzen?', a: 'Bei eGFR < 30 ml/min/1,73 m².' },
+    { q: 'Ein gesunder Bodybuilder hat ein Kreatinin von 1,6 mg/dl. Was bedeutet das?', a: 'Meist ohne Krankheitswert (hohe Muskelmasse); ggf. Cystatin C bestimmen.' },
+    { q: 'Welche drei Medikamente gehören zur Standard-Immunsuppression nach Nierentransplantation?', a: 'Calcineurinhemmer (Tacrolimus) + Mycophenolat + Glukokortikoid.' },
+    { q: 'Warum schreitet eine chronische Nierenkrankheit oft fort, obwohl die erste Ursache behandelt ist?', a: 'Die übrigen Nephrone müssen mehr filtern, der Druck in ihnen steigt, sie vernarben ebenfalls.' },
     { q: 'Was spricht für chronisches statt akutes Nierenversagen?', a: 'Alte erhöhte Kreatininwerte, kleine Nieren mit dünner Rinde, hohes Parathormon.' },
     { q: 'Bei welchen Ursachen sind die Nieren trotz CKD normal groß oder groß?', a: 'Diabetes, Amyloidose, Zystennieren.' },
-    { q: 'Wann überweist der Hausarzt zur Nephrologie?', a: 'eGFR < 30; bei 30–60 zusätzlich Albuminurie ab A2, ungeklärte Hämaturie, Hypertonie trotz 3 Mitteln oder auffällige Sonographie.' },
-    { q: 'Welcher Schritt kommt bei renaler Anämie vor der ESA-Gabe?', a: 'Eisenstatus (Ferritin, Transferrinsättigung) prüfen, Eisen auffüllen, Blutungsquelle suchen.' },
-    { q: 'Welche Medikamente pausiert ein CKD-Patient bei starkem Durchfall?', a: 'ACE-Hemmer/Sartan, Diuretika, Metformin, SGLT2-Hemmer – bis er wieder normal isst und trinkt.' },
-    { q: 'Warum sinkt bei fortgeschrittener CKD der Insulinbedarf?', a: 'Die Niere baut Insulin langsamer ab, es wirkt länger: Gefahr der Unterzuckerung.' },
-    { q: 'Was ist am Shuntarm verboten?', a: 'Blutdruckmessung, Blutabnahme, Infusion, einschnürende Verbände.' }
+    { q: 'Wann überweist der Hausarzt einen Patienten mit chronischer Nierenkrankheit zur Nephrologie?', a: 'eGFR < 30; bei 30–60 zusätzlich Albuminurie ab A2, ungeklärte Hämaturie, Hypertonie trotz 3 Mitteln oder auffällige Sonographie.' },
+    { q: 'Welcher Schritt kommt bei renaler Anämie, bevor man Erythropoese-stimulierende Agenzien (ESA) gibt?', a: 'Eisenstatus (Ferritin, Transferrinsättigung) prüfen, Eisen auffüllen, Blutungsquelle suchen.' },
+    { q: 'Welche Medikamente pausiert ein Patient mit chronischer Nierenkrankheit bei starkem Durchfall?', a: 'ACE-Hemmer/Sartan, Diuretika, Metformin, SGLT2-Hemmer – bis er wieder normal isst und trinkt.' },
+    { q: 'Warum sinkt bei fortgeschrittener chronischer Nierenkrankheit der Insulinbedarf?', a: 'Die Niere baut Insulin langsamer ab, es wirkt länger: Gefahr der Unterzuckerung.' },
+    { q: 'Was ist am Shuntarm eines Dialysepatienten verboten?', a: 'Blutdruckmessung, Blutabnahme, Infusion, einschnürende Verbände.' }
   ],
 
   pruefung: [
@@ -302,11 +302,11 @@ STUDY_CONTENT.add({
   ],
 
   mcqs: [
-    { q: 'Welche Maßnahme bremst die Progression einer albuminurischen CKD ohne Diabetes nachweislich zusätzlich zu ACE-Hemmern?', options: ['Eiweißreiche Kost', 'SGLT2-Hemmer', 'Kombination ACE-Hemmer + ARB', 'Calciumcarbonat'], answer: 1, explain: 'A falsch: eher schädlich, empfohlen sind ca. 0,8 g/kg/d. B richtig: Dapagliflozin/Empagliflozin senken Progression und Mortalität. C falsch: Doppelblockade erhöht Hyperkaliämie und ANV ohne Nutzen. D falsch: Phosphatbinder, kein Progressionsschutz.' },
+    { q: 'Welche Maßnahme bremst eine chronische Nierenkrankheit (CKD) mit Albuminurie ohne Diabetes nachweislich zusätzlich zum ACE-Hemmer?', options: ['Eiweißreiche Kost', 'SGLT2-Hemmer', 'Kombination ACE-Hemmer + ARB', 'Calciumcarbonat'], answer: 1, explain: 'A falsch: eher schädlich, empfohlen sind ca. 0,8 g/kg/d. B richtig: Dapagliflozin/Empagliflozin senken Progression und Mortalität. C falsch: Doppelblockade erhöht Hyperkaliämie und ANV ohne Nutzen. D falsch: Phosphatbinder, kein Progressionsschutz.' },
     { q: 'Eine 70-Jährige hat Kreatinin 3,2 mg/dl. Alte Werte sind nicht bekannt. Was ist der wichtigste erste Schritt?', options: ['Shunt-Anlage planen', 'Kalium, EKG und Sonographie, dazu Vorwerte anfordern; bis dahin wie akutes Nierenversagen behandeln', 'Kontrolle in 3 Monaten', 'Erythropoetin beginnen', 'Sofortige Nierenbiopsie'], answer: 1, explain: 'B richtig: Ein akutes, oft heilbares Nierenversagen und eine gefährliche Hyperkaliämie dürfen nicht übersehen werden. A falsch: Chronisch und fortgeschritten ist noch nicht bewiesen. C falsch: Die 3-Monats-Regel gilt für stabile, leichte Befunde, nicht für diesen Wert. D falsch: Es gibt keine Angabe zu Hb und Eisen. E falsch: Erst Harnstau ausschließen und Basisdaten sammeln. Merkhilfe: Unbekannt heißt akut, bis alte Werte vorliegen.' },
-    { q: 'CKD G4, Hb 8,9 g/dl, MCV 82 fl, Ferritin 38 µg/l, Transferrinsättigung 12 %. Was zuerst?', options: ['Darbepoetin allein', 'Eisen geben und nach einer Blutungsquelle suchen', 'Bluttransfusion', 'HIF-PH-Hemmer', 'Abwarten'], answer: 1, explain: 'B richtig: Es besteht ein klarer Eisenmangel; ohne Eisen wirken ESA schlecht, und die Ursache kann eine Magen-Darm-Blutung sein. A falsch: ESA erst nach dem Auffüllen der Speicher. C falsch: ohne Kreislaufprobleme nicht nötig; Transfusionen fördern Antikörper, die eine Transplantation erschweren. D falsch: Zweite Wahl und ebenfalls erst nach Eisen. E falsch: Die Ursache kann ein Tumor sein. Merkhilfe: Erst Baumaterial (Eisen), dann Bauauftrag (EPO).' },
+    { q: 'Ein Patient mit chronischer Nierenkrankheit (CKD) G4 hat Hb 8,9 g/dl, MCV 82 fl, Ferritin 38 µg/l und Transferrinsättigung 12 %. Was tun Sie zuerst?', options: ['Darbepoetin allein', 'Eisen geben und nach einer Blutungsquelle suchen', 'Bluttransfusion', 'HIF-PH-Hemmer', 'Abwarten'], answer: 1, explain: 'B richtig: Es besteht ein klarer Eisenmangel; ohne Eisen wirken ESA schlecht, und die Ursache kann eine Magen-Darm-Blutung sein. A falsch: ESA erst nach dem Auffüllen der Speicher. C falsch: ohne Kreislaufprobleme nicht nötig; Transfusionen fördern Antikörper, die eine Transplantation erschweren. D falsch: Zweite Wahl und ebenfalls erst nach Eisen. E falsch: Die Ursache kann ein Tumor sein. Merkhilfe: Erst Baumaterial (Eisen), dann Bauauftrag (EPO).' },
     { q: 'Ein 59-Jähriger mit CKD G3b A3 ohne Diabetes nimmt Ramipril in höchster verträglicher Dosis. Blutdruck 126/76 mmHg. Welche Ergänzung ist am besten belegt?', options: ['Candesartan', 'Dapagliflozin 10 mg', 'Ibuprofen gegen Entzündung', 'Eiweißreiche Diät', 'Digitoxin'], answer: 1, explain: 'B richtig: SGLT2-Hemmer bremsen den Verlust der Nierenfunktion auch ohne Diabetes; Beginn ab eGFR 20. A falsch: Doppelte RAAS-Blockade führt zu Hyperkaliämie und Nierenversagen. C falsch: NSAR schaden der Niere. D falsch: Viel Eiweiß belastet den Filter; empfohlen sind etwa 0,8 g/kg am Tag. E falsch: kein Nierenschutz. Merkhilfe: „Flozin für den Filter“.' },
-    { q: 'Ein Dialysepatient ist schwach, Puls 40/min. Das EKG zeigt breite QRS-Komplexe und spitze T-Wellen. Erste Maßnahme?', options: ['Laborwert abwarten', 'Kaliumbinder oral', 'Calciumgluconat i. v.', 'Betablocker', 'Dialyse ohne vorherige Medikamente'], answer: 2, explain: 'C richtig: Calcium schützt den Herzmuskel in Minuten. Danach folgen Insulin mit Glucose und Dialyse. A falsch: Das EKG genügt, Warten kann zum Herzstillstand führen. B falsch: wirkt erst nach Stunden. D falsch: bremst das Herz weiter und kann Kalium erhöhen. E falsch: Die Dialyse entfernt das Kalium, ist aber nicht in Minuten bereit. Merkhilfe: Calcium schützt, Insulin schiebt, Dialyse schafft raus.' },
+    { q: 'Ein Dialysepatient ist schwach, Puls 40/min. Das EKG zeigt breite QRS-Komplexe und spitze T-Wellen. Was ist die erste Maßnahme?', options: ['Laborwert abwarten', 'Kaliumbinder oral', 'Calciumgluconat i. v.', 'Betablocker', 'Dialyse ohne vorherige Medikamente'], answer: 2, explain: 'C richtig: Calcium schützt den Herzmuskel in Minuten. Danach folgen Insulin mit Glucose und Dialyse. A falsch: Das EKG genügt, Warten kann zum Herzstillstand führen. B falsch: wirkt erst nach Stunden. D falsch: bremst das Herz weiter und kann Kalium erhöhen. E falsch: Die Dialyse entfernt das Kalium, ist aber nicht in Minuten bereit. Merkhilfe: Calcium schützt, Insulin schiebt, Dialyse schafft raus.' },
     { q: 'Welche Konstellation passt zum sekundären Hyperparathyreoidismus bei CKD?', options: ['Calcium ↑, Phosphat ↓, Parathormon ↑', 'Calcium ↓, Phosphat ↑, Parathormon ↑', 'Calcium ↑, Phosphat ↑, Parathormon ↓', 'Calcium ↓, Phosphat ↑, Parathormon ↓'], answer: 1, explain: 'B richtig: Phosphat bleibt im Körper, Calcitriol fehlt, Calcium sinkt, die Nebenschilddrüse antwortet mit mehr Parathormon. A falsch: So sieht der primäre Hyperparathyreoidismus aus (Adenom). C falsch: spricht für Vitamin-D-Überdosierung. D falsch: passt zum Hypoparathyreoidismus, zum Beispiel nach Schilddrüsenoperation. Merkhilfe: Sekundär = die Drüse reagiert nur auf zu wenig Calcium.' }
   ],
   fall: {

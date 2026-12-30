@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
 <tr><td>fT4, fT3</td><td>TSH auffällig</td><td>normal: latente, verändert: manifeste Störung</td></tr>
 <tr><td>TRAK, TPO-AK</td><td>Verdacht auf Basedow oder Hashimoto</td><td>TRAK passen zu Basedow, TPO-AK zu Hashimoto</td></tr>
 <tr><td><b>Sonographie</b></td><td>immer</td><td>Volumen, Knoten, Risiko nach EU-TIRADS, Lymphknoten</td></tr>
-<tr><td><b>Szintigraphie</b></td><td>TSH niedrig; bei Knotenstruma auch niedrig-normal</td><td>heiß: Autonomie, fast nie Krebs; kalt: Ultraschall entscheidet</td></tr>
+<tr><td><b>Szintigraphie</b></td><td>TSH niedrig; bei Knotenstruma auch niedrig-normal; laut S3-Leitlinie 2025 ab 1 cm Knotengröße immer</td><td>heiß: Autonomie, fast nie Krebs; kalt: Ultraschall entscheidet</td></tr>
 <tr><td><b>Feinnadelpunktion</b></td><td>verdächtiger Knoten</td><td>Zellbefund nach Bethesda I–VI</td></tr>
 <tr><td>Calcitonin</td><td>vor Operation, verdächtiger Knoten, familiäre Belastung</td><td>hoch: medulläres Karzinom</td></tr>
 <tr><td>CT Hals/Thorax</td><td>Verdacht auf retrosternale Struma</td><td>Ausdehnung und engste Stelle der Luftröhre</td></tr></table>
@@ -95,7 +95,7 @@ STUDY_CONTENT.add({
 <tr><td>Autonomie</td><td>Radiojod oder Operation</td><td>heilt nicht von selbst</td></tr>
 <tr><td>Druck, Krebsverdacht, retrosternal</td><td><b>Operation</b></td><td>schafft Platz und Gewebe zur Untersuchung</td></tr></table>
 <p><b>Leitlinien uneinig:</b> Deutsche Lehrbücher nennen die Kombination für Erwachsene. ETA 2023 lehnt Schilddrüsenhormon bei euthyreoten Knoten ab und gibt Jod nur bei Mangel. Sagen Sie in der Prüfung beides. <span class="tag new">NEU</span></p>
-<ul><li><b>Jodid:</b> nie bei Autonomie oder Überfunktion. Deshalb vorher TSH, bei Knoten auch Ultraschall.</li><li><b>Levothyroxin:</b> morgens nüchtern. Zu viel macht Herzrasen, Vorhofflimmern und Knochenschwund. TSH nach 6–8 Wochen.</li><li><b>Radiojod:</b> verkleinert um etwa 40 % in einem Jahr. Verboten in Schwangerschaft und Stillzeit. Spätfolge: Unterfunktion.</li><li><b>Thermische Ablation:</b> Hitze durch eine Sonde; Option bei einzelnem gutartigem Knoten mit Beschwerden.</li></ul>
+<ul><li><b>Jodid:</b> nie bei Autonomie oder Überfunktion. Deshalb vorher TSH, bei Knoten auch Ultraschall.</li><li><b>Levothyroxin:</b> morgens nüchtern. Zu viel macht Herzrasen, Vorhofflimmern und Knochenschwund. TSH nach etwa 8 Wochen.</li><li><b>Radiojod:</b> verkleinert um etwa 40 % in einem Jahr. Verboten in Schwangerschaft und Stillzeit. Spätfolge: Unterfunktion.</li><li><b>Thermische Ablation:</b> Hitze durch eine Sonde; Option bei einzelnem gutartigem Knoten mit Beschwerden.</li></ul>
 <p><b>Operation:</b> ein Lappen krank: Hemithyreoidektomie. Beide Lappen knotig: (fast) totale Thyreoidektomie. Reste mit Knoten würden wieder wachsen.</p>
 <p class="kt"><b>Merke:</b> OP-Gründe: Druck, Krebsverdacht, Wachstum hinter das Brustbein und Autonomie bei großem Volumen.</p>
 <p class="kt"><b>Merke:</b> Erst Euthyreose, dann Operation. Sonst droht eine thyreotoxische Krise.</p>` },
@@ -105,7 +105,7 @@ STUDY_CONTENT.add({
 <p>So klingt es für Patienten: „Neben der Schilddrüse läuft der Stimmnerv. Selten wird er verletzt, dann wären Sie heiser. Auch die Kalziumdrüsen können vorübergehend schwächer arbeiten.“</p>
 <p><b>Im OP:</b> Der Nerv wird dargestellt und elektrisch geprüft (Neuromonitoring). Fällt das Signal nach der ersten Seite aus, wird die zweite Seite meist verschoben. Sonst droht eine beidseitige Lähmung.</p>
 <p><b>Erste Nacht auf Station:</b> Halsumfang, Verband, Stimme, Atmung und Vitalzeichen prüfen. Am ersten Tag Kalzium und Parathormon.</p>
-<p><b>Arztbrief:</b> Eingriff, Histologie, Stimmbandbefund, Kalzium, Levothyroxin-Dosis und TSH-Kontrolle nach 6–8 Wochen.</p>
+<p><b>Arztbrief:</b> Eingriff, Histologie, Stimmbandbefund, Kalzium, Levothyroxin-Dosis und TSH-Kontrolle nach etwa 8 Wochen.</p>
 <p class="kt"><b>Merke:</b> Vor jeder Schilddrüsen-OP: TSH, Kalzium, Stimmbänder. Danach: Hals, Stimme, Kalzium.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<p>Fünf Stunden nach der Operation klingelt die Pflege: „Der Hals wird dick, die Patientin will nicht mehr liegen.“ Was tun Sie zuerst?</p>
 <ol><li><b>Am Bett bleiben,</b> Notfallteam, Oberarzt und Anästhesie rufen lassen.</li><li>Oberkörper hoch, Sauerstoff.</li><li><b>Bei Atemnot die Wunde sofort öffnen:</b> Haut und tiefe Muskelnaht. Nicht auf CT oder OP-Saal warten.</li><li>Frühe Intubation durch die Anästhesie, dann Blutstillung im OP.</li></ol>
@@ -118,7 +118,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Dicker Hals und Atemnot nach Schilddrüsen-OP: Wunde am Bett öffnen. Das rettet Leben.</p>
 <p class="kt"><b>Merke:</b> Kribbeln am ersten Tag nach der OP ist Kalziummangel, bis der Laborwert das Gegenteil zeigt.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition mit Volumen → Ursache Jodmangel → Druck, Funktion, Krebsrisiko → TSH und Ultraschall → gezielt Szintigraphie oder Punktion → Therapie nach Befund.</p>
-<ul><li>„Szintigraphie oder Punktion zuerst?“ – TSH niedrig: Szintigraphie. TSH normal und Knoten verdächtig: Punktion.</li><li>„Warum geben Sie einer 75-Jährigen kein Jod?“ – In alten Knoten ist Autonomie häufig, Jod kann eine Überfunktion auslösen.</li><li>„Kalter Knoten, also Krebs?“ – Nein, nur wenige Prozent sind bösartig. Der Ultraschall entscheidet.</li><li>„Warum HNO vor der OP?“ – Eine Lähmung kann ohne Heiserkeit bestehen und ändert die Planung.</li></ul>
+<ul><li>„Szintigraphie oder Punktion zuerst?“ – TSH niedrig: Szintigraphie. TSH normal und Knoten verdächtig: nach ETA 2023 Punktion; die S3-Leitlinie 2025 macht ab 1 cm vorher eine Szintigraphie.</li><li>„Warum geben Sie einer 75-Jährigen kein Jod?“ – In alten Knoten ist Autonomie häufig, Jod kann eine Überfunktion auslösen.</li><li>„Kalter Knoten, also Krebs?“ – Nein, nur wenige Prozent sind bösartig. Der Ultraschall entscheidet.</li><li>„Warum HNO vor der OP?“ – Eine Lähmung kann ohne Heiserkeit bestehen und ändert die Planung.</li></ul>
 <p><b>Typische Fehler:</b> TSH vor Kontrastmittel vergessen, heißen Knoten punktieren, bei Nachblutung auf ein CT warten.</p>
 <p class="kt"><b>Merke:</b> In einem Satz: Funktion mit TSH, Form mit Ultraschall, Druck mit Klinik – daraus folgt die Therapie.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>BSG</dt><dd>Blutkörperchensenkungsgeschwindigkeit</dd><dt>CT</dt><dd>Computertomographie</dd><dt>ETA</dt><dd>European Thyroid Association</dd><dt>EU-TIRADS</dt><dd>europäische Risikoeinteilung für Schilddrüsenknoten im Ultraschall</dd><dt>fT3 / fT4</dt><dd>freies Trijodthyronin / freies Thyroxin</dd><dt>HNO</dt><dd>Hals-Nasen-Ohren-Heilkunde</dd><dt>i. v.</dt><dd>intravenös</dd><dt>OP</dt><dd>Operation, Operationssaal</dd><dt>TPO-AK</dt><dd>Antikörper gegen Thyreoperoxidase</dd><dt>TRAK</dt><dd>TSH-Rezeptor-Autoantikörper</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>WHO</dt><dd>Weltgesundheitsorganisation</dd></dl>` }
@@ -140,7 +140,7 @@ STUDY_CONTENT.add({
       'Palpation (Größe, Konsistenz, Schluckverschieblichkeit, Lymphknoten), Auskultation',
       'Labor: TSH als Basis; bei Abweichung fT4/fT3; Antikörper (TPO-AK, TRAK) nach Verdacht; Calcitonin bei Knoten',
       'Sonographie: Volumen, Echostruktur, Knoten mit Risikoeinschätzung nach EU-TIRADS',
-      'Szintigraphie (Tc-99m) bei Knoten > 1 cm und niedrigem/niedrig-normalem TSH: heiß (Autonomie) vs. kalt',
+      'Szintigraphie (Tc-99m) bei Knoten > 1 cm und niedrigem/niedrig-normalem TSH (S3-Leitlinie 2025: ab 1 cm unabhängig vom TSH): heiß (Autonomie) vs. kalt',
       'Feinnadelpunktion bei sonographisch suspekten Knoten (ETA 2023: EU-TIRADS 3 > 20 mm, 4 > 15 mm, 5 > 10 mm); Tracheazielaufnahme/CT ohne jodhaltiges KM und Lungenfunktion bei Verdacht auf Trachealeinengung bzw. retrosternale Struma'
     ] },
     { h: 'Therapie', points: [
@@ -218,28 +218,28 @@ STUDY_CONTENT.add({
   },
   flashcards: [
     { q: 'Ab welchem Volumen spricht man von Struma?', a: 'Frauen > 18 ml, Männer > 25 ml.' },
-    { q: 'Häufigste Ursache der Struma in Deutschland?', a: 'Jodmangel (plus genetische Disposition).' },
-    { q: 'Erster Laborwert bei Struma?', a: 'TSH.' },
-    { q: 'WHO-Grad 2?', a: 'Struma ohne Reklination des Kopfes sichtbar.' },
-    { q: 'Therapie der euthyreoten diffusen Struma beim Jugendlichen?', a: 'Kaliumjodid 100–200 µg/d für 12–18 Monate.' },
-    { q: 'Wann ist Jodid kontraindiziert?', a: 'Bei Schilddrüsenautonomie/Hyperthyreose (Jod-induzierte Hyperthyreose).' },
-    { q: 'OP-Indikationen bei Struma?', a: 'Malignitätsverdacht, Kompression, retrosternale Struma, große Knotenstruma.' },
-    { q: 'Was zeigt ein heißer Knoten in der Szintigraphie?', a: 'Autonomes Adenom – fast nie maligne.' },
+    { q: 'Was ist in Deutschland die häufigste Ursache der Struma?', a: 'Jodmangel (plus genetische Disposition).' },
+    { q: 'Welchen Laborwert bestimmt man bei einer Struma zuerst?', a: 'TSH.' },
+    { q: 'Was bedeutet bei einer Struma der WHO-Grad 2?', a: 'Struma ohne Reklination des Kopfes sichtbar.' },
+    { q: 'Wie behandelt man eine euthyreote diffuse Struma bei einem Jugendlichen?', a: 'Kaliumjodid 100–200 µg/d für 12–18 Monate.' },
+    { q: 'Wann darf man eine Struma nicht mit Jodid behandeln?', a: 'Bei Schilddrüsenautonomie/Hyperthyreose (Jod-induzierte Hyperthyreose).' },
+    { q: 'Wann soll man eine Struma operieren?', a: 'Malignitätsverdacht, Kompression, retrosternale Struma, große Knotenstruma.' },
+    { q: 'Was bedeutet ein heißer Knoten in der Schilddrüsenszintigraphie?', a: 'Autonomes Adenom – fast nie maligne.' },
     { q: 'Was ist die Plummerung?', a: 'Hochdosiertes Jodid für 5–10 Tage vor der Schilddrüsen-OP bei Hyperthyreose (Wolff-Chaikoff-Effekt).' },
     { q: 'Wie berechnen Sie das Schilddrüsenvolumen im Ultraschall?', a: 'Je Lappen Länge × Breite × Tiefe (cm) × 0,5; beide Lappen addieren.' },
     { q: 'Warum steigt die Schilddrüse beim Schlucken mit nach oben?', a: 'Sie ist an Luftröhre und Kehlkopf befestigt. Ein Lymphknoten steigt nicht mit.' },
     { q: 'Warum entsteht bei Jodmangel eine Struma?', a: 'Wenig Jod in der Drüse aktiviert örtliche Wachstumsfaktoren; TSH wirkt mit. Die Zellen vermehren sich, später entstehen Knoten.' },
-    { q: 'Ab welcher Größe punktiert man nach ETA 2023?', a: 'EU-TIRADS 3 über 20 mm, EU-TIRADS 4 über 15 mm, EU-TIRADS 5 über 10 mm.' },
-    { q: 'Warum punktiert man heiße Knoten nicht?', a: 'Sie sind fast nie bösartig, und der Zellbefund kann falsch verdächtig ausfallen.' },
+    { q: 'Ab welcher Größe punktiert man Schilddrüsenknoten nach der europäischen Leitlinie (ETA 2023)?', a: 'EU-TIRADS 3 über 20 mm, EU-TIRADS 4 über 15 mm, EU-TIRADS 5 über 10 mm.' },
+    { q: 'Warum punktiert man heiße Schilddrüsenknoten nicht?', a: 'Sie sind fast nie bösartig, und der Zellbefund kann falsch verdächtig ausfallen.' },
     { q: 'Was bedeutet ein positives Pemberton-Zeichen?', a: 'Gestautes, rotes Gesicht bei erhobenen Armen: Eine retrosternale Struma engt Venen ein.' },
     { q: 'Warum gehört die Laryngoskopie vor jede Schilddrüsen-OP?', a: 'Eine Stimmbandlähmung kann ohne Heiserkeit bestehen. Sie ändert die OP-Planung und muss vorher dokumentiert sein.' },
-    { q: 'Nachblutung mit Atemnot nach Schilddrüsen-OP: erste Maßnahme?', a: 'Hilfe rufen und die Wunde sofort am Bett öffnen, dann Intubation und Revision im OP.' },
-    { q: 'Kribbeln um den Mund am ersten Tag nach Thyreoidektomie – woran denken Sie?', a: 'Hypokalzämie durch Hypoparathyreoidismus: Kalzium und Parathormon bestimmen, Kalzium geben.' },
-    { q: 'Mediane Halszyste oder Schilddrüsenknoten – welcher Test hilft?', a: 'Zunge herausstrecken lassen: Die mediane Halszyste steigt dabei mit, der Schilddrüsenknoten kaum.' }
+    { q: 'Ein Patient hat nach der Schilddrüsen-OP eine Nachblutung mit Atemnot. Was tun Sie zuerst?', a: 'Hilfe rufen und die Wunde sofort am Bett öffnen, dann Intubation und Revision im OP.' },
+    { q: 'Am ersten Tag nach einer Thyreoidektomie kribbelt es um den Mund. Woran denken Sie, und was tun Sie?', a: 'Hypokalzämie durch Hypoparathyreoidismus: Kalzium und Parathormon bestimmen, Kalzium geben.' },
+    { q: 'Mit welchem Test unterscheiden Sie eine mediane Halszyste von einem Schilddrüsenknoten?', a: 'Zunge herausstrecken lassen: Die mediane Halszyste steigt dabei mit, der Schilddrüsenknoten kaum.' }
   ],
 
   pruefung: [
-    { q: 'Eine 52-jährige Frau bemerkt eine Schwellung am Hals und ein Engegefühl beim Schlucken. Wie gehen Sie vor?', a: 'Ich erhebe die Anamnese zu Wachstum, Schluck- und Atembeschwerden, Heiserkeit, Hyper- oder Hypothyreose-Symptomen und Strahlenexposition. Ich taste die Schilddrüse und die Lymphknoten und prüfe die Schluckverschieblichkeit. Dann bestimme ich TSH und führe eine Sonographie mit Volumen und Knotenbeurteilung durch. Bei Knoten über 1 cm und niedrigem TSH folgt eine Szintigraphie, bei suspekten Knoten eine Feinnadelpunktion. Je nach Befund bespreche ich Jod/Levothyroxin, Radiojod oder Operation.' },
+    { q: 'Eine 52-jährige Frau bemerkt eine Schwellung am Hals und ein Engegefühl beim Schlucken. Wie gehen Sie vor?', a: 'Ich erhebe die Anamnese zu Wachstum, Schluck- und Atembeschwerden, Heiserkeit, Hyper- oder Hypothyreose-Symptomen und Strahlenexposition. Ich taste die Schilddrüse und die Lymphknoten und prüfe die Schluckverschieblichkeit. Dann bestimme ich TSH und führe eine Sonographie mit Volumen und Knotenbeurteilung durch. Bei Knoten ab 1 cm folgt eine Szintigraphie, nach europäischer Leitlinie nur bei niedrigem TSH, nach der deutschen S3-Leitlinie 2025 unabhängig davon; bei suspekten Knoten eine Feinnadelpunktion. Je nach Befund bespreche ich Jod/Levothyroxin, Radiojod oder Operation.' },
     { q: 'Welche Komplikationen der Schilddrüsenoperation kennen Sie und wie beugen Sie vor?', a: 'Die wichtigsten sind die Rekurrensparese, der Hypoparathyreoidismus und die Nachblutung. Vorbeugend wird präoperativ eine Laryngoskopie durchgeführt, und intraoperativ wird der N. recurrens mit Neuromonitoring dargestellt. Die Nebenschilddrüsen werden geschont, und am ersten postoperativen Tag kontrolliere ich Kalzium und Parathormon. Eine Nachblutung mit Atemnot erfordert die sofortige Wunderöffnung und Revision.' },
     { q: 'Warum fragen Sie vor einem Kontrastmittel-CT nach der Schilddrüse?', a: 'Jodhaltiges Kontrastmittel enthält große Jodmengen. Bei einer unerkannten Autonomie, etwa in einer Knotenstruma, kann es eine Hyperthyreose bis zur thyreotoxischen Krise auslösen. Deshalb bestimme ich vorher TSH. Ist es erniedrigt, vermeide ich das Kontrastmittel oder gebe prophylaktisch Perchlorat und gegebenenfalls Thiamazol.' },
     { q: 'Eine 74-jährige Patientin mit euthyreoter Knotenstruma fragt nach Jodtabletten. Was antworten Sie?', a: 'Ich rate davon ab. In einer lange bestehenden Knotenstruma liegen häufig autonome Bezirke, die ohne TSH arbeiten. Zusätzliches Jod kann dort eine Überfunktion mit Vorhofflimmern auslösen. Auch Levothyroxin empfiehlt die europäische Leitlinie von 2023 bei gutartigen Knoten nicht, weil der Nutzen klein ist und Herz und Knochen leiden können. Ich kontrolliere TSH und Ultraschall. Bei Druckbeschwerden bespreche ich Radiojod oder Operation.' },
@@ -266,7 +266,7 @@ STUDY_CONTENT.add({
       diagnose: 'Euthyreote multinodöse Struma mit retrosternalem Anteil und Trachealkompression (WHO-Grad 3).',
       ddx: 'Schilddrüsenkarzinom (langsames Wachstum, weich, Punktion und Calcitonin unauffällig; endgültig klärt die Histologie); Herzinsuffizienz (Luftnot im Liegen passt, aber keine Ödeme, Lunge frei, EKG normal); Asthma (Pfeifen beim Ausatmen statt beim Einatmen); Lymphom oder Thymom im Mediastinum (im CT hängt die Masse mit der Schilddrüse zusammen); Autonomie (TSH normal, kein heißer Knoten).',
       vorgehen: 'Befund → Interpretation: Stridor beim Einatmen heißt Enge der oberen Atemwege, das Pemberton-Zeichen weist hinter das Brustbein. Sie bestimmen zuerst TSH, weil ein Kontrastmittel bei Autonomie gefährlich wäre. Das CT ohne Kontrastmittel reicht hier für die Luftröhre. Sie rufen den Oberarzt an: „Knotenstruma, retrosternal, Trachea 8 mm, Stridor nur bei tiefer Einatmung, Sättigung 97 %. Ich bitte um eine zeitnahe OP-Planung.“ Er legt den Termin in dieselbe Woche. Die Anästhesie plant den Atemweg vor, weil die Intubation schwierig sein kann. Sie veranlassen das HNO-Konsil und dokumentieren die Stimmbandbeweglichkeit. Die Aufklärung findet zwei Tage vorher statt: Nachblutung, Heiserkeit, Kalziummangel, lebenslange Hormontabletten, in seltenen Fällen Öffnung des Brustbeins.',
-      therapie: 'Thyreoidektomie unter Neuromonitoring, weil beide Lappen knotig sind und Reste wieder wachsen könnten. Jod und Levothyroxin würden die Enge nicht rechtzeitig beheben; Radiojod kann anfangs sogar anschwellen lassen. Erste Nacht auf der Überwachungsstation: stündlich Halsumfang, Atmung und Stimme; Material zur Wundöffnung liegt am Bett. Am ersten Tag kribbeln die Finger: Kalzium 1,95 mmol/l, Parathormon niedrig. Sie geben Kalzium und Calcitriol oral und kontrollieren täglich, das EKG bleibt normal. Levothyroxin etwa 1,6 µg/kg täglich, hier 100 µg, beginnt am ersten Tag nach der Operation. Histologie: gutartig. Entlassung am vierten Tag. Im Arztbrief stehen Kalziumkontrolle nach wenigen Tagen, TSH nach 6–8 Wochen, Stimmbandkontrolle und die Warnzeichen Kribbeln und Krämpfe.'
+      therapie: 'Thyreoidektomie unter Neuromonitoring, weil beide Lappen knotig sind und Reste wieder wachsen könnten. Jod und Levothyroxin würden die Enge nicht rechtzeitig beheben; Radiojod kann anfangs sogar anschwellen lassen. Erste Nacht auf der Überwachungsstation: stündlich Halsumfang, Atmung und Stimme; Material zur Wundöffnung liegt am Bett. Am ersten Tag kribbeln die Finger: Kalzium 1,95 mmol/l, Parathormon niedrig. Sie geben Kalzium und Calcitriol oral und kontrollieren täglich, das EKG bleibt normal. Levothyroxin etwa 1,6 µg/kg täglich, hier 100 µg, beginnt am ersten Tag nach der Operation. Histologie: gutartig. Entlassung am vierten Tag. Im Arztbrief stehen Kalziumkontrolle nach wenigen Tagen, TSH nach etwa 8 Wochen, Stimmbandkontrolle und die Warnzeichen Kribbeln und Krämpfe.'
     }
   }
 });

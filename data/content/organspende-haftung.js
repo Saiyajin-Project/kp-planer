@@ -219,24 +219,24 @@ STUDY_CONTENT.add({
     'Gutachterstelle': 'Stelle bei der Ärztekammer, die bei Verdacht auf einen Behandlungsfehler prüft, ohne Gericht. Für Patienten ist das Verfahren kostenlos.'
   },
   flashcards: [
-    { q: 'Welche Lösung gilt bei der Organspende in Deutschland?', a: 'Erweiterte Zustimmungslösung (Zustimmung des Verstorbenen oder ersatzweise der Angehörigen); ab 1. 1. 2030 die Widerspruchslösung.' },
-    { q: 'Ab welchem Alter Zustimmung bzw. Widerspruch zur Organspende?', a: 'Zustimmung ab 16, Widerspruch ab 14 Jahren.' },
+    { q: 'Welche gesetzliche Regelung gilt in Deutschland für die Zustimmung zur Organspende?', a: 'Erweiterte Zustimmungslösung (Zustimmung des Verstorbenen oder ersatzweise der Angehörigen); ab 1. 1. 2030 die Widerspruchslösung.' },
+    { q: 'Ab welchem Alter kann man einer Organspende selbst zustimmen, ab welchem widersprechen?', a: 'Zustimmung ab 16, Widerspruch ab 14 Jahren.' },
     { q: 'Wer stellt den Hirntod fest?', a: 'Zwei erfahrene Fachärzte (mindestens einer aus Neurologie oder Neurochirurgie), vom Transplantationsteam unabhängig, nach der BÄK-Richtlinie.' },
-    { q: 'Klinische Kriterien des Hirntods?', a: 'Koma, Ausfall aller Hirnstammreflexe, Apnoe – plus Nachweis der Irreversibilität.' },
+    { q: 'Welche klinischen Kriterien müssen für den Hirntod erfüllt sein?', a: 'Koma, Ausfall aller Hirnstammreflexe, Apnoe – plus Nachweis der Irreversibilität.' },
     { q: 'Welche Todeszeit steht bei Hirntod im Totenschein?', a: 'Der Zeitpunkt der abgeschlossenen Hirntodfeststellung.' },
     { q: 'Was folgt aus einem groben Behandlungsfehler?', a: 'Beweislastumkehr für die Kausalität zugunsten des Patienten.' },
     { q: 'Was ist Organisationsverschulden?', a: 'Haftung für Fehler durch mangelhafte Organisation, z. B. unerfahrener Arzt allein im Nachtdienst.' },
     { q: 'Wo können Patienten einen Behandlungsfehler kostenlos prüfen lassen?', a: 'Medizinischer Dienst über die Krankenkasse; Gutachter- und Schlichtungsstelle der Ärztekammer.' },
-    { q: 'Wie lange verjähren Schadensersatzansprüche?', a: '3 Jahre ab Ende des Jahres, in dem der Patient vom Schaden und Schädiger erfährt.' },
+    { q: 'Nach welcher Zeit verjähren Schadensersatzansprüche wegen eines Behandlungsfehlers?', a: '3 Jahre ab Ende des Jahres, in dem der Patient vom Schaden und Schädiger erfährt.' },
     { q: 'Hat der Patient ein Recht auf Einsicht in seine Akte?', a: 'Ja, in die vollständige Akte (§ 630g BGB); die erste Kopie ist kostenlos.' },
     { q: 'Warum schlägt das Herz beim Hirntod weiter?', a: 'Es hat einen eigenen Taktgeber (Sinusknoten) und bekommt durch die Beatmung Sauerstoff.' },
     { q: 'Welche Wartezeit gilt bei primärer Großhirnschädigung, welche bei sekundärer Hirnschädigung?', a: 'Primär mindestens 12 Stunden, sekundär mindestens 72 Stunden – oder ein Zusatztest ohne Wartezeit.' },
     { q: 'Ab welchem CO₂-Druck gilt der Apnoe-Test als positiv, wenn kein Atemzug kommt?', a: 'Ab mindestens 60 mmHg im arteriellen Blut.' },
     { q: 'Warum reicht bei primärer Hirnstammschädigung die klinische Untersuchung nicht?', a: 'Sie prüft nur den Hirnstamm; das Großhirn könnte noch arbeiten. Pflicht: Nulllinien-EEG oder Nachweis fehlender Hirndurchblutung.' },
-    { q: 'Hirntoter Patient mit plötzlich sehr viel Urin und steigendem Natrium – Ursache?', a: 'Zentraler Diabetes insipidus: Die Hypophyse schüttet kein ADH mehr aus. Behandlung: Volumen und Desmopressin.' },
-    { q: 'Sie bemerken Ihren eigenen Medikationsfehler. Was zuerst?', a: 'Patient sichern: Zufuhr stoppen, Vitalwerte, ABCDE; dann sofort Oberarzt.' },
+    { q: 'Ein hirntoter Patient scheidet plötzlich sehr viel Urin aus, das Natrium steigt. Was ist die Ursache?', a: 'Zentraler Diabetes insipidus: Die Hypophyse schüttet kein ADH mehr aus. Behandlung: Volumen und Desmopressin.' },
+    { q: 'Sie bemerken Ihren eigenen Medikationsfehler. Was tun Sie zuerst?', a: 'Patient sichern: Zufuhr stoppen, Vitalwerte, ABCDE; dann sofort Oberarzt.' },
     { q: 'Wann müssen Sie den Patienten über einen Behandlungsfehler informieren?', a: 'Auf Nachfrage oder wenn es nötig ist, um Gefahren für seine Gesundheit abzuwenden (§ 630c BGB).' },
-    { q: 'Tötung auf Verlangen oder Beihilfe zum Suizid – was entscheidet?', a: 'Wer die tödliche Handlung ausführt: Arzt = strafbar (§ 216 StGB); Patient selbst und freiverantwortlich = Beihilfe nicht strafbar.' }
+    { q: 'Was unterscheidet rechtlich die Tötung auf Verlangen von der Beihilfe zum Suizid?', a: 'Wer die tödliche Handlung ausführt: Arzt = strafbar (§ 216 StGB); Patient selbst und freiverantwortlich = Beihilfe nicht strafbar.' }
   ],
   pruefung: [
     { q: 'Wie läuft eine Organspende in Deutschland ab?', a: 'Bei einem Patienten mit schwerer Hirnschädigung, bei dem der Hirntod möglich erscheint, informiere ich die DSO. Zwei erfahrene, vom Transplantationsteam unabhängige Ärzte stellen den Hirntod nach der Richtlinie der Bundesärztekammer fest. Dann kläre ich den Willen des Verstorbenen: Organspendeausweis, Register, Patientenverfügung oder, wenn nichts vorliegt, im Gespräch mit den Angehörigen nach seinem mutmaßlichen Willen. Bei Zustimmung wird die organprotektive Intensivtherapie fortgeführt, die Daten gehen an Eurotransplant und ein Entnahmeteam entnimmt die Organe.' },

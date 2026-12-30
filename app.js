@@ -516,7 +516,7 @@ notfallmedikamente:f0 vegetativum:f0|schrittmacher:f5 tachykardie:f19|ekg:f9 per
 men:f6 sd-karzinom:f2|hcc:f1 leberzirrhose:f8|hiv:f10 meldepflicht:f4|meldepflicht:f7 norovirus:f3|leberzirrhose:f2 peritonitis:f2|pharma-grundlagen:f8 zytostatika:f5
 meningitis:f4 neuro-diagnostik:f7|herzinsuffizienz:f7 schrittmacher:f4|anaemie:f13 milzruptur:f10 akutes-abdomen:f16 schock:f12|asthma:f2 thrombozytenhemmer:f10
 antidiabetika:f9 herzinsuffizienz:f19|bradykardie:f8 schrittmacher:f3|glykoside-amiodaron:f11 vhf:f8|anv:f14 prostata:f18|elektrolyte:f11 hyperparathyreoidismus:f7
-weichteilinfektion:f4 wunde:f17|acs:p2 kardio-medikamente:p0|frakturlehre:p0 unterschenkel:p0|frakturlehre:p2 unterschenkel:p1|epilepsie:p2 synkope:p1|epilepsie:p3 neuro-pharmaka:p1|drainagen-katheter:f16 infusionen:f8|drainagen-katheter:f15 infusionen:f14|kommunikation:f16 organspende-haftung:f16|gelenkinfektion:f10 ortho-untersuchung:f16|pleuraerguss:f12 roe-thorax:f12`;
+weichteilinfektion:f4 wunde:f17|acs:p2 kardio-medikamente:p0|frakturlehre:p0 unterschenkel:p0|frakturlehre:p2 unterschenkel:p1|epilepsie:p2 synkope:p1|epilepsie:p3 neuro-pharmaka:p1|drainagen-katheter:f16 infusionen:f8|drainagen-katheter:f15 infusionen:f14|kommunikation:f16 organspende-haftung:f16|gelenkinfektion:f10 ortho-untersuchung:f16 knie:f14|pleuraerguss:f12 roe-thorax:f12|organspende-haftung:f9 schweigepflicht:f9|instrumente:f19 nosokomial:f10|weichteilinfektion:f3 erysipel:f6`;
 const TWINS = {}; DOPPELT.split(/[|\n]/).forEach(g => { const ids = g.trim().split(' '); ids.forEach(id => { TWINS[id] = ids.filter(x => x !== id); }); });
 const twinSeen = cid => (TWINS[cid] || []).some(x => S.cards[x]);
 function dueOf(kind, limitNew) {
@@ -1156,7 +1156,7 @@ function biteHtml(it, secs, packs, rd, st, nC, nA, pf, steps) {
       const kopf = `<div class="quiz ${zuerst ? 'vor' : ''}"><div class="quiz-h">${zuerst ? 'Erst raten – falsch ist erlaubt' : 'Kurz gecheckt'}</div><div class="qstem">${q.x.q}</div>`;
       quiz = q.t === 'mcq' ? `${kopf}
       ${q.x.options.map((o, k) => `<button class="opt ${a != null ? (k === q.x.answer ? 'right' : k === a ? 'wrong' : '') : ''}" data-qo="${k}" ${a != null ? 'disabled' : ''}>${String.fromCharCode(65 + k)}. ${o}</button>`).join('')}
-      ${a != null ? `<div class="why">${a === q.x.answer ? '<b>Richtig, +10 Punkte.</b>' : '<b>Nicht ganz.</b>'} ${q.x.explain || ''}</div>` : ''}</div>` : `${kopf}
+      ${a != null ? `<div class="why">${a === q.x.answer ? '<b>Richtig, +10 Punkte.</b>' : '<b>Nicht ganz.</b>'} ${explainAll(q.x)}</div>` : ''}</div>` : `${kopf}
       ${a == null ? '<button class="btn small" data-qf="show">Antwort zeigen</button>'
         : `<div class="quiz-a">${q.x.a}</div>${a === 'shown' ? '<div class="row"><button class="btn small primary" data-qf="1">Wusste ich</button><button class="btn small" data-qf="0">Noch nicht</button></div>' : `<div class="why"><b>${a === 1 ? 'Stark, +10 Punkte.' : 'Kommt in den Karteikarten wieder.'}</b></div>`}`}</div>`;
     }
@@ -1398,11 +1398,11 @@ function vCards(m, kind) {
   const open = s.list.findIndex((_, i) => !s.graded[i]), last = s.i === s.list.length - 1;
   m.innerHTML = `<h1>${title}</h1><p class="sub">${esc(s.label)} · ${s.i + 1} von ${s.list.length} ${rec ? '' : '<span class="tag new">neu</span>'}${s.i >= s.base ? '<span class="tag late">Wiederholung</span>' : ''}</p>
   ${stripH}
-  <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
+  <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div><div class="small muted" style="margin-bottom:.5rem">Thema: ${itemName(card.uid)}</div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
   <div class="row rates">${rated ? `<span class="rated r${rated}">Bewertet mit <b>${RATE[rated]}</b></span>`
     : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">${ivlText(nexts[q])}</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
   ${stepRow(s.i > 0, !last || open < 0, last && open < 0 ? 'Fertig' : 'Weiter', rated && open >= 0 ? `Weiter bei ${open + 1}` : '')}
-  <p class="small muted" style="text-align:center">Thema: <a href="#" id="lect">${itemName(card.uid)}</a></p>`;
+  <p class="small muted" style="text-align:center"><a href="#" id="lect">Lektion öffnen</a></p>`;
   const flip = () => { s.show = true; render(); };
   bindStrip(m, at); bindSteps(m, s.i, at, open);
   $('#fc').onclick = () => { if (!shown) flip(); };

@@ -279,23 +279,23 @@ STUDY_CONTENT.add({
     'Oberbauchkompression': 'Auch Heimlich-Handgriff: von hinten umfassen und mit der Faust ruckartig nach innen und oben drücken. Der Druck soll einen Fremdkörper aus dem Atemweg stoßen. Nicht bei Säuglingen und Schwangeren; danach immer ärztlich untersuchen, denn Bauchorgane können verletzt sein.'
   },
   flashcards: [
-    { q: 'Medikament der ersten Wahl bei Anaphylaxie?', a: 'Adrenalin i. m.' },
-    { q: 'Dosis Adrenalin i. m. beim Erwachsenen?', a: '0,5 mg (0,01 mg/kgKG) in den lateralen Oberschenkel, ohne Besserung nach 5 min wiederholen.' },
-    { q: 'Dosis Adrenalin-Autoinjektor bei Kindern 15–30 kg?', a: '0,15 mg. Je nach Präparat gilt das schon ab 7,5 kg, und ab 25 kg sind bereits 0,3 mg vorgesehen.' },
+    { q: 'Welches Medikament ist bei Anaphylaxie erste Wahl?', a: 'Adrenalin i. m. (in den Muskel, seitlicher Oberschenkel).' },
+    { q: 'Welche Dosis Adrenalin geben Sie einem Erwachsenen mit Anaphylaxie i. m.?', a: '0,5 mg (0,01 mg/kgKG) in den lateralen Oberschenkel, ohne Besserung nach 5 min wiederholen.' },
+    { q: 'Welche Dosis hat der Adrenalin-Autoinjektor für Kinder von 15–30 kg?', a: '0,15 mg. Je nach Präparat gilt das schon ab 7,5 kg, und ab 25 kg sind bereits 0,3 mg vorgesehen.' },
     { q: 'Welcher Laborwert bestätigt eine Anaphylaxie im Nachhinein?', a: 'Serumtryptase 1–2 h nach Beginn, Vergleich mit Basalwert.' },
     { q: 'Was ist eine biphasische Anaphylaxie?', a: 'Erneutes Auftreten der Symptome Stunden nach Abklingen der ersten Reaktion.' },
-    { q: 'Schweregrad III der Anaphylaxie?', a: 'Schock, Bronchospasmus oder Larynxödem (vitale Bedrohung).' },
-    { q: 'Was hilft bei Anaphylaxie unter Betablocker zusätzlich?', a: 'Glukagon.' },
-    { q: 'Typ-IV-Reaktion – Beispiel?', a: 'Kontaktekzem (z. B. Nickel), T-Zell-vermittelt, 24–72 h.' },
-    { q: 'Häufigste Anaphylaxie-Auslöser bei Erwachsenen?', a: 'Insektengift und Medikamente.' },
+    { q: 'Welche Zeichen bedeuten bei Anaphylaxie Schweregrad III?', a: 'Schock, Bronchospasmus oder Larynxödem (vitale Bedrohung).' },
+    { q: 'Welches Medikament hilft bei Anaphylaxie zusätzlich, wenn der Patient Betablocker nimmt?', a: 'Glukagon.' },
+    { q: 'Nennen Sie ein Beispiel für eine allergische Typ-IV-Reaktion (Spättyp).', a: 'Kontaktekzem (z. B. Nickel), T-Zell-vermittelt, 24–72 h.' },
+    { q: 'Was löst bei Erwachsenen am häufigsten eine Anaphylaxie aus?', a: 'Insektengift und Medikamente.' },
     { q: 'Wann ist ein Prick-Test positiv?', a: 'Quaddel ≥ 3 mm nach 15 min (Positiv- und Negativkontrolle mitführen).' },
     { q: 'Wie viel ml sind 0,5 mg Adrenalin aus der 1-mg/ml-Ampulle?', a: '0,5 ml, unverdünnt i. m.' },
     { q: 'Warum löst erst der zweite Kontakt mit einem Allergen eine IgE-Reaktion aus?', a: 'Beim ersten Kontakt bildet der Körper nur IgE (Sensibilisierung). Erst beim nächsten Kontakt aktiviert das Allergen die Mastzellen.' },
-    { q: 'Warum wird Adrenalin nicht s. c. gegeben?', a: 'Es verengt die Hautgefäße und wird zu langsam aufgenommen.' },
+    { q: 'Warum gibt man Adrenalin bei Anaphylaxie nicht subkutan (s. c.)?', a: 'Es verengt die Hautgefäße und wird zu langsam aufgenommen.' },
     { q: 'Blass, schwitzig, Puls 45/min nach einer Injektion, keine Quaddeln – was ist es?', a: 'Eher eine vasovagale Synkope: hinlegen, Beine hoch. Bei Anaphylaxie ist der Puls meist schnell.' },
     { q: 'Warum dürfen Patienten mit Anaphylaxie nicht aufstehen?', a: 'Das Blut versackt in den weiten Beingefäßen. Das Herz bekommt kein Volumen mehr, der Kreislauf kann stillstehen.' },
-    { q: 'Stridor oder Giemen: Wo ist die Enge?', a: 'Stridor beim Einatmen: Kehlkopf. Giemen beim Ausatmen: Bronchien.' },
-    { q: 'Volumenbolus bei anaphylaktischem Schock (Erwachsene)?', a: '500–1000 ml balancierte Vollelektrolytlösung in etwa 5 Minuten, insgesamt oft 1–3 Liter.' }
+    { q: 'Stridor oder Giemen bei Anaphylaxie: Wo ist jeweils die Enge?', a: 'Stridor beim Einatmen: Kehlkopf. Giemen beim Ausatmen: Bronchien.' },
+    { q: 'Wie viel Volumen bekommt ein Erwachsener im anaphylaktischen Schock als Bolus?', a: '500–1000 ml balancierte Vollelektrolytlösung in etwa 5 Minuten, insgesamt oft 1–3 Liter.' }
   ],
   pruefung: [
     { q: 'Ein Patient entwickelt während einer Antibiotikainfusion Urtikaria, Atemnot und einen Blutdruckabfall. Was tun Sie?', a: 'Ich stoppe sofort die Infusion, rufe Hilfe und gehe nach ABCDE vor. Da eine Anaphylaxie mit Atemwegs- und Kreislaufbeteiligung vorliegt, gebe ich ohne Verzögerung 0,5 mg Adrenalin intramuskulär in den lateralen Oberschenkel und wiederhole es bei unzureichender Wirkung nach 5 Minuten. Ich lagere den Patienten flach mit erhöhten Beinen, gebe hoch dosiert Sauerstoff und einen raschen Bolus kristalloider Lösung über einen neuen Zugang. Bei Bronchospasmus inhaliert er Salbutamol. Erst danach gebe ich Antihistaminikum und Kortison und überwache ihn wegen möglicher biphasischer Reaktion stationär.' },

@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
 <tr><td>Unterdrückt (Chemotherapie, Rituximab)</td><td><b>Reaktivierung</b>: Das ruhende Virus vermehrt sich wieder</td></tr></table>
 <ul><li><b>HBV bleibt</b> als Ring im Zellkern und baut sich in die DNA ein. Leberkrebs (HCC) entsteht daher auch ohne Zirrhose.</li>
 <li><b>HCV</b> legt nichts im Kern ab, deshalb ist es heilbar.</li>
-<li><b>Chronisch</b> = über 6 Monate: Entzündung (Interface-Hepatitis)→ Fibrose → Zirrhose (F4) → HCC.</li>
+<li><b>Chronisch</b> = über 6 Monate: Entzündung (Interface-Hepatitis) → Fibrose → Zirrhose (F4) → HCC.</li>
 <li><b>HDV</b> leiht sich das HBsAg. Kommt es zu einer chronischen Hepatitis B dazu (Superinfektion), entsteht am schnellsten eine Zirrhose.</li>
 <li><b>Außerhalb der Leber</b> (Immunkomplexe): B → Panarteriitis nodosa; C → Kryoglobulinämie, Porphyria cutanea tarda.</li></ul>
 <p class="kt"><b>Merke:</b> HBV wird kontrolliert, HCV wird geheilt.</p>` },
@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
 <tr><td>Geimpft</td><td>−</td><td><b>−</b></td><td>−</td><td><b>+</b></td></tr>
 <tr><td>Diagnostisches Fenster</td><td>−</td><td>+</td><td><b>+</b></td><td>−</td></tr></table>
 <p>Nur Anti-HBc positiv: HBV-DNA bestimmen. Sie zeigt die Vermehrung sicherer als HBeAg, das manchen aktiven Varianten fehlt.</p>
-<p><b>Schritt 4 – Chronisch: Wie viel Fibrose?</b> Elastographie misst die Lebersteifigkeit, falsch hoch bei frischer Entzündung.Biopsie nur bei unklaren Befunden.</p>
+<p><b>Schritt 4 – Chronisch: Wie viel Fibrose?</b> Elastographie misst die Lebersteifigkeit, falsch hoch bei frischer Entzündung. Biopsie nur bei unklaren Befunden.</p>
 <p><b>Suchtest:</b> einmal ab 35 Jahren, in der Schwangerschaft (HBsAg), vor Rituximab, Chemotherapie oder starker Immunsuppression.</p>
 <p class="kt"><b>Merke:</b> HBsAg = infiziert, Anti-HBs = geschützt, Anti-HBc = Kontakt mit dem echten Virus.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
@@ -338,25 +338,25 @@ STUDY_CONTENT.add({
     'Murphy-Zeichen': 'Der Arzt drückt unter den rechten Rippenbogen, der Patient atmet ein. Stoppt er vor Schmerz, spricht das für eine Gallenblasenentzündung.'
   },
   flashcards: [
-    { q: 'Welches Hepatitisvirus ist ein DNA-Virus?', a: 'Hepatitis B.' },
-    { q: 'Marker einer akuten Hepatitis B?', a: 'HBsAg und Anti-HBc-IgM.' },
-    { q: 'Serologie nach erfolgreicher HBV-Impfung?', a: 'Nur Anti-HBs positiv (Anti-HBc negativ).' },
-    { q: 'Serologie bei ausgeheilter Hepatitis B?', a: 'HBsAg negativ, Anti-HBc positiv, Anti-HBs positiv.' },
+    { q: 'Welches Hepatitisvirus ist ein DNA-Virus?', a: 'Das Hepatitis-B-Virus (HBV).' },
+    { q: 'Welche Blutwerte (Marker) zeigen eine akute Hepatitis B an?', a: 'HBsAg und Anti-HBc-IgM.' },
+    { q: 'Welche Serologie hat man nach erfolgreicher Impfung gegen Hepatitis B?', a: 'Nur Anti-HBs positiv (Anti-HBc negativ).' },
+    { q: 'Welche Serologie hat man nach einer ausgeheilten Hepatitis B?', a: 'HBsAg negativ, Anti-HBc positiv, Anti-HBs positiv.' },
     { q: 'Ab wann gilt eine Hepatitis B als chronisch?', a: 'HBsAg-Nachweis > 6 Monate.' },
-    { q: 'Mittel der Wahl bei chronischer Hepatitis B?', a: 'Entecavir oder Tenofovir.' },
+    { q: 'Mit welchen Medikamenten behandelt man eine chronische Hepatitis B in erster Linie?', a: 'Entecavir oder Tenofovir.' },
     { q: 'Welcher Test beweist eine aktive Hepatitis C?', a: 'HCV-RNA (PCR).' },
-    { q: 'Therapie der Hepatitis C?', a: 'Pangenotypische DAA, z. B. Sofosbuvir/Velpatasvir 12 Wochen oder Glecaprevir/Pibrentasvir 8 Wochen.' },
-    { q: 'Definition der Heilung einer Hepatitis C?', a: 'SVR12: HCV-RNA 12 Wochen nach Therapieende nicht nachweisbar.' },
+    { q: 'Womit und wie lange behandelt man eine Hepatitis C?', a: 'Pangenotypische DAA, z. B. Sofosbuvir/Velpatasvir 12 Wochen oder Glecaprevir/Pibrentasvir 8 Wochen.' },
+    { q: 'Wann gilt eine Hepatitis C nach der Therapie als geheilt?', a: 'SVR12: HCV-RNA 12 Wochen nach Therapieende nicht nachweisbar.' },
     { q: 'Welche Virushepatitiden werden fäkal-oral übertragen?', a: 'Hepatitis A und E.' },
-    { q: 'Vorgehen beim Neugeborenen einer HBsAg-positiven Mutter?', a: 'Simultanimpfung (Impfstoff + Immunglobulin) innerhalb von 12 h nach Geburt.' },
-    { q: 'Welche Voraussetzung braucht Hepatitis D?', a: 'Gleichzeitige HBV-Infektion (HBsAg als Hülle).' },
-    { q: 'Warum ist HBcAg im Blut nicht messbar?', a: 'Es bleibt im Kern der Leberzelle; im Blut misst man nur den Antikörper Anti-HBc.' },
+    { q: 'Was bekommt das Neugeborene einer HBsAg-positiven Mutter, und wann?', a: 'Impfstoff und Hepatitis-B-Immunglobulin gleichzeitig (Simultanimpfung), innerhalb von 12 Stunden nach der Geburt.' },
+    { q: 'Welche Voraussetzung braucht das Hepatitis-D-Virus für eine Infektion?', a: 'Gleichzeitige HBV-Infektion (HBsAg als Hülle).' },
+    { q: 'Warum ist das Kern-Antigen des Hepatitis-B-Virus (HBcAg) im Blut nicht messbar?', a: 'Es bleibt im Kern der Leberzelle; im Blut misst man nur den Antikörper Anti-HBc.' },
     { q: 'Welcher Laborwert zeigt bei akuter Hepatitis die Gefahr am schnellsten?', a: 'Der INR – er zeigt die Syntheseleistung. Transaminasen zeigen nur den Zellschaden.' },
     { q: 'Was ist das diagnostische Fenster der Hepatitis B?', a: 'HBsAg ist schon negativ, Anti-HBs noch nicht positiv; nur Anti-HBc (mit IgM) weist die Infektion nach.' },
     { q: 'Warum werden Neugeborene mit Hepatitis B meist chronisch krank?', a: 'Ihre unreife Abwehr greift die infizierten Leberzellen nicht an – das Virus bleibt (etwa 90 %).' },
     { q: 'Ab wann behandelt man eine akute Hepatitis B antiviral?', a: 'Bei gestörter Lebersynthese (INR ≥ 1,5): sofort Entecavir oder Tenofovir, Transplantationszentrum informieren.' },
-    { q: 'Nadelstich, aktuelles Anti-HBs 45 IE/l – was tun?', a: 'Eine Impfdosis, kein Immunglobulin (10–99 IE/l).' },
-    { q: 'Welche Statine sind unter Glecaprevir/Pibrentasvir verboten?', a: 'Atorvastatin und Simvastatin.' },
+    { q: 'Sie sind gegen Hepatitis B geimpft und stechen sich an einer Nadel. Ihr Anti-HBs ist jetzt 45 IE/l. Was bekommen Sie?', a: 'Eine Impfdosis, kein Immunglobulin (10–99 IE/l).' },
+    { q: 'Welche Statine sind unter der Hepatitis-C-Therapie mit Glecaprevir/Pibrentasvir verboten?', a: 'Atorvastatin und Simvastatin.' },
     { q: 'Was müssen Sie vor Beginn einer HBV-Therapie mit Entecavir oder Tenofovir ausschließen?', a: 'Eine HIV-Infektion – sonst entstehen durch die Einzeltherapie resistente HI-Viren.' }
   ],
   pruefung: [
@@ -383,7 +383,7 @@ STUDY_CONTENT.add({
     }
   },
   mcqs: [
-    { q: 'Serologie: HBsAg negativ, Anti-HBs positiv, Anti-HBc negativ. Was liegt vor?', options: ['Akute Hepatitis B', 'Chronische Hepatitis B', 'Ausgeheilte Hepatitis B', 'Zustand nach Hepatitis-B-Impfung', 'Okkulte HBV-Infektion'], answer: 3, explain: 'D richtig: Nur Anti-HBs positiv = Impfantwort, denn der Impfstoff enthält nur die Virushülle. A falsch: HBsAg und Anti-HBc-IgM wären positiv. B falsch: HBsAg wäre länger als 6 Monate positiv. C falsch: Dann wäre zusätzlich Anti-HBc positiv. E falsch: Bei okkulter Infektion ist meist Anti-HBc positiv und HBV-DNA in kleiner Menge da. Merkhilfe: Anti-HBc bekommt nur, wer das echte Virus getroffen hat.' },
+    { q: 'Eine Hepatitis-B-Serologie zeigt: HBsAg negativ, Anti-HBs positiv, Anti-HBc negativ. Was liegt vor?', options: ['Akute Hepatitis B', 'Chronische Hepatitis B', 'Ausgeheilte Hepatitis B', 'Zustand nach Hepatitis-B-Impfung', 'Okkulte HBV-Infektion'], answer: 3, explain: 'D richtig: Nur Anti-HBs positiv = Impfantwort, denn der Impfstoff enthält nur die Virushülle. A falsch: HBsAg und Anti-HBc-IgM wären positiv. B falsch: HBsAg wäre länger als 6 Monate positiv. C falsch: Dann wäre zusätzlich Anti-HBc positiv. E falsch: Bei okkulter Infektion ist meist Anti-HBc positiv und HBV-DNA in kleiner Menge da. Merkhilfe: Anti-HBc bekommt nur, wer das echte Virus getroffen hat.' },
     { q: 'Welche Aussage zur Hepatitis C ist richtig?', options: ['Es gibt eine wirksame Impfung', 'Anti-HCV positiv beweist eine aktive Infektion', 'Die Therapie erfolgt heute interferonfrei mit DAA', 'Hepatitis C chronifiziert nur selten'], answer: 2, explain: 'C richtig: Zwei direkt wirksame Mittel heilen über 95 %. A falsch: Eine Impfung gibt es nur gegen A und B (und damit D). B falsch: Anti-HCV bleibt nach Ausheilung positiv, beweisend ist die HCV-RNA. D falsch: 50–85 % werden chronisch. Merkhilfe: C wie „chronisch“.' },
     { q: 'Ein 28-Jähriger hat seit einer Woche eine akute Hepatitis B. ALT gestern 3.100 U/l, heute 900 U/l; INR gestern 1,3, heute 1,9. Er ist schläfrig. Wie deuten Sie das?', options: ['Besserung, weil die ALT fällt', 'Beginnendes akutes Leberversagen', 'Normale Müdigkeit bei Hepatitis', 'Übergang in eine chronische Hepatitis', 'Laborfehler, Kontrolle in einer Woche'], answer: 1, explain: 'B richtig: INR ≥ 1,5 plus Bewusstseinsstörung = akutes Leberversagen → Intensivstation, antivirale Therapie, Transplantationszentrum. A falsch: Die ALT fällt, weil kaum noch Leberzellen da sind. C falsch: Müdigkeit ist häufig, Schläfrigkeit mit steigendem INR nicht. D falsch: Chronisch heißt über 6 Monate. E falsch: Eine Woche warten kann tödlich sein. Merkhilfe: Der INR sagt die Wahrheit, nicht die ALT.' },
     { q: 'Sie stechen sich an der Kanüle eines HBsAg-positiven Patienten. Sie sind geimpft, der letzte Titer ist 14 Jahre alt. Anti-HBs heute: 6 IE/l. Was ist richtig?', options: ['Nichts, denn Sie sind geimpft', 'Nur eine Impfdosis', 'Impfdosis und Hepatitis-B-Immunglobulin innerhalb von 48 Stunden', 'Entecavir für vier Wochen', 'Nur Kontrolle in drei Monaten'], answer: 2, explain: 'C richtig: Unter 10 IE/l bei positiver Quelle → aktiv und passiv schützen. A falsch: Das gilt nur bei dokumentiertem Anti-HBs ≥ 100 IE/l in den letzten 10 Jahren. B falsch: Die Impfung allein genügt bei 10–99 IE/l. D falsch: Virusmittel sind keine Standardprophylaxe nach Stich. E falsch: Dann ist das Zeitfenster vorbei. Merkhilfe: 100 nichts, 10–99 Impfung, unter 10 beides.' },

@@ -231,25 +231,25 @@ STUDY_CONTENT.add({
     'Lebendimpfstoff': 'Impfung mit abgeschwächten, noch vermehrungsfähigen Erregern, zum Beispiel gegen Masern. Bei Schwangeren und stark Immungeschwächten nicht erlaubt, weil sie krank machen könnte.'
   },
   flashcards: [
-    { q: 'In welcher Frist erfolgt die namentliche Meldung?', a: 'Unverzüglich, spätestens innerhalb von 24 Stunden.' },
-    { q: 'An wen geht die namentliche Meldung?', a: 'An das für den Aufenthalt des Patienten zuständige Gesundheitsamt.' },
+    { q: 'In welcher Frist muss der Arzt eine Krankheit nach dem Infektionsschutzgesetz (IfSG) namentlich melden?', a: 'Unverzüglich, spätestens innerhalb von 24 Stunden.' },
+    { q: 'An wen geht die namentliche Meldung einer Infektionskrankheit?', a: 'An das für den Aufenthalt des Patienten zuständige Gesundheitsamt.' },
     { q: 'Welcher Paragraf listet die vom Arzt zu meldenden Krankheiten?', a: '§ 6 IfSG.' },
-    { q: 'Welcher Paragraf regelt die Labormeldungen?', a: '§ 7 IfSG.' },
+    { q: 'Welcher Paragraf regelt, welche Erregernachweise das Labor meldet?', a: '§ 7 IfSG.' },
     { q: 'Wie wird HIV gemeldet?', a: 'Nichtnamentlich durch das Labor direkt an das RKI (§ 7 Abs. 3, § 10 IfSG).' },
     { q: 'Ist schon der Verdacht auf Masern meldepflichtig?', a: 'Ja – Verdacht, Erkrankung und Tod.' },
     { q: 'Was ist bei Tuberkulose meldepflichtig?', a: 'Erkrankung und Tod an behandlungsbedürftiger TB sowie Therapieverweigerung oder -abbruch bei Lungentuberkulose.' },
     { q: 'Wann ist eine akute Gastroenteritis meldepflichtig?', a: 'Bei Tätigkeit im Lebensmittelbereich oder ≥ 2 Fällen mit wahrscheinlichem epidemischem Zusammenhang.' },
     { q: 'Wohin wird ein Impfschadenverdacht gemeldet?', a: 'An das Gesundheitsamt (Weiterleitung an das Paul-Ehrlich-Institut).' },
-    { q: 'Welche Besonderheit hat Bayern?', a: 'Meldepflicht für Lyme-Borreliose per Landesverordnung (nichtnamentlich, durch den Arzt).' },
-    { q: 'Was bedeutet duales Meldesystem?', a: 'Arzt (§ 6) und Labor (§ 7) melden unabhängig voneinander.' },
+    { q: 'Welche zusätzliche Infektionskrankheit ist in Bayern meldepflichtig, und wie?', a: 'Die Lyme-Borreliose, per Landesverordnung (nichtnamentlich, durch den Arzt).' },
+    { q: 'Was bedeutet „duales Meldesystem“ bei Infektionskrankheiten?', a: 'Arzt (§ 6) und Labor (§ 7) melden unabhängig voneinander.' },
     { q: 'Ist ein asymptomatischer Meningokokken-Nachweis im Rachen meldepflichtig?', a: 'Nein, nur Meningitis/Sepsis (bereits der Verdacht).' },
     { q: 'Warum wartet der Arzt mit der Meldung nicht auf das Labor?', a: 'Eine Kultur dauert Tage. In dieser Zeit könnten sich weitere Menschen anstecken; ein widerlegter Verdacht wird einfach nachgemeldet.' },
     { q: 'Was tun Sie, wenn für die Meldung noch Angaben fehlen, z. B. der Impfstatus?', a: 'Trotzdem fristgerecht melden und die Angabe nachreichen.' },
     { q: 'Wie werden zwei zusammenhängende Krankenhausinfektionen gemeldet?', a: 'Namentlich an das Gesundheitsamt, spätestens nach 24 Stunden (§ 6 Abs. 3 IfSG; früher ohne Namen).' },
-    { q: 'Unterschied zwischen § 34 und § 42 IfSG?', a: '§ 34: Verbot, Kita oder Schule zu besuchen oder dort zu arbeiten. § 42: Tätigkeitsverbot mit Lebensmitteln.' },
+    { q: 'Was ist der Unterschied zwischen § 34 und § 42 Infektionsschutzgesetz (IfSG)?', a: '§ 34: Verbot, Kita oder Schule zu besuchen oder dort zu arbeiten. § 42: Tätigkeitsverbot mit Lebensmitteln.' },
     { q: 'Was müssen Sie tun, wenn sich ein gemeldeter Verdacht nicht bestätigt?', a: 'Dem Gesundheitsamt auch das mitteilen und die Isolierung aufheben.' },
     { q: 'Ab wann gilt eine C.-difficile-Infektion als „schwer“ und damit meldepflichtig?', a: 'Aufnahme wegen ambulant erworbener Infektion, Intensivstation, Operation oder Tod innerhalb von 30 Tagen.' },
-    { q: 'Eine ungeschützte Schwangere hatte Kontakt mit Masern. Impfen?', a: 'Nein, MMR ist ein Lebendimpfstoff. Sie erhält Immunglobuline, möglichst innerhalb von 6 Tagen.' }
+    { q: 'Eine Schwangere ohne Masernschutz hatte Kontakt mit Masern. Dürfen Sie sie impfen?', a: 'Nein, MMR ist ein Lebendimpfstoff. Sie erhält Immunglobuline, möglichst innerhalb von 6 Tagen.' }
   ],
   pruefung: [
     { q: 'Sie haben einen Patienten mit Verdacht auf Meningokokken-Meningitis. Was müssen Sie melden und was tun Sie noch?', a: 'Bereits der Verdacht auf eine Meningokokken-Meningitis oder -Sepsis ist nach § 6 IfSG namentlich meldepflichtig. Ich melde unverzüglich, spätestens innerhalb von 24 Stunden, an das für den Patienten zuständige Gesundheitsamt, idealerweise telefonisch vorab. Gleichzeitig isoliere ich den Patienten bis 24 Stunden nach Beginn einer wirksamen Antibiose und beginne nach Abnahme der Blutkulturen sofort mit Ceftriaxon. Das Gesundheitsamt ermittelt die engen Kontaktpersonen, die eine Chemoprophylaxe erhalten. Eine Einwilligung des Patienten brauche ich für die Meldung nicht.' },

@@ -66,7 +66,7 @@ STUDY_CONTENT.add({
 <li><b>Herz und Hals:</b> Puls eine Minute tasten, Herz und Karotiden abhören, Blutdruck an beiden Armen messen. Eine Seitendifferenz lässt an Aortendissektion denken.</li></ol>
 <p>Ein niedriger NIHSS heißt nicht harmlos: Eine reine Aphasie ergibt wenige Punkte und beendet doch viele Berufe.</p>
 <p class="kt"><b>Merke:</b> Erst Blutzucker, dann FAST und NIHSS, dann sofort ins CT. Der vollständige Status folgt später.</p>` },
-    { h: '7. Diagnostik', html: `<ol><li><b>Nativ-CT (ohne Kontrastmittel):</b> Blutung ist hell. Ein früher Infarkt ist oft unsichtbar. Ein normales CT bestätigt also den Verdacht, es widerlegt ihn nicht. Ziel: Beginn in 25 Minuten.</li>
+    { h: '7. Diagnostik', html: `<ol><li><b>Nativ-CT (ohne Kontrastmittel):</b> Blutung ist hell. Ein früher Infarkt ist oft unsichtbar. Ein normales CT schließt also die Blutung aus, nicht den Infarkt. Ziel: Beginn in 25 Minuten.</li>
 <li><b>CT-Angiographie</b> direkt danach: Ist ein großes Gefäß verschlossen? Dann kommt die Thrombektomie infrage. Nicht auf das Kreatinin warten.</li>
 <li><b>CT-Perfusion oder MRT</b> bei unklarem Beginn oder spätem Eintreffen: Gibt es noch Penumbra?</li>
 <li><b>Labor:</b> Blutbild, Gerinnung, Elektrolyte, Kreatinin, Troponin. Die Lyse wartet nur auf den Blutzucker, bei Blutverdünnern oder Blutungsneigung auch auf die Gerinnung.</li></ol>
@@ -302,27 +302,27 @@ STUDY_CONTENT.add({
     'Fibrinogen': 'Gerinnungsfaktor, aus dem das Fibrinnetz entsteht. Die Lyse verbraucht ihn. Ist er bei einer Blutung zu niedrig, wird er ersetzt.'
   },
   flashcards: [
-    { q: 'Zeitfenster der i.v. Thrombolyse?', a: 'Bis 4,5 h nach Symptombeginn (bei unklarem Beginn: DWI-FLAIR-Mismatch im MRT).' },
-    { q: 'Dosis Alteplase beim Schlaganfall?', a: '0,9 mg/kg KG, max. 90 mg; 10 % Bolus, 90 % über 60 min.' },
-    { q: 'Blutdruckgrenze vor Lyse?', a: '< 185/110 mmHg; danach 24 h < 180/105 mmHg.' },
-    { q: 'Ab welchem Blutdruck senkt man ohne Lyse in der Akutphase?', a: 'Erst ab > 220/120 mmHg, langsam.' },
-    { q: 'Zeitfenster der Thrombektomie?', a: 'Vordere Zirkulation bis 6 h, mit Mismatch-Bildgebung bis 24 h; Basilaris bis 24 h.' },
-    { q: 'Leitsymptome des Mediainfarkts?', a: 'Kontralaterale brachiofazial betonte Hemiparese, Aphasie (dominant) bzw. Neglect (nicht dominant).' },
-    { q: 'Was ist ein Stroke mimic, den man immer zuerst ausschließt?', a: 'Hypoglykämie – Blutzucker messen.' },
-    { q: 'DAPT nach Minor Stroke – wie lange?', a: 'ASS + Clopidogrel 21 Tage, dann Monotherapie.' },
+    { q: 'Bis wann nach Symptombeginn ist beim Hirninfarkt eine i.v. Thrombolyse möglich?', a: 'Bis 4,5 h nach Symptombeginn (bei unklarem Beginn: DWI-FLAIR-Mismatch im MRT).' },
+    { q: 'Wie dosieren Sie Alteplase beim ischämischen Schlaganfall?', a: '0,9 mg/kg KG, max. 90 mg; 10 % Bolus, 90 % über 60 min.' },
+    { q: 'Unter welchem Wert muss der Blutdruck vor und nach der Lyse beim Schlaganfall liegen?', a: 'Vor der Lyse < 185/110 mmHg; danach 24 h < 180/105 mmHg.' },
+    { q: 'Ab welchem Blutdruck senkt man beim akuten Hirninfarkt ohne Lyse?', a: 'Erst ab > 220/120 mmHg, langsam.' },
+    { q: 'Bis wann ist beim Hirninfarkt eine mechanische Thrombektomie möglich?', a: 'Vordere Zirkulation bis 6 h, mit Mismatch-Bildgebung bis 24 h; Basilaris bis 24 h.' },
+    { q: 'Was sind die Leitsymptome eines Mediainfarkts?', a: 'Kontralaterale brachiofazial betonte Hemiparese, Aphasie (dominant) bzw. Neglect (nicht dominant).' },
+    { q: 'Welchen Nachahmer eines Schlaganfalls (Stroke mimic) schließen Sie immer zuerst aus?', a: 'Hypoglykämie – Blutzucker messen.' },
+    { q: 'Wie lange gibt man nach einem leichten Schlaganfall (Minor Stroke) zwei Plättchenhemmer (DAPT)?', a: 'ASS + Clopidogrel 21 Tage, dann Monotherapie.' },
     { q: 'Wann operiert man eine symptomatische Karotisstenose?', a: 'Ab 50 % (NASCET), möglichst innerhalb von 2 Wochen nach dem Ereignis.' },
-    { q: 'Thrombolyse bei Wake-up-Stroke möglich?', a: 'Ja, mit DWI-FLAIR-Mismatch im MRT oder Perfusions-Mismatch (bis ca. 9 h, off-label).' },
+    { q: 'Ist eine Thrombolyse möglich, wenn der Patient mit den Ausfällen aufwacht (Wake-up-Stroke)?', a: 'Ja, mit DWI-FLAIR-Mismatch im MRT oder Perfusions-Mismatch (bis ca. 9 h, off-label).' },
     { q: 'Was ist eine Amaurosis fugax?', a: 'Sekundenlange einseitige Erblindung = retinale TIA, meist bei Stenose der A. carotis interna → Notfallabklärung.' },
-    { q: 'Therapie des malignen Mediainfarkts?', a: 'Dekompressive Hemikraniektomie innerhalb von 48 h.' },
+    { q: 'Wie behandelt man einen malignen Mediainfarkt?', a: 'Dekompressive Hemikraniektomie innerhalb von 48 h.' },
     { q: 'Was zeigt das Nativ-CT in den ersten Stunden eines Infarkts?', a: 'Oft nichts oder nur Frühzeichen (verstrichene Mark-Rinden-Grenze, hyperdenses Mediazeichen); sicher hypodens nach ca. 12–24 h.' },
     { q: 'Was ist die Penumbra?', a: 'Minderdurchblutetes, funktionsloses, aber noch lebendes Gewebe um den Infarktkern – das Ziel der Akuttherapie.' },
     { q: 'Warum lässt man den Blutdruck beim Infarkt ohne Lyse erhöht?', a: 'Die Penumbra wird nur noch über Umgehungsgefäße versorgt und braucht den Druck.' },
-    { q: 'Welche zwei Fragen klären Sie bei Schlaganfallverdacht zuerst?', a: 'Wann zuletzt sicher gesund gesehen? Blutverdünner, und wann zuletzt eingenommen?' },
+    { q: 'Welche zwei Fragen klären Sie bei Schlaganfallverdacht zuerst?', a: 'Wann waren Sie zuletzt sicher gesund? Nehmen Sie Blutverdünner, und wann zuletzt?' },
     { q: 'Wie unterscheiden Sie Aphasie und Dysarthrie?', a: 'Aphasie: Die Sprache selbst ist gestört (Wortfindung, Verstehen). Dysarthrie: Nur die Aussprache ist undeutlich.' },
-    { q: 'Wann darf nach der Lyse mit ASS begonnen werden?', a: 'Nach 24 Stunden, wenn das Kontroll-CT keine Blutung zeigt.' },
-    { q: 'Patientin wird unter laufender Lyse schläfrig und erbricht – erster Schritt?', a: 'Lyse stoppen, dann sofort Nativ-CT (Verdacht auf Hirnblutung).' },
-    { q: 'Dosis Tenecteplase beim Schlaganfall?', a: '0,25 mg/kg KG als Einmalbolus, max. 25 mg.' },
-    { q: 'Langfristiges Blutdruckziel nach Schlaganfall?', a: '< 140/90 mmHg; bei guter Verträglichkeit systolisch 120–130 mmHg.' }
+    { q: 'Wann darf nach einer Lyse beim Hirninfarkt mit ASS begonnen werden?', a: 'Nach 24 Stunden, wenn das Kontroll-CT keine Blutung zeigt.' },
+    { q: 'Eine Patientin wird unter laufender Lyse schläfrig und erbricht. Was ist Ihr erster Schritt?', a: 'Lyse stoppen, dann sofort Nativ-CT (Verdacht auf Hirnblutung).' },
+    { q: 'Wie dosieren Sie Tenecteplase beim ischämischen Schlaganfall?', a: '0,25 mg/kg KG als Einmalbolus, max. 25 mg.' },
+    { q: 'Welches Blutdruckziel gilt langfristig nach einem Schlaganfall?', a: '< 140/90 mmHg; bei guter Verträglichkeit systolisch 120–130 mmHg.' }
   ],
 
   pruefung: [

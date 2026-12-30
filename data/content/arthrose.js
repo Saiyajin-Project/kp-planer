@@ -258,24 +258,24 @@ STUDY_CONTENT.add({
     'Cefazolin': 'Antibiotikum, das einmal kurz vor dem Schnitt gegeben wird. Es muss im Gewebe sein, bevor Hautkeime in die Wunde gelangen.'
   },
   flashcards: [
-    { q: 'Vier radiologische Arthrosezeichen?', a: 'Gelenkspaltverschmälerung, subchondrale Sklerose, Osteophyten, Geröllzysten.' },
-    { q: 'Typischer Frühschmerz bei Arthrose?', a: 'Anlaufschmerz (nach Ruhe), dann Belastungs- und Ermüdungsschmerz.' },
+    { q: 'Welche vier Zeichen zeigt das Röntgenbild bei Arthrose?', a: 'Gelenkspaltverschmälerung, subchondrale Sklerose, Osteophyten, Geröllzysten.' },
+    { q: 'Welcher Schmerz ist typisch für eine beginnende Arthrose?', a: 'Anlaufschmerz (nach Ruhe), dann Belastungs- und Ermüdungsschmerz.' },
     { q: 'Welche Bewegung ist bei Koxarthrose zuerst eingeschränkt?', a: 'Die Innenrotation.' },
     { q: 'Warum klagen Patienten mit Koxarthrose oft über Knieschmerz?', a: 'Schmerzausstrahlung über den N. obturatorius in das Knie.' },
-    { q: 'Auf welcher Seite trägt man den Gehstock?', a: 'Auf der gesunden (kontralateralen) Seite.' },
-    { q: 'Genu varum führt zu welcher Arthrose?', a: 'Medialer Gonarthrose.' },
-    { q: 'Wann zementierte Hüft-TEP?', a: 'Bei älteren Patienten bzw. schlechter Knochenqualität (sofortige Vollbelastung).' },
-    { q: 'Häufigste Spätkomplikation nach Endoprothese?', a: 'Aseptische Lockerung.' },
-    { q: 'Dauer der Thromboseprophylaxe nach Hüft-TEP?', a: '28–35 Tage (Knie-TEP 10–14 Tage).' },
-    { q: 'Heberden- vs. Bouchard-Arthrose?', a: 'Heberden = DIP-Gelenke, Bouchard = PIP-Gelenke.' },
+    { q: 'Auf welcher Seite trägt man bei Hüft- oder Kniearthrose den Gehstock?', a: 'Auf der gesunden (kontralateralen) Seite.' },
+    { q: 'Zu welcher Form der Kniearthrose führt ein Genu varum (O-Bein)?', a: 'Zur medialen Gonarthrose (Innenseite des Knies).' },
+    { q: 'Bei wem verankert man eine Hüft-TEP mit Zement?', a: 'Bei älteren Patienten bzw. schlechter Knochenqualität (sofortige Vollbelastung).' },
+    { q: 'Was ist die häufigste Spätkomplikation nach einer Endoprothese (Kunstgelenk)?', a: 'Aseptische Lockerung.' },
+    { q: 'Wie lange dauert die Thromboseprophylaxe nach einer Hüft-TEP?', a: '28–35 Tage (Knie-TEP 10–14 Tage).' },
+    { q: 'Welche Fingergelenke sind bei Heberden-, welche bei Bouchard-Arthrose betroffen?', a: 'Heberden: Endgelenke (DIP). Bouchard: Mittelgelenke (PIP).' },
     { q: 'Warum heilt Gelenkknorpel schlecht?', a: 'Er hat keine Blutgefäße und wird nur über die Gelenkflüssigkeit ernährt. Bewegung pumpt sie hinein.' },
     { q: 'Woher kommt der Schmerz, wenn Knorpel keine Nerven hat?', a: 'Aus Knochen unter dem Knorpel, Kapsel, Gelenkinnenhaut und Muskeln.' },
     { q: 'Warum röntgt man das Knie bei Gonarthrose im Stehen?', a: 'Erst unter Körpergewicht zeigt sich, wie schmal der Gelenkspalt wirklich ist.' },
-    { q: 'Voraussetzungen für eine Hüft- oder Knie-TEP bei Arthrose?', a: 'Kellgren-Lawrence 3–4, mindestens 3 Monate Schmerz und erfolglose konservative Therapie, eingeschränkte Lebensqualität, hoher Leidensdruck.' },
+    { q: 'Welche Voraussetzungen gelten für eine Hüft- oder Knie-TEP bei Arthrose?', a: 'Kellgren-Lawrence 3–4, mindestens 3 Monate Schmerz und erfolglose konservative Therapie, eingeschränkte Lebensqualität, hoher Leidensdruck.' },
     { q: 'Wie lange nach einer Kortisonspritze ins Gelenk wartet man mit der Prothese?', a: 'Mindestens 6 Wochen, besser 3 Monate, weil das Infektionsrisiko erhöht ist.' },
     { q: 'Welche Schmerzmittel gibt man bei Gonarthrose nicht routinemäßig?', a: 'Paracetamol und schwache Opioide; starke Opioide werden gar nicht empfohlen (Leitlinie Gonarthrose 2025).' },
     { q: 'Was tun, bevor man bei Verdacht auf Protheseninfekt ein Antibiotikum gibt?', a: 'Gelenk punktieren und Kulturen gewinnen. Ausnahme: septischer Patient, dann keine Verzögerung.' },
-    { q: 'Hüfterkrankung beim übergewichtigen Jugendlichen mit Leisten- oder Knieschmerz?', a: 'Epiphysiolysis capitis femoris: Hüfte in zwei Ebenen röntgen, nicht mehr belasten, Operation.' },
+    { q: 'Welche Hüfterkrankung vermuten Sie beim übergewichtigen Jugendlichen mit Leisten- oder Knieschmerz, und was tun Sie?', a: 'Epiphysiolysis capitis femoris: Hüfte in zwei Ebenen röntgen, nicht mehr belasten, Operation.' },
     { q: 'Was zeigt das Drehmann-Zeichen?', a: 'Beim Beugen weicht die Hüfte in die Außenrotation aus, typisch für die Epiphysiolysis capitis femoris.' }
   ],
   pruefung: [
@@ -289,13 +289,13 @@ STUDY_CONTENT.add({
   fall: {
     titel: 'Knieschmerz, aber das Knie ist gesund',
     grund: 'Herr M., 66 Jahre, wird vom Hausarzt in die orthopädische Sprechstunde der Klinik überwiesen: „Therapieresistente Knieschmerzen rechts“.',
-    anamnese: '„Seit wann haben Sie Schmerzen?“ – seit etwa einem Jahr, langsam schlimmer. „Zeigen Sie mir bitte genau, wo.“ – vorn am rechten Knie, aber auch in der Leiste. „Wie sind die ersten Schritte am Morgen?“ – steif, nach zehn Minuten besser. „Wie weit können Sie gehen?“ – noch 300 Meter. „Können Sie Socken anziehen?“ – nur mit Hilfe. „Wachen Sie nachts auf?“ – fast jede Nacht. „Was haben Sie versucht?“ – sechs Monate Physiotherapie, Ibuprofen, fünf Kilogramm abgenommen. „Fieber, Unfall, Kortison?“ – nein. „Hatten Sie eine Spritze ins Gelenk?“ – vor zwei Wochen ins Knie, ohne Wirkung. Diabetes mellitus Typ 2, Bluthochdruck, 20 Zigaretten täglich.',
+    anamnese: '„Seit wann haben Sie Schmerzen?“ – seit etwa einem Jahr, langsam schlimmer. „Zeigen Sie mir bitte genau, wo.“ – vorn am rechten Knie, aber auch in der Leiste. „Wie sind die ersten Schritte am Morgen?“ – steif, nach zehn Minuten besser. „Wie weit können Sie gehen?“ – noch 300 Meter. „Können Sie Socken anziehen?“ – nur mit Hilfe. „Wachen Sie nachts auf?“ – fast jede Nacht. „Was haben Sie versucht?“ – sechs Monate Physiotherapie, Ibuprofen, fünf Kilogramm abgenommen. „Fieber, Unfall, Kortisontabletten?“ – nein. „Hatten Sie eine Spritze ins Gelenk?“ – vor zwei Wochen ins Knie, ohne Wirkung. Diabetes mellitus Typ 2, Bluthochdruck, 20 Zigaretten täglich.',
     befunde: 'Blutdruck 142/84 mmHg, Puls 74/min, Temperatur 36,5 °C, BMI 29 kg/m². Er hinkt rechts. Knie rechts: kein Erguss, Bänder fest, frei beweglich, kein Druckschmerz. Hüfte rechts: Leistendruckschmerz, Beugung bis 90°, Außen-/Innenrotation 20/0/0 mit Leistenschmerz, links 40/0/30. Thomas-Handgriff rechts positiv mit 15° Beugekontraktur. Fußpulse kräftig, Kraft und Gefühl normal.',
     diagnostik: 'Röntgen Knie rechts im Stehen: altersentsprechend. Beckenübersicht und Lauenstein-Aufnahme: rechts Gelenkspalt oben fast aufgehoben, Sklerose, Geröllzysten, Osteophyten, also Kellgren-Lawrence 4; links Grad 1. Blutbild normal, CRP 2 mg/l, Kreatinin 1,0 mg/dl, HbA1c 8,9 %.',
     loesung: {
       vorstellung: 'Ich möchte Ihnen Herrn M., 66 Jahre, vorstellen, der wegen seit einem Jahr zunehmender Schmerzen im rechten Knie und in der Leiste überwiesen wurde. Er hat Anlauf-, Belastungs- und Nachtschmerz und kann nur noch 300 Meter gehen. Das Knie ist klinisch und radiologisch unauffällig. Die Innenrotation der rechten Hüfte ist aufgehoben und schmerzhaft, es besteht eine Beugekontraktur von 15 Grad. Das Röntgen zeigt alle vier Arthrosezeichen, Kellgren-Lawrence Grad 4. Meine Diagnose ist eine fortgeschrittene Koxarthrose rechts mit Schmerzausstrahlung in das Knie. Nach sechs Monaten erfolgloser konservativer Therapie empfehle ich eine Hüft-TEP, vorher aber eine bessere Blutzuckereinstellung und einen Rauchstopp.',
       diagnose: 'Primäre Koxarthrose rechts, Kellgren-Lawrence Grad 4, mit fortgeleitetem Knieschmerz und Beugekontraktur.',
-      ddx: 'Gonarthrose: Knie klinisch und im Röntgen unauffällig. Hüftkopfnekrose: kein Kortison, Kopf nicht eingebrochen. Septische Arthritis: kein Fieber, CRP normal. Lumbale Wurzelreizung: Kraft und Gefühl normal, Schmerz durch Hüftbewegung auslösbar. pAVK: Er raucht und hat Diabetes, aber die Fußpulse sind kräftig und der Schmerz beginnt mit dem ersten Schritt.',
+      ddx: 'Gonarthrose: Knie klinisch und im Röntgen unauffällig. Hüftkopfnekrose: keine Kortisontabletten, Kopf nicht eingebrochen. Septische Arthritis: kein Fieber, CRP normal. Lumbale Wurzelreizung: Kraft und Gefühl normal, Schmerz durch Hüftbewegung auslösbar. pAVK: Er raucht und hat Diabetes, aber die Fußpulse sind kräftig und der Schmerz beginnt mit dem ersten Schritt.',
       vorgehen: '1. Knie und Hüfte untersuchen, weil die Hüfte in das Knie ausstrahlt. Die aufgehobene Innenrotation führt zur Diagnose. 2. Beckenübersicht und zweite Ebene anordnen. 3. Kriterien prüfen: Grad 4, über drei Monate Schmerz und Therapie, eingeschränkter Alltag, hoher Leidensdruck. Alle sind erfüllt. 4. Risiken suchen: HbA1c 8,9 % und Rauchen erhöhen die Gefahr von Infektion und Wundheilungsstörung. 5. Fall dem Oberarzt vorstellen; gemeinsame Entscheidung: Operation in etwa drei Monaten, nicht sofort. 6. Auf die Zweitmeinung hinweisen. 7. Dokumentieren: Gehstrecke, Bewegungsmaße, Fußpulse, bisherige Therapie und Aufklärung.',
       therapie: 'Bis zur Operation: Gehstock links, Physiotherapie, Ibuprofen 400 mg bei Bedarf bis dreimal täglich mit Pantoprazol 20 mg, Blutdruck und Kreatinin kontrollieren. Der Hausarzt stellt den Diabetes ein (Ziel HbA1c unter 8 %), Rauchstopp mindestens einen Monat vorher. Dann Hüft-TEP; zementfrei, wenn der Knochen fest ist. Cefazolin 2 g i. v. vor dem Schnitt. Aufstehen am Operationstag, Kontrolle von Durchblutung, Motorik, Sensibilität und Hb. Enoxaparin 4.000 IE s. c. täglich für 28–35 Tage bei normaler Nierenfunktion. Er lernt, tiefe Beugung mit Drehung nach innen zu vermeiden. Der Sozialdienst meldet die Anschlussrehabilitation an; der Arztbrief nennt Implantat, Belastung und Ende der Prophylaxe.'
     }

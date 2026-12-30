@@ -221,7 +221,7 @@ STUDY_CONTENT.add({
     { q: 'Warum reicht die Frage „Haben Sie verstanden?“ nicht?', a: 'Fast alle sagen aus Scham oder Höflichkeit Ja. Besser den Inhalt mit eigenen Worten erklären lassen.' },
     { q: 'Welches Wort gehört in die Todesnachricht?', a: '„Gestorben“ oder „tot“. Umschreibungen wie „eingeschlafen“ können falsch verstanden werden.' },
     { q: 'Was tun Sie direkt nach der schlechten Nachricht?', a: 'Schweigen, da bleiben, das Gefühl zulassen. Weitere Informationen erst danach.' },
-    { q: 'Ein Angehöriger schreit auf dem Flur. Erster Schritt?', a: 'In einen ruhigen Raum bitten und ausreden lassen. Bei Drohung Abstand, gehen, Hilfe holen.' },
+    { q: 'Ein Angehöriger schreit auf dem Flur. Was ist Ihr erster Schritt?', a: 'In einen ruhigen Raum bitten und ausreden lassen. Bei Drohung Abstand, gehen, Hilfe holen.' },
     { q: 'Was gehört in den ersten Satz beim Anruf beim Oberarzt?', a: 'Name, Station und das Problem.' },
     { q: 'Warum wiederholt man eine mündliche Anordnung laut?', a: 'Hörfehler fallen sofort auf, zum Beispiel 15 statt 50 mg.' },
     { q: 'Was gehört in jede schriftliche Medikamentenanordnung?', a: 'Patient, Mittel, Dosis, Weg, Zeit, Unterschrift; bei Bedarf auch Grund, Abstand und Höchstdosis.' },

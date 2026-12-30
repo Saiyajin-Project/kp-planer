@@ -169,7 +169,7 @@ STUDY_CONTENT.add({
       'Influenzaviren A und B (Orthomyxoviridae, segmentiertes RNA-Genom); C klinisch unbedeutend',
       'Influenza A: Subtypen nach Hämagglutinin (H) und Neuraminidase (N), Reservoir Mensch, Vögel, Schweine → Antigendrift (saisonale Epidemien) und Antigenshift (Reassortment → Pandemie)',
       'Influenza B: nur Mensch, keine Subtypen, nur Drift',
-      'Tröpfchen, Aerosol, Kontakt; Inkubationszeit 1–2 Tage; ansteckend ca. 1 Tag vor bis 5–7 Tage nach Symptombeginn (Kinder, Immunsupprimierte länger)'
+      'Tröpfchen, Aerosol, Kontakt; Inkubationszeit 1–2 Tage; ansteckend ca. 1 Tag vor bis 4–7 Tage nach Symptombeginn (Kinder, Immunsupprimierte länger)'
     ] },
     { h: 'Klinik & Komplikationen', points: [
       'Plötzlicher Beginn mit hohem Fieber, Schüttelfrost, ausgeprägtem Krankheitsgefühl, Kopf-, Muskel- und Gliederschmerzen, trockenem Husten, Halsschmerzen; Dauer 5–7 Tage',
@@ -277,24 +277,24 @@ STUDY_CONTENT.add({
     'Infektwartebereich': 'Abgetrennter Wartebereich der Notaufnahme für Patienten mit Fieber und Husten, damit sie andere Wartende nicht anstecken.'
   },
   flashcards: [
-    { q: 'Was ist der Unterschied zwischen Antigendrift und Antigenshift?', a: 'Drift = Punktmutationen → saisonale Epidemien (A und B); Shift = Austausch ganzer Gensegmente (nur A) → Pandemien.' },
-    { q: 'Inkubationszeit der Influenza?', a: 'Etwa 1–2 Tage.' },
-    { q: 'Goldstandard der Influenzadiagnostik?', a: 'RT-PCR aus Nasen-/Rachenabstrich.' },
-    { q: 'Dosis und Dauer von Oseltamivir bei Erwachsenen?', a: '75 mg p.o. 2×/Tag für 5 Tage (Nierenfunktion beachten).' },
-    { q: 'Wirkprinzip von Oseltamivir?', a: 'Hemmung der Neuraminidase → Viren können nicht aus der Zelle freigesetzt werden.' },
-    { q: 'Häufigster Erreger der sekundären bakteriellen Pneumonie nach Influenza (gefürchtet)?', a: 'Staphylococcus aureus (außerdem Pneumokokken, H. influenzae).' },
+    { q: 'Was ist bei Influenzaviren der Unterschied zwischen Antigendrift und Antigenshift?', a: 'Drift = Punktmutationen → saisonale Epidemien (A und B); Shift = Austausch ganzer Gensegmente (nur A) → Pandemien.' },
+    { q: 'Wie lang ist die Inkubationszeit der Influenza?', a: 'Etwa 1–2 Tage.' },
+    { q: 'Was ist der Goldstandard der Influenzadiagnostik?', a: 'RT-PCR aus Nasen-/Rachenabstrich.' },
+    { q: 'Wie dosieren Sie Oseltamivir bei Erwachsenen mit Influenza, und wie lange?', a: '75 mg p.o. 2×/Tag für 5 Tage (Nierenfunktion beachten).' },
+    { q: 'Wie wirkt Oseltamivir gegen Influenzaviren?', a: 'Hemmung der Neuraminidase → Viren können nicht aus der Zelle freigesetzt werden.' },
+    { q: 'Welcher Erreger ist bei der bakteriellen Pneumonie nach einer Influenza besonders gefürchtet?', a: 'Staphylococcus aureus (außerdem Pneumokokken, H. influenzae).' },
     { q: 'Wem empfiehlt die STIKO die Influenza-Standardimpfung?', a: 'Allen Personen ab 60 Jahren, jährlich im Herbst.' },
     { q: 'Ab wann wird eine gesunde Schwangere gegen Influenza geimpft?', a: 'Ab dem 2. Trimenon (mit Grunderkrankung ab dem 1.).' },
     { q: 'Warum kein ASS bei Kindern mit Influenza?', a: 'Gefahr des Reye-Syndroms (Enzephalopathie, Leberversagen).' },
     { q: 'Welche Influenza ist arztmeldepflichtig nach § 6 IfSG?', a: 'Die zoonotische Influenza (z. B. aviäre Influenza) bei Verdacht, Erkrankung und Tod.' },
     { q: 'Wozu dienen Hämagglutinin und Neuraminidase dem Influenzavirus?', a: 'Hämagglutinin: Bindung an die Zelle und Eintritt; Neuraminidase: Ablösen der neuen Viren von der Zelle (Austritt).' },
     { q: 'Warum folgt auf eine Influenza so oft eine bakterielle Pneumonie?', a: 'Das Virus zerstört Flimmerepithel und Schleimhaut, Bakterien (v. a. S. aureus, Pneumokokken) haften leichter, die Abwehr ist geschwächt.' },
-    { q: 'Bis wann sollte Oseltamivir begonnen werden?', a: 'Möglichst innerhalb von 48 h nach Symptombeginn; bei stationären und schwer kranken Patienten auch später.' },
-    { q: 'Oseltamivir-Dosis bei einer Kreatinin-Clearance von 30–60 ml/min?', a: '30 mg 2×/Tag für 5 Tage.' },
+    { q: 'Bis wann nach Symptombeginn sollte man Oseltamivir bei Influenza beginnen?', a: 'Möglichst innerhalb von 48 h nach Symptombeginn; bei stationären und schwer kranken Patienten auch später.' },
+    { q: 'Welche Oseltamivir-Dosis gilt bei Influenza und einer Kreatinin-Clearance von 30–60 ml/min?', a: '30 mg 2×/Tag für 5 Tage.' },
     { q: 'Welche Isolierung gilt bei Influenza im Krankenhaus?', a: 'Tröpfchenisolierung: Einzel- oder Kohortenzimmer, MNS, Kittel, Handschuhe; FFP2 bei aerosolbildenden Maßnahmen; etwa 7 Tage.' },
-    { q: 'Welchen Impfstoff empfiehlt die STIKO ab 60 Jahren?', a: 'Hochdosis- oder MF59-adjuvantierten Influenza-Impfstoff, jährlich im Herbst.' },
+    { q: 'Welchen Influenza-Impfstoff empfiehlt die STIKO ab 60 Jahren?', a: 'Hochdosis- oder MF59-adjuvantierten Influenza-Impfstoff, jährlich im Herbst.' },
     { q: 'Muss der Arzt eine saisonale Influenza selbst melden?', a: 'Nein – das Labor meldet den Nachweis (§ 7 IfSG); der Arzt meldet die zoonotische Influenza (auch Verdacht) und nosokomiale Ausbrüche.' },
-    { q: 'Warum kein Zanamivir bei Asthma oder COPD?', a: 'Die Inhalation kann einen Bronchospasmus auslösen.' },
+    { q: 'Warum gibt man das Influenzamittel Zanamivir nicht bei Asthma oder COPD?', a: 'Die Inhalation kann einen Bronchospasmus auslösen.' },
     { q: 'Ist eine Hühnereiweißallergie eine Kontraindikation für die Grippeimpfung?', a: 'Meist nein – moderne Impfstoffe enthalten kaum Ovalbumin; nur nach schwerer Anaphylaxie unter Überwachung impfen.' }
   ],
   mcqs: [
@@ -304,7 +304,7 @@ STUDY_CONTENT.add({
     { q: 'Ein 70-jähriger Patient mit Influenza ist am Tag 3 entfiebert, am Tag 6 hat er erneut 39,5 °C, eitrigen Auswurf, rechts basal klingende Rasselgeräusche und ein PCT von 4 ng/ml. Was ist am wahrscheinlichsten?', options: ['Erneute Influenza-Infektion mit einem anderen Stamm', 'Sekundäre bakterielle Pneumonie, an S. aureus und Pneumokokken denken', 'Nebenwirkung von Oseltamivir', 'Lungenembolie'], answer: 1, explain: 'B richtig: Zweiter Fiebergipfel, eitriger Auswurf, Herdbefund und hohes PCT sprechen für eine bakterielle Superinfektion; Blutkulturen, Röntgen, Antibiose mit S.-aureus-Wirksamkeit. A falsch: Eine Neuinfektion nach 6 Tagen ist unwahrscheinlich und erklärt das hohe PCT nicht. C falsch: Oseltamivir macht vor allem Übelkeit. D falsch: Eine Lungenembolie macht kein eitriges Sputum und selten so hohes Fieber. Merkhilfe: zweiter Gipfel = Bakterien.' },
     { q: 'Welche Aussage zur Influenza-Impfung ist richtig?', options: ['Die Injektion enthält abgeschwächte Lebendviren und ist in der Schwangerschaft verboten', 'Eine Hühnereiweißallergie ist immer eine Kontraindikation', 'Gesunde Schwangere werden ab dem 2. Trimenon geimpft', 'Medizinisches Personal braucht keine Impfung, wenn es Masken trägt'], answer: 2, explain: 'C richtig: STIKO-Empfehlung, bei Grunderkrankung schon ab dem 1. Trimenon. A falsch: Der Injektionsimpfstoff ist ein Totimpfstoff; nur der Nasenspray für Kinder ist lebend. B falsch: Meist ist die Impfung trotz Hühnereiweißallergie möglich. D falsch: Für medizinisches Personal besteht eine berufliche Indikation, weil man schon vor Beschwerden ansteckt. Merkhilfe: Grippespritze = tot, für Schwangere ab 2. Trimenon.' },
     { q: 'Ein Geflügelzüchter kommt mit hohem Fieber und Atemnot, zwei Tage nachdem in seinem Bestand tote Tiere gefunden wurden. Was müssen Sie tun?', options: ['Nichts melden, das Labor meldet einen Nachweis', 'Schon den Verdacht auf zoonotische Influenza namentlich dem Gesundheitsamt melden, Patient streng isolieren', 'Erst nach PCR-Bestätigung melden', 'Nur die Tierseuchenbehörde informieren'], answer: 1, explain: 'B richtig: Bei zoonotischer Influenza (z. B. Vogelgrippe) sind Verdacht, Erkrankung und Tod ärztlich meldepflichtig (§ 6 IfSG), unverzüglich, spätestens binnen 24 h; dazu Isolierung mit FFP2, Oberarzt und Hygiene informieren. A falsch: Das gilt für die saisonale Influenza. C falsch: Hier zählt schon der Verdacht. D falsch: Die Tiermeldung ersetzt die ärztliche Meldung an das Gesundheitsamt nicht. Merkhilfe: Vogel + Fieber = Verdacht melden.' },
-    { q: 'Ein 9-jähriges Kind hat Influenza mit 39 °C Fieber. Welches Medikament sollen die Eltern auf keinen Fall geben?', options: ['Paracetamol', 'Ibuprofen', 'Acetylsalicylsäure (ASS)', 'Ausreichend Flüssigkeit'], answer: 2, explain: 'C richtig: ASS kann bei Kindern und Jugendlichen mit Virusinfekt ein Reye-Syndrom (Leberversagen, Hirnschwellung) auslösen. A und B falsch: Paracetamol und Ibuprofen sind bei Kindern gewichtsangepasst geeignet. D falsch: Flüssigkeit ist wichtig. Merkhilfe: Kind + Virus + ASS = Reye.' }
+    { q: 'Ein 9-jähriges Kind hat Influenza mit 39 °C Fieber. Was sollen die Eltern auf keinen Fall geben?', options: ['Paracetamol', 'Ibuprofen', 'Acetylsalicylsäure (ASS)', 'Ausreichend Flüssigkeit'], answer: 2, explain: 'C richtig: ASS kann bei Kindern und Jugendlichen mit Virusinfekt ein Reye-Syndrom (Leberversagen, Hirnschwellung) auslösen. A und B falsch: Paracetamol und Ibuprofen sind bei Kindern gewichtsangepasst geeignet. D falsch: Flüssigkeit ist wichtig. Merkhilfe: Kind + Virus + ASS = Reye.' }
   ],
   pruefung: [
     { q: 'Eine 78-jährige Patientin mit Herzinsuffizienz kommt im Januar mit seit gestern bestehendem hohem Fieber, Gliederschmerzen und trockenem Husten. Wie gehen Sie vor?', a: 'Ich denke an eine Influenza, insbesondere bei plötzlichem Beginn in der Grippesaison. Ich erhebe die Vitalparameter, untersuche Herz und Lunge und achte auf Zeichen einer Pneumonie oder kardialen Dekompensation. Ich veranlasse eine PCR aus dem Nasen-Rachen-Abstrich, idealerweise kombiniert mit SARS-CoV-2 und RSV, sowie Labor mit CRP, Blutbild und Nierenwerten, bei Auffälligkeiten ein Röntgen-Thorax. Da sie zur Risikogruppe gehört, beginne ich ohne Abwarten des Befunds mit Oseltamivir 75 mg zweimal täglich für 5 Tage, angepasst an die Nierenfunktion. Im Krankenhaus wird sie isoliert, und ich prüfe den Impfstatus für die Zukunft.' },

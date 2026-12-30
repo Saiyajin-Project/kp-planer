@@ -94,7 +94,7 @@ STUDY_CONTENT.add({
     { h: '9. Therapie', html: `<p><b>A. Antidepressiva:</b> Alle wirken etwa gleich gut. Deshalb entscheidet das Profil.</p>
 <table><tr><th>Patient</th><th>Mittel und Dosis pro Tag</th><th>Achtung</th></tr>
 <tr><td>Antriebslos, Angst, Zwang, Herzkrankheit</td><td><b>Sertralin</b> 50 mg morgens, höchstens 200 mg</td><td>Blutung mit Ibuprofen oder Blutverdünnern</td></tr>
-<tr><td>Alternative</td><td><b>Citalopram</b> 20 mg, höchstens 40 mg; über 65 Jahre höchstens 20 mg</td><td>QT-Zeit</td></tr>
+<tr><td>Alternative</td><td><b>Citalopram</b> 20 mg, höchstens 40 mg; ab 65 Jahren höchstens 20 mg</td><td>QT-Zeit</td></tr>
 <tr><td>Schläft und isst nicht</td><td><b>Mirtazapin</b> 15 mg abends, bis 45 mg</td><td>Gewicht, selten Agranulozytose</td></tr>
 <tr><td>Zusätzlich Nervenschmerz</td><td><b>Duloxetin</b> 60 mg</td><td>Blutdruck, Leber; nicht bei schwerer Nierenschwäche</td></tr></table>
 <ul><li><b>Dauer <span class="tag new">NEU</span>:</b> nach Remission 6–12 Monate in gleicher Dosis, dann über mindestens 8–12 Wochen ausschleichen.</li>
@@ -249,29 +249,29 @@ STUDY_CONTENT.add({
     'Flumazenil': 'Gegenmittel der Benzodiazepine: Es verdrängt sie vom Rezeptor. Es kann Krampfanfälle auslösen, vor allem bei Abhängigen und bei Mischvergiftung mit Trizyklika. Darum sichert man meist nur die Atmung und wartet ab.'
   },
   flashcards: [
-    { q: 'Mittel der 1. Wahl bei mittelgradiger Depression (medikamentös)?', a: 'SSRI (z. B. Sertralin, Escitalopram) – oder je nach Profil SNRI/Mirtazapin.' },
-    { q: 'Wann wirken Antidepressiva?', a: 'Nach etwa 2–4 Wochen; Antrieb steigt oft vor der Stimmung → Suizidrisiko.' },
-    { q: 'Höchstdosis Citalopram ab 65 Jahren?', a: '20 mg/d (QT-Verlängerung).' },
-    { q: 'Welches Antidepressivum macht müde und Appetit?', a: 'Mirtazapin.' },
-    { q: 'Therapie der akuten Frühdyskinesie?', a: 'Biperiden i.v. (Anticholinergikum).' },
-    { q: 'Kontrolle unter Clozapin?', a: 'Regelmäßige Blutbildkontrollen (Agranulozytose).' },
-    { q: 'Leitsymptome des malignen neuroleptischen Syndroms?', a: 'Rigor, Fieber, Bewusstseinsstörung, CK↑↑.' },
-    { q: 'Antidot bei Benzodiazepin-Intoxikation?', a: 'Flumazenil (kurze HWZ, Cave Krampfanfall bei Abhängigen).' },
-    { q: 'Natriumbicarbonat bei welcher Intoxikation?', a: 'Trizyklika (breiter QRS, Arrhythmien).' },
-    { q: 'Antipsychotikum bei Parkinson-Psychose?', a: 'Quetiapin oder Clozapin (kein Haloperidol).' },
-    { q: 'Typische Elektrolytstörung unter SSRI bei Älteren?', a: 'Hyponatriämie (SIADH).' },
+    { q: 'Welche Medikamente sind bei mittelgradiger Depression erste Wahl?', a: 'SSRI (z. B. Sertralin, Escitalopram) – oder je nach Profil SNRI/Mirtazapin.' },
+    { q: 'Nach welcher Zeit wirken Antidepressiva, und was ist in dieser Zeit gefährlich?', a: 'Nach etwa 2–4 Wochen; Antrieb steigt oft vor der Stimmung → Suizidrisiko.' },
+    { q: 'Wie viel Citalopram pro Tag ist ab 65 Jahren höchstens erlaubt, und warum?', a: '20 mg/d (QT-Verlängerung).' },
+    { q: 'Welches Antidepressivum macht müde und steigert den Appetit?', a: 'Mirtazapin.' },
+    { q: 'Womit behandelt man eine akute Frühdyskinesie durch ein Antipsychotikum?', a: 'Biperiden i.v. (Anticholinergikum).' },
+    { q: 'Was muss man unter Clozapin regelmäßig im Blut kontrollieren, und warum?', a: 'Die Neutrophilen, weil eine Agranulozytose droht.' },
+    { q: 'Was sind die Leitsymptome des malignen neuroleptischen Syndroms?', a: 'Rigor, Fieber, Bewusstseinsstörung, CK↑↑.' },
+    { q: 'Welches Antidot gibt es bei einer Benzodiazepin-Vergiftung, und was ist daran gefährlich?', a: 'Flumazenil, nur ausnahmsweise: Es wirkt kurz und kann bei Abhängigen Krampfanfälle auslösen.' },
+    { q: 'Bei welcher Psychopharmaka-Vergiftung gibt man Natriumbicarbonat?', a: 'Trizyklika (breiter QRS, Arrhythmien).' },
+    { q: 'Welches Antipsychotikum gibt man bei einer Psychose im Rahmen von Morbus Parkinson?', a: 'Quetiapin oder Clozapin (kein Haloperidol).' },
+    { q: 'Welche Elektrolytstörung ist bei älteren Menschen unter SSRI typisch?', a: 'Hyponatriämie (SIADH).' },
     { q: 'Wann wird der Lithiumspiegel abgenommen?', a: '12 h nach der letzten Einnahme (Talspiegel).' },
     { q: 'Welche Medikamente erhöhen den Lithiumspiegel?', a: 'Diuretika (v. a. Thiazide), NSAR, ACE-Hemmer/Sartane.' },
-    { q: 'Wie lange Pause beim Wechsel von Fluoxetin auf einen MAO-Hemmer?', a: '5 Wochen (sonst 2 Wochen) – Serotonin-Syndrom.' },
-    { q: 'Therapie der Akathisie?', a: 'Dosis reduzieren, Propranolol oder Benzodiazepin.' },
+    { q: 'Wie lange pausiert man beim Wechsel von Fluoxetin auf einen MAO-Hemmer, und warum?', a: '5 Wochen (sonst 2 Wochen) – Serotonin-Syndrom.' },
+    { q: 'Wie behandelt man eine Akathisie (Sitzunruhe) unter einem Antipsychotikum?', a: 'Dosis reduzieren, Propranolol oder Benzodiazepin.' },
     { q: 'Warum steigt der Clozapinspiegel nach Rauchstopp?', a: 'Rauchen induziert CYP1A2; fällt die Induktion weg, wird Clozapin langsamer abgebaut.' },
     { q: 'Wie lange gibt man ein Antidepressivum nach Remission weiter?', a: '6–12 Monate in gleicher Dosis (NVL 2022), dann über mindestens 8–12 Wochen ausschleichen.' },
     { q: 'Ab welchem Neutrophilenwert muss Clozapin sofort und dauerhaft abgesetzt werden?', a: 'Unter 1.000/µl (Rote-Hand-Brief 2025; bei benigner ethnischer Neutropenie unter 500/µl).' },
     { q: 'Wie oft kontrolliert man die Neutrophilen unter Clozapin im ersten Jahr?', a: '18 Wochen lang wöchentlich, danach monatlich.' },
-    { q: 'Warum machen Atypika weniger Bewegungsstörungen?', a: 'Sie blockieren zusätzlich 5-HT2A; dadurch bleibt im nigrostriatalen Weg mehr Dopamin übrig.' },
-    { q: 'Fieber, Rigor, hohe CK unter Haloperidol: erster Schritt?', a: 'Haloperidol sofort stoppen, dann Intensivstation, Kühlung, Volumen.' },
+    { q: 'Warum machen atypische Antipsychotika weniger Bewegungsstörungen?', a: 'Sie blockieren zusätzlich 5-HT2A; dadurch bleibt im nigrostriatalen Weg mehr Dopamin übrig.' },
+    { q: 'Ein Patient unter Haloperidol hat Fieber, Rigor und eine hohe CK. Was ist der erste Schritt?', a: 'Haloperidol sofort stoppen, dann Intensivstation, Kühlung, Volumen.' },
     { q: 'Welches Schmerzmittel meidet man unter SSRI, welches unter Lithium?', a: 'SSRI: Tramadol (Serotonin-Syndrom). Lithium: NSAR wie Ibuprofen (Spiegel steigt).' },
-    { q: 'Warum senkt Paracetamol das Fieber beim MNS kaum?', a: 'Die Hitze entsteht durch die Muskelarbeit, nicht durch einen höheren Sollwert im Gehirn.' }
+    { q: 'Warum senkt Paracetamol das Fieber beim malignen neuroleptischen Syndrom (MNS) kaum?', a: 'Die Hitze entsteht durch die Muskelarbeit, nicht durch einen höheren Sollwert im Gehirn.' }
   ],
   pruefung: [
     { q: 'Wie unterscheiden Sie Serotonin-Syndrom und malignes neuroleptisches Syndrom?', a: 'Beide verursachen Fieber, autonome Instabilität und Bewusstseinsstörungen, unterscheiden sich aber in Auslöser, Zeitverlauf und Motorik. Das Serotonin-Syndrom entsteht innerhalb von Stunden nach Kombination oder Überdosierung serotonerger Substanzen und zeigt Hyperreflexie, Klonus, Myoklonien und Durchfall. Das maligne neuroleptische Syndrom entwickelt sich über Tage unter Dopaminantagonisten mit bleiernem Rigor, Bradykinese und stark erhöhter CK. In beiden Fällen setze ich die auslösenden Medikamente sofort ab, kühle, gebe Volumen und überwache intensivmedizinisch. Beim Serotonin-Syndrom helfen Benzodiazepine und gegebenenfalls Cyproheptadin, beim MNS zusätzlich Dantrolen oder Bromocriptin.' },
@@ -282,7 +282,7 @@ STUDY_CONTENT.add({
     { q: 'Eine 78-jährige Patientin nimmt seit zehn Jahren jeden Abend Lorazepam. Nach einem Sturz möchte der Stationsarzt es sofort absetzen. Was sagen Sie?', a: 'Ich setze es nicht abrupt ab, weil nach langer Einnahme Entzug mit Angst, Delir und Krampfanfällen droht. Das Mittel ist aber wahrscheinlich eine Ursache des Sturzes, also plane ich mit der Patientin ein langsames Ausschleichen. Ich senke zum Beispiel alle ein bis zwei Wochen um 10 bis 25 Prozent und werde am Ende langsamer. Ich erkläre: „Das Schlafmittel hilft nach so langer Zeit kaum noch, macht aber die Beine unsicher.“ Dazu kommen Schlafhygiene, Behandlung von Schmerzen oder Depression und Sturzschutz. Der Arztbrief enthält den genauen Reduktionsplan, damit der Hausarzt ihn weiterführt.' }
   ],
   mcqs: [
-    { q: 'Ein Patient unter Sertralin erhält zur Schmerztherapie Tramadol und entwickelt Unruhe, Schwitzen, Hyperreflexie und Myoklonien. Diagnose?', options: ['Malignes neuroleptisches Syndrom', 'Serotonin-Syndrom', 'Anticholinerges Syndrom', 'Opioid-Intoxikation'], answer: 1, explain: 'B richtig: serotonerge Kombination, rascher Beginn, Hyperreflexie/Myoklonien. A falsch: MNS mit Rigor unter Dopaminantagonisten. C falsch: anticholinerg mit trockener Haut, Mydriasis, keine Hyperreflexie. D falsch: Opioid-Intoxikation mit Miosis, Atemdepression, Sedierung.' },
+    { q: 'Ein Patient unter Sertralin erhält zur Schmerztherapie Tramadol und entwickelt Unruhe, Schwitzen, Hyperreflexie und Myoklonien. Welche Diagnose passt am besten?', options: ['Malignes neuroleptisches Syndrom', 'Serotonin-Syndrom', 'Anticholinerges Syndrom', 'Opioid-Intoxikation'], answer: 1, explain: 'B richtig: serotonerge Kombination, rascher Beginn, Hyperreflexie/Myoklonien. A falsch: MNS mit Rigor unter Dopaminantagonisten. C falsch: anticholinerg mit trockener Haut, Mydriasis, keine Hyperreflexie. D falsch: Opioid-Intoxikation mit Miosis, Atemdepression, Sedierung.' },
     { q: 'Welches Antidepressivum ist bei einer depressiven Patientin mit Schlafstörung und Gewichtsverlust besonders geeignet?', options: ['Bupropion', 'Mirtazapin', 'Tranylcypromin', 'Fluoxetin'], answer: 1, explain: 'B richtig: Mirtazapin macht müde und Appetit, deshalb abends geben. A falsch: Bupropion treibt an und kann das Gewicht weiter senken. C falsch: Tranylcypromin ist Reserve wegen Wechselwirkungen und Diät. D falsch: Fluoxetin treibt an und kann den Schlaf verschlechtern. Merkhilfe: Mirtazapin = müde und Mahlzeit.' },
     { q: 'Ein 23-Jähriger bekam gestern erstmals Haloperidol. Jetzt ist der Hals schmerzhaft verdreht, die Augen sind nach oben fixiert. Er ist wach und hat kein Fieber. Was tun Sie?', options: ['Haloperidol erhöhen', 'Diazepam und CT des Kopfes, Verdacht auf Status epilepticus', 'Biperiden 2,5–5 mg langsam i.v.', 'Dantrolen i.v.', 'Abwarten bis morgen'], answer: 2, explain: 'C richtig: Das ist eine Frühdyskinesie, Biperiden löst sie in Minuten. A falsch: Mehr Dopaminblockade verschlimmert den Krampf. B falsch: Im generalisierten Status wäre er nicht wach. D falsch: Dantrolen gehört zum MNS mit Fieber und Rigor. E falsch: Es ist schmerzhaft, und ein Krampf im Kehlkopf wäre gefährlich. Merkhilfe: junger Mann, erste Dosis, schiefer Hals = Biperiden.' },
     { q: 'Eine 81-Jährige nimmt seit drei Wochen Citalopram und Hydrochlorothiazid. Sie ist verwirrt und gestürzt. Welcher Wert erklärt das am ehesten?', options: ['Natrium 118 mmol/l', 'Kalium 4,1 mmol/l', 'TSH 2,0 mU/l', 'CK 180 U/l'], answer: 0, explain: 'A richtig: SSRI halten über ADH Wasser zurück, das Thiazid verliert Natrium; beides zusammen senkt das Natrium stark. B, C und D falsch: Diese Werte sind normal oder kaum verändert und erklären keine Verwirrtheit. Richtig ist jetzt: Citalopram und Thiazid pausieren, Natrium langsam und überwacht anheben. Merkhilfe: alt + SSRI + verwirrt = Natrium messen.' },

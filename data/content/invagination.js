@@ -92,7 +92,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Stabiles Kind: Einlauf unter Ultraschall. Peritonitis, Perforation oder Schock: OP.</p>
 <p class="kt"><b>Merke:</b> Drücken statt ziehen. Und beim Erwachsenen: entfernen statt zurückschieben.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Kindernotaufnahme:</b> Die Pflege wiegt das Kind und misst die Vitalwerte. Schlappes Kind: Arzt sofort.</li><li><b>Sie</b> erheben die Anamnese, untersuchen und rufen Oberarzt und Ultraschall an.</li><li><b>Kokarde gesehen:</b> Kinderchirurgie und Anästhesie informieren. Gibt es keine Kinderchirurgie, früh verlegen, mit Zugang und Infusion.</li><li><b>Aufklärung der Eltern:</b> Reposition, mögliche Perforation, OP, Darmentfernung, Rückfall. Beide Sorgeberechtigte einbeziehen; im Notfall darf niemand darauf warten.</li><li><b>Reposition</b> durch das erfahrene Team, der OP steht bereit.</li><li><b>Danach</b> mindestens 24 Stunden Station: Bauch, Puls, Temperatur; Kostaufbau nach Anordnung.</li><li><b>Vor der Entlassung</b> Ultraschallkontrolle.</li></ol>
-<p><b>Übergabe:</b> „Junge, 9 Monate, 9 kg, seit 8 Stunden Koliken, zweimal erbrochen, Bauch weich. Ultraschall: ileokolische Invagination, Darm durchblutet, keine freie Luft. Nüchtern seit 14 Uhr, Zugang liegt.“</p>
+<p><b>Übergabe:</b> „Junge, 9 Monate, 9 kg, seit 8 Stunden Koliken, dreimal erbrochen, Bauch weich. Ultraschall: ileokolische Invagination, Darm durchblutet, keine freie Luft. Nüchtern seit 14 Uhr, Zugang liegt.“</p>
 <p><b>Elterngerecht:</b> „Ein Stück Darm ist in das nächste gerutscht, wie bei einem Teleskop. Wir schieben es mit warmem Salzwasser zurück und sehen im Ultraschall zu.“</p>
 <p><b>Dokumentieren:</b> Beginn der Beschwerden, Gewicht, Bauchbefund, Methode, Ergebnis, Uhrzeiten, Aufklärung. <b>Arztbrief:</b> Rückfallzeichen und Hinweis: keine weitere Rotavirus-Impfung.</p>
 <p class="kt"><b>Merke:</b> Kinderchirurgie vor der Reposition rufen, nicht erst nach der Komplikation.</p>` },
@@ -114,7 +114,7 @@ STUDY_CONTENT.add({
   summary: [
     { h: 'Definition & Epidemiologie', points: [
       'Einstülpung eines Darmabschnitts (Invaginat) in den distal folgenden (Intussuszipiens) → mechanischer Ileus und Abschnürung der Mesenterialgefäße',
-      'Häufigste Ursache eines Ileus im Säuglings- und Kleinkindalter; meist 3 Monate bis 3 Jahre, Gipfel um das 1. Lebensjahr; Jungen > Mädchen',
+      'Häufigste Ursache eines Ileus im Säuglings- und Kleinkindalter; meist 3 Monate bis 3 Jahre, Gipfel im 1. Lebensjahr; Jungen > Mädchen',
       'Häufigste Form: ileokolisch (ileozökal, Bauhin-Klappe); daneben ileoileal (oft transient, Erwachsene), kolokolisch'
     ] },
     { h: 'Ätiologie', points: [
@@ -201,28 +201,28 @@ STUDY_CONTENT.add({
     'Duplex': 'Ultraschall, der den Blutfluss farbig zeigt. Fehlt er in der eingestülpten Darmwand, ist der Darm in Gefahr.'
   },
   flashcards: [
-    { q: 'Häufigste Form der Invagination beim Kind?', a: 'Ileokolisch (ileozökal).' },
-    { q: 'Altersgipfel der kindlichen Invagination?', a: 'Säuglinge und Kleinkinder, meist 3 Monate bis 3 Jahre.' },
-    { q: 'Sonographiezeichen der Invagination?', a: 'Kokarde/Target im Querschnitt, Pseudokidney im Längsschnitt.' },
-    { q: 'Spätzeichen der Invagination?', a: 'Himbeergeleeartiger, blutig-schleimiger Stuhl.' },
-    { q: 'Therapie der ersten Wahl beim stabilen Kind?', a: 'Hydrostatische oder pneumatische Reposition unter Bildkontrolle.' },
-    { q: 'Kontraindikationen der nicht-operativen Reposition?', a: 'Peritonitis, Perforation, Schock.' },
-    { q: 'Was ist der Hutchinson-Handgriff?', a: 'Operative Desinvagination durch Ausstreichen des Invaginats von distal (nicht ziehen).' },
-    { q: 'Häufigster Leitpunkt beim Erwachsenen?', a: 'Tumor – daher Resektion statt Reposition.' },
+    { q: 'Welche Form der Darminvagination ist beim Kind am häufigsten?', a: 'Ileokolisch (ileozökal).' },
+    { q: 'In welchem Alter tritt die Darminvagination beim Kind meist auf?', a: 'Meist zwischen 3 Monaten und 3 Jahren, am häufigsten im ersten Lebensjahr (3–12 Monate).' },
+    { q: 'Welche Zeichen sieht man bei der Darminvagination im Ultraschall?', a: 'Kokarde/Target im Querschnitt, Pseudokidney im Längsschnitt.' },
+    { q: 'Welcher Stuhlbefund ist ein Spätzeichen der Darminvagination?', a: 'Himbeergeleeartiger, blutig-schleimiger Stuhl.' },
+    { q: 'Was ist bei einem stabilen Kind mit Darminvagination die Therapie der ersten Wahl?', a: 'Hydrostatische oder pneumatische Reposition unter Bildkontrolle.' },
+    { q: 'Wann darf man eine Darminvagination nicht mit einem Einlauf zurückschieben?', a: 'Peritonitis, Perforation, Schock.' },
+    { q: 'Was ist der Hutchinson-Handgriff bei der Operation einer Darminvagination?', a: 'Operative Desinvagination durch Ausstreichen des Invaginats von distal (nicht ziehen).' },
+    { q: 'Was ist beim Erwachsenen der häufigste Leitpunkt einer Darminvagination, und was folgt daraus?', a: 'Tumor – daher Resektion statt Reposition.' },
     { q: 'Welche Impfung erhöht das Invaginationsrisiko leicht?', a: 'Rotavirus-Schluckimpfung (v. a. nach der ersten Dosis) – daher früh impfen.' },
     { q: 'Warum ist der Stuhl bei Invagination himbeergeleeartig?', a: 'Die Venen werden abgeklemmt, die gestaute Schleimhaut blutet und bildet Schleim.' },
     { q: 'Welcher Schmerzverlauf ist typisch für eine Invagination?', a: 'Plötzliche Schreiattacken mit angezogenen Beinen, dazwischen ruhige Pausen.' },
-    { q: 'Wann denkt man beim Kind an einen Leitpunkt?', a: 'Ab etwa 3 Jahren und bei Rückfällen, z. B. Meckel-Divertikel, Polyp oder Lymphom.' },
-    { q: 'Erste Untersuchung bei Verdacht auf Invagination?', a: 'Sofort Ultraschall des Bauchs.' },
-    { q: 'Woran erkennt man eine gelungene Reposition?', a: 'Kokarde verschwindet, Flüssigkeit oder Luft strömt in den Dünndarm, das Kind entspannt sich.' },
-    { q: 'Wie lange wird das Kind nach der Reposition überwacht?', a: 'Mindestens 24 Stunden stationär, vor Entlassung Ultraschallkontrolle.' },
-    { q: 'Paracetamol i. v. beim Säugling bis 10 kg: Einzeldosis und Tageshöchstdosis?', a: '7,5 mg/kg, höchstens 30 mg/kg am Tag.' },
-    { q: 'Säugling erbricht grün, erster Lebensmonat – wichtigste Differenzialdiagnose?', a: 'Volvulus bei Malrotation, ein sofortiger chirurgischer Notfall.' }
+    { q: 'Wann denkt man bei der Darminvagination eines Kindes an einen Leitpunkt?', a: 'Ab etwa 3 Jahren und bei Rückfällen, z. B. Meckel-Divertikel, Polyp oder Lymphom.' },
+    { q: 'Welche Untersuchung machen Sie bei Verdacht auf Darminvagination zuerst?', a: 'Sofort Ultraschall des Bauchs.' },
+    { q: 'Woran erkennt man, dass die Reposition einer Darminvagination gelungen ist?', a: 'Kokarde verschwindet, Flüssigkeit oder Luft strömt in den Dünndarm, das Kind entspannt sich.' },
+    { q: 'Wie lange wird ein Kind nach der Reposition einer Darminvagination überwacht?', a: 'Mindestens 24 Stunden stationär, vor Entlassung Ultraschallkontrolle.' },
+    { q: 'Wie hoch sind Einzeldosis und Tageshöchstdosis von Paracetamol i. v. bei einem Säugling bis 10 kg?', a: '7,5 mg/kg, höchstens 30 mg/kg am Tag.' },
+    { q: 'Ein Säugling erbricht im ersten Lebensmonat grün. Was ist die wichtigste Differenzialdiagnose?', a: 'Volvulus bei Malrotation, ein sofortiger chirurgischer Notfall.' }
   ],
   pruefung: [
     { q: 'Ein 9 Monate alter Säugling schreit attackenweise, zieht die Beine an und ist dazwischen apathisch. Was vermuten Sie und wie gehen Sie vor?', a: 'Die attackenartigen Koliken mit freien Intervallen sprechen für eine Invagination. Ich untersuche das Abdomen auf eine tastbare Walze, frage nach Erbrechen und blutigem Stuhl und prüfe Hydratation und Kreislauf. Die Diagnose sichere ich mit Sonographie, die eine Kokarde im Querschnitt zeigt. Ich lege einen Zugang, gebe Volumen und Analgesie und informiere den Kinderchirurgen. Beim stabilen Kind ohne Peritonitis erfolgt eine hydrostatische oder pneumatische Reposition, sonst die Operation.' },
     { q: 'Wann muss eine Invagination operiert werden?', a: 'Operiert wird bei Peritonitis, Perforation oder Schock, weil dann eine Reposition kontraindiziert ist. Ebenso bei Scheitern der nicht-operativen Reposition und bei Nachweis eines pathologischen Leitpunkts wie Meckel-Divertikel oder Lymphom. Intraoperativ wird das Invaginat von distal ausgestrichen; nekrotische Abschnitte werden reseziert. Beim Erwachsenen wird wegen des häufigen Tumors primär reseziert.' },
-    { q: 'Welche Differenzialdiagnosen bedenken Sie?', a: 'Am häufigsten wird eine Invagination mit einer Gastroenteritis verwechselt, besonders wenn Erbrechen im Vordergrund steht. Weitere Differenzialdiagnosen sind Appendizitis, Volvulus bei Malrotation, inkarzerierte Leistenhernie und eine Meckel-Divertikel-Komplikation. Bei blutigem Stuhl kommen infektiöse Enterokolitis und Purpura Schönlein-Henoch infrage. Die Sonographie klärt in der Regel rasch.' },
+    { q: 'Welche Differenzialdiagnosen bedenken Sie bei Verdacht auf eine Darminvagination?', a: 'Am häufigsten wird eine Invagination mit einer Gastroenteritis verwechselt, besonders wenn Erbrechen im Vordergrund steht. Weitere Differenzialdiagnosen sind Appendizitis, Volvulus bei Malrotation, inkarzerierte Leistenhernie und eine Meckel-Divertikel-Komplikation. Bei blutigem Stuhl kommen infektiöse Enterokolitis und Purpura Schönlein-Henoch infrage. Die Sonographie klärt in der Regel rasch.' },
     { q: 'Wie klären Sie die Eltern vor der Reposition auf?', a: 'Ich sage zuerst einfach, was los ist: „Ein Stück Darm ist in das nächste gerutscht. Wir schieben es mit warmem Salzwasser über den Po zurück und sehen im Ultraschall zu.“ Das gelingt bei etwa acht bis neun von zehn Kindern ohne Operation. Ich nenne die seltene, aber ernste Gefahr, dass der Darm reißt, und erkläre, dass deshalb Kinderchirurgie und OP bereitstehen. Gelingt es nicht, muss operiert und eventuell ein Darmstück entfernt werden. Ich erwähne auch, dass es in den nächsten Tagen wiederkommen kann, und nenne die Warnzeichen. Zum Schluss frage ich, was die Eltern verstanden haben, und dokumentiere das Gespräch.' },
     { q: 'Ein 5-jähriger Junge hat zum dritten Mal eine Invagination. Was überlegen Sie?', a: 'Alter und Rückfälle sprechen für einen pathologischen Leitpunkt. Ich denke an ein Meckel-Divertikel, einen Polypen, eine Darmduplikatur und vor allem an ein Lymphom, außerdem an Purpura Schönlein-Henoch und Mukoviszidose. Ich frage nach Gewichtsverlust, Nachtschweiß, Blut im Stuhl, Hautflecken und Gelenkschmerzen. Der Ultraschall sucht gezielt nach einer Raumforderung und vergrößerten Lymphknoten. Beim stabilen Kind kann man die akute Einstülpung zurückschieben. Mit der Kinderchirurgie bespreche ich dann die weitere Abklärung und die operative Entfernung des Leitpunkts mit Histologie.' }
   ],

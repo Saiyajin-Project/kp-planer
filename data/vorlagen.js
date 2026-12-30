@@ -103,7 +103,7 @@ Hausarzt konkret formulieren.</p>`
 benachbarter Strukturen, Narkoserisiken).</li>
 <li><b>Alternativen</b> (auch konservativ) und Folgen bei Nichtbehandlung.</li>
 <li>Erfolgsaussichten, Verhalten vor/nach dem Eingriff.</li>
-<li>Fragen beantworten, Einwilligung dokumentieren, Bedenkzeit lassen.</li>
+<li>Fragen beantworten, Bedenkzeit lassen, Einwilligung dokumentieren.</li>
 </ol>
 <p class="kt"><b>Merke:</b> Ohne wirksame Einwilligung ist der Eingriff rechtswidrig (§ 630d BGB). Bei
 Einwilligungsunfähigkeit: Betreuer/Bevollmächtigter; im Notfall mutmaßlicher Wille.</p>`

@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
 <ul><li><b>Innenschicht:</b> Sie liegt am Ende der Gefäße und leidet zuerst (ST-Senkung). Ein voller Verschluss schädigt die ganze Wand (ST-Hebung).</li>
 <li><b>Troponin</b> kommt aus sterbenden Herzmuskelzellen. Hochsensitive Tests (hs-Troponin) zeigen es nach etwa einer Stunde.</li></ul>
 <p class="kt"><b>Merke:</b> Troponin beweist den Schaden, nicht die Ursache.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p>Meist reißt ein weicher Plaque mit dünner Deckschicht (→ KHK). Blutplättchen verkleben, ein Gerinnsel verschließt das Gefäß. Darum: Plättchen und Gerinnung hemmen, Gefäß öffnen.</p>
+    { h: '3. Krankheitsverständnis', html: `<p>Meist reißt eine weiche Plaque mit dünner Deckschicht (→ KHK). Blutplättchen verkleben, ein Gerinnsel verschließt das Gefäß. Darum: Plättchen und Gerinnung hemmen, Gefäß öffnen.</p>
 <table><tr><th>Infarkttyp</th><th>Ursache</th><th>Folge</th></tr>
 <tr><td>1</td><td>Plaque reißt, Gerinnsel</td><td>Klassische ACS-Behandlung</td></tr>
 <tr><td>2</td><td>Zu wenig Sauerstoff für den Bedarf: Blutarmut, Schock, Tachykardie, Gefäßkrampf</td><td>Zuerst Ursache behandeln</td></tr>
@@ -313,28 +313,28 @@ STUDY_CONTENT.add({
     'MONA': 'Altes Merkwort: Morphin, Oxygen (Sauerstoff), Nitrat, ASS. Heute bekommt nur ASS fast jeder, der Rest nur bei klarem Grund.'
   },
   flashcards: [
-    { q: 'Welche Krankheitsbilder fasst das ACS zusammen?', a: 'Instabile Angina pectoris, NSTEMI, STEMI.' },
-    { q: 'STEMI-Kriterium außerhalb V2–V3?', a: 'ST-Hebung ≥ 1 mm in ≥ 2 benachbarten Ableitungen.' },
+    { q: 'Welche Krankheitsbilder fasst das akute Koronarsyndrom (ACS) zusammen?', a: 'Instabile Angina pectoris, NSTEMI, STEMI.' },
+    { q: 'Ab welcher ST-Hebung spricht man außerhalb von V2–V3 von einem STEMI?', a: 'ST-Hebung ≥ 1 mm in ≥ 2 benachbarten Ableitungen.' },
     { q: 'Wann soll das erste EKG beim Brustschmerz vorliegen?', a: 'Innerhalb von 10 Minuten nach Erstkontakt.' },
     { q: 'Wann ist beim STEMI eine Lyse angezeigt?', a: 'Wenn eine primäre PCI nicht innerhalb von 120 min nach Diagnose möglich ist (Symptombeginn < 12 h).' },
-    { q: 'Ableitungen beim Hinterwandinfarkt (inferior)?', a: 'II, III, aVF.' },
-    { q: 'Ladedosen von Prasugrel und Ticagrelor?', a: 'Prasugrel 60 mg, Ticagrelor 180 mg.' },
-    { q: 'Kontraindikation für Prasugrel?', a: 'Z. n. Schlaganfall oder TIA (Dosisreduktion bei ≥ 75 J. oder < 60 kg).' },
-    { q: 'Standarddauer der DAPT nach ACS?', a: '12 Monate.' },
+    { q: 'In welchen EKG-Ableitungen sieht man einen inferioren Infarkt (oft „Hinterwandinfarkt“ genannt)?', a: 'II, III, aVF.' },
+    { q: 'Wie hoch sind beim akuten Koronarsyndrom die Ladedosen von Prasugrel und Ticagrelor?', a: 'Prasugrel 60 mg, Ticagrelor 180 mg.' },
+    { q: 'Bei wem ist Prasugrel kontraindiziert?', a: 'Nach Schlaganfall oder TIA (nur Dosisreduktion bei ≥ 75 J. oder < 60 kg).' },
+    { q: 'Wie lange dauert die duale Plättchenhemmung (DAPT) nach einem akuten Koronarsyndrom in der Regel?', a: '12 Monate.' },
     { q: 'Neues Holosystolikum und Schock am 4. Infarkttag – woran denken Sie?', a: 'Ventrikelseptumruptur oder Papillarmuskelabriss → Echo, Notfall-OP.' },
-    { q: 'Therapieprinzip beim Rechtsherzinfarkt?', a: 'Volumengabe, keine Nitrate und keine Diuretika, rasche Reperfusion.' },
-    { q: 'Killip IV bedeutet?', a: 'Kardiogener Schock.' },
+    { q: 'Wie behandelt man einen Infarkt der rechten Kammer (Rechtsherzinfarkt)?', a: 'Volumengabe, keine Nitrate und keine Diuretika, rasche Reperfusion.' },
+    { q: 'Was bedeutet Killip-Klasse IV beim Herzinfarkt?', a: 'Kardiogener Schock.' },
     { q: 'Warum wartet man beim STEMI nicht auf das Troponin?', a: 'Die ST-Hebung zeigt bereits den Gefäßverschluss; jede Minute Warten kostet Herzmuskel, und Troponin kann anfangs noch normal sein.' },
     { q: 'Wodurch unterscheiden sich NSTEMI und instabile Angina pectoris?', a: 'Durch das Troponin: beim NSTEMI Anstieg oder Abfall über den Grenzwert, bei instabiler Angina kein bedeutsamer Anstieg.' },
-    { q: 'Was ist der Unterschied zwischen Infarkt Typ 1 und Typ 2?', a: 'Typ 1: aufgerissener Plaque mit Gerinnsel. Typ 2: Missverhältnis von Sauerstoffbedarf und -angebot, z. B. bei Anämie oder Tachykardie; zuerst die Ursache behandeln.' },
+    { q: 'Was ist der Unterschied zwischen Infarkt Typ 1 und Typ 2?', a: 'Typ 1: aufgerissene Plaque mit Gerinnsel. Typ 2: Missverhältnis von Sauerstoffbedarf und -angebot, z. B. bei Anämie oder Tachykardie; zuerst die Ursache behandeln.' },
     { q: 'Warum macht ein inferiorer Infarkt oft Bradykardie oder AV-Block?', a: 'Die RCA versorgt meist auch den AV-Knoten; dazu kommt eine Reizung des Vagusnervs.' },
     { q: 'ST-Senkung in V1–V3 bei Brustschmerz – was ordnen Sie an?', a: 'Ableitungen V7–V9; ST-Hebung ab 0,5 mm spricht für einen posterioren Infarkt.' },
-    { q: 'Drei Fragen vor Nitrospray?', a: 'Blutdruck systolisch über 90 mmHg? Potenzmittel in den letzten 24–48 Stunden? Hinweis auf einen Infarkt der rechten Kammer?' },
+    { q: 'Welche drei Fragen klären Sie bei Brustschmerz, bevor Sie Nitrospray geben?', a: 'Blutdruck systolisch über 90 mmHg? Potenzmittel in den letzten 24–48 Stunden? Hinweis auf einen Infarkt der rechten Kammer?' },
     { q: 'Wer bekommt beim ACS Sauerstoff?', a: 'Nur Patienten mit SpO₂ unter 90 %.' },
-    { q: 'Warum beim NSTE-ACS mit früher Angiographie keinen P2Y12-Hemmer vorab?', a: 'Die Koronaranatomie ist noch unbekannt; vielleicht ist eine Bypass-Operation nötig oder die Diagnose falsch, dann steigt nur das Blutungsrisiko.' },
-    { q: 'Woran erkennt man eine erfolgreiche Lyse?', a: 'Rückgang der ST-Hebung um mehr als 50 % nach 60–90 Minuten und Nachlassen der Schmerzen; sonst sofort Rescue-PCI.' },
-    { q: 'LDL-Ziel nach Myokardinfarkt?', a: 'Unter 55 mg/dl und mindestens 50 % Senkung gegenüber dem Ausgangswert.' },
-    { q: 'Welche Angabe zur DAPT gehört in den Arztbrief?', a: 'Wirkstoffe, Beginn und genaues Enddatum.' }
+    { q: 'Warum gibt man beim NSTE-ACS (ohne ST-Hebung) mit früher Angiographie vorab keinen P2Y12-Hemmer?', a: 'Die Koronaranatomie ist noch unbekannt; vielleicht ist eine Bypass-Operation nötig oder die Diagnose falsch, dann steigt nur das Blutungsrisiko.' },
+    { q: 'Woran erkennt man beim STEMI eine erfolgreiche Lyse?', a: 'Rückgang der ST-Hebung um mehr als 50 % nach 60–90 Minuten und Nachlassen der Schmerzen; sonst sofort Rescue-PCI.' },
+    { q: 'Welches LDL-Ziel gilt nach einem Myokardinfarkt?', a: 'Unter 55 mg/dl und mindestens 50 % Senkung gegenüber dem Ausgangswert.' },
+    { q: 'Welche Angaben zur dualen Plättchenhemmung (DAPT) gehören in den Arztbrief?', a: 'Wirkstoffe, Beginn und genaues Enddatum.' }
   ],
   pruefung: [
     { q: 'Ein 58-jähriger Mann hat seit 40 Minuten starken retrosternalen Druck, das EKG zeigt ST-Hebungen in II, III und aVF. Wie gehen Sie vor?', a: 'Es handelt sich um einen inferioren ST-Hebungsinfarkt. Ich überwache den Patienten mit Monitor und Defibrillationsbereitschaft, lege einen Zugang und leite rechtsventrikuläre Ableitungen ab, um einen Rechtsherzinfarkt nicht zu übersehen. Ich gebe 150 bis 300 mg ASS, unfraktioniertes Heparin gewichtsadaptiert, bei Bedarf titriert Morphin und Sauerstoff nur bei einer Sättigung unter 90 Prozent. Ohne auf das Troponin zu warten, alarmiere ich das Herzkatheterlabor für eine primäre PCI, die innerhalb von 120 Minuten nach Diagnose erfolgen muss; der P2Y12-Hemmer wird spätestens bei der PCI geladen. Wäre die PCI nicht rechtzeitig möglich, würde ich nach Ausschluss von Kontraindikationen lysieren und den Patienten sofort verlegen.' },
@@ -349,7 +349,7 @@ STUDY_CONTENT.add({
     { q: 'Ein Patient mit inferiorem STEMI ist hypoton, hat gestaute Halsvenen und eine freie Lunge. Was ist kontraindiziert?', options: ['Volumengabe', 'Primäre PCI', 'Nitroglycerin', 'ASS'], answer: 2, explain: 'Beim Rechtsherzinfarkt senkt Nitro die Vorlast und verstärkt die Hypotonie. Volumen ist richtig, PCI und ASS sind Standard.' },
     { q: 'Ein 70-jähriger Patient hat einen NSTEMI. Vor zwei Jahren hatte er eine TIA. Welcher P2Y12-Hemmer ist kontraindiziert?', options: ['Clopidogrel', 'Ticagrelor', 'Prasugrel', 'Keiner davon'], answer: 2, explain: 'C richtig: Prasugrel erhöht nach Schlaganfall oder TIA das Risiko für eine Hirnblutung. A falsch: Clopidogrel ist erlaubt, aber schwächer. B falsch: Ticagrelor ist nach TIA möglich, verboten nach Hirnblutung. D falsch, weil Prasugrel ausscheidet. Merkhilfe: Prasugrel – Problem im Kopf.' },
     { q: 'Eine 59-jährige Frau hat seit 2 Stunden Brustschmerz. EKG: ST-Hebung V1–V4. Die Fahrt zum nächsten Katheterlabor mit PCI-Beginn dauert insgesamt 70 Minuten. Was ist richtig?', options: ['Lyse, weil kein Katheterlabor im Haus ist', 'Erst Troponin abwarten, dann verlegen', 'Sofortige Verlegung zur primären PCI', 'Echokardiographie und Beobachtung über Nacht'], answer: 2, explain: 'C richtig: Die PCI ist innerhalb von 120 Minuten erreichbar und dann der Lyse überlegen. A falsch: Lyse nur, wenn die 120 Minuten nicht einzuhalten sind. B falsch: Beim STEMI entscheidet das EKG, Troponin kostet Zeit. D falsch: Beobachten bedeutet Muskelverlust. Merkhilfe: 120 Minuten sind die Weiche.' },
-    { q: 'Ein 48-Jähriger hat schlagartig reißenden Schmerz zwischen den Schulterblättern. Blutdruck rechts 180/95, links 135/80 mmHg, EKG mit ST-Hebung in II, III, aVF. Nächster Schritt?', options: ['Sofort Tenecteplase', 'ASS, Heparin und Prasugrel, dann EKG-Kontrolle', 'Sofortige CT-Angiographie der Aorta und Oberarzt rufen', 'Entlassung mit Schmerzmittel'], answer: 2, explain: 'C richtig: Schmerzcharakter und Blutdruckdifferenz sprechen für eine Aortendissektion, die die rechte Koronararterie verlegt. A und B falsch: Lyse und starke Gerinnungshemmung können zur tödlichen Blutung führen. D falsch: lebensbedrohlicher Notfall. Merkhilfe: Erst an die Aorta denken, dann das Blut verdünnen.' },
+    { q: 'Ein 48-Jähriger hat schlagartig reißenden Schmerz zwischen den Schulterblättern. Blutdruck rechts 180/95, links 135/80 mmHg, EKG mit ST-Hebung in II, III, aVF. Was ist der nächste Schritt?', options: ['Sofort Tenecteplase', 'ASS, Heparin und Prasugrel, dann EKG-Kontrolle', 'Sofortige CT-Angiographie der Aorta und Oberarzt rufen', 'Entlassung mit Schmerzmittel'], answer: 2, explain: 'C richtig: Schmerzcharakter und Blutdruckdifferenz sprechen für eine Aortendissektion, die die rechte Koronararterie verlegt. A und B falsch: Lyse und starke Gerinnungshemmung können zur tödlichen Blutung führen. D falsch: lebensbedrohlicher Notfall. Merkhilfe: Erst an die Aorta denken, dann das Blut verdünnen.' },
     { q: 'Eine 82-jährige Patientin mit Magenblutung hat Hb 6,2 g/dl, Herzfrequenz 125/min, Troponin steigt an, EKG mit diffuser ST-Senkung, kein Brustschmerz in Ruhe. Was ist am ehesten richtig?', options: ['Infarkt Typ 1, sofort DAPT und Heparin', 'Infarkt Typ 2, zuerst Blutung stillen und transfundieren', 'Infarkt ausgeschlossen, weil kein Schmerz besteht', 'Lyse mit halber Dosis'], answer: 1, explain: 'B richtig: Blutarmut und schneller Puls führen zu Sauerstoffmangel des Herzmuskels; die Behandlung der Blutung behandelt auch das Herz. A falsch: Plättchen- und Gerinnungshemmung würden die Blutung verstärken. C falsch: Bei alten Menschen fehlt der Schmerz oft. D falsch: Lyse ist bei aktiver Blutung verboten. Merkhilfe: Typ 2 = Ursache zuerst.' },
     { q: 'Ein Patient mit NSTEMI hat trotz Nitrat und Morphin weiter Schmerzen, der Blutdruck fällt auf 85/50 mmHg. Wann soll die Koronarangiographie erfolgen?', options: ['Innerhalb von 72 Stunden', 'Innerhalb von 24 Stunden', 'Sofort, innerhalb von 2 Stunden', 'Erst nach Belastungstest'], answer: 2, explain: 'C richtig: Anhaltender Schmerz und Schock bedeuten sehr hohes Risiko. A ist eine veraltete Zeitspanne für stabile Patienten. B gilt für hohes Risiko ohne Instabilität. D falsch: Ein Belastungstest ist bei instabilen Patienten verboten. Merkhilfe: instabil = wie STEMI.' }
   ],

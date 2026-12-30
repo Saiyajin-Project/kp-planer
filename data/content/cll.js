@@ -32,7 +32,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Mechanismus</th><th>Folge</th></tr>
 <tr><td>Kranke B-Zellen bilden keine brauchbaren Antikörper</td><td>IgG ↓, häufige Atemwegsinfekte</td></tr>
 <tr><td>Knochenmark füllt sich</td><td>Anämie, Thrombozytopenie, Neutropenie</td></tr>
-<tr><td>Immunsystem gerät durcheinander</td><td>Antikörper gegen Erythrozyten oder Thrombozyten, bei 10–20 %</td></tr>
+<tr><td>Immunsystem gerät durcheinander</td><td>Antikörper gegen Erythrozyten oder Thrombozyten, je nach Studie bei 5–25 %</td></tr>
 <tr><td>Neue Mutationen</td><td>Richter-Transformation in ein aggressives Lymphom</td></tr></table>
 <ul><li><b>Vorstufe:</b> monoklonale B-Lymphozytose (MBL), unter 5.000 klonale B-Zellen/µl, keine Beschwerden, keine großen Lymphknoten.</li>
 <li><b>Risiko:</b> Alter und Familie. Verwandte ersten Grades erkranken etwa 8,5-mal häufiger, absolut bleibt das selten.</li>
@@ -75,7 +75,7 @@ STUDY_CONTENT.add({
       html: `<ol><li><b>Blutbild wiederholen, Differenzialblutbild:</b> Absolute Lymphozyten zählen, nicht Prozent.</li>
 <li><b>Ausstrich:</b> kleine reife Lymphozyten, Gumprecht-Kernschatten. Typisch, nicht beweisend.</li>
 <li><b>Durchflusszytometrie aus EDTA-Blut:</b> CD19+, CD5+, CD23+, CD20 schwach, nur eine Leichtkette. Das ist der Beweis.</li></ol>
-<p><b>CLL liegt vor</b> bei mindestens 5.000 klonalen B-Zellen/µl über mehr als 3 Monate. Knochenmark und Lymphknoten müssen Sie dafür nicht punktieren.</p>
+<p><b>CLL liegt vor</b> bei mindestens 5.000 klonalen B-Zellen/µl über mindestens 3 Monate. Knochenmark und Lymphknoten müssen Sie dafür nicht punktieren.</p>
 <table><tr><th>Dazu</th><th>Warum</th></tr>
 <tr><td>Kreatinin, Leberwerte, Harnsäure</td><td>Organfunktion, Zellzerfall</td></tr>
 <tr><td>LDH, Bilirubin, Haptoglobin, Retikulozyten, Coombs-Test</td><td>Hämolyse?</td></tr>
@@ -86,7 +86,7 @@ STUDY_CONTENT.add({
 <tr><td>B</td><td>3–5</td><td>≥ 10 g/dl</td><td>≥ 100.000/µl</td></tr>
 <tr><td>C</td><td>egal</td><td>&lt; 10 g/dl <b>oder</b></td><td>&lt; 100.000/µl</td></tr></table>
 <p><b>Erst vor einer Therapie Pflicht:</b> TP53 (Deletion und Mutation, höchstens 12 Wochen alt), IGHV, Hepatitis B, C, E und HIV, EKG vor BTK-Hemmern, CT zur Abschätzung der Tumormasse vor Venetoclax.</p>
-<p class="kt"><b>Merke:</b> Diagnose aus dem Blut: mindestens 5.000 klonale B-Zellen/µl, länger als 3 Monate, CD5 und CD23 positiv. Keine Knochenmarkpunktion nötig.</p>
+<p class="kt"><b>Merke:</b> Diagnose aus dem Blut: mindestens 5.000 klonale B-Zellen/µl, über mindestens 3 Monate, CD5 und CD23 positiv. Keine Knochenmarkpunktion nötig.</p>
 <p class="kt"><b>Merke:</b> Binet C heißt Hb unter 10 g/dl oder Thrombozyten unter 100.000/µl. Die Lymphozytenzahl spielt für das Stadium keine Rolle.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln',
       html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
@@ -272,23 +272,23 @@ STUDY_CONTENT.add({
     'Tumorlyse': 'Viele Tumorzellen zerfallen auf einmal. Kalium, Phosphat und Harnsäure steigen: Gefahr für Herz und Niere.'
   },
   flashcards: [
-    { q: 'Diagnosekriterium der CLL nach iwCLL?', a: '≥ 5.000/µl monoklonale B-Lymphozyten im Blut über ≥ 3 Monate mit typischem Immunphänotyp.' },
-    { q: 'Typischer Immunphänotyp der CLL?', a: 'CD19+, CD5+, CD23+, CD20 schwach, Leichtkettenrestriktion.' },
-    { q: 'Was sind Gumprecht-Kernschatten?', a: 'Beim Ausstreichen zerquetschte Lymphozyten – typisch, aber nicht beweisend für CLL.' },
-    { q: 'Definition Binet C?', a: 'Hb < 10 g/dl und/oder Thrombozyten < 100.000/µl.' },
-    { q: 'Häufigste Todesursache bei CLL?', a: 'Infektionen (Antikörpermangel).' },
-    { q: 'Was ist das Richter-Syndrom?', a: 'Transformation der CLL in ein aggressives Lymphom, meist diffus großzelliges B-Zell-Lymphom.' },
-    { q: 'Welche Untersuchungen sind vor jeder CLL-Therapie Pflicht?', a: 'TP53-Status (del(17p)/Mutation) und IGHV-Mutationsstatus.' },
-    { q: 'Wann wird eine CLL behandelt?', a: 'Nur bei aktiver Erkrankung nach iwCLL-Kriterien (z. B. Binet C, B-Symptome, rasche Progredienz).' },
-    { q: 'Typische Nebenwirkung von Venetoclax?', a: 'Tumorlysesyndrom – daher langsame Dosissteigerung.' },
-    { q: 'Wirkstoffklasse von Ibrutinib – und von Obinutuzumab?', a: 'Ibrutinib: oraler BTK-Inhibitor (Kinasehemmer); Obinutuzumab: monoklonaler Anti-CD20-Antikörper.' },
-    { q: 'Häufigste Autoimmunkomplikation der CLL?', a: 'Autoimmunhämolytische Anämie vom Wärmetyp.' },
+    { q: 'Wann liegt nach iwCLL eine chronische lymphatische Leukämie (CLL) vor?', a: '≥ 5.000/µl monoklonale B-Lymphozyten im Blut über ≥ 3 Monate mit typischem Immunphänotyp.' },
+    { q: 'Welche Oberflächenmerkmale (Immunphänotyp) sind typisch für die chronische lymphatische Leukämie (CLL)?', a: 'CD19+, CD5+, CD23+, CD20 schwach, Leichtkettenrestriktion.' },
+    { q: 'Was sind Gumprecht-Kernschatten im Blutausstrich?', a: 'Beim Ausstreichen zerquetschte Lymphozyten – typisch, aber nicht beweisend für CLL.' },
+    { q: 'Wann liegt bei chronischer lymphatischer Leukämie (CLL) das Stadium Binet C vor?', a: 'Hb < 10 g/dl und/oder Thrombozyten < 100.000/µl.' },
+    { q: 'Was ist die häufigste Todesursache bei chronischer lymphatischer Leukämie (CLL)?', a: 'Infektionen (Antikörpermangel).' },
+    { q: 'Was ist das Richter-Syndrom (Richter-Transformation)?', a: 'Transformation der CLL in ein aggressives Lymphom, meist diffus großzelliges B-Zell-Lymphom.' },
+    { q: 'Welche genetischen Untersuchungen sind vor jeder CLL-Therapie Pflicht?', a: 'TP53-Status (del(17p)/Mutation) und IGHV-Mutationsstatus.' },
+    { q: 'Wann behandelt man eine chronische lymphatische Leukämie (CLL)?', a: 'Nur bei aktiver Erkrankung nach iwCLL-Kriterien (z. B. Binet C, B-Symptome, rasche Progredienz).' },
+    { q: 'Welche gefährliche Nebenwirkung droht zu Beginn einer Therapie mit Venetoclax?', a: 'Tumorlysesyndrom – daher langsame Dosissteigerung.' },
+    { q: 'Zu welchen Wirkstoffklassen gehören Ibrutinib und Obinutuzumab?', a: 'Ibrutinib: oraler BTK-Inhibitor (Kinasehemmer); Obinutuzumab: monoklonaler Anti-CD20-Antikörper.' },
+    { q: 'Was ist die häufigste Autoimmunkomplikation der chronischen lymphatischen Leukämie (CLL)?', a: 'Autoimmunhämolytische Anämie vom Wärmetyp.' },
     { q: 'Warum brauchen Sie für die CLL-Diagnose keine Knochenmarkpunktion?', a: 'Die klonalen Zellen schwimmen im Blut; die Durchflusszytometrie einer Blutprobe beweist die Diagnose.' },
-    { q: 'Ab wann ist ein Lymphozytenanstieg ein Therapiegrund?', a: '+50 % in 2 Monaten oder Verdopplung in unter 6 Monaten, gerechnet ab mindestens 30.000/µl. Die Höhe allein zählt nicht.' },
-    { q: 'Hb-Abfall bei CLL: Wie unterscheiden Sie Hämolyse und Knochenmarkverdrängung?', a: 'Hämolyse: Retikulozyten, LDH, Bilirubin ↑, Haptoglobin ↓, Coombs positiv. Verdrängung: Retikulozyten ↓, Haptoglobin normal.' },
-    { q: 'Aufdosierung von Venetoclax bei CLL?', a: 'Wöchentlich 20 – 50 – 100 – 200 – 400 mg/Tag, mit Flüssigkeit, Allopurinol und Laborkontrollen.' },
-    { q: 'Welche Untersuchung ist vor einem BTK-Hemmer Pflicht?', a: 'Ein Ruhe-EKG, um Vorhofflimmern auszuschließen.' },
-    { q: 'CLL oder Mantelzelllymphom: Welche Marker trennen sie?', a: 'Beide CD5+. CLL: CD23+. Mantelzelllymphom: CD23−, Cyclin D1+, t(11;14).' },
+    { q: 'Ab wann ist bei CLL ein Lymphozytenanstieg ein Therapiegrund?', a: '+50 % in 2 Monaten oder Verdopplung in unter 6 Monaten, gerechnet ab mindestens 30.000/µl. Die Höhe allein zählt nicht.' },
+    { q: 'Bei CLL fällt der Hb: Wie unterscheiden Sie Hämolyse und Knochenmarkverdrängung?', a: 'Hämolyse: Retikulozyten, LDH, Bilirubin ↑, Haptoglobin ↓, Coombs positiv. Verdrängung: Retikulozyten ↓, Haptoglobin normal.' },
+    { q: 'In welchen Stufen steigert man Venetoclax bei CLL?', a: 'Wöchentlich 20 – 50 – 100 – 200 – 400 mg/Tag, mit Flüssigkeit, Allopurinol und Laborkontrollen.' },
+    { q: 'Welche Untersuchung ist vor Beginn eines BTK-Hemmers (z. B. Acalabrutinib) Pflicht?', a: 'Ein Ruhe-EKG, um Vorhofflimmern auszuschließen.' },
+    { q: 'Mit welchen Markern unterscheidet man CLL und Mantelzelllymphom?', a: 'Beide CD5+. CLL: CD23+. Mantelzelllymphom: CD23−, Cyclin D1+, t(11;14).' },
     { q: 'Wann geben Sie bei CLL Immunglobuline?', a: 'Bei wiederholten Infektionen und IgG unter 4 g/l: 0,2–0,4 g/kg.' },
     { q: 'Welche Therapie erhält eine symptomatische Autoimmunhämolyse bei ruhiger CLL?', a: 'Prednisolon 1–2 mg/kg/Tag (oder Dexamethason 40 mg für 4 Tage); bei Versagen CLL-Therapie, Immunglobuline oder Rituximab.' }
   ],
@@ -315,11 +315,11 @@ STUDY_CONTENT.add({
     }
   },
   mcqs: [
-    { q: 'Welche Konstellation erfüllt Binet-Stadium C?', options: ['3 vergrößerte Lymphknotenregionen, Hb 12 g/dl', 'Hb 9,2 g/dl bei einer vergrößerten Lymphknotenregion', 'Lymphozyten 60.000/µl ohne weitere Befunde', 'Splenomegalie und Hepatomegalie, Thrombozyten 180.000/µl'], answer: 1, explain: 'B richtig: Hb < 10 g/dl definiert Stadium C unabhängig von der Zahl der Regionen. A falsch: Stadium B. C falsch: die Lymphozytenzahl allein bestimmt kein Stadium (Binet A). D falsch: zwei Regionen ohne Zytopenie = Stadium A.' },
-    { q: 'Eine 68-Jährige ist beschwerdefrei. Lymphozyten 85.000/µl (vor einem Jahr 70.000), Hb 13,1 g/dl, Thrombozyten 190.000/µl, Lymphknoten nur am Hals. Was empfehlen Sie?', options: ['Sofort Venetoclax plus Obinutuzumab', 'Kontrolle in etwa drei Monaten', 'Leukapherese wegen Leukostase', 'Knochenmarkpunktion zur Diagnosesicherung', 'Prednisolon'], answer: 1, explain: 'B richtig: Binet A, keine Beschwerden, langsamer Anstieg – beobachten. A falsch: kein Therapiegrund, die hohe Zahl allein zählt nicht. C falsch: Leukostase ist bei CLL sehr selten, weil die Zellen klein sind. D falsch: Die Durchflusszytometrie aus Blut genügt. E falsch: nur bei Autoimmunzytopenie. Merkhilfe: Patient behandeln, nicht die Zahl.' },
+    { q: 'Welche Konstellation erfüllt bei chronischer lymphatischer Leukämie (CLL) das Binet-Stadium C?', options: ['3 vergrößerte Lymphknotenregionen, Hb 12 g/dl', 'Hb 9,2 g/dl bei einer vergrößerten Lymphknotenregion', 'Lymphozyten 60.000/µl ohne weitere Befunde', 'Splenomegalie und Hepatomegalie, Thrombozyten 180.000/µl'], answer: 1, explain: 'B richtig: Hb < 10 g/dl definiert Stadium C unabhängig von der Zahl der Regionen. A falsch: Stadium B. C falsch: die Lymphozytenzahl allein bestimmt kein Stadium (Binet A). D falsch: zwei Regionen ohne Zytopenie = Stadium A.' },
+    { q: 'Eine 68-Jährige mit bekannter CLL ist beschwerdefrei. Lymphozyten 85.000/µl (vor einem Jahr 70.000), Hb 13,1 g/dl, Thrombozyten 190.000/µl, Lymphknoten nur am Hals. Was empfehlen Sie?', options: ['Sofort Venetoclax plus Obinutuzumab', 'Kontrolle in etwa drei Monaten', 'Leukapherese wegen Leukostase', 'Knochenmarkpunktion zur Diagnosesicherung', 'Prednisolon'], answer: 1, explain: 'B richtig: Binet A, keine Beschwerden, langsamer Anstieg – beobachten. A falsch: kein Therapiegrund, die hohe Zahl allein zählt nicht. C falsch: Leukostase ist bei CLL sehr selten, weil die Zellen klein sind. D falsch: Die Durchflusszytometrie aus Blut genügt. E falsch: nur bei Autoimmunzytopenie. Merkhilfe: Patient behandeln, nicht die Zahl.' },
     { q: 'Ein 76-Jähriger mit Vorhofflimmern unter Apixaban und Kreatinin-Clearance 75 ml/min braucht eine CLL-Therapie. Er wünscht eine begrenzte Behandlung. Was passt am besten?', options: ['Ibrutinib dauerhaft', 'Fludarabin, Cyclophosphamid, Rituximab', 'Venetoclax plus Obinutuzumab über 12 Zyklen', 'Chlorambucil allein', 'Allogene Transplantation'], answer: 2, explain: 'C richtig: zeitlich begrenzt, ohne das Vorhofflimmern- und Blutungsrisiko der BTK-Hemmer; Tumorlyse vorbeugen. A falsch: Ibrutinib fördert Vorhofflimmern und Blutung und ist eine Dauertherapie. B falsch: nur noch Ausnahme bei fitten Patienten bis 65 Jahre mit günstiger Genetik. D falsch: veraltet, schwächer wirksam. E falsch: nur bei Versagen moderner Mittel und guter Fitness. Merkhilfe: Herz und Blutung sprechen gegen BTK, Niere spricht gegen Venetoclax.' },
     { q: 'Welcher Befund spricht bei CLL für eine Autoimmunhämolyse und gegen eine Verdrängung im Knochenmark?', options: ['Retikulozyten erniedrigt', 'Haptoglobin normal', 'Direkter Coombs-Test positiv und Retikulozyten erhöht', 'Thrombozyten und Neutrophile ebenfalls erniedrigt', 'IgG erniedrigt'], answer: 2, explain: 'C richtig: Antikörper sitzen auf den Erythrozyten, und das Mark produziert kräftig nach. A falsch: Das zeigt ein schwaches Mark. B falsch: Bei Hämolyse wird Haptoglobin verbraucht. D falsch: Mehrere niedrige Reihen sprechen für Verdrängung. E falsch: IgG-Mangel ist bei CLL häufig und sagt nichts über die Anämie. Merkhilfe: Retikulozyten hoch = Mark gesund, Verlust oder Abbau.' },
-    { q: 'Ein Patient beginnt Venetoclax. Wegen einer Bronchitis will der Hausarzt Clarithromycin geben. Was sagen Sie?', options: ['Unproblematisch', 'Nicht geben: Clarithromycin hemmt CYP3A und erhöht den Venetoclax-Spiegel stark', 'Nur mit Magenschutz geben', 'Venetoclax-Dosis verdoppeln', 'Clarithromycin nur abends geben'], answer: 1, explain: 'B richtig: Starke CYP3A-Hemmer sind während der Aufdosierung kontraindiziert, weil eine Tumorlyse droht. A falsch: Die Wechselwirkung kann tödlich sein. C falsch: Magenschutz ändert daran nichts. D falsch: Der Spiegel ist schon zu hoch. E falsch: Die Hemmung hält den ganzen Tag an. Besser ist ein Antibiotikum ohne CYP3A-Hemmung, abgesprochen mit der Hämatologie. Merkhilfe: „-mycin“ und „-conazol“ immer prüfen.' },
-    { q: 'Bei bekannter CLL wächst ein Halslymphknoten in drei Wochen auf 6 cm, die LDH ist verdreifacht. Nächster Schritt?', options: ['Kontrolle in drei Monaten', 'Antibiotikum für zwei Wochen', 'PET-CT und Biopsie des aktivsten Lymphknotens', 'Sofort Acalabrutinib', 'Nur Durchflusszytometrie aus dem Blut'], answer: 2, explain: 'C richtig: Verdacht auf Richter-Transformation; die Diagnose braucht Gewebe von der aktivsten Stelle. A falsch: Zeitverlust bei aggressivem Lymphom. B falsch: Eine Infektion kann vorliegen, darf die Biopsie aber nicht verzögern. D falsch: Die Therapie hängt von der Histologie ab. E falsch: Das Blut zeigt nur die alte CLL. Merkhilfe: schnell + LDH hoch = Gewebe.' }
+    { q: 'Ein Patient mit CLL beginnt Venetoclax. Wegen einer Bronchitis will der Hausarzt Clarithromycin geben. Was sagen Sie?', options: ['Unproblematisch', 'Nicht geben: Clarithromycin hemmt CYP3A und erhöht den Venetoclax-Spiegel stark', 'Nur mit Magenschutz geben', 'Venetoclax-Dosis verdoppeln', 'Clarithromycin nur abends geben'], answer: 1, explain: 'B richtig: Starke CYP3A-Hemmer sind während der Aufdosierung kontraindiziert, weil eine Tumorlyse droht. A falsch: Die Wechselwirkung kann tödlich sein. C falsch: Magenschutz ändert daran nichts. D falsch: Der Spiegel ist schon zu hoch. E falsch: Die Hemmung hält den ganzen Tag an. Besser ist ein Antibiotikum ohne CYP3A-Hemmung, abgesprochen mit der Hämatologie. Merkhilfe: „-mycin“ und „-conazol“ immer prüfen.' },
+    { q: 'Bei bekannter CLL wächst ein Halslymphknoten in drei Wochen auf 6 cm, die LDH ist verdreifacht. Was ist der nächste Schritt?', options: ['Kontrolle in drei Monaten', 'Antibiotikum für zwei Wochen', 'PET-CT und Biopsie des aktivsten Lymphknotens', 'Sofort Acalabrutinib', 'Nur Durchflusszytometrie aus dem Blut'], answer: 2, explain: 'C richtig: Verdacht auf Richter-Transformation; die Diagnose braucht Gewebe von der aktivsten Stelle. A falsch: Zeitverlust bei aggressivem Lymphom. B falsch: Eine Infektion kann vorliegen, darf die Biopsie aber nicht verzögern. D falsch: Die Therapie hängt von der Histologie ab. E falsch: Das Blut zeigt nur die alte CLL. Merkhilfe: schnell + LDH hoch = Gewebe.' }
   ]
 });

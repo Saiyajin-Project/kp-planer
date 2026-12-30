@@ -100,7 +100,7 @@ STUDY_CONTENT.add({
 <tr><td>Laparoskopische Cholezystektomie</td><td>Gallengangsverletzung, Galleleck, Umstieg auf Bauchschnitt</td></tr>
 <tr><td>Koloskopie</td><td>Perforation, Blutung nach Polypenabtragung, Folgen der Sedierung</td></tr>
 <tr><td>ERCP</td><td>Pankreatitis, Blutung, Perforation, Cholangitis</td></tr>
-<tr><td>Bluttransfusion</td><td>allergische Reaktion, Verwechslung mit Hämolyse, sehr selten Infektion</td></tr></table>
+<tr><td>Bluttransfusion</td><td>allergische Reaktion, Hämolyse durch eine verwechselte Konserve, sehr selten Infektion</td></tr></table>
 <p><b>Form:</b> mündlich. Der Bogen ergänzt nur. Aufklären darf auch ein Arzt, der nicht selbst operiert, wenn er den Eingriff fachlich beherrscht. Die Anästhesie klärt über die Narkose gesondert auf.</p>
 <p><b>Zeitpunkt:</b> Für die Prüfung: vor geplanten stationären Eingriffen spätestens am Vortag, vor großen besser schon bei der Terminvereinbarung. Kleine ambulante Eingriffe: am selben Tag, mit echter Zeit zum Nachdenken.</p>
 <p><b>Feste Stundenfrist?</b> <span class="tag new">NEU</span> Steht nicht im Gesetz. Laut Bundesgerichtshof (2022) darf der Patient nach rechtzeitiger Aufklärung sofort zustimmen, wenn er sich sicher ist. Drängen darf man ihn nicht.</p>
@@ -257,9 +257,9 @@ STUDY_CONTENT.add({
     { q: 'Wo ist die Aufklärungspflicht im BGB geregelt?', a: '§ 630e BGB (Einwilligung § 630d).' },
     { q: 'Wer trägt die Beweislast für eine ordnungsgemäße Aufklärung?', a: 'Der Arzt/Behandelnde (§ 630h BGB).' },
     { q: 'In welcher Form muss aufgeklärt werden?', a: 'Mündlich im persönlichen Gespräch; Formulare nur ergänzend.' },
-    { q: 'Wann spätestens bei elektiven stationären Operationen?', a: 'In der Regel spätestens am Vortag.' },
+    { q: 'Wann muss man vor einer geplanten stationären Operation spätestens aufklären?', a: 'In der Regel spätestens am Vortag.' },
     { q: 'Darf eine Pflegekraft die OP-Aufklärung übernehmen?', a: 'Nein – nur eine Person mit der zur Durchführung notwendigen ärztlichen Ausbildung.' },
-    { q: 'Was gilt im Notfall bei bewusstlosem Patienten?', a: 'Mutmaßliche Einwilligung (§ 630d Abs. 1 S. 4 BGB).' },
+    { q: 'Worauf stützt sich rechtlich eine unaufschiebbare Behandlung, wenn der Patient bewusstlos ist?', a: 'Auf die mutmaßliche Einwilligung (§ 630d Abs. 1 S. 4 BGB).' },
     { q: 'Was ist Sicherungsaufklärung?', a: 'Therapeutische Information für den Behandlungserfolg (z. B. kein Autofahren nach Sedierung).' },
     { q: 'Wie lange wird die Patientenakte aufbewahrt?', a: '10 Jahre nach Abschluss der Behandlung (§ 630f Abs. 3 BGB).' },
     { q: 'Kann eine Einwilligung zurückgenommen werden?', a: 'Ja, jederzeit formlos ohne Begründung (§ 630d Abs. 3 BGB).' },
