@@ -218,7 +218,7 @@ STUDY_CONTENT.add({
     'gerbstoffhaltige Lotionen': 'Gerbstoffe trocknen die Bläschen aus und lindern den Juckreiz. Sie werden auf die Haut getupft.',
     '3 × 10 mg/kg KG': 'KG = Körpergewicht. Aciclovir wird bei schweren Fällen nach Gewicht dosiert und i. v. gegeben, weil es als Tablette schlecht aufgenommen wird. Auf ausreichend Flüssigkeit achten, da es in der Niere auskristallisieren kann.',
     'Dermatitis atopica': 'Neurodermitis: chronisch entzündliche, trockene Haut. Die geschädigte Hautbarriere erleichtert Viren die Ausbreitung, deshalb wird hier antiviral behandelt.',
-    'Dihydropyrimidin-Dehydrogenase': 'Enzym, das 5-Fluorouracil abbaut. Brivudin hemmt es dauerhaft; dann reichert sich 5-FU an und vergiftet Knochenmark, Schleimhäute und Darm, oft tödlich.',
+    'Dihydropyrimidin-Dehydrogenase': 'Enzym, das 5-Fluorouracil abbaut. Brivudin blockiert es unumkehrbar; erst nach etwa 4 Wochen ist wieder genug neues Enzym da. Gibt man in dieser Zeit 5-FU, reichert es sich an und vergiftet Knochenmark, Schleimhäute und Darm, oft tödlich.',
     'DPD-Hemmung': 'DPD = Dihydropyrimidin-Dehydrogenase. Ihre Hemmung durch Brivudin hält Wochen an, deshalb muss vor jeder Chemotherapie mit Fluoropyrimidinen nach Brivudin gefragt werden.',
     '5-FU': '5-FU = 5-Fluorouracil, ein Chemotherapeutikum (z. B. bei Darmkrebs); Capecitabin wird im Körper zu 5-FU umgewandelt. Die Kombination mit Brivudin ist lebensgefährlich.',
     'Octenidin': 'Antiseptikum (keimtötendes Mittel) für Haut und Schleimhaut. Es schützt die offenen Bläschen vor bakterieller Besiedlung.',

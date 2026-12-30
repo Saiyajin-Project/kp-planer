@@ -220,7 +220,7 @@ STUDY_CONTENT.add({
     'AV': 'Atrioventrikulär = zwischen Vorhof und Kammer. Der AV-Knoten leitet die Erregung verzögert zur Kammer weiter. Beim AV-Block ist diese Leitung verlangsamt (Grad I), teilweise (Grad II) oder ganz (Grad III) unterbrochen.',
     'COPD': 'Chronisch obstruktive Lungenerkrankung: dauerhafte, nicht voll umkehrbare Verengung der Atemwege, meist durch Rauchen. β₁-selektive Betablocker sind hier erlaubt, bei Asthma muss man vorsichtiger sein.',
     'CYP2D6': 'Leberenzym mit großen genetischen Unterschieden. Es aktiviert Codein zu Morphin und baut Metoprolol und viele Psychopharmaka ab. Je nach Veranlagung wirkt dieselbe Dosis zu stark oder zu schwach.',
-    'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, bis 40 % gilt sie als reduziert.',
+    'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, unter 50 % gilt sie nach ESC 2026 als reduziert (früher erst bis 40 %).',
     'HDL': 'High-Density-Lipoprotein: bringt Cholesterin aus dem Gewebe zur Leber zurück. Ein niedriger Wert zeigt höheres Risiko an, aber HDL medikamentös zu erhöhen bringt keinen gesicherten Nutzen.',
     'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HWZ': 'Halbwertszeit: Zeit, in der die Konzentration im Blut auf die Hälfte sinkt. Sie bestimmt, wie oft man ein Mittel gibt und wie lange die Wirkung nach dem Absetzen anhält.',

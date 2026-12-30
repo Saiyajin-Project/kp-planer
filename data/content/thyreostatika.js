@@ -177,7 +177,7 @@ STUDY_CONTENT.add({
     'Prednisolon': 'Kortison. Bei Typ 2 ist die Schilddrüse entzündet und verliert fertiges Hormon; Kortison bremst die Entzündung. Thiamazol hilft hier nicht, weil gar nicht zu viel neu gebildet wird.',
     'Rote-Hand-Brief': 'Offizieller Warnbrief an Ärzte und Apotheker über ein neues Arzneimittelrisiko, hier die Pankreatitis unter Thiamazol/Carbimazol.',
     'L-Thyroxin': 'Künstliches T4 als Tablette. Morgens nüchtern, mindestens 30 Minuten vor dem Frühstück, sonst wird es schlecht aufgenommen.',
-    'Autonomie (meist mit Thiamazol)': 'Vor dem CT mit Kontrastmittel gibt man Perchlorat 2–4 Stunden vorher und danach für etwa 1–2 Wochen. Im Notfall-CT, z. B. bei Verdacht auf Aortendissektion, geht die Untersuchung vor.',
+    'Autonomie (meist mit Thiamazol)': 'Autonomie = Teile der Schilddrüse bilden Hormon, ohne auf TSH zu hören; viel Jod kann dann eine Überfunktion auslösen. Darum gibt man vor dem CT mit Kontrastmittel Perchlorat 2–4 Stunden vorher und danach für etwa 1–2 Wochen, meist zusammen mit Thiamazol. Im Notfall-CT, z. B. bei Verdacht auf Aortendissektion, geht die Untersuchung vor.',
     'T3/T4': 'Schilddrüsenhormone: T4 ist die Speicherform, T3 die aktive. „fT3/fT4“ bedeutet freies, also wirksames Hormon.',
     'G-CSF': 'Granulozyten-koloniestimulierender Faktor (z. B. Filgrastim, s.c.). Regt das Knochenmark an, schneller neutrophile Granulozyten zu bilden. Typische Nebenwirkung: Knochenschmerzen.',
     'GI': 'Gastrointestinal = Magen und Darm betreffend.',

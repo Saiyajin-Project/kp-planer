@@ -178,7 +178,7 @@ STUDY_CONTENT.add({
   notes: {
     'Serumosmolalität': 'Konzentration aller gelösten Teilchen im Serum (normal ca. 280–295 mosmol/kg). Sie zeigt, ob eine Hyponatriämie wirklich ein Wasserüberschuss ist (dann niedrig) oder ein Messartefakt bzw. Zuckereffekt.',
     'Pseudohyponatriämie': 'Scheinbar niedriges Natrium: Sehr viele Fette oder Eiweiße im Blut verdrängen Wasser in der Probe, und bestimmte Messmethoden rechnen dann falsch. Die Osmolalität ist normal, behandeln muss man nichts.',
-    'Urinosmolalität': 'Konzentration des Urins. Sehr niedrig (< 100) heißt: Die Niere verdünnt maximal, es fehlt nicht ADH, sondern es wird einfach zu viel Wasser bei zu wenig Salz zugeführt.',
+    'Urinosmolalität': 'Konzentration des Urins. Sehr niedrig (< 100) heißt: Die Niere verdünnt maximal, ADH ist also abgeschaltet. Ursache ist dann zu viel Trinken oder zu wenig Salz in der Nahrung. Über 100 wirkt ADH.',
     'SIADH': 'Syndrom der inadäquaten ADH-Sekretion: Es wird zu viel ADH ausgeschüttet, obwohl das Blut schon verdünnt ist. Die Niere hält Wasser zurück, Natrium wird verdünnt; der Patient ist äußerlich normal hydriert.',
     'NNR-Insuffizienz': 'Nebennierenrinden-Insuffizienz (z. B. Morbus Addison): Es fehlen Cortisol und Aldosteron, daher Salzverlust, Hyponatriämie, Hyperkaliämie und niedriger Blutdruck.',
     'ZNS': 'Zentrales Nervensystem (Gehirn und Rückenmark). Erkrankungen dort (Blutung, Entzündung, Trauma) können ein SIADH auslösen.',
@@ -201,7 +201,7 @@ STUDY_CONTENT.add({
     'ST': 'ST-Strecke im EKG: Abschnitt zwischen Ende des QRS-Komplexes und der T-Welle. Eine Senkung kann bei Hypokaliämie auftreten.',
     'QT': 'QT-Zeit im EKG: Dauer von Erregung und Rückbildung der Kammern. Hypokaliämie und Hypokalzämie verlängern sie (Rhythmusgefahr), Hyperkalzämie verkürzt sie.',
     'KCl': 'Kaliumchlorid: Standardpräparat zum Kaliumersatz, oral oder als Infusion. Chlorid hilft zusätzlich, eine Alkalose auszugleichen.',
-    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene nahe dem Herzen. Konzentrierte Kaliumlösungen reizen kleine Venen stark und dürfen nur so schnell gegeben werden.',
+    'ZVK': 'Zentraler Venenkatheter: Katheter in einer großen Vene nahe dem Herzen. Konzentrierte Kaliumlösungen reizen kleine Venen stark und werden deshalb über den ZVK gegeben, mit Pumpe und Monitor.',
     'Pseudohyperkaliämie': 'Kalium ist nur im Röhrchen erhöht, nicht im Körper – weil beim Abnehmen Zellen platzen und Kalium freisetzen (Stauen, Pumpen, zu viele Blutplättchen). Kontrolle ohne Stauung.',
     'ANV': 'Akutes Nierenversagen: Kalium kann nicht mehr ausgeschieden werden – eine der häufigsten Ursachen einer gefährlichen Hyperkaliämie.',
     'CKD': 'Chronic kidney disease, chronische Nierenkrankheit. Mit sinkender Nierenfunktion steigt das Risiko für Hyperkaliämie, besonders zusammen mit kaliumsparenden Medikamenten.',

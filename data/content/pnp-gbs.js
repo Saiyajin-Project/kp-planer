@@ -229,7 +229,7 @@ STUDY_CONTENT.add({
     'KG': 'Körpergewicht. „mg/kg KG“ heißt: Die Dosis wird mit dem Gewicht des Patienten in Kilogramm multipliziert.',
     'MS': 'Multiple Sklerose: chronische Autoimmunentzündung im zentralen Nervensystem, welche die Isolierschicht (Myelin) der Nervenfasern zerstört. Oft in Schüben, meist bei jungen Erwachsenen.',
     'NW': 'Nebenwirkung(en): unerwünschte Wirkungen eines Medikaments.',
-    'RR': 'Blutdruck (Abkürzung nach den Erfindern der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
+    'RR': 'Blutdruck (Abkürzung nach dem Erfinder der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
     'TSH': 'Thyreoidea-stimulierendes Hormon: Steuerhormon für die Schilddrüse. Hoch bei Unterfunktion, niedrig bei Überfunktion. Erster Test, wenn man an die Schilddrüse denkt.',
     'pAVK': 'Periphere arterielle Verschlusskrankheit: verengte Beinarterien durch Arteriosklerose. Typisch sind Wadenschmerzen beim Gehen, die im Stehen besser werden.',
     'Axon': 'Der lange Fortsatz der Nervenzelle, der das Signal leitet. Vom Rückenmark bis zum Fuß ist er etwa einen Meter lang.',

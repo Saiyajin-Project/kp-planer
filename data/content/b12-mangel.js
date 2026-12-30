@@ -207,7 +207,7 @@ STUDY_CONTENT.add({
     'MCV': 'Mittleres korpuskuläres Volumen: Größe der Erythrozyten. Bei B12-Mangel groß, oft über 110 fl.',
     'MCH': 'Mittleres korpuskuläres Hämoglobin: Hb-Menge pro Erythrozyt; bei B12-Mangel erhöht.',
     'MDS': 'Myelodysplastisches Syndrom: Stammzellerkrankung, die ebenfalls makrozytär ist; muss bei Älteren abgegrenzt werden.',
-    'MAPS II': 'Europäische Leitlinie (Management of Precancerous conditions and lesions in the Stomach, 2019) zur endoskopischen Überwachung von Krebsvorstufen im Magen.',
+    'MAPS II': 'Europäische Leitlinie (Management of Precancerous conditions and lesions in the Stomach, 2019) zur endoskopischen Überwachung von Krebsvorstufen im Magen. Seit 2025 gibt es die Nachfolgerin MAPS III.',
     'DD': 'Differenzialdiagnosen: andere Erkrankungen mit ähnlichen Rückenmarksbefunden, die abgegrenzt werden müssen.',
     'DDX': 'Differenzialdiagnosen: andere Krankheiten, die dieselben Beschwerden erklären könnten.',
     'EKG': 'Elektrokardiogramm. Bei niedrigem Kalium: flache T-Welle, U-Welle, Extrasystolen.',

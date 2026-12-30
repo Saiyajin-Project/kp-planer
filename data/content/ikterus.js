@@ -228,7 +228,7 @@ STUDY_CONTENT.add({
     'enterohepatisch': 'Kreislauf zwischen Darm und Leber: Stoffe werden aus dem Darm wieder aufgenommen, zur Leber transportiert und erneut mit der Galle ausgeschieden.',
     'ineffektive Erythropoese': 'Das Knochenmark bildet zwar rote Blutkörperchen, viele gehen aber schon dort zugrunde. Das freigesetzte Häm erhöht das indirekte Bilirubin.',
     'Gilbert-Meulengracht': 'Harmlose, häufige Erbvariante mit etwas schwächerem Bilirubin-verarbeitenden Enzym. Leichter Ikterus vor allem beim Fasten oder Infekt.',
-    'Crigler-Najjar': 'Seltene Erbkrankheit, bei der das Enzym fehlt oder stark vermindert ist. Das indirekte Bilirubin steigt so hoch, dass es das Gehirn schädigen kann.',
+    'Crigler-Najjar': 'Seltene Erbkrankheit, bei der das Leberenzym UGT1A1 fehlt oder stark vermindert ist. Es macht Bilirubin wasserlöslich (Konjugation). Das indirekte Bilirubin steigt so hoch, dass es das Gehirn schädigen kann.',
     'Dubin-Johnson': 'Seltene, harmlose Erbstörung der Bilirubinausscheidung aus der Leberzelle in die Galle. Das direkte Bilirubin ist erhöht.',
     'Sphärozytose': 'Erbliche Kugelzellanämie: Die roten Blutkörperchen sind kugelig und starr und werden in der Milz vorzeitig abgebaut.',
     'mikroangiopathische Hämolyse': 'Rote Blutkörperchen werden in kleinen Gefäßen an Fibrinfäden oder Mikrothromben zerschnitten (Fragmentozyten), z. B. bei HUS oder TTP.',

@@ -165,7 +165,7 @@ STUDY_CONTENT.add({
     'Suppression der HPA-Achse': 'Kortison von außen meldet dem Gehirn „genug da“. Die Nebenniere stellt die Arbeit ein und schrumpft. Sie braucht Wochen bis Monate zur Erholung.',
     'Cushing-Schwellendosis': 'Dosis, ab der bei längerer Gabe typische Nebenwirkungen (Vollmondgesicht, Osteoporose) zu erwarten sind. Ganz sicher ist auch eine kleinere Dosis nicht.',
     'Prednisolon-Äquivalent': 'Umrechnung verschiedener Kortisonmittel auf die Stärke von Prednisolon. So kann man Dosen vergleichen, z. B. 20 mg Hydrocortison ≈ 5 mg Prednisolon.',
-    'Fludrocortison': 'Kunststoff mit starker Aldosteronwirkung. Beim Morbus Addison fehlt auch Aldosteron, darum gibt man es zusätzlich zu Hydrocortison.',
+    'Fludrocortison': 'Künstlich hergestelltes Steroid mit starker Aldosteronwirkung. Beim Morbus Addison fehlt auch Aldosteron, darum gibt man es zusätzlich zu Hydrocortison.',
     'Physiologische Substitution': 'Ersetzt nur, was der Körper selbst bilden würde. Richtig dosiert macht sie kein Cushing-Syndrom.',
     'sekundäre NNR-Insuffizienz': 'Die Nebenniere ist gesund, aber die Hypophyse gibt kein ACTH. Aldosteron bleibt erhalten, darum braucht man kein Fludrocortison. Häufigste Ursache: abgesetztes Kortison.',
     'adrenogenitales Syndrom': 'Angeborener Enzymdefekt der Nebenniere: Cortisol fehlt, männliche Hormone sind zu hoch. In Deutschland gehört der Test zum Neugeborenenscreening.',

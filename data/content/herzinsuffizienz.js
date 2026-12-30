@@ -319,7 +319,7 @@ STUDY_CONTENT.add({
     'SOP': 'Standard Operating Procedure: schriftliche Arbeitsanweisung der Klinik für häufige Abläufe (Hausstandard).',
     'ST': 'ST-Strecke im EKG: Abschnitt zwischen QRS-Komplex und T-Welle; Hebungen oder Senkungen zeigen eine akute Ischämie.',
     'STEMI': 'ST-Hebungsinfarkt: Herzinfarkt mit ST-Hebungen im EKG durch verschlossenes Herzkranzgefäß; braucht sofortigen Herzkatheter.',
-    'STIKO': 'Ständige Impfkommission am Robert Koch-Institut: gibt die in Deutschland verbindlichen Impfempfehlungen heraus.',
+    'STIKO': 'Ständige Impfkommission am Robert Koch-Institut: gibt die Impfempfehlungen für Deutschland heraus. Sie sind medizinischer Standard, aber keine Pflicht.',
     'TEER': 'Transcatheter Edge-to-Edge Repair: kathetergestützte Klammer (Clip), die die Mitralsegel aneinanderheftet und so eine Mitralinsuffizienz verringert.',
     'ZNA': 'Zentrale Notaufnahme: gemeinsame Notaufnahme des Krankenhauses für alle Fachrichtungen.',
     'Frank-Starling-Mechanismus': 'Ein stärker vorgedehnter Herzmuskel wirft kräftiger aus; so passt das Herz sein Schlagvolumen der Füllung an. Beim überdehnten, kranken Herzen funktioniert das kaum noch.',

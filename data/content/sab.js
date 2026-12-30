@@ -233,7 +233,7 @@ STUDY_CONTENT.add({
     'GCS': 'Glasgow Coma Scale: Punkteskala für die Wachheit, 3 (tief bewusstlos) bis 15 (wach). Man addiert Augenöffnen, Sprechen und Bewegung. Bei 8 oder weniger sind die Schutzreflexe unsicher.',
     'ICB': 'Intrazerebrale Blutung: Blutung direkt in das Hirngewebe, meist durch langjährigen Bluthochdruck. Sieht klinisch wie ein Infarkt aus, nur das CT trennt beide sicher.',
     'LP': 'Lumbalpunktion: Mit einer dünnen Nadel wird zwischen den unteren Lendenwirbeln Nervenwasser (Liquor) entnommen. Vorher müssen Hirndruck und Gerinnungsstörung bedacht werden.',
-    'RR': 'Blutdruck (Abkürzung nach den Erfindern der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
+    'RR': 'Blutdruck (Abkürzung nach dem Erfinder der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
     'SAB': 'Subarachnoidalblutung: Blutung in den Raum mit Nervenwasser um das Gehirn, meist durch ein geplatztes Aneurysma. Leitsymptom ist der schlagartige Vernichtungskopfschmerz.',
     'ABCDE': 'Reihenfolge im Notfall: Atemweg, Beatmung, Kreislauf, Neurologie, Ganzkörperuntersuchung. Man behandelt zuerst, was am schnellsten tötet.',
     'ASS': 'Acetylsalicylsäure (Aspirin): hemmt die Blutplättchen für etwa eine Woche. Bei Verdacht auf Hirnblutung nicht geben, nach vorheriger Einnahme immer fragen.',

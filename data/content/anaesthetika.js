@@ -269,7 +269,7 @@ STUDY_CONTENT.add({
     'Hypnotika': 'Schlafmittel der Narkose. Sie schalten das Bewusstsein aus, nehmen aber (außer Ketamin) kaum Schmerz und lähmen nicht. Deshalb kombiniert man sie mit Opioid und Relaxans.',
     'Betäubungsmittelbuch': 'Gesetzlich vorgeschriebener Nachweis über jeden Zu- und Abgang von Betäubungsmitteln auf Station: Datum, Patient, Menge, Bestand, Unterschrift. Reste verwirft man zu zweit und dokumentiert es.',
     'Status epilepticus': 'Epileptischer Anfall, der länger als fünf Minuten dauert, oder mehrere Anfälle ohne Erwachen dazwischen. Lebensbedrohlich. Hören Benzodiazepin und Antiepileptikum ihn nicht auf, folgt eine Narkose.',
-    'Esketamin': 'Der stärker wirksame Teil von Ketamin (linksdrehende Form). In Deutschland oft verwendet, etwa doppelt so stark, daher die halbe Dosis. Verwechslung der beiden Ampullen ist ein typischer Fehler.'
+    'Esketamin': 'Der stärker wirksame Teil von Ketamin (S-Form, eines von zwei Spiegelbildern des Moleküls). In Deutschland oft verwendet, etwa doppelt so stark, daher die halbe Dosis. Verwechslung der beiden Ampullen ist ein typischer Fehler.'
   },
   flashcards: [
     { q: 'Welches i.v.-Hypnotikum wirkt analgetisch?', a: 'Ketamin (NMDA-Antagonist).' },

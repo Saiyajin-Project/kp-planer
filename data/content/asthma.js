@@ -336,7 +336,7 @@ STUDY_CONTENT.add({
     'KS': 'Klopfschall bei der Perkussion (sonor = normal, hypersonor = zu viel Luft).',
     'COX': 'Cyclooxygenase: Enzym, das aus Arachidonsäure Prostaglandine bildet. ASS und NSAR hemmen es.',
     'Mediastinum': 'Raum in der Brustmitte zwischen den Lungen. Luft dort (Pneumomediastinum) knistert unter der Haut am Hals; meist harmlos, aber röntgen und beobachten.',
-    'Biologika': 'Antikörper gegen einzelne Botenstoffe der Entzündung, als Spritze alle 2–8 Wochen. Nur bei schwerem Asthma, vom Spezialisten; Wurminfektionen vorher behandeln.',
+    'Biologika': 'Antikörper gegen einzelne Botenstoffe der Entzündung, als Spritze meist alle 2–8 Wochen (Depemokimab, seit Februar 2026 in der EU zugelassen, nur alle 6 Monate). Nur bei schwerem Asthma, vom Spezialisten; Wurminfektionen vorher behandeln.',
     'Montelukast': 'Tablette (10 mg abends), blockiert den Leukotrien-Rezeptor. Schwächer als ICS. Vor Beginn über Albträume, Unruhe, Depression und seltene Suizidgedanken aufklären (Rote-Hand-Brief).',
     'Terbutalin': 'β₂-Mimetikum, das man unter die Haut spritzen kann (0,25–0,5 mg s.c., Wiederholung frühestens nach 20 Minuten). Herzfrequenz und Kalium überwachen.',
     'Reproterol': 'β₂-Mimetikum zur langsamen i.v.-Gabe (0,09 mg), nur am Monitor. Nicht bei Herzerkrankung, Gefahr von Rhythmusstörungen.'

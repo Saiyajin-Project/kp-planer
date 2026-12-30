@@ -220,7 +220,7 @@ STUDY_CONTENT.add({
     'Uveitis': 'Entzündung der mittleren Augenhaut, meist vorn an der Iris. Unbehandelt drohen Verklebungen und Sehverlust.',
     'Tüpfelnägel': 'Kleine Dellen im Nagel wie mit einer Nadel gestochen. Typisch für Psoriasis.',
     'Wurstfinger': 'Fachwort Daktylitis: Der ganze Finger oder Zeh ist dick, weil Gelenke und Sehnenscheiden zugleich entzündet sind.',
-    'CREST': 'Alter Name für eine Form der limitierten systemischen Sklerose. Man benutzt ihn noch als Merkhilfe.',
+    'CREST': 'Alter Name für eine Form der limitierten systemischen Sklerose. Merkhilfe für die Zeichen: Calcinosis (Kalk in der Haut), Raynaud, Esophagus (Speiseröhre), Sklerodaktylie (harte, dünne Finger), Teleangiektasien (erweiterte Äderchen).',
     'Teleangiektasien': 'Erweiterte, sichtbare kleine Hautgefäße, bei Sklerodermie an Gesicht und Händen.',
     'Sklerodaktylie': 'Harte, glänzende, straffe Haut an den Fingern. Sie lassen sich schlecht strecken.',
     'limitierte systemische Sklerose': 'Hautbefall nur unterhalb von Ellenbogen und Knie sowie im Gesicht. Verläuft meist langsamer; ein Lungenhochdruck kann nach Jahren kommen.',

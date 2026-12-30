@@ -275,7 +275,7 @@ STUDY_CONTENT.add({
     'MRT': 'Magnetresonanztomographie: Schichtbilder mit Magnetfeld, ohne Röntgenstrahlen. Zeigt Hirngewebe viel genauer als das CT, dauert aber länger. Vorher nach Herzschrittmacher und Metall im Körper fragen.',
     'NW': 'Nebenwirkung(en): unerwünschte Wirkungen eines Medikaments.',
     'REM': 'Rapid Eye Movement: der Traumschlaf mit schnellen Augenbewegungen. Normalerweise sind die Muskeln dabei gelähmt, damit man Träume nicht ausführt.',
-    'RR': 'Blutdruck (Abkürzung nach den Erfindern der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
+    'RR': 'Blutdruck (Abkürzung nach dem Erfinder der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
     'TSH': 'Thyreoidea-stimulierendes Hormon: Steuerhormon für die Schilddrüse. Hoch bei Unterfunktion, niedrig bei Überfunktion. Erster Test, wenn man an die Schilddrüse denkt.',
     'cMRT': 'Kraniale Magnetresonanztomographie, also MRT des Kopfes. Zeigt Hirngewebe, kleine Infarkte und Atrophie genauer als das CT.',
     'Syndrom': 'Gruppe von Zeichen, die zusammen auftreten, aber verschiedene Ursachen haben können. Darum folgt auf „Demenz“ immer die Frage: Wodurch?',

@@ -285,7 +285,7 @@ STUDY_CONTENT.add({
     'enterisches Nervensystem': 'Eigenes Nervennetz in der Darmwand mit Millionen von Zellen. Es steuert den Darm auch ohne Befehl aus dem Gehirn.',
     'Rom-IV-Kriterien': 'Internationale Definition funktioneller Darmerkrankungen von 2016. Sie verlangt Bauchschmerz; die deutsche Leitlinie ist weiter gefasst.',
     'Bristol-Skala': 'Bildtafel mit sieben Stuhlformen von harten Kügelchen (1) bis flüssig (7). Sie macht Angaben des Patienten vergleichbar.',
-    'paradoxe Diarrhö': 'Flüssiger Stuhl trotz Verstopfung: Hinter einem Tumor oder Kotballen verflüssigen Bakterien den Stuhl, der dann vorbeiläuft.',
+    'paradoxe Diarrhö': 'Flüssiger Stuhl trotz Verstopfung: Oberhalb von einem Tumor oder Kotballen verflüssigen Bakterien den Stuhl, der dann vorbeiläuft.',
     'Mebeverin': 'Krampflöser, der direkt auf die glatte Darmmuskulatur wirkt. Er macht weniger Mundtrockenheit als Butylscopolamin.',
     'Loperamid': 'Opioid, das kaum ins Gehirn gelangt und die Darmbewegung bremst. Bei infektiöser oder blutiger Diarrhö verboten, weil Erreger und Gifte im Darm bleiben.',
     'Colestyramin': 'Harz, das Gallensäuren im Darm bindet. Es bindet auch andere Medikamente, deshalb zeitlich getrennt einnehmen.',

@@ -284,7 +284,7 @@ STUDY_CONTENT.add({
     'NMH': 'Niedermolekulares Heparin (z. B. Enoxaparin): Gerinnungshemmer als Spritze unter die Haut. Niedrig dosiert zur Vorbeugung, hoch und nach Gewicht dosiert zur Behandlung einer Thrombose. Vorsicht bei Nierenschwäche.',
     'OP': 'Operation.',
     'PICA': 'Arteria cerebelli inferior posterior: hintere untere Kleinhirnarterie. Ihr Verschluss trifft Kleinhirn und seitliches verlängertes Mark (Wallenberg-Syndrom).',
-    'RR': 'Blutdruck (Abkürzung nach den Erfindern der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
+    'RR': 'Blutdruck (Abkürzung nach dem Erfinder der Manschettenmessung, Riva-Rocci). „RR 140/80“ in der Akte bedeutet Blutdruck 140/80 mmHg.',
     'SAB': 'Subarachnoidalblutung: Blutung in den Raum mit Nervenwasser um das Gehirn, meist durch ein geplatztes Aneurysma. Leitsymptom ist der schlagartige Vernichtungskopfschmerz.',
     'SHT': 'Schädel-Hirn-Trauma: Verletzung von Schädel und Gehirn durch Gewalt, zum Beispiel Sturz oder Unfall. Einteilung nach der Glasgow Coma Scale in leicht, mittelschwer und schwer.',
     'TIA': 'Transitorische ischämische Attacke: kurze Durchblutungsstörung des Gehirns, deren Symptome ganz verschwinden und die keinen Infarkt hinterlässt. Trotzdem ein Notfall, weil bald ein echter Schlaganfall folgen kann.',

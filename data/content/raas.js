@@ -196,7 +196,7 @@ STUDY_CONTENT.add({
     'ARNI': 'Angiotensin-Rezeptor-Neprilysin-Inhibitor = Sacubitril/Valsartan. Sacubitril verlängert die Wirkung der körpereigenen, entwässernden natriuretischen Peptide, Valsartan blockiert Angiotensin II. Kann bei HFrEF den ACE-Hemmer ersetzen.',
     'ASS': 'Acetylsalicylsäure (Aspirin). Niedrig dosiert (75–100 mg/d) hemmt sie dauerhaft die Blutplättchen und schützt so vor Infarkt und Schlaganfall. Höher dosiert wirkt sie gegen Schmerz und Fieber.',
     'AT₁': 'Angiotensin-II-Rezeptor Typ 1. Über ihn verengt Angiotensin II die Gefäße, setzt Aldosteron frei und fördert den Umbau des Herzmuskels. Sartane blockieren ihn direkt.',
-    'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, bis 40 % gilt sie als reduziert.',
+    'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft, gemessen im Herzecho. Normal sind etwa 55–70 %, unter 50 % gilt sie nach ESC 2026 als reduziert (früher erst bis 40 %).',
     'HFrEF': 'Herzinsuffizienz mit reduzierter Ejektionsfraktion (EF unter 50 %, ESC 2026; früher ≤ 40 %): Der Herzmuskel pumpt zu schwach. Für diese Form ist am besten belegt, dass Medikamente das Leben verlängern.',
     'HOCM': 'Hypertrophe obstruktive Kardiomyopathie: Das verdickte Septum verengt den Ausflusstrakt der linken Kammer. Alles, was das Herz kräftiger schlagen lässt oder den Gefäßwiderstand senkt, verstärkt die Enge.',
     'KI': 'Kontraindikation = Gegenanzeige: ein Grund, das Mittel nicht zu geben. Absolut heißt niemals, relativ heißt nur nach genauer Abwägung.',

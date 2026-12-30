@@ -257,7 +257,7 @@ STUDY_CONTENT.add({
     'AT': 'Antithrombin: körpereigener Gerinnungshemmer, bei DIC verbraucht.',
     'BB': 'Blutbild.',
     'BGA': 'Blutgasanalyse mit Laktat und Säure-Basen-Werten.',
-    'CRP': 'C-reaktives Protein: Entzündungswert, steigt erst nach 12–24 h an.',
+    'CRP': 'C-reaktives Protein: Entzündungswert, steigt nach etwa 6–12 Stunden an und wird oft erst nach 12–24 Stunden deutlich hoch.',
     'CT': 'Computertomographie zur Fokussuche, z. B. Abszess im Bauch.',
     'DIC': 'Disseminierte intravasale Gerinnung: Gerinnung im ganzen Körper aktiviert, mit Mikrothromben und Verbrauch von Faktoren und Thrombozyten.',
     'EK': 'Erythrozytenkonzentrat.',

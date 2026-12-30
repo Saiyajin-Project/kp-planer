@@ -207,7 +207,7 @@ STUDY_CONTENT.add({
     'granulozytär': 'Im Gelenkpunktat überwiegen Granulozyten (Neutrophile), wie bei anderen entzündlichen Arthritiden. Das allein beweist keine Borrelien, unterscheidet aber von einer Arthrose.',
     'EKG (AV-Block)': 'EKG = Elektrokardiogramm. Bei Borreliose mit Herzstolpern, Schwindel oder Ohnmacht wird es geschrieben, um eine Störung der Erregungsleitung zu erkennen.',
     'ACA': 'ACA = Acrodermatitis chronica atrophicans, die späte Hautform der Borreliose. Dabei sind die IgG-Antikörper fast immer stark erhöht.',
-    'Lymphozytentransformationstest, Urin-PCR': 'Urin-PCR = Suche nach Borrelien-Erbgut im Urin. Diese Tests sind nicht zuverlässig und liefern oft falsche Ergebnisse, die zu unnötigen Antibiotikatherapien führen.',
+    'Lymphozytentransformationstest, Urin-PCR': 'Lymphozytentransformationstest = Man misst im Labor, ob Lymphozyten des Patienten auf Borrelien-Bestandteile reagieren. Urin-PCR = Suche nach Borrelien-Erbgut im Urin. Beide Tests sind nicht zuverlässig und liefern oft falsche Ergebnisse, die zu unnötigen Antibiotikatherapien führen.',
     'Reservemittel': 'Medikament, das nur eingesetzt wird, wenn die Mittel der Wahl nicht möglich sind, weil es weniger gut wirkt oder Resistenzen fördern kann.',
     'Jarisch-Herxheimer-Reaktion': 'Fieber, Schüttelfrost und Krankheitsgefühl wenige Stunden nach Beginn der Antibiotikatherapie, weil zerfallende Bakterien Entzündungsstoffe freisetzen. Harmlos und kein Grund, das Antibiotikum abzusetzen.',
     'passagerer Schrittmacher': 'Vorübergehender Herzschrittmacher, meist über eine Vene eingeführt. Die Lyme-Karditis heilt unter Antibiotika fast immer aus, deshalb ist kein dauerhafter Schrittmacher nötig.',

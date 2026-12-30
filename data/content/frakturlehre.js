@@ -243,7 +243,7 @@ STUDY_CONTENT.add({
     'NMH': 'Niedermolekulares Heparin (z. B. Enoxaparin): einmal täglich unter die Haut gespritzt, beugt Thrombosen vor. Bei schlechter Nierenfunktion Dosis anpassen, weil es sich sonst anreichert.',
     'OP': 'Operation, auch der Operationssaal. „Der Patient ist im OP“ heißt: Er wird gerade operiert oder dafür vorbereitet.',
     'OTA': 'Orthopaedic Trauma Association, die US-amerikanische Fachgesellschaft. Sie gibt die Frakturklassifikation zusammen mit der AO heraus, deshalb „AO/OTA“.',
-    'SAMPLE': 'Merkwort für die kurze Notfallanamnese: Symptome, Allergien, Medikamente, Patientenvorgeschichte, letzte Mahlzeit, Ereignis. Das R steht für Risikofaktoren. So vergisst man unter Stress nichts.',
+    'SAMPLE': 'Merkwort für die kurze Notfallanamnese: Symptome, Allergien, Medikamente, Patientenvorgeschichte, letzte Mahlzeit, Ereignis. Oft hängt man ein R für Risikofaktoren an (SAMPLER). So vergisst man unter Stress nichts.',
     'STIKO': 'Ständige Impfkommission am Robert Koch-Institut. Sie gibt in Deutschland die Impfempfehlungen heraus, auch für die Tetanusimpfung nach Verletzungen.',
     'pDMS': 'Periphere Durchblutung, Motorik, Sensibilität: Puls und Hautfarbe, Bewegung und Gefühl jenseits der Verletzung. Vor und nach jeder Reposition oder Gipsanlage prüfen und mit Uhrzeit dokumentieren, sonst weiß niemand, wann ein Schaden entstanden ist.',
     'Krepitation': 'Knirschen oder Reiben, das man über einem Bruch fühlt oder hört, wenn sich Fragmente bewegen. Man prüft es nicht absichtlich, weil es stark schmerzt und schadet.',
