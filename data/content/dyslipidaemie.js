@@ -168,7 +168,7 @@ STUDY_CONTENT.add({
       'Lebensstil: mediterrane Ernährung, weniger gesättigte Fette und Transfette, Ballaststoffe, Gewichtsreduktion, Bewegung, Rauchstopp, Alkoholreduktion (besonders bei Hypertriglyzeridämie)',
       '1. Wahl: Statin in hoher Intensität (Atorvastatin 40–80 mg oder Rosuvastatin 20–40 mg; senkt LDL-C um ≥ 50 %); Wirkung nach 4–6 Wochen (laut Leitlinie 4–12 Wochen) kontrollieren',
       'Ziel nicht erreicht → + Ezetimib (Cholesterinresorptionshemmer, ca. −20–25 %); dann PCSK9-Hemmer (Evolocumab, Alirocumab s. c., ca. −60 %) oder Inclisiran (siRNA, 2×/Jahr s. c.); Bempedoinsäure v. a. bei Statinintoleranz; bei sehr hohem Ausgangswert gleich kombinieren',
-      'Hypertriglyzeridämie: Lebensstil und Ursache behandeln (Alkohol, Diabetes), Statin bei hohem Risiko; Fibrate bei sehr hohen TG; Icosapent-Ethyl (hochdosiertes Omega-3) bei hohem Risiko und TG 135–499 mg/dl unter Statin',
+      'Hypertriglyzeridämie: Lebensstil und Ursache behandeln (Alkohol, Diabetes), Statin bei hohem Risiko; Fibrate bei sehr hohen TG',
       'Lipidapherese bei homozygoter familiärer Hypercholesterinämie bzw. therapierefraktär sehr hohem LDL-C oder Lp(a) mit progredienter Atherosklerose'
     ] },
     { h: 'Nebenwirkungen & Prüfungsfalle', points: [

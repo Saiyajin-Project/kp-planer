@@ -95,7 +95,7 @@ STUDY_CONTENT.add({
 <li><b>Stark beeinträchtigt oder schneller Effekt nötig:</b> L-Dopa in jedem Alter.</li></ul>
 <p><b>Einnahme erklären:</b> „Nehmen Sie L-Dopa etwa 30 Minuten vor oder 90 Minuten nach dem Essen. Eiweiß behindert die Aufnahme im Darm.“</p>
 <p><b>Wenn die Wirkung schwankt:</b></p>
-<ul><li><b>Wearing-off:</b> Wirkung endet vor der nächsten Tablette. Kleinere Dosen öfter geben, COMT-Hemmer (Entacapon, Opicapon), MAO-B-Hemmer oder Agonist dazu.</li>
+<ul><li><b>Wearing-off:</b> Wirkung endet vor der nächsten Tablette. Kleinere Dosen öfter geben, COMT-Hemmer (Entacapon), MAO-B-Hemmer oder Agonist dazu.</li>
 <li><b>Dyskinesien:</b> Überbewegungen bei hohem Spiegel. Einzeldosis senken, Amantadin.</li>
 <li><b>Weiter schwankend:</b> Medikamentenpumpe oder tiefe Hirnstimulation. Diese nicht bei Demenz oder schwerer psychischer Krankheit.</li></ul>
 <p><b>Begleitprobleme:</b></p>
@@ -168,9 +168,9 @@ STUDY_CONTENT.add({
     { h: 'Medikamentöse Therapie', points: [
       'L-Dopa + Decarboxylasehemmer (Benserazid oder Carbidopa): wirksamstes Medikament, langsam aufdosieren; Einnahme ca. 30 min vor oder 90 min nach eiweißreicher Mahlzeit; Decarboxylasehemmer ist nicht ZNS-gängig und mindert periphere Nebenwirkungen (Übelkeit, Arrhythmie), nicht aber Orthostase, Halluzinationen; Wirkung abgeschwächt durch Neuroleptika, Reserpin, α-Methyldopa',
       'Non-Ergot-Dopaminagonisten (Pramipexol, Ropinirol, Rotigotin-Pflaster): v. a. bei jüngeren Patienten; Nebenwirkungen Impulskontrollstörungen (Spielsucht, Kaufsucht), Tagesmüdigkeit/Schlafattacken, Ödeme, Halluzinationen; Ergot-Agonisten (Bromocriptin, Cabergolin) wegen Herzklappen-, Lungen- und Retroperitonealfibrose nicht mehr empfohlen; zu Beginn ggf. Domperidon gegen Übelkeit',
-      'MAO-B-Hemmer (Rasagilin, Selegilin, Safinamid) bei leichter Symptomatik oder als Add-on',
-      'Wirkfluktuationen (Wearing-off, On-off, Peak-dose-Dyskinesien, Off-Dystonien; oft nach 3–5 Jahren L-Dopa) bei Fortschreiten: Dosisfraktionierung, COMT-Hemmer (Entacapon, Opicapon), MAO-B-Hemmer, Agonisten; Amantadin gegen Dyskinesien',
-      'Fortgeschritten: tiefe Hirnstimulation (Nucleus subthalamicus), Apomorphin-Pumpe, intestinale L-Dopa-Gel-Pumpe, subkutane Foslevodopa-Pumpe',
+      'MAO-B-Hemmer (Rasagilin, Selegilin) bei leichter Symptomatik oder als Add-on',
+      'Wirkfluktuationen (Wearing-off, On-off, Peak-dose-Dyskinesien, Off-Dystonien; oft nach 3–5 Jahren L-Dopa) bei Fortschreiten: Dosisfraktionierung, COMT-Hemmer (Entacapon), MAO-B-Hemmer, Agonisten; Amantadin gegen Dyskinesien',
+      'Fortgeschritten: tiefe Hirnstimulation (Nucleus subthalamicus), Apomorphin-Pumpe, L-Dopa-Pumpe (in den Dünndarm oder unter die Haut)',
       'Anticholinergika nur selten (Tremor, junge Patienten) – bei Älteren Delir- und Demenzrisiko'
     ] },
     { h: 'Begleitsymptome & Notfall', points: [

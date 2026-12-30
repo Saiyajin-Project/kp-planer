@@ -76,7 +76,7 @@ STUDY_CONTENT.add({
 <tr><td>Bild</td><td>Beidseitige Verschattungen, nicht ganz durch Erguss, Atelektase oder Rundherde erklärt</td></tr>
 <tr><td>Ödem</td><td>Nicht allein durch Herz oder Überwässerung erklärt; ohne Auslöser Echo</td></tr>
 <tr><td>Oxygenierung</td><td>Horovitz-Quotient ≤ 300 mmHg bei PEEP oder CPAP ≥ 5 cmH₂O</td></tr></table>
-<p><b>Horovitz = paO₂ / FiO₂.</b> Beispiel: 120 mmHg bei 60 % Sauerstoff → 120 / 0,6 = 200 mmHg. Gesund: 350–500 mmHg.</p>
+<p><b>Horovitz = paO₂ / FiO₂.</b> Gesund an Raumluft (21 % Sauerstoff): 95 / 0,21 ≈ 450 mmHg. ARDS unter 60 % Sauerstoff: 120 / 0,6 = 200 mmHg. Normal: 350–500 mmHg.</p>
 <table><tr><th>Schweregrad</th><th>Horovitz (PEEP ≥ 5 cmH₂O)</th></tr>
 <tr><td>Mild</td><td>201–300 mmHg</td></tr>
 <tr><td>Moderat</td><td>101–200 mmHg</td></tr>
@@ -174,7 +174,7 @@ STUDY_CONTENT.add({
       'Indirekt (systemisch): Sepsis, Polytrauma, Schock, akute Pankreatitis, Verbrennung, Massentransfusion (TRALI)'
     ] },
     { h: 'Schweregrad & Pathophysiologie', points: [
-      'Horovitz-Quotient = paO₂ / FiO₂ (normal 350–500 mmHg); Beispiel: paO₂ 120 mmHg bei FiO₂ 0,6 → 200 mmHg',
+      'Horovitz-Quotient = paO₂ / FiO₂ (normal 350–500 mmHg); gesund an Raumluft: 95 / 0,21 ≈ 450; beatmet mit 60 % Sauerstoff: 120 / 0,6 = 200 → moderates ARDS',
       'Mild 201–300 · moderat 101–200 · schwer ≤ 100 mmHg (jeweils PEEP ≥ 5 cmH₂O)',
       'Phasen: exsudativ (Tag 1–7) → proliferativ → fibrotisch',
       'Letalität steigt mit dem Schweregrad (schweres ARDS ca. 40–50 %)'
@@ -285,7 +285,7 @@ STUDY_CONTENT.add({
     'Anti-Trendelenburg-Lage': 'Das ganze Bett wird so gekippt, dass der Kopf höher liegt als die Füße. Weniger Gesichtsödem und Reflux.'
   },
   flashcards: [
-    { q: 'Wie berechnet man den Horovitz-Quotienten?', a: 'paO₂ (mmHg) geteilt durch FiO₂ (als Dezimalzahl).' },
+    { q: 'Wie berechnet man den Horovitz-Quotienten?', a: 'paO₂ (mmHg) geteilt durch FiO₂ (als Dezimalzahl). Gesund an Raumluft: 95 / 0,21 ≈ 450.' },
     { q: 'Wie teilt die Berlin-Definition den Schweregrad des ARDS ein?', a: 'Mild 201–300, moderat 101–200, schwer ≤ 100 mmHg, jeweils bei PEEP ≥ 5 cmH₂O.' },
     { q: 'Was sind die häufigsten Ursachen eines ARDS?', a: 'Pneumonie und Sepsis.' },
     { q: 'In welchem Zeitraum muss ein ARDS nach der Berlin-Definition beginnen?', a: 'Beginn bzw. Verschlechterung innerhalb einer Woche nach bekanntem Auslöser.' },

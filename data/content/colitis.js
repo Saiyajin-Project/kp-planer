@@ -196,7 +196,7 @@ STUDY_CONTENT.add({
       'Unzureichendes Ansprechen: topische Steroide bzw. Budesonid-MMX 9 mg/d oral; mäßig bis schwer: systemisches Prednisolon (etwa 40–60 mg/d bzw. 1 mg/kg KG) und ausschleichen',
       'Schwerer Schub: stationär, i. v. Steroide (z. B. Methylprednisolon 60 mg/d), Volumen/Elektrolyte, Thromboseprophylaxe auch bei blutigen Stühlen (hohes VTE-Risiko), C. difficile und CMV ausschließen; Viszeralchirurgie früh einbinden',
       'Steroidrefraktär (kein Ansprechen nach etwa 3–5 Tagen i. v.; Tag 3: > 8 Stühle oder 3–8 Stühle + CRP > 45 mg/l): Rettungstherapie mit Infliximab (5 mg/kg) oder Ciclosporin (2 mg/kg/d i. v.) – sonst Kolektomie; nicht zu lange abwarten',
-      'Moderne Optionen bei mittel- bis schwerer Aktivität: Anti-TNF (Infliximab, Adalimumab, Golimumab), Vedolizumab, IL-12/23- bzw. IL-23-Antikörper (Ustekinumab, Mirikizumab, Risankizumab, Guselkumab), JAK-Inhibitoren (Tofacitinib, Filgotinib, Upadacitinib), S1P-Modulatoren (Ozanimod, Etrasimod)',
+      'Moderne Optionen bei mittel- bis schwerer Aktivität: Anti-TNF (Infliximab, Adalimumab), Vedolizumab, IL-12/23-Antikörper (Ustekinumab), JAK-Inhibitoren (z. B. Tofacitinib); weitere entscheidet der Gastroenterologe',
       'Vor Biologika/JAK-Inhibitoren: Tuberkulose- und Hepatitis-B-Screening, Impfstatus; JAK-Inhibitoren bei kardiovaskulärem Risiko und höherem Alter zurückhaltend (Thrombose-/MACE-Risiko)'
     ] },
     { h: 'Remissionserhaltung & Operation', points: [
@@ -269,7 +269,6 @@ STUDY_CONTENT.add({
     'EHEC': 'Enterohämorrhagische E. coli: verursachen blutigen Durchfall, wichtige Abgrenzung zum ersten Schub.',
     'GT': 'Teil von „γ-GT“ (Gamma-Glutamyltransferase), erhöht bei Gallenstau wie bei der PSC.',
     'IL-12': 'Interleukin 12, Entzündungsbotenstoff, Ziel von Ustekinumab.',
-    'IL-23': 'Interleukin 23, Botenstoff der chronischen Darmentzündung, Ziel von Mirikizumab und Ustekinumab.',
     'IPAA': 'Ileoanale Pouch-Anastomose: Dünndarmbeutel, der nach Entfernung des Dickdarms an den After genäht wird.',
     'JAK': 'Januskinasen, Signalenzyme der Entzündung. JAK-Inhibitoren sind Tabletten, die schnell wirken, aber Thrombose- und Herzrisiko haben können.',
     'KG': 'Körpergewicht.',

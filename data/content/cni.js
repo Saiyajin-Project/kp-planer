@@ -186,7 +186,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie der Komplikationen & Nierenersatz', points: [
       'Renale Anämie: zuerst Eisen (oral oder i. v.), dann ESA (Erythropoetin, Darbepoetin) bei Hb ca. 8,5–10 g/dl; HIF-PH-Hemmer nur als zweite Wahl; Ziel-Hb ca. 10–11,5 g/dl, nicht darüber (Hypertonie; ab 13 g/dl mehr Schlaganfälle und Shuntverschlüsse)',
-      'CKD-MBD: Phosphatrestriktion (Fertigprodukte, Schmelzkäse, Cola), Phosphatbinder (calciumfrei bevorzugt: Sevelamer, Lanthan), Vitamin-D-Ausgleich, Calcitriol/Calcimimetika (Cinacalcet, Etelcalcetid), ggf. Parathyreoidektomie',
+      'CKD-MBD: Phosphatrestriktion (Fertigprodukte, Schmelzkäse, Cola), Phosphatbinder (calciumfrei bevorzugt: Sevelamer, Lanthan), Vitamin-D-Ausgleich, Calcitriol/Calcimimetika (Cinacalcet), ggf. Parathyreoidektomie',
       'Azidose: Natriumbicarbonat bei Serumbicarbonat < 18 mmol/l; Hyperkaliämie: Diät, Diuretika, Kaliumbinder (Patiromer, Natrium-Zirkonium-Cyclosilikat)',
       'Nierenersatz bei therapierefraktären Komplikationen oder Urämiesymptomen, meist bei eGFR < 10: Hämodialyse (Shunt am Unterarm, Cimino-Fistel rechtzeitig anlegen), Peritonealdialyse (zu Hause, Restfunktion bleibt länger erhalten), Nierentransplantation (beste Prognose, präemptiv möglich)',
       'Transplantation: Voraussetzungen ABO-Kompatibilität, möglichst gute HLA-Übereinstimmung, negatives Crossmatch (keine Antikörper gegen Spenderlymphozyten), kein aktives Malignom/keine aktive Infektion; danach lebenslang Dreifach-Immunsuppression (Calcineurinhemmer wie Tacrolimus + Mycophenolat + Glukokortikoid) mit Risiko opportunistischer Infektionen (Zytomegalievirus, Pneumocystis) und Tumoren; Abstoßung vs. Infekt oft nur durch Biopsie zu trennen; Zuteilung über Eurotransplant (Recht: siehe Organspende)'
@@ -239,7 +239,7 @@ STUDY_CONTENT.add({
     'ESA': 'Erythropoese-stimulierende Agenzien: künstliches Erythropoetin oder Abwandlungen (z. B. Darbepoetin), die die Blutbildung anregen. Ersatz für das fehlende Nieren-EPO.',
     'HIF-PH-Hemmer': 'Hypoxie-induzierbarer-Faktor-Prolylhydroxylase-Hemmer (z. B. Roxadustat), Tabletten: Sie täuschen dem Körper Sauerstoffmangel vor, sodass er selbst mehr EPO bildet.',
     'Phosphatbinder': 'Mittel, die zu den Mahlzeiten genommen werden und das Phosphat der Nahrung im Darm binden, damit es nicht ins Blut kommt.',
-    'Calcimimetika': 'Medikamente (Cinacalcet, Etelcalcetid), die den Calcium-Sensor der Nebenschilddrüse empfindlicher machen. Die Drüse „glaubt“, es sei genug Calcium da, und bildet weniger PTH.',
+    'Calcimimetika': 'Medikamente (Cinacalcet), die den Calcium-Sensor der Nebenschilddrüse empfindlicher machen. Die Drüse „glaubt“, es sei genug Calcium da, und bildet weniger PTH.',
     'Cimino-Fistel': 'Operative Verbindung zwischen einer Arterie und einer Vene am Unterarm. Die Vene wird dadurch dick und kräftig, sodass sie bei der Dialyse oft punktiert werden kann. Sie braucht Wochen zur Reifung – darum früh anlegen.',
     'präemptiv': '„Vorbeugend, zuvorkommend“: Transplantation, bevor überhaupt eine Dialyse nötig wurde – mit dem besten Langzeitergebnis.',
     'ABO': 'Das AB0-Blutgruppensystem. Spender und Empfänger müssen zueinander passen, sonst wird die Niere durch vorhandene Antikörper sofort abgestoßen (Ausnahme: spezielle Vorbehandlung bei Lebendspende).',

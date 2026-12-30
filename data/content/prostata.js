@@ -111,7 +111,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Mittel</b> (PSA &gt; 10–20, ISUP 2–3 oder cT2b)</td><td>Prostatektomie <b>oder</b> Bestrahlung, dazu meist 4–6 Monate Hormonentzug</td></tr>
 <tr><td><b>Hoch</b> (PSA &gt; 20, ISUP 4–5 oder cT2c)</td><td>Prostatektomie <b>oder</b> Bestrahlung plus 24–36 Monate Hormonentzug</td></tr></table>
 <p>Prostatektomie: eher Inkontinenz und Erektionsstörung. Bestrahlung: eher Reizung von Darm und Blase.</p>
-<p><b>C. Metastasen:</b> Hormonentzug plus ein weiteres Hormonmittel, z. B. Apalutamid, teils plus Docetaxel. Ein GnRH-Agonist hebt das Testosteron erst kurz an (Flare-up), darum anfangs ein Antiandrogen dazu.</p>
+<p><b>C. Metastasen:</b> Hormonentzug plus ein weiteres Hormonmittel, z. B. Abirateron oder Enzalutamid, teils plus Docetaxel. Ein GnRH-Agonist hebt das Testosteron erst kurz an (Flare-up), darum anfangs ein Antiandrogen dazu.</p>
 <p><b>D. Akute Prostatitis:</b> erst Kulturen, dann z. B. Ceftriaxon 2 g i.v. 1×/d bei schwerem Verlauf, später oral nach Antibiogramm, z. B. Ciprofloxacin 500 mg 2×/d. Insgesamt 2–4 Wochen, weil Antibiotika schlecht in die Drüse gelangen.</p>
 <p class="kt"><b>Merke:</b> α1-Blocker entspannt schnell, 5α-Reduktasehemmer verkleinert langsam. Staut es bis zur Niere, wird abgeleitet und operiert.</p>
 <p class="kt"><b>Merke:</b> Niedriges Risiko überwachen, mittleres und hohes operieren oder bestrahlen, Metastasen mit Hormonentzug plus Zusatzmittel behandeln.</p>` },
@@ -155,7 +155,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'BPH: Therapie', points: [
       'Leichte Beschwerden: kontrolliertes Abwarten, Trink- und Miktionsverhalten anpassen (abends weniger trinken, Kaffee/Alkohol reduzieren)',
-      'α1-Blocker (Tamsulosin 0,4 mg, Alfuzosin, Silodosin): schnelle Symptomlinderung; NW Orthostase, retrograde Ejakulation, Intraoperatives Floppy-Iris-Syndrom (vor Katarakt-OP angeben)',
+      'α1-Blocker (Tamsulosin 0,4 mg, Alfuzosin): schnelle Symptomlinderung; NW Orthostase, retrograde Ejakulation, Intraoperatives Floppy-Iris-Syndrom (vor Katarakt-OP angeben)',
       '5α-Reduktasehemmer (Finasterid 5 mg, Dutasterid) bei Volumen > 40 ml: verkleinern die Prostata um etwa 20–30 %, Wirkung nach 6–12 Monaten, senken Harnverhaltsrisiko; halbieren den PSA-Wert (bei Interpretation ×2); NW Libido-/Potenzstörung, Gynäkomastie, Depression/Suizidgedanken (Rote-Hand-Brief 2025: Patienten aufklären)',
       'Weitere: Kombination α-Blocker + 5ARI, PDE-5-Hemmer (Tadalafil 5 mg), bei Speichersymptomen Antimuskarinika (nicht bei Obstruktion) oder β3-Agonist (Mirabegron) zusätzlich zum α-Blocker; Phytotherapeutika werden nicht allgemein empfohlen',
       'OP-Indikation (absolut): rezidivierender Harnverhalt, rezidivierende HWI, Blasensteine, rezidivierende Makrohämaturie, Nierenfunktionsverschlechterung durch Obstruktion; relativ: therapierefraktäre Beschwerden',
@@ -180,8 +180,8 @@ STUDY_CONTENT.add({
       'Niedriges Risiko: aktive Überwachung (Active Surveillance: PSA, MRT, Re-Biopsie; Therapie bei Progress) soll erfolgen; bei kurzer Lebenserwartung Watchful Waiting (symptomorientiert)',
       'Lokal kurativ (intermediär/hoch bzw. Patientenwunsch): radikale Prostatektomie (± pelvine Lymphadenektomie, offen/roboterassistiert) oder perkutane Strahlentherapie (intermediär + Androgendeprivation etwa 4–6 Monate, hoch 24–36 Monate) bzw. Brachytherapie allein bei günstigem intermediärem Risiko',
       'NW: Prostatektomie – Belastungsinkontinenz, erektile Dysfunktion, Anastomosenstriktur; Bestrahlung – Proktitis, Zystitis, erektile Dysfunktion, Zweittumoren',
-      'Metastasiert, hormonsensitiv: Androgendeprivation (GnRH-Agonist z. B. Leuprorelin mit Antiandrogen in den ersten Wochen gegen „Flare-up“, oder GnRH-Antagonist Degarelix/Relugolix) + neues Androgenrezeptor-gerichtetes Medikament (Abirateron + Prednison, Enzalutamid, Apalutamid, Darolutamid) ± Docetaxel',
-      'Kastrationsresistent: Wechsel der hormonellen Therapie, Docetaxel/Cabazitaxel, PARP-Inhibitoren bei BRCA-Mutation, Lutetium-177-PSMA, Radium-223 bei Knochenmetastasen; Wirkprinzipien: GnRH-Agonist (Dauergabe → Rezeptor-Down-Regulation), GnRH-Antagonist (sofortige Senkung, kein Flare), Abirateron hemmt die Androgensynthese (CYP17, deshalb mit Prednison), Enzalutamid/Apalutamid/Darolutamid blockieren den Androgenrezeptor; Brachytherapie = Implantation radioaktiver Jod-125-Seeds; Osteoprotektion (Denosumab/Zoledronat); ADT-NW: Hitzewallungen, Osteoporose, metabolisches Syndrom, Libidoverlust'
+      'Metastasiert, hormonsensitiv: Androgendeprivation (GnRH-Agonist z. B. Leuprorelin mit Antiandrogen in den ersten Wochen gegen „Flare-up“, oder GnRH-Antagonist Degarelix/Relugolix) + neues Androgenrezeptor-gerichtetes Medikament (z. B. Abirateron + Prednison, Enzalutamid) ± Docetaxel',
+      'Kastrationsresistent: Wechsel der hormonellen Therapie, Docetaxel, PARP-Inhibitoren bei BRCA-Mutation, Lutetium-177-PSMA, Radium-223 bei Knochenmetastasen; Wirkprinzipien: GnRH-Agonist (Dauergabe → Rezeptor-Down-Regulation), GnRH-Antagonist (sofortige Senkung, kein Flare), Abirateron hemmt die Androgensynthese (CYP17, deshalb mit Prednison), Enzalutamid blockiert den Androgenrezeptor; Brachytherapie = Implantation radioaktiver Jod-125-Seeds; Osteoprotektion (Denosumab/Zoledronat); ADT-NW: Hitzewallungen, Osteoporose, metabolisches Syndrom, Libidoverlust'
     ] },
     { h: 'Prostatitis & Prüfungsfalle', points: [
       'Akute bakterielle Prostatitis: Fieber, Schüttelfrost, Dysurie, Damm-/Defäkationsschmerz, sehr druckschmerzhafte Prostata, PSA ↑; meist E. coli; keine Prostatamassage, keine Biopsie; Therapie z. B. Fluorchinolon oder Cephalosporin der 3. Generation i.v., dann oral für 2–4 Wochen; bei Harnverhalt suprapubischer Katheter; Abszess → Drainage',
@@ -290,7 +290,6 @@ STUDY_CONTENT.add({
     'Makrohämaturie': 'Blut im Urin, das man mit bloßem Auge sieht. Mikrohämaturie erkennt man nur mit Teststreifen oder Mikroskop. Schmerzlose Makrohämaturie gilt als Tumorverdacht, bis sie abgeklärt ist.',
     'Blasentamponade': 'Blutgerinnsel füllen die Blase und verstopfen den Abfluss. Der Patient hat Schmerzen und blutigen oder keinen Urin. Ein dünner Katheter reicht nicht, man braucht einen dicken Spülkatheter.',
     'Tumorkonferenz': 'Treffen mehrerer Fachärzte, die gemeinsam für jeden Krebspatienten eine Therapie empfehlen (Tumorboard). Das Ergebnis wird protokolliert und mit dem Patienten besprochen. Er entscheidet.',
-    'Apalutamid': 'Blockiert den Androgenrezeptor in den Krebszellen. Man gibt es zusätzlich zum Hormonentzug. Nebenwirkungen sind z. B. Hautausschlag, Müdigkeit, Stürze und Knochenbrüche.',
     'Docetaxel': 'Chemotherapie, die die Zellteilung hemmt, meist alle 3 Wochen als Infusion. Wichtig sind Blutbildkontrollen, denn Fieber bei wenig Neutrophilen ist ein Notfall.',
     'Harnflut': 'Anderes Wort für die Entlastungspolyurie: Nach dem Ende des Staus scheidet die Niere sehr viel Urin aus. Es drohen Flüssigkeitsmangel und Elektrolytstörungen.'
   },

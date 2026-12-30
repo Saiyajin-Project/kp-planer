@@ -98,7 +98,7 @@ STUDY_CONTENT.add({
 <li><b>Augen:</b> HCQ kann die Netzhaut bleibend schädigen. Basisuntersuchung in den ersten Monaten, ab dem 5. Jahr <b>jährlich</b>.</li>
 <li><b>Jährlich von Anfang an:</b> bei Nierenschwäche, Tamoxifen, Makulaschaden oder zu hoher Dosis.</li>
 <li><b>Prednisolon:</b> nur zur Überbrückung. So schnell wie möglich auf höchstens <b>5 mg am Tag</b>, am besten ganz absetzen.</li>
-<li><b>Reicht das nicht:</b> Methotrexat, Azathioprin, Mycophenolat, Belimumab oder Anifrolumab.</li>
+<li><b>Reicht das nicht:</b> Methotrexat, Azathioprin, Mycophenolat oder Belimumab.</li>
 <li><b>Lupusnephritis:</b> Mycophenolat oder niedrig dosiertes Cyclophosphamid plus Glukokortikoid. Belimumab oder ein Calcineurin-Hemmer dazu abwägen. Dauer mindestens 3 Jahre nach Ansprechen.</li>
 <li><b>Jeder Patient:</b> Lichtschutzfaktor 50, nicht rauchen, Impfungen nach STIKO, Knochenschutz.</li></ul>
 <table><tr><th>Krankheit</th><th>Behandlung</th></tr>
@@ -153,7 +153,7 @@ STUDY_CONTENT.add({
       'Klassifikation EULAR/ACR 2019: ANA ≥ 1:80 Voraussetzung, dann ≥ 10 Punkte mit mindestens 1 klinischen Kriterium',
       'Anti-dsDNA und Anti-Sm spezifisch; C3/C4 niedrig bei Aktivität; Urin alle 3 Monate',
       'Lupusnephritis: Proteinurie > 0,5 g/Tag oder UPCR > 0,5 g/g → Nierenbiopsie',
-      'Therapie: Hydroxychloroquin 5 mg/kg/Tag für alle, Prednisolon ≤ 5 mg/Tag als Ziel; Stufe 2: Methotrexat, Azathioprin, Mycophenolat, Belimumab, Anifrolumab',
+      'Therapie: Hydroxychloroquin 5 mg/kg/Tag für alle, Prednisolon ≤ 5 mg/Tag als Ziel; Stufe 2: Methotrexat, Azathioprin, Mycophenolat, Belimumab',
       'Augenkontrolle: Basis in den ersten Monaten, ab dem 5. Jahr jährlich; mit Risikofaktor von Anfang an jährlich'
     ] },
     { h: 'Antiphospholipid-Syndrom', points: [
@@ -250,7 +250,6 @@ STUDY_CONTENT.add({
     'eGFR': 'Geschätzte glomeruläre Filtrationsrate: zeigt, wie gut die Niere filtert.',
     'Mycophenolat': 'Hemmt die Vermehrung von Lymphozyten. Schadet dem ungeborenen Kind, darum sichere Verhütung. Für Lupus in Deutschland Off-Label.',
     'Belimumab': 'Antikörper gegen einen Überlebensfaktor der B-Zellen. Weniger B-Zellen heißt weniger Autoantikörper.',
-    'Anifrolumab': 'Antikörper gegen den Rezeptor für Typ-1-Interferon, einen zentralen Botenstoff beim Lupus. Wirkt besonders an der Haut; Gürtelrose kommt häufiger vor.',
     'Calcineurin-Hemmer': 'Zum Beispiel Voclosporin oder Tacrolimus. Sie bremsen T-Zellen und senken die Proteinurie. Blutdruck und Kreatinin überwachen.',
     'STIKO': 'Ständige Impfkommission. Unter starker Immunsuppression keine Lebendimpfung.',
     'INR': 'International Normalized Ratio: misst die Wirkung von Phenprocoumon. Normal etwa 1, beim APS nach Venenthrombose Ziel 2–3.',

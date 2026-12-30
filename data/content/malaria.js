@@ -159,7 +159,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Therapie', points: [
       'Malaria tropica immer stationär behandeln (Verschlechterung binnen Stunden möglich), bei Komplikationen auf Intensivstation in Zusammenarbeit mit tropenmedizinischem Zentrum.',
-      'Unkomplizierte Malaria tropica: Artemisinin-basierte Kombinationstherapie (ACT) – Artemether/Lumefantrin über 3 Tage (6 Dosen, mit fetthaltiger Mahlzeit); Alternativen Atovaquon/Proguanil oder Dihydroartemisinin/Piperaquin (QT-Zeit) – letzteres derzeit in Deutschland nicht im Handel. Tägliche Parasitämie-Kontrolle.',
+      'Unkomplizierte Malaria tropica: Artemisinin-basierte Kombinationstherapie (ACT) – Artemether/Lumefantrin über 3 Tage (6 Dosen, mit fetthaltiger Mahlzeit); Alternative Atovaquon/Proguanil. Tägliche Parasitämie-Kontrolle.',
       'Komplizierte Malaria: Artesunat i. v. 2,4 mg/kg KG zu den Stunden 0, 12, 24, dann alle 24 h, mindestens 3 Gaben; danach bei oraler Einnahmefähigkeit vollständige orale ACT-Gabe. Supportiv: vorsichtige Flüssigkeitstherapie (Lungenödemgefahr), Glukosekontrolle, Fiebersenkung mit Paracetamol, ggf. Beatmung/Dialyse. Nach Artesunat Hb-Kontrollen über ca. 4 Wochen (verzögerte Hämolyse, PADH).',
       'Chinin i. v. (mit Doxycyclin oder Clindamycin) nur noch, wenn Artesunat nicht verfügbar ist – Nebenwirkungen Hypoglykämie, QT-Verlängerung, Cinchonismus. Austauschtransfusion wird nicht mehr empfohlen.',
       'Malaria tertiana: ACT (z. B. Artemether/Lumefantrin) oder – bei sicher chloroquinsensiblem Erreger – Chloroquin; anschließend Rezidivprophylaxe gegen Hypnozoiten mit Primaquin (z. B. 0,5 mg/kg/Tag über 14 Tage) – nur nach Ausschluss eines G6PD-Mangels, nicht in Schwangerschaft/Stillzeit.',
@@ -219,7 +219,6 @@ STUDY_CONTENT.add({
     '(§ 7 Abs. 1 IfSG)': 'IfSG = Infektionsschutzgesetz. Absatz 1 listet Erreger, die mit Namen des Patienten an das Gesundheitsamt gemeldet werden. Das Amt kann so nachfragen, wo die Ansteckung geschah. Isoliert wird der Patient nicht, weil Malaria nicht von Mensch zu Mensch übergeht.',
     'Artemisinin-basierte Kombinationstherapie (ACT)': 'ACT = Artemisinin-Combination Therapy. Ein Artemisinin-Abkömmling tötet die Parasiten sehr schnell ab, ein zweiter, langsamer wirkender Partner beseitigt die Reste und verhindert Resistenzen.',
     'mit fetthaltiger Mahlzeit': 'Lumefantrin wird nur zusammen mit Fett gut aus dem Darm aufgenommen. Ohne Fett sind die Spiegel zu niedrig und die Therapie kann versagen.',
-    'Dihydroartemisinin/Piperaquin (QT-Zeit)': 'QT-Zeit = Abschnitt im EKG für die Erregungsrückbildung der Kammern. Piperaquin kann sie verlängern und damit gefährliche Herzrhythmusstörungen auslösen; deshalb vorher und unter Therapie EKG.',
     'Atovaquon/Proguanil': 'Kombinationspräparat gegen Malaria, das auch die Leberstadien erfasst. Deshalb muss es zur Prophylaxe nach der Reise nur 7 Tage weiter genommen werden.',
     '2,4 mg/kg KG': 'KG = Körpergewicht. Die Dosis wird nach Gewicht berechnet, damit schwere und leichte Patienten gleich wirksame Spiegel erreichen.',
     'verzögerte Hämolyse, PADH': 'PADH = Post-Artesunat-verzögerte Hämolyse. Nach Artesunat zerfallen die zuvor „gereinigten“ roten Blutkörperchen ein bis drei Wochen später. Darum Hb-Kontrollen über etwa vier Wochen.',

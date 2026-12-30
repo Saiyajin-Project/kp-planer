@@ -168,7 +168,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Dauertherapie', points: [
       'Indikation: Epilepsie nach ILAE-Definition; nach erstem unprovoziertem Anfall bei erhöhtem Rezidivrisiko individuell; bei provozierten Anfällen Auslöser behandeln statt Antiepileptika',
-      'Fokale Epilepsie: 1. Wahl Lamotrigin; wenn ungeeignet Levetiracetam oder Lacosamid; danach Oxcarbazepin, Eslicarbazepin, Zonisamid (Carbamazepin und Valproat nicht mehr als erstes Mittel)',
+      'Fokale Epilepsie: 1. Wahl Lamotrigin; wenn ungeeignet Levetiracetam oder Lacosamid; danach z. B. Oxcarbazepin (Carbamazepin und Valproat nicht mehr als erstes Mittel)',
       'Generalisierte Epilepsie: Valproat am wirksamsten, aber bei Frauen im gebärfähigen Alter nur ausnahmsweise (teratogen, Entwicklungsstörungen); Alternativen Lamotrigin, Levetiracetam; Absencen im Kindesalter: Ethosuximid; bei juveniler myoklonischer Epilepsie und Absencen keine Natriumkanalblocker (Carbamazepin, Oxcarbazepin, Phenytoin) – sie verschlechtern Myoklonien/Absencen',
       'Monotherapie langsam aufdosieren; Pharmakoresistenz nach Versagen von 2 adäquaten Medikamenten → Epilepsiezentrum (Resektion, z. B. bei Hippocampussklerose; Vagusnervstimulation)',
       'Schwangerschaft: Lamotrigin/Levetiracetam bevorzugt, Folsäure 0,4–0,8 mg/d schon vor der Konzeption, Spiegelkontrollen; Enzyminduktoren (Carbamazepin) schwächen hormonelle Kontrazeptiva',
@@ -178,7 +178,7 @@ STUDY_CONTENT.add({
       'Einzelner kurzer Anfall (Erste Hilfe): vor Verletzung schützen, nichts in den Mund schieben (kein Beißkeil), nicht festhalten, Dauer messen, danach stabile Seitenlage; kein Benzodiazepin, solange der Anfall < 5 min dauert',
       'Definition: tonisch-klonisch ≥ 5 min, fokal/Absence ≥ 10 min, oder Anfallsserie ohne Wiedererlangen des Bewusstseins dazwischen',
       'Stufe 1 (sofort): Lorazepam 0,1 mg/kg i.v. (max. 4 mg pro Gabe, einmal wiederholbar); ohne Zugang Midazolam 10 mg i.m. oder intranasal/bukkal; alternativ Diazepam i.v. oder rektal',
-      'Stufe 2 (nach Versagen der Benzodiazepine): Levetiracetam 60 mg/kg i.v. (max. 4500 mg), Valproat 40 mg/kg (max. 3000 mg), Fosphenytoin/Phenytoin 20 mg/kg oder Phenobarbital',
+      'Stufe 2 (nach Versagen der Benzodiazepine): Levetiracetam 60 mg/kg i.v. (max. 4500 mg), Valproat 40 mg/kg (max. 3000 mg), Phenytoin 20 mg/kg oder Phenobarbital',
       'Stufe 3 (refraktär): Intubationsnarkose auf Intensivstation mit Midazolam, Propofol oder Thiopental unter EEG-Kontrolle; superrefraktär (> 24 h trotz Narkose): z. B. Ketamin, Thiopental hochdosiert, Inhalationsanästhetika',
       'Begleitend: Atemwege, O₂, BZ (Glukose + Thiamin bei Alkoholikern), Ursachen suchen; Komplikationen: Hirnödem, Rhabdomyolyse, Azidose, Aspiration; Letalität ca. 10–20 %'
     ] },

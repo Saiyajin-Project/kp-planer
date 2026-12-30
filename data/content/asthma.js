@@ -181,7 +181,7 @@ STUDY_CONTENT.add({
         "Stufe 3: niedrig dosiertes ICS + LABA (Formoterol, Salmeterol)",
         "Montelukast (Tablette, Leukotrienrezeptor-Antagonist): schwächer als ICS, Ersatz in Stufe 2 nur in begründeten Fällen, Zusatz ab Stufe 3 oder Belastungsasthma, nie im Anfall; Cromoglicinsäure nicht mehr im Stufenschema; Theophyllin kaum noch (enge therapeutische Breite, Spiegelkontrolle; Rauchen/Rifampicin senken, Makrolide/Chinolone erhöhen den Spiegel)",
         "Stufe 4: mittel/hoch dosiertes ICS + LABA, ggf. + LAMA (Tiotropium)",
-        "Stufe 5 (schweres Asthma, Spezialambulanz): Biologika nach Phänotyp – Anti-IgE (Omalizumab), Anti-IL-5/-IL-5R (Mepolizumab, Reslizumab, Benralizumab), Anti-IL-4R (Dupilumab), Anti-TSLP (Tezepelumab); orale Steroide nur als letzte Option",
+        "Stufe 5 (schweres Asthma, Spezialambulanz): Biologika nach Phänotyp – Anti-IgE (Omalizumab), Anti-IL-5 (z. B. Mepolizumab), Anti-IL-4R (Dupilumab); orale Steroide nur als letzte Option",
         "Bedarf: SABA (Salbutamol) oder – bevorzugt bei ICS/Formoterol-Erhaltung – dasselbe ICS/Formoterol (MART); Allergenkarenz, ggf. spezifische Immuntherapie, Schulung, Notfallplan"
       ]
     },
@@ -273,7 +273,6 @@ STUDY_CONTENT.add({
     'ASS': 'Acetylsalicylsäure (Aspirin): Schmerzmittel und Thrombozytenhemmer.',
     'Anti-IL-5': 'Antikörper gegen Interleukin 5, den Botenstoff, der eosinophile Granulozyten bildet und aktiviert. Wirkt deshalb beim eosinophilen schweren Asthma.',
     'IL': 'Interleukin: Botenstoff des Immunsystems; die Zahl (IL-4, IL-5 …) bezeichnet den jeweiligen Stoff, ein R dahinter seinen Rezeptor.',
-    'Anti-TSLP': 'Antikörper gegen TSLP (thymisches stromales Lymphopoietin), einen Alarmstoff der Bronchialschleimhaut, der die Entzündung ganz am Anfang anstößt.',
     'COPD': 'Chronic Obstructive Pulmonary Disease, chronisch obstruktive Lungenerkrankung: dauerhafte, nicht vollständig reversible Atemwegsverengung, meist durch Rauchen.',
     'FEV₁': 'Forced Expiratory Volume in 1 Sekunde, Einsekundenkapazität: Luftmenge, die nach tiefer Einatmung in der ersten Sekunde maximal ausgeatmet wird.',
     'FVC': 'Forcierte Vitalkapazität: Luftmenge, die nach tiefer Einatmung mit voller Kraft insgesamt ausgeatmet wird.',
@@ -368,7 +367,7 @@ STUDY_CONTENT.add({
     },
     {
       "q": "Welche Biologika gibt es bei schwerem eosinophilem Asthma?",
-      "a": "Anti-IL-5/IL-5R (Mepolizumab, Reslizumab, Benralizumab), Anti-IL-4R (Dupilumab), Anti-TSLP (Tezepelumab)."
+      "a": "Anti-IL-5 (z. B. Mepolizumab) oder Anti-IL-4R (Dupilumab)."
     },
     {
       "q": "Welche Nebenwirkung macht inhalatives Kortison (ICS) oft, und wie beugt man vor?",

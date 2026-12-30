@@ -115,7 +115,7 @@ STUDY_CONTENT.add({
 <li>Nach Bestätigung von PML::RARA und Leukozyten bis 10.000/µl: Arsentrioxid 0,15 mg/kg/Tag i. v. dazu. EKG kontrollieren, Kalium und Magnesium hochnormal halten.</li></ul>
 <table><tr><th></th><th>AML</th><th>ALL</th></tr>
 <tr><td><b>Induktion</b> (Ziel: Remission)</td><td>„7+3“: Cytarabin 200 mg/m² Tag 1–7, Daunorubicin 60 mg/m² Tag 1–3</td><td>Vorphase mit Dexamethason, dann Vincristin, Anthrazyklin, Asparaginase, Steroid</td></tr>
-<tr><td><b>Gezielt dazu</b></td><td>FLT3: Midostaurin 2 × 50 mg Tag 8–21 oder Quizartinib</td><td>Ph+: Tyrosinkinasehemmer; CD20: Rituximab; B-ALL: Blinatumomab</td></tr>
+<tr><td><b>Gezielt dazu</b></td><td>FLT3: Midostaurin 2 × 50 mg Tag 8–21</td><td>Ph+: Tyrosinkinasehemmer; CD20: Rituximab; B-ALL: Blinatumomab</td></tr>
 <tr><td><b>Konsolidierung</b></td><td>Cytarabin hochdosiert oder allogene Transplantation</td><td>Methotrexat, Cytarabin; Transplantation bei hohem Risiko</td></tr>
 <tr><td><b>Erhaltung</b></td><td>nur in Sonderfällen</td><td>6-Mercaptopurin und Methotrexat, etwa 2 Jahre</td></tr>
 <tr><td><b>Gehirn</b></td><td>nur bei Befall</td><td>immer Vorbeugung mit Methotrexat in den Liquor</td></tr></table>
@@ -190,10 +190,10 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Therapie', points: [
       'Behandlung in einem Zentrum, möglichst in Studien; Ziel ist eine komplette Remission (< 5 % Blasten im Knochenmark, Erholung des Blutbilds, keine extramedulläre Erkrankung) und dann Heilung.',
-      'AML, intensiv behandelbare Patienten: Induktion „7+3“ (Cytarabin 7 Tage + Anthrazyklin, z. B. Daunorubicin, 3 Tage); bei FLT3-Mutation plus Midostaurin (bei FLT3-ITD alternativ Quizartinib), bei CD33-positiver AML mit günstigem Risiko ggf. Gemtuzumab-Ozogamicin. Konsolidierung: hochdosiertes Cytarabin (günstiges Risiko) oder allogene Stammzelltransplantation (intermediäres/ungünstiges Risiko).',
+      'AML, intensiv behandelbare Patienten: Induktion „7+3“ (Cytarabin 7 Tage + Anthrazyklin, z. B. Daunorubicin, 3 Tage); bei FLT3-Mutation plus Midostaurin. Konsolidierung: hochdosiertes Cytarabin (günstiges Risiko) oder allogene Stammzelltransplantation (intermediäres/ungünstiges Risiko).',
       'AML, nicht intensiv behandelbare (ältere, komorbide) Patienten: Azacitidin plus Venetoclax.',
       'APL: bereits bei Verdacht ATRA (All-trans-Retinsäure) beginnen, Gerinnung substituieren (Thrombozyten, Fibrinogen); Standard bei Niedrig-/Intermediärrisiko ATRA plus Arsentrioxid ohne klassische Chemotherapie. Nebenwirkung: Differenzierungssyndrom (Fieber, Ödeme, Ergüsse, Lungeninfiltrate) → Dexamethason.',
-      'ALL: Vorphase (Dexamethason ± Cyclophosphamid), Induktion (u. a. Vincristin, Anthrazyklin, Asparaginase, Steroid), Konsolidierung (Methotrexat-Hochdosis, Cytarabin), Erhaltung (6-Mercaptopurin, Methotrexat) über ca. 2–2,5 Jahre (Cave: mit Allopurinol 6-Mercaptopurin-Dosis stark senken, s. Zytostatika); ZNS-Prophylaxe mit intrathekaler Therapie. Ph+ ALL: Tyrosinkinaseinhibitor (Imatinib, Ponatinib); B-ALL: CD20-Antikörper (Rituximab) und Blinatumomab in der Konsolidierung; bei Rezidiv auch Inotuzumab und CAR-T-Zellen.',
+      'ALL: Vorphase (Dexamethason ± Cyclophosphamid), Induktion (u. a. Vincristin, Anthrazyklin, Asparaginase, Steroid), Konsolidierung (Methotrexat-Hochdosis, Cytarabin), Erhaltung (6-Mercaptopurin, Methotrexat) über ca. 2–2,5 Jahre (Cave: mit Allopurinol 6-Mercaptopurin-Dosis stark senken, s. Zytostatika); ZNS-Prophylaxe mit intrathekaler Therapie. Ph+ ALL: Tyrosinkinaseinhibitor (z. B. Imatinib); B-ALL: CD20-Antikörper (Rituximab) und Blinatumomab in der Konsolidierung; bei Rezidiv auch CAR-T-Zellen.',
       'Allogene Stammzelltransplantation bei Hochrisiko, unzureichendem Ansprechen (messbare Resterkrankung, MRD) oder Rezidiv – möglichst in kompletter Remission: Konditionierung (Hochdosis-Chemotherapie ± Ganzkörperbestrahlung), dann CD34-positive Stammzellen eines HLA-passenden Spenders (Geschwister oder Fremdspender, heute meist aus peripherem Blut). Erwünscht ist der Transplantat-gegen-Leukämie-Effekt.',
       'Risiken der allogenen Transplantation: Transplantatversagen (graft failure), Graft-versus-Host-Erkrankung (GvHD: Haut, Leber, Darm), Infektionen in der Aplasie (Zytomegalievirus, Pneumocystis, Aspergillus), Rezidiv.'
     ]},

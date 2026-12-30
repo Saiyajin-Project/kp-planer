@@ -161,7 +161,7 @@ STUDY_CONTENT.add({
       'Früh beginnen (am besten innerhalb von 12–24 h); Ruhigstellung, Hochlagern, Kühlen',
       'Gleichwertige Erstlinienoptionen: niedrig dosiertes Colchicin (hemmt über Mikrotubuli Migration und Phagozytose der Granulozyten – nicht analgetisch, senkt die Harnsäure nicht) (S3-Leitlinie 2024: Tag 1 3–4 × 0,5 mg, Tag 2–3 2–3 × 0,5 mg, ab Tag 4 max. 2 × 0,5 mg; höchstens 2 mg/d und in der Regel 6 mg pro Anfall; Dosisreduktion bei Niereninsuffizienz und CYP3A4/P-gp-Hemmern) · NSAR (z. B. Naproxen, Ibuprofen, Diclofenac, Indometacin; von den Coxiben Etoricoxib zugelassen) ggf. mit PPI · Prednisolon 30 mg morgens für 5 Tage oder intraartikuläres Steroid',
       'Kontraindikationen beachten: NSAR nicht bei Niereninsuffizienz, Herzinsuffizienz, Ulkus, Antikoagulation; Colchicin nicht bei schwerer Nieren- oder Leberfunktionsstörung, Blutbildstörung, Schwangerschaft; Colchicin-NW Diarrhö, Übelkeit, in Überdosis Knochenmarksuppression',
-      'Bei Kontraindikation gegen alle: IL-1-Blockade (Canakinumab, zugelassen bei mindestens 3 Anfällen in 12 Monaten; Anakinra off-label)',
+      'Bei Kontraindikation gegen alle: Rheumatologe, IL-1-Blockade (Canakinumab, selten nötig)',
       'Kein ASS zur Schmerztherapie (beeinflusst Harnsäureausscheidung); eine laufende harnsäuresenkende Therapie im Anfall nicht absetzen'
     ] },
     { h: 'Harnsäuresenkende Dauertherapie', points: [
@@ -229,7 +229,6 @@ STUDY_CONTENT.add({
     'PPI': 'Protonenpumpenhemmer (z. B. Pantoprazol): senken die Magensäure und schützen unter NSAR den Magen.',
     'intraartikuläres Steroid': 'Cortison direkt ins Gelenk gespritzt. Wirkt stark lokal bei wenig Nebenwirkungen im Körper – vorher Infektion ausschließen.',
     'IL-1-Blockade': 'Hemmung des Entzündungsbotenstoffs Interleukin-1, der beim Gichtanfall die Hauptrolle spielt (Canakinumab, Anakinra).',
-    'off-label': 'Einsatz außerhalb der Zulassung. Erlaubt, aber mit besonderer Aufklärungspflicht.',
     'ASS': 'Acetylsalicylsäure. Niedrig dosiert hemmt sie die Harnsäureausscheidung der Niere.',
     'treat to target': 'Behandeln bis zum Zielwert: die Dosis wird so lange gesteigert, bis die Harnsäure unter dem Ziel liegt – nicht einfach eine feste Dosis.',
     'DRESS': 'Drug Reaction with Eosinophilia and Systemic Symptoms: schwere Arzneimittelreaktion mit Ausschlag, Fieber, Eosinophilie und Organbefall (Leber, Niere).',

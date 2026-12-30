@@ -99,8 +99,8 @@ STUDY_CONTENT.add({
 <p><b>B. Dauertherapie – neue Schübe verhindern</b></p>
 <table><tr><th>Wirksamkeit</th><th>Beispiele</th><th>Wichtigstes Risiko</th></tr>
 <tr><td><b>Kategorie 1</b></td><td>Interferon-β, Glatirameracetat (Spritzen); Dimethylfumarat, Teriflunomid (Tabletten)</td><td>Grippegefühl; Hautreaktion; Flush und wenig Lymphozyten; Leberschaden und Fehlbildungen</td></tr>
-<tr><td><b>Kategorie 2</b></td><td>Fingolimod, Ozanimod, Ponesimod; Cladribin</td><td>langsamer Puls bei erster Gabe, Makulaödem; Infektionen</td></tr>
-<tr><td><b>Kategorie 3</b></td><td>Ocrelizumab, Ofatumumab, Natalizumab; Alemtuzumab nur als Reserve</td><td>Infektionen; Natalizumab: Hirninfektion PML</td></tr></table>
+<tr><td><b>Kategorie 2</b></td><td>z. B. Fingolimod; Cladribin</td><td>langsamer Puls bei erster Gabe, Makulaödem; Infektionen</td></tr>
+<tr><td><b>Kategorie 3</b></td><td>Ocrelizumab, Natalizumab; Alemtuzumab nur als Reserve</td><td>Infektionen; Natalizumab: Hirninfektion PML</td></tr></table>
 <ul><li><b>Hochaktiv?</b> Schwerer Schub mit schlechter Erholung, viele Schübe oder viele Herde: gleich Kategorie 2 oder 3 anbieten.</li>
 <li><b>Beispiel Ocrelizumab:</b> zuerst zweimal 300 mg im Abstand von 2 Wochen, dann 600 mg alle 6 Monate. Vorher Hepatitis B ausschließen.</li>
 <li><b>Vor jedem Beginn:</b> Blutbild, Leberwerte, Infektionen, Impfungen ergänzen, Kinderwunsch, aktuelles MRT.</li>
@@ -176,8 +176,8 @@ STUDY_CONTENT.add({
     { h: 'Verlaufsmodifizierende Therapie', points: [
       'Früh beginnen; Auswahl nach Krankheitsaktivität (Wirksamkeitskategorien der DGN)',
       'Kategorie 1: Interferon-β, Glatirameracetat, Dimethylfumarat, Teriflunomid',
-      'Kategorie 2: S1P-Modulatoren (Fingolimod, Ozanimod, Ponesimod), Cladribin',
-      'Kategorie 3 (hochaktiv): Anti-CD20-Antikörper (Ocrelizumab, Ofatumumab, Ublituximab), Natalizumab (PML-Risiko, JC-Virus-Antikörper), Alemtuzumab',
+      'Kategorie 2: S1P-Modulatoren (z. B. Fingolimod), Cladribin',
+      'Kategorie 3 (hochaktiv): Anti-CD20-Antikörper (z. B. Ocrelizumab), Natalizumab (PML-Risiko, JC-Virus-Antikörper); Alemtuzumab nur Reserve',
       'Typische Nebenwirkungen: Interferon-β grippeähnliche Symptome; Dimethylfumarat Flush, Magen-Darm-Beschwerden, Lymphopenie; Fingolimod Bradykardie/AV-Block (Monitoring bei Erstgabe), Makulaödem, Lymphopenie; Natalizumab PML (Risiko bei JCV-Antikörpern); Alemtuzumab sekundäre Autoimmunerkrankungen (Schilddrüse, ITP) über Jahre',
       'PPMS: Ocrelizumab; aktive SPMS: Siponimod (bzw. Mittel der RRMS bei Schüben); Mitoxantron soll nicht mehr eingesetzt werden; Alemtuzumab nur noch als Reserve',
       'Schwangerschaft: Schubrate sinkt, steigt postpartal; Therapie vorher planen (Teriflunomid teratogen, Auswaschen)'

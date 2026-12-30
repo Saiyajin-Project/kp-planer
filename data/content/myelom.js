@@ -43,7 +43,7 @@ STUDY_CONTENT.add({
       'Behandlung erst bei myelomdefinierendem Ereignis; MGUS und Smoldering Myelom werden beobachtet (MGUS: erste Kontrolle nach 6 Monaten, dann je nach Risiko meist jährlich). Ausnahme seit 2025: Beim Smoldering Myelom mit hohem Risiko ist Daratumumab in der EU zugelassen.',
       'Transplantationsfähige Patienten (biologisch meist < 70 Jahre): Vierfach-Induktion mit Daratumumab (Anti-CD38), Bortezomib (Proteasominhibitor), Lenalidomid (Immunmodulator) und Dexamethason → Stammzellmobilisation (G-CSF ± Cyclophosphamid) → Hochdosis-Melphalan mit autologer Stammzelltransplantation → Lenalidomid-Erhaltung.',
       'Nicht transplantationsfähige Patienten: z. B. Daratumumab + Lenalidomid + Dexamethason oder Bortezomib-basierte Kombinationen.',
-      'Rezidiv: Carfilzomib, Pomalidomid, Isatuximab, bispezifische Antikörper (z. B. Teclistamab), CAR-T-Zellen.',
+      'Rezidiv: andere Kombination im Zentrum (z. B. Carfilzomib, Pomalidomid), CAR-T-Zellen.',
       'Nebenwirkungen: Bortezomib – Polyneuropathie, Herpes-zoster-Reaktivierung (Aciclovir-Prophylaxe); Lenalidomid/Thalidomid – teratogen (Schwangerschaftsverhütungsprogramm), Thrombosen (ASS oder niedermolekulares Heparin als Prophylaxe).'
     ]},
     { h: 'Supportivtherapie & Notfälle', points: [

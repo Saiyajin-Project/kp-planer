@@ -108,7 +108,7 @@ STUDY_CONTENT.add({
 <ul><li><b>Warum Colchicin?</b> Es halbiert etwa die Rückfälle.</li>
 <li><b>Warum nicht zuerst Kortison?</b> Beim Absetzen kommt die Entzündung häufiger zurück.</li>
 <li><b>Wann senken?</b> Erst wenn Beschwerden <b>und</b> CRP normal sind.</li>
-<li><b>Rezidiv:</b> NSAR + Colchicin, dann niedrig dosiertes Kortison, dann bei hohem CRP IL-1-Blocker (Anakinra, Rilonacept) im Zentrum.</li>
+<li><b>Rezidiv:</b> NSAR + Colchicin, dann niedrig dosiertes Kortison, dann bei hohem CRP IL-1-Blocker (Anakinra) im Zentrum.</li>
 <li><b>Ursache behandeln:</b> Dialyse bei Urämie, Tuberkulostatika, bei Eiter Antibiotika und Drainage.</li></ul>
 <p><b>Myokarditis:</b> Gegen die üblichen Viren gibt es kein Medikament. Man stützt das Herz:</p>
 <ul><li><b>Aufnahme und Monitor</b>, weil Rhythmusstörungen unvorhersehbar sind.</li>
@@ -168,7 +168,7 @@ STUDY_CONTENT.add({
       'ASS 750–1000 mg alle 8 h oder Ibuprofen 600 mg alle 8 h für 1–2 Wochen, dann ausschleichen nach CRP und Symptomen; Magenschutz',
       'Plus Colchicin 0,5 mg 1×/d (< 70 kg) bzw. 2×/d (≥ 70 kg) für 3 Monate (Rezidiv: ≥ 6 Monate) – halbiert das Rezidivrisiko',
       'Glukokortikoide nur Zweitlinie in niedriger Dosis (Kontraindikation gegen NSAR, Autoimmunerkrankung, Schwangerschaft), da sie Rezidive begünstigen',
-      'Rezidivierende, CRP-positive, kortikoidabhängige Perikarditis: IL-1-Blockade (Anakinra, Rilonacept)',
+      'Rezidivierende, CRP-positive, kortikoidabhängige Perikarditis: IL-1-Blockade (Anakinra) im Zentrum',
       'Kein Sport bis zur vollständigen Rückbildung (beschwerdefrei, CRP, EKG und Echo normal), mindestens 1 Monat – für Sportler und Nichtsportler (ESC 2025); kausale Therapie (z. B. Tuberkulose, Dialyse)'
     ] },
     { h: 'Perikardtamponade & Konstriktion', points: [
@@ -217,7 +217,6 @@ STUDY_CONTENT.add({
     'Bocksbeutelform': 'Breiter, rundlicher Herzschatten im Röntgen wie die fränkische Weinflasche: großer Perikarderguss.',
     'Colchicin': 'Hemmt die Wanderung von Entzündungszellen; halbiert das Rückfallrisiko der Perikarditis.',
     'Anakinra': 'IL-1-Rezeptor-Antagonist; bremst die Entzündung bei wiederkehrender, kortisonabhängiger Perikarditis.',
-    'Rilonacept': 'Fängt Interleukin-1 ab; Option bei rezidivierender Perikarditis.',
     'Beck-Trias': 'Hypotonie, gestaute Halsvenen, leise Herztöne: drei Zeichen der Perikardtamponade.',
     'Pulsus paradoxus': 'Systolischer Druckabfall > 10 mmHg beim Einatmen: im starren Herzbeutel füllt sich das rechte Herz auf Kosten des linken.',
     'diastolischer Kollaps': 'Im Echo werden rechter Vorhof und Ventrikel in der Diastole eingedrückt, weil der Erguss-Druck höher ist als ihr Füllungsdruck.',

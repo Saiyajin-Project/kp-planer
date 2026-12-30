@@ -84,7 +84,7 @@ STUDY_CONTENT.add({
 <tr><td>sHPT, Vitamin-D-Mangel</td><td>Cholecalciferol, Calcium, Ursache behandeln</td></tr>
 <tr><td>Tertiär</td><td>meist Operation</td></tr>
 <tr><td>Hypoparathyreoidismus</td><td>Calcitriol 0,25–2 µg/Tag plus Calcium (höchstens 500 mg pro Einzeldosis)</td></tr></table>
-<p><b>Warum aktives Vitamin D?</b> Ohne PTH kann die Niere normales Vitamin D kaum aktivieren. Reicht das nicht: Palopegteriparatid, ein lang wirksames PTH.</p>
+<p><b>Warum aktives Vitamin D?</b> Ohne PTH kann die Niere normales Vitamin D kaum aktivieren. Reicht das nicht: PTH als Spritze, durch die Endokrinologie.</p>
 <p class="kt"><b>Merke:</b> Symptomatischer pHPT wird operiert. Ohne Symptome zählen Calcium, Knochen, Niere und Alter unter 50.</p>
 <p class="kt"><b>Merke:</b> Hypoparathyreoidismus: Ziel ist Calcium im <b>unteren</b> Normbereich. Mehr landet im Urin und schadet der Niere.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Zufallsbefund auf Station:</b> Sie bestätigen Calcium, ordnen PTH an, pausieren das Thiazid und schreiben ein EKG.</li><li><b>Denkweg:</b> Calcium 2,9 und PTH hoch → pHPT → FHH ausschließen → Organe prüfen → Chirurgie.</li><li><b>Oberarzt sofort:</b> Calcium über 3,5 mmol/l, Verwirrtheit, Rhythmusstörung, Tetanie oder Stridor.</li><li><b>Vor der Operation:</b> Sie melden die HNO-Untersuchung der Stimmlippen an. Der Chirurg klärt über Stimmbandlähmung, Nachblutung und Calciummangel auf.</li><li><b>Nach der Operation:</b> Calcium und PTH am 1. Tag. Die Pflege fragt nach Kribbeln und achtet auf Halsschwellung.</li><li><b>Aufklärung:</b> „Wenn es um den Mund oder in den Fingern kribbelt, melden Sie sich sofort. Dann ist Ihr Calcium zu niedrig.“</li><li><b>Arztbrief:</b> Calcium und PTH vor und nach der Operation, Plan zum Absetzen der Tabletten, nächster Labortermin.</li></ol>
@@ -141,7 +141,7 @@ STUDY_CONTENT.add({
       'Akut: perioral/akral Parästhesien, Tetanie mit Pfötchenstellung (Karpopedalspasmen) und viszeralen Spasmen (Stenokardien, Gallenkoliken, Bronchospasmus), Chvostek-Zeichen (Beklopfen des N. facialis vor dem Ohr → Zucken der Gesichtsmuskulatur), Trousseau-Zeichen (Blutdruckmanschette über systolisch → Pfötchenstellung), Laryngospasmus, Krampfanfälle, QT-Verlängerung',
       'Chronisch: Katarakt, Papillenödem, Basalganglienverkalkungen, Nephrokalzinose unter Therapie, trockene Haut, Haar- und Zahnveränderungen',
       'Akuttherapie (symptomatisch oder Ca²⁺ sehr niedrig): Calciumgluconat 10 % 10–20 ml langsam i. v. (über 10 min) unter EKG-Monitoring, dann Dauerinfusion; Magnesiummangel ausgleichen',
-      'Dauertherapie: Calcium oral + aktives Vitamin D (Calcitriol oder Alfacalcidol) mit Ziel-Calcium im unteren Normbereich (Hyperkalziurie, Nephrokalzinose vermeiden; ggf. Thiazid), regelmäßige Kontrollen von Calcium, Phosphat, Kreatinin und Urin-Calcium; bei unzureichender Kontrolle PTH-Ersatztherapie (Palopegteriparatid)',
+      'Dauertherapie: Calcium oral + aktives Vitamin D (Calcitriol oder Alfacalcidol) mit Ziel-Calcium im unteren Normbereich (Hyperkalziurie, Nephrokalzinose vermeiden; ggf. Thiazid), regelmäßige Kontrollen von Calcium, Phosphat, Kreatinin und Urin-Calcium; bei unzureichender Kontrolle PTH-Ersatztherapie im Zentrum',
       'Nach Thyreoidektomie: Calcium (ggf. PTH) postoperativ kontrollieren; Patienten bekommen einen Notfallausweis'
     ] },
     { h: 'Prüfungsfalle', points: [
@@ -241,7 +241,6 @@ STUDY_CONTENT.add({
     'Stridor': 'Pfeifendes Geräusch beim Einatmen durch enge obere Atemwege, z. B. Kehlkopfkrampf, Stimmbandlähmung oder Nachblutung. Immer ein Notfall.',
     'Exsikkose': 'Austrocknung des Körpers.',
     'Zoledronat': 'Starkes Bisphosphonat als Infusion. Vorher Niere, Vitamin D und Zähne prüfen: Es kann die Niere schädigen, eine Hypokalzämie und selten eine Kiefernekrose auslösen.',
-    'Palopegteriparatid': 'PTH-Vorstufe, die einmal täglich unter die Haut gespritzt wird und gleichmäßig PTH freisetzt. Für Erwachsene mit chronischem Hypoparathyreoidismus, wenn Tabletten nicht reichen.',
     'Prednisolon': 'Glukokortikoid. Bremst die Bildung von aktivem Vitamin D in Granulomen und Lymphomzellen; üblich sind etwa 40 mg pro Tag.',
     'Digitalis': 'Herzglykoside wie Digoxin und Digitoxin. Rasche Calciumgabe kann dann gefährliche Rhythmusstörungen auslösen – sehr langsam und nur am Monitor.',
     'Phäochromozytom': 'Tumor des Nebennierenmarks mit Adrenalinüberschuss. Unerkannt droht in der Narkose eine Blutdruckkrise.',

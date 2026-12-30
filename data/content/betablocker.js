@@ -134,8 +134,8 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Wichtige Substanzen', points: [
       'β₁-selektiv: Metoprolol (hepatisch, CYP2D6), Bisoprolol (hoch selektiv, hepatisch + renal), Nebivolol (zusätzlich NO-vermittelte Vasodilatation), Atenolol (hydrophil, renal – Dosis bei Niereninsuffizienz anpassen)',
-      'Esmolol (HWZ ca. 9 min), Landiolol (HWZ ca. 3–4 min): i.v., sehr kurz wirksam – Frequenzkontrolle auf der Intensivstation/perioperativ',
-      'Partielle intrinsische Aktivität (Pindolol, Celiprolol, Acebutolol): ohne belegten Vorteil – Prognosenutzen bei KHK/HFrEF nur für reine Antagonisten',
+      'Esmolol (HWZ ca. 9 min): i.v., sehr kurz wirksam – Frequenzkontrolle auf der Intensivstation/perioperativ',
+      'Partielle intrinsische Aktivität (z. B. Pindolol, selten verwendet): ohne belegten Vorteil – Prognosenutzen bei KHK/HFrEF nur für reine Antagonisten',
       'Unselektiv: Propranolol (Hyperthyreose, portale Hypertension, Migräneprophylaxe, essenzieller Tremor, infantile Hämangiome)',
       'Carvedilol: β₁ + β₂ + α₁ (vasodilatierend) – Herzinsuffizienz, portale Hypertension',
       'Sotalol: Betablocker + Klasse-III-Wirkung (K⁺-Kanal) → QT-Verlängerung, Torsade-de-pointes-Gefahr'

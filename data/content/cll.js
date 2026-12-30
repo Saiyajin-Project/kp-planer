@@ -180,7 +180,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Therapie', points: [
       'Therapie nur bei aktiver/symptomatischer Erkrankung (iwCLL): Binet C bzw. Knochenmarkinsuffizienz, B-Symptome, massive oder progrediente Splenomegalie (> 6 cm unter dem Rippenbogen) oder Lymphome (> 10 cm), Lymphozytenverdopplungszeit < 6 Monate oder Anstieg > 50 % in 2 Monaten (ab ≥ 30.000/µl), steroidrefraktäre Autoimmunzytopenie. Sonst „Watch and Wait“ – frühe Therapie verlängert das Überleben nicht.',
-      'Erstlinie heute chemotherapiefrei: Bruton-Tyrosinkinase-(BTK-)Inhibitor als Dauertherapie (Acalabrutinib, Zanubrutinib, Ibrutinib) oder zeitlich begrenzt Venetoclax plus Obinutuzumab (12 Monate) bzw. Venetoclax plus Ibrutinib; seit 2025 zugelassen auch Venetoclax plus Acalabrutinib (14 Zyklen).',
+      'Erstlinie heute chemotherapiefrei: Bruton-Tyrosinkinase-(BTK-)Inhibitor als Dauertherapie (z. B. Ibrutinib, Acalabrutinib) oder zeitlich begrenzt Venetoclax plus Obinutuzumab (12 Monate).',
       'Bei TP53-Störung keine Chemoimmuntherapie, sondern BTK-Inhibitor oder Venetoclax-basiert.',
       'Chemoimmuntherapie (FCR, Bendamustin-Rituximab) spielt kaum noch eine Rolle.',
       'Allogene Stammzelltransplantation (einzige potenziell kurative Option) nur bei geeigneten Patienten nach Versagen zielgerichteter Therapie oder bei Richter-Transformation; CAR-T-Zellen sind bei CLL in Europa nicht zugelassen und nur in Studien möglich.',

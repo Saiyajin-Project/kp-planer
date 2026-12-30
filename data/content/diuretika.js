@@ -131,8 +131,8 @@ STUDY_CONTENT.add({
     { h: 'Wirkorte (vom proximalen Tubulus zum Sammelrohr)', points: [
       'Carboanhydrasehemmer (Acetazolamid) – proximaler Tubulus, schwach; Glaukom, Höhenkrankheit; NW metabolische Azidose, Hypokaliämie',
       'Schleifendiuretika (Furosemid, Torasemid) – Na⁺-K⁺-2Cl⁻-Kotransporter, dicker aufsteigender Henle-Schenkel; stärkste Wirkung, auch bei Niereninsuffizienz',
-      'Thiazide (Hydrochlorothiazid) und thiazidartige (Chlortalidon, Indapamid, Xipamid) – Na⁺-Cl⁻-Kotransporter, früher distaler Tubulus; mäßig',
-      'Kaliumsparend – spätdistal/Sammelrohr, schwach: Amilorid, Triamteren (ENaC-Blocker) und Mineralokortikoid-Rezeptor-Antagonisten (Spironolacton, Eplerenon, Finerenon)',
+      'Thiazide (Hydrochlorothiazid) und thiazidartige (Chlortalidon, Indapamid) – Na⁺-Cl⁻-Kotransporter, früher distaler Tubulus; mäßig',
+      'Kaliumsparend – spätdistal/Sammelrohr, schwach: Amilorid, Triamteren (ENaC-Blocker) und Mineralokortikoid-Rezeptor-Antagonisten (Spironolacton, Eplerenon)',
       'Osmotisch: Mannitol i.v. – Hirnödem/erhöhter Hirndruck, Glaukomanfall; KI Herzinsuffizienz, Lungenödem, Anurie; nicht natriuretisch, ungeeignet für periphere Ödeme',
       'Anteil des Glomerulumfiltrats, der ausgeschieden werden kann: Schleife bis ca. 30–40 %, Thiazid 10–15 %, Carboanhydrasehemmer 5–8 %, kaliumsparende 2–4 %',
       'Amilorid/Triamteren nur in Kombination mit Thiazid/Schleifendiuretikum gegen Hypokaliämie, nie mit MRA; KI Niereninsuffizienz. Bei Lymphödem keine Diuretika'
@@ -154,7 +154,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Mineralokortikoid-Rezeptor-Antagonisten (MRA)', points: [
       'Kompetitive Blockade des Aldosteronrezeptors → Na⁺-Ausscheidung ↑, K⁺-Ausscheidung ↓; Wirkung erst ab Tag 2–3 und nur bei vorhandenem Aldosteron (maximal bei Hyperaldosteronismus); Prognosenutzen durch weniger Fibrose/Remodeling',
-      'Indikation: HFrEF (Prognose), HFpEF (weniger Krankenhausaufenthalte, ESC 2026), primärer Hyperaldosteronismus (Conn), Aszites bei Leberzirrhose (Spironolacton, ggf. + Furosemid), resistente Hypertonie; Finerenon bei diabetischer Nierenerkrankung (Vertrieb in Deutschland zum 15.12.2026 eingestellt)',
+      'Indikation: HFrEF (Prognose), HFpEF (weniger Krankenhausaufenthalte, ESC 2026), primärer Hyperaldosteronismus (Conn), Aszites bei Leberzirrhose (Spironolacton, ggf. + Furosemid), resistente Hypertonie',
       'NW: Hyperkaliämie (v. a. mit ACE-Hemmer/Sartan, Niereninsuffizienz), Hyponatriämie; Spironolacton antiandrogen: Gynäkomastie, Libidoverlust, Zyklusstörungen → Eplerenon',
       'KI: Kalium > 5,0 mmol/l, eGFR < 30 ml/min, Kombination mit anderen kaliumsparenden Diuretika oder Kaliumpräparaten'
     ] },

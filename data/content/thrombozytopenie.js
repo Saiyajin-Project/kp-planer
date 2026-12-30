@@ -84,7 +84,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> TTP und DIC zeigen beide Fragmentozyten. Bei DIC ist die Gerinnung gestört, bei TTP normal.</p>` },
     { h: '9. Therapie', html: `<p><b>Für alle:</b> Aspirin und NSAR absetzen, Blutverdünner prüfen, Blutdruck einstellen, keine Eingriffe ohne Rücksprache.</p>
 <p><b>ITP.</b> Sie behandeln die Blutung, nicht die Zahl. Ohne Blutung und über 30.000/µl darf man beobachten.</p>
-<ul><li><b>Start:</b> Dexamethason 40 mg täglich für 4 Tage oder Prednisolon 1 mg/kg täglich. Danach zügig ausschleichen, insgesamt höchstens 6–8 Wochen.</li><li><b>Achten auf:</b> Blutzucker, Blutdruck, Infekte, Schlaf und Psyche. Hepatitis B vorher testen. Kein Dexamethason in der Schwangerschaft.</li><li><b>Schneller Anstieg nötig:</b> Immunglobuline 1 g/kg intravenös. Sie wirken in 1–2 Tagen, aber nur wenige Wochen. Gefahren: Kopfschmerz, Thrombose, Nierenversagen.</li><li><b>Kehrt sie wieder:</b> TPO-Rezeptor-Agonisten wie Eltrombopag. Danach Fostamatinib oder Rituximab. Splenektomie frühestens nach 12 Monaten.</li></ul>
+<ul><li><b>Start:</b> Dexamethason 40 mg täglich für 4 Tage oder Prednisolon 1 mg/kg täglich. Danach zügig ausschleichen, insgesamt höchstens 6–8 Wochen.</li><li><b>Achten auf:</b> Blutzucker, Blutdruck, Infekte, Schlaf und Psyche. Hepatitis B vorher testen. Kein Dexamethason in der Schwangerschaft.</li><li><b>Schneller Anstieg nötig:</b> Immunglobuline 1 g/kg intravenös. Sie wirken in 1–2 Tagen, aber nur wenige Wochen. Gefahren: Kopfschmerz, Thrombose, Nierenversagen.</li><li><b>Kehrt sie wieder:</b> TPO-Rezeptor-Agonisten wie Eltrombopag. Danach z. B. Rituximab. Splenektomie frühestens nach 12 Monaten.</li></ul>
 <p><b>HIT Typ II.</b> Schon bei begründetem Verdacht:</p>
 <ol><li>Jedes Heparin stoppen, auch niedermolekulares, Spülungen und beschichtete Katheter.</li><li>Volldosiert anders antikoagulieren, auch ohne sichtbare Thrombose. Heparinstopp allein schützt nicht.</li><li><b>Argatroban</b> als Dauerinfusion: Start 2 µg/kg/min, bei kritisch Kranken oder Leberschaden 0,5 µg/kg/min. Ziel: aPTT 1,5- bis 3-fach. Nicht bei schwerer Leberinsuffizienz.</li><li>Phenprocoumon erst nach Erholung der Thrombozyten.</li></ol>
 <p><b>TTP.</b> Bei hohem Verdacht sofort, ohne auf ADAMTS13 zu warten:</p>
@@ -136,7 +136,7 @@ STUDY_CONTENT.add({
       'Ausschlussdiagnose: isolierte Thrombozytopenie (< 100.000/µl) bei sonst normalem Blutbild und Ausstrich; Ausschluss sekundärer Ursachen (HIV-, HCV-, HBV-Serologie, H. pylori, ANA/Antiphospholipid-Antikörper, Immunglobuline, TSH, Medikamente). Thrombozytenantikörper sind nicht notwendig und schließen bei Negativität nicht aus; Knochenmark nur bei atypischem Bild, Therapieversagen, vor Splenektomie oder ab 60 Jahren.',
       'Therapieindikation nach Blutung und Thrombozytenzahl (in der Regel bei Blutung oder < 20.000–30.000/µl), nicht nach Zahl allein; bei Kindern ohne relevante Blutung meist Beobachtung.',
       'Erstlinie: Glukokortikoide – Dexamethason 40 mg/Tag über 4 Tage oder Prednison/Prednisolon ca. 1 mg/kg (kurz, rasch ausschleichen); bei Blutung oder vor Eingriffen zusätzlich i.-v.-Immunglobuline 1 g/kg an 1–2 Tagen (rascher, kurz anhaltender Anstieg). Keine Steroid-Dauertherapie (auch nicht „unter der Cushing-Schwelle“).',
-      'Zweitlinie: Thrombopoetin-Rezeptor-Agonisten (Eltrombopag, Romiplostim, Avatrombopag), danach Fostamatinib oder Rituximab (off-label); Splenektomie erst nach ≥ 12 Monaten (vorher Impfungen gegen Pneumokokken, Meningokokken, Haemophilus).',
+      'Zweitlinie: Thrombopoetin-Rezeptor-Agonisten (z. B. Eltrombopag), danach z. B. Rituximab (off-label); Splenektomie erst nach ≥ 12 Monaten (vorher Impfungen gegen Pneumokokken, Meningokokken, Haemophilus).',
       'Lebensbedrohliche Blutung: Thrombozytenkonzentrate + i.-v.-Immunglobuline + hochdosierte Steroide, ggf. Tranexamsäure.'
     ]},
     { h: 'Heparininduzierte Thrombozytopenie (HIT)', points: [
@@ -244,7 +244,6 @@ STUDY_CONTENT.add({
     'CT': 'Computertomografie: schnelle Schnittbilder mit Röntgenstrahlen. Zeigt eine frische Hirnblutung sofort.',
     'NSAR': 'Nichtsteroidale Antirheumatika wie Ibuprofen und Diclofenac. Sie hemmen die Plättchenfunktion und reizen den Magen.',
     'ABCDE': 'Reihenfolge im Notfall: Atemweg, Atmung, Kreislauf, Bewusstsein, Entkleiden und Untersuchen.',
-    'Fostamatinib': 'Tablette, die den Abbau der Thrombozyten in den Fresszellen hemmt. Für chronische ITP; kann Blutdruck und Leberwerte erhöhen.',
     'Rituximab': 'Antikörper gegen B-Zellen, die Autoantikörper bilden. Bei ITP und TTP off-label; vorher Hepatitis B ausschließen.',
     'Blasten': 'Unreife Blutzellen. Im Blut sind sie ein Alarmzeichen für eine akute Leukämie.'
   },
@@ -254,7 +253,7 @@ STUDY_CONTENT.add({
     { q: 'Ist die ITP eine Ausschlussdiagnose?', a: 'Ja – isolierte Thrombozytopenie nach Ausschluss sekundärer Ursachen.' },
     { q: 'Was ist die Erstlinientherapie der Immunthrombozytopenie (ITP)?', a: 'Glukokortikoide (Dexamethason 40 mg/Tag × 4 Tage oder Prednison), bei Blutung zusätzlich i.-v.-Immunglobuline.' },
     { q: 'Welche Dosis intravenöser Immunglobuline gibt man bei einer blutenden Immunthrombozytopenie (ITP)?', a: '1 g/kg Körpergewicht an 1–2 Tagen.' },
-    { q: 'Was ist die Zweitlinientherapie der chronischen Immunthrombozytopenie (ITP)?', a: 'TPO-Rezeptor-Agonisten (Eltrombopag, Romiplostim, Avatrombopag); danach Fostamatinib oder Rituximab (off-label).' },
+    { q: 'Was ist die Zweitlinientherapie der chronischen Immunthrombozytopenie (ITP)?', a: 'TPO-Rezeptor-Agonisten (z. B. Eltrombopag); danach z. B. Rituximab (off-label).' },
     { q: 'Wann nach Heparinbeginn tritt eine heparininduzierte Thrombozytopenie (HIT) Typ II typischerweise auf?', a: 'Tag 5–14 nach Heparinbeginn (früher bei Vorexposition).' },
     { q: 'Welcher Score schätzt die Wahrscheinlichkeit einer heparininduzierten Thrombozytopenie (HIT)?', a: 'Der 4T-Score: Thrombozytenabfall, Zeitpunkt, Thrombose, andere Ursachen (je 0–2 Punkte).' },
     { q: 'Womit antikoagulieren Sie bei einer heparininduzierten Thrombozytopenie (HIT) Typ II?', a: 'Argatroban, Danaparoid, (off-label) Fondaparinux oder DOAK – alle Heparine stoppen.' },

@@ -126,7 +126,7 @@ STUDY_CONTENT.add({
 <tr><td><b>I</b></td><td>Lobektomie mit Lymphknoten, meist VATS; bis 2 cm peripher auch Segmentresektion. Inoperabel: Bestrahlung (SBRT)</td></tr>
 <tr><td><b>II–IIIA</b> resektabel</td><td>Operation plus Chemo-Immuntherapie davor (<b>perioperativ</b>: Immuntherapie läuft danach weiter) oder Cisplatin-Chemotherapie danach. Zusätzlich nach Operation: EGFR Osimertinib 3 Jahre, ALK Alectinib 2 Jahre</td></tr>
 <tr><td><b>III</b> nicht resektabel</td><td>Simultane Radiochemotherapie (60–66 Gy), dann Durvalumab 12 Monate (EU: PD-L1 ≥ 1 %); bei EGFR Osimertinib</td></tr>
-<tr><td><b>IV</b> mit Treibermutation</td><td>Tablette: EGFR Osimertinib, ALK Alectinib oder Lorlatinib</td></tr>
+<tr><td><b>IV</b> mit Treibermutation</td><td>Tablette: EGFR Osimertinib, ALK Alectinib</td></tr>
 <tr><td><b>IV</b> ohne Treibermutation</td><td>PD-L1 ≥ 50 %: Immuntherapie allein (Pembrolizumab) oder kombiniert; sonst Chemo-Immuntherapie</td></tr>
 <tr><td><b>IV oligometastasiert</b></td><td>Zusätzlich Tumor und Metastase lokal behandeln; evtl. heilbar</td></tr></table>
 <table><tr><th>SCLC</th><th>Therapie</th></tr>
@@ -228,7 +228,7 @@ STUDY_CONTENT.add({
         'Stadium I–II: anatomische Resektion (Lobektomie) mit systematischer Lymphknotendissektion; funktionell inoperabel → stereotaktische Bestrahlung (SBRT)',
         'Adjuvant ab Stadium II: cisplatinbasierte Chemotherapie; bei EGFR-Mutation Osimertinib; bei hoher PD-L1-Expression Immuntherapie; alternativ perioperative Chemo-Immuntherapie',
         'Stadium III nicht resektabel: definitive simultane Radiochemotherapie, danach Durvalumab-Konsolidierung (PD-L1 ≥ 1 %)',
-        'Stadium IV mit Treibermutation: zielgerichtete Therapie (z. B. Osimertinib bei EGFR, Alectinib/Lorlatinib bei ALK)',
+        'Stadium IV mit Treibermutation: zielgerichtete Therapie (z. B. Osimertinib bei EGFR, Alectinib bei ALK)',
         'Stadium IV ohne Treiber: Immuncheckpoint-Inhibitor (PD-1/PD-L1) allein bei PD-L1 ≥ 50 % oder kombiniert mit platinhaltiger Chemotherapie',
         'Palliativ ergänzend: Bestrahlung (Knochen, Gehirn), Stent, Pleurodese/Dauerkatheter, Bisphosphonat/Denosumab, frühe Palliativversorgung'
       ]

@@ -118,7 +118,7 @@ STUDY_CONTENT.add({
     ]},
     { h: 'Therapie', points: [
       'Bis zur Bestätigung ggf. Zytoreduktion mit Hydroxyurea; Fertilitätsberatung vor TKI.',
-      'Standard: Tyrosinkinaseinhibitor (TKI) lebenslang bzw. bis zum Absetzversuch. Erstlinie: Imatinib 400 mg/Tag oder Zweitgenerations-TKI (Nilotinib, Dasatinib, Bosutinib) oder Asciminib 80 mg/Tag – die neueren führen schneller zu tiefen Remissionen, ein Überlebensvorteil ist nicht bewiesen.',
+      'Standard: Tyrosinkinaseinhibitor (TKI) lebenslang bzw. bis zum Absetzversuch. Erstlinie: Imatinib 400 mg/Tag oder ein neuerer TKI (z. B. Nilotinib, Dasatinib) – die neueren führen schneller zu tiefen Remissionen, ein Überlebensvorteil ist nicht bewiesen.',
       'Bei Versagen: Resistenzmutation bestimmen (ABL1-Kinasedomäne) und TKI wechseln; bei T315I-Mutation Ponatinib oder Asciminib (allosterischer ABL1-Inhibitor).',
       'Allogene Stammzelltransplantation: nur bei Versagen mehrerer TKI oder in der Blastenphase.',
       'Typische Nebenwirkungen: Imatinib – Ödeme, Muskelkrämpfe, Übelkeit; Nilotinib – arterielle Gefäßereignisse, QT-Verlängerung, Hyperglykämie; Dasatinib – Pleuraergüsse, pulmonale Hypertonie; Bosutinib – Diarrhö; Ponatinib – arterielle Verschlüsse.'
@@ -222,7 +222,7 @@ STUDY_CONTENT.add({
     { q: 'Welcher Nachweis beweist eine chronische myeloische Leukämie (CML)?', a: 'Nachweis von BCR::ABL1 (PCR) bzw. Philadelphia-Chromosom (Zytogenetik/FISH).' },
     { q: 'Was zeigt das Differenzialblutbild typischerweise bei CML?', a: 'Leukozytose mit Linksverschiebung aller Reifungsstufen, Basophilie, Eosinophilie.' },
     { q: 'Was ist bei CML der wichtigste Befund der körperlichen Untersuchung?', a: 'Massive Splenomegalie.' },
-    { q: 'Was ist die Standardtherapie der CML in chronischer Phase?', a: 'Tyrosinkinaseinhibitor, z. B. Imatinib 400 mg/Tag oder Nilotinib/Dasatinib/Bosutinib.' },
+    { q: 'Was ist die Standardtherapie der CML in chronischer Phase?', a: 'Tyrosinkinaseinhibitor, z. B. Imatinib 400 mg/Tag (neuere: z. B. Nilotinib, Dasatinib).' },
     { q: 'Welche Tyrosinkinaseinhibitoren (TKI) wirken bei CML mit T315I-Mutation?', a: 'Ponatinib, Asciminib.' },
     { q: 'Wie oft kontrolliert man unter CML-Therapie BCR::ABL1?', a: 'Quantitative PCR alle 3 Monate; bei bestätigter guter Remission alle 4–6 Monate.' },
     { q: 'Welcher BCR::ABL1-Wert zeigt 12 Monate nach Beginn der CML-Therapie ein günstiges Ansprechen?', a: 'BCR::ABL1 ≤ 0,1 % IS (gute molekulare Remission, MMR).' },

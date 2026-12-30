@@ -174,7 +174,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Prävention & Komplikationen', points: [
       'Mindestens 1,5 l/Tag trinken, Miktion nach Geschlechtsverkehr, keine Spermizide; postmenopausal vaginales Östriol',
-      'Bei Rezidiven zuerst nicht-antibiotisch: orale Immunprophylaxe (E.-coli-Lysat), D-Mannose, ggf. Cranberry; Methenamin war laut S3-Leitlinie 2024 in Deutschland nicht verfügbar; dann antibiotische Langzeit- oder postkoitale Prophylaxe',
+      'Bei Rezidiven zuerst nicht-antibiotisch: orale Immunprophylaxe (E.-coli-Lysat), D-Mannose, ggf. Cranberry; dann antibiotische Langzeit- oder postkoitale Prophylaxe',
       'Komplikationen: Urosepsis, Nierenabszess, paranephritischer Abszess, emphysematöse Pyelonephritis (Diabetiker), chronische Pyelonephritis (Narben und Mikroabszesse, meist bei Reflux oder rezidivierenden Steinen; Reflux nach Ausheilung per Miktionszystourethrographie nachweisen) mit Schrumpfniere und CKD, Infektsteine (Proteus: Struvit), Prostatitis, Epididymitis',
       'Prüfungsfalle: Katheter-Bakteriurie ohne Symptome nicht behandeln; Fieber + Harnstau = urologischer Notfall'
     ] }
@@ -230,7 +230,6 @@ STUDY_CONTENT.add({
     'QT': 'QT-Zeit im EKG. Fluorchinolone verlängern sie – Gefahr gefährlicher Rhythmusstörungen, besonders mit anderen QT-verlängernden Mitteln.',
     'Dysglykämie': 'Entgleisung des Blutzuckers nach oben oder unten – bekannte Nebenwirkung der Fluorchinolone, vor allem bei Diabetikern.',
     'Östriol': 'Schwach wirksames Östrogen als Vaginalcreme. Es stellt nach den Wechseljahren die Schleimhaut und die schützende Milchsäureflora wieder her.',
-    'Methenamin': 'Wird im sauren Urin zu Formaldehyd umgewandelt, das Bakterien abtötet. Keine Resistenzbildung – zur Vorbeugung bei wiederkehrenden HWI.',
     'E.-coli-Lysat': 'Abgetötete Bestandteile von E. coli als Kapsel: trainieren das Immunsystem und senken die Zahl der Rückfälle (orale Immunprophylaxe).',
     'emphysematöse Pyelonephritis': 'Schwere Niereninfektion mit gasbildenden Bakterien, vor allem bei schlecht eingestelltem Diabetes. Gas in der Niere im CT; oft operativer Notfall.',
     'Struvit': 'Magnesium-Ammonium-Phosphat-Steine. Ureasebildende Keime (v. a. Proteus) spalten Harnstoff zu Ammoniak, der Urin wird alkalisch und diese Steine fallen aus – oft als großer Ausgusstein.',

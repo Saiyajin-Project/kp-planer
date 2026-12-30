@@ -42,7 +42,7 @@ STUDY_CONTENT.add({
       'Danach Levothyroxin ca. 1,6 µg/kg/d: TSH-Ziel risikoadaptiert (niedriges Risiko 0,5–2 mU/l; < 0,1 mU/l nur bei hohem Risiko/persistierender Erkrankung)',
       'Medullär: totale Thyreoidektomie + zentrale Lymphadenektomie; kein Radiojod (C-Zellen speichern kein Jod); prophylaktische Thyreoidektomie bei RET-Trägern (Zeitpunkt nach Mutation)',
       'Anaplastisch: wenn möglich Resektion, Strahlen-/Chemotherapie; bei BRAF-V600E-Mutation Dabrafenib + Trametinib',
-      'Radiojodrefraktär/metastasiert: Tyrosinkinasehemmer (Lenvatinib, Sorafenib; beim MTC Selpercatinib bei RET-Mutation, Cabozantinib, Vandetanib)'
+      'Radiojodrefraktär/metastasiert: Tyrosinkinasehemmer (Lenvatinib, Sorafenib; beim MTC mit RET-Mutation Selpercatinib)'
     ] },
     { h: 'Nachsorge & OP-Komplikationen', points: [
       'Tumormarker: Thyreoglobulin (+ Tg-Antikörper) nach Thyreoidektomie beim papillären/follikulären Karzinom, Calcitonin und CEA beim medullären; Hals-Sonographie; Dauer mindestens 10 Jahre (5 Jahre halbjährlich, dann jährlich)',

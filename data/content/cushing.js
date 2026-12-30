@@ -144,7 +144,7 @@ STUDY_CONTENT.add({
       'Morbus Cushing: transsphenoidale Adenomentfernung (1. Wahl); bei Persistenz Re-OP, Bestrahlung, Medikamente oder bilaterale Adrenalektomie (Risiko Nelson-Syndrom)',
       'Adrenal: laparoskopische Adrenalektomie; NNR-Karzinom: offene Resektion + Mitotan',
       'Ektop: Tumorresektion; sonst Steroidsynthesehemmer',
-      'Medikamentös (präoperativ, inoperabel, bis zur Strahlenwirkung): Metyrapon, Osilodrostat, Ketoconazol; hypophysär zusätzlich Pasireotid, Cabergolin',
+      'Medikamentös (präoperativ, inoperabel, bis zur Strahlenwirkung): z. B. Metyrapon oder Ketoconazol, immer durch die Endokrinologie',
       'Postoperativ: Hydrocortison-Substitution, bis sich die supprimierte Achse erholt hat (oft Monate)'
     ] },
     { h: 'Komplikationen & Prüfungsfalle', points: [
@@ -202,7 +202,6 @@ STUDY_CONTENT.add({
     'Nelson-Syndrom': 'Nach Entfernung beider Nebennieren fehlt die Bremse durch Cortisol; das Hypophysenadenom wächst und bildet viel ACTH – die Haut wird dunkel.',
     'Steroidsynthesehemmer': 'Medikamente, die Enzyme der Cortisolbildung in der Nebenniere hemmen (Metyrapon, Osilodrostat, Ketoconazol).',
     'Pasireotid': 'Somatostatin-Analogon, das die ACTH-Bildung des Hypophysenadenoms hemmt.',
-    'Cabergolin': 'Dopaminagonist, der bei manchen Hypophysenadenomen die ACTH-Bildung senkt.',
     'Inzidentalom': 'Zufällig entdeckter Tumor (z. B. bei einer CT aus anderem Grund).',
     'milde autonome Cortisolsekretion': 'Ein Nebennierenadenom bildet etwas zu viel Cortisol, ohne typische Cushing-Zeichen – erhöht aber Risiko für Diabetes, Bluthochdruck und Knochenschwund.',
     'Hypophysenmikroadenom': 'Gutartiger Hypophysentumor unter 1 cm.',

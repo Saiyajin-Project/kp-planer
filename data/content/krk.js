@@ -170,7 +170,7 @@ STUDY_CONTENT.add({
       'Mittleres/unteres Drittel cT3–4 oder cN+: meist neoadjuvante Therapie – Kurzzeitbestrahlung 5 × 5 Gy, Radiochemotherapie (45–50,4 Gy + 5-FU/Capecitabin) oder in ausgewählten Fällen nur CAPOX/FOLFOX; bei Hochrisiko (MRF+, T4, N2, EMVI, laterale Lymphknoten) soll eine totale neoadjuvante Therapie (TNT) mit 3–4,5 Monaten zusätzlicher Chemotherapie erfolgen',
       'Oberes Drittel: in der Regel wie Kolonkarzinom primär operieren (PME), neoadjuvant nur bei Risiko',
       'OP: (tiefe) anteriore Rektumresektion mit totaler (mittleres/unteres Drittel) bzw. partieller mesorektaler Exzision (oberes Drittel), meist protektives Ileostoma; aboraler Sicherheitsabstand oberes Drittel 5 cm, mittleres/unteres Drittel > 1–2 cm (mit TME); Sphinkterinfiltration → abdominoperineale Rektumexstirpation mit endständigem Kolostoma',
-      'Klinische Komplettremission nach neoadjuvanter Therapie: „Watch & Wait“ mit engmaschiger Kontrolle als Option nach Aufklärung; bei MSI-high Rektumkarzinom Checkpoint-Inhibitor über 6 Monate statt Bestrahlung (S3 2026; Dostarlimab dafür laut Onkopedia 2026 noch nicht zugelassen)',
+      'Klinische Komplettremission nach neoadjuvanter Therapie: „Watch & Wait“ mit engmaschiger Kontrolle als Option nach Aufklärung; bei MSI-high Rektumkarzinom Checkpoint-Inhibitor über 6 Monate statt Bestrahlung (S3 2026)',
       'Folgestörungen: LARS (Low-anterior-Resection-Syndrom), Blasen-/Sexualfunktionsstörung (Nervenschonung)'
     ] },
     { h: 'Metastasierte Situation & Nachsorge', points: [
