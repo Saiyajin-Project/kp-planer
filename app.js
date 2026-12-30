@@ -1919,6 +1919,16 @@ async function startOeffentlich() {
     if (i) await new Promise(ok => setTimeout(ok, 15000));
     await packsLaden(offen([...next(), ...fehlt]), info);
   }
+  if (!fehlt.size) offlineSichern().catch(() => {});
+}
+// Beim ersten Besuch lief ein Teil der Dateien noch am Offline-Speicher vorbei: einmal nachholen und Bescheid sagen
+async function offlineSichern() {
+  if (!window.caches || !navigator.serviceWorker) return;
+  await navigator.serviceWorker.ready;
+  const neu = [];
+  for (const f of window.CONTENT_FILES) if (!await caches.match('data/content/' + f)) neu.push(f);
+  for (const f of neu) await fetch('data/content/' + f);
+  if (neu.length) $('#main').insertAdjacentHTML('afterbegin', '<div class="banner info">Alle Themen sind gespeichert. Die App funktioniert jetzt auch ohne Internet.</div>');
 }
 const files = (window.CONTENT_FILES || []).map(f => 'data/content/' + f);
 if (BG) files.length = 0;      // Hintergrund-Abgleich braucht keine Inhalte
