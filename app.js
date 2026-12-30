@@ -418,7 +418,7 @@ const itemPacks = it => uniqCanon(it.units).map(k => CONTENT[k]);
 function cardIds(uid) { const k = canon(uid), c = CONTENT[k]; return c && c.flashcards ? c.flashcards.map((_, i) => k + ':f' + i) : []; }
 // Anki-Karten (privat, aus Ankizin/Ankiphil, nur KP-Themen; nie in der Freunde-Version):  <thema>:a<notiz>_<lücke>
 const ANKI = {};
-function ankiIds(uid) { const k = canon(uid), a = ANKI[k]; return a && !PUBLIC && S.settings.anki !== false ? a.map(c => k + ':a' + c.id) : []; }
+function ankiIds(uid) { const k = canon(uid), a = ANKI[k]; return a && !PUBLIC && S.settings.anki !== false ? a.filter(c => !c.d).map(c => k + ':a' + c.id) : []; }
 function pruefIds(uid) { const k = canon(uid), c = CONTENT[k]; return c && c.pruefung ? c.pruefung.map((_, i) => k + ':p' + i) : []; }
 function cardData(cid) {
   const am = /^(.*):a(\d+_\d+)$/.exec(cid);
@@ -502,28 +502,115 @@ function gradeMcq(id, ok) {
 }
 function studiedIds() { return Object.keys(S.units).filter(id => S.units[id].st === 'done' && ITEM[id]); }
 // fällige Karten (kind 'karten') oder Prüferfragen (kind 'pruefung') der gelernten Themen
-// Gleiche Frage in mehreren Themen: nur die zuerst gelernte Karte läuft in der Wiederholung mit, die anderen kommen nicht mehr als „neu“.
-// (Karten löschen geht nicht: der Fortschritt hängt an der Position.)
-const DOPPELT = `dyspnoe:f5 peri-myokarditis:f3 thoraxschmerz:f5 thoraxtrauma:f5|betablocker:f11 kardio-medikamente:f5|bronchitis:f6 copd:f1|demenz:f5 vigilanz:f9
-frakturlehre:f3 unterschenkel:f1|glykoside-amiodaron:f5 notfallmedikamente:f2 reanimation:f4|instrumente:f7 wunde:f9|kardio-medikamente:f3 notfallmedikamente:f8
-neuro-pharmaka:f2 parkinson:f6|patientenverfuegung:f5 schweigepflicht:f19|kardio-medikamente:f2 lipidsenker:f0 dyslipidaemie:f0|haemorrhoiden:f3 reizdarm:f7
-haemorrhoiden:f2 reizdarm:f8|ppi:f2 thrombozytenhemmer:f4 gerd:f17|arthrose:f8 periop:f10|asthma:f1 lungenfunktion:f4|hyperthyreose:f14 thyreostatika:f10
-acs:f6 thrombozytenhemmer:f2|epilepsie:f4 neuro-pharmaka:f4|galle:f0 ikterus:f4|herz-untersuchung:f8 peri-myokarditis:f4|nephrotisches-syndrom:f0 oedeme:f4
-bradykardie:f6 schrittmacher:f8 notfallmedikamente:f3|herzinsuffizienz:f1 kardio-medikamente:f1|abdomen-untersuchung:f5 appendizitis:f0|abdomen-untersuchung:f6 appendizitis:f1
-abdomen-untersuchung:f3 galle:f2|abdomen-untersuchung:f4 pankreaskarzinom:f3 galle:f3 ikterus:f3|abdomen-untersuchung:f2 ileus:f2|abdomen-untersuchung:f10 akute-pankreatitis:f10
-anaesthesie:f7 anaesthetika:f8|herz-untersuchung:f3 klappen:f2|herz-untersuchung:f4 klappen:f4|herz-untersuchung:f15 oedeme:f12|kardio-medikamente:f9 raas:f10 analgetika:f6
-notfallmedikamente:f0 vegetativum:f0|schrittmacher:f5 tachykardie:f19|ekg:f9 peri-myokarditis:f1 thoraxschmerz:f3|peri-myokarditis:f2 thoraxschmerz:f4|hwi:f4 urindiagnostik:f2
-men:f6 sd-karzinom:f2|hcc:f1 leberzirrhose:f8|hiv:f10 meldepflicht:f4|meldepflicht:f7 norovirus:f3|leberzirrhose:f2 peritonitis:f2|pharma-grundlagen:f8 zytostatika:f5
-meningitis:f4 neuro-diagnostik:f7|herzinsuffizienz:f7 schrittmacher:f4|anaemie:f13 milzruptur:f10 akutes-abdomen:f16 schock:f12|asthma:f2 thrombozytenhemmer:f10
-antidiabetika:f9 herzinsuffizienz:f19|bradykardie:f8 schrittmacher:f3|glykoside-amiodaron:f11 vhf:f8|anv:f14 prostata:f18|elektrolyte:f11 hyperparathyreoidismus:f7
-weichteilinfektion:f4 wunde:f17|acs:p2 kardio-medikamente:p0|frakturlehre:p0 unterschenkel:p0|frakturlehre:p2 unterschenkel:p1|epilepsie:p2 synkope:p1|epilepsie:p3 neuro-pharmaka:p1|drainagen-katheter:f16 infusionen:f8|drainagen-katheter:f15 infusionen:f14|kommunikation:f16 organspende-haftung:f16|gelenkinfektion:f10 ortho-untersuchung:f16 knie:f14|pleuraerguss:f12 roe-thorax:f12|organspende-haftung:f9 schweigepflicht:f9|instrumente:f19 nosokomial:f10|weichteilinfektion:f3 erysipel:f6`;
-const TWINS = {}; DOPPELT.split(/[|\n]/).forEach(g => { const ids = g.trim().split(' '); ids.forEach(id => { TWINS[id] = ids.filter(x => x !== id); }); });
-const twinSeen = cid => (TWINS[cid] || []).some(x => S.cards[x]);
+// Gleicher Inhalt in mehreren Karten (f), Prüferfragen (p) oder MCQs (m): je Gruppe läuft nur eine mit, und zwar die zuletzt geübte,
+// sonst die erste. Karten löschen geht nicht: der Fortschritt hängt an der Position.
+const DOPPELT = `abdomen-untersuchung:f10 akute-pankreatitis:f10|abdomen-untersuchung:f19 akutes-abdomen:f17|abdomen-untersuchung:f2 akutes-abdomen:f5 ileus:f2
+abdomen-untersuchung:f3 galle:f2|abdomen-untersuchung:f4 galle:f3 ikterus:f3 pankreaskarzinom:f3|abdomen-untersuchung:f5 appendizitis:f0
+abdomen-untersuchung:f6 appendizitis:f1|achalasie:f1 dysphagie:f1|achalasie:f2 dysphagie:f2|achalasie:f3 dysphagie:f3|acs:f14 bradykardie:f13|acs:f15 ekg:f21
+acs:f17 thoraxschmerz:f13|acs:f2 thoraxschmerz:f12|acs:f20 dyslipidaemie:f0 kardio-medikamente:f2 khk:f5 lipidsenker:f0|acs:f21 thrombozytenhemmer:f19
+acs:f4 ekg:f6|acs:f5 thrombozytenhemmer:f16|acs:f6 thrombozytenhemmer:f2|acs:f7 thrombozytenhemmer:f5|acs:m4 thoraxschmerz:m0|acs:p2 kardio-medikamente:p0
+akute-leukaemie:f17 thrombozytopenie:f11|akute-leukaemie:f9 zytostatika:f7|akute-leukaemie:p1 zytostatika:p1|akute-pankreatitis:f1 labor:f5
+akutes-abdomen:f10 urolithiasis:f12|akutes-abdomen:f11 milzruptur:f12 milzruptur:f2|akutes-abdomen:f12 mesenterialischaemie:f2|akutes-abdomen:f14 ileus:f18
+akutes-abdomen:f16 anaemie:f13 aortenaneurysma:f12 gi-blutung:f7 milzruptur:f10 schock:f12|akutes-abdomen:f8 mesenterialischaemie:f5
+akutes-abdomen:m2 mesenterialischaemie:m1|alkohol-delir:p2 demenz:p1|anaemie:f14 b12-mangel:f11|anaemie:m1 transfusion:m4|anaemie:m4 eisenmangel:m2
+anaemie:p4 eisenmangel:p2|anaesthesie:f13 periop:f6|anaesthesie:f2 periop:f0|anaesthesie:f23 neuro-diagnostik:f10|anaesthesie:f3 periop:f1
+anaesthesie:f4 beatmung:f10 reanimation:f6 roe-thorax:f35|anaesthesie:f7 anaesthetika:f8|anaesthesie:f8 anaesthetika:f9|anaesthesie:p1 anaesthetika:p0
+anaesthesie:p2 anaesthetika:p1|anaesthesie:p6 drainagen-katheter:p5
+anal:f18 krk:f12 magenkarzinom:f17 oesophaguskarzinom:f15 pankreaskarzinom:f15 pharma-grundlagen:f8 zytostatika:f5|analgetika:f1 intoxikationen:f0
+analgetika:f13 pharma-grundlagen:f9|analgetika:f15 anv:f12|analgetika:f6 kardio-medikamente:f9 raas:f10|anamnese:f6 lungenkarzinom:f10
+anaphylaxie:f0 anaphylaxie:f1 impfungen:f17 notfallmedikamente:f0 schock:f14 vegetativum:f0|anaphylaxie:m0 notfallmedikamente:m0
+anaphylaxie:m1 eisenmangel:m4 schock:m2|anaphylaxie:m5 impfungen:m3|anaphylaxie:p0 vegetativum:p0|antibiotika:f1 mononukleose:f6
+antibiotika:f10 neuro-pharmaka:f8|antidiabetika:f0 diabetes:f3|antidiabetika:f1 cni:f9 diabetes:f4
+antidiabetika:f17 antidiabetika:f9 herzinsuffizienz:f19 periop:f3|antidiabetika:f20 diabetes:f28|antidiabetika:f4 diabetes:f5|antidiabetika:m3 diabetes:m4
+antidiabetika:p0 diabetes:p1|antikoagulation:f1 icb:f6|antikoagulation:f10 lae:f30 vhf:f27|antikoagulation:f13 antikoagulation:f19 gi-blutung:f16 icb:f13
+antikoagulation:f2 vhf:f38|antikoagulation:f3 transfusion:f9|antikoagulation:f4 thrombozytopenie:f6|antikoagulation:f5 thrombozytopenie:f8
+antikoagulation:f7 vhf:f4|antikoagulation:m2 sdh-edh:m5|antikoagulation:p1 thrombozytopenie:p0|antikoagulation:p3 periop:p2|anv:f14 prostata:f18
+anv:f16 lipidsenker:f20 urindiagnostik:f1|anv:f17 hwi:f9|anv:f6 nierenersatz:f0|anv:m2 periop:m4|anv:p2 diuretika:p2 notfallmedikamente:p2
+aortenaneurysma:f0 sonographie:f8|aortenaneurysma:f4 impfungen:f12|aortendissektion:f0 thoraxschmerz:f2|aortendissektion:f2 thoraxschmerz:f1
+aortendissektion:f4 hypertonie:f7|arbeitsunfall:f1 sozialversicherung:f1|arbeitsunfall:p0 hepatitis:p0|ards:f17 beatmung:f7|ards:f4 beatmung:f0
+ards:f5 beatmung:f1|ards:f6 beatmung:f8|ards:p6 beatmung:p2|arthrose:f18 ortho-untersuchung:f12|arthrose:f8 frakturlehre:f9 periop:f10
+asthma:f1 copd:f12 lungenfunktion:f4|asthma:f16 dyspnoe:f14|asthma:f2 thrombozytenhemmer:f10|asthma:f33 herz-untersuchung:f8 peri-myokarditis:f4
+asthma:f7 glucocorticoide:f6|aufklaerung:p4 kommunikation:p5|aufklaerung:p5 transfusion:p6|bandscheibe:f19 neuro-untersuchung:f20
+bandscheibe:f4 neuro-untersuchung:f5|beatmung:m4 pneumothorax:m4|becken:f7 milzruptur:f14 notfallmedikamente:f11 rettung:f6
+betablocker:f11 kardio-medikamente:f5 khk:f17|betablocker:f14 copd:f19|betablocker:f4 kardio-medikamente:f13|betablocker:f8 hypertonie:f16 phaeochromozytom:f4
+bga-lufu:f1 labor:f8|bga-lufu:f17 copd:f8|bga-lufu:f18 copd:f7 dyspnoe:f16|bga-lufu:f4 copd:f5 dyspnoe:f1|bga-lufu:f5 labor:f6|bga-lufu:m2 copd:m2
+bga-lufu:m4 dyspnoe:m5|bildgebung:f1 roe-thorax:f1|bildgebung:f13 roe-thorax:f26 strahlenschutz:f8|bildgebung:f2 sdh-edh:f2
+bildgebung:f5 hyperthyreose:f7 thyreostatika:f7|bildgebung:f7 roe-thorax:f36|bildgebung:f8 ileus:f4|bildgebung:p0 roe-thorax:p0|bildgebung:p3 hyperthyreose:p1
+borreliose:f14 neuro-untersuchung:f1 pnp-gbs:f8|borreliose:f19 meldepflicht:f9|bradykardie:f10 ekg:f1|bradykardie:f12 tachykardie:f11
+bradykardie:f15 schrittmacher:f16|bradykardie:f2 ekg:f7|bradykardie:f5 vhf:f39
+bradykardie:f6 kardio-medikamente:f4 notfallmedikamente:f3 schrittmacher:f8 vegetativum:f17|bradykardie:f8 schrittmacher:f3
+bradykardie:f9 schrittmacher:f1 vhf:f40|bradykardie:m0 ekg:m1|bradykardie:m1 notfallmedikamente:m5|bradykardie:m3 schrittmacher:m2|bronchitis:f16 influenza:f3
+bronchitis:f6 copd:f1|calciumantagonisten:f11 kardio-medikamente:f12 oedeme:f10|calciumantagonisten:f16 lipidsenker:f14|calciumantagonisten:f3 sab:f5
+calciumantagonisten:f5 khk:f7|calciumantagonisten:m2 oedeme:m1|cdi:f17 meldepflicht:f17|cdi:f19 colitis:f9|cdi:f4 nosokomial:f7|cni:f4 raas:f4
+cni:f6 hyperparathyreoidismus:f12|cni:f8 nierenersatz:f8|cni:m4 ekg:m3 kompartment:m4|copd:m3 lungenfunktion:m3|copd:p3 lungenfunktion:p2|covid:f16 pmr:f16
+covid:f7 impfungen:f19|crohn:f12 kurzdarm:f9|crohn:f20 gicht:f7 zytostatika:f6|crohn:f6 ra:f7 sarkoidose:f16|crohn:f7 reizdarm:f2|crohn:f8 kurzdarm:f3
+crohn:p4 ra:p5|cushing:f2 glucocorticoide:f0|cushing:p4 phaeochromozytom:p4|darmchirurgie:f2 krk:f2|darmchirurgie:p4 divertikulitis:p2|demenz:f5 vigilanz:f9
+diabetes:f11 pnp-gbs:f1|diuretika:f10 elektrolyte:f4 notfallmedikamente:f5|diuretika:f12 leberzirrhose:f4 oedeme:f15|diuretika:f15 herzinsuffizienz:f15
+diuretika:f16 leberzirrhose:f15 oedeme:f16|diuretika:p1 elektrolyte:p0|divertikulitis:f13 divertikulitis:f2 divertikulitis:f8
+drainagen-katheter:f15 infusionen:f14|drainagen-katheter:f16 infusionen:f8 roe-thorax:f7|dyslipidaemie:m0 lipidsenker:m0|dyslipidaemie:p0 lipidsenker:p0
+dysphagie:f14 gerd:f19|dysphagie:p0 oesophaguskarzinom:p0|dyspnoe:f12 lunge-untersuchung:f12 pneumothorax:f12|dyspnoe:f3 lunge-untersuchung:f6
+dyspnoe:f5 herz-untersuchung:f17 peri-myokarditis:f3 thoraxschmerz:f5 thoraxtrauma:f5|dyspnoe:f6 pleuraerguss:f2 roe-thorax:f3|dyspnoe:f7 lae:f2
+ekg:f15 schrittmacher:f9|ekg:f9 peri-myokarditis:f1 thoraxschmerz:f3|ekg:m4 peri-myokarditis:m1|elektrolyte:f10 hyperparathyreoidismus:f16
+elektrolyte:f11 hyperparathyreoidismus:f7|elektrolyte:m4 labor:m2|epilepsie:f1 neuro-pharmaka:f7|epilepsie:f16 neuro-pharmaka:f10|epilepsie:f4 neuro-pharmaka:f4
+epilepsie:f6 synkope:f7|epilepsie:p0 neuro-pharmaka:p0|epilepsie:p2 synkope:p1|epilepsie:p3 neuro-pharmaka:p1|erysipel:f13 weichteilinfektion:f5
+erysipel:f15 weichteilinfektion:f12|erysipel:f17 oedeme:f14 wunde:f15|erysipel:f6 weichteilinfektion:f3|fallvorstellung:p5 pneumonie:p7
+femur-schaft:m2 frakturlehre:m5|frakturlehre:f11 sprunggelenk:f16|frakturlehre:f16 unterschenkel:f13|frakturlehre:f3 unterschenkel:f1
+frakturlehre:f5 unterarm:f11|frakturlehre:f8 instrumente:f16 wunde:f0|frakturlehre:m0 unterarm:m2|frakturlehre:m6 radius:m1|frakturlehre:p0 unterschenkel:p0
+frakturlehre:p2 kompartment:p0 unterschenkel:p1|frakturlehre:p5 humerus:p4|galle:f0 ikterus:f4|galle:f17 ikterus:f15|galle:f8 sonographie:f14
+gastritis:f12 ulkus:f12|gastritis:f5 ppi:f17|gastritis:f6 ppi:f5 ulkus:f4|gastritis:f7 ulkus:f5|gastritis:p0 ulkus:p1|gastritis:p3 gerd:p3
+gelenkinfektion:f10 knie:f14 ortho-untersuchung:f16|gelenkinfektion:p0 ortho-untersuchung:p4|gerd:f13 ppi:f1|gerd:f17 ppi:f2 thrombozytenhemmer:f4
+gi-blutung:f11 milzruptur:f11 schock:f2|gi-blutung:f2 ulkus:f2 ulkus:f3|gi-blutung:f6 leberzirrhose:f5|glucocorticoide:f12 nnr-insuffizienz:f12
+glucocorticoide:f13 nnr-insuffizienz:f18|glucocorticoide:f3 nnr-insuffizienz:f7|glucocorticoide:p1 nnr-insuffizienz:p1|glucocorticoide:p3 nnr-insuffizienz:p5
+glykoside-amiodaron:f10 tachykardie:f7|glykoside-amiodaron:f11 vhf:f8|glykoside-amiodaron:f13 glykoside-amiodaron:f8 vhf:f28|glykoside-amiodaron:f16 vhf:f21
+glykoside-amiodaron:f4 vhf:f22|glykoside-amiodaron:f5 notfallmedikamente:f2 reanimation:f4 tachykardie:f9|haemorrhoiden:f11 haemorrhoiden:f3 reizdarm:f7
+haemorrhoiden:f2 reizdarm:f8|haemorrhoiden:m2 krk:m2|hcc:f1 leberzirrhose:f8|hcc:p4 krk:p4 lungenkarzinom:p5 magenkarzinom:p3 oesophaguskarzinom:p5
+hepatitis:m2 labor:m5|herz-untersuchung:f13 lunge-untersuchung:f9|herz-untersuchung:f15 oedeme:f12|herz-untersuchung:f18 peri-myokarditis:f13
+herz-untersuchung:f19 pavk:f2|herz-untersuchung:f3 klappen:f2|herz-untersuchung:f4 klappen:f4|herz-untersuchung:f9 pavk:f1
+herz-untersuchung:m3 schrittmacher:m4 thoraxschmerz:m3|herz-untersuchung:m5 pavk:m0|herzinsuffizienz:f1 kardio-medikamente:f1
+herzinsuffizienz:f2 kardio-medikamente:f16 raas:f3|herzinsuffizienz:f7 schrittmacher:f4|herzinsuffizienz:f8 kardiomyopathie:f15 tachykardie:f31
+herzinsuffizienz:m0 kardio-medikamente:m0|herzinsuffizienz:m3 raas:m5|hiv:f10 meldepflicht:f4|humerus:f13 nervenlaesion:f9|humerus:f2 nervenlaesion:f0
+humerus:p1 nervenlaesion:p1|hwi:f10 urolithiasis:f2|hwi:f4 urindiagnostik:f2|hwi:m1 sepsis:m4|hyperparathyreoidismus:p2 sd-karzinom:p2
+hyperthyreose:f11 struma:f8|hyperthyreose:f12 nuklearmedizin:f5|hyperthyreose:f14 thyreostatika:f10|hyperthyreose:f4 thyreostatika:f1
+hyperthyreose:f6 thyreostatika:f3|hyperthyreose:p2 thyreostatika:p1|hypertonie:f17 schlaganfall:f2|icb:f5 sdh-edh:f17|ikterus:p0 pankreaskarzinom:p0
+impfungen:f3 varizellen:f8|impfungen:p3 pneumonie:p5|influenza:f8 varizellen:f2|infusionen:f12 notfallmedikamente:f7|infusionen:f15 lae:f26
+infusionen:f3 sepsis:f14|infusionen:f4 sepsis:f11|instrumente:f19 nosokomial:f10|instrumente:f7 wunde:f9|intoxikationen:f1 vegetativum:f8
+intoxikationen:f16 vegetativum:f12|intoxikationen:f17 psychopharmaka:f8|intoxikationen:f19 notfallmedikamente:f6
+intoxikationen:f2 kardio-medikamente:f8 vegetativum:f7|intoxikationen:f4 verbrennung:f7|intoxikationen:f7 verbrennung:f8|kardio-medikamente:f10 raas:f0
+kardio-medikamente:f3 notfallmedikamente:f8 schock:f5 sepsis:f6|kardio-medikamente:f6 khk:f10|kardio-medikamente:m2 raas:m1|kardio-medikamente:p3 vegetativum:p5
+karpaltunnel:m0 neuro-diagnostik:m4|klappen:f9 rheumatisches-fieber:f5|kollagenosen:f9 lae:f10 sinusvenenthrombose:f6
+kollagenosen:m4 lae:m5 sinusvenenthrombose:m3|kommunikation:f16 organspende-haftung:f16|kompartment:f6 unterschenkel:f12|kompartment:m3 pavk:m4
+kopfschmerz:p0 sab:p0|labor:f15 thrombozytopenie:f1|labor:f4 urindiagnostik:f8|labor:p3 sepsis:p4|labor:p6 thrombozytopenie:p3
+lae:f19 sinusvenenthrombose:f11 tvt:f16|lae:f3 thoraxschmerz:f6|lae:f8 tvt:f5|lae:p2 tvt:p1|leberzirrhose:f16 peritonitis:f6|leberzirrhose:f2 peritonitis:f2
+lunge-untersuchung:f15 pleuraerguss:f12 roe-thorax:f12|lunge-untersuchung:f2 pleuraerguss:f13|lunge-untersuchung:m2 pleuraerguss:m1
+lungenkarzinom:m8 mammakarzinom:m4 nuklearmedizin:m2 prostata:m5|lymphome:f5 zytostatika:f23|magenkarzinom:f20 metabolisches-syndrom:f19
+meldepflicht:f14 nosokomial:f8|meldepflicht:f6 tuberkulose:f7|meldepflicht:f7 norovirus:f3|meldepflicht:p2 norovirus:p4|men:f11 sd-karzinom:f10
+men:f6 sd-karzinom:f2|meningitis:f4 neuro-diagnostik:f7|meningitis:f9 nnr-insuffizienz:f8|meningitis:p1 neuro-diagnostik:p1|meningitis:p3 neuro-diagnostik:p5
+metabolisches-syndrom:f13 patientengruppen:f17|milzruptur:f19 wunde:f18|milzruptur:m1 rettung:m3 sonographie:m2|ms:f4 neuro-diagnostik:f9
+myelom:f4 nuklearmedizin:f15|myelom:f9 urindiagnostik:f16 urindiagnostik:f9|nephrotisches-syndrom:f0 oedeme:f4|nervenlaesion:f12 unterarm:f12
+nervenlaesion:f8 neuro-diagnostik:f12|neuro-diagnostik:f6 vigilanz:f15|neuro-diagnostik:f8 pnp-gbs:f5|neuro-diagnostik:p3 pnp-gbs:p4
+neuro-pharmaka:f1 parkinson:f3|neuro-pharmaka:f2 parkinson:f6|neuro-pharmaka:f3 parkinson:f9|neuro-untersuchung:f19 pnp-gbs:f9
+neuro-untersuchung:f9 parkinson:f14|neuro-untersuchung:m1 sht:m0|nierentumoren:m0 urindiagnostik:m1|notfallmedikamente:f1 reanimation:f3 vegetativum:f1
+nuklearmedizin:f1 struma:f7|nuklearmedizin:f7 sd-karzinom:f4|oedeme:f18 raas:f9|oedeme:p1 tvt:p0|organspende-haftung:f9 schweigepflicht:f9
+parkinson:f5 psychopharmaka:f9|patientenverfuegung:f5 schweigepflicht:f19|pavk:f17 pavk:f6|peri-myokarditis:f2 thoraxschmerz:f4
+pharma-grundlagen:f17 psychopharmaka:f11|pleuraerguss:f16 pleuraerguss:f7|pleuraerguss:f17 pleuraerguss:f3 pneumonie:f14
+pneumothorax:f19 pneumothorax:f5 sonographie:f6|pneumothorax:f2 thoraxschmerz:f7|ppi:f14 ulkus:f20|ppi:m0 thrombozytenhemmer:m4|prostata:f3 vegetativum:f13
+rettung:f3 sht:f9 vigilanz:f1|rettung:f4 sonographie:f5|roe-thorax:p8 strahlenschutz:p0|schlaganfall:f7 thrombozytenhemmer:f12|schock:f17 sepsis:f16
+schock:f4 wirbelkoerper:f8|schrittmacher:f5 tachykardie:f19|sd-karzinom:f17 struma:f16|sd-karzinom:f8 struma:f15|sht:f10 vigilanz:f4|sht:f5 vigilanz:f6
+sht:f6 vigilanz:f5|sht:m1 vigilanz:m0|synkope:f4 tachykardie:f22|tetanus:f15 tetanus:f16 wunde:f11|tetanus:f8 wunde:f2|tetanus:f9 wunde:f1
+thyreostatika:f21 zytostatika:f22|tvt:f19 varikosis:f8|varikosis:f13 varikosis:f5|vhf:m1 vhf:m5|weichteilinfektion:f4 wunde:f17`;
+const GRUPPE = {}; DOPPELT.split(/[|\n]/).forEach((g, i) => g.trim().split(' ').forEach(id => { GRUPPE[id.replace(':m', ':q')] = i; }));
+function ohneDoppelte(ids, rec) {
+  const best = {};
+  for (const id of ids) { const g = GRUPPE[id], l = (rec[id] || {}).last || ''; if (g != null && (!best[g] || l > best[g][0])) best[g] = [l, id]; }
+  return ids.filter(id => GRUPPE[id] == null || best[GRUPPE[id]][1] === id);
+}
 function dueOf(kind, limitNew) {
   const t = today(), due = [], fresh = [], freshAnki = [], isP = kind === 'pruefung', ids = isP ? pruefIds : cardIds;
-  for (const uid of uniqCanon(itemUnits(studiedIds()))) {
-    for (const cid of ids(uid)) { const c = S.cards[cid]; if (!c) { if (!twinSeen(cid)) fresh.push(cid); } else if (!c.due || c.due <= t) due.push(cid); }
-    if (!isP) ankiIds(uid).forEach((cid, i) => { const c = S.cards[cid]; if (!c) freshAnki.push([cid, ANKI[canon(uid)][i].y ? 0 : 1, freshAnki.length]); else if (!c.due || c.due <= t) due.push(cid); });
+  const units = uniqCanon(itemUnits(studiedIds())), eine = new Set(ohneDoppelte(units.flatMap(ids), S.cards));
+  for (const uid of units) {
+    for (const cid of ids(uid)) { if (!eine.has(cid)) continue; const c = S.cards[cid]; if (!c) fresh.push(cid); else if (!c.due || c.due <= t) due.push(cid); }
+    const wichtig = new Set((ANKI[canon(uid)] || []).filter(c => c.y).map(c => canon(uid) + ':a' + c.id));
+    if (!isP) ankiIds(uid).forEach(cid => { const c = S.cards[cid]; if (!c) freshAnki.push([cid, wichtig.has(cid) ? 0 : 1, freshAnki.length]); else if (!c.due || c.due <= t) due.push(cid); });
   }
   // neue Karten: erst die eigenen der Themenpakete, dann Anki (prüfungsrelevante zuerst)
   freshAnki.sort((a, b) => a[1] - b[1] || a[2] - b[2]); fresh.push(...freshAnki.map(x => x[0]));
@@ -536,7 +623,8 @@ const dueCards = l => dueOf('karten', l);
 function allMcqs(unitIds) {
   const out = [];
   for (const uid of uniqCanon(unitIds)) { const c = CONTENT[uid]; if (c && c.mcqs) c.mcqs.forEach((q, i) => out.push({ id: uid + ':q' + i, uid, q })); }
-  return out;
+  const eine = new Set(ohneDoppelte(out.map(x => x.id), S.mcq));
+  return out.filter(x => eine.has(x.id));
 }
 // fällige MCQs der gelernten Themen: falsch beantwortete zuerst, dann am längsten fällige, dann neue
 function dueMcqs() {
