@@ -1,10 +1,10 @@
 STUDY_CONTENT.add({
   units: ['aortenaneurysma'],
   title: 'Aortenaneurysma (AAA)',
-  verified: '2026-12-25',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
-    'S3-Leitlinie Screening, Diagnostik, Therapie und Nachsorge des Bauchaortenaneurysmas (AWMF 004-014, DGG 2018; Aktualisierung im November 2026 gemeldet, hier noch nicht eingearbeitet)',
+    'S3-Leitlinie Screening, Diagnostik, Therapie und Nachsorge des Bauchaortenaneurysmas (AWMF 004-014, DGG 2026)',
     'ESVS Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms (ESVS 2024)',
     'ESC-Leitlinie Periphere arterielle und Aortenerkrankungen (ESC 2024)',
     'Zweitmeinungs-Richtlinie des Gemeinsamen Bundesausschusses: Eingriffe an Aortenaneurysmen (2024)'
@@ -91,8 +91,8 @@ STUDY_CONTENT.add({
 <tr><td><b>Acetylsalicylsäure (ASS)</b></td><td>100 mg täglich</td><td>nicht bei aktivem Magengeschwür; Blutungsrisiko abwägen</td></tr></table>
 <p>Warum Statin und ASS? Viele Patienten sterben an Infarkt oder Schlaganfall, nicht am Aneurysma. Kein Medikament stoppt das Wachstum sicher.</p>
 <table><tr><th>Situation</th><th>Wann eingreifen?</th></tr>
-<tr><td>ohne Beschwerden</td><td>Männer ab 5,5 cm, Frauen ab 5,0 cm; Wachstum ab 1 cm pro Jahr</td></tr>
-<tr><td>mit Schmerzen</td><td>dringlich, innerhalb von 24 Stunden</td></tr>
+<tr><td>ohne Beschwerden</td><td>Männer ab 5,5 cm, Frauen ab 5,0 cm; Wachstum ab 1 cm pro Jahr: erst nachmessen, dann Eingriff erwägen</td></tr>
+<tr><td>mit Schmerzen</td><td>dringlich: Intensivstation, Blutdruck senken, nächster möglicher OP-Platz (oft innerhalb von 24 Stunden)</td></tr>
 <tr><td>Ruptur</td><td>sofort</td></tr></table>
 <p>Darunter ist das Operationsrisiko höher als das Rissrisiko. Darum wartet man und kontrolliert.</p>
 <table><tr><th></th><th>EVAR (Stentprothese über die Leiste)</th><th>Offene Operation</th></tr>
@@ -158,7 +158,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Therapie', points: [
       'Konservativ (alle Patienten): Nikotinkarenz, Blutdruckeinstellung, Statin und Thrombozytenaggregationshemmer zur kardiovaskulären Prävention; kein Medikament bremst das Aneurysmawachstum sicher',
-      'OP-Indikation asymptomatisches BAA: Männer ≥ 5,5 cm, Frauen ≥ 5,0 cm oder Wachstum ≥ 1 cm/Jahr; symptomatisches Aneurysma: dringliche Versorgung (innerhalb von 24 h); Ruptur: Notfall',
+      'OP-Indikation asymptomatisches BAA: Männer ≥ 5,5 cm, Frauen ≥ 5,0 cm oder Wachstum ≥ 1 cm/Jahr (vorher nachmessen); symptomatisches Aneurysma: dringliche Versorgung auf dem nächsten möglichen OP-Platz (oft innerhalb von 24 h), bis dahin Intensivstation und Blutdruck senken; Ruptur: Notfall',
       'EVAR (endovaskuläre Aortenreparatur, Stentprothese über die Femoralarterien): geringere perioperative Letalität, bevorzugt bei geeigneter Anatomie, älteren/multimorbiden Patienten und bei Ruptur; Voraussetzung: ausreichender Aneurysmahals, geeignete Zugangsgefäße; lebenslange Nachsorge (Endoleck)',
       'Offene Operation: transperitoneal oder retroperitoneal, Aortenklemme infrarenal, Rohrprothese oder Y-Prothese (aortobiiliakal/-bifemoral); bei jüngeren, fitten Patienten oder ungeeigneter Anatomie, haltbarer ohne regelmäßige Re-Interventionen',
       'Thorakale Aorta (ESC 2024): Aorta ascendens ab etwa 5,5 cm operieren (bei Marfan oder Risikofaktoren früher, ab etwa 5,0 cm); Aorta descendens bevorzugt TEVAR',
@@ -177,7 +177,8 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
-    { text: 'Lernkarte/444: OP-Indikation „> 5 cm“ – laut aktueller Leitlinie Männer ≥ 5,5 cm, Frauen ≥ 5,0 cm (bzw. Wachstum ≥ 1 cm/Jahr).', ref: 'S3 AWMF 004-014 (2018); ESVS 2024' },
+    { text: 'Die deutsche Leitlinie wurde 2026 erneuert. Die Grenzen bleiben: unter 5,5 cm (Männer) und 5,0 cm (Frauen) nicht geplant operieren. Schnelles Wachstum erst nachmessen. Vor dem Eingriff CT-Angiographie mit Brustkorb. Kein Eingriff bei sehr begrenzter Lebenserwartung.', ref: 'S3-Leitlinie Bauchaortenaneurysma (DGG 2026)' },
+    { text: 'Lernkarte/444: OP-Indikation „> 5 cm“ – laut aktueller Leitlinie Männer ≥ 5,5 cm, Frauen ≥ 5,0 cm (bzw. Wachstum ≥ 1 cm/Jahr).', ref: 'S3 AWMF 004-014 (2026); ESVS 2024' },
     { text: 'Lernkarte: offene Rohr-/Y-Prothese „unter ECMO“ – beim infrarenalen Aneurysma wird lediglich die Aorta abgeklemmt, eine extrakorporale Zirkulation ist nicht nötig (nur bei bestimmten thorakoabdominellen Eingriffen Linksherz-Bypass).', ref: 'S3 AWMF 004-014 (2018)' },
     { text: 'EVAR ist bei geeigneter Anatomie auch beim rupturierten BAA zu bevorzugen; Kontrollintervalle nach Durchmesser gestaffelt.', ref: 'ESVS 2024' }
   ],
@@ -275,7 +276,7 @@ STUDY_CONTENT.add({
     { q: 'Ab welchem Durchmesser spricht man von einem Bauchaortenaneurysma?', a: 'Ab ≥ 3 cm Durchmesser der infrarenalen Aorta.' },
     { q: 'Was ist der wichtigste beeinflussbare Risikofaktor für ein Bauchaortenaneurysma (BAA)?', a: 'Rauchen.' },
     { q: 'Wann operiert man ein asymptomatisches Bauchaortenaneurysma (BAA)?', a: 'Männer ≥ 5,5 cm, Frauen ≥ 5,0 cm oder Wachstum ≥ 1 cm/Jahr.' },
-    { q: 'Wie schnell versorgt man ein schmerzhaftes, nicht rupturiertes Bauchaortenaneurysma (BAA)?', a: 'Dringlich, innerhalb von 24 Stunden.' },
+    { q: 'Wie schnell versorgt man ein schmerzhaftes, nicht rupturiertes Bauchaortenaneurysma (BAA)?', a: 'Dringlich, auf dem nächsten möglichen OP-Platz (oft innerhalb von 24 Stunden). Bis dahin Intensivstation und Blutdruck senken.' },
     { q: 'Wer hat in Deutschland Anspruch auf das Screening auf ein Bauchaortenaneurysma (BAA)?', a: 'Männer ab 65 Jahren: einmalige Ultraschalluntersuchung (GKV).' },
     { q: 'Welche drei Zeichen bilden die klassische Trias beim rupturierten Bauchaortenaneurysma (BAA)?', a: 'Plötzlicher Bauch-/Rückenschmerz, Hypotonie/Schock, pulsierender Bauchtumor.' },
     { q: 'Welches Endoleck ist nach endovaskulärer Aortenreparatur (EVAR) am häufigsten?', a: 'Typ II – retrograder Fluss über Lumbalarterien oder A. mesenterica inferior.' },

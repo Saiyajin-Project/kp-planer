@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['lungenfunktion'],
   title: 'Lungenfunktionsuntersuchung',
-  verified: '2026-12-18',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
     "ERS/ATS Technical Standard: Standardization of Spirometry (2019)",
@@ -9,7 +9,8 @@ STUDY_CONTENT.add({
     "Leitlinie zur Spirometrie der Deutschen Atemwegsliga/DGP (2015)",
     "ERS Technical Standard: Bronchial challenge testing – Methacholin (2017)",
     "Nationale VersorgungsLeitlinie COPD (2. Auflage, 2021)",
-    "Nationale VersorgungsLeitlinie Asthma (4. Auflage, 2020)",
+    "S2k-Leitlinie Fachärztliche Diagnostik und Therapie der COPD (DGP, AWMF 020-006, 2026)",
+    "Nationale VersorgungsLeitlinie Asthma (Version 5.0, 2024)",
     "ERS/ESTS-Leitlinie Funktionelle Operabilität vor Lungenresektion (2009)"
   ],
   sources: ["Amboss-Zusammenfassung S. 10–14", "Lehrbuch KP Medizin S. 167"],

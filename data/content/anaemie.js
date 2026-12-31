@@ -1,7 +1,7 @@
 STUDY_CONTENT.add({
   units: ['anaemie'],
   title: 'Anämie (Übersicht)',
-  verified: '2026-12-23',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
     'WHO-Leitlinie Hämoglobin-Grenzwerte zur Definition der Anämie (WHO 2024)',
@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
   summary: [
     { h: 'Definition & Klinik', points: [
       'Anämie (WHO): Hb < 13 g/dl bei Männern, < 12 g/dl bei nicht schwangeren Frauen, < 11 g/dl in der Schwangerschaft (2. Trimenon < 10,5 g/dl).',
-      'Allgemeinsymptome: Müdigkeit, Leistungsminderung, Belastungsdyspnoe, Tachykardie, Schwindel, Kopfschmerzen, Blässe von Haut und Konjunktiven; bei KHK Angina pectoris bis Typ-2-Infarkt (Troponin ↑); funktionelles Systolikum durch erniedrigte Blutviskosität. Akuter Verlust: Hypotonie, Schock (Schockindex Herzfrequenz/systolischer Blutdruck > 1).',
+      'Allgemeinsymptome: Müdigkeit, Leistungsminderung, Belastungsdyspnoe, Tachykardie, Schwindel, Kopfschmerzen, Blässe von Haut und Konjunktiven; bei KHK Angina pectoris bis sekundärer Infarkt (früher Typ-2-Infarkt; Troponin ↑); funktionelles Systolikum durch erniedrigte Blutviskosität. Akuter Verlust: Hypotonie, Schock (Schockindex Herzfrequenz/systolischer Blutdruck > 1).',
       'Spezifische Hinweise: Mundwinkelrhagaden, Koilonychie (Eisenmangel), Hunter-Glossitis und neurologische Ausfälle (B12-Mangel), Ikterus und Splenomegalie (Hämolyse).'
     ]},
     { h: 'Einteilung nach MCV & Ursachen', points: [
@@ -163,7 +163,7 @@ STUDY_CONTENT.add({
   ],
   notes: {
     'Belastungsdyspnoe': 'Atemnot bei körperlicher Anstrengung (z. B. Treppensteigen). Bei Anämie transportiert das Blut zu wenig Sauerstoff, Herz und Lunge müssen das durch schnellere Arbeit ausgleichen.',
-    'Typ-2-Infarkt': 'Herzinfarkt ohne verschlossenes Herzkranzgefäß: Der Herzmuskel bekommt zu wenig Sauerstoff, weil das Angebot (z. B. Hb zu niedrig) nicht zum Bedarf passt. Therapie ist hier die Behandlung der Anämie, nicht der Herzkatheter.',
+    'Typ-2-Infarkt': 'Seit 2026 „sekundärer Infarkt“ genannt. Herzinfarkt ohne verschlossenes Herzkranzgefäß: Der Herzmuskel bekommt zu wenig Sauerstoff, weil das Angebot (z. B. Hb zu niedrig) nicht zum Bedarf passt. Therapie ist hier die Behandlung der Anämie, nicht der Herzkatheter.',
     'funktionelles Systolikum': 'Herzgeräusch während der Systole ohne Klappenschaden. Das dünnflüssige Blut fließt schneller und wirbelt an den Klappen. Verschwindet, wenn die Anämie behoben ist.',
     'Schockindex': 'Herzfrequenz geteilt durch systolischen Blutdruck. Über 1 (z. B. Puls 120, RR 100) spricht für einen relevanten Volumenverlust, auch wenn der Blutdruck noch „normal“ wirkt.',
     'Mundwinkelrhagaden': 'Schmerzhafte Einrisse in den Mundwinkeln; Zeichen für Eisen- oder Vitaminmangel, weil sich die Haut dort nicht ausreichend erneuert.',

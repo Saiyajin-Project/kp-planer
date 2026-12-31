@@ -1,10 +1,10 @@
 STUDY_CONTENT.add({
   units: ['humerus'],
   title: 'Humerus- und Ellenbogenverletzungen',
-  verified: '2026-12-24',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
-    'S1-Leitlinie Oberarmkopffraktur (AWMF 012-023, DGU, 2017; Gültigkeit abgelaufen, in Überarbeitung)',
+    'S2k-Leitlinie Oberarmkopffraktur (DGOU, AWMF 187-026, 2026)',
     'S1-Leitlinie Proximale Humerusfraktur beim Kind (AWMF 006-040, DGKCH, 2021; 2025 verlängert)',
     'S1-Leitlinie Suprakondyläre Humerusfraktur beim Kind (AWMF 012-014, DGU, 2014; Gültigkeit abgelaufen, in Überarbeitung)',
     'S2e-Leitlinie Ellenbogen-Erstluxation (AWMF 012-034, DGU, 2019; Gültigkeit 2023 abgelaufen)',
@@ -64,7 +64,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Schulter</b></td><td>true-a.p. und Y-Aufnahme, evtl. axial</td><td>Zahl der verschobenen Teile, Kopf in der Pfanne?</td></tr>
 <tr><td><b>Schaft</b></td><td>zwei Ebenen mit Schulter und Ellenbogen</td><td>Verlauf, Achse, Loch im Knochen (Tumor?)</td></tr>
 <tr><td><b>Ellenbogen</b></td><td>zwei Ebenen</td><td>Bruchlinie, dunkle Fettdreiecke als Zeichen für Blut im Gelenk</td></tr></table>
-<p><b>CT:</b> bei vielen Bruchstücken, Luxationsfraktur, Gelenkbruch. Es entscheidet, ob und wie operiert wird. <b>Ultraschall oder MRT:</b> bei Verdacht auf Sehnenriss, MRT auch bei Tumorverdacht.</p>
+<p><b>CT:</b> <span class="tag new">NEU</span> 2026 zusätzlich zum Röntgen in 2 Ebenen empfohlen. Es zeigt die Lage der Bruchstücke; sie entscheidet, ob und wie operiert wird. <b>Ultraschall oder MRT:</b> bei Verdacht auf Sehnenriss, MRT auch bei Tumorverdacht.</p>
 <p><b>Neer-Klassifikation:</b> Ein Teil zählt als verschoben bei <b>mehr als 1 cm</b> oder <b>mehr als 45°</b> Kippung. So entsteht die 1- bis 4-Part-Fraktur. <span class="tag new">NEU</span> Ältere Bücher nennen Gruppen I bis VI.</p>
 <p><b>Kind, Einteilung nach von Laer:</b> I nicht verschoben, II in einer Ebene gekippt, III zusätzlich verdreht, IV ganz verschoben.</p>
 <p><b>Beispiel:</b> gerader Bruch am Collum chirurgicum, 4 mm verschoben → 1-Part-Fraktur → stabil → Verband statt Operation.</p>
@@ -123,7 +123,7 @@ STUDY_CONTENT.add({
       'Typische Osteoporosefraktur des älteren Menschen (Sturz auf den ausgestreckten Arm oder die Schulter); häufigste Lokalisation Collum chirurgicum',
       'Neer-Klassifikation nach Zahl der dislozierten Segmente (Kalotte, Tuberculum majus, Tuberculum minus, Schaft; disloziert = > 1 cm oder > 45°): 1- bis 4-Part-Fraktur, dazu Luxationsfrakturen und Kopfimpressionen; Collum-anatomicum-Fraktur → hohes Humeruskopfnekrose-Risiko',
       'Klinik: Schmerz, Bewegungseinschränkung, ausgedehntes Hämatom (Desault-Hämatom bis Thoraxwand/Ellenbogen); N. axillaris prüfen',
-      'Röntgen true-a.p. + Y-Aufnahme (± axial), CT bei Mehrfragment- und Luxationsfrakturen',
+      'Röntgen true-a.p. + Y-Aufnahme (± axial) und CT zur Einteilung und Therapieentscheidung (S2k 2026)',
       'Therapie: meist konservativ (Gilchrist ca. 1 Woche, dann frühfunktionell mit Pendelübungen, Röntgenkontrollen); operativ bei relevanter Dislokation, Luxationsfraktur, Tuberculum-majus-Dislokation (> ca. 5 mm), offene/neurovaskuläre Verletzung',
       'Verfahren: winkelstabile Platte, proximaler Humerusnagel; beim älteren Patienten mit nicht rekonstruierbarer 3-/4-Part-Fraktur inverse Schulterprothese'
     ] },
@@ -157,6 +157,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Neue Leitlinie 2026: Röntgen in mindestens 2 Ebenen und CT; die Lage der Bruchstücke zählt, nicht nur ihre Zahl. Konservativ: kurz ruhigstellen, früh bewegen, Röntgenkontrollen. Über 65 Jahre ist die Operation bei vielen Bruchstücken eine Möglichkeit, keine Pflicht. Nach leichtem Sturz Osteoporose abklären.', ref: 'S2k-Leitlinie Oberarmkopffraktur (DGOU 2026)' },
     { text: 'Neer-Klassifikation: international nach Anzahl dislozierter Segmente (1- bis 4-Part) gebraucht; die Quellen nennen eine Gruppeneinteilung I–VI (historische Version). Beim älteren Menschen mit dislozierter Mehrfragmentfraktur bringt die Operation gegenüber der konservativen Therapie oft keinen funktionellen Vorteil; wenn operiert wird, bevorzugt inverse Prothese statt Hemiprothese.', ref: 'S1-Leitlinie Oberarmkopffraktur (AWMF 012-023, 2017); randomisierte Studien' },
     { text: 'Primäre N.-radialis-Parese bei geschlossener Humerusschaftfraktur ist allein keine Indikation zur sofortigen Nervenrevision.', ref: 'Unfallchirurgischer Standard (AO/DGU)' },
     { text: 'Humerusschaftfraktur: Die Quellen nennen Oberarmgips für 3–6 Wochen. Üblich ist heute nach kurzer Ruhigstellung ein funktioneller Brace. In einer randomisierten Studie heilte damit etwa ein Viertel der Brüche nicht, und rund 30 % wurden später operiert; die Funktion nach 12 Monaten war ähnlich wie nach Plattenosteosynthese.', ref: 'Randomisierte Studie Platte gegen Brace (JAMA 2020)' }

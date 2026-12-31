@@ -128,7 +128,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Solriamfetol, Pitolisant</b></td><td>Müde trotz gut genutztem CPAP</td><td>Machen wach, behandeln aber keine Apnoen; nur durch Schlafmediziner</td></tr></table>
 <p><b>Andere Formen:</b></p>
 <ul><li><b>Zentrale Apnoe:</b> zuerst die Ursache behandeln (Herzinsuffizienz, Opioide reduzieren). Danach CPAP, nächtlicher Sauerstoff oder adaptive Servoventilation (<b>ASV</b>).</li>
-<li><b>ASV verboten</b> bei Herzinsuffizienz mit EF ≤ 45 % und überwiegend zentraler Apnoe, weil sie die Sterblichkeit erhöht hat.</li>
+<li><b>ASV verboten</b> bei HFrEF (EF unter 50 %, ESC 2026) und überwiegend zentraler Apnoe, weil sie die Sterblichkeit erhöht hat (Studie: EF ≤ 45 %).</li>
 <li><b>Obesitas-Hypoventilation:</b> CPAP, wenn eine schwere OSA im Vordergrund steht. Bleibt das CO₂ hoch: nächtliche <b>NIV</b>, sie unterstützt das Einatmen und senkt CO₂. Dazu konsequent abnehmen.</li></ul>
 <p class="kt"><b>Merke:</b> CPAP hilft nur, wenn es genutzt wird. Wachmacher ersetzen es nie.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Hausarzt:</b> Verdacht, Epworth, Untersuchung, 24-Stunden-Blutdruck, Labor. Überweisung zur Polygraphie, danach ggf. Schlaflabor.</li>
@@ -195,7 +195,7 @@ STUDY_CONTENT.add({
       'Erhöhtes Unfallrisiko im Straßenverkehr und am Arbeitsplatz'
     ] },
     { h: 'Prüfungsfalle', points: [
-      'Adaptive Servoventilation (ASV) ist bei zentraler Schlafapnoe und HFrEF (EF ≤ 45 %) kontraindiziert (Übersterblichkeit)',
+      'Adaptive Servoventilation (ASV) ist bei überwiegend zentraler Schlafapnoe und HFrEF (EF < 50 %, ESC 2026) kontraindiziert (Übersterblichkeit)',
       'Fahreignung: mittel- bis schwergradige OSA mit ausgeprägter Tagesschläfrigkeit → keine Fahreignung, bis die Therapie wirksam ist und eingehalten wird – Aufklärung dokumentieren',
       'Keine Benzodiazepine/Opioide als „Schlafmittel“ bei Schnarchern mit Apnoen'
     ] }
@@ -227,11 +227,12 @@ STUDY_CONTENT.add({
     'Unterkieferprotrusionsschiene': 'Zahnschiene, die den Unterkiefer im Schlaf nach vorn schiebt. Die Zunge geht mit, der Rachen bleibt offener.',
     'Hypoglossusnerv-Stimulation': 'Ein implantierter „Schrittmacher“ reizt im Schlaf den Zungennerv. Die Zunge wird nach vorn gespannt und blockiert den Rachen nicht.',
     'Bilevel': 'Beatmungsgerät mit zwei Druckstufen: höher beim Einatmen (unterstützt), niedriger beim Ausatmen. Hilft, CO₂ abzuatmen.',
-    'Adaptive Servoventilation (ASV)': 'Spezielles Gerät gegen zentrale Apnoen, das die Atmung gleichmäßig macht. Bei schwacher Pumpfunktion des Herzens erhöhte es in einer Studie die Sterblichkeit.',
+    'Adaptive Servoventilation (ASV)': 'Spezielles Gerät gegen zentrale Apnoen, das die Atmung gleichmäßig macht. Bei schwacher Pumpfunktion des Herzens (EF ≤ 45 %) erhöhte es in einer Studie die Sterblichkeit. Die ESC 2026 rät bei HFrEF insgesamt ab, also bei EF unter 50 %.',
     'AHI': 'Apnoe-Hypopnoe-Index: Atemaussetzer und Abflachungen pro Stunde Schlaf. Ab 5 krankhaft, ab 30 schwer.',
     'BGA': 'Blutgasanalyse: misst pO₂, pCO₂, pH, Bikarbonat und Base Excess im (meist arteriellen) Blut.',
     'BMI': 'Body-Mass-Index: Gewicht in kg geteilt durch Größe in m zum Quadrat. Ab 30 Adipositas.',
     'EEG': 'Elektroenzephalogramm: Ableitung der Hirnströme; im Schlaflabor zur Bestimmung der Schlafstadien.',
+    'ESC': 'European Society of Cardiology: europäische Fachgesellschaft für Herzkrankheiten, gibt Leitlinien heraus.',
     'EF': 'Ejektionsfraktion: Anteil des Blutes, den die linke Kammer pro Schlag auswirft (normal ≥ 50 %).',
     'EKG': 'Elektrokardiogramm: Ableitung der elektrischen Herzaktivität.',
     'EMG': 'Elektromyogramm: Ableitung der Muskelaktivität; im Schlaflabor z. B. Kinn- und Beinmuskeln.',
@@ -275,7 +276,7 @@ STUDY_CONTENT.add({
     { q: 'Welcher Befund ist bei Schlafapnoe in der 24-Stunden-Blutdruckmessung typisch?', a: 'Fehlende nächtliche Blutdruckabsenkung (Non-Dipping).' },
     { q: 'Welcher Fragebogen erfasst die Tagesschläfrigkeit?', a: 'Epworth Sleepiness Scale (> 10 Punkte auffällig).' },
     { q: 'Welche Atmungsform ist typisch für die zentrale Schlafapnoe bei Herzinsuffizienz?', a: 'Cheyne-Stokes-Atmung (an- und abschwellende Atemtiefe mit Pausen).' },
-    { q: 'Welche Therapie ist bei zentraler Schlafapnoe und Herzinsuffizienz mit reduzierter Pumpfunktion (HFrEF) kontraindiziert?', a: 'Adaptive Servoventilation bei EF ≤ 45 %.' },
+    { q: 'Welche Therapie ist bei zentraler Schlafapnoe und Herzinsuffizienz mit reduzierter Pumpfunktion (HFrEF) kontraindiziert?', a: 'Adaptive Servoventilation. HFrEF heißt nach ESC 2026: EF unter 50 %.' },
     { q: 'Welche Kriterien definieren das Obesitas-Hypoventilationssyndrom?', a: 'BMI ≥ 30 kg/m² und Tages-Hyperkapnie (paCO₂ > 45 mmHg) ohne andere Ursache.' },
     { q: 'Wie unterscheidet die Polygraphie eine obstruktive von einer zentralen Apnoe?', a: 'Obstruktiv: kein Atemfluss, aber Brust- und Bauchgurt bewegen sich weiter. Zentral: weder Fluss noch Atembewegung.' },
     { q: 'Wie wirkt CPAP bei der obstruktiven Schlafapnoe?', a: 'Kontinuierlicher Überdruck über eine Maske hält den Rachen als „pneumatische Schiene“ offen; das Gerät beatmet nicht.' },
@@ -290,7 +291,7 @@ STUDY_CONTENT.add({
     { q: 'Wie behandeln Sie eine schwere obstruktive Schlafapnoe?', a: 'Therapie der Wahl ist die nächtliche CPAP-Therapie, die den Rachen mit leichtem Überdruck offen hält und Apnoen, Tagesschläfrigkeit und Blutdruck bessert. Begleitend empfehle ich Gewichtsreduktion, Verzicht auf Alkohol und Sedativa am Abend, Rauchstopp und das Vermeiden der Rückenlage. Ich kontrolliere Adhärenz und Wirksamkeit, idealerweise mit einer Kontrollpolygraphie. Wird CPAP nicht vertragen, kommen eine Unterkieferprotrusionsschiene, eine Hypoglossusnerv-Stimulation oder bei anatomischen Ursachen operative Verfahren infrage.' },
     { q: 'Welche Folgen hat eine unbehandelte Schlafapnoe?', a: 'Die wiederholten Hypoxien und Weckreaktionen aktivieren den Sympathikus. Daraus entstehen eine arterielle Hypertonie, Herzrhythmusstörungen wie Vorhofflimmern, ein erhöhtes Risiko für Herzinfarkt, Schlaganfall und Herzinsuffizienz sowie langfristig eine pulmonale Hypertonie. Die Tagesschläfrigkeit erhöht das Unfallrisiko deutlich. Eine konsequente CPAP-Therapie bessert die Symptome und senkt den Blutdruck.' },
     { q: 'Erklären Sie einem Patienten, wie eine CPAP-Therapie funktioniert und worauf er achten muss.', a: 'Ich erkläre ihm, dass im Schlaf sein Rachen zusammenfällt und dadurch die Atempausen entstehen. Das CPAP-Gerät gibt über eine Maske einen leichten, gleichmäßigen Luftdruck, der den Rachen wie eine Schiene aus Luft offen hält; es atmet nicht für ihn. Wichtig ist, dass er das Gerät jede Nacht und möglichst die ganze Schlafzeit benutzt, mindestens aber vier Stunden. Am Anfang ist die Maske ungewohnt; bei trockener Nase hilft ein Befeuchter, bei Druckstellen eine andere Maske, und er soll sich bei Problemen früh melden statt das Gerät wegzulassen. Bei der Kontrolle lesen wir die Nutzungsdaten aus und prüfen, ob Müdigkeit und Blutdruck besser geworden sind.' },
-    { q: 'Bei einem Patienten mit Herzinsuffizienz zeigt die Polygraphie vor allem zentrale Apnoen mit Cheyne-Stokes-Atmung. Wie gehen Sie vor?', a: 'Die zentrale Schlafapnoe mit Cheyne-Stokes-Atmung ist hier am ehesten Folge der Herzinsuffizienz. An erster Stelle steht deshalb die leitliniengerechte Optimierung der Herzinsuffizienztherapie und das Absetzen von Opioiden oder Sedativa, falls vorhanden. Ich lasse die Pumpfunktion per Echokardiographie bestimmen. Bei einer Ejektionsfraktion von 45 % oder weniger ist die adaptive Servoventilation kontraindiziert, weil sie in einer großen Studie die Sterblichkeit erhöht hat. Infrage kommen dann eine CPAP-Therapie oder nächtlicher Sauerstoff, die Entscheidung trifft der Schlafmediziner zusammen mit der Kardiologie.' },
+    { q: 'Bei einem Patienten mit Herzinsuffizienz zeigt die Polygraphie vor allem zentrale Apnoen mit Cheyne-Stokes-Atmung. Wie gehen Sie vor?', a: 'Die zentrale Schlafapnoe mit Cheyne-Stokes-Atmung ist hier am ehesten Folge der Herzinsuffizienz. An erster Stelle steht deshalb die leitliniengerechte Optimierung der Herzinsuffizienztherapie und das Absetzen von Opioiden oder Sedativa, falls vorhanden. Ich lasse die Pumpfunktion per Echokardiographie bestimmen. Bei einer Ejektionsfraktion unter 50 % (HFrEF nach ESC 2026) ist die adaptive Servoventilation kontraindiziert, weil sie in einer großen Studie die Sterblichkeit erhöht hat. Infrage kommen dann eine CPAP-Therapie oder nächtlicher Sauerstoff, die Entscheidung trifft der Schlafmediziner zusammen mit der Kardiologie.' },
     { q: 'Ein Patient mit bekannter schwerer OSA soll operiert werden. Worauf achten Sie?', a: 'Ich informiere die Anästhesie über die Schlafapnoe, weil Maskenbeatmung und Intubation schwierig sein können und Narkosemittel und Opioide die Apnoen verstärken. Der Patient soll sein eigenes CPAP-Gerät mitbringen und es nach der Operation und jede Nacht während des Aufenthalts benutzen; das ordne ich in der Kurve an. Nach der Operation wird er mit Pulsoxymetrie überwacht, mit erhöhtem Oberkörper gelagert, und die Schmerztherapie wird möglichst opioidsparend geplant. Wird er schläfrig oder fällt die Sättigung, informiere ich den Oberarzt und nehme eine BGA ab.' }
   ],
   mcqs: [

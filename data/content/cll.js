@@ -1,9 +1,10 @@
 STUDY_CONTENT.add({
   units: ['cll'],
   title: 'Chronische lymphatische Leukämie (CLL)',
-  verified: '2026-12-23',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
+    'Onkopedia-Leitlinie Chronische lymphatische Leukämie (DGHO, 2026)',
     'S3-Leitlinie Diagnostik, Therapie und Nachsorge der chronischen lymphatischen Leukämie, Version 2.0 (Leitlinienprogramm Onkologie, AWMF 018-032OL, 2024)',
     'iwCLL-Leitlinie Diagnose, Therapieindikation und Response-Kriterien (International Workshop on CLL 2018)',
     'ESMO Clinical Practice Guideline Chronische lymphatische Leukämie (ESMO 2021, Interim-Update 2024)',
@@ -121,7 +122,7 @@ STUDY_CONTENT.add({
 <p><b>Tumorlyse vorbeugen:</b> 1,5–2 Liter trinken und Allopurinol, beides vor Venetoclax beginnen. Kalium, Phosphat, Calcium, Harnsäure, Kreatinin vor der Dosis, nach 6–8 und 24 Stunden. Hohes Risiko: stationär.</p>
 <p><b>Schutz vor Infekten:</b> Pneumokokken, Influenza, COVID-19, Herpes zoster (Totimpfstoff), RSV, Hepatitis B. Keine Lebendimpfstoffe. Bei wiederholten Infekten und IgG unter 4 g/l: Immunglobuline 0,2–0,4 g/kg.</p>
 <p class="kt"><b>Merke:</b> Beschwerdefrei im Stadium A oder B: beobachten. Therapie bei Binet C, B-Symptomen, Zellmangel, sehr großen Organen oder schneller Verdopplung.</p>
-<p class="kt"><b>Merke:</b> Erstlinie ohne Chemotherapie: BTK-Hemmer dauerhaft oder Venetoclax plus Obinutuzumab zeitlich begrenzt. BTK: Herz und Blutung. Venetoclax: Tumorlyse.</p>` },
+<p class="kt"><b>Merke:</b> Erstlinie ohne Chemotherapie: Venetoclax plus Obinutuzumab zeitlich begrenzt (2026 eher bevorzugt) oder BTK-Hemmer dauerhaft. BTK: Herz und Blutung. Venetoclax: Tumorlyse.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland',
       html: `<ol><li><b>Zufallsbefund auf der Chirurgie:</b> Vorwerte beim Hausarzt erfragen, Differenzialblutbild, Lymphknoten tasten. Bei gesundem Hb und normalen Thrombozyten ist die Operation meist möglich; Oberarzt entscheidet.</li>
 <li><b>Hämatologie-Konsil:</b> „72 Jahre, Lymphozyten 22.000/µl, Hb 13,8, keine B-Symptome. Bitte Durchflusszytometrie und Mitbeurteilung.“</li>
@@ -195,6 +196,7 @@ STUDY_CONTENT.add({
     ]}
   ],
   updates: [
+    { text: 'Onkopedia 2026 bevorzugt in der Erstlinie zeitlich begrenzte Kombinationen; ein BTK-Hemmer allein (z. B. Acalabrutinib) bleibt für gebrechliche Patienten gut geeignet.', ref: 'Onkopedia CLL (2026)' },
     { text: 'Amboss und Frage-Antwort-Buch nennen nach alter DGHO-Tabelle FCR, Bendamustin-Rituximab, Chlorambucil-Rituximab und Idelalisib als Standard. Heute ist die Erstlinie chemotherapiefrei (BTK-Inhibitoren oder Venetoclax-Kombinationen); Idelalisib ist keine Erstlinientherapie mehr.', ref: 'S3-Leitlinie CLL Version 2.0 (AWMF 018-032OL, 2024)' },
     { text: 'Amboss nennt die Lymphknotenbiopsie zur Diagnosesicherung. Die CLL wird durch Durchflusszytometrie des peripheren Bluts diagnostiziert; eine Biopsie ist nur bei Verdacht auf Richter-Transformation nötig.', ref: 'iwCLL 2018; S3-Leitlinie CLL 2024' },
     { text: 'Die Quellen nennen mediane Überlebenszeiten nach Binet (B 5 Jahre, C unter 3 Jahre). Diese Zahlen stammen aus der Zeit vor den heutigen Medikamenten und gelten laut Leitlinie nicht mehr.', ref: 'S3-Leitlinie CLL Version 2.0 (AWMF 018-032OL, 2024)' },

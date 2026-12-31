@@ -1,10 +1,11 @@
 STUDY_CONTENT.add({
   units: ['akute-pankreatitis'],
   title: 'Akute Pankreatitis',
-  verified: '2026-12-24',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
     'S3-Leitlinie Pankreatitis (DGVS, AWMF 021-003, 2021)',
+    'Internationale Leitlinie Akute Pankreatitis (IAP/APA/EPC/IPC/JPS, 2025)',
     'Revidierte Atlanta-Klassifikation der akuten Pankreatitis (2012)'
   ],
   sources: ['Amboss-Zusammenfassung S. 414–415', 'Lernkarten S. 316–319', '444 S. 303–309 (Atlanta, Ranson-Score, kalkulierte Antibiose)', 'Innere Medizin in Frage und Antwort S. 39–40', 'Lehrbuch KP Medizin S. 38, 182–183', 'Medikamentenprofile S. 24', 'WATERFALL-Studie (2022), Abstract', 'Arzneimittelbrief 2023 (Volumentherapie bei akuter Pankreatitis)'],

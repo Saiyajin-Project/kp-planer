@@ -1,10 +1,10 @@
 STUDY_CONTENT.add({
   units: ['khk'],
   title: 'Koronare Herzkrankheit (KHK)',
-  verified: '2026-12-19',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
-    'Nationale VersorgungsLeitlinie Chronische KHK (NVL, AWMF nvl-004, 6. Auflage, 2022)',
+    'Nationale VersorgungsLeitlinie Chronische KHK (NVL, AWMF nvl-004, Version 7, 2024)',
     'ESC-Leitlinie Chronisches Koronarsyndrom (ESC, 2024)',
     'ESC/EAS-Leitlinie Dyslipidämien (ESC/EAS, 2019) mit Focused Update (2025)',
     'ESC-Leitlinie Arterielle Hypertonie (ESC, 2024)',
@@ -212,7 +212,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'LDL-Ziel bei KHK (sehr hohes Risiko) < 55 mg/dl und ≥ 50 % Senkung (Lernkarte: < 100 bzw. < 70 mg/dl).', ref: 'ESC/EAS Dyslipidämie (2019/2025); ESC CCS (2024)' },
-    { text: 'Primärdiagnostik bevorzugt mit Koronar-CT oder funktioneller Bildgebung statt Belastungs-EKG.', ref: 'ESC CCS (2024); NVL Chronische KHK (2022)' },
+    { text: 'Primärdiagnostik bevorzugt mit Koronar-CT oder funktioneller Bildgebung statt Belastungs-EKG.', ref: 'ESC CCS (2024); NVL Chronische KHK (2024)' },
     { text: 'DES sind mit Limus-Substanzen (Sirolimus, Everolimus, Zotarolimus) beschichtet (Lernkarte: Tacrolimus); nach elektiver PCI DAPT meist 6 Monate, BMS praktisch nicht mehr verwendet.', ref: 'ESC CCS (2024)' },
     { text: 'HbA1c-Ziel individuell (meist 6,5–7,5 %), nicht pauschal < 6,5 %; bevorzugt SGLT2-Hemmer oder GLP-1-RA mit kardiovaskulärem Nutzen.', ref: 'NVL Typ-2-Diabetes (2023); ESC Diabetes und kardiovaskuläre Erkrankung (2023)' },
     { text: 'Betablocker verbessern bei KHK ohne früheren Infarkt und mit normaler EF die Prognose nicht (nur Symptomkontrolle); nach Infarkt mit erhaltener EF neue Studien uneinheitlich. Niedrig dosiertes Colchicin 0,5 mg kann erwogen werden (Pharmakologie-Skript: Betablocker generell prognostisch).', ref: 'ESC CCS (2024)' },

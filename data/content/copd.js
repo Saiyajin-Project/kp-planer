@@ -1,10 +1,11 @@
 STUDY_CONTENT.add({
   units: ['copd'],
   title: 'COPD',
-  verified: '2026-12-18',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
     'Nationale VersorgungsLeitlinie COPD (2. Auflage, 2021)',
+    'S2k-Leitlinie Fachärztliche Diagnostik und Therapie der COPD (DGP, AWMF 020-006, 2026)',
     'GOLD-Report (2027) – ergänzend, ABE-Einteilung',
     'S2k-Leitlinie Langzeit-Sauerstofftherapie (AWMF 020-002, DGP, 2020)',
     'S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, 2021)',
@@ -83,7 +84,7 @@ STUDY_CONTENT.add({
 <p><b>Dokumentation:</b> „Fassthorax, hypersonor, leises AG, Giemen beidseits, keine RG, keine Ödeme, wach, orientiert.“</p>
 <p class="kt"><b>Merke:</b> Silent chest ist kein gutes, sondern ein lebensbedrohliches Zeichen.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Diagnose:</b> Klinik + Risikofaktor + FEV₁/FVC &lt; 0,7 (GOLD) <b>nach</b> Bronchodilatation. Die NVL bevorzugt den altersabhängigen Grenzwert LLN, weil 0,7 bei Alten zu oft anzeigt.</p>
-<ul><li><b>Spirometrie</b> nur im stabilen Zustand, nicht in der Exazerbation. Bodyplethysmographie zeigt die Überblähung.</li>
+<ul><li><b>Spirometrie</b> nur im stabilen Zustand, nicht in der Exazerbation. Bodyplethysmographie zeigt die Überblähung; mit DLCO auch nötig, wenn die Spirometrie normal ist, der Verdacht aber bleibt.</li>
 <li><b>Bronchospasmolysetest:</b> 400 µg Salbutamol, nach 15 Minuten neu messen. Reversibel = FEV₁-Anstieg ≥ 12 % <b>und</b> ≥ 200 ml. Fast normal: eher Asthma.</li></ul>
 <table><tr><th>GOLD-Grad</th><th>1 leicht</th><th>2 mittel</th><th>3 schwer</th><th>4 sehr schwer</th></tr>
 <tr><td>FEV₁ vom Soll</td><td>≥ 80 %</td><td>50–79 %</td><td>30–49 %</td><td>&lt; 30 %</td></tr></table>
@@ -140,7 +141,7 @@ STUDY_CONTENT.add({
 <ol><li><b>Alle:</b> Bedarfsspray (SABA und/oder SAMA).</li>
 <li><b>Gruppe A:</b> LAMA (GOLD 2027).</li>
 <li><b>Gruppe B oder E:</b> LAMA + LABA.</li>
-<li><b>Weiter Exazerbationen, Eosinophile ≥ 300/µl:</b> plus ICS. Bei 100–300/µl erwägen, unter 100/µl kaum Nutzen.</li>
+<li><b>Weiter Exazerbationen, Eosinophile ≥ 300/µl:</b> plus ICS. Bei 100–300/µl erwägen (deutsche Leitlinie 2026: ab über 100/µl), unter 100/µl kaum Nutzen.</li>
 <li><b>Ohne Eosinophilie:</b> Roflumilast (chronische Bronchitis, FEV₁ &lt; 50 %) oder Azithromycin.</li>
 <li><b>Trotz Dreifachtherapie, Eosinophile ≥ 300/µl:</b> Dupilumab 300 mg s.c. alle 2 Wochen.</li></ol>
 <p>Nach 3 Monaten prüfen. Vor jeder Steigerung Inhalationstechnik zeigen lassen. Kardioselektive Betablocker sind erlaubt. Nicht empfohlen: Theophyllin, Kortisontabletten auf Dauer.</p>
@@ -237,6 +238,7 @@ STUDY_CONTENT.add({
     ] }
   ],
   updates: [
+    { text: 'Neue deutsche Facharzt-Leitlinie (2026): bei Beschwerden LAMA + LABA; ICS + LABA allein nicht empfohlen; Dreifachtherapie bei weiteren Exazerbationen und Eosinophilen über 100/µl. Differenzialblutbild und α₁-Antitrypsin einmal bei jedem. CT, wenn Beschwerden und Lungenfunktion nicht zusammenpassen.', ref: 'S2k-Leitlinie COPD (DGP 2026)' },
     { text: 'GOLD-Gruppen ABCD wurden 2023 durch ABE ersetzt (C und D zu E zusammengefasst); ICS-Indikation an Exazerbationen und Blut-Eosinophile (≥ 300/µl) geknüpft.', ref: 'GOLD 2025; NVL COPD 2021' },
     { text: 'Seit GOLD 2026 genügt eine einzige mittelschwere oder schwere Exazerbation im letzten Jahr für Gruppe E (vorher zwei mittelschwere oder eine mit Krankenhausaufnahme). GOLD 2027 empfiehlt in Gruppe A als Start ein LAMA statt „LAMA oder LABA“. Viele Bücher und Kliniken nutzen noch die alte Grenze: beide kennen.', ref: 'GOLD 2026 und 2027' },
     { text: 'Systemische Steroide in der Exazerbation: Prednisolon 40 mg für 5 Tage (statt 5–14 Tage bzw. initial 100 mg i.v.).', ref: 'NVL COPD 2021' },

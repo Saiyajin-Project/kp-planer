@@ -3,13 +3,13 @@ STUDY_CONTENT.add({
     "asthma"
   ],
   title: "Asthma bronchiale",
-  verified: "2026-12-30",
+  verified: "2026-12-31",
   tiefe: 'voll',
   guidelines: [
     "Nationale VersorgungsLeitlinie Asthma (Version 5.0, AWMF nvl-002, 2024)",
     "S2k-Leitlinie zur fachärztlichen Diagnostik und Therapie von Asthma (DGP, AWMF 020-009, 2023)",
     "S3-Leitlinie Sauerstoff in der Akuttherapie beim Erwachsenen (AWMF 020-021, 2021)",
-    "GINA-Report (2024) – ergänzend, soweit von der S2k-Leitlinie übernommen"
+    "GINA-Report (2026) – ergänzend, soweit von der S2k-Leitlinie übernommen"
   ],
   sources: [
     "Amboss-Zusammenfassung S. 35–38",
@@ -207,6 +207,10 @@ STUDY_CONTENT.add({
     }
   ],
   updates: [
+    {
+      "text": "GINA 2026 zum Anfall: Sauerstoff erst unter 92 % SpO₂, Ziel 92–95 %. SABA niedriger dosieren als früher, sehr hohe Dosen nur bei Lebensgefahr. Systemisches Kortison in der ersten Stunde, außer bei leichtem Anfall.",
+      "ref": "GINA 2026"
+    },
     {
       "text": "Reine SABA-Bedarfstherapie (alte Stufe 1) wird nicht mehr empfohlen; auch in Stufe 1–2 ICS-haltige Bedarfstherapie (ICS/Formoterol) bzw. tägliches niedrig dosiertes ICS.",
       "ref": "S2k-Leitlinie Asthma (DGP 2023); GINA 2024"

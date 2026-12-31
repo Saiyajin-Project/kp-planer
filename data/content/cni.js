@@ -1,10 +1,11 @@
 STUDY_CONTENT.add({
   units: ['cni'],
   title: 'Chronische Niereninsuffizienz',
-  verified: '2026-12-23',
+  verified: '2026-12-31',
   tiefe: 'voll',
 
   guidelines: [
+    'ESC-Leitlinie Kardiovaskuläre Erkrankungen und chronische Nierenkrankheit (ESC mit ERA, 2026)',
     'KDIGO Clinical Practice Guideline for the Evaluation and Management of CKD (KDIGO 2024)',
     'KDIGO Clinical Practice Guideline for Diabetes Management in CKD (KDIGO 2022)',
     'KDIGO Clinical Practice Guideline for the Management of Blood Pressure in CKD (KDIGO 2021)',
@@ -106,7 +107,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Dapagliflozin</b> oder Empagliflozin</td><td>10 mg einmal täglich</td><td>Beginn ab eGFR 20; Genitalpilz, Ketoazidose; pausieren bei Fasten, Operation, schwerer Krankheit</td></tr>
 <tr><td><b>Finerenon</b></td><td>10 mg (eGFR 25–59), sonst 20 mg</td><td><b>Seit 15.12.2026 in Deutschland nicht mehr im Handel.</b> Nur Typ-2-Diabetes mit Albuminurie; Kalium höchstens 4,8 beim Start, Pause über 5,5 mmol/l</td></tr>
 <tr><td><b>Atorvastatin</b></td><td>20 mg</td><td>senkt Herzinfarkte; bei CKD meist ab 50 Jahren</td></tr></table>
-<ul><li><b>Blutdruck:</b> Für die Prüfung unter 130/80 mmHg. Leitlinien weichen ab: KDIGO systolisch unter 120, deutsche Hausarzt-Leitlinie unter 140/90. Gebrechliche und Schwindelige weniger streng.</li>
+<ul><li><b>Blutdruck:</b> Für die Prüfung unter 130/80 mmHg. Leitlinien weichen ab: ESC 2026 systolisch 120–129 (ab eGFR 30), KDIGO unter 120, deutsche Hausarzt-Leitlinie unter 140/90. Gebrechliche und Schwindelige weniger streng.</li>
 <li><b>Lebensstil:</b> Rauchstopp, Salz unter 5 g, Eiweiß etwa 0,8 g/kg am Tag, Bewegung. Trinkmenge nach Durst und Ödemen, nicht „viel hilft viel“.</li>
 <li><b>Dosen anpassen:</b> Metformin unter eGFR 30 absetzen, bei 30–44 höchstens 1000 mg/Tag. NSAR unter 30 verboten. Schmerzen: Paracetamol oder Metamizol.</li></ul>
 <p><b>Ziel 2 – Komplikationen behandeln:</b></p>
@@ -177,11 +178,11 @@ STUDY_CONTENT.add({
       'Kreatinin hängt von der Muskelmasse ab: Bodybuilder/nach Training leicht erhöht ohne Krankheitswert; bei kachektischen Älteren trotz Niereninsuffizienz normal'
     ] },
     { h: 'Therapie: Progression bremsen', points: [
-      'Blutdruck: Ziel < 130/80 mmHg (ESH 2023), KDIGO: systolisch < 120 mmHg bei standardisierter Messung, wenn vertragen; DEGAM 2024: < 140/90 mmHg',
+      'Blutdruck: Ziel < 130/80 mmHg (ESH 2023), ESC 2026: systolisch 120–129 mmHg ab eGFR 30, darunter individuell; KDIGO: systolisch < 120 mmHg bei standardisierter Messung, wenn vertragen; DEGAM 2024: < 140/90 mmHg',
       'ACE-Hemmer oder ARB (nicht kombinieren) bei Albuminurie, bis zur maximal verträglichen Dosis; Kreatininanstieg bis 30 % tolerieren',
       'SGLT2-Hemmer (Dapagliflozin, Empagliflozin) für die meisten Patienten mit CKD ab eGFR ≥ 20, unabhängig vom Diabetes',
       'Typ-2-Diabetes mit Albuminurie: zusätzlich GLP-1-Rezeptoragonist bei Bedarf; Finerenon (nichtsteroidaler MRA) ist in Deutschland seit 15.12.2026 nicht mehr im Handel; Metformin unter eGFR 30 absetzen',
-      'Statin (Patienten ≥ 50 Jahre), Nikotinverzicht, Proteinzufuhr ca. 0,8 g/kg/d (keine eiweißreiche Kost), Kochsalz < 5 g/d',
+      'Statin (KDIGO: ab 50 Jahren; ESC 2026: bei eGFR < 60 in jedem Alter, ohne Dialyse), Nikotinverzicht, Proteinzufuhr ca. 0,8 g/kg/d (keine eiweißreiche Kost), Kochsalz < 5 g/d',
       'Nephrotoxine meiden (NSAR, Kontrastmittel, Aminoglykoside), alle Medikamente an die eGFR anpassen'
     ] },
     { h: 'Therapie der Komplikationen & Nierenersatz', points: [
@@ -194,6 +195,7 @@ STUDY_CONTENT.add({
   ],
 
   updates: [
+    { text: 'ESC 2026: Bei jedem Patienten mit Herz-Kreislauf-Krankheit eGFR und Albumin im Urin bestimmen, nicht nur bei Diabetes oder Hypertonie. Blutdruckziel systolisch 120–129 mmHg ab eGFR 30, wenn vertragen; darunter individuell.', ref: 'ESC-Leitlinie Herz und Niere (2026)' },
     { text: 'SGLT2-Hemmer sind heute Basistherapie der CKD (auch ohne Diabetes) zusätzlich zu ACE-Hemmer/ARB; die deutsche Leitlinie nennt vor allem Albuminurie ≥ 300 mg/g oder eGFR < 45, Beginn nicht unter eGFR 20; bei Typ-2-Diabetes mit Albuminurie zusätzlich Finerenon. In Deutschland seit 15.12.2026 nicht mehr im Handel (Streit um den Preis).', ref: 'KDIGO 2024; KDIGO 2022; DEGAM 2024; Fachmeldungen 12/2026' },
     { text: 'EPO nicht mehr ab „Hämatokrit < 30 %“, sondern nach Eisenausgleich: ohne Dialyse meist bei Hb 8,5–10 g/dl, mit Dialyse bei 9–10 g/dl; Ziel-Hb höchstens 11,5 g/dl. ESA vor HIF-PH-Hemmern; diese nicht bei aktivem Tumor oder kürzlichem Gefäßereignis.', ref: 'KDIGO Anämie-Leitlinie 2026' },
     { text: 'Kaliumbinder: neben Polystyrolsulfonat (Resonium) heute Patiromer und Natrium-Zirkonium-Cyclosilikat (besser verträglich).', ref: 'KDIGO 2024' },
@@ -208,6 +210,7 @@ STUDY_CONTENT.add({
     {titel: "Warum die kranke Niere den Knochen schädigt", abschnitt: "3. Krankheitsverständnis", text: "Lesen Sie von oben nach unten. Die kranke Niere behält Phosphat und bildet zu wenig Calcitriol. Beides senkt das Calcium im Blut. Die Nebenschilddrüse reagiert mit viel Parathormon und holt Calcium aus dem Knochen: sekundärer Hyperparathyreoidismus. Die gestrichelte Linie zeigt die zweite Gefahr: Phosphat und Calcium lagern sich in den Gefäßen ab. Deshalb senkt man Phosphat früh.", svg: "<svg viewBox=\"0 0 530 366\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fp\" x=\"150\" y=\"6\" width=\"180\" height=\"42\" rx=\"6\"/><text x=\"240.0\" y=\"24.0\" text-anchor=\"middle\" class=\"b\">Kranke Niere</text><text x=\"240.0\" y=\"39.0\" text-anchor=\"middle\" class=\"sm\">weniger Nephrone</text><path class=\"ln\" d=\"M200 52 L120 76\"/><path class=\"ln\" d=\"M126.8 77.4 L120 76 L124.9 71.0\"/><path class=\"ln\" d=\"M280 52 L360 76\"/><path class=\"ln\" d=\"M355.1 71.0 L360 76 L353.2 77.4\"/><rect class=\"fbad\" x=\"20\" y=\"80\" width=\"190\" height=\"46\" rx=\"6\"/><text x=\"115.0\" y=\"100.0\" text-anchor=\"middle\" class=\"b tbad\">Phosphat ↑</text><text x=\"115.0\" y=\"115.0\" text-anchor=\"middle\" class=\"sm\">wird nicht ausgeschieden</text><rect class=\"fwarn\" x=\"270\" y=\"80\" width=\"190\" height=\"46\" rx=\"6\"/><text x=\"365.0\" y=\"100.0\" text-anchor=\"middle\" class=\"b twarn\">Calcitriol ↓</text><text x=\"365.0\" y=\"115.0\" text-anchor=\"middle\" class=\"sm\">aktives Vitamin D fehlt</text><path class=\"ln\" d=\"M120 130 L190 158\"/><path class=\"ln\" d=\"M185.5 152.6 L190 158 L183.0 158.8\"/><path class=\"ln\" d=\"M360 130 L290 158\"/><path class=\"ln\" d=\"M297.0 158.8 L290 158 L294.5 152.6\"/><text x=\"140\" y=\"154\" text-anchor=\"end\" class=\"sm tmut\">bindet Calcium</text><text x=\"340\" y=\"154\" text-anchor=\"start\" class=\"sm tmut\">Darm nimmt weniger Calcium auf</text><rect class=\"fwarn\" x=\"150\" y=\"162\" width=\"180\" height=\"42\" rx=\"6\"/><text x=\"240.0\" y=\"180.0\" text-anchor=\"middle\" class=\"b twarn\">Calcium ↓</text><text x=\"240.0\" y=\"195.0\" text-anchor=\"middle\" class=\"sm\">im Blut</text><path class=\"ln\" d=\"M240 208 L240 232\"/><path class=\"ln\" d=\"M243.4 225.9 L240 232 L236.6 225.9\"/><rect class=\"fbad\" x=\"135\" y=\"236\" width=\"210\" height=\"46\" rx=\"6\"/><text x=\"240.0\" y=\"256.0\" text-anchor=\"middle\" class=\"b tbad\">Parathormon ↑</text><text x=\"240.0\" y=\"271.0\" text-anchor=\"middle\" class=\"sm\">Nebenschilddrüse schlägt Alarm</text><path class=\"ln\" d=\"M240 286 L240 310\"/><path class=\"ln\" d=\"M243.4 303.9 L240 310 L236.6 303.9\"/><rect class=\"fbad\" x=\"135\" y=\"314\" width=\"210\" height=\"46\" rx=\"6\"/><text x=\"240.0\" y=\"334.0\" text-anchor=\"middle\" class=\"b tbad\">Knochen wird abgebaut</text><text x=\"240.0\" y=\"349.0\" text-anchor=\"middle\" class=\"sm\">gibt Calcium und Phosphat ab</text><path class=\"bad dash\" d=\"M20 104 H8 V337 H27\"/><rect class=\"fbad\" x=\"28\" y=\"314\" width=\"92\" height=\"46\" rx=\"6\"/><text x=\"74.0\" y=\"334.0\" text-anchor=\"middle\" class=\"b tbad\">Gefäße</text><text x=\"74.0\" y=\"349.0\" text-anchor=\"middle\" class=\"sm\">verkalken</text><path class=\"bad dash\" d=\"M131 337 H124\"/></svg>"}
   ],
   notes: {
+    'ESC': 'European Society of Cardiology: europäische Fachgesellschaft für Herzkrankheiten, gibt Leitlinien heraus.',
     'CKD': 'Chronic kidney disease, chronische Nierenkrankheit: Nierenschaden oder eGFR < 60 länger als 3 Monate. Der englische Begriff hat die alte Bezeichnung „chronische Niereninsuffizienz“ weitgehend ersetzt.',
     'eGFR': 'Geschätzte (estimated) glomeruläre Filtrationsrate, aus Kreatinin (± Cystatin C), Alter und Geschlecht berechnet. Grundlage für die Stadien G1–G5 und für Dosisanpassungen.',
     'GFR': 'Glomeruläre Filtrationsrate: Plasmamenge, die die Nieren pro Minute filtern – das Hauptmaß der Nierenfunktion.',

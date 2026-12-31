@@ -1,13 +1,13 @@
 STUDY_CONTENT.add({
   units: ['gi-blutung'],
   title: 'Gastrointestinale Blutung',
-  verified: '2026-12-22',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
     'S2k-Leitlinie Gastrointestinale Blutung, Version 2.0 (DGVS, AWMF 021-028, 2025)',
     'ESGE-Leitlinie Ulkusblutung (ESGE, Update 2026)',
     'ESGE-Leitlinie Akute untere GI-Blutung (ESGE 2021)',
-    'Baveno-VII-Konsensus Portale Hypertension (2022)',
+    'Baveno-VIII-Konsensus Portale Hypertension (2026)',
     'Querschnitts-Leitlinien Therapie mit Blutkomponenten und Plasmaderivaten (Bundesärztekammer, Gesamtnovelle 2020)'
   ],
   sources: ['Amboss-Zusammenfassung S. 131–132', 'Lernkarten S. 305–308', '444 S. 285–288', 'Innere Medizin in Frage und Antwort S. 31', 'Lehrbuch KP Medizin S. 179, 185', 'Medikamentenprofile S. 17–18, 20, 32', 'Medikamente kurz S. 4'],
@@ -142,7 +142,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Lactulose</b> (gegen Enzephalopathie)</td><td>20–30 ml 2–4×/d, Ziel 2–3 weiche Stühle/d</td><td>Eingetrübt: nicht oral, sondern Einlauf</td></tr></table>
 <ul><li><b>Innerhalb von 12 Stunden:</b> Gummibandligatur, bei Fundusvarizen Cyanoacrylat-Kleber. Danach PPI absetzen, wenn kein anderer Grund besteht.</li>
 <li><b>Blutet es weiter:</b> Metallstent als Brücke, dann TIPS (Verbindung in der Leber, die den Druck senkt).</li>
-<li><b>Hohes Risiko</b> (Child-Pugh C 10–13 oder B über 7 mit aktiver Blutung): TIPS vorbeugend innerhalb von 72 Stunden.</li>
+<li><b>Hohes Risiko</b> (Child-Pugh C 10–13 oder B über 7 mit aktiver Blutung): TIPS vorbeugend innerhalb von 72 Stunden, am besten in 24.</li>
 <li><b>Vorbeugen:</b> Carvedilol oder Propranolol plus Ligatur, erst nach der akuten Phase.</li></ul>
 <p><b>Untere Blutung:</b> Divertikel Clip oder Ligatur, Angiodysplasie Argon-Plasma (Hitze). Bei Versagen Embolisation, zuletzt Operation.</p>
 <table><tr><th>Blutverdünner</th><th>Akut</th><th>Danach</th></tr>

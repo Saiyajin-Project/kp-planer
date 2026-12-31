@@ -1,14 +1,14 @@
 STUDY_CONTENT.add({
   units: ['betablocker'],
   title: 'Betablocker',
-  verified: '2026-12-26',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
     'ESC-Leitlinie Herzinsuffizienz (ESC 2026)',
     'ESC-Leitlinie Erhöhter Blutdruck und Hypertonie (ESC 2024)',
     'ESC-Leitlinie Chronisches Koronarsyndrom (ESC 2024)',
     'ESC-Leitlinie Vorhofflimmern (ESC/EACTS 2024)',
-    'Baveno-VII-Konsensus Portale Hypertension (2022)',
+    'Baveno-VIII-Konsensus Portale Hypertension (2026)',
     'ERC-Leitlinien Reanimation (ERC/GRC 2025)'
   ],
   sources: ['Amboss-Zusammenfassung S. 526–527', '444 S. 140 (Betablocker, Merke Einschleichen/Ausschleichen)', 'Lehrbuch KP Medizin S. 108, 319', 'Last Minute Pharmakologie S. 25–27, 53, 82', '50 EKG-Fälle S. 155', 'Metaanalyse Betablocker nach Herzinfarkt bei EF ab 50 % (N Engl J Med 2025)'],
@@ -168,7 +168,7 @@ STUDY_CONTENT.add({
   ],
   updates: [
     { text: 'Für die Herzinsuffizienz sind nur vier Betablocker mit Prognosenutzen belegt (Bisoprolol, Metoprololsuccinat, Carvedilol, Nebivolol); Metoprololtartrat und Atenolol zählen nicht dazu. Nur die ersten drei senken die Sterblichkeit, Nebivolol den gemeinsamen Endpunkt aus Tod und Krankenhausaufenthalt.', ref: 'ESC Herzinsuffizienz 2026' },
-    { text: 'Portale Hypertension: neben Propranolol wird Carvedilol bevorzugt empfohlen (stärkere Drucksenkung).', ref: 'Baveno VII 2022' },
+    { text: 'Portale Hypertension: neben Propranolol wird Carvedilol bevorzugt empfohlen (stärkere Drucksenkung).', ref: 'Baveno VII 2022, bestätigt durch Baveno VIII 2026' },
     { text: 'COPD ist keine Kontraindikation für β₁-selektive Betablocker; die Quelle listet „Asthma“ pauschal als absolute KI – gilt streng nur für unselektive. Auch in einer COPD-Exazerbation den Betablocker nicht absetzen.', ref: 'ESC Herzinsuffizienz 2026' },
     { text: 'Nach Herzinfarkt gibt man Betablocker nicht mehr jedem auf Dauer: Bei EF ab 50 % ohne andere Indikation senkten sie Tod, Infarkt und Herzinsuffizienz nicht. Bei EF 40–49 % sprechen die Daten für einen Nutzen.', ref: 'Metaanalysen 2025 (NEJM, Lancet)' },
     { text: 'Glukagon gilt in älteren Skripten als sicheres Gegenmittel der Betablocker-Vergiftung. Die Beweislage ist schwach; wichtiger sind Katecholamine und hochdosiertes Insulin, die Reihenfolge legt der Giftnotruf fest.', ref: 'Übersichtsarbeiten Toxikologie; Giftinformationszentren' }

@@ -1,10 +1,10 @@
 STUDY_CONTENT.add({
   units: ['lungenkarzinom'],
   title: 'Lungenkarzinom',
-  verified: '2026-12-18',
+  verified: '2026-12-31',
   tiefe: 'voll',
   guidelines: [
-    'S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (Leitlinienprogramm Onkologie, AWMF 020-007OL, Version 3.0, 2024)',
+    'S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (Leitlinienprogramm Onkologie, AWMF 020-007OL, Aktualisierung Juni 2026)',
     'Onkopedia-Leitlinien Lungenkarzinom, nicht-kleinzellig (NSCLC) und kleinzellig (SCLC) (DGHO, 2024)',
     'TNM-Klassifikation maligner Tumoren, 8. Auflage (UICC, 2017)',
     'S3-Leitlinie Palliativmedizin für Patienten mit einer nicht-heilbaren Krebserkrankung (Leitlinienprogramm Onkologie, AWMF 128-001OL, 2020)',
@@ -107,7 +107,7 @@ STUDY_CONTENT.add({
 <tr><td>IIIB–IIIC</td><td>N3 oder T3–T4 N2</td></tr>
 <tr><td>IVA–IVB</td><td>Jedes M1</td></tr></table>
 <p><span class="tag new">NEU</span> 9. Auflage seit 2025: N2a (eine Station), N2b (mehrere); M1c1 (ein Organsystem), M1c2 (mehrere).</p>
-<p><b>Funktionell operabel?</b> FEV₁ und DLCO je ≥ 80 %: ja. Sonst postoperative Werte berechnen: Wert × verbleibende Segmente / alle Segmente, z. B. 70 % × 16/19 ≈ 59 %.</p><p> ppoFEV₁ oder ppoDLCO unter etwa 30 %: Spiroergometrie. VO₂max &lt; 10 ml/kg/min: sehr hohes Risiko; &gt; 20: auch große Resektion möglich.</p>
+<p>Drei Fragen klären: Ist der Tumor technisch entfernbar, schafft es die Lunge, nützt es onkologisch? Hohes Alter allein ist kein Ausschluss.</p><p><b>Funktionell operabel?</b> FEV₁ und DLCO je ≥ 80 %: ja. Sonst postoperative Werte berechnen: Wert × verbleibende Segmente / alle Segmente, z. B. 70 % × 16/19 ≈ 59 %.</p><p> ppoFEV₁ oder ppoDLCO unter etwa 30 %: Spiroergometrie. VO₂max &lt; 10 ml/kg/min: sehr hohes Risiko; &gt; 20: auch große Resektion möglich.</p>
 <p class="kt"><b>Merke:</b> Ein PET-positiver Lymphknoten ist verdächtig, nicht bewiesen: vor der Therapieentscheidung histologisch sichern.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Erkrankung</th><th>Merkmal</th></tr>
 <tr><td><b>Metastasen</b></td><td>Meist mehrere, rund, glatt; Tumor bekannt</td></tr>
@@ -245,6 +245,7 @@ STUDY_CONTENT.add({
     }
   ],
   updates: [
+    { text: 'Aktualisierung 2026: Operabilität wird technisch, funktionell und onkologisch beurteilt, Alter allein schließt nicht aus. Resektables Stadium II–III: Chemo-Immuntherapie vor der Operation. Ausgedehntes kleinzelliges Karzinom: Chemotherapie plus Immuntherapie, danach Immuntherapie als Erhaltung.', ref: 'S3-Leitlinie Lungenkarzinom (2026)' },
     { text: 'Für fortgeschrittenes NSCLC ist die molekulare Testung auf alle behandelbaren Treiber (nicht nur EGFR) plus PD-L1 Standard; Immun- und zielgerichtete Therapie haben die alleinige Chemotherapie als Erstlinie weitgehend ersetzt.', ref: 'S3-Leitlinie Lungenkarzinom (AWMF 020-007OL, 2024)' },
     { text: 'Nach Radiochemotherapie im Stadium III folgt Durvalumab-Konsolidierung; beim SCLC Extensive Disease wird die Chemotherapie mit Atezolizumab oder Durvalumab kombiniert (Quelle: nur Chemotherapie/Radiatio).', ref: 'S3-Leitlinie Lungenkarzinom (2024); Onkopedia (2024)' },
     { text: 'Operabilität nicht mehr nach starrer Grenze „FEV₁ > 1,5 l“, sondern nach prognostizierten postoperativen FEV₁- und DLCO-Werten, ggf. Spiroergometrie.', ref: 'S3-Leitlinie Lungenkarzinom (2024)' },
