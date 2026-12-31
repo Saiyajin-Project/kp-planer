@@ -333,8 +333,20 @@ ul.hy{margin:.5rem 0;padding-left:1.25rem} ul.hy li{margin:.25rem 0}
 .callout .ic{display:none}
 .callout .glist{display:block;margin:.5rem 0 .25rem}
 .callout .glist span{display:block;font-size:.8125rem;color:var(--text);padding:.125rem 0 .125rem .75rem;border-left:2px solid var(--line2);margin:.25rem 0}
-.kp{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:.75rem;box-shadow:var(--shadow)}
-.kp h3{margin:0 0 .5rem} .kp li{margin:.375rem 0;line-height:1.6}
+/* Wiederholungsblatt: Kasten mit farbigem Rand, Schild auf der Linie, Symbol am Rand */
+.blatt-w{max-width:56rem;margin:0 auto}
+.blatt{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.25rem 1.5rem 1.25rem 2.25rem;box-shadow:var(--shadow)}
+.blatt-st{font-size:.8125rem;color:var(--muted);margin-bottom:.5rem}
+.blatt-g{display:flex;flex-wrap:wrap;gap:1.75rem 2.25rem;padding-top:.75rem}
+.sop{--c:hsl(var(--h) var(--fill));position:relative;flex:1 1 100%;border:1.5px solid var(--c);border-radius:.625rem;padding:0 1rem .75rem 1.75rem;min-width:0}
+.sop.halb{flex-basis:19rem}
+.sop h3{display:table;margin:-.8125rem 0 .5rem;padding:.1875rem .625rem;border-radius:.375rem;background:var(--c);color:var(--panel);font:600 .875rem/1.35 var(--ui);letter-spacing:.01em}
+.sop-ic{position:absolute;left:-1.125rem;top:1.5rem;width:2.25rem;height:3rem;display:grid;place-items:center;border:1.5px solid var(--c);border-radius:1.125rem;background:hsl(var(--h) var(--tint));color:hsl(var(--h) var(--ink))}
+.sop ul{margin:0;padding-left:1.125rem} .sop li{margin:.25rem 0;line-height:1.5} .sop li::marker{color:var(--c)}
+.sop li ul{padding-left:1rem} .sop li li{margin:.125rem 0}
+.sop .neben{font-size:.875em;color:var(--text2)}
+.blatt-q{margin-top:1.25rem;font-size:.8125rem;line-height:1.55;color:var(--text2)} .blatt-q summary{cursor:pointer}
+@media (max-width:700px){.blatt{padding:1rem .75rem 1rem 1.5rem} .sop{padding-right:.75rem}}
 .chg-item{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:1rem 1.25rem;margin-bottom:.75rem;box-shadow:var(--shadow);line-height:1.6}
 /* frühere Prüfungsfragen */
 .exam-badge{margin-left:auto;font:600 .75rem var(--ui);background:var(--warn-soft);color:var(--warn);border:0;border-radius:.25rem;padding:.25rem .5rem;cursor:pointer;white-space:nowrap}

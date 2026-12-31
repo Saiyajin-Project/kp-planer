@@ -774,6 +774,10 @@ function forecast() {
 const VIEWS = { today: 'Heute', plan: 'Wochenplan', library: 'Themen', cards: 'Karteikarten', pruefung: 'Prüferfragen', mcq: 'MCQs', sim: 'Simulation', vorlagen: 'Vorlagen', search: 'Suche', tips: 'Lerntipps', settings: 'Einstellungen' };
 // Linien-Icons nach lucide (ISC-Lizenz), eine Größe, Strich 1,5, Farbe der Schrift
 const SVG = {
+  liste: '<path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>',
+  person: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+  hoeren: '<path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/>',
+  warnung: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
   calendar: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
   book: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
@@ -831,6 +835,49 @@ const icon = (n, px) => `<svg class="i" viewBox="0 0 24 24" width="${px || 18}" 
 const ICONS = { today: 'sun', plan: 'calendar', library: 'book', cards: 'cards', pruefung: 'mic', mcq: 'check', sim: 'timer', vorlagen: 'clipboard', search: 'search', tips: 'bulb', settings: 'sliders' };
 // feste Farbe (Farbton) je Lernbereich; Werkzeuge wie Suche und Einstellungen bleiben neutral
 const BEREICH = { today: 290, plan: 100, library: 335, cards: 48, pruefung: 28, mcq: 165, sim: 205 };
+// ---------- Wiederholungsblatt („Kurz & knapp“): eine Seite, jeder Kasten mit Farbe und Symbol seiner Art ----------
+const BLATT = [
+  ['def', 'liste', 5, /definition|einteil|klassifik|überblick|grundlag|stadien|formen|wirkmech/i],
+  ['urs', 'search', 275, /ursach|ätiolog|erreger|risikofaktor|patho(?!log)|übertrag|auslös/i],
+  ['kli', 'person', 215, /klinik|symptom|verlauf|leitbefund/i],
+  ['dia', 'hoeren', 190, /diagnos|untersuch|labor|anamnese|bildgebung|screening|staging|inspektion|palpation|auskult|normwert|befund|abklär|früherken/i],
+  ['the', 'pill', 135, /therap|behandl|maßnahm|operat|medikament|management|dosier|versorg|prophyl|präven|impf|indikation|insulin/i],
+  ['kom', 'warnung', 22, /komplik|notf|nebenwirk|prognose|kontraind|interakt|intoxik|krise/i],
+  ['mer', 'bulb', 45, /prüfung|merke|falle|abgrenz|meldepflicht|recht/i]
+];
+// Art des Kastens: das Stichwort, das in der Überschrift zuerst kommt
+function blattArt(h) {
+  let best = null, pos = Infinity;
+  for (const a of BLATT) { const i = h.search(a[3]); if (i >= 0 && i < pos) { best = a; pos = i; } }
+  return best || ['all', 'book', 335];
+}
+// Stichpunkt wie auf einem Merkblatt: Stichwort fett, Klammern klein, lange Aufzählungen als Unterpunkte
+function blattPunkt(p, begriffe = []) {
+  if (begriffe.some(k => /[():;]/.test(k) && p.includes(k))) return p; // Erklärbegriff mit Klammer nicht zerteilen, sonst ist er nicht mehr antippbar
+  const zu = x => (x.match(/<[a-z]/gi) || []).length - (x.match(/<br/gi) || []).length === (x.match(/<\//g) || []).length;
+  const m = p.match(/^((?:<span[^>]*>[^<]*<\/span>\s*)?)((?:[^:<>()]|[<>](?=[\s\d])){2,48}?(?:\s*\([^()<>:]{1,40}\))?):\s+(.+)$/s);
+  const kopf = m ? `${m[1]}<b>${m[2]}:</b> ` : '', rest = m ? m[3] : p;
+  const klein = x => x.replace(/(^|\s)(\((?:[^()]|\([^()]*\))*\))/g, (g, v, k) => /<[a-z\/]/i.test(k) ? g : `${v}<span class="neben">${k}</span>`);
+  let teile = [''], tief = 0;
+  for (const c of rest) {
+    if (c === '(') tief++; else if (c === ')') tief = Math.max(0, tief - 1);
+    if (c === ';' && !tief) teile.push(''); else teile[teile.length - 1] += c;
+  }
+  teile = teile.map(t => t.trim()).filter(Boolean);
+  if (teile.length < 2 || strip(p).split(/\s+/).length < 16 || !teile.every(zu)) return kopf + klein(rest);
+  return kopf ? `${kopf}<ul>${teile.map(t => `<li>${klein(t)}</li>`).join('')}</ul>` : `${klein(teile[0])}<ul>${teile.slice(1).map(t => `<li>${klein(t)}</li>`).join('')}</ul>`;
+}
+function blattHtml(kp, stand, guide, begriffe) {
+  const kurz = kp.map(s => s.points.map(strip).join(' ').split(/\s+/).length <= 60);
+  let html = '';
+  for (let i = 0; i < kp.length; i++) {
+    const paar = kurz[i] && kurz[i + 1], box = (s, k) => { const [art, ic, h] = blattArt(s.h);
+      return `<section class="kp sop${k ? ' halb' : ''}" data-art="${art}" style="--h:${h}"><h3>${esc(s.h)}</h3><span class="sop-ic">${icon(ic, 20)}</span><ul>${s.points.map(p => `<li>${blattPunkt(p, begriffe)}</li>`).join('')}</ul></section>`; };
+    html += box(kp[i], paar); if (paar) html += box(kp[++i], true);
+  }
+  return `<div class="blatt">${stand ? `<div class="blatt-st">Stand ${stand.split('-').reverse().join('.')}</div>` : ''}<div class="blatt-g">${html}</div>
+    ${guide.length ? `<details class="blatt-q"><summary>Leitlinien zu diesem Blatt (${guide.length})</summary>${guide.map(esc).join(' – ')}</details>` : ''}</div>`;
+}
 const THEMES = [['auto', 'contrast', 'Wie das System'], ['light', 'sun', 'Hell'], ['sepia', 'paper', 'Sepia'], ['dark', 'moon', 'Dunkel']];
 const RATE = { 1: 'Nochmal', 2: 'Schwer', 3: 'Gut', 4: 'Leicht' };
 const RATE_REV = { again: 'Nochmal', hard: 'Schwer', good: 'Gut', easy: 'Leicht' };
@@ -1017,7 +1064,7 @@ function taskRow(x) {
   } else if (x.type === 'rev') {
     title = `<span class="tag rev">Wiederholen</span> <b>${itemName(x.id)}</b>`;
     meta = itemMeta(x.id) + ` · ~${x.min} Min.` + (x.late > 0 ? ` · <span class="tag late">${n_(x.late, 'Tag', 'Tage')} überfällig</span>` : '');
-    act = done ? '' : `<span class="small muted">Wie gut saß es?</span> ${['again', 'hard', 'good', 'easy'].map(r => `<button class="btn small" data-rate="${r}" data-id="${x.id}">${RATE_REV[r]}</button>`).join(' ')} <button class="btn small ghost" data-open="${x.id}">Öffnen</button>`;
+    act = done ? '' : `<span class="small muted">Wie gut saß es?</span> ${['again', 'hard', 'good', 'easy'].map(r => `<button class="btn small" data-rate="${r}" data-id="${x.id}">${RATE_REV[r]}</button>`).join(' ')} <button class="btn small ghost" data-open="${x.id}" data-blatt>Blatt öffnen</button>`;
   } else if (x.type === 'cards') {
     title = `<b>Karteikarten</b> · ${n_(x.n, 'Karte', 'Karten')}`; meta = `~${x.min} Min.`;
     act = start(x.n);
@@ -1043,7 +1090,7 @@ function bindTaskRows(m, tasks) {
     reviewUnit(b.dataset.id, b.dataset.rate); completeTask(task, true);
     toast('Nächste Wiederholung: ' + fmtDate(S.units[b.dataset.id].next)); render();
   });
-  m.querySelectorAll('[data-open]').forEach(b => b.onclick = () => go('unit', b.dataset.open));
+  m.querySelectorAll('[data-open]').forEach(b => b.onclick = () => { if ('blatt' in b.dataset) unitTabNext = 'key'; go('unit', b.dataset.open); });
   m.querySelectorAll('[data-goto]').forEach(b => b.onclick = () => go(b.dataset.goto, { fromToday: true }));
 }
 function bindGo(m) { m.querySelectorAll('[data-go]').forEach(a => a.onclick = e => { e.preventDefault(); go(a.dataset.go); }); }
@@ -1389,9 +1436,9 @@ function vUnit(m) {
         ${secs.map((s, i) => `<a href="#sec${i}" data-toc="${i}" class="${rd[i] ? 'done' : ''}"><span class="ck">${rd[i] ? '✓' : '○'}</span><span>${cleanH(s.h)}</span></a>`).join('')}</aside></div>`;
   } else if (unitTab === 'key') {
     const kp = keyPts.length ? keyPts : packs.flatMap(c => c.summary || []);
-    body = `<div style="max-width:var(--readw);margin:0 auto">
+    body = `<div class="blatt-w">
       <div class="callout key"><div>Das Wichtigste zum schnellen Wiederholen, auch am Abend vor der Prüfung.<span id="exhint" hidden> Gepunktet unterstrichene Begriffe antippen: kurze Erklärung.</span></div></div>
-      ${kp.map(s => `<div class="kp"><h3>${esc(s.h)}</h3><ul class="hy">${s.points.map(p => `<li>${p}</li>`).join('')}</ul></div>`).join('')}
+      ${blattHtml(kp, verified, guide, packs.flatMap(c => Object.keys(c.notes || {})))}
       <div class="row" style="justify-content:center;margin-top:1rem">${nC || nA ? `<button class="btn primary" id="uc2">Karteikarten üben</button>` : ''}${pf.length ? `<button class="btn" data-tabgo="pf">Prüferfragen</button>` : ''}</div></div>`;
   } else if (unitTab === 'chg') {
     body = `<div style="max-width:var(--readw);margin:0 auto">
