@@ -76,7 +76,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Thiamazol</b></td><td>Beginn 10–30 mg 1×/Tag, schwer bis 40 mg; später 2,5–10 mg</td><td>So niedrig wie möglich: Risiko steigt mit der Dosis</td></tr>
 <tr><td><b>PTU</b></td><td>3 × 50–100 mg/Tag</td><td>Leberwerte kontrollieren</td></tr>
 <tr><td><b>Propranolol</b></td><td>20–40 mg alle 6–8 Stunden</td><td>Nicht bei Asthma</td></tr>
-<tr><td><b>Perchlorat vor Kontrastmittel</b></td><td>30 Tropfen 2–4 Stunden vorher und nochmals danach, dann 3 × 15–20 Tropfen für 7–14 Tage</td><td>1 Tropfen = 20 mg (deutsches Präparat); nicht bei Struma hinter dem Brustbein</td></tr></table>
+<tr><td><b>Perchlorat vor Kontrastmittel</b></td><td>30 Tropfen 2–4 Stunden vorher und nochmals danach, dann 3 × 15–20 Tropfen für 7–14 Tage</td><td>1 Tropfen = 20 mg (deutsches Präparat); nicht bei Struma hinter dem Brustbein (Sternum)</td></tr></table>
 <p><b>Dauer nach Ursache:</b></p>
 <ul><li><b>Morbus Basedow:</b> 12–18 Monate, dann Auslassversuch. Die Autoimmunkrankheit kann zur Ruhe kommen.</li>
 <li><b>Autonomie:</b> nur bis zur normalen Funktion, dann Radiojod oder Operation. Der Knoten heilt nicht.</li>
@@ -226,7 +226,7 @@ STUDY_CONTENT.add({
     { q: 'Wie verändert sich die INR unter Phenprocoumon, wenn Thiamazol wirkt?', a: 'Sie sinkt eher, weil Gerinnungsfaktoren langsamer abgebaut werden. Öfter kontrollieren.' },
     { q: 'Eine Patientin unter Propylthiouracil (PTU) hat blutigen Husten und blutigen Urin. Woran denken Sie?', a: 'Medikamentös ausgelöste ANCA-Vaskulitis: PTU stoppen, Niere und ANCA prüfen.' },
     { q: 'Warum misst man bei Agranulozytose nicht rektal Fieber?', a: 'Kleine Schleimhautverletzungen lassen Keime ins Blut.' },
-    { q: 'Welches Thyreostatikum ist bei einer Struma hinter dem Brustbein verboten, und warum?', a: 'Perchlorat, denn die Drüse kann wachsen und die Luftröhre einengen.' }
+    { q: 'Welches Thyreostatikum ist bei einer Struma hinter dem Brustbein verboten, und warum?', a: 'Perchlorat, denn die Drüse kann wachsen und die Luftröhre (Trachea) einengen.' }
   ],
   pruefung: [
     { q: 'Sie beginnen bei einer Patientin mit Morbus Basedow eine Therapie mit Thiamazol. Worüber klären Sie auf?', a: 'Ich erkläre, dass Thiamazol die Hormonbildung in der Schilddrüse hemmt und die Wirkung erst nach ein bis zwei Wochen eintritt; bis dahin lindert ein Betablocker Herzrasen und Zittern. Die wichtigste seltene Nebenwirkung ist eine Agranulozytose, meist in den ersten drei Monaten. Deshalb muss die Patientin bei Fieber, Halsschmerzen oder Mundschleimhautentzündungen das Medikament sofort absetzen und ein Blutbild machen lassen. Außerdem können Hautausschlag, Gelenkschmerzen, Leberschäden und selten eine Pankreatitis auftreten. Da Thiamazol im ersten Trimenon fruchtschädigend ist, bespreche ich eine sichere Verhütung und das Vorgehen bei Kinderwunsch.' },

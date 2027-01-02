@@ -23,13 +23,13 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Jede neue Schluckstörung wird abgeklärt, weil ein Tumor dahinterstecken kann.</p>` },
     { h: '2. Grundlagen', html: `<table><tr><th>Phase</th><th>Was passiert</th><th>Wenn gestört</th></tr>
 <tr><td><b>Oral</b> (Mund), willkürlich</td><td>Kauen, Zunge schiebt den Bissen (<b>Bolus</b>) nach hinten</td><td>Speise bleibt im Mund oder läuft heraus</td></tr>
-<tr><td><b>Pharyngeal</b> (Rachen), Reflex über den Hirnstamm (Hirnnerven V, VII, IX, X, XII)</td><td>Nase und Luftröhre werden verschlossen, oberer Schließmuskel öffnet</td><td>Husten, Flüssigkeit aus der Nase</td></tr>
-<tr><td><b>Ösophageal</b>, unwillkürlich</td><td><b>Peristaltik</b> schiebt den Bolus in 5–10 Sekunden nach unten, unterer Schließmuskel erschlafft</td><td>Speise bleibt hinter dem Brustbein stecken</td></tr></table>
-<ul><li><b>Drei Engen:</b> Kehlkopf, Aortenbogen mit linkem Hauptbronchus, Zwerchfell. Dort bleiben Fremdkörper hängen.</li>
+<tr><td><b>Pharyngeal</b> (Rachen), Reflex über den Hirnstamm (Hirnnerven V, VII, IX, X, XII)</td><td>Nase und Luftröhre (Trachea) werden verschlossen, oberer Schließmuskel öffnet</td><td>Husten, Flüssigkeit aus der Nase</td></tr>
+<tr><td><b>Ösophageal</b>, unwillkürlich</td><td><b>Peristaltik</b> schiebt den Bolus in 5–10 Sekunden nach unten, unterer Schließmuskel erschlafft</td><td>Speise bleibt hinter dem Brustbein (Sternum) stecken</td></tr></table>
+<ul><li><b>Drei Engen:</b> Kehlkopf (Larynx), Aortenbogen mit linkem Hauptbronchus, Zwerchfell (Diaphragma). Dort bleiben Fremdkörper hängen.</li>
 <li><b>Keine Serosa</b> (äußere Hülle): Tumoren wachsen früh in die Umgebung, Nähte halten schlechter.</li>
 <li><b>Lage im Mediastinum:</b> Bei einem Riss gelangen Speichel, Magensaft und Bakterien direkt neben Herz und Aorta.</li></ul>
-<p class="kt"><b>Merke:</b> Mund willentlich, Rachen Reflex, Speiseröhre Peristaltik.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<p><b>Oropharyngeal:</b> Das Schlucken startet nicht richtig, oder die Luftröhre ist ungeschützt. Ursachen: Schlaganfall, Parkinson, amyotrophe Lateralsklerose, Myasthenie, Demenz; seltener Abszess, Rachentumor, Zenker-Divertikel.</p>
+<p class="kt"><b>Merke:</b> Mund willentlich, Rachen Reflex, Speiseröhre (Ösophagus) Peristaltik.</p>` },
+    { h: '3. Krankheitsverständnis', html: `<p><b>Oropharyngeal:</b> Das Schlucken startet nicht richtig, oder die Luftröhre (Trachea) ist ungeschützt. Ursachen: Schlaganfall, Parkinson, amyotrophe Lateralsklerose, Myasthenie, Demenz; seltener Abszess, Rachentumor, Zenker-Divertikel.</p>
 <p><b>Ösophageal:</b> Das Schlucken beginnt normal, der Bissen bleibt danach stecken:</p>
 <table><tr><th>Mechanismus</th><th>Muster</th><th>Ursachen</th></tr>
 <tr><td><b>Mechanisch</b> (Rohr zu eng)</td><td>Erst Festes, später Flüssiges</td><td>Karzinom, peptische Stenose, eosinophile Ösophagitis, Ring, Fremdkörper; Druck durch Struma, Lymphome</td></tr>
@@ -43,12 +43,12 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum?</th><th>Hinweis auf</th></tr>
 <tr><td>Husten, „nasse“ Stimme beim Essen</td><td>Speise liegt auf den Stimmlippen</td><td>Oropharyngeal, Aspiration</td></tr>
 <tr><td>Flüssigkeit aus der Nase</td><td>Gaumensegel dichtet nicht ab</td><td>Neurologische Ursache</td></tr>
-<tr><td>Steckenbleiben hinter dem Brustbein</td><td>Bolus wird nicht transportiert</td><td>Ösophageal</td></tr>
+<tr><td>Steckenbleiben hinter dem Brustbein (Sternum)</td><td>Bolus wird nicht transportiert</td><td>Ösophageal</td></tr>
 <tr><td>Mundgeruch, unverdaute Speise Stunden später</td><td>Reste im Sack</td><td>Zenker-Divertikel</td></tr>
 <tr><td>Anfallsartiger Brustschmerz</td><td>Ungeordnete Muskelkrämpfe</td><td>Ösophagospasmus; zuerst Herz abklären</td></tr>
 <tr><td>Schmerz beim Schlucken</td><td>Schleimhaut verletzt</td><td>Soor, Herpes, Tabletten, Tumor</td></tr>
 <tr><td>Gewichtsverlust, Blässe, Heiserkeit</td><td>Wenig Nahrung, Blutung, N. laryngeus recurrens befallen</td><td>Karzinom</td></tr></table>
-<ul><li><b>Die gezeigte Stelle täuscht:</b> Eine Enge ganz unten spürt man oft am Hals. Deshalb immer die ganze Speiseröhre ansehen.</li>
+<ul><li><b>Die gezeigte Stelle täuscht:</b> Eine Enge ganz unten spürt man oft am Hals. Deshalb immer die ganze Speiseröhre (Ösophagus) ansehen.</li>
 <li><b>Stille Aspiration:</b> Nach Schlaganfall fehlt oft der Hustenreflex. Hinweise: wiederkehrendes Fieber, Rasseln rechts unten, Gewichtsverlust.</li>
 <li><b>Alarmsymptome:</b> jede neue Dysphagie, Odynophagie, Gewichtsverlust, Blutung oder Blutarmut, wiederholtes Erbrechen. Sie brauchen rasch eine Spiegelung.</li></ul>
 <p class="kt"><b>Merke:</b> Kein Husten bedeutet nicht, dass der Patient sich nicht verschluckt.</p>` },
@@ -65,13 +65,13 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Vier Schlüsselfragen: Sofort oder später? Fest oder flüssig? Wie schnell zunehmend? Gewicht verloren?</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Allgemein:</b> Gewicht, Hautfalten, Schleimhäute (Mangelernährung, Austrocknung).</li>
 <li><b>Mund:</b> Zähne, Beläge, Tonsillen. „Sagen Sie Aaa“: Hängt das Gaumensegel oder weicht die Zunge ab, sind Hirnnerven betroffen.</li>
-<li><b>Hals:</b> Schilddrüse und Lymphknoten, auch über dem Schlüsselbein. Knistern = Hautemphysem = Notfall.</li>
+<li><b>Hals:</b> Schilddrüse und Lymphknoten, auch über dem Schlüsselbein (Clavicula). Knistern = Hautemphysem = Notfall.</li>
 <li><b>Neurologie:</b> Gesicht, Sprache, Kraft, Zittern, Steifheit.</li>
 <li><b>Hände, Lunge, Bauch:</b> straffe Finger (Sklerodermie), Rasseln (Aspirationspneumonie), Leber (Metastasen).</li></ul>
 <p><b>Schluckversuch mit Wasser:</b></p>
 <ol><li>Nur wenn der Patient wach ist, aufrecht sitzt, Speichel schluckt und kräftig hustet. Absaugung bereitlegen.</li>
 <li>Ein Teelöffel, dann mehrere, dann ein Schluck aus dem Becher.</li>
-<li>Nach jedem Schluck prüfen: Husten? Feuchte Stimme? Läuft etwas heraus? Steigt der Kehlkopf?</li>
+<li>Nach jedem Schluck prüfen: Husten? Feuchte Stimme? Läuft etwas heraus? Steigt der Kehlkopf (Larynx)?</li>
 <li>Auffällig: abbrechen, nichts mehr oral, Logopädie rufen.</li></ol>
 <p>Ein normaler Test schließt eine stille Aspiration nicht sicher aus. Die Sauerstoffsättigung allein ist laut DGN-Leitlinie kein geeigneter Test.</p>
 <p class="kt"><b>Merke:</b> Husten oder nasse Stimme: sofort abbrechen und nüchtern lassen.</p>` },
@@ -85,7 +85,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Breischluck</b></td><td>Zenker, Achalasie, enge Stenose</td><td>Sack; „Vogelschnabel“; unregelmäßige Enge</td></tr>
 <tr><td><b>Manometrie</b></td><td>ÖGD ohne Erklärung</td><td>Druckkurven, Chicago-Klassifikation</td></tr>
 <tr><td><b>24-h-pH-Impedanzmessung</b></td><td>Refluxbeschwerden bei normaler Schleimhaut</td><td>Säurezeit, Rückflüsse</td></tr>
-<tr><td><b>Fiberendoskopische Schluckuntersuchung (FEES)</b></td><td>Oropharyngeale Störung, auch am Bett</td><td>Läuft gefärbte Speise in den Kehlkopf?</td></tr>
+<tr><td><b>Fiberendoskopische Schluckuntersuchung (FEES)</b></td><td>Oropharyngeale Störung, auch am Bett</td><td>Läuft gefärbte Speise in den Kehlkopf (Larynx)?</td></tr>
 <tr><td><b>Videofluoroskopie</b></td><td>Ergänzt die FEES</td><td>Röntgenfilm des Schluckakts</td></tr>
 <tr><td><b>CT, Schilddrüsensonographie</b></td><td>Druck von außen</td><td>Struma, Lymphome</td></tr>
 <tr><td><b>Labor</b></td><td>Immer</td><td>Blutbild, Elektrolyte, Kreatinin, Albumin, CRP, Gerinnung</td></tr></table>
@@ -136,7 +136,7 @@ STUDY_CONTENT.add({
 <li><b>Aspiration:</b> Oberkörper hoch, absaugen, Sauerstoff nach Sättigung.</li>
 <li><b>Refeeding-Syndrom:</b> Nach langem Hungern treibt Insulin Phosphat, Kalium und Magnesium in die Zellen. Deshalb erst Thiamin, langsam ernähren, Salze täglich kontrollieren.</li></ul>
 <p><b>Boerhaave-Syndrom:</b> Beim Erbrechen, oft nach viel Alkohol und Essen, reißt die Wand meist unten links hinten. Es folgen Mediastinitis, Sepsis und Schock.</p>
-<p><b>Mackler-Trias:</b> Erbrechen, heftigster Schmerz hinter dem Brustbein oder im Oberbauch, Luft unter der Haut. Sie ist oft unvollständig. Weitere Zeichen: Atemnot, leises Atemgeräusch links, Knirschen im Herztakt (Hamman-Zeichen).</p>
+<p><b>Mackler-Trias:</b> Erbrechen, heftigster Schmerz hinter dem Brustbein (Sternum) oder im Oberbauch, Luft unter der Haut. Sie ist oft unvollständig. Weitere Zeichen: Atemnot, leises Atemgeräusch links, Knirschen im Herztakt (Hamman-Zeichen).</p>
 <ol><li><b>ABCDE,</b> Monitor, Sauerstoff, zwei Zugänge. Keine <b>nichtinvasive Beatmung</b>, weil der Überdruck Luft durch das Loch presst; bei Atemversagen Anästhesie rufen.</li>
 <li><b>Oberarzt, Chirurgie, Endoskopie</b> sofort anrufen, Schockraum oder Intensivstation.</li>
 <li><b>Nüchtern.</b> Magensonde nie blind.</li>
@@ -298,7 +298,7 @@ STUDY_CONTENT.add({
     { q: 'Was ist der Unterschied zwischen Mallory-Weiss- und Boerhaave-Syndrom?', a: 'Mallory-Weiss: Schleimhauteinriss mit Blutung; Boerhaave: transmurale Ruptur mit Emphysem/Mediastinitis.' },
     { q: 'Was ist ein Globusgefühl?', a: 'Kloßgefühl im Hals ohne echte Schluckstörung, beim Essen eher besser – Ausschlussdiagnose.' },
     { q: 'Was ist der Unterschied zwischen Dysphagie und Odynophagie?', a: 'Dysphagie: erschwertes Schlucken. Odynophagie: Schmerz beim Schlucken.' },
-    { q: 'Wie unterscheiden Sie oropharyngeale und ösophageale Dysphagie in der Anamnese?', a: 'Oropharyngeal: sofort Husten und Verschlucken. Ösophageal: Bissen bleibt Sekunden später hinter dem Brustbein stecken.' },
+    { q: 'Wie unterscheiden Sie oropharyngeale und ösophageale Dysphagie in der Anamnese?', a: 'Oropharyngeal: sofort Husten und Verschlucken. Ösophageal: Bissen bleibt Sekunden später hinter dem Brustbein (Sternum) stecken.' },
     { q: 'Warum betrifft eine mechanische Enge zuerst feste Speisen?', a: 'Flüssigkeit passt noch durch die Enge, feste Bissen nicht mehr.' },
     { q: 'Einem jungen Mann mit Asthma bleibt wiederholt Fleisch in der Speiseröhre stecken. Was vermuten Sie, und wie sichern Sie es?', a: 'Eosinophile Ösophagitis; ÖGD mit mindestens 6 Biopsien.' },
     { q: 'Wie dosiert man die Budesonid-Schmelztablette zu Beginn bei eosinophiler Ösophagitis?', a: '1 mg morgens und abends für 6–12 Wochen.' },

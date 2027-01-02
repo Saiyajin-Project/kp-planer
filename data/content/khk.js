@@ -13,7 +13,7 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 73–76', 'Lernkarten S. 343–348', '444 S. 21–25, 165, 167 (S. 18–20 betreffen akuten Extremitätenverschluss)', 'Lehrbuch KP Medizin S. 20, 74, 143–146, 148, 266', 'Last Minute Pharmakologie S. 78–79, 82', '50 EKG-Fälle S. 31–35, 92, 120–123', 'Innere Medizin in Frage und Antwort S. 119'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Bei der <b>koronaren Herzkrankheit (KHK)</b> verengt Atherosklerose (Gefäßverkalkung) die Herzkranzgefäße. Bei Belastung bekommt der Herzmuskel zu wenig Sauerstoff. Das macht Druck hinter dem Brustbein: <b>Angina pectoris</b>.</p>
+    { h: '1. Einführung', html: `<p>Bei der <b>koronaren Herzkrankheit (KHK)</b> verengt Atherosklerose (Gefäßverkalkung) die Herzkranzgefäße. Bei Belastung bekommt der Herzmuskel zu wenig Sauerstoff. Das macht Druck hinter dem Brustbein (Sternum): <b>Angina pectoris</b>.</p>
 <ul><li><b>Chronisches Koronarsyndrom (CCS):</b> Beschwerden kommen vorhersehbar bei Belastung und gehen in Ruhe weg.</li>
 <li><b>Akutes Koronarsyndrom (ACS):</b> Eine Ablagerung reißt auf, ein Gerinnsel entsteht. Notfall (→ Thema ACS)!</li></ul>
 <p class="kt"><b>Merke:</b> Drei Fragen bei Brustenge: Ist es Angina? Ist sie stabil oder akut? Was braucht der Patient: Prognose-Medikamente, Symptomkontrolle, Revaskularisation?</p>` },
@@ -37,9 +37,9 @@ STUDY_CONTENT.add({
 <li><b>Nicht beeinflussbar:</b> Alter (Männer ≥ 45, Frauen ≥ 55 Jahre), männliches Geschlecht, erhöhtes Lp(a), Familie (Infarkt oder plötzlicher Herztod bei Verwandten 1. Grades: Männer &lt; 55, Frauen &lt; 65 Jahre).</li>
 <li><b>Angina ohne enge große Koronarie:</b> Anämie, Tachykardie, Hyperthyreose, Aortenstenose, Spasmus (Prinzmetal) oder gestörte kleinste Gefäße (mikrovaskulär, INOCA).</li></ul>
 <p class="kt"><b>Merke:</b> Viele Infarkte entstehen an wenig engen Plaques. Darum schützen Statin und ASS vor dem Infarkt, der Stent bessert vor allem die Beschwerden.</p>` },
-    { h: '4. Klinik', html: `<p>Drei Kriterien: (1) kurzer Druck hinter dem Brustbein; (2) durch körperliche oder seelische Belastung; (3) besser in Ruhe oder wenige Minuten nach Nitrat.</p>
+    { h: '4. Klinik', html: `<p>Drei Kriterien: (1) kurzer Druck hinter dem Brustbein (Sternum); (2) durch körperliche oder seelische Belastung; (3) besser in Ruhe oder wenige Minuten nach Nitrat.</p>
 <ul><li><b>Alle drei:</b> typische Angina. <b>Zwei:</b> atypische. <b>Höchstens eines:</b> nichtanginöser Thoraxschmerz.</li>
-<li><b>Ausstrahlung</b> in linken Arm, Hals, Unterkiefer, Rücken oder Oberbauch, weil Herz und Haut dieselben Rückenmarkssegmente nutzen.</li>
+<li><b>Ausstrahlung</b> in linken Arm, Hals, Unterkiefer (Mandibula), Rücken oder Oberbauch, weil Herz und Haut dieselben Rückenmarkssegmente nutzen.</li>
 <li><b>Gegen das Herz</b> sprechen sekundenkurze Stiche, mit dem Finger zeigbar, durch Druck auslösbar oder atemabhängig.</li>
 <li><b>Nur Atemnot bei Belastung</b> kann Angina sein, besonders bei Frauen, Diabetikern und älteren Menschen.</li></ul>
 <table><tr><th>CCS-Grad</th><th>Beschwerden</th></tr>
@@ -171,7 +171,7 @@ STUDY_CONTENT.add({
       'Weitere O₂-Missverhältnisse: Tachykardie, Anämie, Hyperthyreose, hypertensive Krise, Aortenstenose, Koronarspasmus'
     ] },
     { h: 'Klinik', points: [
-      'Angina pectoris: retrosternaler Druck/Enge, Ausstrahlung in linken Arm, Hals, Unterkiefer, Oberbauch, Rücken; vegetative Begleitsymptome; Belastungsdyspnoe als Äquivalent',
+      'Angina pectoris: retrosternaler Druck/Enge, Ausstrahlung in linken Arm, Hals, Unterkiefer (Mandibula), Oberbauch, Rücken; vegetative Begleitsymptome; Belastungsdyspnoe als Äquivalent',
       'Stabile AP: reproduzierbar bei Belastung, Kälte, Stress; Besserung in Ruhe oder nach Nitro innerhalb weniger Minuten',
       'CCS-Grade: I nur bei schwerer Belastung · II geringe Einschränkung bei normaler Aktivität · III erhebliche Einschränkung bei normaler Aktivität · IV bei geringster Belastung/in Ruhe',
       'Instabil (→ ACS): Ruhe-AP, De-novo-AP, Crescendo-AP, Postinfarktangina',

@@ -59,7 +59,7 @@ STUDY_CONTENT.add({
 <tr><td>Kopf im Liegen passiv zur Brust beugen</td><td>Widerstand: Meningismus, Hirnhautreizung</td></tr>
 <tr><td>Kraft, Reflexe und Berührung im Seitenvergleich</td><td>Ausfälle einzelner Nervenwurzeln, oft asymmetrisch</td></tr>
 <tr><td>Puls und Blutdruck, Herz abhören</td><td>langsamer Puls: AV-Block</td></tr>
-<tr><td>Kniescheibe bei gestrecktem Bein nach unten drücken</td><td>sie „tanzt“: Gelenkerguss</td></tr></table>
+<tr><td>Kniescheibe (Patella) bei gestrecktem Bein nach unten drücken</td><td>sie „tanzt“: Gelenkerguss</td></tr></table>
 <p class="kt"><b>Merke:</b> Bei Verdacht auf Borreliose gehören dazu: ganze Haut, Hirnnerven, Nackensteife, Kraft und Reflexe, Puls, Knie.</p>` },
     { h: '7. Diagnostik', html: `<p>Zuerst die Frage: Welches Organ ist betroffen? Danach richtet sich der Test.</p>
 <table><tr><th>Verdacht</th><th>Untersuchung</th><th>Erwarteter Befund</th></tr>
@@ -96,7 +96,7 @@ STUDY_CONTENT.add({
 <tr><td>Karditis mit höhergradigem AV-Block</td><td>Ceftriaxon 1 × 2 g i. v.</td><td>14–21 Tage</td></tr>
 <tr><td>Arthritis</td><td>Doxycyclin 2 × 100 mg oder Amoxicillin; bei Versagen Ceftriaxon i. v.</td><td>etwa 4 Wochen</td></tr>
 <tr><td>Acrodermatitis</td><td>Doxycyclin oder Amoxicillin</td><td>etwa 30 Tage</td></tr></table>
-<ul><li><b>Doxycyclin:</b> nicht in Schwangerschaft und Stillzeit. Haut wird lichtempfindlich: Sonne meiden. Mit viel Wasser im Sitzen einnehmen, sonst drohen Geschwüre der Speiseröhre. Milch, Eisen und Antazida mit 2–3 Stunden Abstand.</li><li><b>Amoxicillin:</b> Mittel der Wahl in der Schwangerschaft; nicht bei Penicillinallergie. Durchfall und Ausschlag möglich.</li><li><b>Ceftriaxon:</b> nicht bei schwerer Allergie auf Betalaktame. Auf Durchfall (Clostridioides difficile) und Gallenschlamm achten.</li></ul>
+<ul><li><b>Doxycyclin:</b> nicht in Schwangerschaft und Stillzeit. Haut wird lichtempfindlich: Sonne meiden. Mit viel Wasser im Sitzen einnehmen, sonst drohen Geschwüre der Speiseröhre (Ösophagus). Milch, Eisen und Antazida mit 2–3 Stunden Abstand.</li><li><b>Amoxicillin:</b> Mittel der Wahl in der Schwangerschaft; nicht bei Penicillinallergie. Durchfall und Ausschlag möglich.</li><li><b>Ceftriaxon:</b> nicht bei schwerer Allergie auf Betalaktame. Auf Durchfall (Clostridioides difficile) und Gallenschlamm achten.</li></ul>
 <p><b>Kinder:</b> Beim Erythema migrans unter 9 Jahren Amoxicillin (50 mg/kg/Tag). Bei Neuroborreliose erlaubt die Leitlinie 2024 Doxycyclin auch unter 8 Jahren. <span class="tag new">NEU</span></p>
 <p><b>Kein Kortison</b> bei Gesichtslähmung durch gesicherte oder wahrscheinliche Neuroborreliose: Es bringt keinen Nutzen und schadet möglicherweise. <span class="tag new">NEU</span></p>
 <p><b>Überwachung:</b> Der Erfolg zeigt sich an den Beschwerden, nicht am Antikörpertiter. Titer bleiben oft jahrelang hoch.</p>

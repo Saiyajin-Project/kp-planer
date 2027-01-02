@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
 <p><b>Womit wird der Atemweg offen gehalten?</b></p>
 <ul><li><b>Gesichtsmaske:</b> für kurze Zeit, kein Aspirationsschutz.</li>
 <li><b>Larynxmaske:</b> sitzt über dem Kehlkopf; schonend, aber kein sicherer Aspirationsschutz.</li>
-<li><b>Endotrachealtubus:</b> liegt in der Luftröhre, der geblockte Cuff dichtet ab. Bester Schutz.</li></ul>
+<li><b>Endotrachealtubus:</b> liegt in der Luftröhre (Trachea), der geblockte Cuff dichtet ab. Bester Schutz.</li></ul>
 <p class="kt"><b>Merke:</b> Narkose = Schlaf + Schmerzfreiheit + bei Bedarf Muskelentspannung. Ein Relaxans allein macht weder schläfrig noch schmerzfrei.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Was macht die Narkose mit dem Körper?</b> Aus jeder Wirkung folgt eine Vorsichtsmaßnahme:</p>
 <table><tr><th>Wirkung</th><th>Gefahr</th><th>Was man deshalb tut</th></tr>
@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Mund öffnen lassen:</b> Weniger als etwa 3 cm (zwei Querfinger) ist ein Warnzeichen.</li>
 <li><b>Mallampati:</b> Patient sitzt, streckt die Zunge heraus, ohne „Aah“. Klasse I: alles sichtbar. Klasse IV: nur harter Gaumen.</li>
 <li><b>Hals:</b> Kopf nach hinten beugen lassen, Abstand Kinn–Schildknorpel messen. Unter 6 cm spricht für schlechte Sicht.</li>
-<li><b>Unterkiefer vorschieben</b> lassen und Zähne ansehen.</li>
+<li><b>Unterkiefer (Mandibula) vorschieben</b> lassen und Zähne ansehen.</li>
 <li><b>Herz und Lunge abhören:</b> ein lautes Systolikum kann eine Aortenstenose sein.</li>
 <li><b>Venen und Rücken</b> ansehen: Zugang möglich? Haut für eine Spinalanästhesie gesund?</li></ol>
 <p>Bart, Adipositas und fehlende Zähne erschweren die <b>Maskenbeatmung</b>, weil die Maske nicht dicht sitzt.</p>
@@ -76,7 +76,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Relaxometrie</b></td><td>Wirkt das Muskelrelaxans noch?</td></tr>
 <tr><td><b>Temperatur</b></td><td>Auskühlung, spät auch maligne Hyperthermie</td></tr></table>
 <p>Vor großen Eingriffen kommen arterielle Druckmessung und zentraler Venenkatheter dazu.</p>
-<p class="kt"><b>Merke:</b> Der Beweis für den Tubus in der Luftröhre ist die CO₂-Kurve über mehrere Atemzüge. Keine Kurve heißt: Der Tubus liegt falsch, bis das Gegenteil bewiesen ist.</p>` },
+<p class="kt"><b>Merke:</b> Der Beweis für den Tubus in der Luftröhre (Trachea) ist die CO₂-Kurve über mehrere Atemzüge. Keine Kurve heißt: Der Tubus liegt falsch, bis das Gegenteil bewiesen ist.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Das ausgeatmete CO₂ steigt, der Puls auch. Sie müssen harmlose von tödlichen Ursachen trennen:</p>
 <table class="mix"><tr><th>Ursache</th><th>Unterscheidendes Merkmal</th><th>Erste Maßnahme</th></tr>
 <tr><td><b>Zu wenig Beatmung</b></td><td>CO₂ sinkt, sobald man mehr beatmet</td><td>Gerät und Tubus prüfen</td></tr>

@@ -47,7 +47,7 @@ STUDY_CONTENT.add({
 <tr><td>Atemfrequenz über 25–30/min oder unter 10/min</td><td>Hohe Atemarbeit oder drohender Atemstillstand</td></tr>
 <tr><td>Stille Lunge</td><td>Fast keine Luft strömt, schlimmer als lautes Giemen</td></tr>
 <tr><td>Schläfrig, verwirrt</td><td>Kohlendioxid steigt oder Sauerstoff fehlt</td></tr>
-<tr><td>Paradoxe Atmung (Bauch zieht sich beim Einatmen ein)</td><td>Zwerchfell erschöpft oder gelähmt</td></tr>
+<tr><td>Paradoxe Atmung (Bauch zieht sich beim Einatmen ein)</td><td>Zwerchfell (Diaphragma) erschöpft oder gelähmt</td></tr>
 <tr><td>Zyanose, Blutdruck unter 90 mmHg systolisch</td><td>Sauerstoffmangel, Schock</td></tr></table>
 <p><b>Chronische Luftnot</b> misst man an der Belastung: beim Herzen mit NYHA I–IV, bei der Lunge mit mMRC.</p>
 <table><tr><th>mMRC</th><th>Atemnot</th></tr>

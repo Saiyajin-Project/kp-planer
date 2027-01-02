@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
 <p>Gefährlich ist der <b>schwere Schub</b>: In wenigen Tagen drohen Megakolon, Darmdurchbruch und Tod.</p>
 <p class="kt"><b>Merke:</b> Drei Fragen: Wie schwer ist der Schub? Ist es eine Infektion? Wirkt das Kortison am dritten Tag?</p>` },
     { h: '2. Grundlagen', html: `<ul><li><b>Weg der Entzündung:</b> Rektum → Sigma → Colon descendens → linke Flexur → Querkolon → rechte Flexur → Colon ascendens → Zökum.</li>
-<li><b>Dickdarm:</b> entzieht dem Stuhl Wasser und Salz.</li>
+<li><b>Dickdarm (Kolon):</b> entzieht dem Stuhl Wasser und Salz.</li>
 <li><b>Rektum:</b> meldet „voll“. Entzündet meldet es das auch bei wenig Inhalt: <b>imperativer Stuhldrang</b> und <b>Tenesmen</b> (schmerzhafter Drang).</li>
 <li><b>Dünndarm:</b> nimmt Nährstoffe auf und bleibt gesund. Daher sind die Patienten meist normal ernährt.</li>
 <li><b>Krypten:</b> Drüsenschläuche der Schleimhaut. Eiter darin heißt <b>Kryptenabszess</b>.</li></ul>
@@ -169,7 +169,7 @@ STUDY_CONTENT.add({
 <li>„Rauchen schützt: empfehlen?“ – Nie.</li></ul>
 <p><b>Dem Patienten erklären:</b> „Ihre Dickdarmschleimhaut ist entzündet und blutet. Ein Zäpfchen bringt das Medikament genau dorthin.“</p>
 <p class="kt"><b>Merke:</b> Erst Ausdehnung und Schweregrad nennen, dann die Therapie.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>5-ASA</dt><dd>5-Aminosalicylsäure (Mesalazin)</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>BSG</dt><dd>Blutkörperchensenkungsgeschwindigkeit</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CMV</dt><dd>Zytomegalievirus</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>ECCO</dt><dd>Europäische Fachgesellschaft für Crohn und Colitis</dd><dt>EHEC</dt><dd>enterohämorrhagische Escherichia coli</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IL</dt><dd>Interleukin</dd><dt>IPAA</dt><dd>ileoanale Pouch-Anastomose</dd><dt>JAK</dt><dd>Januskinase</dd><dt>KG</dt><dd>Körpergewicht</dd><dt>MMX</dt><dd>Tablettenform mit Freisetzung im ganzen Dickdarm</dd><dt>MRCP</dt><dd>Magnetresonanz-Cholangiopankreatikographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>PSC</dt><dd>primär sklerosierende Cholangitis</dd><dt>S1P</dt><dd>Sphingosin-1-Phosphat</dd><dt>TNF</dt><dd>Tumornekrosefaktor</dd><dt>TPMT</dt><dd>Thiopurin-Methyltransferase</dd></dl>` }
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>5-ASA</dt><dd>5-Aminosalicylsäure (Mesalazin)</dd><dt>AP</dt><dd>alkalische Phosphatase</dd><dt>BSG</dt><dd>Blutkörperchensenkungsgeschwindigkeit</dd><dt>CED</dt><dd>chronisch-entzündliche Darmerkrankung</dd><dt>CMV</dt><dd>Zytomegalievirus</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>ECCO</dt><dd>Europäische Fachgesellschaft für Crohn und Colitis</dd><dt>EHEC</dt><dd>enterohämorrhagische Escherichia coli</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>IL</dt><dd>Interleukin</dd><dt>IPAA</dt><dd>ileoanale Pouch-Anastomose</dd><dt>JAK</dt><dd>Januskinase</dd><dt>KG</dt><dd>Körpergewicht</dd><dt>MMX</dt><dd>Tablettenform mit Freisetzung im ganzen Dickdarm (Kolon)</dd><dt>MRCP</dt><dd>Magnetresonanz-Cholangiopankreatikographie</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>PSC</dt><dd>primär sklerosierende Cholangitis</dd><dt>S1P</dt><dd>Sphingosin-1-Phosphat</dd><dt>TNF</dt><dd>Tumornekrosefaktor</dd><dt>TPMT</dt><dd>Thiopurin-Methyltransferase</dd></dl>` }
   ],
   summary: [
     { h: 'Definition & Ätiologie', points: [

@@ -16,7 +16,7 @@ STUDY_CONTENT.add({
 <p>Weil sein <b>Bauchfell</b> (Peritoneum) entzündet ist: eine <b>Peritonitis</b>. Sie kann örtlich begrenzt sein (<b>lokal</b>) oder den ganzen Bauch betreffen (<b>diffus</b>).</p>
 <p><b>Warum wichtig?</b> Aus einem Loch im Darm wird in Stunden eine Sepsis. Bei einer Form rettet die Operation das Leben, bei einer anderen schadet sie.</p>
 <p class="kt"><b>Merke:</b> Peritonitis ist keine fertige Diagnose, sondern ein Alarm. Die wichtigste Frage lautet immer: Gibt es ein Loch oder einen Herd, den die Chirurgie beseitigen muss?</p>` },
-    { h: '2. Grundlagen', html: `<p>Das Bauchfell ist eine dünne, glatte Haut mit etwa der Fläche der Körperoberfläche. Es hat zwei Blätter mit verschiedenen Nerven:</p>
+    { h: '2. Grundlagen', html: `<p>Das Bauchfell (Peritoneum) ist eine dünne, glatte Haut mit etwa der Fläche der Körperoberfläche. Es hat zwei Blätter mit verschiedenen Nerven:</p>
 <table><tr><th></th><th>Viszerales Blatt</th><th>Parietales Blatt</th></tr>
 <tr><td>Lage</td><td>überzieht die Organe</td><td>kleidet die Bauchwand aus</td></tr>
 <tr><td>Nerven</td><td>vegetativ</td><td>somatisch, wie die Haut</td></tr>
@@ -30,14 +30,14 @@ STUDY_CONTENT.add({
 <tr><td><b>Primär</b></td><td>kein Loch; Keime über Darmwand oder Blut, meist in Aszites bei Leberzirrhose (<b>SBP</b>)</td><td>meist eine Art, z. B. E. coli</td><td>Antibiotikum, keine Operation</td></tr>
 <tr><td><b>Sekundär</b> (am häufigsten)</td><td>Loch, Entzündung oder undichte Naht an einem Bauchorgan</td><td>Mischung mit Anaerobiern</td><td>Herdsanierung und Antibiotikum</td></tr>
 <tr><td><b>Tertiär</b></td><td>bleibt bestehen, obwohl der Herd saniert ist; Intensivpatient</td><td>resistente Keime, Candida</td><td>gezieltes Antibiotikum, Intensivtherapie</td></tr></table>
-<p><b>Häufige Ursachen der sekundären Form:</b> durchgebrochener Wurmfortsatz, Ulkus, Divertikel, Gallenblase, Tumor. Nach Operationen eine undichte Darmnaht (Anastomoseninsuffizienz).</p>
+<p><b>Häufige Ursachen der sekundären Form:</b> durchgebrochener Wurmfortsatz (Appendix vermiformis), Ulkus, Divertikel, Gallenblase, Tumor. Nach Operationen eine undichte Darmnaht (Anastomoseninsuffizienz).</p>
 <p><b>Auch ohne Loch:</b> Bei Darmverschluss oder Darminfarkt stirbt die Wand ab, und Keime wandern hindurch (<b>Durchwanderungsperitonitis</b>).</p>
 <p><b>So läuft es ab:</b></p>
-<ol><li>Darminhalt, Säure oder Galle reizt das Bauchfell.</li><li>Gefäße werden undicht: Flüssigkeit und Eiter sammeln sich im Bauch.</li><li>Der Darm stellt seine Bewegung ein: paralytischer Ileus.</li><li>Volumenmangel und Bakterien im Blut führen zu Sepsis und Organversagen.</li></ol>
+<ol><li>Darminhalt, Säure oder Galle reizt das Bauchfell (Peritoneum).</li><li>Gefäße werden undicht: Flüssigkeit und Eiter sammeln sich im Bauch.</li><li>Der Darm stellt seine Bewegung ein: paralytischer Ileus.</li><li>Volumenmangel und Bakterien im Blut führen zu Sepsis und Organversagen.</li></ol>
 <p class="kt"><b>Merke:</b> Primär = ohne Loch, ein Keim, Antibiotikum. Sekundär = Loch oder Herd, Keimgemisch, Operation. Tertiär = bleibt trotz Sanierung, resistente Keime.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
 <tr><td>Starker Dauerschmerz, bei Perforation schlagartig</td><td>parietales Bauchfell ist gereizt</td></tr>
-<tr><td>Liegt still, Beine angezogen, atmet flach</td><td>jede Bewegung zieht am Bauchfell; angezogene Beine entspannen die Bauchdecke</td></tr>
+<tr><td>Liegt still, Beine angezogen, atmet flach</td><td>jede Bewegung zieht am Bauchfell (Peritoneum); angezogene Beine entspannen die Bauchdecke</td></tr>
 <tr><td>Bauchdecke hart</td><td>Schutzreflex der Bauchmuskeln</td></tr>
 <tr><td>Übelkeit, Erbrechen, kein Stuhl, keine Winde</td><td>der Darm ist gelähmt</td></tr>
 <tr><td>Fieber, schneller Puls und Atem, niedriger Blutdruck</td><td>Sepsis und Volumenmangel</td></tr>
@@ -48,7 +48,7 @@ STUDY_CONTENT.add({
     { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum?</th></tr>
 <tr><td>„Kam der Schmerz schlagartig oder langsam?“</td><td>schlagartig: Perforation, Gefäßverschluss</td></tr>
 <tr><td>„Wo hat es begonnen, und wo tut es jetzt weh?“</td><td>der erste Ort zeigt oft den Herd</td></tr>
-<tr><td>„Tut es beim Husten oder Gehen mehr weh?“</td><td>ja: Bauchfell gereizt</td></tr>
+<tr><td>„Tut es beim Husten oder Gehen mehr weh?“</td><td>ja: Bauchfell (Peritoneum) gereizt</td></tr>
 <tr><td>„Wurden Sie vor Kurzem am Bauch operiert oder gespiegelt?“</td><td>undichte Naht, Verletzung bei Koloskopie</td></tr>
 <tr><td>„Haben Sie eine Leberkrankheit oder Bauchwasser?“</td><td>SBP</td></tr>
 <tr><td>„Machen Sie Dialyse über den Bauch? Ist die Flüssigkeit trüb?“</td><td>Peritonitis bei Peritonealdialyse</td></tr>
@@ -58,7 +58,7 @@ STUDY_CONTENT.add({
 <tr><td>„Wann haben Sie zuletzt gegessen? Haben Sie Allergien?“</td><td>Narkose, Antibiotikum, Kontrastmittel</td></tr></table>
 <p>Zum Patienten sagen Sie „Bauchfellentzündung“, nicht „Peritonitis“.</p>
 <p class="kt"><b>Merke:</b> Drei Fragen weisen den Weg: frühere Bauchoperation? Leberkrankheit mit Bauchwasser? Schlagartiger Beginn?</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte zuerst:</b> Puls, Blutdruck, Atemfrequenz, Temperatur, Sättigung, Bewusstsein.</li><li><b>Ansehen:</b> Schonhaltung, geblähter Bauch, Narben, Haut marmoriert?</li><li><b>Husten lassen:</b> „Husten Sie bitte einmal und zeigen Sie, wo es weh tut.“ Das prüft das Bauchfell schonend.</li><li><b>Abhören:</b> Stille passt zur Darmlähmung.</li><li><b>Leicht klopfen:</b> Klopfschmerz zeigt den Reiz ebenso gut wie der Loslassschmerz und tut weniger weh.</li><li><b>Tasten:</b> weit weg vom Schmerz beginnen, warme Hände, Gesicht beobachten.</li><li><b>Bruchpforten, Leiste und Hoden</b> ansehen; rektal nach Schmerz und Blut tasten.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte zuerst:</b> Puls, Blutdruck, Atemfrequenz, Temperatur, Sättigung, Bewusstsein.</li><li><b>Ansehen:</b> Schonhaltung, geblähter Bauch, Narben, Haut marmoriert?</li><li><b>Husten lassen:</b> „Husten Sie bitte einmal und zeigen Sie, wo es weh tut.“ Das prüft das Bauchfell (Peritoneum) schonend.</li><li><b>Abhören:</b> Stille passt zur Darmlähmung.</li><li><b>Leicht klopfen:</b> Klopfschmerz zeigt den Reiz ebenso gut wie der Loslassschmerz und tut weniger weh.</li><li><b>Tasten:</b> weit weg vom Schmerz beginnen, warme Hände, Gesicht beobachten.</li><li><b>Bruchpforten, Leiste und Hoden</b> ansehen; rektal nach Schmerz und Blut tasten.</li></ol>
 <p><b>Abwehrspannung</b> ist unwillkürlich und bleibt, wenn Sie den Patienten ablenken. Spannt er nur aus Angst, wird der Bauch beim Ausatmen weicher.</p>
 <p><b>Fachsprache im Befund:</b> „Abdomen gebläht, diffuse Abwehrspannung, Klopfschmerz in allen vier Quadranten, keine Darmgeräusche über eine Minute.“</p>
 <p class="kt"><b>Merke:</b> Peritonismus = Abwehrspannung plus Klopf- und Loslassschmerz. In allen Quadranten vorhanden heißt das: sofort Chirurgie rufen, noch vor dem Labor.</p>` },
@@ -95,8 +95,8 @@ STUDY_CONTENT.add({
 <tr><td>Ambulant, lokal</td><td>Ceftriaxon 2 g 1×/Tag + Metronidazol 500 mg 3×/Tag</td><td>1–3 Tage</td></tr>
 <tr><td>Ambulant, diffus</td><td>Piperacillin/Tazobactam 4/0,5 g alle 6–8 h; Alternative Ertapenem 1 g 1×/Tag</td><td>4–5 Tage</td></tr>
 <tr><td>Nosokomial oder septischer Schock</td><td>Meropenem 1 g alle 8 h, je nach Risiko plus Linezolid (VRE) oder Echinocandin (Candida)</td><td>7–10 Tage</td></tr></table>
-<p>Die Dauer gilt nur, wenn der Herd beseitigt ist. Vorher fragen: Allergie auf Penicillin? Bei schwerer Reaktion kein Piperacillin, Ersatz mit dem Oberarzt festlegen. Nebenwirkungen: Durchfall bis zu C. difficile, Allergie, Nierenschaden.</p>
-<p><b>3. Herdsanierung:</b> Wurmfortsatz oder Gallenblase entfernen, Ulkus übernähen, kranken Darm resezieren, spülen, Drainagen legen. Ein einzelner Abszess lässt sich oft durch die Haut ableiten.</p>
+<p>Die Dauer gilt nur, wenn der Herd beseitigt ist. Vorher fragen: Allergie auf Penicillin? Bei schwerer Reaktion kein Piperacillin, sondern Ciprofloxacin + Metronidazol; bei Sepsis Meropenem mit dem Oberarzt. Nebenwirkungen: Durchfall bis zu C. difficile, Allergie, Nierenschaden.</p>
+<p><b>3. Herdsanierung:</b> Wurmfortsatz (Appendix vermiformis) oder Gallenblase entfernen, Ulkus übernähen, kranken Darm resezieren, spülen, Drainagen legen. Ein einzelner Abszess lässt sich oft durch die Haut ableiten.</p>
 <p><span class="tag new">NEU</span> Die Surviving Sepsis Campaign (2026) rät bei Sepsis zur Herdsanierung möglichst innerhalb von 6 Stunden nach der Diagnose.</p>
 <p><b>Zweiter Blick:</b> Meist operiert man nur bei Verschlechterung erneut. Geplant ist die zweite Operation nach 24–48 Stunden etwa bei fraglicher Darmdurchblutung.</p>
 <p><b>SBP ist anders:</b> keine Operation. Ceftriaxon 2 g 1×/Tag, dazu Albumin 1,5 g/kg an Tag 1 und 1 g/kg an Tag 3 zum Schutz der Niere. Details im Thema „Leberzirrhose“.</p>
@@ -123,7 +123,7 @@ STUDY_CONTENT.add({
   ],
   summary: [
     { h: 'Definition & Einteilung', points: [
-      'Peritonitis = lokale oder diffuse Entzündung des Bauchfells; diffuse eitrige Peritonitis ist lebensbedrohlich (Sepsis, Multiorganversagen)',
+      'Peritonitis = lokale oder diffuse Entzündung des Bauchfells (Peritoneum); diffuse eitrige Peritonitis ist lebensbedrohlich (Sepsis, Multiorganversagen)',
       'Primäre Peritonitis (ohne Hohlorganverletzung, Erreger hämatogen/translokal): v. a. spontan bakterielle Peritonitis (SBP) bei Aszites/Leberzirrhose, meist Monoinfektion (E. coli, Klebsiellen, Streptokokken); selten tuberkulös, Peritonitis bei Peritonealdialyse',
       'Sekundäre Peritonitis (häufigste Form, etwa 80–90 %): Perforation (Ulkus, Divertikel, Appendix, Gallenblase, Tumor), Durchwanderung (Ileus, Mesenterialischämie, Cholezystitis), postoperativ (Anastomoseninsuffizienz), traumatisch; polymikrobiell (Enterobacterales, Enterokokken, Anaerobier wie Bacteroides)',
       'Tertiäre Peritonitis: persistierende/rezidivierende Peritonitis trotz adäquater Herdsanierung, meist beim Intensivpatienten mit resistenten Erregern (Enterokokken inkl. VRE, Candida, Staphylokokken)',
@@ -226,7 +226,8 @@ STUDY_CONTENT.add({
     'Linezolid': 'Reserveantibiotikum gegen VRE und MRSA. Kann Thrombozyten senken und mit SSRI ein Serotoninsyndrom auslösen, deshalb Blutbild und Medikamentenplan prüfen.',
     'Hohes Laktat': 'Laktat entsteht vor allem, wenn Gewebe zu wenig Sauerstoff bekommt. Über 2 mmol/l ist auffällig, ein fallender Wert zeigt, dass die Behandlung wirkt.',
     'mutmaßlichen Willen': 'Was der Patient wahrscheinlich wollen würde, wenn er sprechen könnte. Hinweise geben frühere Aussagen, Angehörige oder die Patientenverfügung.',
-    'Porphobilinogen': 'Vorstufe des roten Blutfarbstoffs. Im Urin stark erhöht bei der akuten intermittierenden Porphyrie. Die Probe vor Licht schützen.'
+    'Porphobilinogen': 'Vorstufe des roten Blutfarbstoffs. Im Urin stark erhöht bei der akuten intermittierenden Porphyrie. Die Probe vor Licht schützen.',
+    'Meropenem': 'Carbapenem, ein Reserve-Antibiotikum mit sehr breiter Wirkung, auch gegen Anaerobier. Weniger als 1 % der Patienten mit Penicillinallergie reagieren auch darauf. Dosis bei Nierenschwäche senken.'
   },
   flashcards: [
     { q: 'Welche Form der Peritonitis ist am häufigsten?', a: 'Sekundäre Peritonitis (Perforation, Durchwanderung, Anastomoseninsuffizienz).' },
@@ -240,7 +241,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Krankheiten können eine Peritonitis vortäuschen (Pseudoperitonitis)?', a: 'Diabetische Ketoazidose, Addison-Krise, Porphyrie, Hinterwandinfarkt, basale Pneumonie.' },
     { q: 'Wie lange gibt man bei diffuser Peritonitis nach erfolgreicher Herdsanierung Antibiotika?', a: 'Kurz, etwa 4–5 Tage; nosokomial oder im septischen Schock 7–10 Tage.' },
     { q: 'Warum ist der Schmerz bei Reizung des parietalen Bauchfells scharf und genau zu orten?', a: 'Es wird von somatischen Nerven versorgt, das viszerale Blatt dagegen vegetativ (dumpfer Schmerz).' },
-    { q: 'Warum bekommt ein Patient mit Peritonitis einen Volumenmangel, obwohl er nicht blutet?', a: 'Durch die undichten Gefäße des großen Bauchfells treten Liter von Flüssigkeit in den Bauch aus.' },
+    { q: 'Warum bekommt ein Patient mit Peritonitis einen Volumenmangel, obwohl er nicht blutet?', a: 'Durch die undichten Gefäße des großen Bauchfells (Peritoneum) treten Liter von Flüssigkeit in den Bauch aus.' },
     { q: 'Was ist eine Durchwanderungsperitonitis?', a: 'Keime dringen durch eine geschädigte, aber nicht gelochte Darmwand, z. B. bei Ileus oder Darminfarkt.' },
     { q: 'Bei wem fehlt die Abwehrspannung oft trotz Peritonitis?', a: 'Bei alten Menschen, unter Kortison oder Immunsuppression und bei Aszites.' },
     { q: 'Aszites mit mehreren Keimen, niedriger Glukose und hoher LDH: Was bedeutet das?', a: 'Verdacht auf sekundäre Peritonitis durch ein Loch: CT und Chirurgie.' },

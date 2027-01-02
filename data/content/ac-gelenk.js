@@ -11,17 +11,17 @@ STUDY_CONTENT.add({
   sources: ['Amboss-Zusammenfassung S. 443–445', 'Lernkarten S. 216–217', 'Deutsches Ärzteblatt 2019 (Zusammenfassung)', 'Cochrane-Review 2019 (Zusammenfassung)', 'Metaanalyse Rockwood III–V 2026 (Zusammenfassung)'],
   lecture: [
     { h: '1. Einführung', html: `<p>Ein Radfahrer, 28, fliegt über den Lenker und landet auf der rechten Schulter. In der Notaufnahme sehen Sie oben auf der Schulter eine Stufe. Ist die Schulter ausgekugelt? Nein: Hier ist das kleine Gelenk <b>über</b> der Schulter verletzt.</p>
-<p>Das <b>Akromioklavikulargelenk</b> (AC-Gelenk, Schultereckgelenk) verbindet Schulterdach und Schlüsselbein. Bei der <b>AC-Gelenksprengung</b> reißen seine Bänder teilweise oder ganz.</p>
+<p>Das <b>Akromioklavikulargelenk</b> (AC-Gelenk, Schultereckgelenk) verbindet Schulterdach und Schlüsselbein (Clavicula). Bei der <b>AC-Gelenksprengung</b> reißen seine Bänder teilweise oder ganz.</p>
 <ul><li>typisch: junge, sportliche Männer; Rad, Ski, Kontaktsport</li><li>etwa 3–4 Fälle pro 100.000 Einwohner und Jahr</li><li>meist ohne Operation heilbar; die Kunst ist, die instabilen Fälle zu finden</li></ul>
 <p class="kt"><b>Merke:</b> Die AC-Gelenksprengung ist ein Bänderriss zwischen Schulterdach und Schlüsselbein. Das große Schultergelenk steht dabei richtig.</p>` },
     { h: '2. Grundlagen', html: `<p>Das Schlüsselbein (<b>Klavikula</b>) hält den Arm seitlich vom Brustkorb weg. Zwei Bandgruppen sichern sein äußeres Ende:</p>
 <table><tr><th>Bänder</th><th>Verbindung</th><th>Aufgabe</th></tr>
 <tr><td><b>AC-Bänder</b> (Ligg. acromioclavicularia)</td><td>Schulterdach (Akromion) – Klavikula</td><td>verhindern das Verschieben nach vorn und hinten</td></tr>
-<tr><td><b>Korakoklavikuläre Bänder</b> (CC-Bänder): Lig. conoideum, Lig. trapezoideum</td><td>Rabenschnabelfortsatz (Korakoid) – Klavikula</td><td>halten Arm und Schulterblatt am Schlüsselbein, verhindern den Hochstand</td></tr></table>
+<tr><td><b>Korakoklavikuläre Bänder</b> (CC-Bänder): Lig. conoideum, Lig. trapezoideum</td><td>Rabenschnabelfortsatz (Korakoid) – Klavikula</td><td>halten Arm und Schulterblatt (Scapula) am Schlüsselbein, verhindern den Hochstand</td></tr></table>
 <p>Darüber liegt als letzter Halt die <b>Faszie</b> von Delta- und Trapezmuskel.</p>
 <p class="kt"><b>Merke:</b> AC-Bänder sichern vorn und hinten, CC-Bänder sichern oben und unten. Reißen die CC-Bänder, entsteht die Stufe.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Der Unfall:</b> Der Arm liegt am Körper an (adduziert), die Schulter trifft auf den Boden. Das Schulterdach wird nach unten geschlagen, das Schlüsselbein bleibt oben. Zuerst reißen die AC-Bänder, bei mehr Kraft die CC-Bänder, zuletzt die Faszie.</p>
-<p><b>Warum steht das Schlüsselbein hoch?</b> Eigentlich sinkt der Arm mit dem Schulterblatt durch sein Gewicht nach unten. Der Trapezmuskel hält das Schlüsselbein oben.</p>
+<p><b>Warum steht das Schlüsselbein hoch?</b> Eigentlich sinkt der Arm mit dem Schulterblatt (Scapula) durch sein Gewicht nach unten. Der Trapezmuskel hält das Schlüsselbein oben.</p>
 <p><b>Einteilung:</b> Tossy kennt drei Grade, Rockwood sechs Typen. I bis III sind gleich.</p>
 <table><tr><th>Rockwood</th><th>Was ist kaputt?</th><th>Stellung der Klavikula</th></tr>
 <tr><td><b>I</b></td><td>AC-Bänder gezerrt</td><td>normal</td></tr>
@@ -35,14 +35,14 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum</th></tr>
 <tr><td>Schmerz genau auf dem Schultereck</td><td>Das Gelenk liegt direkt unter der Haut.</td></tr>
 <tr><td>Schwellung, Bluterguss</td><td>Bänder und kleine Gefäße sind gerissen.</td></tr>
-<tr><td><b>Stufe</b></td><td>Der Arm sinkt ab, das Schlüsselbein bleibt oben.</td></tr>
+<tr><td><b>Stufe</b></td><td>Der Arm sinkt ab, das Schlüsselbein (Clavicula) bleibt oben.</td></tr>
 <tr><td>Schmerz beim Heben über 90° und beim Griff zur Gegenschulter</td><td>Dabei wird das AC-Gelenk gedreht und zusammengepresst.</td></tr>
 <tr><td>Schonhaltung: Die gesunde Hand trägt den Arm</td><td>Das nimmt das Gewicht von den Bändern.</td></tr></table>
 <p>Bei Typ I fehlt die Stufe. Bei Typ IV kann sie klein sein, weil das Schlüsselbein nach hinten ausweicht. Die Schmerzen sind dann oft auffallend stark.</p>
 <p class="kt"><b>Merke:</b> Sturz auf die Schulter, Punktschmerz am Schultereck und eine Stufe: Denken Sie an die AC-Gelenksprengung.</p>` },
     { h: '5. Anamnese', html: `<p>Zuerst Schmerzmittel und Armschlinge, dann in Ruhe fragen:</p>
 <table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
-<tr><td>„Wie genau sind Sie gefallen? Lag der Arm am Körper?“</td><td>Direkt auf die Schulter: AC-Gelenk oder Schlüsselbein</td></tr>
+<tr><td>„Wie genau sind Sie gefallen? Lag der Arm am Körper?“</td><td>Direkt auf die Schulter: AC-Gelenk oder Schlüsselbein (Clavicula)</td></tr>
 <tr><td>„Zeigen Sie bitte mit einem Finger, wo es am meisten wehtut.“</td><td>Schultereck, Schlüsselbein oder tiefes Gelenk</td></tr>
 <tr><td>„Kribbelt der Arm? Ist die Hand kalt oder schwach?“</td><td>Nerven- oder Gefäßschaden</td></tr>
 <tr><td>„Sind Sie auf den Kopf gefallen? Bekommen Sie schlecht Luft?“</td><td>Kopf-, Hals- oder Brustkorbverletzung</td></tr>
@@ -52,12 +52,12 @@ STUDY_CONTENT.add({
 <tr><td>„Nehmen Sie Blutverdünner? Haben Sie Allergien? Wann haben Sie zuletzt gegessen?“</td><td>Schmerzmittel, mögliche Operation</td></tr></table>
 <p class="kt"><b>Merke:</b> Unfallhergang, Beruf, Sport und dominante Hand gehören in die Akte. Bei Typ III hängt die Behandlung davon ab.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<p>Der Patient sitzt oder steht mit freiem Oberkörper. Sie vergleichen immer beide Seiten.</p>
-<ol><li><b>Ansehen:</b> Stufe, Bluterguss, Schürfwunde. Auch von oben und hinten schauen, sonst übersehen Sie Typ IV.</li><li><b>Tasten:</b> vom Brustbein das ganze Schlüsselbein entlang bis zum Schulterdach, dann das Korakoid. Schmerz am Schaft spricht für einen Bruch.</li><li><b>Klaviertastenphänomen:</b> Eine Hand stützt den Ellenbogen, ein Finger drückt das Schlüsselbein sanft herunter. Federt es zurück, sind die CC-Bänder gerissen.</li><li><b>Horizontale Stabilität:</b> das Schlüsselbeinende vorsichtig nach vorn und hinten schieben.</li><li><b>Cross-Body-Test:</b> Arm vor der Brust zur Gegenseite führen. Schmerz am Schultereck ist positiv.</li><li><b>pDMS</b> (periphere Durchblutung, Motorik, Sensibilität): Radialispuls, Handkraft, Gefühl an Hand und äußerem Oberarm.</li></ol>
+<ol><li><b>Ansehen:</b> Stufe, Bluterguss, Schürfwunde. Auch von oben und hinten schauen, sonst übersehen Sie Typ IV.</li><li><b>Tasten:</b> vom Brustbein (Sternum) das ganze Schlüsselbein (Clavicula) entlang bis zum Schulterdach, dann das Korakoid. Schmerz am Schaft spricht für einen Bruch.</li><li><b>Klaviertastenphänomen:</b> Eine Hand stützt den Ellenbogen, ein Finger drückt das Schlüsselbein sanft herunter. Federt es zurück, sind die CC-Bänder gerissen.</li><li><b>Horizontale Stabilität:</b> das Schlüsselbeinende vorsichtig nach vorn und hinten schieben.</li><li><b>Cross-Body-Test:</b> Arm vor der Brust zur Gegenseite führen. Schmerz am Schultereck ist positiv.</li><li><b>pDMS</b> (periphere Durchblutung, Motorik, Sensibilität): Radialispuls, Handkraft, Gefühl an Hand und äußerem Oberarm.</li></ol>
 <p>Die Tests nur so weit führen, wie der Schmerz es erlaubt. Bei einem sichtbaren Bruch lassen Sie sie weg.</p>
 <p class="kt"><b>Merke:</b> Klaviertaste positiv heißt: AC- und CC-Bänder gerissen, also mindestens Rockwood III. pDMS immer mit Uhrzeit dokumentieren.</p>` },
     { h: '7. Diagnostik', html: `<p>Sie melden das <b>Röntgen</b> direkt aus der Notaufnahme an. Vorher: Schmerzmittel geben und bei Frauen nach einer Schwangerschaft fragen.</p>
 <table><tr><th>Aufnahme</th><th>Was sie zeigt</th></tr>
-<tr><td><b>a.p.</b> (von vorn), am besten als Zanca-Aufnahme</td><td>Hochstand, Gelenkspalt, Bruch am äußeren Schlüsselbein</td></tr>
+<tr><td><b>a.p.</b> (von vorn), am besten als Zanca-Aufnahme</td><td>Hochstand, Gelenkspalt, Bruch am äußeren Schlüsselbein (Clavicula)</td></tr>
 <tr><td><b>Panorama</b> beider AC-Gelenke</td><td>CC-Abstand im Seitenvergleich</td></tr>
 <tr><td><b>axial</b> oder Alexander-Aufnahme</td><td>Verschiebung nach hinten: Typ IV, Typ IIIB</td></tr></table>
 <p><b>Gewichte in den Händen</b> stehen noch in alten Büchern. Sie tun weh und ändern die Behandlung kaum, deshalb lässt man sie weg.</p>
@@ -215,7 +215,7 @@ STUDY_CONTENT.add({
     { q: 'Mit welcher Röntgenaufnahme erkennt man eine AC-Gelenksprengung Rockwood IV?', a: 'Axiale (bzw. Alexander-)Aufnahme.' },
     { q: 'Welche Bänder verhindern am AC-Gelenk den Hochstand der Klavikula?', a: 'Die CC-Bänder: Lig. conoideum und Lig. trapezoideum.' },
     { q: 'Gegen welche Verschiebung der Klavikula sichern die AC-Bänder vor allem?', a: 'Gegen das Verschieben der Klavikula nach vorn und hinten.' },
-    { q: 'Warum entsteht bei einer AC-Gelenksprengung Rockwood III eine Stufe?', a: 'AC- und CC-Bänder sind gerissen. Der Arm sinkt mit dem Schulterblatt ab, die Klavikula bleibt oben.' },
+    { q: 'Warum entsteht bei einer AC-Gelenksprengung Rockwood III eine Stufe?', a: 'AC- und CC-Bänder sind gerissen. Der Arm sinkt mit dem Schulterblatt (Scapula) ab, die Klavikula bleibt oben.' },
     { q: 'Was unterscheidet bei der AC-Gelenksprengung die Typen Rockwood IIIA und IIIB?', a: 'IIIA ist nach vorn und hinten stabil, IIIB ist auch horizontal instabil.' },
     { q: 'Bis wann operiert man eine frische AC-Gelenksprengung?', a: 'Innerhalb von etwa drei Wochen, solange die Bänder noch gut heilen.' },
     { q: 'Was braucht man bei der Operation einer alten AC-Instabilität zusätzlich?', a: 'Ein Sehnentransplantat, weil die alten Bänder nicht mehr zusammenheilen.' },
@@ -227,7 +227,7 @@ STUDY_CONTENT.add({
     { q: 'Wie klassifizieren Sie die AC-Gelenkverletzung?', a: 'Gebräuchlich sind die Einteilungen nach Tossy und nach Rockwood. Bei Typ I sind die Bänder nur gezerrt, bei Typ II ist das akromioklavikuläre Band gerissen und die coracoclaviculären Bänder sind gedehnt, bei Typ III sind beide Bandkomplexe gerissen mit Luxation um etwa eine Schaftbreite. Rockwood ergänzt Typ IV mit dorsaler Dislokation in den Trapezius, Typ V mit starker kranialer Dislokation und Fasziendestruktion und Typ VI mit Dislokation unter Akromion oder Korakoid. Typ III wird heute zusätzlich in stabile IIIA- und instabile IIIB-Verletzungen unterteilt.' },
     { q: 'Wann operieren Sie eine AC-Gelenksprengung?', a: 'Eine klare Operationsindikation besteht bei Rockwood IV, V und VI. Bei Typ III operiere ich vor allem junge Überkopfsportler oder Schwerarbeiter sowie horizontal instabile IIIB-Verletzungen, ansonsten beginne ich konservativ. Persistieren die Beschwerden nach etwa drei Monaten, kann sekundär stabilisiert werden. Verfahren der Wahl sind arthroskopisch gestützte coracoclaviculäre Faden-Button-Systeme oder eine Hakenplatte, die später entfernt wird.' },
     { q: 'Wie prüfen Sie das Klaviertastenphänomen, und was bedeutet es?', a: 'Ich erkläre dem Patienten den Test und gebe vorher ein Schmerzmittel. Mit einer Hand stütze ich den Ellenbogen, mit einem Finger der anderen Hand drücke ich das hochstehende äußere Schlüsselbeinende vorsichtig nach unten. Federt es beim Loslassen wieder hoch, ist der Test positiv. Das bedeutet, dass AC- und CC-Bänder gerissen sind, also mindestens Tossy oder Rockwood III. Auch eine laterale Klavikulafraktur mit Bandriss kann so aussehen, deshalb brauche ich immer ein Röntgenbild.' },
-    { q: 'Ein 35-jähriger Büroangestellter mit einer AC-Gelenksprengung Rockwood III fragt: „Muss ich operiert werden?“ Wie klären Sie ihn auf?', a: 'Ich sage ihm zuerst: „Nein, Sie müssen nicht. Beide Wege sind möglich.“ Studien zeigen nach einem Jahr eine ähnlich gute Funktion mit und ohne Operation, und ohne Operation ist man in den ersten Wochen oft schneller wieder beweglich. Der Nachteil ist, dass eine sichtbare Stufe bleibt und manche Patienten später doch operiert werden. Die Operation stellt das Schlüsselbein besser ein, hat aber Risiken wie Infektion, Materialprobleme und erneuten Hochstand. Bei ihm empfehle ich zunächst Schlinge und Physiotherapie und beurteile die Schulter nach etwa drei Wochen neu, damit eine Operation noch gut möglich wäre. Die Entscheidung bespreche ich mit dem Oberarzt und dokumentiere das Gespräch.' },
+    { q: 'Ein 35-jähriger Büroangestellter mit einer AC-Gelenksprengung Rockwood III fragt: „Muss ich operiert werden?“ Wie klären Sie ihn auf?', a: 'Ich sage ihm zuerst: „Nein, Sie müssen nicht. Beide Wege sind möglich.“ Studien zeigen nach einem Jahr eine ähnlich gute Funktion mit und ohne Operation, und ohne Operation ist man in den ersten Wochen oft schneller wieder beweglich. Der Nachteil ist, dass eine sichtbare Stufe bleibt und manche Patienten später doch operiert werden. Die Operation stellt das Schlüsselbein (Clavicula) besser ein, hat aber Risiken wie Infektion, Materialprobleme und erneuten Hochstand. Bei ihm empfehle ich zunächst Schlinge und Physiotherapie und beurteile die Schulter nach etwa drei Wochen neu, damit eine Operation noch gut möglich wäre. Die Entscheidung bespreche ich mit dem Oberarzt und dokumentiere das Gespräch.' },
     { q: 'Welche Differenzialdiagnosen haben Sie bei Schulterschmerz nach Sturz, und wie grenzen Sie sie ab?', a: 'Am wichtigsten sind AC-Gelenksprengung, Klavikulafraktur, Schulterluxation, Oberarmkopffraktur und Riss der Rotatorenmanschette. Eine Stufe auf dem Schultereck spricht für AC-Gelenk oder laterale Klavikula, eine Delle unter dem Schulterdach mit federnd fixiertem Arm für die Luxation. Das Röntgen in zwei Ebenen trennt Bruch, Luxation und AC-Verletzung. Kann der Patient bei unauffälligem Röntgen den Arm aktiv nicht heben, aber ich kann ihn passiv heben, denke ich an die Rotatorenmanschette und veranlasse eine Sonographie oder ein MRT. Bei jedem Patienten prüfe ich pDMS und nach schwerem Sturz auch Kopf, Halswirbelsäule und Brustkorb.' }
   ],
   fall: {

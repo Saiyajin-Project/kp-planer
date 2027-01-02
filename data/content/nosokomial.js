@@ -150,7 +150,7 @@ STUDY_CONTENT.add({
 <li>Breites Antibiotikum <b>innerhalb einer Stunde</b>, bei MRSA-Risiko mit Vancomycin.</li>
 <li><b>ZVK entfernen,</b> Oberarzt und Intensivstation informieren.</li></ol>
 <table><tr><th>Komplikation</th><th>Erkennen</th><th>Handeln</th></tr>
-<tr><td><b>Endokarditis</b></td><td>S. aureus im Blut, neues Herzgeräusch</td><td>Herzecho durch die Speiseröhre</td></tr>
+<tr><td><b>Endokarditis</b></td><td>S. aureus im Blut, neues Herzgeräusch</td><td>Herzecho durch die Speiseröhre (Ösophagus)</td></tr>
 <tr><td><b>Streuherde</b></td><td>Rückenschmerz, Gelenkschwellung</td><td>MRT, Punktion</td></tr>
 <tr><td><b>Platzbauch</b> (offene Faszie)</td><td>Plötzlich viel rosa Flüssigkeit aus der Bauchwunde</td><td>Steril feucht abdecken, sofort Operation</td></tr>
 <tr><td><b>Nekrotisierende Fasziitis</b></td><td>Schmerz viel stärker als der Befund</td><td>Sofort Chirurgie</td></tr>

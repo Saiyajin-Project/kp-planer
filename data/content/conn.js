@@ -49,7 +49,7 @@ STUDY_CONTENT.add({
 <tr><td>Blutdruck nach 5 Minuten Sitzen, passende Manschette, einmal an beiden Armen</td><td>sichert den Wert; Seitenunterschied spricht für ein Gefäßproblem</td></tr>
 <tr><td>Puls eine Minute tasten</td><td>unregelmäßig = Vorhofflimmern oder Extrasystolen</td></tr>
 <tr><td>Kraft: aus der Hocke aufstehen lassen; Reflexe prüfen</td><td>schwach = Hypokaliämie</td></tr>
-<tr><td>Schienbein 5–10 Sekunden drücken</td><td>keine Delle passt zum Conn-Syndrom; Ödeme sprechen eher für die sekundäre Form</td></tr>
+<tr><td>Schienbein (Tibia) 5–10 Sekunden drücken</td><td>keine Delle passt zum Conn-Syndrom; Ödeme sprechen eher für die sekundäre Form</td></tr>
 <tr><td>Bauch neben dem Nabel abhören</td><td>Strömungsgeräusch = Nierenarterienstenose</td></tr>
 <tr><td>Haut und Körperform ansehen</td><td>breite rote Streifen, Vollmondgesicht = Cushing-Syndrom</td></tr></table>
 <p class="kt"><b>Merke:</b> Der typische Befund ist unscheinbar: hoher Blutdruck ohne Ödeme. Die Untersuchung sucht vor allem Organschäden und andere Ursachen.</p>` },

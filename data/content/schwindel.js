@@ -86,7 +86,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte und Blutzucker</b>, dann Blutdruck im Liegen und Stehen (<b>Schellong</b>). Grund: Kreislauf und Unterzucker sind schnell erkannt.</li>
 <li><b>Neurostatus:</b> Augenbewegung, Gesicht, Sprache, Arme, Beine, Finger-Nase-Versuch.</li>
 <li><b>Stehen und Gehen:</b> Wer nicht frei sitzen oder stehen kann, hat eher eine zentrale Ursache.</li>
-<li><b>Ohr:</b> Trommelfell und Bläschen ansehen (Herpes zoster), Hören mit Fingerreiben prüfen.</li></ol>
+<li><b>Ohr:</b> Trommelfell (Membrana tympani) und Bläschen ansehen (Herpes zoster), Hören mit Fingerreiben prüfen.</li></ol>
 <p><b>HINTS plus Hörtest</b> – nur bei <i>anhaltendem</i> Schwindel mit Nystagmus:</p>
 <table><tr><th>Test und Durchführung</th><th>Peripher</th><th>Zentral verdächtig</th></tr>
 <tr><td><b>Kopfimpulstest:</b> Patient fixiert Ihre Nase, Sie drehen den Kopf ruckartig 10–20°</td><td>Augen springen nach (krankhaft)</td><td><b>normal</b>, kein Rucken</td></tr>

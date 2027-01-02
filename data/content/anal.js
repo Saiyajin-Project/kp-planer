@@ -73,7 +73,7 @@ STUDY_CONTENT.add({
 <tr><td>Analvenenthrombose</td><td>plötzlich, bläulicher praller Knoten, kein Fieber</td></tr>
 <tr><td>Morbus Crohn</td><td>mehrere oder komplexe Fisteln, Durchfall, Gewichtsverlust</td></tr>
 <tr><td>Acne inversa</td><td>Knoten und Gänge auch in Achsel und Leiste, keine Verbindung zum Analkanal</td></tr>
-<tr><td>Pilonidalsinus</td><td>Öffnung in der Gesäßfalte über dem Steißbein, oft Haare</td></tr>
+<tr><td>Pilonidalsinus</td><td>Öffnung in der Gesäßfalte über dem Steißbein (Os coccygis), oft Haare</td></tr>
 <tr><td>Syphilis, Herpes</td><td>derbes, wenig schmerzhaftes Geschwür; oder Bläschen mit starkem Brennen</td></tr>
 <tr><td><b>Fournier-Gangrän</b></td><td>Schmerz viel stärker als der Befund, Haut livide oder schwarz, Knistern, Schock</td></tr></table>
 <p class="kt"><b>Merke:</b> Heilt eine „Fissur“ trotz richtiger Therapie nicht, war es vielleicht keine. Dann Biopsie und Suche nach Crohn, Infektion und Krebs.</p>` },

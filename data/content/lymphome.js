@@ -16,7 +16,7 @@ STUDY_CONTENT.add({
     { h: '1. Einführung', html: `<p>Frau K., 27, tastet seit sechs Wochen einen Knoten am Hals. Er tut nicht weh. „Dann ist es wohl nichts Schlimmes?“, fragt sie. Genau das ist der Irrtum.</p>
 <ul><li><b>Lymphome</b> sind Krebs der Lymphozyten. Er wächst meist in Lymphknoten, aber auch in Milz, Magen, Haut oder Gehirn.</li><li><b>Hodgkin-Lymphom (HL):</b> oft junge Erwachsene, über 80 % werden geheilt.</li><li><b>Non-Hodgkin-Lymphome (NHL):</b> alle anderen, viel häufiger, eher im höheren Alter.</li></ul>
 <p class="kt"><b>Merke:</b> Schmerzloser, derber Lymphknoten über 4 Wochen ohne Infekt = Lymphomverdacht, bis die Gewebeprobe das Gegenteil zeigt.</p>` },
-    { h: '2. Grundlagen', html: `<ul><li><b>B-Zellen</b> bilden Antikörper (Merkmal CD20), <b>T-Zellen</b> steuern die Abwehr und töten kranke Zellen (Merkmal CD3).</li><li>Im Lymphknoten lernen B-Zellen, Erreger zu erkennen. Dabei bauen sie ihre Gene um. Hier passieren leicht Fehler.</li><li><b>Das Zwerchfell</b> ist die Grenze für die Stadien: Knoten darüber (Hals, Achsel, Mediastinum) oder darunter (Bauch, Leiste).</li><li><b>Milz, Thymus und Rachenmandeln</b> zählen als lymphatisch, Leber, Lunge und Knochenmark nicht.</li></ul>
+    { h: '2. Grundlagen', html: `<ul><li><b>B-Zellen</b> bilden Antikörper (Merkmal CD20), <b>T-Zellen</b> steuern die Abwehr und töten kranke Zellen (Merkmal CD3).</li><li>Im Lymphknoten lernen B-Zellen, Erreger zu erkennen. Dabei bauen sie ihre Gene um. Hier passieren leicht Fehler.</li><li><b>Das Zwerchfell</b> (Diaphragma) ist die Grenze für die Stadien: Knoten darüber (Hals, Achsel, Mediastinum) oder darunter (Bauch, Leiste).</li><li><b>Milz, Thymus und Rachenmandeln</b> zählen als lymphatisch, Leber, Lunge und Knochenmark nicht.</li></ul>
 <p>Warum schwillt ein Knoten? Beim Infekt vermehren sich viele verschiedene Abwehrzellen, die Kapsel spannt und schmerzt. Beim Lymphom vermehrt sich langsam <b>ein</b> Klon, meist ohne Schmerz.</p>
 <p class="kt"><b>Merke:</b> Infekt: weich, verschieblich, schmerzhaft, kurz. Lymphom: derb, verbacken, schmerzlos, bleibt oder wächst.</p>` },
     { h: '3. Krankheitsverständnis', html: `<ul><li><b>Hodgkin:</b> Wenige kranke B-Zellen (<b>Reed-Sternberg-Zellen</b>, CD30+, CD15+) locken Massen gesunder Entzündungszellen an. Deren Botenstoffe machen Fieber, Schweiß und Juckreiz.</li><li><b>NHL:</b> Ein Gen gerät durch eine Translokation unter Dauerstrom. Je nach Gen stirbt die Zelle nicht mehr (langsam) oder teilt sich ständig (schnell).</li><li><b>Risikofaktoren:</b> EBV, HIV, Immunsuppression, <i>Helicobacter pylori</i> (Magen), frühere Chemotherapie oder Bestrahlung.</li></ul>
@@ -31,7 +31,7 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum</th></tr>
 <tr><td>schmerzloser Knoten, meist Hals</td><td>Tumorzellen und Begleitzellen füllen den Knoten</td></tr>
 <tr><td><b>B-Symptome:</b> Fieber &gt; 38 °C, nasser Nachtschweiß, &gt; 10 % Gewichtsverlust in 6 Monaten</td><td>Botenstoffe des Tumors</td></tr>
-<tr><td>Reizhusten, Atemnot, Halsvenen gestaut</td><td>Tumor im Mediastinum drückt auf Bronchien und obere Hohlvene</td></tr>
+<tr><td>Reizhusten, Atemnot, Halsvenen gestaut</td><td>Tumor im Mediastinum drückt auf Bronchien und obere Hohlvene (V. cava superior)</td></tr>
 <tr><td>Juckreiz, Alkoholschmerz im Knoten, Pel-Ebstein-Fieber</td><td>typisch, aber selten bei Hodgkin</td></tr>
 <tr><td>Blässe, Blutung, Infekte</td><td>Knochenmark verdrängt (eher NHL)</td></tr>
 <tr><td>Magenschmerz, Hautknoten, Lähmung</td><td>Befall außerhalb der Lymphknoten (eher NHL)</td></tr></table>
@@ -46,13 +46,13 @@ STUDY_CONTENT.add({
 <tr><td>„Nehmen Sie Cortison?“</td><td>kann die Gewebeprobe verfälschen</td></tr>
 <tr><td>„Wünschen Sie sich Kinder?“</td><td>Fertilität vor Chemotherapie sichern</td></tr></table>
 <p class="kt"><b>Merke:</b> Immer alle drei B-Symptome einzeln abfragen: Fieber, Nachtschweiß, Gewicht. Sie verändern das Stadium und oft die Therapie.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Alle Lymphknotenstationen</b>, beide Seiten im Vergleich, mit kreisenden Fingerkuppen: vor und hinter dem Ohr, Kiefer, Hals, <b>über dem Schlüsselbein</b>, Achseln, Leisten.</li><li><b>Beschreiben:</b> Größe in cm, weich oder derb, verschieblich oder verbacken, schmerzhaft?</li><li><b>Milz und Leber</b> tasten.</li><li><b>Mund und Rachen</b> ansehen: Mandeln einseitig groß?</li><li><b>Mediastinum:</b> gestaute Halsvenen, geschwollenes Gesicht, Stridor?</li><li><b>Haut:</b> Petechien, Kratzspuren. <b>Nervensystem:</b> Kraft und Gefühl in den Beinen.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Alle Lymphknotenstationen</b>, beide Seiten im Vergleich, mit kreisenden Fingerkuppen: vor und hinter dem Ohr, Kiefer, Hals, <b>über dem Schlüsselbein</b> (Clavicula), Achseln, Leisten.</li><li><b>Beschreiben:</b> Größe in cm, weich oder derb, verschieblich oder verbacken, schmerzhaft?</li><li><b>Milz und Leber</b> tasten.</li><li><b>Mund und Rachen</b> ansehen: Mandeln einseitig groß?</li><li><b>Mediastinum:</b> gestaute Halsvenen, geschwollenes Gesicht, Stridor?</li><li><b>Haut:</b> Petechien, Kratzspuren. <b>Nervensystem:</b> Kraft und Gefühl in den Beinen.</li></ol>
 <p>So dokumentieren Sie: „Links supraklavikulär 3 cm großer, derber, nicht druckschmerzhafter, schlecht verschieblicher Lymphknoten.“</p>
 <p class="kt"><b>Merke:</b> Knoten über dem Schlüsselbein sind immer verdächtig, denn dort münden Lymphwege aus Brust und Bauch. Sie müssen abgeklärt werden.</p>` },
     { h: '7. Diagnostik', html: `<ol><li><b>Labor:</b> Differenzialblutbild, BSG, LDH, Harnsäure, Leber, Niere; HIV, Hepatitis B und C; je nach Bild EBV.</li><li><b>Sonografie</b> der Knoten und des Bauchs, Röntgen-Thorax.</li><li><b>Beweis: ganzen Lymphknoten entfernen</b> (Exstirpation). Die Pathologie braucht den Aufbau des Knotens und färbt Merkmale an. Feinnadelpunktion reicht nicht.</li><li><b>Stadium: PET-CT.</b> Lymphomzellen verbrauchen viel Zucker und leuchten. Ist es beim Hodgkin im Mark unauffällig, entfällt die Knochenmarkbiopsie.</li><li><b>Organe vor Therapie prüfen:</b> EKG, Echokardiografie, Lungenfunktion, TSH, Schwangerschaftstest.</li></ol>
 <table><tr><th>Stadium (Ann Arbor)</th><th>Befall</th></tr>
 <tr><td>I</td><td>eine Lymphknotenregion</td></tr>
-<tr><td>II</td><td>mindestens zwei Regionen auf <b>einer</b> Seite des Zwerchfells</td></tr>
+<tr><td>II</td><td>mindestens zwei Regionen auf <b>einer</b> Seite des Zwerchfells (Diaphragma)</td></tr>
 <tr><td>III</td><td><b>beide</b> Seiten des Zwerchfells (Milz zählt mit)</td></tr>
 <tr><td>IV</td><td>verstreuter Organbefall: Leber, Knochenmark, Lunge</td></tr></table>
 <p>Zusätze: <b>A</b> ohne, <b>B</b> mit B-Symptomen, <b>E</b> begrenzter Befall außerhalb der Lymphknoten.</p>
@@ -66,7 +66,7 @@ STUDY_CONTENT.add({
 <tr><td>HIV-Infektion</td><td>viele Regionen betroffen, Risikoanamnese, Test positiv</td></tr>
 <tr><td>Lymphknotentuberkulose</td><td>verbacken, manchmal eitrige Fistel; Granulome mit Nekrose, Erregernachweis</td></tr>
 <tr><td>Sarkoidose</td><td>Lungenhilus <b>beidseits</b>, Granulome ohne Nekrose</td></tr>
-<tr><td>Metastase</td><td>steinhart, Raucher oder Tumoranamnese; links über dem Schlüsselbein: Bauchtumor suchen</td></tr>
+<tr><td>Metastase</td><td>steinhart, Raucher oder Tumoranamnese; links über dem Schlüsselbein (Clavicula): Bauchtumor suchen</td></tr>
 <tr><td>CLL</td><td>hohe Lymphozyten im Blut, älterer Patient, symmetrische Knoten</td></tr></table>
 <p class="kt"><b>Merke:</b> Fieber, Nachtschweiß und Gewichtsverlust passen auch zu Tuberkulose, HIV und Endokarditis. Erst die Histologie entscheidet.</p>` },
     { h: '9. Therapie', html: `<p><b>Hodgkin: immer mit Ziel Heilung.</b> Stadium plus Risikofaktoren ergeben drei Gruppen. Risikofaktoren: großer Mediastinaltumor (≥ ⅓ des Thorax), Befall außerhalb der Lymphknoten, hohe BSG, mindestens 3 Areale.</p>
@@ -252,7 +252,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Zellen sind beweisend (pathognomonisch) für das Hodgkin-Lymphom?', a: 'Einkernige Hodgkin- und mehrkernige Reed-Sternberg-Zellen (CD30+, CD15+).' },
     { q: 'Was ist der häufigste Subtyp des klassischen Hodgkin-Lymphoms?', a: 'Nodulär-sklerosierender Typ.' },
     { q: 'Wie wird ein Lymphom diagnostisch gesichert?', a: 'Exstirpation eines ganzen Lymphknotens mit Histologie und Immunhistochemie.' },
-    { q: 'Was bedeutet Stadium III nach Ann Arbor bei einem Lymphom?', a: 'Lymphknotenbefall auf beiden Seiten des Zwerchfells.' },
+    { q: 'Was bedeutet Stadium III nach Ann Arbor bei einem Lymphom?', a: 'Lymphknotenbefall auf beiden Seiten des Zwerchfells (Diaphragma).' },
     { q: 'Welche Medikamente gehören zum ABVD-Schema beim Hodgkin-Lymphom?', a: 'Doxorubicin (Adriamycin), Bleomycin, Vinblastin, Dacarbazin.' },
     { q: 'Was ist die Standardtherapie des diffus großzelligen B-Zell-Lymphoms (DLBCL)?', a: '6 Zyklen R-CHOP: Rituximab, Cyclophosphamid, Doxorubicin, Vincristin, Prednison.' },
     { q: 'Welche Translokation ist typisch für das follikuläre Lymphom?', a: 't(14;18) mit BCL2-Überexpression.' },

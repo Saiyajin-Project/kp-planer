@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
 <p><b>Danach, bei der U1:</b> von Kopf bis Fuß, warm und mit den Eltern.</p>
 <ul><li><b>Maße:</b> Gewicht, Länge, Kopfumfang, Reifezeichen.</li>
 <li><b>Kopf und Mund:</b> Geburtsgeschwulst, Gaumenspalte (Gaumen ansehen und tasten).</li>
-<li><b>Schlüsselbein:</b> Knirschen spricht für einen Bruch bei schwerer Geburt.</li>
+<li><b>Schlüsselbein (Clavicula):</b> Knirschen spricht für einen Bruch bei schwerer Geburt.</li>
 <li><b>Herz, Lunge, Leistenpulse:</b> Schwache Leistenpulse sprechen für eine Aortenisthmusstenose.</li>
 <li><b>Nabel:</b> zwei Arterien, eine Vene.</li>
 <li><b>After, Genitale, Rücken, Füße:</b> Fehlbildungen sieht man nur, wenn man hinschaut.</li></ul>
@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
     { h: '9. Therapie', html: `<p><b>Gesundes Kind:</b> abtrocknen, nasse Tücher weg, Mütze, Haut an Haut auf die Mutter, zudecken. Abnabeln frühestens nach 60 Sekunden, weil so mehr Blut aus der Plazenta ankommt.</p>
 <p><b>Kind atmet nicht oder Puls unter 100/min</b> (ERC 2025):</p>
 <ol><li><b>Uhr starten, Hilfe rufen.</b> Innerhalb von 30 Sekunden abnabeln, Wärmelampe, reiben.</li>
-<li><b>Kopf in Neutralposition</b>, Unterkiefer nach vorn. Überstrecken knickt den weichen Atemweg ab.</li>
+<li><b>Kopf in Neutralposition</b>, Unterkiefer (Mandibula) nach vorn. Überstrecken knickt den weichen Atemweg ab.</li>
 <li><b>5 Blähbeatmungen</b>, je 2–3 Sekunden, 30 cmH₂O, möglichst in der ersten Minute. Reifes Kind: Raumluft.</li>
 <li><b>Hebt sich der Brustkorb?</b> Wenn nicht: Maske und Kopf korrigieren, zu zweit halten, dann Druck erhöhen, wiederholen.</li>
 <li><b>Weiter beatmen</b> mit 30/min. Alle 30 Sekunden Puls und Atmung prüfen.</li>

@@ -80,7 +80,7 @@ STUDY_CONTENT.add({
 <li><b>Herz:</b> Spitzenstoß nach links unten verlagert, 3. Herzton, Holosystolikum an der Spitze (funktionelle Mitralinsuffizienz).</li>
 <li><b>Lunge:</b> feinblasige, nicht klingende Rasselgeräusche beidseits basal, Höhe notieren. Dämpfung = Erguss.</li>
 <li><b>Bauch:</b> große, schmerzhafte Leber, Aszites.</li>
-<li><b>Beine:</b> 5–10 Sekunden drücken. Bleibt eine Delle, ist es ein Ödem; Höhe notieren. Bei Bettlägerigen am Kreuzbein prüfen. Einseitig: an Thrombose denken.</li></ol>
+<li><b>Beine:</b> 5–10 Sekunden drücken. Bleibt eine Delle, ist es ein Ödem; Höhe notieren. Bei Bettlägerigen am Kreuzbein (Os sacrum) prüfen. Einseitig: an Thrombose denken.</li></ol>
 <table><tr><th></th><th>Feucht (gestaut)</th><th>Trocken</th></tr>
 <tr><td><b>Warm</b></td><td>Häufigstes Profil: Diuretikum, bei hohem Blutdruck Vasodilatator</td><td>Kompensiert: Therapie optimieren</td></tr>
 <tr><td><b>Kalt</b></td><td>Schock droht: Intensivstation, Inotropika/Vasopressoren, dann Diuretikum</td><td>Selten: Volumenmangel ausschließen, vorsichtig Flüssigkeit</td></tr></table>

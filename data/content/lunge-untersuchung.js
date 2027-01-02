@@ -75,7 +75,7 @@ STUDY_CONTENT.add({
 <li><b>Atemexkursion:</b> Hände hinten auf Höhe der 8.–10. Rippe, Hautfalte zwischen den Daumen. „Bitte tief einatmen.“ Beide Daumen müssen gleich weit auseinandergehen.</li>
 <li><b>Stimmfremitus:</b> Hände flach auf den Rücken. „Sagen Sie mit tiefer Stimme ‚neunundneunzig‘.“ Tiefe Töne spürt man als Vibration.</li></ul>
 <p><b>Schritt 4 – Perkussion.</b> Mittelfinger fest in den Zwischenrippenraum legen (Plessimeter), übrige Finger abheben. Mit dem anderen Mittelfinger (Plessor) zweimal locker aus dem Handgelenk klopfen. Der Patient verschränkt die Arme, damit die Schulterblätter zur Seite rücken.</p>
-<p><b>Atemverschieblichkeit:</b> Klopfen Sie hinten nach unten bis zur Dämpfung, einmal nach voller Ausatmung, einmal nach tiefer Einatmung. Normal liegen 4–6 cm dazwischen. Beim Emphysem steht das Zwerchfell tief und bewegt sich kaum.</p>
+<p><b>Atemverschieblichkeit:</b> Klopfen Sie hinten nach unten bis zur Dämpfung, einmal nach voller Ausatmung, einmal nach tiefer Einatmung. Normal liegen 4–6 cm dazwischen. Beim Emphysem steht das Zwerchfell (Diaphragma) tief und bewegt sich kaum.</p>
 <p class="kt"><b>Merke:</b> Sonor = normal. Hypersonor = mehr Luft (Pneumothorax, Emphysem). Gedämpft = weniger Luft (Infiltrat, Erguss, Atelektase); über Herz und Leber ist das normal.</p>
 <p><b>Schritt 5 – Auskultation.</b> Membran auf die nackte Haut. „Atmen Sie ruhig und tief durch den offenen Mund.“ So wird der Luftstrom kräftiger. Je Stelle ein ganzer Atemzug, dann die Gegenseite: hinten drei Etagen, Achseln, vorn, Lungenspitzen.</p>
 <table><tr><th>Sie hören</th><th>Das bedeutet es</th></tr>
@@ -87,7 +87,7 @@ STUDY_CONTENT.add({
 <tr><td><b>feinblasige Rasselgeräusche</b></td><td>klingend, lokal: Pneumonie; nicht klingend, beidseits basal: Stauung</td></tr>
 <tr><td><b>grobblasige Rasselgeräusche</b></td><td>Bronchitis, Bronchiektasen, schweres Ödem</td></tr>
 <tr><td><b>Knisterrasseln</b> wie Klettverschluss</td><td>Lungenfibrose</td></tr>
-<tr><td><b>Stridor</b> beim Einatmen</td><td>Enge an Kehlkopf oder oberer Trachea</td></tr>
+<tr><td><b>Stridor</b> beim Einatmen</td><td>Enge an Kehlkopf (Larynx) oder oberer Trachea</td></tr>
 <tr><td><b>Pleurareiben</b> wie neues Leder</td><td>Pleuritis sicca</td></tr></table>
 <p><b>Schritt 6 – Bronchophonie.</b> Der Patient flüstert „sechsundsechzig“, Sie hören ab. Hohe Töne dringen nur durch verdichtetes Gewebe. Danach bedanken, beim Anziehen helfen, Hände desinfizieren, Ergebnis erklären.</p>
 <p class="kt"><b>Merke:</b> „99“ tief sprechen und tasten (Stimmfremitus), „66“ flüstern und hören (Bronchophonie). Beide: ↑ bei Infiltrat; ↓ bei Erguss, Pneumothorax, Emphysem, Schwarte und Atelektase mit verschlossenem Bronchus.</p>` },

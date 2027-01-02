@@ -20,7 +20,7 @@ STUDY_CONTENT.add({
 <tr><td>dicht unter den Rippen</td><td>Rippenbrüche links unten verletzen sie leicht</td></tr>
 <tr><td>etwa 10 % des Herzzeitvolumens fließen hindurch</td><td>rascher, großer Blutverlust</td></tr>
 <tr><td>dünne Kapsel, weiches Gewebe</td><td>reißt leicht, Nähte halten schlecht</td></tr>
-<tr><td>berührt das Zwerchfell</td><td>Blut reizt es: Schmerz in der linken Schulter</td></tr>
+<tr><td>berührt das Zwerchfell (Diaphragma)</td><td>Blut reizt es: Schmerz in der linken Schulter</td></tr>
 <tr><td>Pankreasschwanz reicht bis zum Milzstiel</td><td>kann bei der Operation verletzt werden</td></tr>
 <tr><td>filtert bekapselte Bakterien</td><td>ohne Milz droht eine blitzartige Sepsis</td></tr>
 <tr><td>baut alte Blutzellen ab, speichert Thrombozyten</td><td>ohne Milz steigen die Thrombozyten</td></tr></table>
@@ -34,8 +34,8 @@ STUDY_CONTENT.add({
 <p><b>Warum reißt die Kapsel später?</b> Der Bluterguss unter der Kapsel wächst und zieht Flüssigkeit an. Die Spannung steigt. Dann genügt Husten oder schweres Heben.</p>
 <p class="kt"><b>Merke:</b> Zweizeitige Ruptur = Trauma, beschwerdearmes Intervall, dann plötzlich Schmerz und Schock.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
-<tr><td>Schmerz im linken Oberbauch, flache Atmung</td><td>Kapsel und Bauchfell gereizt, Rippen verletzt</td></tr>
-<tr><td><b>Kehr-Zeichen:</b> Schmerz in der linken Schulter</td><td>Blut reizt das Zwerchfell; dessen Nerv entspringt derselben Halshöhe</td></tr>
+<tr><td>Schmerz im linken Oberbauch, flache Atmung</td><td>Kapsel und Bauchfell (Peritoneum) gereizt, Rippen verletzt</td></tr>
+<tr><td><b>Kehr-Zeichen:</b> Schmerz in der linken Schulter</td><td>Blut reizt das Zwerchfell (Diaphragma); dessen Nerv entspringt derselben Halshöhe</td></tr>
 <tr><td><b>Saegesser-Zeichen:</b> Druckschmerz links am Hals</td><td>Zwerchfellnerv gereizt</td></tr>
 <tr><td>Abwehrspannung</td><td>Blut reizt das Bauchfell</td></tr>
 <tr><td>Blässe, kalter Schweiß, schneller Puls, niedriger Blutdruck</td><td>Blutverlust: hämorrhagischer Schock</td></tr></table>
@@ -61,7 +61,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Ein weicher Bauch schließt eine Blutung nicht aus. Untersuchung, Puls und Blutdruck deshalb wiederholen.</p>` },
     { h: '7. Diagnostik', html: `<p>Eine Frage steuert alles: <b>Ist der Kreislauf stabil?</b></p>
 <table><tr><th>Untersuchung</th><th>Was erwarten Sie?</th></tr>
-<tr><td><b>eFAST</b> sofort am Bett</td><td>dunkler Saum = freie Flüssigkeit: Koller-Pouch, Morison-Pouch, kleines Becken; dazu Herzbeutel und Pleura</td></tr>
+<tr><td><b>eFAST</b> sofort am Bett</td><td>dunkler Saum = freie Flüssigkeit: Koller-Pouch, Morison-Pouch, kleines Becken; dazu Herzbeutel (Perikard) und Pleura</td></tr>
 <tr><td><b>CT mit Kontrastmittel</b>, nur wenn stabil oder stabilisierbar</td><td>Riss, Bluterguss; heller Fleck („blush“) = aktive Blutung; Begleitverletzungen</td></tr>
 <tr><td><b>Blutgasanalyse</b></td><td>Laktat hoch, Base Excess negativ = Gewebe leidet; Ergebnis in Minuten</td></tr>
 <tr><td><b>Blutgruppe, Kreuzprobe</b></td><td>vor der ersten Konserve abnehmen, Röhrchen selbst beschriften</td></tr>
@@ -107,7 +107,7 @@ STUDY_CONTENT.add({
 <tr><td><b>OPSI</b> nach Milzentfernung</td><td>Fieber, „Grippe“, in Stunden Schock und Hautblutungen</td><td>Blutkulturen, sofort Ceftriaxon 2 g i.v., Intensivstation</td></tr>
 <tr><td><b>Pfortaderthrombose</b></td><td>Bauchschmerz, Fieber, Übelkeit in den ersten Wochen</td><td>Doppler oder CT, Heparin therapeutisch</td></tr>
 <tr><td><b>Pankreasfistel</b></td><td>Amylase in der Drainage hoch</td><td>Drainage belassen, Chirurgie</td></tr>
-<tr><td><b>Abszess unter dem Zwerchfell</b></td><td>Fieber, Schluckauf, Erguss links</td><td>CT, Drainage, Antibiotikum</td></tr>
+<tr><td><b>Abszess unter dem Zwerchfell</b> (Diaphragma)</td><td>Fieber, Schluckauf, Erguss links</td><td>CT, Drainage, Antibiotikum</td></tr>
 <tr><td><b>Pneumonie, Atelektase links</b></td><td>flache Atmung, Fieber</td><td>Schmerztherapie, Atemtraining, früh aufstehen</td></tr></table>
 <p><b>Ein Patient ohne Milz ruft an: 39 °C, Schüttelfrost, sonst „nur Grippe“. Abwarten?</b> Nein, sofort über den Notruf 112 in die Klinik. Antibiotika gibt man nach den Blutkulturen, wartet aber nicht auf Ergebnisse.</p>
 <p class="kt"><b>Merke:</b> OPSI verläuft in Stunden, nicht in Tagen. Häufigster Erreger sind Pneumokokken; das Risiko bleibt lebenslang.</p>` },
@@ -250,7 +250,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Veränderungen zeigt das Blutbild nach einer Splenektomie?', a: 'Passagere Thrombozytose (Thrombosegefahr), Howell-Jolly-Körperchen.' },
     { q: 'Warum kann der Hb direkt nach einer schweren Blutung normal sein?', a: 'Zellen und Plasma gehen im gleichen Verhältnis verloren. Erst einströmende Gewebsflüssigkeit und Infusionen verdünnen das Blut.' },
     { q: 'Wie berechnet man den Schockindex, und ab wann ist er bedrohlich?', a: 'Puls geteilt durch systolischen Blutdruck; über 1 bedrohlich (normal etwa 0,5–0,7).' },
-    { q: 'Warum schmerzt bei Milzruptur die linke Schulter?', a: 'Blut reizt das Zwerchfell. Der N. phrenicus kommt aus C3–C5, das Gehirn ordnet den Schmerz der Schulter zu.' },
+    { q: 'Warum schmerzt bei Milzruptur die linke Schulter?', a: 'Blut reizt das Zwerchfell (Diaphragma). Der N. phrenicus kommt aus C3–C5, das Gehirn ordnet den Schmerz der Schulter zu.' },
     { q: 'Milzruptur, Kreislauf stabil, im CT ein „blush“ (aktiver Kontrastmittelaustritt): Was tun Sie?', a: 'Angiographie mit selektiver Embolisation.' },
     { q: 'Wie dosiert man Tranexamsäure beim blutenden Traumapatienten, und bis wann beginnt man?', a: '1 g i.v. über 10 min, dann 1 g über 8 h; Beginn innerhalb von 3 h nach dem Trauma.' },
     { q: 'Bei welcher Begleitverletzung ist die permissive Hypotension bei Blutungsschock verboten?', a: 'Beim Schädel-Hirn-Trauma, weil das Gehirn genug Druck für seine Durchblutung braucht.' },

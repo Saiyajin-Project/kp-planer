@@ -53,7 +53,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Bewusstsein zuerst:</b> Orientierung prüfen, Glasgow Coma Scale notieren. Jede Verwirrtheit bedeutet komplizierte Malaria.</li>
 <li><b>Vitalwerte:</b> Temperatur, Puls, Blutdruck, Atemfrequenz, SpO₂. Schnelle Atmung kann Azidose oder Lungenödem bedeuten.</li>
 <li><b>Kraft:</b> Kann der Patient allein sitzen und stehen? Wenn nicht, ist das ein Warnzeichen (Prostration).</li>
-<li><b>Augen und Haut:</b> gelbe Skleren, blasse Bindehaut, Blutungen, Ausschlag, Stichstellen.</li>
+<li><b>Augen und Haut:</b> gelbe Skleren, blasse Bindehaut (Konjunktiva), Blutungen, Ausschlag, Stichstellen.</li>
 <li><b>Bauch:</b> Milz in Rechtsseitenlage vorsichtig tasten, während der Patient einatmet. Eine frisch vergrößerte Milz kann reißen.</li>
 <li><b>Nacken:</b> Steife spricht für Meningitis und muss abgeklärt werden.</li></ol>
 <p class="kt"><b>Merke:</b> Drei Blicke genügen für den Schweregrad: Ist er klar, atmet er ruhig, kann er stehen?</p>` },

@@ -68,7 +68,7 @@ STUDY_CONTENT.add({
     { h: '7. Diagnostik: Bilder beschreiben', html: `<p><b>Immer gleich beginnen:</b> Name, Datum, Verfahren, Ebene, Kontrastmittel ja oder nein, Voraufnahme. Danach: Seite, Ort, Anzahl, Größe, Dichte, Rand, Form. Erst am Ende die Diagnose.</p>
 <p><b>Seiten:</b> Man schaut den Patienten von vorn an, im Querschnitt von den Füßen her. Links im Bild liegt also rechts beim Patienten: dort sehen Sie die Leber.</p>
 <p><b>Röntgen-Abdomen:</b></p>
-<ul><li><b>Freie Luft:</b> Sichel unter dem Zwerchfell im Stehen. Wer nicht stehen kann, liegt 10–15 Minuten auf der linken Seite; dann sammelt sich Luft über der Leber.</li>
+<ul><li><b>Freie Luft:</b> Sichel unter dem Zwerchfell (Diaphragma) im Stehen. Wer nicht stehen kann, liegt 10–15 Minuten auf der linken Seite; dann sammelt sich Luft über der Leber.</li>
 <li><b>Spiegel und weite Schlingen:</b> Ileus. Kaffeebohne: gedrehtes Sigma.</li></ul>
 <p><b>CT-Schädel, vier Fragen:</b> Ist etwas zu hell (Blut)? Zu dunkel (Infarkt, Ödem)? Ist die Mittellinie verschoben? Sind Ventrikel und Zisternen normal weit?</p>
 <p><b>CT mit Kontrastmittel:</b> In der arteriellen Phase leuchten die Arterien, in der portalvenösen Phase (nach etwa 70 Sekunden) die Leber. Metastasen bleiben dort meist dunkel.</p>
@@ -92,7 +92,7 @@ STUDY_CONTENT.add({
 <tr><td><b>TSH niedrig</b>, fT4 normal</td><td>Natriumperchlorat 30 Tropfen (600 mg) 2–4 Stunden vorher und danach, dann 3 × 15–20 Tropfen für 7–14 Tage</td><td>sperrt die Jodaufnahme</td></tr>
 <tr><td><b>Manifeste Überfunktion</b></td><td>nur bei Lebensgefahr; Perchlorat plus Thiamazol 20–40 mg</td><td>thyreotoxische Krise</td></tr>
 <tr><td><b>Frühere Reaktion</b></td><td>anderes Verfahren oder anderes Präparat, Allergologie</td><td>Wechsel hilft mehr als vorbeugendes Kortison</td></tr></table>
-<p><b>Perchlorat nicht</b> bei Struma hinter dem Brustbein oder früherer Blutbildschädigung durch Perchlorat. Der Nutzen ist begrenzt belegt; Europa empfiehlt die Vorbeugung nur bei hohem Risiko.</p>
+<p><b>Perchlorat nicht</b> bei Struma hinter dem Brustbein (Sternum) oder früherer Blutbildschädigung durch Perchlorat. Der Nutzen ist begrenzt belegt; Europa empfiehlt die Vorbeugung nur bei hohem Risiko.</p>
 <p><b>Gadolinium (MRT):</b> unter eGFR 30 nur streng begründet und nur makrozyklisch. <b>Barium</b> nie bei Verdacht auf Perforation oder Ileus.</p>
 <p class="kt"><b>Merke:</b> Bei Lebensgefahr wartet das CT nicht auf Kreatinin oder TSH. Die Werte nehmen Sie ab und handeln danach.</p>
 <p class="kt"><b>Merke:</b> Risiko für die Niere besteht vor allem unter eGFR 30. Flüssigkeit schützt, Acetylcystein nicht.</p>` },
@@ -119,7 +119,7 @@ STUDY_CONTENT.add({
 <li>„Jodallergie?“ → Die Reaktion richtet sich gegen das Kontrastmittel, nicht gegen Jod selbst. Fischallergie ist kein Hindernis.</li>
 <li>„CT, um eine Lungenembolie bei jedem Brustschmerz auszuschließen?“ → Nein, erst Wahrscheinlichkeit und D-Dimer.</li></ul>
 <p class="kt"><b>Merke:</b> Wer systematisch beschreibt, besteht auch, wenn die Diagnose nicht sofort klar ist.</p>` },
-    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>CT</dt><dd>Computertomographie</dd><dt>DDG</dt><dd>Deutsche Diabetes Gesellschaft</dd><dt>DSA</dt><dd>digitale Subtraktionsangiographie</dd><dt>eFAST</dt><dd>Notfall-Ultraschall von Bauch, Herzbeutel und Brustkorb</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>ESUR</dt><dd>European Society of Urogenital Radiology</dd><dt>fT4</dt><dd>freies Thyroxin</dd><dt>HE</dt><dd>Hounsfield-Einheiten</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>PACS</dt><dd>digitales Bildarchiv</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
+    { h: 'Abkürzungen', html: `<dl class="abbr"><dt>CT</dt><dd>Computertomographie</dd><dt>DDG</dt><dd>Deutsche Diabetes Gesellschaft</dd><dt>DSA</dt><dd>digitale Subtraktionsangiographie</dd><dt>eFAST</dt><dd>Notfall-Ultraschall von Bauch, Herzbeutel (Perikard) und Brustkorb</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>ESUR</dt><dd>European Society of Urogenital Radiology</dd><dt>fT4</dt><dd>freies Thyroxin</dd><dt>HE</dt><dd>Hounsfield-Einheiten</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>PACS</dt><dd>digitales Bildarchiv</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd></dl>` }
   ],
   summary: [
     { h: 'Strahlenschutz', points: [
@@ -133,7 +133,7 @@ STUDY_CONTENT.add({
       'Mammographie: zwei Ebenen (kraniokaudal, mediolateral-schräg), Kompression der Brust (bessere Bilder, weniger Dosis), Mikrokalk als Karzinomhinweis; Screening siehe Krebsvorsorge',
       'Standard: Thorax im Stehen p.a. und seitlich; a.p.-Liegendaufnahme bei Bettlägerigen (Herz wirkt größer, Erguss läuft nach dorsal aus, Pneumothorax schwerer erkennbar)',
       'Qualität prüfen: Name/Datum/Seite, Vollständigkeit (Spitzen, Randwinkel), Rotation (Dornfortsätze mittig zwischen den Klavikulaköpfchen), Inspiration (Zwerchfell auf Höhe 10. Rippe dorsal bzw. 6. Rippe ventral)',
-      'Systematik: Fremdmaterial (Tubus, ZVK, Magensonde, Drainage, Schrittmacher) → Weichteile und Knochen → Zwerchfell/freie Luft → Pleura/Randwinkel → Trachea und Lunge → Hili (links ca. 1–2 cm höher) → Mediastinum und Herz',
+      'Systematik: Fremdmaterial (Tubus, ZVK, Magensonde, Drainage, Schrittmacher) → Weichteile und Knochen → Zwerchfell (Diaphragma)/freie Luft → Pleura/Randwinkel → Trachea und Lunge → Hili (links ca. 1–2 cm höher) → Mediastinum und Herz',
       'Merkwort Qualität „Patient SIRI“: Patient (Name, Datum), Strahlengang, Inklusion (alles abgebildet), Rotation, Inspiration; Läsion beschreiben nach Seite (immer Patientenseite: rechts im Bild = links beim Patienten), Lokalisation, Anzahl, Verteilung (fokal/diffus), Dichte, Größe, Begrenzung, Form (rund, spikuliert), Muster (alveolär/interstitiell)',
       'Verbreitertes vorderes Mediastinum – die „4 T“: Thymom, Teratom (Keimzelltumor), „terrible“ Lymphom, Thyreoidea (retrosternale Struma)',
       'Herz-Thorax-Quotient (p.a.) < 0,5; Silhouettenzeichen: Verschattung löscht die Kontur angrenzender Strukturen (z. B. Mittellappen → rechter Herzrand, Lingula → linker Herzrand, Unterlappen → Zwerchfell)'
@@ -141,8 +141,8 @@ STUDY_CONTENT.add({
     { h: 'Typische Röntgenbefunde (Prüfungsbilder)', points: [
       'Pneumonie: Infiltrat mit positivem Aerobronchogramm; Erguss: verstrichener Randwinkel, Meniskuszeichen; Pneumothorax: Pleuralinie ohne Lungengefäßzeichnung peripher',
       'Kardiale Stauung: Herzvergrößerung, Umverteilung in die Oberfelder, Kerley-B-Linien, perihiläre Verschattung („Schmetterling“), Ergüsse',
-      'Freie Luft (Hohlorganperforation): Luftsichel unter dem Zwerchfell im Stehen bzw. zwischen Leber und Bauchwand in Linksseitenlage (Patient vorher ca. 10–15 min so lagern, damit die Luft aufsteigt)',
-      'Ileus: erweiterte Schlingen mit Spiegeln; Dünndarm zentral mit Kerckring-Falten (quer durchgehend), Dickdarm peripher mit Haustren; Sigmavolvulus: „Kaffeebohnenzeichen“',
+      'Freie Luft (Hohlorganperforation): Luftsichel unter dem Zwerchfell (Diaphragma) im Stehen bzw. zwischen Leber und Bauchwand in Linksseitenlage (Patient vorher ca. 10–15 min so lagern, damit die Luft aufsteigt)',
+      'Ileus: erweiterte Schlingen mit Spiegeln; Dünndarm zentral mit Kerckring-Falten (quer durchgehend), Dickdarm (Kolon) peripher mit Haustren; Sigmavolvulus: „Kaffeebohnenzeichen“',
       'Upside-down-Magen/große Hiatushernie: retrokardiale Aufhellung mit Spiegel; Lungenabszess: Rundherd mit Spiegel'
     ] },
     { h: 'Computertomographie', points: [
@@ -307,7 +307,7 @@ STUDY_CONTENT.add({
     { q: 'Was gibt man vor jodhaltigem Kontrastmittel bei Schilddrüsenautonomie?', a: 'Natriumperchlorat (ggf. plus Thiamazol).' },
     { q: 'Wie geht man bei einer eGFR < 30 ml/min mit Metformin um, wenn jodhaltiges Kontrastmittel nötig ist?', a: 'Nicht geben. Nach 48 h Nierenfunktion kontrollieren und nur wieder beginnen, wenn die eGFR stabil bei mindestens 30 liegt.' },
     { q: 'Wo sieht man freie Luft im Bauch auf dem Röntgenbild, wenn der Patient nicht stehen kann?', a: 'In Linksseitenlage zwischen Leber und seitlicher Bauchwand.' },
-    { q: 'Wie unterscheidet man beim Ileus im Röntgenbild Dünndarm- von Dickdarmschlingen?', a: 'Dünndarm zentral mit Kerckring-Falten, Dickdarm peripher mit Haustren.' },
+    { q: 'Wie unterscheidet man beim Ileus im Röntgenbild Dünndarm- von Dickdarmschlingen?', a: 'Dünndarm zentral mit Kerckring-Falten, Dickdarm (Kolon) peripher mit Haustren.' },
     { q: 'Warum röntgt man Knochen in zwei Ebenen?', a: 'Röntgen ist ein Summationsbild – erst zwei Ebenen erlauben räumliche Zuordnung und verhindern übersehene Frakturen.' },
     { q: 'Nach welchem Prinzip arbeitet die digitale Subtraktionsangiographie (DSA)?', a: 'Leeraufnahme wird vom Kontrastbild subtrahiert, sodass nur die Gefäße bleiben; Intervention gleich möglich.' },
     { q: 'Wann ist Bariumsulfat als Kontrastmittel kontraindiziert, und was nimmt man dann?', a: 'Bei Verdacht auf Perforation oder Ileus – dann wasserlösliches jodhaltiges Kontrastmittel.' },
@@ -321,7 +321,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Patienten bekommen vor jodhaltigem Kontrastmittel vorbeugend Flüssigkeit i. v.?', a: 'Bei eGFR unter 30 ml/min oder akuter Nierenschädigung, nicht bei Überwässerung.' }
   ],
   pruefung: [
-    { q: 'Beschreiben Sie bitte dieses Röntgen-Thorax-Bild.', a: 'Es handelt sich um eine Röntgenaufnahme des Thorax im p.a.-Strahlengang von Patient X vom Datum Y; ich würde nach Voraufnahmen fragen. Die Aufnahme ist vollständig, nicht rotiert und in ausreichender Inspiration angefertigt. Ich gehe systematisch vor: Fremdmaterial, Weichteile und Knochen, Zwerchfell und freie Luft, Pleura und Randwinkel, Trachea und Lungenfelder, Hili und zuletzt Mediastinum und Herzgröße. Einen Befund beschreibe ich nach Seite, Lage, Größe, Dichte, Begrenzung und Muster und ordne ihn dann klinisch ein. Zum Schluss nenne ich die Verdachtsdiagnose und das weitere Vorgehen.' },
+    { q: 'Beschreiben Sie bitte dieses Röntgen-Thorax-Bild.', a: 'Es handelt sich um eine Röntgenaufnahme des Thorax im p.a.-Strahlengang von Patient X vom Datum Y; ich würde nach Voraufnahmen fragen. Die Aufnahme ist vollständig, nicht rotiert und in ausreichender Inspiration angefertigt. Ich gehe systematisch vor: Fremdmaterial, Weichteile und Knochen, Zwerchfell (Diaphragma) und freie Luft, Pleura und Randwinkel, Trachea und Lungenfelder, Hili und zuletzt Mediastinum und Herzgröße. Einen Befund beschreibe ich nach Seite, Lage, Größe, Dichte, Begrenzung und Muster und ordne ihn dann klinisch ein. Zum Schluss nenne ich die Verdachtsdiagnose und das weitere Vorgehen.' },
     { q: 'Ein Patient mit Kreatinin-Erhöhung soll ein Kontrastmittel-CT bekommen. Worauf achten Sie?', a: 'Zuerst prüfe ich die Indikation und ob eine Alternative ohne jodhaltiges Kontrastmittel, z. B. Sonographie oder natives CT, die Frage ebenfalls beantwortet. Ich bestimme die eGFR: Unter 30 ml/min besteht ein relevantes Risiko einer kontrastmittelassoziierten Nierenschädigung. Dann hydriere ich den Patienten intravenös mit isotoner Lösung, verwende die niedrigste mögliche Dosis und pausiere nephrotoxische Medikamente. Metformin setze ich bei eGFR unter 30 ab und beginne frühestens nach 48 Stunden wieder, und nur bei stabiler eGFR ab 30. Eine lebenswichtige Untersuchung darf aber nicht wegen der Nierenfunktion verzögert werden.' },
     { q: 'Wie erklären Sie einem Patienten die Strahlenbelastung eines CT?', a: 'Ich erkläre, dass wir alle jedes Jahr natürliche Strahlung von etwa zwei bis drei Millisievert aufnehmen. Ein Thorax-CT entspricht etwa der natürlichen Strahlung von zwei bis drei Jahren, eine normale Röntgenaufnahme der Lunge nur einigen Tagen oder einem Langstreckenflug. Das zusätzliche Krebsrisiko durch eine einzelne Untersuchung ist sehr klein, deshalb überwiegt bei einer richtigen Indikation der Nutzen klar. Wir wählen die Untersuchung nur, wenn sie für die Behandlung notwendig ist, und verwenden die niedrigste ausreichende Dosis.' },
     { q: 'Bei einem Patienten mit erniedrigtem TSH und normalem fT3/fT4 ist ein Kontrastmittel-CT geplant. Wie gehen Sie vor?', a: 'Es liegt eine latente Hyperthyreose vor, meist durch eine Autonomie, und jodhaltiges Kontrastmittel kann eine manifeste Hyperthyreose bis zur thyreotoxischen Krise auslösen. Zuerst prüfe ich, ob eine Untersuchung ohne Jod, etwa Sonographie oder MRT, die Frage beantwortet. Ist das CT nötig, blockiere ich die Schilddrüse mit Natriumperchlorat: 30 Tropfen, also 600 Milligramm, zwei bis vier Stunden vorher und erneut danach, dann dreimal 15 bis 20 Tropfen täglich für ein bis zwei Wochen. Bei manifester Hyperthyreose gebe ich Kontrastmittel nur bei vitaler Indikation und dann zusätzlich Thiamazol. Danach kontrolliere ich Klinik und Schilddrüsenwerte.' },

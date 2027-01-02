@@ -41,7 +41,7 @@ STUDY_CONTENT.add({
 <tr><td>Fieber, Schüttelfrost</td><td>Zytokine verstellen den Sollwert im Hypothalamus</td></tr>
 <tr><td>Eitriger Auswurf</td><td>Granulozyten; rostbraun passt zu Pneumokokken</td></tr>
 <tr><td>Atemnot, schnelle Atmung</td><td>Hypoxie, steife Lunge</td></tr>
-<tr><td>Stechender Schmerz beim Einatmen</td><td>Pleuritis: Nur das Rippenfell hat Schmerzfasern</td></tr>
+<tr><td>Stechender Schmerz beim Einatmen</td><td>Pleuritis: Nur das Rippenfell (Pleura parietalis) hat Schmerzfasern</td></tr>
 <tr><td>Neue Verwirrtheit, Sturz</td><td>Hypoxie und Sepsis stören das alte Gehirn</td></tr></table>
 <ul><li><b>Alte Menschen</b> haben oft weder Fieber noch Husten.</li>
 <li><b>Legionellen:</b> Durchfall, Verwirrtheit, niedriges Natrium, oft nach Hotel oder Whirlpool (vernebeltes Warmwasser).</li>
@@ -83,7 +83,7 @@ STUDY_CONTENT.add({
 <tr><td>Lobärpneumonie</td><td>Verschattung bis zur Lappengrenze, luftgefüllte Bronchien sichtbar (Aerobronchogramm)</td></tr>
 <tr><td>Bronchopneumonie</td><td>Fleckige, verstreute Herde</td></tr>
 <tr><td>Interstitielle Pneumonie</td><td>Netzartig, oft beidseitig; im CT milchglasartig</td></tr>
-<tr><td><b>Silhouettenzeichen</b></td><td>Unscharfer rechter Herzrand: Mittellappen; unscharfes Zwerchfell: Unterlappen</td></tr></table>
+<tr><td><b>Silhouettenzeichen</b></td><td>Unscharfer rechter Herzrand: Mittellappen; unscharfes Zwerchfell (Diaphragma): Unterlappen</td></tr></table>
 <ul><li><b>Sonographie:</b> für Erguss, Schwangere und Bettlägerige.</li>
 <li><b>CT:</b> bei unklarem Bild, Abszess, Empyem, Tumorverdacht, Therapieversagen, Immunsuppression.</li>
 <li><b>Labor:</b> Blutbild (Linksverschiebung), CRP, PCT, Kreatinin, Harnstoff, Elektrolyte, Leberwerte, Blutzucker, Laktat (&gt; 2 mmol/l = Warnzeichen).</li>

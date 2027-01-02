@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Augenbewegung</b></td><td>Kopf drehen oder Eiswasser ins Ohr</td><td>Augen bleiben stehen</td></tr>
 <tr><td><b>Hornhaut</b></td><td>mit Tupfer berühren</td><td>kein Lidschluss</td></tr>
 <tr><td><b>Gesicht</b></td><td>Schmerzreiz im Trigeminusgebiet</td><td>keine Reaktion</td></tr>
-<tr><td><b>Rachen, Luftröhre</b></td><td>Spatel, Absaugkatheter</td><td>kein Würgen, kein Husten</td></tr>
+<tr><td><b>Rachen, Luftröhre</b> (Trachea)</td><td>Spatel, Absaugkatheter</td><td>kein Würgen, kein Husten</td></tr>
 <tr><td><b>Atmung (zuletzt)</b></td><td>Apnoe-Test</td><td>kein Atemzug</td></tr></table>
 <p><b>Apnoe-Test:</b> Erst Sauerstoff geben, dann die Beatmung vermindern, bis der CO₂-Druck im Blut mindestens 60 mmHg erreicht. CO₂ ist der stärkste Atemreiz. Atmet der Patient trotzdem nicht, fehlt der Antrieb.</p>
 <p><b>Achtung:</b> Arme oder Beine können noch zucken. Das kommt aus dem Rückenmark. Sagen Sie es den Angehörigen vorher.</p>

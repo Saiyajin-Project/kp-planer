@@ -35,7 +35,7 @@ STUDY_CONTENT.add({
 <p><b>Zeitverlauf:</b> Nach etwa 20 Minuten sterben Zellen. In den ersten Tagen ist die Wand weich und kann reißen. Nach Wochen bleibt eine Narbe, die nicht pumpt.</p>
 <p class="kt"><b>Merke:</b> Stunden = Rhythmus, Tage = Riss, Wochen bis Jahre = Narbe, Herzschwäche, Aneurysma.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
-<tr><td>Druck hinter dem Brustbein, Ausstrahlung in Arme, Hals, Unterkiefer, Rücken, Oberbauch</td><td>Herz und Körperregionen teilen Nervenbahnen im Rückenmark</td></tr>
+<tr><td>Druck hinter dem Brustbein (Sternum), Ausstrahlung in Arme, Hals, Unterkiefer (Mandibula), Rücken, Oberbauch</td><td>Herz und Körperregionen teilen Nervenbahnen im Rückenmark</td></tr>
 <tr><td>Kaltschweiß, Blässe, Todesangst</td><td>Sympathikus</td></tr>
 <tr><td>Übelkeit, langsamer Puls</td><td>Vagusreiz, oft inferiorer Infarkt</td></tr>
 <tr><td>Atemnot</td><td>Blut staut sich in die Lunge</td></tr></table>
@@ -171,7 +171,7 @@ STUDY_CONTENT.add({
       '<span class="tag new">NEU</span> Infarktarten seit 2026: primär (Ursache im Kranzgefäß: Plaqueruptur, Dissektion, Embolie, Spasmus) · sekundär (andere akute Krankheit, z. B. Anämie oder Tachykardie, bringt O₂-Mangel) · eingriffsbedingt (bis 30 Tage nach Herzeingriff). Ersetzt die MI-Typen 1–5'
     ] },
     { h: 'Klinik', points: [
-      'Retrosternaler Druck-/Engegefühl > 20 min, Ausstrahlung linker Arm, Hals, Unterkiefer, Rücken, Epigastrium; kaum nitroresponsiv',
+      'Retrosternaler Druck-/Engegefühl > 20 min, Ausstrahlung linker Arm, Hals, Unterkiefer (Mandibula), Rücken, Epigastrium; kaum nitroresponsiv',
       'Vegetativ: Kaltschweißigkeit, Übelkeit, Erbrechen, Todesangst; Dyspnoe, Synkope, Rhythmusstörungen',
       'Atypisch bei Frauen, Älteren, Diabetikern (stumme Infarkte durch autonome Neuropathie), Niereninsuffizienz; Hinterwandinfarkt oft mit Oberbauchschmerz und Bradykardie',
       'Killip-Klassifikation: I keine Stauung · II Rasselgeräusche basal/3. Herzton · III Lungenödem · IV kardiogener Schock'

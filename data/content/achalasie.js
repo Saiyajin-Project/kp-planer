@@ -11,7 +11,7 @@ STUDY_CONTENT.add({
   sources: ['Amboss-Zusammenfassung S. 391', 'Innere Medizin in Frage und Antwort S. 16', 'Lehrbuch KP Medizin S. 35, 176'],
   lecture: [
     { h: '1. Einführung', html: `<p>Eine 38-jährige Patientin nimmt seit zwei Jahren Tabletten gegen „Reflux“. Sie helfen nicht. Brot und Wasser bleiben stecken, nachts liegt Essen auf dem Kissen. Was wurde übersehen?</p>
-<p>Bei der <b>Achalasie</b> öffnet der untere Schließmuskel der Speiseröhre beim Schlucken nicht richtig. Zusätzlich fehlt die Muskelwelle, die das Essen nach unten schiebt. Sie ist selten: ein bis zwei neue Fälle pro 100.000 Menschen und Jahr.</p>
+<p>Bei der <b>Achalasie</b> öffnet der untere Schließmuskel der Speiseröhre (Ösophagus) beim Schlucken nicht richtig. Zusätzlich fehlt die Muskelwelle, die das Essen nach unten schiebt. Sie ist selten: ein bis zwei neue Fälle pro 100.000 Menschen und Jahr.</p>
 <p><b>Warum wichtig?</b> Sie wird oft jahrelang mit Reflux verwechselt, führt zu Aspiration und Gewichtsverlust, und hinter demselben Bild kann ein Karzinom stecken.</p>
 <p class="kt"><b>Merke:</b> Achalasie = Schließmuskel geht nicht auf + keine Peristaltik. Feste und flüssige Speisen bleiben von Anfang an stecken.</p>` },
     { h: '2. Grundlagen', html: `<p>Normales Schlucken ist Teamarbeit: Eine Muskelwelle (<b>Peristaltik</b>) schiebt den Bissen nach unten. Gleichzeitig erschlafft der <b>untere Ösophagussphinkter (UÖS)</b>, danach schließt er wieder und hält Magensäure zurück.</p>
@@ -23,7 +23,7 @@ STUDY_CONTENT.add({
 <ol><li>Hemmende Nervenzellen gehen zugrunde, vermutlich durch eine Autoimmunreaktion.</li>
 <li>Der Schließmuskel bleibt angespannt, die geordnete Welle fehlt.</li>
 <li>Essen staut sich und rutscht nur durch Schwerkraft und Wasserdruck weiter.</li>
-<li>Die Speiseröhre weitet sich, im Endstadium zum <b>Megaösophagus</b>.</li>
+<li>Die Speiseröhre (Ösophagus) weitet sich, im Endstadium zum <b>Megaösophagus</b>.</li>
 <li>Liegen gebliebene Speise gärt, reizt die Schleimhaut und erhöht langfristig das Krebsrisiko.</li></ol>
 <table><tr><th>Form</th><th>Ursache</th></tr>
 <tr><td>Primär (häufig)</td><td>unbekannt; meist 30.–60. Lebensjahr, Frauen und Männer gleich</td></tr>
@@ -34,8 +34,8 @@ STUDY_CONTENT.add({
 <tr><td>Dysphagie für Festes und Flüssiges</td><td>Der Ausgang bleibt für alles zu, nicht nur für große Bissen.</td></tr>
 <tr><td>Trinkt nach, streckt sich beim Essen</td><td>Mehr Druck von oben drückt die Speise durch.</td></tr>
 <tr><td>Unverdautes kommt zurück, vor allem nachts</td><td>Im Liegen fehlt die Schwerkraft. Es schmeckt nicht sauer, weil es nie im Magen war.</td></tr>
-<tr><td>Nächtlicher Husten, Pneumonien</td><td>Speise läuft in die Luftröhre.</td></tr>
-<tr><td>Krampf hinter dem Brustbein</td><td>Ungeordnete Muskelkrämpfe, besonders bei Typ III</td></tr>
+<tr><td>Nächtlicher Husten, Pneumonien</td><td>Speise läuft in die Luftröhre (Trachea).</td></tr>
+<tr><td>Krampf hinter dem Brustbein (Sternum)</td><td>Ungeordnete Muskelkrämpfe, besonders bei Typ III</td></tr>
 <tr><td>Langsamer Gewichtsverlust</td><td>Essen dauert lang und wird vermieden.</td></tr></table>
 <p><b>Eckardt-Score:</b> Dysphagie, Regurgitation, Brustschmerz und Gewichtsverlust bekommen je 0–3 Punkte, höchstens 12. Er misst die Schwere und nach der Behandlung den Erfolg.</p>
 <p class="kt"><b>Merke:</b> Regurgitation unverdauter, nicht saurer Speise im Liegen spricht für Achalasie. Eckardt-Score über 3 nach Therapie bedeutet Therapieversagen.</p>` },
@@ -51,11 +51,11 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<p>Meist ist der Befund normal. Sie suchen Folgen der Krankheit und Hinweise auf einen Tumor:</p>
 <ul><li><b>Gewicht, Größe, Hautfalten:</b> Mangelernährung, Austrocknung.</li>
 <li><b>Lunge abhören:</b> Rasselgeräusche basal, oft rechts, sprechen für Aspiration.</li>
-<li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein, <b>Bauch:</b> harte Knoten oder große Leber = Tumorverdacht.</li>
+<li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein (Clavicula), <b>Bauch:</b> harte Knoten oder große Leber = Tumorverdacht.</li>
 <li><b>Hände und Gesicht:</b> straffe Haut und enger Mund = Sklerodermie als Differenzialdiagnose.</li></ul>
 <p class="kt"><b>Merke:</b> Ein normaler Befund passt zur Achalasie. Harte Lymphknoten passen nicht dazu und verlangen eine Tumorsuche.</p>` },
     { h: '7. Diagnostik', html: `<p>Die Reihenfolge ist entscheidend: erst Tumor ausschließen, dann Druck messen.</p>
-<p><b>Schritt 1 – ÖGD mit Biopsien.</b> Der Arzt spiegelt auch rückwärts auf den Mageneingang. Typisch sind eine weite Speiseröhre mit Speiseresten und ein leichter Widerstand am Ausgang. Im Frühstadium kann alles normal aussehen.</p>
+<p><b>Schritt 1 – ÖGD mit Biopsien.</b> Der Arzt spiegelt auch rückwärts auf den Mageneingang. Typisch sind eine weite Speiseröhre (Ösophagus) mit Speiseresten und ein leichter Widerstand am Ausgang. Im Frühstadium kann alles normal aussehen.</p>
 <p><b>Vorher beachten:</b> Speisereste trotz üblicher Nüchternzeit! Darum vorher länger nur Flüssiges nach Anweisung der Endoskopie, Oberkörper hoch, Absaugung bereit, bei viel Rest Atemwegsschutz durch die Anästhesie.</p>
 <p><b>Schritt 2 – Hochauflösende Manometrie (HRM), der Goldstandard.</b> Eine dünne Sonde kommt durch die Nase, der Patient schluckt mehrmals kleine Mengen Wasser. Sedierung würde die Messung stören. Opioide vorher möglichst pausieren.</p>
 <p>Ergebnis: Der Restdruck im Schließmuskel (<b>IRP</b>) ist zu hoch, eine normale Peristaltik fehlt.</p>
@@ -82,7 +82,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Heller-Myotomie</b></td><td>Muskel per Bauchspiegelung längs spalten, dazu Teilmanschette</td><td>dauerhaft, Refluxschutz</td><td>Operation, Vollnarkose</td></tr>
 <tr><td><b>POEM</b></td><td>Muskel von innen durch das Endoskop spalten</td><td>kein Schnitt, Länge frei wählbar</td><td>Reflux bei bis zu 60 %</td></tr></table>
 <p><b>Wie wählt man?</b> Nach Typ, Alter, Begleiterkrankungen, Erfahrung der Klinik und Wunsch des Patienten. Typ III: POEM, weil die Krämpfe weit oben beginnen und der Schnitt verlängert werden kann.</p>
-<p><b>Dilatation nur bei operablen Patienten:</b> Reißt die Speiseröhre, muss man notfalls operieren können.</p>
+<p><b>Dilatation nur bei operablen Patienten:</b> Reißt die Speiseröhre (Ösophagus), muss man notfalls operieren können.</p>
 <p><b>Botulinumtoxin:</b> meist 100 Einheiten endoskopisch in den Schließmuskel verteilt, in Deutschland off-label. Nur für Gebrechliche oder zur Überbrückung, weil es nach Monaten nachlässt. Kontraindikation: Myasthenia gravis.</p>
 <p><b>Nach Myotomie:</b> bei Reflux Pantoprazol 40 mg morgens 30–60 Minuten vor dem Frühstück, Kontroll-ÖGD vor allem nach POEM. Bei Ösophagitis über Grad A empfiehlt die Leitlinie den Säureblocker lebenslang.</p>
 <p><span class="tag new">NEU</span> Nifedipin und Nitrate stehen noch in älteren Büchern. Die Leitlinie (2020) rät davon ab: Nutzen nicht belegt, dafür Kopfschmerz, Schwindel und Blutdruckabfall.</p>
@@ -238,8 +238,8 @@ STUDY_CONTENT.add({
     { q: 'Warum schmeckt die Regurgitation bei Achalasie nicht sauer?', a: 'Die Speise war nie im Magen.' },
     { q: 'Welche vier Beschwerden zählt der Eckardt-Score bei der Achalasie?', a: 'Dysphagie, Regurgitation, Brustschmerz und Gewichtsverlust, je 0–3 Punkte.' },
     { q: 'Wann denken Sie an eine Pseudoachalasie?', a: 'Bei höherem Alter, kurzer Dauer und raschem Gewichtsverlust. Dann Endosonographie oder CT, auch bei unauffälligen Biopsien.' },
-    { q: 'Was ist vor einer Narkose bei Achalasie besonders gefährlich?', a: 'Speisereste in der Speiseröhre trotz Nüchternzeit: Aspirationsgefahr. Daher vorher Flüssigkost und rasche Einleitung mit Atemwegsschutz.' },
-    { q: 'Warum legt man bei der Heller-Myotomie keine volle Manschette (360°) an?', a: 'Ohne Peristaltik kann die Speiseröhre den Bissen nicht durch eine enge Manschette drücken.' },
+    { q: 'Was ist vor einer Narkose bei Achalasie besonders gefährlich?', a: 'Speisereste in der Speiseröhre (Ösophagus) trotz Nüchternzeit: Aspirationsgefahr. Daher vorher Flüssigkost und rasche Einleitung mit Atemwegsschutz.' },
+    { q: 'Warum legt man bei der Heller-Myotomie keine volle Manschette (360°) an?', a: 'Ohne Peristaltik kann die Speiseröhre (Ösophagus) den Bissen nicht durch eine enge Manschette drücken.' },
     { q: 'Brustschmerz und Hautknistern nach Ballondilatation der Speiseröhre: Was vermuten Sie, was tun Sie zuerst?', a: 'Perforation: nüchtern lassen, Oberarzt rufen, CT mit wasserlöslichem Kontrastmittel, Antibiotikum.' },
     { q: 'Warum soll Botulinumtoxin bei jungen, operablen Patienten mit Achalasie vermieden werden?', a: 'Die Wirkung hält nur Monate, und wiederholte Injektionen können eine spätere Myotomie erschweren.' }
   ],

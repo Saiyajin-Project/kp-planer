@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
 <ol><li>Bakterien siedeln in der Gelenkhaut und vermehren sich.</li>
 <li>Abwehrzellen strömen ein: Der Erguss wird trüb und eitrig.</li>
 <li>Enzyme aus Bakterien und Abwehrzellen lösen den Knorpel auf.</li>
-<li>Der Druck im Gelenk drosselt die Durchblutung. Am Hüftkopf kann der Knochen absterben.</li>
+<li>Der Druck im Gelenk drosselt die Durchblutung. Am Hüftkopf (Caput femoris) kann der Knochen absterben.</li>
 <li>Später greift die Infektion auf den Knochen über, das Gelenk versteift.</li></ol>
 <p><b>Im Knochen:</b> Ein abgestorbenes Stück heißt <b>Sequester</b>. Antibiotika erreichen es nicht, weil kein Blut hinfließt. Um den toten Knochen wächst neuer. Eiter kann über eine Fistel nach außen laufen.</p>
 <p><b>An der Prothese:</b> Bakterien bilden einen <b>Biofilm</b>, eine Schleimschicht, in der Abwehr und viele Antibiotika kaum wirken.</p>
@@ -88,7 +88,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Über 50.000 Zellen/µl = septisch behandeln. Weniger Zellen sind kein Freispruch.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Heißes Gelenk</th><th>Unterscheidendes Merkmal</th><th>Nächster Schritt</th></tr>
 <tr><td><b>Septische Arthritis</b></td><td>Trübes Punktat, sehr viele Granulozyten, Keim; jede Bewegung schmerzt</td><td>Spülen, Antibiotikum</td></tr>
-<tr><td><b>Gichtanfall</b></td><td>Oft Großzehe, nachts; nadelförmige Uratkristalle</td><td>Siehe „Gicht“</td></tr>
+<tr><td><b>Gichtanfall</b></td><td>Oft Großzehe (Hallux), nachts; nadelförmige Uratkristalle</td><td>Siehe „Gicht“</td></tr>
 <tr><td><b>Pseudogicht</b></td><td>Alter Mensch, Knie; rhombenförmige Kristalle, Knorpelkalk im Röntgen</td><td>Entzündung hemmen</td></tr>
 <tr><td><b>Rheumatoide Arthritis</b></td><td>Viele kleine Gelenke, symmetrisch, Morgensteife</td><td>Ein Gelenk viel schlimmer: punktieren!</td></tr>
 <tr><td><b>Reaktive Arthritis</b></td><td>1–4 Wochen nach Darm- oder Harnwegsinfekt, Punktat ohne Keim</td><td>Entzündungshemmer</td></tr>
@@ -137,7 +137,7 @@ STUDY_CONTENT.add({
 <p><b>Kind mit Fieber, das nicht auftreten will?</b></p>
 <ul><li>Bis zum Beweis des Gegenteils eine Infektion von Hüfte, Knie oder Knochen. Säuglinge weinen beim Wickeln.</li>
 <li><b>Erreger:</b> bis etwa 4 Jahre oft Kingella kingae mit milden Zeichen, sonst S. aureus.</li>
-<li><b>Vorgehen:</b> Kinderklinik, Blutkultur, Hüftultraschall, Punktion; MRT bei Knochenverdacht. Eitrige Hüfte sofort spülen, sonst stirbt der Hüftkopf.</li>
+<li><b>Vorgehen:</b> Kinderklinik, Blutkultur, Hüftultraschall, Punktion; MRT bei Knochenverdacht. Eitrige Hüfte sofort spülen, sonst stirbt der Hüftkopf (Caput femoris).</li>
 <li><b>Abgrenzen:</b> Der Hüftschnupfen (Coxitis fugax) folgt oft einem Infekt; das Kind ist kaum krank, CRP niedrig.</li>
 <li><b>Dauer</b> kürzer als bei Erwachsenen: unkomplizierte Arthritis etwa 2–3 Wochen, Osteomyelitis 3–4 Wochen.</li></ul>
 <p class="kt"><b>Merke:</b> Fieber und Hinken beim Kind gehören am selben Tag in die Kinderklinik.</p>` },

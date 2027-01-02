@@ -83,7 +83,7 @@ STUDY_CONTENT.add({
     { h: '9. Therapie', html: `<p><b>Reihenfolge:</b> Vitalfunktionen → Giftnotruf → Giftentfernung → Antidot → Überwachung.</p>
 <p><b>Aktivkohle</b> 0,5–1 g/kg (Erwachsene meist 50 g) möglichst in der ersten Stunde, weil sie Gift im Darm bindet. Bedingung: wacher Patient oder Tubus, sonst droht Aspiration.</p>
 <ul><li><b>Wirkt nicht</b> bei Alkoholen, Lithium, Eisen, Säuren und Laugen.</li>
-<li><b>Erbrechen auslösen: nie.</b> Es kann in die Lunge gelangen oder die Speiseröhre erneut verätzen.</li>
+<li><b>Erbrechen auslösen: nie.</b> Es kann in die Lunge gelangen oder die Speiseröhre (Ösophagus) erneut verätzen.</li>
 <li><b>Magenspülung:</b> nur ausnahmsweise bei lebensbedrohlicher Menge, sehr früh und mit gesichertem Atemweg.</li>
 <li><b>Dialyse:</b> Methanol, Ethylenglykol, Lithium, Salicylate bei schwerer Vergiftung.</li></ul>
 <table><tr><th>Gift</th><th>Antidot und Dosis (Erwachsene)</th><th>Beachten</th></tr>

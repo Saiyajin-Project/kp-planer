@@ -15,11 +15,11 @@ STUDY_CONTENT.add({
   ],
   lecture: [
     { h: '1. Einführung', html: `<p>„Ich huste seit fünf Tagen, der Schleim ist grün. Ich brauche ein Antibiotikum!“ Diesen Satz hören Sie in Praxis und Notaufnahme ständig. Fast immer steckt eine <b>akute Bronchitis</b> dahinter.</p>
-<p>Das ist eine akute, meist virale Entzündung der Schleimhaut in Luftröhre und Bronchien, oft zusammen mit einer Erkältung. Sie heilt von selbst (selbstlimitierend).</p>
+<p>Das ist eine akute, meist virale Entzündung der Schleimhaut in Luftröhre (Trachea) und Bronchien, oft zusammen mit einer Erkältung. Sie heilt von selbst (selbstlimitierend).</p>
 <p>Ihre Aufgabe ist das Urteil: harmlos oder gefährlich? Übersehen Sie keine Pneumonie, Lungenembolie, Herzinsuffizienz, Tuberkulose oder einen Tumor.</p>
 <p class="kt"><b>Merke:</b> Akute Bronchitis = meist virale Entzündung der Bronchien mit Husten, heilt von selbst, meist ohne Antibiotikum. Erst Warnzeichen ausschließen, dann beruhigen.</p>` },
     { h: '2. Grundlagen', html: `<ul><li><b>Erste Reinigung:</b> Schleim fängt Keime, Flimmerhärchen schieben ihn zum Kehlkopf (mukoziliäre Clearance).</li>
-<li><b>Reserve:</b> der Hustenreflex. Rezeptoren in Kehlkopf und Bronchien melden den Reiz über den Vagus an das Hustenzentrum im Hirnstamm.</li>
+<li><b>Reserve:</b> der Hustenreflex. Rezeptoren in Kehlkopf (Larynx) und Bronchien melden den Reiz über den Vagus an das Hustenzentrum im Hirnstamm.</li>
 <li><b>Rauchen</b> lähmt die Flimmerhärchen; deshalb husten Raucher mehr und länger.</li></ul>
 <p class="kt"><b>Merke:</b> Husten mit Auswurf (produktiv) reinigt die Lunge – nicht unterdrücken. Nur trockenen, quälenden Reizhusten kurz dämpfen.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Viren befallen zuerst Nase und Rachen, nach 2–7 Tagen auch die Bronchien. Etwa 90 % der Fälle sind viral: Rhino-, Adeno-, Influenza-, Parainfluenza-, Corona- und RS-Viren.</p>
@@ -32,7 +32,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Grüner Auswurf = Abwehrzellen, kein Beweis für Bakterien. Kein Antibiotikum wegen der Farbe.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum</th></tr>
 <tr><td>Husten, erst trocken, dann mit zähem, weißlichem oder gelblichem Auswurf</td><td>freie Hustenrezeptoren, dann Schleim und Abwehrzellen</td></tr>
-<tr><td>Brennen hinter dem Brustbein</td><td>entzündete Luftröhre</td></tr>
+<tr><td>Brennen hinter dem Brustbein (Sternum)</td><td>entzündete Luftröhre (Trachea)</td></tr>
 <tr><td>Schnupfen, Halsschmerzen, Heiserkeit</td><td>derselbe Virusinfekt weiter oben</td></tr>
 <tr><td>leichtes Fieber, Gliederschmerzen</td><td>Botenstoffe der Virusabwehr</td></tr>
 <tr><td>leichtes Pfeifen</td><td>geschwollene, überempfindliche Bronchien</td></tr></table>

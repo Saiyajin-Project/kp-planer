@@ -80,10 +80,10 @@ STUDY_CONTENT.add({
 <tr><td><b>Serom</b></td><td>weiche Schwellung, klare Flüssigkeit, kein Fieber</td></tr>
 <tr><td><b>Hämatom</b></td><td>pralle, blaue Schwellung kurz nach der Naht</td></tr>
 <tr><td><b>Nekrotisierende Fasziitis</b></td><td>Schmerz viel stärker als der Befund, schwer krank: sofort OP</td></tr>
-<tr><td><b>Venöses Ulkus</b></td><td>Innenknöchel, nässend, braune Haut, Pulse da</td></tr>
+<tr><td><b>Venöses Ulkus</b></td><td>Innenknöchel (Malleolus medialis), nässend, braune Haut, Pulse da</td></tr>
 <tr><td><b>Arterielles Ulkus</b></td><td>Zehen, Ferse; trocken, schwarz, Pulse fehlen</td></tr>
 <tr><td><b>Diabetischer Fuß</b></td><td>Fußsohle, schmerzlos, Schwiele am Rand</td></tr>
-<tr><td><b>Dekubitus</b></td><td>über Knochen bei liegenden Patienten: Kreuzbein, Ferse</td></tr></table>
+<tr><td><b>Dekubitus</b></td><td>über Knochen bei liegenden Patienten: Kreuzbein (Os sacrum), Ferse</td></tr></table>
 <p class="kt"><b>Merke:</b> Venös: innen, nass, Puls da. Arteriell: Zehe, trocken, Puls weg. Diabetisch: Sohle, schmerzlos.</p>` },
     { h: '9. Therapie', html: `<p><b>Akute Wunde in sieben Schritten:</b></p>
 <ol><li><b>pDMS</b> prüfen, aufklären.</li><li><b>Desinfizieren</b> und betäuben.</li><li><b>Ansehen und spülen</b>, Fremdkörper heraus.</li><li><b>Totes Gewebe</b> sparsam entfernen.</li><li><b>Nähen oder offen lassen.</b></li><li><b>Steriler Verband</b>, Ruhe.</li><li><b>Tetanus</b> und Kontrolltermin.</li></ol>
@@ -161,7 +161,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Plastische Deckung & Dekubitus', points: [
       'Rekonstruktive Leiter: Sekundärheilung → Direktnaht → Spalthaut (Epidermis + Teil der Dermis, Mesh für große Flächen; heilt gut an, aber Schrumpfung, Pigmentstörung) → Vollhaut (gesamte Dermis; kosmetisch und mechanisch besser – Gesicht, Hand; höhere Nekrosegefahr) → lokale/gestielte Lappen → freie Lappen (mikrovaskulär, bei freiliegendem Knochen, Sehnen, Implantaten)',
-      'Dekubitus: Druck × Zeit → Ischämie; Prädilektion Sakrum, Ferse, Trochanter, Sitzbein; Einteilung (EPUAP): Kategorie 1 nicht wegdrückbare Rötung bei intakter Haut, 2 Teilverlust der Haut/Blase, 3 Vollverlust der Haut (Subkutis sichtbar), 4 Knochen/Sehnen/Muskel freiliegend; zusätzlich „nicht klassifizierbar“ und „tiefe Gewebeschädigung“',
+      'Dekubitus: Druck × Zeit → Ischämie; Prädilektion Sakrum, Ferse, Trochanter, Sitzbein (Os ischii); Einteilung (EPUAP): Kategorie 1 nicht wegdrückbare Rötung bei intakter Haut, 2 Teilverlust der Haut/Blase, 3 Vollverlust der Haut (Subkutis sichtbar), 4 Knochen/Sehnen/Muskel freiliegend; zusätzlich „nicht klassifizierbar“ und „tiefe Gewebeschädigung“',
       'Risikoerfassung (z. B. Braden-Skala), Prävention: Bewegungsförderung, individuelle Umlagerung (z. B. 30°-Schräglage), druckverteilende Matratzen, Hautpflege, Ernährung, Fersenfreilagerung',
       'Therapie: vollständige Druckentlastung, Behandlung der Ursachen, Débridement, feuchte Wundtherapie; Kategorie 3–4 häufig operativ (Débridement, Lappenplastik)'
     ] }

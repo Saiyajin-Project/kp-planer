@@ -72,7 +72,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> „Kostform glutenhaltig: ja/nein, seit …“ gehört in jede Anforderung und jeden Arztbrief.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<p>Gesucht werden Mangelfolgen und andere Ursachen.</p>
 <ol><li><b>Größe, Gewicht, BMI, Vitalwerte:</b> Fieber passt nicht zur unkomplizierten Zöliakie.</li>
-<li><b>Schleimhäute:</b> blasse Bindehaut = Anämie; Aphthen, glatte Zunge, eingerissene Mundwinkel = Mangel.</li>
+<li><b>Schleimhäute:</b> blasse Bindehaut (Konjunktiva) = Anämie; Aphthen, glatte Zunge, eingerissene Mundwinkel = Mangel.</li>
 <li><b>Haut:</b> Ellenbogen, Knie, Gesäß ansehen. Bläschen = Duhring, Hämatome = Vitamin-K-Mangel.</li>
 <li><b>Bauch:</b> ansehen → abhören → abklopfen → abtasten. Meist gebläht und weich. Resistenz: Crohn, Tumor, Lymphom suchen.</li>
 <li><b>Lymphknoten, Milz:</b> Vergrößerung lässt an ein Lymphom denken.</li>

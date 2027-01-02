@@ -55,7 +55,7 @@ STUDY_CONTENT.add({
 <tr><td>Augenhintergrund spiegeln</td><td>Stauungspapille: Hirndruck</td></tr>
 <tr><td>Schläfenarterie tasten (ab 50 Jahren)</td><td>verdickt, schmerzhaft, ohne Puls: Riesenzellarteriitis</td></tr>
 <tr><td>Auge ansehen, Augapfel durch das Lid tasten</td><td>rot, steinhart, weite Pupille: Glaukomanfall</td></tr>
-<tr><td>Enge Pupille und hängendes Lid auf einer Seite, dazu Halsschmerz</td><td>Horner-Syndrom: Riss der Halsschlagader möglich</td></tr></table>
+<tr><td>Enge Pupille und hängendes Lid auf einer Seite, dazu Halsschmerz</td><td>Horner-Syndrom: Riss der Halsschlagader (A. carotis) möglich</td></tr></table>
 <p>Bei primären Kopfschmerzen ist der Neurostatus zwischen den Attacken normal.</p>
 <p class="kt"><b>Merke:</b> Zu jedem neuen Kopfschmerz gehören Vitalwerte, Meningismus-Prüfung, vollständiger Neurostatus und Augenhintergrund.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Typisches Bild und normaler Befund?</b> Dann ist die Diagnose klinisch. CT, MRT oder EEG bringen nichts, außer Zufallsbefunden und Angst.</p>

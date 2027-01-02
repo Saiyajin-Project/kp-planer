@@ -13,14 +13,14 @@ STUDY_CONTENT.add({
 
   lecture: [
     { h: '1. Einführung', html: `<p>Eine 58-Jährige sagt: „Meine Blusen lassen sich oben nicht mehr zuknöpfen.“ Sie sehen einen dicken Hals. Drei Fragen entscheiden jetzt alles.</p>
-<ol><li><b>Wie arbeitet die Drüse?</b> zu viel, zu wenig oder normal</li><li><b>Gibt es Knoten,</b> und sind sie verdächtig?</li><li><b>Drückt die Drüse</b> auf Luftröhre, Speiseröhre oder Venen?</li></ol>
+<ol><li><b>Wie arbeitet die Drüse?</b> zu viel, zu wenig oder normal</li><li><b>Gibt es Knoten,</b> und sind sie verdächtig?</li><li><b>Drückt die Drüse</b> auf Luftröhre (Trachea), Speiseröhre (Ösophagus) oder Venen?</li></ol>
 <p>Eine <b>Struma</b> (Kropf) ist eine vergrößerte Schilddrüse, egal aus welchem Grund. Die Grenze liegt bei über 18 ml für Frauen und über 25 ml für Männer.</p>
 <p>In Deutschland hat etwa jeder dritte Erwachsene eine Struma oder Knoten. Die meisten brauchen nie eine Operation.</p>
 <p class="kt"><b>Merke:</b> „Struma“ beschreibt nur die Größe, nicht die Funktion und nicht die Gutartigkeit. Klären Sie immer Funktion, Knoten und Druck.</p>` },
     { h: '2. Grundlagen', html: `<p>Die Schilddrüse liegt wie ein Schmetterling vor der Luftröhre. Sie hängt an ihr fest und steigt deshalb beim Schlucken mit nach oben.</p>
 <table><tr><th>Nachbar</th><th>Was bei Druck oder Operation passiert</th></tr>
 <tr><td>Luftröhre (Trachea)</td><td>Atemnot, Stridor</td></tr>
-<tr><td>Speiseröhre</td><td>Schluckstörung</td></tr>
+<tr><td>Speiseröhre (Ösophagus)</td><td>Schluckstörung</td></tr>
 <tr><td>N. laryngeus recurrens (Stimmbandnerv)</td><td>Heiserkeit; beidseits Atemnot</td></tr>
 <tr><td>Nebenschilddrüsen (meist vier)</td><td>nach Operation Kalziummangel</td></tr>
 <tr><td>Halsvenen</td><td>gestautes Gesicht</td></tr></table>
@@ -34,9 +34,9 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<p>Die meisten Betroffenen merken nichts. Beschwerden kommen von Druck oder gestörter Funktion.</p>
 <table><tr><th>Beschwerde</th><th>Warum</th></tr>
 <tr><td>Kloßgefühl, Enge, Kragen passt nicht</td><td>Platzmangel im Hals</td></tr>
-<tr><td>Schluckstörung (Dysphagie)</td><td>Druck auf die Speiseröhre</td></tr>
-<tr><td>Atemnot beim Liegen oder bei Belastung, inspiratorischer Stridor</td><td>enge Luftröhre</td></tr>
-<tr><td>Rotes, gestautes Gesicht, sichtbare Halsvenen</td><td>Struma hinter dem Brustbein drückt auf Venen</td></tr>
+<tr><td>Schluckstörung (Dysphagie)</td><td>Druck auf die Speiseröhre (Ösophagus)</td></tr>
+<tr><td>Atemnot beim Liegen oder bei Belastung, inspiratorischer Stridor</td><td>enge Luftröhre (Trachea)</td></tr>
+<tr><td>Rotes, gestautes Gesicht, sichtbare Halsvenen</td><td>Struma hinter dem Brustbein (Sternum) drückt auf Venen</td></tr>
 <tr><td><b>Heiserkeit</b></td><td>Stimmbandnerv betroffen: Krebsverdacht</td></tr>
 <tr><td>Plötzlicher Schmerz und Schwellung</td><td>meist Einblutung in einen Knoten oder eine Zyste</td></tr></table>
 <p><b>WHO-Grade</b> (so fragen Prüfer sie ab):</p>
@@ -45,7 +45,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Stridor, Heiserkeit oder schnelles Wachstum gehören nicht zur harmlosen Struma. Rasch abklären und den Oberarzt informieren.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Wichtige Antwort</th></tr>
 <tr><td>„Seit wann ist der Hals dicker? Ist er in letzter Zeit schnell gewachsen?“</td><td>Wochen: Krebs, Lymphom oder Einblutung</td></tr>
-<tr><td>„Bekommen Sie im Liegen oder beim Treppensteigen schlecht Luft? Pfeift es?“</td><td>enge Luftröhre</td></tr>
+<tr><td>„Bekommen Sie im Liegen oder beim Treppensteigen schlecht Luft? Pfeift es?“</td><td>enge Luftröhre (Trachea)</td></tr>
 <tr><td>„Bleibt Essen stecken? Hat sich Ihre Stimme verändert?“</td><td>Druck oder Einwachsen</td></tr>
 <tr><td>„Schwitzen Sie viel? Zittern Sie? Rast das Herz? Haben Sie abgenommen?“</td><td>Überfunktion</td></tr>
 <tr><td>„Frieren Sie leicht? Sind Sie müde, verstopft, schwerer geworden?“</td><td>Unterfunktion</td></tr>
@@ -53,7 +53,7 @@ STUDY_CONTENT.add({
 <tr><td>„Welche Medikamente nehmen Sie? Lithium, Amiodaron, Blutverdünner?“</td><td>Ursache oder Risiko bei Punktion</td></tr>
 <tr><td>„Hatten Sie kürzlich ein CT mit Kontrastmittel? Sind Sie schwanger?“</td><td>Jodbelastung; Szintigraphie und Radiojod verboten</td></tr></table>
 <p class="kt"><b>Merke:</b> Fragen Sie in drei Blöcken: Druck, Funktion, Krebsrisiko. So vergessen Sie in der Prüfung nichts.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ansehen:</b> von vorn, Kopf gerade, dann zurückgeneigt. Narbe? Gestaute Venen?</li><li><b>Ankündigen:</b> „Ich stelle mich hinter Sie und taste Ihren Hals. Bitte schlucken Sie, wenn ich es sage.“</li><li><b>Tasten:</b> mit den Fingerkuppen beider Hände neben der Luftröhre. Größe, Knoten, Härte, Schmerz.</li><li><b>Schlucken lassen:</b> Am besten hilft ein Schluck Wasser. Die Drüse muss mitsteigen.</li><li><b>Unteren Rand suchen:</b> Nicht tastbar heißt: Die Struma reicht vielleicht hinter das Brustbein.</li><li><b>Lymphknoten</b> an Hals und Schlüsselbein tasten.</li><li><b>Abhören:</b> Schwirren spricht für Basedow. Über der Luftröhre auf Stridor achten.</li><li><b>Pemberton-Zeichen:</b> Arme eine Minute hoch. Wird das Gesicht rot, sind Venen eingeengt.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ansehen:</b> von vorn, Kopf gerade, dann zurückgeneigt. Narbe? Gestaute Venen?</li><li><b>Ankündigen:</b> „Ich stelle mich hinter Sie und taste Ihren Hals. Bitte schlucken Sie, wenn ich es sage.“</li><li><b>Tasten:</b> mit den Fingerkuppen beider Hände neben der Luftröhre (Trachea). Größe, Knoten, Härte, Schmerz.</li><li><b>Schlucken lassen:</b> Am besten hilft ein Schluck Wasser. Die Drüse muss mitsteigen.</li><li><b>Unteren Rand suchen:</b> Nicht tastbar heißt: Die Struma reicht vielleicht hinter das Brustbein (Sternum).</li><li><b>Lymphknoten</b> an Hals und Schlüsselbein (Clavicula) tasten.</li><li><b>Abhören:</b> Schwirren spricht für Basedow. Über der Luftröhre auf Stridor achten.</li><li><b>Pemberton-Zeichen:</b> Arme eine Minute hoch. Wird das Gesicht rot, sind Venen eingeengt.</li></ol>
 <p>Dazu Puls, Blutdruck, Tremor, Haut und Augen: Sie zeigen die Funktion.</p>
 <p class="kt"><b>Merke:</b> Weich und schluckverschieblich ist meist gutartig. Hart, nicht verschieblich und vergrößerte Lymphknoten: Krebsverdacht.</p>` },
     { h: '7. Diagnostik', html: `<p>Reihenfolge: TSH und Ultraschall bei allen, der Rest nur gezielt.</p>
@@ -65,7 +65,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Szintigraphie</b></td><td>TSH niedrig; bei Knotenstruma auch niedrig-normal; laut S3-Leitlinie 2025 ab 1 cm Knotengröße immer</td><td>heiß: Autonomie, fast nie Krebs; kalt: Ultraschall entscheidet</td></tr>
 <tr><td><b>Feinnadelpunktion</b></td><td>verdächtiger Knoten</td><td>Zellbefund nach Bethesda I–VI</td></tr>
 <tr><td>Calcitonin</td><td>vor Operation, verdächtiger Knoten, familiäre Belastung</td><td>hoch: medulläres Karzinom</td></tr>
-<tr><td>CT Hals/Thorax</td><td>Verdacht auf retrosternale Struma</td><td>Ausdehnung und engste Stelle der Luftröhre</td></tr></table>
+<tr><td>CT Hals/Thorax</td><td>Verdacht auf retrosternale Struma</td><td>Ausdehnung und engste Stelle der Luftröhre (Trachea)</td></tr></table>
 <p><b>Volumen rechnen:</b> je Lappen Länge × Breite × Tiefe in cm × 0,5. Beide Lappen addieren.</p>
 <p><b>Wann punktieren?</b> <span class="tag new">NEU</span> Die europäische Leitlinie (ETA 2023) nennt Größen: EU-TIRADS 3 über 20 mm, Stufe 4 über 15 mm, Stufe 5 über 10 mm. Verdächtige Lymphknoten werden immer punktiert.</p>
 <p><b>Vor der Szintigraphie:</b> Schwangerschaft ausschließen. Frisches Kontrastmittel oder Levothyroxin stören die Aufnahme.</p>
@@ -97,7 +97,7 @@ STUDY_CONTENT.add({
 <p><b>Leitlinien uneinig:</b> Deutsche Lehrbücher nennen die Kombination für Erwachsene. ETA 2023 lehnt Schilddrüsenhormon bei euthyreoten Knoten ab und gibt Jod nur bei Mangel. Sagen Sie in der Prüfung beides. <span class="tag new">NEU</span></p>
 <ul><li><b>Jodid:</b> nie bei Autonomie oder Überfunktion. Deshalb vorher TSH, bei Knoten auch Ultraschall.</li><li><b>Levothyroxin:</b> morgens nüchtern. Zu viel macht Herzrasen, Vorhofflimmern und Knochenschwund. TSH nach etwa 8 Wochen.</li><li><b>Radiojod:</b> verkleinert um etwa 40 % in einem Jahr. Verboten in Schwangerschaft und Stillzeit. Spätfolge: Unterfunktion.</li><li><b>Thermische Ablation:</b> Hitze durch eine Sonde; Option bei einzelnem gutartigem Knoten mit Beschwerden.</li></ul>
 <p><b>Operation:</b> ein Lappen krank: Hemithyreoidektomie. Beide Lappen knotig: (fast) totale Thyreoidektomie. Reste mit Knoten würden wieder wachsen.</p>
-<p class="kt"><b>Merke:</b> OP-Gründe: Druck, Krebsverdacht, Wachstum hinter das Brustbein und Autonomie bei großem Volumen.</p>
+<p class="kt"><b>Merke:</b> OP-Gründe: Druck, Krebsverdacht, Wachstum hinter das Brustbein (Sternum) und Autonomie bei großem Volumen.</p>
 <p class="kt"><b>Merke:</b> Erst Euthyreose, dann Operation. Sonst droht eine thyreotoxische Krise.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Vor dem Krankenhaus:</b> Der Hausarzt bestimmt TSH und überweist zu Endokrinologie oder Nuklearmedizin. Dort folgen Ultraschall, Szintigraphie und Punktion. Kommt eine Operation infrage, geht es in die chirurgische Sprechstunde.</p>
 <p><b>Aufnahme zur Schilddrüsen-OP – Ihre Liste:</b></p>
@@ -109,7 +109,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Vor jeder Schilddrüsen-OP: TSH, Kalzium, Stimmbänder. Danach: Hals, Stimme, Kalzium.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<p>Fünf Stunden nach der Operation klingelt die Pflege: „Der Hals wird dick, die Patientin will nicht mehr liegen.“ Was tun Sie zuerst?</p>
 <ol><li><b>Am Bett bleiben,</b> Notfallteam, Oberarzt und Anästhesie rufen lassen.</li><li>Oberkörper hoch, Sauerstoff.</li><li><b>Bei Atemnot die Wunde sofort öffnen:</b> Haut und tiefe Muskelnaht. Nicht auf CT oder OP-Saal warten.</li><li>Frühe Intubation durch die Anästhesie, dann Blutstillung im OP.</li></ol>
-<p><b>Warum so schnell?</b> Das Blut staut die Venen, der Kehlkopf schwillt zu. Bald gelingt keine Intubation mehr.</p>
+<p><b>Warum so schnell?</b> Das Blut staut die Venen, der Kehlkopf (Larynx) schwillt zu. Bald gelingt keine Intubation mehr.</p>
 <table><tr><th>Komplikation</th><th>Zeichen</th><th>Handeln</th></tr>
 <tr><td>Rekurrensparese einseitig</td><td>heisere Stimme</td><td>HNO, Stimmtherapie; erholt sich meist</td></tr>
 <tr><td>Rekurrensparese beidseitig</td><td>Stridor nach Extubation</td><td>Notfall: Atemweg sichern</td></tr>
@@ -227,7 +227,7 @@ STUDY_CONTENT.add({
     { q: 'Was bedeutet ein heißer Knoten in der Schilddrüsenszintigraphie?', a: 'Autonomes Adenom – fast nie maligne.' },
     { q: 'Was ist die Plummerung?', a: 'Hochdosiertes Jodid für 5–10 Tage vor der Schilddrüsen-OP bei Hyperthyreose (Wolff-Chaikoff-Effekt).' },
     { q: 'Wie berechnen Sie das Schilddrüsenvolumen im Ultraschall?', a: 'Je Lappen Länge × Breite × Tiefe (cm) × 0,5; beide Lappen addieren.' },
-    { q: 'Warum steigt die Schilddrüse beim Schlucken mit nach oben?', a: 'Sie ist an Luftröhre und Kehlkopf befestigt. Ein Lymphknoten steigt nicht mit.' },
+    { q: 'Warum steigt die Schilddrüse beim Schlucken mit nach oben?', a: 'Sie ist an Luftröhre (Trachea) und Kehlkopf (Larynx) befestigt. Ein Lymphknoten steigt nicht mit.' },
     { q: 'Warum entsteht bei Jodmangel eine Struma?', a: 'Wenig Jod in der Drüse aktiviert örtliche Wachstumsfaktoren; TSH wirkt mit. Die Zellen vermehren sich, später entstehen Knoten.' },
     { q: 'Ab welcher Größe punktiert man Schilddrüsenknoten nach der europäischen Leitlinie (ETA 2023)?', a: 'EU-TIRADS 3 über 20 mm, EU-TIRADS 4 über 15 mm, EU-TIRADS 5 über 10 mm.' },
     { q: 'Warum punktiert man heiße Schilddrüsenknoten nicht?', a: 'Sie sind fast nie bösartig, und der Zellbefund kann falsch verdächtig ausfallen.' },
@@ -243,7 +243,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Komplikationen der Schilddrüsenoperation kennen Sie und wie beugen Sie vor?', a: 'Die wichtigsten sind die Rekurrensparese, der Hypoparathyreoidismus und die Nachblutung. Vorbeugend wird präoperativ eine Laryngoskopie durchgeführt, und intraoperativ wird der N. recurrens mit Neuromonitoring dargestellt. Die Nebenschilddrüsen werden geschont, und am ersten postoperativen Tag kontrolliere ich Kalzium und Parathormon. Eine Nachblutung mit Atemnot erfordert die sofortige Wunderöffnung und Revision.' },
     { q: 'Warum fragen Sie vor einem Kontrastmittel-CT nach der Schilddrüse?', a: 'Jodhaltiges Kontrastmittel enthält große Jodmengen. Bei einer unerkannten Autonomie, etwa in einer Knotenstruma, kann es eine Hyperthyreose bis zur thyreotoxischen Krise auslösen. Deshalb bestimme ich vorher TSH. Ist es erniedrigt, vermeide ich das Kontrastmittel oder gebe prophylaktisch Perchlorat und gegebenenfalls Thiamazol.' },
     { q: 'Eine 74-jährige Patientin mit euthyreoter Knotenstruma fragt nach Jodtabletten. Was antworten Sie?', a: 'Ich rate davon ab. In einer lange bestehenden Knotenstruma liegen häufig autonome Bezirke, die ohne TSH arbeiten. Zusätzliches Jod kann dort eine Überfunktion mit Vorhofflimmern auslösen. Auch Levothyroxin empfiehlt die europäische Leitlinie von 2023 bei gutartigen Knoten nicht, weil der Nutzen klein ist und Herz und Knochen leiden können. Ich kontrolliere TSH und Ultraschall. Bei Druckbeschwerden bespreche ich Radiojod oder Operation.' },
-    { q: 'Fünf Stunden nach einer Thyreoidektomie schwillt der Hals an, der Patient bekommt schlecht Luft. Was tun Sie?', a: 'Ich gehe sofort von einer Nachblutung aus. Ich bleibe beim Patienten, lasse das Notfallteam, meinen Oberarzt und die Anästhesie rufen, lagere den Oberkörper hoch und gebe Sauerstoff. Bei Atemnot öffne ich ohne Verzögerung Hautnaht und tiefe Muskelnaht am Bett und entleere das Hämatom. Der gestaute Kehlkopf schwillt sonst zu, und die Intubation misslingt. Danach folgen Atemwegssicherung und Blutstillung im Operationssaal. Eine Bildgebung würde nur Zeit kosten.' },
+    { q: 'Fünf Stunden nach einer Thyreoidektomie schwillt der Hals an, der Patient bekommt schlecht Luft. Was tun Sie?', a: 'Ich gehe sofort von einer Nachblutung aus. Ich bleibe beim Patienten, lasse das Notfallteam, meinen Oberarzt und die Anästhesie rufen, lagere den Oberkörper hoch und gebe Sauerstoff. Bei Atemnot öffne ich ohne Verzögerung Hautnaht und tiefe Muskelnaht am Bett und entleere das Hämatom. Der gestaute Kehlkopf (Larynx) schwillt sonst zu, und die Intubation misslingt. Danach folgen Atemwegssicherung und Blutstillung im Operationssaal. Eine Bildgebung würde nur Zeit kosten.' },
     { q: 'Wie klären Sie eine Patientin über die Entfernung der Schilddrüse auf?', a: 'Ich führe das Gespräch spätestens am Vortag und erkläre zuerst, warum wir operieren und welche Alternativen es gibt, etwa Beobachtung oder Radiojod. Dann beschreibe ich den Schnitt am Hals und den Umfang. Zu den Risiken nenne ich Nachblutung mit Atemnot, Verletzung des Stimmnervs mit Heiserkeit, bei beidseitiger Lähmung Atemnot bis zum Luftröhrenschnitt, Kalziummangel, Infektion und Narbe. Ich sage, dass sie nach vollständiger Entfernung lebenslang Schilddrüsenhormon nimmt. Zum Schluss lasse ich sie das Wichtigste wiederholen, beantworte Fragen und dokumentiere das Gespräch.' }
   ],
 

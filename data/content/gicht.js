@@ -77,7 +77,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Uratkristalle im Punktat schließen eine gleichzeitige Infektion nicht aus. Immer auch Gramfärbung und Kultur anfordern.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Ein einzelnes heißes Gelenk. Ihre erste Frage: Ist es eitrig? Bakterien zerstören den Knorpel in wenigen Tagen.</p>
 <table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td><b>Gicht</b></td><td>Beginn über Stunden, Großzehe, frühere Anfälle, nadelförmige Kristalle</td></tr>
+<tr><td><b>Gicht</b></td><td>Beginn über Stunden, Großzehe (Hallux), frühere Anfälle, nadelförmige Kristalle</td></tr>
 <tr><td><b>Septische Arthritis</b></td><td>meist Knie, Fieber, Schüttelfrost, Eintrittspforte; Punktat eitrig, oft über 50.000 Zellen/µl, Kultur positiv – <b>Notfall</b></td></tr>
 <tr><td><b>Pseudogicht (CPPD)</b></td><td>ältere Menschen, Knie oder Handgelenk; rhomboide, schwach positiv doppelbrechende Kristalle; Chondrokalzinose im Röntgen</td></tr>
 <tr><td><b>Erysipel</b></td><td>flächige, scharf begrenzte Rötung; Gelenk frei beweglich</td></tr>

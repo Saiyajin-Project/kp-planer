@@ -67,7 +67,7 @@ STUDY_CONTENT.add({
 <tr><td>„Juckt die Haut? Ist Ihnen morgens übel?“</td><td>Urämie</td></tr></table>
 <p>Für den Patienten: „Ihre Nieren arbeiten schwächer.“ In der Akte: „CKD G3b A2“. „Niereninsuffizienz“ verstehen viele als „bald Dialyse“ – das ist meist falsch.</p>
 <p class="kt"><b>Merke:</b> Drei Fragen nie vergessen: alte Kreatininwerte, rezeptfreie Schmerzmittel, Nierenkrankheiten in der Familie.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Volumen:</b> Gewicht, Blutdruck, Halsvenen bei 45° Oberkörperlage, Schienbein eindrücken. Zu viel oder zu wenig Wasser? Davon hängt die Therapie ab.</li>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Volumen:</b> Gewicht, Blutdruck, Halsvenen bei 45° Oberkörperlage, Schienbein (Tibia) eindrücken. Zu viel oder zu wenig Wasser? Davon hängt die Therapie ab.</li>
 <li><b>Lunge:</b> feuchte Rasselgeräusche sprechen für ein Lungenödem, gedämpfter Klopfschall unten für einen Pleuraerguss.</li>
 <li><b>Herz:</b> Patient beugt sich vor, Membran an den linken Sternalrand. Ein ledernes Reiben bedeutet Perikarditis.</li>
 <li><b>Bauch:</b> große, höckerige Nieren tastbar: Zystennieren. Volle Blase: Harnstau. Gefäßgeräusch neben dem Nabel: Nierenarterienstenose.</li>

@@ -63,7 +63,7 @@ STUDY_CONTENT.add({
       html: `<ol><li><b>Von der Tür aus:</b> Sitzt der Patient aufrecht? Pfeift das Einatmen (Stridor)? Klingt die Sprache kloßig? Dann zuerst Sauerstoffsättigung und Hilfe.</li>
 <li><b>Mund:</b> Spatel und Licht. Beläge nur auf den Tonsillen: passt zu EBV. Gehen sie darüber hinaus und bluten beim Abwischen: Diphtherie.</li>
 <li><b>Beide Seiten vergleichen:</b> Einseitige Vorwölbung, verschobenes Zäpfchen und Kieferklemme sprechen für einen Peritonsillarabszess.</li>
-<li><b>Lymphknoten:</b> Kieferwinkel, Hals vorn und hinten, Nacken, Schlüsselbein, Achseln, Leisten. Bei EBV weich bis prall, verschieblich, druckempfindlich.</li>
+<li><b>Lymphknoten:</b> Kieferwinkel, Hals vorn und hinten, Nacken, Schlüsselbein (Clavicula), Achseln, Leisten. Bei EBV weich bis prall, verschieblich, druckempfindlich.</li>
 <li><b>Bauch:</b> Milz <b>sanft</b> tasten, Patient in Rückenlage. Kräftiges Drücken kann eine gespannte Milz verletzen. Im Zweifel lieber Sonographie.</li>
 <li><b>Haut und Augen:</b> Ausschlag, Petechien, Gelbfärbung. <b>Nervensystem:</b> Nackensteife, Gesichtslähmung.</li></ol>
 <p class="kt"><b>Merke:</b> Immer alle Lymphknotenregionen und die Milz untersuchen, nicht nur den Rachen. So trennen Sie EBV von der Streptokokken-Angina. Die Milz nur sanft tasten.</p>` },

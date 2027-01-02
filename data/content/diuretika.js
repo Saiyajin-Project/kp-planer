@@ -57,7 +57,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Prüfen</th><th>Zu nass</th><th>Zu trocken</th></tr>
 <tr><td><b>Halsvenen</b> (Oberkörper 45°)</td><td>gestaut</td><td>auch im Liegen leer</td></tr>
 <tr><td><b>Lunge</b></td><td>feuchte Rasselgeräusche</td><td>frei</td></tr>
-<tr><td><b>Beine, Kreuzbein</b></td><td>Delle bleibt nach Druck</td><td>keine Delle</td></tr>
+<tr><td><b>Beine, Kreuzbein</b> (Os sacrum)</td><td>Delle bleibt nach Druck</td><td>keine Delle</td></tr>
 <tr><td><b>Zunge, Achsel</b></td><td>feucht</td><td>trocken</td></tr>
 <tr><td><b>Blutdruck im Liegen und nach 1 und 3 Minuten Stehen</b></td><td>kaum Änderung</td><td>fällt um mindestens 20 mmHg systolisch</td></tr></table>
 <p class="kt"><b>Merke:</b> Vor jeder Dosisänderung den Volumenstatus prüfen. Dicke Beine allein beweisen nicht, dass Wasser im Gefäß ist.</p>` },

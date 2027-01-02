@@ -42,7 +42,7 @@ STUDY_CONTENT.add({
 <tr><td>„Wann genau ist es passiert?“</td><td>Die Infusion rechnet ab dem <b>Unfallzeitpunkt</b></td></tr>
 <tr><td>„Womit? Flamme, heißes Wasser, Strom, Chemikalie?“</td><td>Strom: tiefe Schäden. Säure oder Lauge: spülen</td></tr>
 <tr><td>„Waren Sie in einem geschlossenen Raum? Wie lange im Rauch?“</td><td>Inhalationstrauma, CO, Cyanid</td></tr>
-<tr><td>„Ist Ihre Stimme anders als sonst? Schmerzen beim Schlucken?“</td><td>Kehlkopf schwillt zu</td></tr>
+<tr><td>„Ist Ihre Stimme anders als sonst? Schmerzen beim Schlucken?“</td><td>Kehlkopf (Larynx) schwillt zu</td></tr>
 <tr><td>„Sind Sie gestürzt, gesprungen, waren Sie bewusstlos?“</td><td>Weitere Verletzungen</td></tr>
 <tr><td>„Wie viel wiegen Sie? Wann gegen Tetanus geimpft?“</td><td>Dosis, Infusion, Impfung</td></tr>
 <tr><td>„Vorerkrankungen, Medikamente, Allergien? Letzte Mahlzeit?“</td><td>Risiko, Narkose</td></tr>

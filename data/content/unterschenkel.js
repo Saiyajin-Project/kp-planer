@@ -18,10 +18,10 @@ STUDY_CONTENT.add({
 <ul><li><b>Direkte Gewalt:</b> Eine Stoßstange trifft das Bein. Der Knochen bricht quer, oft ist die Haut offen.</li><li><b>Drehung:</b> Skisturz. Es entsteht eine Spiralfraktur.</li><li><b>Sturz aus der Höhe:</b> Das Gelenk am Knie oder am Knöchel wird gestaucht.</li></ul>
 <p class="kt"><b>Merke:</b> Am Unterschenkel entscheidet nicht nur der Knochen. Haut, Muskeln, Gefäße und Nerven bestimmen, wie dringend es ist.</p>` },
     { h: '2. Grundlagen', html: `<p>Die <b>Tibia</b> trägt fast das ganze Gewicht. Vorn innen liegt nur Haut über ihr. Darum bricht sie leicht offen und heilt langsam: Es fehlt gut durchbluteter Muskel.</p>
-<p>Die <b>Fibula</b> trägt wenig. Oben läuft der N. peroneus um ihr Köpfchen, unten bildet sie den Außenknöchel.</p>
+<p>Die <b>Fibula</b> trägt wenig. Oben läuft der N. peroneus um ihr Köpfchen, unten bildet sie den Außenknöchel (Malleolus lateralis).</p>
 <p>Straffe Hüllen (Faszien) teilen den Unterschenkel in <b>vier Logen</b>. Jede Loge hat einen Nerv, den Sie testen können:</p>
 <table><tr><th>Loge</th><th>Nerv</th><th>Test</th></tr>
-<tr><td><b>vordere</b></td><td>N. peroneus profundus</td><td>Fuß und Großzehe heben; Gefühl zwischen 1. und 2. Zehe</td></tr>
+<tr><td><b>vordere</b></td><td>N. peroneus profundus</td><td>Fuß und Großzehe (Hallux) heben; Gefühl zwischen 1. und 2. Zehe</td></tr>
 <tr><td><b>seitliche</b></td><td>N. peroneus superficialis</td><td>äußeren Fußrand heben; Gefühl am Fußrücken</td></tr>
 <tr><td><b>tiefe hintere</b></td><td>N. tibialis</td><td>Zehen beugen; Gefühl an der Fußsohle</td></tr>
 <tr><td><b>oberflächliche hintere</b></td><td>N. suralis (nur Gefühl)</td><td>Gefühl am äußeren Fußrand</td></tr></table>
@@ -43,7 +43,7 @@ STUDY_CONTENT.add({
 <tr><td>Knieerguss</td><td>Tibiakopf gebrochen, Blut im Gelenk</td></tr>
 <tr><td>Fuß lässt sich nicht heben</td><td>N. peroneus oder vordere Loge geschädigt</td></tr>
 <tr><td>blasser, kalter Fuß</td><td>Arterie abgeknickt oder verletzt</td></tr></table>
-<p><b>Vorsicht, Falle:</b> Wer nur das Wadenbein gebrochen hat, kann oft noch laufen.</p>
+<p><b>Vorsicht, Falle:</b> Wer nur das Wadenbein (Fibula) gebrochen hat, kann oft noch laufen.</p>
 <p class="kt"><b>Merke:</b> Schmerz, der trotz Schmerzmittel zunimmt, passt nicht zum einfachen Bruch. Denken Sie zuerst an das Kompartmentsyndrom.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
 <tr><td>„Was ist genau passiert? Wie schnell, aus welcher Höhe?“</td><td>große Gewalt: weitere Verletzungen suchen</td></tr>
@@ -56,7 +56,7 @@ STUDY_CONTENT.add({
 <tr><td>„Wann haben Sie zuletzt gegessen? Allergien? Letzte Tetanusimpfung?“</td><td>Narkose, Antibiotikum, offene Wunde</td></tr>
 <tr><td>„War es bei der Arbeit oder auf dem Weg dorthin?“</td><td>Durchgangsarzt, Berufsgenossenschaft</td></tr></table>
 <p class="kt"><b>Merke:</b> Fragen Sie nach Gewalt, Einklemmung, Taubheit und dem Verlauf des Schmerzes. Sie zeigen Ihnen die Gefahr für das Bein.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>ABCDE zuerst.</b> Das schiefe Bein darf nicht von Atemnot oder Blutung ablenken.</li><li><b>Ganz ansehen:</b> Hose aufschneiden, auch die Wade ansehen. Jede Wunde nahe am Bruch gilt als offene Fraktur.</li><li><b>pDMS im Seitenvergleich:</b> A. dorsalis pedis auf dem Fußrücken, A. tibialis posterior hinter dem Innenknöchel, dann Kraft und Gefühl.</li><li><b>Alle vier Logen tasten:</b> weich oder bretthart?</li><li><b>Dehnungstest:</b> Zehen sanft nach unten und oben bewegen. Heftiger Schmerz im Unterschenkel ist verdächtig.</li><li><b>Nachbargelenke:</b> Knie und Sprunggelenk, das ganze Wadenbein abtasten.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>ABCDE zuerst.</b> Das schiefe Bein darf nicht von Atemnot oder Blutung ablenken.</li><li><b>Ganz ansehen:</b> Hose aufschneiden, auch die Wade ansehen. Jede Wunde nahe am Bruch gilt als offene Fraktur.</li><li><b>pDMS im Seitenvergleich:</b> A. dorsalis pedis auf dem Fußrücken, A. tibialis posterior hinter dem Innenknöchel (Malleolus medialis), dann Kraft und Gefühl.</li><li><b>Alle vier Logen tasten:</b> weich oder bretthart?</li><li><b>Dehnungstest:</b> Zehen sanft nach unten und oben bewegen. Heftiger Schmerz im Unterschenkel ist verdächtig.</li><li><b>Nachbargelenke:</b> Knie und Sprunggelenk, das ganze Wadenbein (Fibula) abtasten.</li></ol>
 <p><b>Bandtests am Knie</b> machen Sie bei frischem Bruch nicht. Der Operateur prüft sie nach der Stabilisierung in Narkose.</p>
 <p class="kt"><b>Merke:</b> Haut, pDMS, Logen: Diese drei Befunde gehören mit Uhrzeit in die Akte und werden wiederholt.</p>
 <p class="kt"><b>Merke:</b> Ein tastbarer Fußpuls schließt ein Kompartmentsyndrom nicht aus.</p>` },
@@ -74,7 +74,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Tibiaschaftfraktur</b></td><td>Achse schief, Stehen unmöglich, Bruchlinie im Schaft</td></tr>
 <tr><td><b>Tibiakopffraktur</b></td><td>Knieerguss, Druckschmerz am Gelenkspalt, Stufe im CT</td></tr>
 <tr><td><b>Pilonfraktur</b></td><td>Sturz aus der Höhe, tragende Fläche der Tibia zerstört</td></tr>
-<tr><td><b>Maisonneuve-Fraktur</b></td><td>Schmerz am Knöchel, Bruch oben am Wadenbein, Syndesmose gerissen</td></tr>
+<tr><td><b>Maisonneuve-Fraktur</b></td><td>Schmerz am Knöchel, Bruch oben am Wadenbein (Fibula), Syndesmose gerissen</td></tr>
 <tr><td><b>Kompartmentsyndrom</b></td><td>Schmerz viel zu stark, Loge hart, auch ohne Bruch möglich</td></tr>
 <tr><td><b>Tiefe Venenthrombose</b></td><td>Schwellung ohne Unfall oder Tage später, Ultraschall</td></tr>
 <tr><td><b>Ermüdungsbruch</b></td><td>Läufer, Schmerz seit Wochen, Röntgen oft normal, MRT</td></tr>

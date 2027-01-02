@@ -77,9 +77,9 @@ STUDY_CONTENT.add({
 <tr><td><b>Monitor</b></td><td>Sofort: EKG, Blutdruck, SpO₂, Temperatur; nach Intubation CO₂</td><td>CO₂-Kurve beweist, dass der Tubus richtig liegt</td></tr>
 <tr><td><b>BGA</b></td><td>In Minuten: Laktat, Base Excess, Hb, Kalzium</td><td>Laktat hoch: Schock, auch bei gutem Blutdruck</td></tr>
 <tr><td><b>Blutabnahme</b></td><td>Gerinnung, Fibrinogen, Blutgruppe, Kreuzprobe</td><td>Röhrchen vor der ersten Transfusion abnehmen</td></tr>
-<tr><td><b>eFAST</b></td><td>Ultraschall in den ersten Minuten: Bauch, Herzbeutel, Pleura</td><td>Freie Flüssigkeit und Schock: OP</td></tr>
+<tr><td><b>eFAST</b></td><td>Ultraschall in den ersten Minuten: Bauch, Herzbeutel (Perikard), Pleura</td><td>Freie Flüssigkeit und Schock: OP</td></tr>
 <tr><td><b>Ganzkörper-CT</b></td><td>Schädel ohne, dann Rumpf mit Kontrastmittel</td><td>Zeigt fast alle Verletzungen, legt die Reihenfolge fest</td></tr></table>
-<ul><li><b>eFAST negativ</b> heißt nur: jetzt keine größere Flüssigkeitsmenge sichtbar. Organrisse und Blut hinter dem Bauchfell werden übersehen.</li>
+<ul><li><b>eFAST negativ</b> heißt nur: jetzt keine größere Flüssigkeitsmenge sichtbar. Organrisse und Blut hinter dem Bauchfell (Peritoneum) werden übersehen.</li>
 <li><b>Patient instabil trotz Behandlung</b> und klare Blutungsquelle: erst OP, dann CT.</li></ul>
 <p class="kt"><b>Merke:</b> Instabil plus freie Flüssigkeit: OP. Stabilisierbar: Ganzkörper-CT. Ein unauffälliges eFAST beendet die Suche nicht.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Der Verletzte hat einen Blutdruck von 80/50. Warum? Halsvenen, Puls und Haut führen zur Ursache:</p>

@@ -97,7 +97,7 @@ STUDY_CONTENT.add({
 <tr><td>„Seit wann husten Sie? Mit Auswurf? Mit Atemnot?“</td><td>Trocken nach neuem ACE-Hemmer: Nebenwirkung wahrscheinlich</td></tr></table>
 <p class="kt"><b>Merke:</b> Vor dem Rezept vier Dinge klären: Schwellung früher? Schwangerschaft? Schmerzmittel? Kaliumquellen?</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Blutdruck</b> im Sitzen, beim ersten Mal an beiden Armen, bei Älteren auch nach dem Aufstehen.</li>
-<li><b>Volumenstatus:</b> Zunge trocken? Hautfalte am Brustbein bleibt stehen? Puls schnell? Dann erst Flüssigkeit, danach ACE-Hemmer.</li>
+<li><b>Volumenstatus:</b> Zunge trocken? Hautfalte am Brustbein (Sternum) bleibt stehen? Puls schnell? Dann erst Flüssigkeit, danach ACE-Hemmer.</li>
 <li><b>Bauch neben dem Nabel und an den Flanken abhören:</b> Ein Strömungsgeräusch weckt den Verdacht auf eine Nierenarterienstenose. Fehlt es, ist sie nicht ausgeschlossen.</li>
 <li><b>Herz abhören:</b> Ein raues Systolikum spricht für Aortenstenose; dann vorsichtig und mit Kardiologie.</li>
 <li><b>Bei Schwellung:</b> Zunge, Uvula und Stimme prüfen. Kloßige Sprache, Speichelfluss und Stridor bedeuten: Der Atemweg geht zu.</li></ul>

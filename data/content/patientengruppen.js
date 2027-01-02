@@ -27,9 +27,9 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Bei jeder besonderen Gruppe fünf Fragen stellen: Normalwerte, Symptome, Untersuchung, Medikament und Dosis, Entscheidung und Versorgung.</p>` },
     { h: '2. Grundlagen: Was ist im Körper anders?', html: `<table><tr><th>Gruppe</th><th>Was ist anders?</th><th>Folge</th></tr>
 <tr><td><b>Kind</b></td><td>viel Wasser, hoher Umsatz, kleine Reserven</td><td>trocknet schnell aus, wird plötzlich schlecht</td></tr>
-<tr><td><b>Schwangere</b></td><td>mehr Blutvolumen, Gerinnung aktiver, Gebärmutter drückt auf die Hohlvene</td><td>Blutverlust fällt spät auf, Thrombosen häufiger, Rückenlage senkt den Blutdruck</td></tr>
+<tr><td><b>Schwangere</b></td><td>mehr Blutvolumen, Gerinnung aktiver, Gebärmutter (Uterus) drückt auf die Hohlvene</td><td>Blutverlust fällt spät auf, Thrombosen häufiger, Rückenlage senkt den Blutdruck</td></tr>
 <tr><td><b>Alter Mensch</b></td><td>weniger Muskeln, Niere und Gehirn empfindlicher</td><td>Medikamente wirken länger, Verwirrtheit und Sturz</td></tr>
-<tr><td><b>Adipositas</b></td><td>Bauch drückt auf das Zwerchfell</td><td>im Liegen schnell Sauerstoffmangel</td></tr>
+<tr><td><b>Adipositas</b></td><td>Bauch drückt auf das Zwerchfell (Diaphragma)</td><td>im Liegen schnell Sauerstoffmangel</td></tr>
 <tr><td><b>Immunsupprimierte</b></td><td>wenig Entzündungsreaktion</td><td>schwere Infektion mit wenig Zeichen</td></tr></table>
 <p class="kt"><b>Merke:</b> Kind und Schwangere gleichen lange aus und brechen dann plötzlich ein. Alte und Immungeschwächte zeigen von Anfang an wenig.</p>` },
     { h: '3. Krankheitsverständnis: Normalwerte beim Kind', html: `<p>Puls 150 beim Erwachsenen macht Alarm. Beim ruhigen Säugling ist er normal. Ohne Alterswerte erkennen Sie ein krankes Kind nicht.</p>
@@ -68,7 +68,7 @@ STUDY_CONTENT.add({
 <tr><td>Verhalten</td><td>unruhig, durstig</td><td>schläfrig, trinkt nicht</td></tr>
 <tr><td>Hautfalte</td><td>glättet sich unter 2 Sekunden</td><td>bleibt über 2 Sekunden stehen</td></tr>
 <tr><td>Augen, Tränen</td><td>eingesunken, wenig</td><td>tief eingesunken, keine</td></tr></table>
-<p><b>Schwangere:</b> ab etwa der 20. Schwangerschaftswoche nicht flach auf den Rücken legen, sondern nach links drehen. Sonst drückt die Gebärmutter die Hohlvene ab, und der Blutdruck fällt.</p>
+<p><b>Schwangere:</b> ab etwa der 20. Schwangerschaftswoche nicht flach auf den Rücken legen, sondern nach links drehen. Sonst drückt die Gebärmutter (Uterus) die Hohlvene ab, und der Blutdruck fällt.</p>
 <p><b>Ältere:</b> Blutdruck im Liegen und Stehen, Füße und Schuhe, Druckstellen, Gangbild. <b>Adipositas:</b> Ab 32 cm Oberarmumfang große Manschette nehmen; eine zu kleine misst zu hoch.</p>
 <p class="kt"><b>Merke:</b> Schwer ausgetrocknet: Säugling über 10 %, älteres Kind über 6 % Gewichtsverlust. Ein schläfriges Kind, das nicht trinkt, ist ein Notfall.</p>` },
     { h: '7. Diagnostik', html: `<ul><li><b>Kind und Schwangere:</b> zuerst Ultraschall, dann möglichst MRT. Ein lebensrettendes CT wird trotzdem gemacht (Thema „Röntgen, CT und MRT“).</li>
@@ -127,7 +127,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Fieber beim Säugling unter 3 Monaten (ab 38 °C rektal) und nach Chemotherapie ist immer dringend. Nie nur telefonisch beruhigen.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<ul><li><b>Eklampsie</b> (Krampfanfall in Schwangerschaft oder Wochenbett): Geburtshilfe, Anästhesie und Oberarzt rufen, Atemweg sichern. Magnesiumsulfat 4–6 g i.v. über 15–20 Minuten, dann 1–2 g pro Stunde.</li>
 <li><b>Dabei überwachen:</b> Atmung, Reflexe, Urin. Gegenmittel ist Calciumgluconat 1 g i.v.</li>
-<li><b>Reanimation der Schwangeren:</b> ab der 20. Woche die Gebärmutter von Hand nach links schieben, sofort Geburtshilfe für den Notkaiserschnitt rufen.</li>
+<li><b>Reanimation der Schwangeren:</b> ab der 20. Woche die Gebärmutter (Uterus) von Hand nach links schieben, sofort Geburtshilfe für den Notkaiserschnitt rufen.</li>
 <li><b>Krankes, schläfriges Kind:</b> ABCDE und immer Blutzucker messen. Bei Unterzuckerung 2 ml/kg Glucose 10 % i.v.</li>
 <li><b>Fieber bei Immunsuppression:</b> Blutkulturen, dann sofort Antibiotikum (Thema „Zytostatika“). Kortison nie plötzlich absetzen.</li>
 <li><b>Sturz unter Blutverdünner</b> mit Kopfverletzung: CT, auch ohne Beschwerden.</li></ul>
@@ -226,7 +226,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Einzeldosis Paracetamol gibt man einem Kind bei Fieber oder Schmerzen?', a: '10–15 mg/kg, höchstens 4 Gaben am Tag.' },
     { q: 'Welche Einzeldosis Ibuprofen gibt man einem Kind, und ab welchem Alter?', a: '7–10 mg/kg ab 3 Monaten, höchstens 4 Gaben und 40 mg/kg am Tag.' },
     { q: 'Ein 8 Wochen alter Säugling hat rektal 38,1 °C. Was müssen Sie tun?', a: 'Immer sorgfältig ärztlich auf eine schwere bakterielle Infektion untersuchen, auch wenn er gut aussieht.' },
-    { q: 'Warum lagert man Schwangere ab etwa der 20. Woche nach links?', a: 'Die Gebärmutter drückt sonst die untere Hohlvene ab; weniger Blut kommt zum Herzen und der Blutdruck fällt.' },
+    { q: 'Warum lagert man Schwangere ab etwa der 20. Woche nach links?', a: 'Die Gebärmutter (Uterus) drückt sonst die untere Hohlvene (V. cava inferior) ab; weniger Blut kommt zum Herzen und der Blutdruck fällt.' },
     { q: 'Ab wann ist Ibuprofen in der Schwangerschaft verboten und warum?', a: 'Ab der 28. Woche: vorzeitiger Verschluss des Ductus arteriosus und Nierenschaden beim Kind.' },
     { q: 'Welche drei Beschwerden sind Warnzeichen der Präeklampsie?', a: 'Starke Kopfschmerzen, Augenflimmern, Schmerz im Oberbauch.' },
     { q: 'Wie dosieren Sie Magnesiumsulfat bei einer Eklampsie, und was ist das Gegenmittel?', a: '4–6 g i.v. über 15–20 Minuten, dann 1–2 g/h. Gegenmittel: Calciumgluconat 1 g i.v.' },

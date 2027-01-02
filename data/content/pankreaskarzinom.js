@@ -17,7 +17,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Nachbar</th><th>Folge, wenn der Tumor ihn erreicht</th></tr>
 <tr><td>Gallengang im Kopf</td><td>Verschlussikterus</td></tr>
 <tr><td>Pankreasgang</td><td>Enzyme fehlen im Darm: Fettstuhl</td></tr>
-<tr><td>Zwölffingerdarm</td><td>Erbrechen, Magen entleert sich nicht</td></tr>
+<tr><td>Zwölffingerdarm (Duodenum)</td><td>Erbrechen, Magen entleert sich nicht</td></tr>
 <tr><td>Plexus coeliacus</td><td>bohrender Rückenschmerz</td></tr>
 <tr><td>Truncus coeliacus, A. mesenterica superior</td><td>oft nicht mehr primär operabel</td></tr>
 <tr><td>Pfortader, V. mesenterica superior</td><td>Streuung in die Leber; Vene teils ersetzbar</td></tr></table>
@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
 <tr><td>Chronische Pankreatitis</td><td>dauernde Entzündung und Narben</td></tr>
 <tr><td>Vererbte Mutation (z. B. BRCA2, PALB2)</td><td>nach Krebs in der Familie fragen</td></tr></table>
 <p><b>Warum so schwer heilbar?</b> Der Tumor wächst früh entlang von Nerven und Gefäßen. Dichtes Bindegewebe bremst Medikamente. Über die Pfortader erreichen Zellen schnell die Leber.</p>
-<p class="kt"><b>Merke:</b> Rauchen ist der wichtigste vermeidbare Risikofaktor. Metastasen finden sich zuerst in Lymphknoten, Leber und Bauchfell.</p>` },
+<p class="kt"><b>Merke:</b> Rauchen ist der wichtigste vermeidbare Risikofaktor. Metastasen finden sich zuerst in Lymphknoten, Leber und Bauchfell (Peritoneum).</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
 <tr><td><b>Schmerzloser Ikterus,</b> dunkler Urin, heller Stuhl, Juckreiz</td><td>Der Tumor schließt den Gallengang langsam, ohne Kolik</td></tr>
 <tr><td><b>Gewichtsverlust,</b> kein Appetit</td><td>Tumorstoffwechsel, schlechte Verdauung</td></tr>
@@ -51,7 +51,7 @@ STUDY_CONTENT.add({
 <tr><td>„Nehmen Sie Blutverdünner?“</td><td>Punktion, ERCP, OP</td></tr></table>
 <p><b>Patientensprache:</b> Sie sagen „Der Abfluss der Galle ist verengt“. In die Akte schreiben Sie „Verschlussikterus“.</p>
 <p class="kt"><b>Merke:</b> Bei Ikterus immer nach Schmerz, Fieber, Gewicht, Urin- und Stuhlfarbe, neuem Diabetes, Thrombose, Rauchen und Familie fragen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Augen und Haut</b> bei Tageslicht: gelbe Skleren, Kratzspuren durch Juckreiz.</li><li><b>Gallenblase:</b> rechte Hand flach unter den rechten Rippenbogen, Patient atmet tief ein. Eine pralle, schmerzlose Kugel mit Ikterus ist das <b>Courvoisier-Zeichen.</b></li><li><b>Leber:</b> hart oder höckrig spricht für Metastasen.</li><li><b>Aszites:</b> Klopfschall beim Drehen vergleichen. Aszites weckt den Verdacht auf Bauchfellbefall.</li><li><b>Lymphknoten</b> über dem linken Schlüsselbein tasten (Virchow-Knoten).</li><li><b>Beine:</b> einseitige Schwellung, rote schmerzhafte Venenstränge.</li><li><b>Gewicht und Größe</b> selbst messen.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Augen und Haut</b> bei Tageslicht: gelbe Skleren, Kratzspuren durch Juckreiz.</li><li><b>Gallenblase:</b> rechte Hand flach unter den rechten Rippenbogen, Patient atmet tief ein. Eine pralle, schmerzlose Kugel mit Ikterus ist das <b>Courvoisier-Zeichen.</b></li><li><b>Leber:</b> hart oder höckrig spricht für Metastasen.</li><li><b>Aszites:</b> Klopfschall beim Drehen vergleichen. Aszites weckt den Verdacht auf Bauchfellbefall.</li><li><b>Lymphknoten</b> über dem linken Schlüsselbein (Clavicula) tasten (Virchow-Knoten).</li><li><b>Beine:</b> einseitige Schwellung, rote schmerzhafte Venenstränge.</li><li><b>Gewicht und Größe</b> selbst messen.</li></ol>
 <p><b>Warum schmerzlos und prall?</b> Bei langsamem Tumorverschluss dehnt sich eine gesunde Gallenblase. Bei Steinen ist sie oft vernarbt und dehnt sich nicht.</p>
 <p class="kt"><b>Merke:</b> Courvoisier-Zeichen = Ikterus + pralle, schmerzlose Gallenblase = Verdacht auf Tumorverschluss. Fehlt es, ist ein Tumor nicht ausgeschlossen.</p>` },
     { h: '7. Diagnostik', html: `<p>Sie beantworten drei Fragen: Ist es ein Tumor? Ist er operabel? Hat er gestreut?</p>
@@ -81,8 +81,8 @@ STUDY_CONTENT.add({
 <tr><td><b>Resektabel</b></td><td>keine Arterie berührt</td><td>OP → 6 Monate Chemotherapie</td></tr>
 <tr><td><b>Borderline resektabel</b></td><td>z. B. Kontakt zur A. mesenterica superior bis 180°</td><td>erst Chemotherapie, dann OP prüfen</td></tr>
 <tr><td><b>Lokal fortgeschritten</b></td><td>Kontakt über 180°</td><td>Chemotherapie, dann neu beurteilen</td></tr>
-<tr><td><b>Metastasiert</b></td><td>Leber, Bauchfell, Lunge</td><td>palliative Therapie, keine Resektion</td></tr></table>
-<p><b>Operation am Kopf:</b> partielle Duodenopankreatektomie. Entfernt werden Pankreaskopf, Zwölffingerdarm, Gallenblase, unterer Gallengang und mindestens 12 Lymphknoten. Pankreas, Gallengang und Magen werden an den Dünndarm genäht.</p>
+<tr><td><b>Metastasiert</b></td><td>Leber, Bauchfell (Peritoneum), Lunge</td><td>palliative Therapie, keine Resektion</td></tr></table>
+<p><b>Operation am Kopf:</b> partielle Duodenopankreatektomie. Entfernt werden Pankreaskopf, Zwölffingerdarm (Duodenum), Gallenblase, unterer Gallengang und mindestens 12 Lymphknoten. Pankreas, Gallengang und Magen werden an den Dünndarm genäht.</p>
 <p>Mit Pyloruserhalt (PPPD) oder klassisch nach Whipple mit Magenteil: Beide sind laut S3-Leitlinie gleichwertig. <b>Körper und Schwanz:</b> Linksresektion, meist mit Milz.</p>
 <table><tr><th>Medikament</th><th>Wann</th><th>Achtung</th></tr>
 <tr><td><b>mFOLFIRINOX</b></td><td>nach OP bei ECOG 0–1</td><td>DPD-Test vorher; Durchfall, Neutropenie, Nervenschäden</td></tr>

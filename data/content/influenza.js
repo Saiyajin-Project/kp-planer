@@ -38,7 +38,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Beschwerde</th><th>Warum?</th></tr>
 <tr><td>Hohes Fieber (≥ 38,5 °C), Schüttelfrost</td><td>Zytokine verstellen den Sollwert im Hypothalamus</td></tr>
 <tr><td>Starke Glieder-, Muskel- und Kopfschmerzen, Erschöpfung</td><td>Zytokine wirken auf Muskeln und Nerven</td></tr>
-<tr><td>Trockener Husten, Halsschmerz, Brennen hinter dem Brustbein</td><td>Schleimhaut zerstört</td></tr>
+<tr><td>Trockener Husten, Halsschmerz, Brennen hinter dem Brustbein (Sternum)</td><td>Schleimhaut zerstört</td></tr>
 <tr><td>Übelkeit, Durchfall</td><td>Vor allem bei Kindern</td></tr></table>
 <p>Fieber dauert 3–5 Tage, die Krankheit 5–7 Tage. Husten und Müdigkeit bleiben oft Wochen.</p>
 <p><b>Ältere Menschen</b> haben oft kaum Fieber, sondern Schwäche, Verwirrtheit, Stürze oder eine dekompensierte Grundkrankheit.</p>

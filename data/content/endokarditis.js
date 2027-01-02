@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Splinter-Blutungen</b></td><td>Dunkle Striche unter dem Nagel</td><td>Mikroembolien; nicht beweisend</td></tr>
 <tr><td><b>Janeway-Läsionen</b></td><td>Flache rote Flecken an Handfläche, Fußsohle; <b>schmerzlos</b></td><td>Septische Embolien</td></tr>
 <tr><td><b>Osler-Knötchen</b></td><td>Knötchen an Finger- und Zehenkuppen; <b>schmerzhaft</b></td><td>Immunkomplexe</td></tr>
-<tr><td><b>Petechien</b></td><td>Punktblutungen, auch in der Bindehaut</td><td>Mikroembolien</td></tr>
+<tr><td><b>Petechien</b></td><td>Punktblutungen, auch in der Bindehaut (Konjunktiva)</td><td>Mikroembolien</td></tr>
 <tr><td><b>Roth-Flecken</b></td><td>Netzhautblutung mit hellem Zentrum</td><td>Immunkomplexe</td></tr>
 <tr><td><b>Niere</b></td><td>Blut und Eiweiß im Urin</td><td>Glomerulonephritis, Infarkt</td></tr>
 <tr><td><b>Milz</b></td><td>Groß; Schmerz links oben</td><td>Infarkt, Abszess</td></tr>
@@ -57,7 +57,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Sechs Fragen nie vergessen: Klappe, Zähne, Katheter, Drogen, Antibiotika, Allergie.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte</b> mit SpO₂: Schnelle Atmung, niedriger Blutdruck, Verwirrtheit: Sepsis oder akute Herzschwäche?</li>
 <li><b>Herz:</b> alle fünf Punkte, auch in Linksseitenlage (Mitralklappe) und vorgebeugt nach Ausatmen (Aortenklappe).</li>
-<li><b>Haut, Augen, Mund:</b> Handflächen, Fingerkuppen, Nägel, Füße, Bindehaut, Einstichstellen, Katheter, Zähne.</li>
+<li><b>Haut, Augen, Mund:</b> Handflächen, Fingerkuppen, Nägel, Füße, Bindehaut (Konjunktiva), Einstichstellen, Katheter, Zähne.</li>
 <li><b>Lunge, Bauch:</b> Rasselgeräusche, Ödeme; Milz tasten, Flanken klopfen.</li>
 <li><b>Nerven, Pulse:</b> Gesicht, Sprache, Arme, Beine; alle Pulse wegen Embolie.</li>
 <li><b>Wirbelsäule</b> abklopfen, weil S. aureus und Enterokokken oft eine Spondylodiszitis machen.</li></ol>

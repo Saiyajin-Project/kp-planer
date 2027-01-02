@@ -43,7 +43,7 @@ STUDY_CONTENT.add({
 <tr><td>Nykturie</td><td>Gedehnte Vorhöfe schütten ANP aus, das Harn treibt</td></tr>
 <tr><td>Gefäßschäden, Insulinresistenz</td><td>Wiederholte Hypoxie, Entzündung</td></tr></table>
 <table><tr><th>Form</th><th>Typische Patienten</th></tr>
-<tr><td><b>OSA</b></td><td>Übergewicht, dicker Hals, Männer, höheres Alter, große Mandeln, zurückliegender Unterkiefer; schlimmer durch Alkohol, Beruhigungsmittel, Rückenlage</td></tr>
+<tr><td><b>OSA</b></td><td>Übergewicht, dicker Hals, Männer, höheres Alter, große Mandeln, zurückliegender Unterkiefer (Mandibula); schlimmer durch Alkohol, Beruhigungsmittel, Rückenlage</td></tr>
 <tr><td><b>Zentral</b>, oft <b>Cheyne-Stokes-Atmung</b> (an- und abschwellend mit Pausen)</td><td>Herzinsuffizienz, Schlaganfall, Opioide, große Höhe</td></tr>
 <tr><td><b>Obesitas-Hypoventilationssyndrom</b></td><td>BMI ≥ 30 kg/m² und paCO₂ am Tag &gt; 45 mmHg ohne andere Ursache, weil das Gewicht die Atempumpe behindert</td></tr></table>
 <p class="kt"><b>Merke:</b> Cheyne-Stokes: an Herzinsuffizienz denken. Adipositas mit hohem CO₂ am Tag: Obesitas-Hypoventilationssyndrom.</p>` },
@@ -72,10 +72,10 @@ STUDY_CONTENT.add({
 <li><b>Auswertung STOP-Bang:</b> ab 3 Punkten erhöhtes, ab 5 hohes OSA-Risiko.</li></ul>
 <p class="kt"><b>Merke:</b> Immer nach Sekundenschlaf am Steuer und nach dem Beruf fragen.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<table><tr><th>Was?</th><th>Worauf achten?</th></tr>
-<tr><td><b>BMI, Halsumfang</b></td><td>Risiko steigt ab BMI ≥ 30 kg/m² und über etwa 40 cm (Männer), gemessen auf Höhe des Kehlkopfs</td></tr>
+<tr><td><b>BMI, Halsumfang</b></td><td>Risiko steigt ab BMI ≥ 30 kg/m² und über etwa 40 cm (Männer), gemessen auf Höhe des Kehlkopfs (Larynx)</td></tr>
 <tr><td><b>Blutdruck</b></td><td>Beidseits; hoch trotz vieler Medikamente?</td></tr>
 <tr><td><b>Rachen</b></td><td>Mund weit auf, Zunge drin lassen (Mallampati-Einteilung): große Mandeln, große Zunge, tiefes Gaumensegel. Schlechte Sicht: Intubation evtl. schwierig</td></tr>
-<tr><td><b>Kiefer</b></td><td>Im Profil: Unterkiefer klein oder zurückliegend</td></tr>
+<tr><td><b>Kiefer</b></td><td>Im Profil: Unterkiefer (Mandibula) klein oder zurückliegend</td></tr>
 <tr><td><b>Nase</b></td><td>Schiefe Scheidewand, Polypen; erschweren CPAP</td></tr>
 <tr><td><b>Herz, Lunge</b></td><td>Vorhofflimmern, gestaute Halsvenen, Ödeme</td></tr>
 <tr><td><b>Schilddrüse, Neurologie</b></td><td>Hypothyreose macht müde und die Zunge groß; neuromuskuläre Krankheit</td></tr></table>

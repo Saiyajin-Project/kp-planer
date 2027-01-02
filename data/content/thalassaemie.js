@@ -53,7 +53,7 @@ STUDY_CONTENT.add({
 <p>Bei Major zusätzlich: Transfusionsabstand, Name und Einnahme des Eisenbinders, Herzstolpern, Luftnot, Fieber.</p>
 <p class="kt"><b>Merke:</b> Drei Schlüsselfragen: alte Blutbilder, Blutarmut in der Familie, Kinderwunsch.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<table><tr><th>Was und wie</th><th>Bedeutung</th></tr>
-<tr><td>Bindehaut und Skleren bei Tageslicht ansehen</td><td>blass = Anämie, gelb = Hämolyse</td></tr>
+<tr><td>Bindehaut (Konjunktiva) und Skleren bei Tageslicht ansehen</td><td>blass = Anämie, gelb = Hämolyse</td></tr>
 <tr><td>Milz: Patient liegt, atmet tief ein, Sie tasten vom rechten Unterbauch zum linken Rippenbogen</td><td>Milz tastbar: passt zu Intermedia, Major oder HbH-Krankheit, nicht zu einer unkomplizierten Minor-Form</td></tr>
 <tr><td>Gesicht, Körpergröße, Gewicht, Pubertätszeichen</td><td>Knochenumbau, Hormonmangel</td></tr>
 <tr><td>Puls, Herz, Lunge, Knöchel</td><td>Arrhythmie, Rasselgeräusche, Ödeme: Eisenherz</td></tr>

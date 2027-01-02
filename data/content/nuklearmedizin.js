@@ -105,7 +105,7 @@ STUDY_CONTENT.add({
 <p><b>B. Strahlentherapie:</b> heilend, vor oder nach einer Operation oder lindernd. Bei schmerzhaften Knochenmetastasen reicht oft eine einzige Bestrahlung mit 8 Gy.</p>
 <p><b>Nebenwirkungen behandeln:</b></p>
 <ul><li><b>Haut:</b> mild waschen, nicht reiben, keine Sonne, lockere Kleidung.</li>
-<li><b>Mund und Speiseröhre:</b> weiche Kost, Spülung, Schmerzmittel, Gewicht kontrollieren.</li>
+<li><b>Mund und Speiseröhre (Ösophagus):</b> weiche Kost, Spülung, Schmerzmittel, Gewicht kontrollieren.</li>
 <li><b>Strahlenpneumonitis:</b> Prednisolon, oft 0,5–1 mg/kg täglich, über Wochen ausschleichen. Die Dosis ist schlecht untersucht.</li></ul>
 <p class="kt"><b>Merke:</b> Radioiod nie bei Schwangerschaft oder Stillzeit. Danach mindestens 4 Monate verhüten, auch Männer.</p>
 <p class="kt"><b>Merke:</b> Akute Nebenwirkungen heilen meist in Wochen. Späte (Narben, Engstellen, zweiter Krebs) bleiben oft: Deshalb gibt es jahrelange Nachsorge.</p>` },

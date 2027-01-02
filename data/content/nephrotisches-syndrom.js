@@ -61,7 +61,7 @@ STUDY_CONTENT.add({
 <p>Für den Patienten: „Ihr Nierenfilter ist undicht. Eiweiß geht verloren, deshalb sammelt sich Wasser im Gewebe.“</p>
 <p class="kt"><b>Merke:</b> Vier Fragen nie vergessen: Beginn, Schaum oder Blut im Urin, Schmerzmittel, Zeichen einer Thrombose.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte und Gewicht:</b> Blutdruck auch im Stehen. Fällt er ab, ist das Gefäß trotz Ödemen zu leer.</li>
-<li><b>Ödeme:</b> Schienbein, Knöchel und Kreuzbein 10 Sekunden eindrücken. Bleibt eine Delle? Bis wohin reicht die Schwellung?</li>
+<li><b>Ödeme:</b> Schienbein (Tibia), Knöchel und Kreuzbein (Os sacrum) 10 Sekunden eindrücken. Bleibt eine Delle? Bis wohin reicht die Schwellung?</li>
 <li><b>Halsvenen</b> bei 45° Oberkörperlage: flach spricht für Niere oder Leber, gestaut für das Herz.</li>
 <li><b>Lunge:</b> unten gedämpfter Klopfschall und leises Atemgeräusch bedeuten Pleuraerguss.</li>
 <li><b>Bauch:</b> Flankendämpfung, die beim Drehen wandert, zeigt Aszites. Druckschmerz mit Fieber: an Peritonitis denken.</li>

@@ -50,7 +50,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Polydioxanon (PDS)</b></td><td>langsam resorbierbar, monofil</td><td>Bauchfaszie</td></tr>
 <tr><td><b>Polypropylen</b></td><td>bleibt, monofil</td><td>Gefäße, Haut</td></tr>
 <tr><td><b>Polyamid</b></td><td>bleibt, monofil</td><td>Haut</td></tr>
-<tr><td><b>Stahldraht</b></td><td>bleibt</td><td>Brustbein</td></tr></table>
+<tr><td><b>Stahldraht</b></td><td>bleibt</td><td>Brustbein (Sternum)</td></tr></table>
 <p><b>Warum PDS für die Bauchfaszie?</b> Sie braucht Monate, um fest zu werden. Ein schnell auflösender Faden verliert vorher seine Kraft: Dann droht ein Platzbauch oder später eine Narbenhernie.</p>
 <p><b>Stärke nach USP:</b> 6-0 für Gesicht und Gefäße, 4-0 bis 3-0 für die Haut, 0 bis 1 für die Faszie.</p>
 <p><b>Nadel:</b> Rund schiebt Gewebe auseinander (Darm, Gefäß). Schneidend kommt durch derbe Haut.</p>

@@ -12,11 +12,11 @@ STUDY_CONTENT.add({
   sources: ['Amboss-Zusammenfassung S. 109–111', '444 S. 46–47', '50 EKG-Fälle S. 203'],
   lecture: [
     { h: '1. Einführung', html: `<p>Bei einer <b>Aortendissektion</b> reißt die innerste Wandschicht der Hauptschlagader (Aorta) ein. Blut dringt in die Wand und spaltet sie der Länge nach.</p>
-<p>Sie ist selten, tötet aber schnell: Die Wand reißt, der Herzbeutel läuft voll oder Arterien werden verschlossen.</p>
+<p>Sie ist selten, tötet aber schnell: Die Wand reißt, der Herzbeutel (Perikard) läuft voll oder Arterien werden verschlossen.</p>
 <p><b>Falle:</b> Sie wird oft mit dem Herzinfarkt verwechselt. Dessen Gerinnungshemmung oder Lyse kann hier tödlich bluten.</p>
 <p class="kt"><b>Merke:</b> Bei jedem schlagartigen, stärksten Brust- oder Rückenschmerz an die Dissektion denken.</p>` },
     { h: '2. Grundlagen', html: `<table><tr><th>Abschnitt</th><th>Abgänge</th><th>Folge der Dissektion</th></tr>
-<tr><td><b>Aorta ascendens</b></td><td>Aortenklappe, Herzkranzarterien; liegt <b>im Herzbeutel</b></td><td>Undichte Klappe, Infarkt, Tamponade</td></tr>
+<tr><td><b>Aorta ascendens</b></td><td>Aortenklappe, Herzkranzarterien; liegt <b>im Herzbeutel</b> (Perikard)</td><td>Undichte Klappe, Infarkt, Tamponade</td></tr>
 <tr><td><b>Aortenbogen</b></td><td>Truncus brachiocephalicus, A. carotis und A. subclavia links</td><td>Schlaganfall, Synkope, Blutdruckunterschied der Arme</td></tr>
 <tr><td><b>Aorta descendens</b></td><td>Äste zum Rückenmark</td><td>Paraplegie, Blut im Pleuraraum</td></tr>
 <tr><td><b>Aorta abdominalis</b></td><td>Darm-, Nieren-, Beckenarterien</td><td>Darmischämie, Nierenversagen, kaltes Bein</td></tr></table>
@@ -50,7 +50,7 @@ STUDY_CONTENT.add({
 <tr><td>Luftnot, neues Diastolikum</td><td>Akute Aorteninsuffizienz, Lungenödem</td></tr>
 <tr><td>Hypotonie, gestaute Halsvenen, Pulsus paradoxus</td><td>Perikardtamponade</td></tr>
 <tr><td>ST-Hebung, Troponin hoch</td><td>Koronarabgang verlegt, meist rechts</td></tr>
-<tr><td>Halbseitenlähmung, Synkope</td><td>Halsschlagader betroffen; Synkope auch bei Tamponade</td></tr>
+<tr><td>Halbseitenlähmung, Synkope</td><td>Halsschlagader (A. carotis) betroffen; Synkope auch bei Tamponade</td></tr>
 <tr><td>Beide Beine gelähmt</td><td>Rückenmarksarterien zu</td></tr>
 <tr><td>Starker Bauchschmerz, weicher Bauch, Laktat hoch</td><td>Darmischämie</td></tr>
 <tr><td>Wenig Urin; kaltes Bein</td><td>Nieren- oder Beckenarterie zu</td></tr>
@@ -302,7 +302,7 @@ STUDY_CONTENT.add({
     { q: 'Wie behandelt man eine komplizierte Typ-B-Aortendissektion?', a: 'TEVAR (thorakale endovaskuläre Aortenreparatur).' },
     { q: 'Welche kardialen Komplikationen hat die Typ-A-Dissektion?', a: 'Perikardtamponade, akute Aorteninsuffizienz, Myokardinfarkt durch Koronarverlegung.' },
     { q: 'Woran müssen Sie bei Thoraxschmerz mit ST-Hebung und Pulsdifferenz der Arme denken?', a: 'Typ-A-Dissektion mit Koronarbeteiligung – keine Lyse/Antikoagulation vor Ausschluss.' },
-    { q: 'Warum ist gerade die Dissektion der Aorta ascendens so gefährlich?', a: 'Sie liegt im Herzbeutel und trägt Koronarabgänge und Aortenklappe → Tamponade, Infarkt, akute Aorteninsuffizienz, Ruptur.' },
+    { q: 'Warum ist gerade die Dissektion der Aorta ascendens so gefährlich?', a: 'Sie liegt im Herzbeutel (Perikard) und trägt Koronarabgänge und Aortenklappe → Tamponade, Infarkt, akute Aorteninsuffizienz, Ruptur.' },
     { q: 'Wie entsteht bei der Aortendissektion eine Malperfusion (Minderdurchblutung von Organen)?', a: 'Die Membran legt sich vor den Gefäßabgang (dynamisch) oder die Dissektion läuft in die Arterie hinein (statisch).' },
     { q: 'Welche drei Fragen zum Schmerz sind bei Dissektionsverdacht Pflicht?', a: 'Beginn (schlagartig?), Charakter (reißend?), Wanderung (Brust → Rücken → Bauch?).' },
     { q: 'Welche drei Gruppen prüft der ADD-Risk-Score bei Verdacht auf Aortendissektion?', a: 'Risikoerkrankung (z. B. Marfan, Aneurysma), typischer Schmerz, typischer Untersuchungsbefund – je 1 Punkt. Hypertonie zählt nicht.' },

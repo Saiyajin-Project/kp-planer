@@ -18,7 +18,7 @@ STUDY_CONTENT.add({
 <li><b>Prostatakarzinom:</b> häufigster Krebs des Mannes, lange ohne Beschwerden.</li>
 <li><b>Akute Prostatitis:</b> bakterielle Entzündung mit Fieber.</li></ul>
 <p class="kt"><b>Merke:</b> Die BPH stört früh beim Wasserlassen, das Karzinom lange gar nicht. Eine BPH ist keine Vorstufe von Krebs, beide können aber zusammen vorkommen.</p>` },
-    { h: '2. Grundlagen', html: `<p>Die Prostata liegt unter der Blase und umschließt die Harnröhre. Hinten grenzt sie an den Enddarm. Darum kann man sie mit dem Finger tasten.</p>
+    { h: '2. Grundlagen', html: `<p>Die Prostata liegt unter der Blase und umschließt die Harnröhre (Urethra). Hinten grenzt sie an den Enddarm. Darum kann man sie mit dem Finger tasten.</p>
 <table><tr><th>Zone</th><th>Lage</th><th>Typische Krankheit</th><th>Folge</th></tr>
 <tr><td><b>Transitionalzone</b></td><td>Innen, um die Harnröhre</td><td>BPH</td><td>Drückt früh die Harnröhre zu</td></tr>
 <tr><td><b>Periphere Zone</b></td><td>Außen, hinten am Enddarm</td><td>Karzinom (etwa 70 %)</td><td>Knoten tastbar, Harnröhre lange frei</td></tr></table>
@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
 <li><b>PSA</b> (prostataspezifisches Antigen) ist ein Eiweiß aus Prostatazellen. Es zeigt „Prostata“ an, nicht „Krebs“.</li></ul>
 <p class="kt"><b>Merke:</b> BPH innen, Karzinom außen. Daraus folgen Beschwerden, Tastbefund und Zeitpunkt der Entdeckung.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>BPH – vom engen Rohr zur kranken Niere:</b></p>
-<ol><li>Die Harnröhre wird eng: Der Strahl wird schwach.</li>
+<ol><li>Die Harnröhre (Urethra) wird eng: Der Strahl wird schwach.</li>
 <li>Die Blase presst stärker und wird reizbar: häufiger, plötzlicher Drang.</li>
 <li>Die Muskelbündel verdicken sich (Balkenblase), dann ermüdet die Blase: Es bleibt Restharn.</li>
 <li>Stehender Urin führt zu Infekten und Blasensteinen.</li>
@@ -38,7 +38,7 @@ STUDY_CONTENT.add({
 <p><b>Akute Prostatitis:</b> Darmbakterien, meist E. coli, steigen über die Harnröhre auf.</p>
 <p class="kt"><b>Merke:</b> Bei der BPH schadet der Rückstau, beim Karzinom die Metastase. Weil der Tumor Testosteron braucht, wirkt Hormonentzug.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Gruppe</th><th>Beschwerden</th><th>Warum?</th></tr>
-<tr><td><b>Entleerung</b> (obstruktiv)</td><td>Schwacher, verzögerter, unterbrochener Strahl, Nachträufeln, Restharngefühl</td><td>Enge Harnröhre</td></tr>
+<tr><td><b>Entleerung</b> (obstruktiv)</td><td>Schwacher, verzögerter, unterbrochener Strahl, Nachträufeln, Restharngefühl</td><td>Enge Harnröhre (Urethra)</td></tr>
 <tr><td><b>Speicherung</b> (irritativ)</td><td>Pollakisurie, Nykturie, plötzlicher Harndrang</td><td>Gereizter Blasenmuskel</td></tr>
 <tr><td><b>Karzinom, spät</b></td><td>Blut im Urin oder Sperma, Erektionsstörung, Knochenschmerz, Gewichtsverlust</td><td>Tumor wächst ein oder streut</td></tr>
 <tr><td><b>Akute Prostatitis</b></td><td>Fieber, Schüttelfrost, Brennen, Schmerz am Damm und beim Stuhlgang</td><td>Entzündete, geschwollene Drüse</td></tr></table>
@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Prostatakarzinom</b></td><td>Meist beschwerdefrei, harter Knoten oder PSA hoch</td><td>MRT, Biopsie</td></tr>
 <tr><td><b>Akute Prostatitis</b></td><td>Fieber, Dammschmerz, Prostata stark druckschmerzhaft</td><td>Urinkultur, Antibiotikum</td></tr>
 <tr><td><b>Zystitis</b></td><td>Brennen, häufiger Drang, kein Fieber</td><td>Urinstatus, Kultur</td></tr>
-<tr><td><b>Harnröhrenstriktur</b></td><td>Schwacher Strahl nach Katheter, Unfall oder Gonorrhö, auch bei Jüngeren</td><td>Darstellung der Harnröhre</td></tr>
+<tr><td><b>Harnröhrenstriktur</b></td><td>Schwacher Strahl nach Katheter, Unfall oder Gonorrhö, auch bei Jüngeren</td><td>Darstellung der Harnröhre (Urethra)</td></tr>
 <tr><td><b>Blasenkarzinom</b></td><td>Schmerzlos Blut im Urin, Raucher</td><td>Blasenspiegelung</td></tr>
 <tr><td><b>Neurogene Blase</b></td><td>Diabetes, Parkinson, Bandscheibe; Gefühl am Damm gestört</td><td>Neurologie, MRT</td></tr>
 <tr><td><b>Anurie</b></td><td>Kein Urin, aber die Blase ist <b>leer</b></td><td>Ultraschall, Kreatinin</td></tr></table>
@@ -117,7 +117,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Niedriges Risiko überwachen, mittleres und hohes operieren oder bestrahlen, Metastasen mit Hormonentzug plus Zusatzmittel behandeln.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<p><b>Beispiel: akuter Harnverhalt in der Notaufnahme</b></p>
 <ol><li><b>Ultraschall sofort:</b> Blase voll? Nieren gestaut?</li>
-<li><b>Fragen:</b> Fieber? Blutverdünner? Unfall? Operation an der Harnröhre?</li>
+<li><b>Fragen:</b> Fieber? Blutverdünner? Unfall? Operation an der Harnröhre (Urethra)?</li>
 <li><b>Blasenkatheter</b> durch Arzt oder geschulte Pflege: aufklären, steril arbeiten, viel Gleitgel. Ballon erst füllen, wenn Urin fließt, sonst reißt die Harnröhre.</li>
 <li><b>Widerstand?</b> Nie mit Gewalt. Urologie rufen.</li>
 <li><b>Dokumentieren:</b> Uhrzeit, Kathetergröße, Urinmenge, Farbe, Ballonfüllung.</li>
@@ -141,7 +141,7 @@ STUDY_CONTENT.add({
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst BPS:</b> Definition → Beschwerden (Entleerung, Speicherung) → IPSS → DRU → Urin, Kreatinin, Ultraschall → α1-Blocker, bei großer Drüse Finasterid → Gründe zur Operation.</p>
 <p><b>Antwortgerüst erhöhtes PSA:</b> Störfaktoren → Wiederholung → MRT → Biopsie → Risikogruppe → Tumorkonferenz.</p>
 <ul><li>„Beweist ein hohes PSA Krebs?“ – Nein, es ist organ-, nicht tumorspezifisch.</li>
-<li>„Warum macht das Karzinom spät Beschwerden?“ – Es wächst außen, weit weg von der Harnröhre.</li></ul>
+<li>„Warum macht das Karzinom spät Beschwerden?“ – Es wächst außen, weit weg von der Harnröhre (Urethra).</li></ul>
 <p><b>Häufige Fehler:</b> PSA direkt nach Katheter abnehmen, Finasterid beim PSA vergessen, Prostata bei Fieber massieren, aktive Überwachung mit Watchful Waiting verwechseln.</p>
 <p class="kt"><b>Merke:</b> Aktive Überwachung will heilen, sobald es nötig wird. Watchful Waiting lindert nur Beschwerden.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>BPH</dt><dd>benigne Prostatahyperplasie</dd><dt>BPS</dt><dd>benignes Prostatasyndrom</dd><dt>BRCA2</dt><dd>Breast Cancer 2, Reparaturgen</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>GnRH</dt><dd>Gonadotropin-Releasing-Hormon</dd><dt>Hb</dt><dd>Hämoglobin</dd><dt>HoLEP</dt><dd>Holmium-Laser-Enukleation der Prostata</dd><dt>IPSS</dt><dd>International Prostate Symptom Score</dd><dt>ISUP</dt><dd>International Society of Urological Pathology</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>PDE-5</dt><dd>Phosphodiesterase 5</dd><dt>PI-RADS</dt><dd>Prostate Imaging Reporting and Data System</dd><dt>PSA</dt><dd>prostataspezifisches Antigen</dd><dt>PSMA-PET/CT</dt><dd>Positronen-Emissions-Tomographie mit Marker für Prostatakrebszellen</dd><dt>TUR-P</dt><dd>transurethrale Resektion der Prostata</dd></dl>` }
@@ -309,7 +309,7 @@ STUDY_CONTENT.add({
     { q: 'Warum wird Abirateron beim Prostatakarzinom mit Prednison kombiniert?', a: 'Die CYP17-Hemmung senkt auch Cortisol → Mineralokortikoid-Überschuss (Hypokaliämie, Hypertonie) wird so vermieden.' },
     { q: 'PSA unter 1,5 ng/ml mit 45 Jahren: Wann ist die nächste Kontrolle?', a: 'In 5 Jahren (bei 1,5–2,99 ng/ml in 2 Jahren).' },
     { q: 'PSA einmalig 4 ng/ml: Was ist der erste Schritt?', a: 'Störfaktoren ausschließen und innerhalb von 3 Monaten wiederholen, erst dann MRT.' },
-    { q: 'Warum macht die BPH früh Beschwerden, das Karzinom spät?', a: 'Die BPH wächst innen an der Harnröhre, das Karzinom meist außen in der peripheren Zone.' },
+    { q: 'Warum macht die BPH früh Beschwerden, das Karzinom spät?', a: 'Die BPH wächst innen an der Harnröhre (Urethra), das Karzinom meist außen in der peripheren Zone.' },
     { q: 'Die Prostata tastet sich a) elastisch und glatt, b) derb und höckerig, c) sehr schmerzhaft: Woran denken Sie jeweils?', a: 'BPH – Karzinomverdacht – akute Prostatitis.' },
     { q: 'Was sind die absoluten Operationsgründe bei der BPH?', a: 'Wiederholter Harnverhalt, wiederholte Harnwegsinfekte, Blasensteine, wiederholte Makrohämaturie, Nierenschaden durch Stau.' },
     { q: 'Harnverhalt oder Anurie: Wie unterscheiden Sie schnell?', a: 'Ultraschall der Blase: voll = Harnverhalt, leer = Anurie.' },

@@ -19,7 +19,7 @@ STUDY_CONTENT.add({
 <li><b>Im Liegen</b> fließt das Blut leichter zum Gehirn, deshalb wacht der Patient auf.</li>
 <li><b>Blutdruck = Herzzeitvolumen × Gefäßwiderstand.</b> Herzzeitvolumen = Puls × Schlagvolumen.</li>
 <li><b>Beim Aufstehen</b> sackt ein halber bis ein Liter Blut in Beine und Bauch.</li>
-<li><b>Barorezeptoren</b> in Halsschlagader und Aortenbogen bemerken das. Der Sympathikus verengt die Gefäße und beschleunigt den Puls.</li></ul>
+<li><b>Barorezeptoren</b> in Halsschlagader (A. carotis) und Aortenbogen bemerken das. Der Sympathikus verengt die Gefäße und beschleunigt den Puls.</li></ul>
 <p class="kt"><b>Merke:</b> Bei jeder Synkope fragen: Pumpe, Volumen oder Gefäße?</p>` },
     { h: '3. Krankheitsverständnis', html: `<table><tr><th>Form</th><th>Warum?</th><th>Ursachen</th><th>Gefahr</th></tr>
 <tr><td><b>Reflexsynkope</b> (häufigste)</td><td>Vagus aktiv, Sympathikus gebremst: Puls fällt, Gefäße werden weit</td><td><b>Vasovagal:</b> Schmerz, Angst, Blutsehen, langes Stehen, Hitze. <b>Situativ:</b> Wasserlassen, Husten. <b>Karotissinussyndrom:</b> Kopfdrehen, Rasieren</td><td>Gering; Sturzverletzung</td></tr>

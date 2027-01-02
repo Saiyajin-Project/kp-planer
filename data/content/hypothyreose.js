@@ -51,7 +51,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Nie vergessen: Halsoperation oder Radiojod, Amiodaron und Lithium, Schwangerschaft, Herzkrankheit.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<p>Zuerst Puls, Blutdruck, Atemfrequenz, Bewusstsein und <b>Temperatur</b>, denn Unterkühlung ist das Warnzeichen für ein Myxödemkoma.</p>
 <table><tr><th>Was und wie</th><th>Befund</th></tr>
-<tr><td>Haut: 5–10 Sekunden aufs Schienbein drücken</td><td>teigig, <b>keine Delle</b> = Myxödem; Delle = kardiales Ödem</td></tr>
+<tr><td>Haut: 5–10 Sekunden aufs Schienbein (Tibia) drücken</td><td>teigig, <b>keine Delle</b> = Myxödem; Delle = kardiales Ödem</td></tr>
 <tr><td>Schilddrüse: von hinten tasten, Patient schluckt Wasser</td><td>fest, schmerzlos = Hashimoto; Druckschmerz = de Quervain; harter, fixierter Knoten = Tumorverdacht</td></tr>
 <tr><td>Achillessehnenreflex: Patient kniet auf dem Stuhl</td><td>Fuß kommt <b>verzögert zurück</b></td></tr>
 <tr><td>Herz abhören</td><td>leise Töne = Perikarderguss</td></tr></table>
@@ -242,7 +242,7 @@ STUDY_CONTENT.add({
     { q: 'Was gibt man beim Myxödemkoma vor Levothyroxin?', a: 'Hydrocortison i. v.' },
     { q: 'Wie dosiert man Levothyroxin bei älteren KHK-Patienten?', a: 'Einschleichend, z. B. 12,5–25 µg/d, langsame Steigerung.' },
     { q: 'Warum steigt das TSH bei der primären Hypothyreose?', a: 'Die negative Rückkopplung fällt weg: Wenig fT4 bremst die Hypophyse nicht mehr.' },
-    { q: 'Wie unterscheiden Sie ein Myxödem von einem kardialen Ödem?', a: 'Aufs Schienbein drücken: Beim Myxödem bleibt keine Delle, beim kardialen Ödem schon.' },
+    { q: 'Wie unterscheiden Sie ein Myxödem von einem kardialen Ödem?', a: 'Aufs Schienbein (Tibia) drücken: Beim Myxödem bleibt keine Delle, beim kardialen Ödem schon.' },
     { q: 'Ab welchem TSH gilt der Wert bei einem 85-Jährigen als erhöht?', a: 'Über 6,0 mU/l (18–70 Jahre über 4,0; bis 80 Jahre über 5,0).' },
     { q: 'Welcher Wert steuert die Therapie bei zentraler Hypothyreose?', a: 'fT4, nicht TSH.' },
     { q: 'Warum wird beim Myxödemkoma nur passiv erwärmt?', a: 'Aktive Wärme weitet die Hautgefäße, der Blutdruck kann zusammenbrechen.' },

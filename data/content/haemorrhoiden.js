@@ -19,7 +19,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Gefäßpolster</b></td><td>Corpus cavernosum recti, Blut aus der A. rectalis superior</td><td>Venen am Afterrand</td></tr>
 <tr><td><b>Krankheit</b></td><td>Hämorrhoidalleiden</td><td>Analvenenthrombose, Fissur</td></tr></table>
 <p><b>Wozu dienen die Polster?</b> Sie füllen sich mit Blut und dichten den After fein ab, auch gegen Luft und Flüssigkeit. Deshalb darf man sie nie vollständig entfernen.</p>
-<p><b>Orientierung wie auf einer Uhr:</b> In Steinschnittlage zeigt 12 Uhr zum Genitale und 6 Uhr zum Steißbein. 3 Uhr ist die <b>linke</b> Seite des Patienten. Typisch sind 3, 7 und 11 Uhr, dort treten die Arterienäste ein.</p>
+<p><b>Orientierung wie auf einer Uhr:</b> In Steinschnittlage zeigt 12 Uhr zum Genitale und 6 Uhr zum Steißbein (Os coccygis). 3 Uhr ist die <b>linke</b> Seite des Patienten. Typisch sind 3, 7 und 11 Uhr, dort treten die Arterienäste ein.</p>
 <p class="kt"><b>Merke:</b> Oberhalb der Linea dentata tut es kaum weh. Darum bluten Hämorrhoiden schmerzlos, und darum kann man sie dort ohne Narkose abbinden.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Die Ursache ist nicht vollständig geklärt. Hilfreich ist dieses Modell:</p>
 <ol><li><b>Druck:</b> harter Stuhl, Pressen, langes Sitzen auf der Toilette, Schwangerschaft, Übergewicht.</li><li><b>Stau:</b> Das Blut fließt schlechter ab, die Polster werden größer.</li><li><b>Haltefasern reißen:</b> Die Polster rutschen nach unten. Das ist der <b>Prolaps</b>.</li><li><b>Folgen:</b> Die Oberfläche blutet, Schleim tritt aus, die Haut wird wund.</li></ol>

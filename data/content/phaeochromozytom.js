@@ -26,7 +26,7 @@ STUDY_CONTENT.add({
     { h: '3. Krankheitsverständnis', html: `<ul><li><b>Ort:</b> 80–85 % im Nebennierenmark. Der Rest liegt in Nervenknoten entlang der Wirbelsäule und heißt <b>Paragangliom</b>.</li><li><b>Hormone</b> kommen schubweise oder dauernd. Dauernd enge Gefäße bedeuten auch: Es passt weniger Flüssigkeit hinein, das Plasmavolumen sinkt.</li><li><b>Bösartig</b> heißt: Metastasen in Knochen, Leber, Lunge oder Lymphknoten. Das Mikroskop kann es nicht sicher vorhersagen.</li></ul>
 <table><tr><th>Erbliche Form</th><th>Woran erkennbar</th></tr>
 <tr><td>Multiple endokrine Neoplasie Typ 2 (MEN 2), Gen RET</td><td>medulläres Schilddrüsenkarzinom, Calcitonin ↑</td></tr>
-<tr><td>Von-Hippel-Lindau</td><td>Tumoren in Netzhaut, Kleinhirn, Niere</td></tr>
+<tr><td>Von-Hippel-Lindau</td><td>Tumoren in Netzhaut (Retina), Kleinhirn, Niere</td></tr>
 <tr><td>Neurofibromatose Typ 1</td><td>Café-au-lait-Flecken, Hautknoten</td></tr>
 <tr><td>SDH-Mutationen</td><td>Paragangliome; bei SDHB oft Metastasen</td></tr></table>
 <p class="kt"><b>Merke:</b> Bis zu 40 % sind erblich, auch ohne Familienanamnese. Jeder Patient bekommt eine genetische Beratung.</p>` },

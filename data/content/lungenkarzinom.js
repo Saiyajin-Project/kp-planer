@@ -67,7 +67,7 @@ STUDY_CONTENT.add({
 <tr><td>„Was beschäftigt Sie am meisten?“</td><td>Bereitet das Diagnosegespräch vor</td></tr></table>
 <p>Vor gesicherter Diagnose nicht von „Krebs“ sprechen, aber nie lügen: „Das ist möglich; deshalb untersuchen wir es jetzt gründlich.“</p>
 <p class="kt"><b>Merke:</b> Packungsjahre, Berufsanamnese, B-Symptome und Metastasenzeichen immer erfragen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Allgemein:</b> Gewicht, BMI, Belastbarkeit (ECOG).</li><li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein tasten: hart, schmerzlos, fest = Verdacht auf N3, leicht zu punktieren.</li>
+    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Allgemein:</b> Gewicht, BMI, Belastbarkeit (ECOG).</li><li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein (Clavicula) tasten: hart, schmerzlos, fest = Verdacht auf N3, leicht zu punktieren.</li>
 <li><b>Hände:</b> Beim <b>Schamroth-Zeichen</b> legt man die Zeigefinger-Endglieder aneinander. Fehlt das Fenster, sind es Trommelschlegelfinger.</li>
 <li><b>Gesicht, Hals:</b> Horner-Syndrom, gestaute Venen.</li>
 <li><b>Lunge:</b> Dämpfung mit leisem Atemgeräusch = Erguss oder Atelektase. Einseitiges Giemen = Bronchus verlegt.</li>
@@ -215,7 +215,7 @@ STUDY_CONTENT.add({
     {
       h: 'TNM & Stadien (8. Auflage)',
       points: [
-        'T1 ≤ 3 cm · T2 > 3–5 cm oder Hauptbronchus, viszerale Pleura, Teilatelektase · T3 > 5–7 cm oder Brustwand, N. phrenicus, Perikard, Satellit im selben Lappen · T4 > 7 cm oder Mediastinum, Herz, große Gefäße, Trachea, Ösophagus, Wirbelkörper, Zwerchfell, Herd in anderem ipsilateralem Lappen',
+        'T1 ≤ 3 cm · T2 > 3–5 cm oder Hauptbronchus, viszerale Pleura, Teilatelektase · T3 > 5–7 cm oder Brustwand, N. phrenicus, Perikard, Satellit im selben Lappen · T4 > 7 cm oder Mediastinum, Herz, große Gefäße, Trachea, Ösophagus, Wirbelkörper, Zwerchfell (Diaphragma), Herd in anderem ipsilateralem Lappen',
         'N1 ipsilateral peribronchial/hilär · N2 ipsilateral mediastinal/subkarinal · N3 kontralateral oder supraklavikulär',
         'M1a Pleura/Perikard/kontralaterale Lunge · M1b einzelne extrathorakale Metastase · M1c mehrere',
         'Grob: Stadium I–II = N0/N1 ohne T4 · III = N2/N3, T4 oder T3 N1 · IV = M1',

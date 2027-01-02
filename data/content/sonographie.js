@@ -42,7 +42,7 @@ STUDY_CONTENT.add({
 <p><b>Artefakte sind Bildfehler, die helfen:</b></p>
 <ul><li><b>Schallschatten:</b> Der Stein wirft allen Schall zurück, dahinter bleibt es schwarz.</li>
 <li><b>Schallverstärkung:</b> Flüssigkeit schwächt den Schall kaum, dahinter ist es heller.</li>
-<li><b>Spiegelbild:</b> Das Zwerchfell spiegelt die Leber, sie scheint in der Lunge zu liegen.</li></ul>
+<li><b>Spiegelbild:</b> Das Zwerchfell (Diaphragma) spiegelt die Leber, sie scheint in der Lunge zu liegen.</li></ul>
 <p class="kt"><b>Merke:</b> Rot heißt „zum Schallkopf hin“, blau heißt „vom Schallkopf weg“. Mit Arterie oder Vene hat die Farbe nichts zu tun.</p>
 <p class="kt"><b>Merke:</b> Hell mit schwarzem Schatten = Stein. Schwarz mit hellem Streifen dahinter = Zyste.</p>` },
     { h: '4. Klinik: Wann Ultraschall?', html: `<table><tr><th>Situation</th><th>Was suchen Sie?</th><th>Was folgt daraus?</th></tr>
@@ -51,7 +51,7 @@ STUDY_CONTENT.add({
 <tr><td>Kreatinin steigt</td><td>Harnstau, volle Blase</td><td>Katheter oder Schiene</td></tr>
 <tr><td>dickes Bein</td><td>Vene lässt sich nicht zusammendrücken</td><td>Antikoagulation</td></tr>
 <tr><td>Atemnot</td><td>Erguss, B-Linien, schwaches Herz</td><td>Punktion oder Diuretikum</td></tr>
-<tr><td>Unterbauchschmerz, Schwangerschaft möglich</td><td>Fruchthöhle in der Gebärmutter, freie Flüssigkeit</td><td>Gynäkologie sofort</td></tr>
+<tr><td>Unterbauchschmerz, Schwangerschaft möglich</td><td>Fruchthöhle in der Gebärmutter (Uterus), freie Flüssigkeit</td><td>Gynäkologie sofort</td></tr>
 <tr><td>Knoten am Hals</td><td>Form, Rand, Kalk</td><td>Szintigraphie, Punktion</td></tr></table>
 <p><b>Früherkennung in Deutschland:</b> Hüfte aller Neugeborenen spätestens bei der U3; Bauchaorta einmalig bei gesetzlich versicherten Männern ab 65 Jahren.</p>
 <p class="kt"><b>Merke:</b> Bei Kindern, Schwangeren, Galle, Niere und Schilddrüse kommt Ultraschall zuerst.</p>` },
@@ -85,7 +85,7 @@ STUDY_CONTENT.add({
 <ol><li>rechts zwischen Leber und Niere (Morison-Pouch)</li>
 <li>links um die Milz (Koller-Pouch)</li>
 <li>im Becken hinter der Blase (Douglas-Raum)</li>
-<li>am Herzbeutel, Blick von unterhalb des Brustbeins</li>
+<li>am Herzbeutel (Perikard), Blick von unterhalb des Brustbeins (Sternum)</li>
 <li>beide Brusthöhlen: Luft und Blut</li></ol>
 <p><b>Pneumothorax:</b> Das Lungengleiten fehlt. Beweisend ist nur der Lungenpunkt. Gleitet die Lunge oder sehen Sie B-Linien, liegt an dieser Stelle kein Pneumothorax vor.</p>
 <p class="kt"><b>Merke:</b> Instabil und freie Flüssigkeit im Bauch: Notfall-Laparotomie. Stabil: CT. Eine negative eFAST schließt eine Organverletzung nicht aus.</p>
@@ -122,8 +122,8 @@ STUDY_CONTENT.add({
 <tr><td>Aorta 6 cm und Bauchschmerz</td><td>wie eine Ruptur behandeln: Gefäßchirurgie sofort</td></tr>
 <tr><td>Perikarderguss mit niedrigem Blutdruck</td><td>Tamponade: sofort entlasten</td></tr>
 <tr><td>Harnstau mit Fieber</td><td>Urologie, noch heute ableiten, Antibiotikum</td></tr>
-<tr><td>positiver Schwangerschaftstest, leere Gebärmutter, freie Flüssigkeit</td><td>Gynäkologie sofort: Verdacht auf Eileiterschwangerschaft</td></tr></table>
-<p><b>Schluckecho (TEE):</b> mögliche Folgen sind Verletzung der Speiseröhre, Aspiration und Atemprobleme durch die Sedierung. Darum nüchtern, aufgeklärt, mit Monitor; danach nicht selbst Auto fahren.</p>
+<tr><td>positiver Schwangerschaftstest, leere Gebärmutter (Uterus), freie Flüssigkeit</td><td>Gynäkologie sofort: Verdacht auf Eileiterschwangerschaft</td></tr></table>
+<p><b>Schluckecho (TEE):</b> mögliche Folgen sind Verletzung der Speiseröhre (Ösophagus), Aspiration und Atemprobleme durch die Sedierung. Darum nüchtern, aufgeklärt, mit Monitor; danach nicht selbst Auto fahren.</p>
 <p class="kt"><b>Merke:</b> Bei einem instabilen Patienten läuft die Behandlung weiter, während geschallt wird. Ultraschall darf nichts verzögern.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p>Häufig bekommen Sie ein Bild oder den Schallkopf in die Hand: „Was sehen Sie?“</p>
 <ol><li>Organ und Schnitt nennen: „Längsschnitt der Gallenblase.“</li>

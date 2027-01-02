@@ -19,7 +19,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Innenband</b></td><td>verhindert das Aufklappen innen; ist mit dem Innenmeniskus verwachsen</td></tr>
 <tr><td><b>Außenband</b></td><td>verhindert das Aufklappen außen</td></tr>
 <tr><td><b>Menisken</b></td><td>verteilen den Druck zwischen den Knochen wie Kissen</td></tr>
-<tr><td><b>A. poplitea</b> und <b>N. peroneus</b></td><td>Arterie in der Kniekehle, Nerv am Wadenbeinköpfchen: beide sind bei einer Verrenkung in Gefahr</td></tr></table>
+<tr><td><b>A. poplitea</b> und <b>N. peroneus</b></td><td>Arterie in der Kniekehle (Fossa poplitea), Nerv am Wadenbeinköpfchen: beide sind bei einer Verrenkung in Gefahr</td></tr></table>
 <p><b>Verlauf merken:</b> Das vordere Kreuzband zieht von oben hinten außen nach unten vorn. Das hintere läuft umgekehrt, von oben vorn nach unten hinten.</p>
 <p><b>Warum näht man es selten?</b> Die gerissenen Enden liegen in Gelenkflüssigkeit und finden kaum zusammen. Der Meniskus dagegen ist am Rand durchblutet, dort kann eine Naht heilen.</p>
 <p class="kt"><b>Merke:</b> Vorderes Kreuzband hält die Tibia vorn zurück, hinteres hält sie hinten zurück. Innenband und Innenmeniskus sind verwachsen und reißen deshalb oft gemeinsam.</p>` },

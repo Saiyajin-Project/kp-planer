@@ -13,11 +13,11 @@ STUDY_CONTENT.add({
     { h: '1. Einführung', html: `<p>Ein 64-jähriger Patient sagt: „Fleisch bleibt stecken, Suppe geht noch.“ In drei Monaten hat er 9 kg verloren. Woran denken Sie zuerst?</p>
 <p>Das <b>Ösophaguskarzinom</b> ist ein bösartiger Tumor der Speiseröhre. Es ist selten (etwa 1 % aller Krebserkrankungen), aber gefährlich: Beschwerden kommen spät, Metastasen früh. Männer sind etwa dreimal so oft betroffen, meist mit 60–70 Jahren.</p>
 <p class="kt"><b>Merke:</b> Zunehmende Schluckstörung plus Gewichtsverlust ist bis zum Beweis des Gegenteils ein Ösophaguskarzinom. Der nächste Schritt ist die Spiegelung mit Biopsie.</p>` },
-    { h: '2. Grundlagen', html: `<p>Die Speiseröhre ist etwa 25 cm lang. In der Endoskopie misst man ab der Zahnreihe: Sie beginnt bei etwa 15 cm und endet bei etwa 40 cm am Magen. „Tumor bei 34 cm“ heißt also: unteres Drittel.</p>
+    { h: '2. Grundlagen', html: `<p>Die Speiseröhre (Ösophagus) ist etwa 25 cm lang. In der Endoskopie misst man ab der Zahnreihe: Sie beginnt bei etwa 15 cm und endet bei etwa 40 cm am Magen. „Tumor bei 34 cm“ heißt also: unteres Drittel.</p>
 <p>Drei Besonderheiten erklären fast die ganze Krankheit:</p>
 <ul><li><b>Dehnbare Wand:</b> Eine Enge fällt erst auf, wenn etwa ⅔ des Lumens verlegt sind. Darum kommt die Diagnose spät.</li>
 <li><b>Viele Lymphgefäße in der Submukosa:</b> Schon ein kleiner Tumor kann in Lymphknoten streuen.</li>
-<li><b>Keine Serosa (äußere Hülle):</b> Der Tumor wächst leicht in Luftröhre, Aorta oder Nerven.</li></ul>
+<li><b>Keine Serosa (äußere Hülle):</b> Der Tumor wächst leicht in Luftröhre (Trachea), Aorta oder Nerven.</li></ul>
 <p>Die Wandschichten von innen nach außen sind Mukosa, Submukosa, Muscularis propria und Adventitia. Diese Reihenfolge brauchen Sie für das T-Stadium.</p>
 <p class="kt"><b>Merke:</b> Dehnbare Wand = späte Beschwerden. Lymphreiche Submukosa = frühe Metastasen. Keine Serosa = frühes Einwachsen in Nachbarorgane.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Es gibt zwei Haupttypen. Beide entstehen, weil die Schleimhaut jahrelang gereizt wird, aber der Reiz ist verschieden.</p>
@@ -26,17 +26,17 @@ STUDY_CONTENT.add({
 <tr><td>Weg</td><td>Dysplasie des normalen Plattenepithels → Karzinom</td><td>Reflux → Barrett-Ösophagus → Dysplasie → Karzinom</td></tr>
 <tr><td>Ort</td><td>vor allem mittleres Drittel</td><td>unteres Drittel, Übergang zum Magen</td></tr>
 <tr><td>Typischer Patient</td><td>untergewichtig, trinkt und raucht</td><td>übergewichtig, jahrelang Sodbrennen</td></tr>
-<tr><td>Denken an</td><td>Zweittumor in Mund, Rachen, Lunge</td><td>Ausbreitung auf Magen und Bauchfell</td></tr></table>
+<tr><td>Denken an</td><td>Zweittumor in Mund, Rachen, Lunge</td><td>Ausbreitung auf Magen und Bauchfell (Peritoneum)</td></tr></table>
 <p><b>Barrett-Ösophagus</b> heißt: Säurefestes Zylinderepithel ersetzt das Plattenepithel. Das ist eine Anpassung, aber die neuen Zellen können entarten (Überwachung → Refluxkrankheit).</p>
 <p class="kt"><b>Merke:</b> Plattenepithelkarzinom: Alkohol und Rauchen, mittleres Drittel. Adenokarzinom: Reflux und Barrett-Ösophagus, unteres Drittel.</p>` },
     { h: '4. Klinik', html: `<p>Im Frühstadium spürt der Patient meist nichts. Jedes spätere Symptom verrät, was der Tumor gerade tut:</p>
 <table><tr><th>Symptom</th><th>Warum?</th></tr>
 <tr><td>Dysphagie, erst fest, dann flüssig</td><td>Die Enge wird langsam kleiner.</td></tr>
 <tr><td>Gewichtsverlust, Schwäche</td><td>Patient isst weniger, der Tumor verändert den Stoffwechsel.</td></tr>
-<tr><td>Schmerz hinter dem Brustbein oder im Rücken</td><td>Tumor wächst durch die Wand.</td></tr>
+<tr><td>Schmerz hinter dem Brustbein (Sternum) oder im Rücken</td><td>Tumor wächst durch die Wand.</td></tr>
 <tr><td>Blässe, Teerstuhl, Bluterbrechen</td><td>Die Oberfläche blutet.</td></tr>
 <tr><td>Heiserkeit</td><td>N. laryngeus recurrens ist befallen, ein Stimmband steht still.</td></tr>
-<tr><td>Husten beim Trinken, Pneumonien</td><td>Fistel zur Luftröhre oder Überlaufen von Speise.</td></tr></table>
+<tr><td>Husten beim Trinken, Pneumonien</td><td>Fistel zur Luftröhre (Trachea) oder Überlaufen von Speise.</td></tr></table>
 <p class="kt"><b>Merke:</b> Heiserkeit bedeutet Rekurrensparese, Husten bei jedem Schluck bedeutet Verdacht auf eine Fistel. Beides spricht für einen fortgeschrittenen Tumor.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>So fragen Sie</th><th>Worauf es ankommt</th></tr>
 <tr><td>„Was bleibt stecken: Brot, Brei oder auch Wasser?“</td><td>erst Festes = mechanische Enge; beides von Anfang an = eher Achalasie</td></tr>
@@ -54,7 +54,7 @@ STUDY_CONTENT.add({
 <li><b>Mund und Rachen:</b> Zweittumor? Dazu die Stimme anhören.</li>
 <li><b>Lunge:</b> Rasselgeräusche basal, oft rechts = Aspirationspneumonie.</li>
 <li><b>Bauch:</b> große, höckrige Leber oder Aszites = Metastasen möglich.</li></ul>
-<p class="kt"><b>Merke:</b> Ein normaler Untersuchungsbefund schließt das Karzinom nicht aus. Harte Lymphknoten über dem Schlüsselbein sprechen für Fernmetastasen.</p>` },
+<p class="kt"><b>Merke:</b> Ein normaler Untersuchungsbefund schließt das Karzinom nicht aus. Harte Lymphknoten über dem Schlüsselbein (Clavicula) sprechen für Fernmetastasen.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Beweis: ÖGD mit Biopsien.</b> Der Stationsarzt meldet sie an und klärt über Blutung, Perforation, Aspiration und Sedierung auf. Vorher: nüchtern (6 Stunden Festes, 2 Stunden klare Flüssigkeit), Gerinnung und Blutverdünner prüfen.</p>
 <p>Erwartet wird eine unregelmäßige, leicht blutende Wucherung. Erst die Histologie beweist das Karzinom und nennt den Typ. Davon hängt die Therapie ab.</p>
 <p><b>Schritt 2 – Staging: Wie weit ist der Tumor?</b></p>
@@ -63,7 +63,7 @@ STUDY_CONTENT.add({
 <tr><td>Endosonographie</td><td>Wie tief (T)? Lymphknoten nebenan (N)?</td></tr>
 <tr><td>PET-CT</td><td>Versteckte Fernmetastasen, wenn eine Heilung geplant ist</td></tr>
 <tr><td>Bronchoskopie</td><td>Einwachsen in die Atemwege bei Tumor ab Höhe der Trachealbifurkation</td></tr>
-<tr><td>Laparoskopie</td><td>Bauchfell befallen? Bei Adenokarzinom unten, cT3/T4</td></tr>
+<tr><td>Laparoskopie</td><td>Bauchfell (Peritoneum) befallen? Bei Adenokarzinom unten, cT3/T4</td></tr>
 <tr><td>HNO-Spiegelung</td><td>Zweittumor beim Plattenepithelkarzinom</td></tr></table>
 <p><b>T-Stadium:</b> T1a Mukosa, T1b Submukosa, T2 Muskel, T3 Adventitia, T4a entfernbare Nachbarn (z. B. Pleura), T4b nicht entfernbare (Aorta, Wirbel, Luftröhre).</p>
 <p><b>Schritt 3 – Ist der Patient fit genug?</b> EKG, Echokardiographie, Lungenfunktion, Leber- und Nierenwerte, Ernährungsscreening. Grund: Bei der Operation wird der Brustkorb geöffnet und eine Lunge zeitweise nicht beatmet.</p>
@@ -83,7 +83,7 @@ STUDY_CONTENT.add({
 <tr><td>T1b, T2, N0</td><td>meist direkt Operation; bei cT2 Vorbehandlung möglich</td><td>Lymphknoten müssen mit entfernt werden</td></tr>
 <tr><td>Adenokarzinom ab cT3 oder N+</td><td>FLOT – Operation – FLOT</td><td>behandelt auch unsichtbare Metastasen</td></tr>
 <tr><td>Plattenepithelkarzinom ab cT3 oder N+</td><td>Radiochemotherapie, dann Operation; alternativ definitive Radiochemotherapie</td><td>sehr strahlenempfindlich</td></tr>
-<tr><td>Tumor am Hals oder Patient inoperabel</td><td>definitive Radiochemotherapie</td><td>Kehlkopf bleibt erhalten, keine große Operation</td></tr>
+<tr><td>Tumor am Hals oder Patient inoperabel</td><td>definitive Radiochemotherapie</td><td>Kehlkopf (Larynx) bleibt erhalten, keine große Operation</td></tr>
 <tr><td>Fernmetastasen (M1)</td><td>palliativ: Systemtherapie, Schlucken sichern</td><td>Operation verlängert das Leben nicht</td></tr></table>
 <p><b>FLOT:</b> Docetaxel 50 mg/m², Oxaliplatin 85 mg/m², Leucovorin 200 mg/m² und 5-FU 2.600 mg/m² über 24 Stunden, alle 2 Wochen, viermal vor und viermal nach der Operation.</p>
 <ul><li><b>Vorher:</b> DPD-Mangel ausschließen, weil 5-FU sonst nicht abgebaut wird. Blutbild, Nieren- und Leberwerte, Portanlage.</li>
@@ -91,7 +91,7 @@ STUDY_CONTENT.add({
 <li><b>Nicht geben:</b> bei vollständigem DPD-Mangel, schwerer Infektion, zu niedrigen Neutrophilen.</li></ul>
 <p><b>CROSS:</b> Carboplatin (AUC 2) und Paclitaxel 50 mg/m² einmal pro Woche, fünfmal, dazu 41,4 Gy Bestrahlung. Bleibt danach Resttumor im Präparat, folgt <b>Nivolumab</b> für 1 Jahr.</p>
 <p><span class="tag new">NEU</span> Die S3-Leitlinie (2023) nennt FLOT und Radiochemotherapie beim Adenokarzinom gleichrangig. Seit der ESOPEC-Studie (2024) bevorzugt Onkopedia (2025) FLOT, möglichst plus Durvalumab.</p>
-<p><b>Operation:</b> Speiseröhre großteils entfernen, Lymphknoten in Bauch und Brustkorb ausräumen, Magen als Schlauch hochziehen (Ivor Lewis). Zentren mit mindestens 20 Eingriffen pro Jahr haben weniger Todesfälle.</p>
+<p><b>Operation:</b> Speiseröhre (Ösophagus) großteils entfernen, Lymphknoten in Bauch und Brustkorb ausräumen, Magen als Schlauch hochziehen (Ivor Lewis). Zentren mit mindestens 20 Eingriffen pro Jahr haben weniger Todesfälle.</p>
 <p><b>Palliativ schlucken:</b> Ein Metallstent hilft in Tagen, Brachytherapie wirkt langsamer, aber länger. Vor geplanter Radiochemotherapie und Operation möglichst keinen Stent legen: mehr Komplikationen.</p>
 <p class="kt"><b>Merke:</b> T1a = endoskopisch. Lokal fortgeschritten = Vorbehandlung plus Operation. M1 = palliativ.</p>
 <p class="kt"><b>Merke:</b> Adenokarzinom: FLOT vor und nach der Operation. Plattenepithelkarzinom: Radiochemotherapie, mit oder ohne Operation.</p>` },
@@ -150,7 +150,7 @@ STUDY_CONTENT.add({
       'Plattenepithelkarzinom: HNO-Untersuchung (Zweitkarzinome), Bronchoskopie bei Tumoren in Höhe/oberhalb der Trachealbifurkation',
       'Adenokarzinom des gastroösophagealen Übergangs cT3/T4: Staging-Laparoskopie (Peritonealkarzinose ausschließen)',
       'Funktionelle Operabilität (Herz, Lunge, Leber, Ernährungsstatus); Tumormarker nicht sinnvoll',
-      'TNM: T1a Mukosa, T1b Submukosa, T2 Muscularis propria, T3 Adventitia, T4a Pleura/Perikard/V. azygos/Zwerchfell/Peritoneum, T4b Aorta/Wirbelkörper/Trachea; N1 1–2, N2 3–6, N3 ≥ 7 Lymphknoten'
+      'TNM: T1a Mukosa, T1b Submukosa, T2 Muscularis propria, T3 Adventitia, T4a Pleura/Perikard/V. azygos/Zwerchfell (Diaphragma)/Peritoneum, T4b Aorta/Wirbelkörper/Trachea; N1 1–2, N2 3–6, N3 ≥ 7 Lymphknoten'
     ] },
     { h: 'Kurative Therapie', points: [
       'Frühkarzinom T1a ohne Risikofaktoren (G1/2, L0, V0): endoskopische Resektion (EMR/ESD), beim Barrett zusätzlich Ablation der Restschleimhaut; T1b in der Regel Operation (Ausnahme: oberflächliches Adenokarzinom sm1 mit Low-Risk)',
@@ -263,10 +263,10 @@ STUDY_CONTENT.add({
     { q: 'Was zeigt Heiserkeit beim Ösophaguskarzinom an?', a: 'Infiltration des N. laryngeus recurrens (Rekurrensparese).' },
     { q: 'Wie stark muss ein Tumor die Speiseröhre einengen, bis die Dysphagie meist auffällt?', a: 'Wenn etwa zwei Drittel des Lumens verlegt sind – daher Diagnose meist spät.' },
     { q: 'Wie wird ein Befall supraklavikulärer Lymphknoten beim intrathorakalen Ösophaguskarzinom eingestuft?', a: 'Als Fernmetastase (M1), nicht als regionärer Befall.' },
-    { q: 'Warum bemerken Patienten ein Ösophaguskarzinom so spät?', a: 'Die Speiseröhre ist dehnbar. Erst eine starke Enge behindert das Schlucken.' },
+    { q: 'Warum bemerken Patienten ein Ösophaguskarzinom so spät?', a: 'Die Speiseröhre (Ösophagus) ist dehnbar. Erst eine starke Enge behindert das Schlucken.' },
     { q: 'Warum ist ein Ösophaguskarzinom im Stadium T1a endoskopisch heilbar, im Stadium T1b meist nicht?', a: 'Bei T1b hat der Tumor die lymphgefäßreiche Submukosa erreicht. Lymphknotenmetastasen sind dann deutlich häufiger.' },
     { q: 'Was prüfen Sie vor der ersten Gabe von 5-FU und warum?', a: 'Den Abbau über DPD. Bei einem Mangel sammelt sich 5-FU an und macht lebensgefährliche Nebenwirkungen.' },
-    { q: 'Warum legt man vor geplanter Ösophagektomie nicht einfach eine PEG?', a: 'Der Magen wird als Ersatz für die Speiseröhre gebraucht. Deshalb erst mit der Chirurgie sprechen.' },
+    { q: 'Warum legt man vor geplanter Ösophagektomie nicht einfach eine PEG?', a: 'Der Magen wird als Ersatz für die Speiseröhre (Ösophagus) gebraucht. Deshalb erst mit der Chirurgie sprechen.' },
     { q: 'Tag 6 nach Ösophagektomie: Fieber und neues Vorhofflimmern. Woran denken Sie zuerst?', a: 'An eine Anastomoseninsuffizienz mit Mediastinitis.' },
     { q: 'Welche Kontrollen sind nach endoskopischer Resektion eines Ösophagus-Frühkarzinoms nötig?', a: 'ÖGD nach 3 Monaten, dann 2 Jahre halbjährlich, danach jährlich.' },
     { q: 'Wann kommt Durvalumab beim Karzinom von Speiseröhre oder Magen infrage?', a: 'Zusätzlich zu FLOT beim resektablen Adenokarzinom des Magens und des gastroösophagealen Übergangs (EU-Zulassung März 2026).' }

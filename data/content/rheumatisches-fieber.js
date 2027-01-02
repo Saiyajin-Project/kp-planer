@@ -37,7 +37,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Vor allem Rezidive zerstören die Klappen, darum jahrelang Penicillin zur Vorbeugung.</p>` },
     { h: '4. Klinik', html: `<p>Typisch sind zwei Gipfel: Halsschmerzen mit Fieber, gute Tage oder Wochen, dann <b>erneut Fieber</b> mit Gelenkschmerzen.</p>
 <table><tr><th>Organ</th><th>Zeichen</th><th>Warum?</th></tr>
-<tr><td><b>Herz</b> (50–70 %)</td><td>Oft nichts; sonst Herzklopfen, Atemnot, Brustschmerz</td><td>Klappe undicht, Muskel oder Herzbeutel entzündet</td></tr>
+<tr><td><b>Herz</b> (50–70 %)</td><td>Oft nichts; sonst Herzklopfen, Atemnot, Brustschmerz</td><td>Klappe undicht, Muskel oder Herzbeutel (Perikard) entzündet</td></tr>
 <tr><td><b>Gelenke</b> (35–66 %)</td><td>Große Gelenke heiß, dick, sehr schmerzhaft; Entzündung <b>wandert</b> in Tagen</td><td>Gelenkinnenhaut entzündet, heilt ohne Zerstörung</td></tr>
 <tr><td><b>Gehirn</b> (10–30 %)</td><td><b>Chorea minor:</b> zuckende Bewegungen, Grimassen, schlechte Schrift; Wochen bis Monate später</td><td>Basalganglien bremsen Bewegungen nicht mehr</td></tr>
 <tr><td><b>Haut</b> (unter 10 %)</td><td><b>Erythema marginatum:</b> flüchtige Ringe am Rumpf, kein Juckreiz, nie im Gesicht. <b>Subkutane Knötchen:</b> schmerzlos, über Knochen und Sehnen</td><td>Kleine Gefäße und Bindegewebe entzündet</td></tr></table>

@@ -52,7 +52,7 @@ STUDY_CONTENT.add({
 <tr><td>Jedes Gelenk mit Daumen und Zeigefinger seitlich tasten</td><td>weich: Synovialitis; hart: Arthrose</td></tr>
 <tr><td><b>Gaenslen-Zeichen:</b> ankündigen, dann die Grundgelenke vorsichtig von den Seiten zusammendrücken</td><td>Schmerz spricht für Entzündung von MCP oder MTP</td></tr>
 <tr><td>Faustschluss und Händedruck</td><td>Funktion, gut für den Verlauf</td></tr>
-<tr><td>Vorfüße, Knie und Kniekehle</td><td>MTP-Befall, Erguss, Baker-Zyste</td></tr>
+<tr><td>Vorfüße, Knie und Kniekehle (Fossa poplitea)</td><td>MTP-Befall, Erguss, Baker-Zyste</td></tr>
 <tr><td>Streckseite der Unterarme abtasten</td><td>Rheumaknoten</td></tr>
 <tr><td>Lunge und Herz abhören, Milz tasten, Augen ansehen</td><td>Knisterrasseln, Reiben, Splenomegalie, Rötung</td></tr>
 <tr><td>Halswirbelsäule nur aktiv bewegen lassen</td><td>bei langer RA kann sie instabil sein</td></tr></table>
@@ -81,7 +81,7 @@ STUDY_CONTENT.add({
 <tr><td>Fingerpolyarthrose</td><td>DIP (Heberden), PIP (Bouchard)</td><td>harte Knoten, unter 30 Minuten steif, CRP normal</td></tr>
 <tr><td>Psoriasisarthritis</td><td>DIP oder ein ganzer Strahl, asymmetrisch</td><td>Wurstfinger, Tüpfelnägel, Schuppenflechte</td></tr>
 <tr><td>Systemischer Lupus</td><td>wie RA, aber meist ohne Erosionen</td><td>ANA, Hautausschlag, Eiweiß im Urin</td></tr>
-<tr><td>Gicht</td><td>ein Gelenk, oft Großzehe</td><td>Anfall über Nacht, Uratkristalle</td></tr>
+<tr><td>Gicht</td><td>ein Gelenk, oft Großzehe (Hallux)</td><td>Anfall über Nacht, Uratkristalle</td></tr>
 <tr><td>Septische Arthritis</td><td>ein Gelenk, heiß, sehr schmerzhaft</td><td>Bakterien im Punktat, Notfall</td></tr>
 <tr><td>Virusarthritis</td><td>wie RA</td><td>meist unter 6 Wochen, Infekt davor</td></tr>
 <tr><td>Polymyalgia rheumatica</td><td>Schultern und Becken, über 50 Jahre</td><td>kleine Gelenke meist frei, Anti-CCP negativ</td></tr></table>

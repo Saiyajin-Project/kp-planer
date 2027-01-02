@@ -17,15 +17,15 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Akutes Abdomen = starker Bauchschmerz + Abwehrspannung + schlechter Kreislauf oder Allgemeinzustand. Bis zum Beweis des Gegenteils ist es lebensgefährlich.</p>` },
     { h: '2. Grundlagen', html: `<p>Der Bauch hat zwei Schmerzsysteme. Wer sie kennt, versteht fast jede Schmerzgeschichte.</p>
 <table><tr><th></th><th>Viszeraler Schmerz</th><th>Somatischer Schmerz</th></tr>
-<tr><td>Woher?</td><td>aus dem Organ selbst</td><td>aus dem Bauchfell der Bauchwand</td></tr>
+<tr><td>Woher?</td><td>aus dem Organ selbst</td><td>aus dem Bauchfell (Peritoneum) der Bauchwand</td></tr>
 <tr><td>Gefühl</td><td>dumpf oder krampfartig, ungenau, in der Mitte</td><td>scharf, genau an einer Stelle</td></tr>
 <tr><td>Verhalten</td><td>unruhig, wälzt sich</td><td>liegt still, Beine angezogen</td></tr>
 <tr><td>Bedeutung</td><td>Dehnung, Krampf, wenig Blut</td><td>Entzündung hat das Bauchfell erreicht</td></tr></table>
-<p><b>Warum schmerzt die Schulter?</b> Das Zwerchfell wird vom N. phrenicus (C3–C5) versorgt. Das Gehirn verwechselt den Reiz mit der Schulter. Deshalb strahlen Gallenblase, Blut oder Luft unter dem Zwerchfell dorthin aus.</p>
+<p><b>Warum schmerzt die Schulter?</b> Das Zwerchfell (Diaphragma) wird vom N. phrenicus (C3–C5) versorgt. Das Gehirn verwechselt den Reiz mit der Schulter. Deshalb strahlen Gallenblase, Blut oder Luft unter dem Zwerchfell dorthin aus.</p>
 <p class="kt"><b>Merke:</b> Liegt der Patient still, ist wahrscheinlich das Bauchfell gereizt (Peritonitis). Wälzt er sich, ist es eher eine Kolik.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Fast alle Ursachen im Bauch gehören zu fünf Mechanismen:</p>
 <table><tr><th>Mechanismus</th><th>Was passiert?</th><th>Beispiel</th></tr>
-<tr><td><b>Entzündung</b></td><td>Schwellung, dann Reizung des Bauchfells; Stunden bis Tage</td><td>Appendizitis, Cholezystitis, Divertikulitis, Pankreatitis</td></tr>
+<tr><td><b>Entzündung</b></td><td>Schwellung, dann Reizung des Bauchfells (Peritoneum); Stunden bis Tage</td><td>Appendizitis, Cholezystitis, Divertikulitis, Pankreatitis</td></tr>
 <tr><td><b>Perforation</b></td><td>Magensaft oder Stuhl läuft in den Bauch; Sekunden</td><td>Ulkus, Divertikel</td></tr>
 <tr><td><b>Verschluss</b></td><td>Muskel arbeitet gegen ein Hindernis; Wellen</td><td>Ileus, Gallen- oder Harnleiterstein</td></tr>
 <tr><td><b>Blutung</b></td><td>Blut fehlt im Kreislauf und reizt das Bauchfell</td><td>Aortenaneurysma, Eileiterschwangerschaft, Milzruptur</td></tr>
@@ -47,7 +47,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
 <tr><td>„Wann genau hat es angefangen? In Sekunden oder langsam?“</td><td>Schlagartig: Perforation, Ischämie, Ruptur, Torsion. Langsam: Entzündung</td></tr>
 <tr><td>„Kommt der Schmerz in Wellen oder ist er immer da?“</td><td>Wellen: Kolik, Ileus. Dauernd: Peritonitis</td></tr>
-<tr><td>„Zieht der Schmerz irgendwohin?“</td><td>Rechte Schulter: Galle. Rücken: Pankreas, Aorta. Leiste: Harnleiter</td></tr>
+<tr><td>„Zieht der Schmerz irgendwohin?“</td><td>Rechte Schulter: Galle. Rücken: Pankreas, Aorta. Leiste: Harnleiter (Ureter)</td></tr>
 <tr><td>„Haben Sie erbrochen? Wann hatten Sie zuletzt Stuhl und Winde?“</td><td>Nichts geht ab: Ileus</td></tr>
 <tr><td>„War der Stuhl schwarz oder blutig?“</td><td>Blutung, Ischämie</td></tr>
 <tr><td>„Welche Operationen hatten Sie am Bauch?“</td><td>Briden</td></tr>
@@ -77,7 +77,7 @@ STUDY_CONTENT.add({
 <tr><td>Urinstatus</td><td>Stein, Infekt</td></tr></table>
 <p><b>Sonographie zuerst,</b> direkt am Bett. Sie suchen freie Flüssigkeit, Gallenblase, gestaute Niere, Aorta, weite Darmschlingen. Luft im Darm kann die Sicht stören.</p>
 <p><b>CT mit Kontrastmittel,</b> wenn die Ursache unklar bleibt. Vorher fragen: Allergie, Niere, Schilddrüse, Schwangerschaft. Bei Lebensgefahr wartet das CT nicht auf den Kreatininwert.</p>
-<p><b>Röntgen im Stehen oder in Linksseitenlage</b> nur, wenn kein CT verfügbar ist. Typischer Befund: Luftsichel unter dem rechten Zwerchfell = freie Luft.</p>
+<p><b>Röntgen im Stehen oder in Linksseitenlage</b> nur, wenn kein CT verfügbar ist. Typischer Befund: Luftsichel unter dem rechten Zwerchfell (Diaphragma) = freie Luft.</p>
 <p class="kt"><b>Merke:</b> Sono zuerst, CT bei unklarem Befund. Bei Verdacht auf Mesenterialischämie sofort CT-Angiographie, auch bei normalem Laktat.</p>
 <p class="kt"><b>Merke:</b> Kein Laborwert beweist oder widerlegt, dass operiert werden muss. Der Bauchbefund zählt.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Schmerz</th><th>Entscheidendes Merkmal</th></tr>
@@ -105,7 +105,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Metamizol</b></td><td>1 g als Kurzinfusion, alle 6–8 h; üblich höchstens 4 g, Maximum 5 g am Tag</td><td>nicht bei Schock oder Hypotonie, früherer Agranulozytose, letztem Schwangerschaftsdrittel</td></tr>
 <tr><td><b>Piritramid</b></td><td>3,75 mg langsam, nach Wirkung wiederholen</td><td>Atmung, Sättigung und Wachheit überwachen; Übelkeit</td></tr>
 <tr><td><b>Butylscopolamin</b></td><td>20 mg langsam bei Kolik</td><td>nicht bei mechanischem Ileus, Engwinkelglaukom, Tachyarrhythmie</td></tr>
-<tr><td><b>Piperacillin/ Tazobactam</b></td><td>4/0,5 g alle 8 h (schwer krank: alle 6 h)</td><td>nicht bei Penicillinallergie; bei Nierenschwäche Dosis senken</td></tr></table>
+<tr><td><b>Piperacillin/ Tazobactam</b></td><td>4/0,5 g alle 8 h (schwer krank: alle 6 h)</td><td>nicht bei Penicillinallergie (Ersatz bei Anaphylaxie: Ciprofloxacin + Metronidazol); bei Nierenschwäche Dosis senken</td></tr></table>
 <p><b>Warum früh Schmerzmittel?</b> Früher ließ man Patienten leiden, um „den Befund nicht zu verschleiern“. Studien zeigen: Opioide führen nicht zu mehr Fehldiagnosen. Befund kurz dokumentieren, dann behandeln.</p>
 <p><b>Antibiotikum</b> bei Peritonitis oder Sepsis. <span class="tag new">NEU</span> Die S3-Leitlinie Sepsis (2025) trennt: im septischen Schock möglichst innerhalb einer Stunde, ohne Schock so schnell wie möglich. Vorher zwei Blutkultur-Sets.</p>
 <p><b>Septische Minderdurchblutung:</b> etwa 30 ml/kg Kristalloid in den ersten 3 Stunden als Richtwert. Mittlerer Blutdruck unter 65 mmHg: Noradrenalin, anfangs auch über eine periphere Vene.</p>
@@ -248,8 +248,8 @@ STUDY_CONTENT.add({
     { q: 'Darf man beim akuten Abdomen vor der Diagnose Analgetika geben?', a: 'Ja, frühe Analgesie wird empfohlen; sie verschleiert die Diagnose nicht.' },
     { q: 'Welcher Laborbefund kann auf eine Mesenterialischämie hinweisen, und wie sicher ist er?', a: 'Laktat ↑ mit metabolischer Azidose (spät und unspezifisch; normales Laktat schließt sie nicht aus).' },
     { q: 'Nennen Sie die fünf Mechanismen des akuten Abdomens.', a: 'Entzündung, Perforation, Verschluss, Blutung, Ischämie.' },
-    { q: 'Warum liegt ein Patient mit Peritonitis still, ein Patient mit Kolik aber nicht?', a: 'Bei Peritonitis reizt jede Bewegung das entzündete Bauchfell. Bei der Kolik krampft das Hohlorgan, Bewegung schadet nicht.' },
-    { q: 'Warum strahlt ein Prozess unter dem Zwerchfell in die Schulter aus?', a: 'Der N. phrenicus (C3–C5) versorgt das Zwerchfell; das Gehirn ordnet den Reiz der Schulter zu.' },
+    { q: 'Warum liegt ein Patient mit Peritonitis still, ein Patient mit Kolik aber nicht?', a: 'Bei Peritonitis reizt jede Bewegung das entzündete Bauchfell (Peritoneum). Bei der Kolik krampft das Hohlorgan, Bewegung schadet nicht.' },
+    { q: 'Warum strahlt ein Prozess unter dem Zwerchfell in die Schulter aus?', a: 'Der N. phrenicus (C3–C5) versorgt das Zwerchfell (Diaphragma); das Gehirn ordnet den Reiz der Schulter zu.' },
     { q: 'Was bedeutet „fauler Frieden“ beim akuten Abdomen?', a: 'Vorübergehende Schmerzbesserung trotz fortschreitender Krankheit, z. B. bei Mesenterialischämie oder nach Perforation.' },
     { q: 'Welches gängige Schmerzmittel ist beim akuten Abdomen mit Hypotonie oder Schock kontraindiziert?', a: 'Metamizol – es kann den Blutdruck weiter senken.' },
     { q: 'Wann ist Butylscopolamin beim Bauchschmerz verboten?', a: 'Bei mechanischem Ileus, außerdem bei Engwinkelglaukom und Tachyarrhythmie.' },

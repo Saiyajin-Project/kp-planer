@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Kreislauf</b></td><td>Schneller Puls, später niedriger Blutdruck</td><td>Blutdruck oft normal oder hoch</td></tr>
 <tr><td><b>Halsvenen</b></td><td>Leer</td><td>Gestaut</td></tr>
 <tr><td><b>Lunge</b></td><td>Frei</td><td>Feuchte Rasselgeräusche</td></tr>
-<tr><td><b>Haut</b></td><td>Trockene Zunge, stehende Hautfalten, Rekapillarisierung über 2 Sekunden</td><td>Eindrückbare Ödeme an Bein oder Kreuzbein</td></tr>
+<tr><td><b>Haut</b></td><td>Trockene Zunge, stehende Hautfalten, Rekapillarisierung über 2 Sekunden</td><td>Eindrückbare Ödeme an Bein oder Kreuzbein (Os sacrum)</td></tr>
 <tr><td><b>Gewicht</b></td><td>Fällt</td><td>Steigt: 1 kg entspricht etwa 1 Liter</td></tr>
 <tr><td><b>Urin</b></td><td>Wenig, dunkel</td><td>Unterschiedlich</td></tr></table>
 <p><b>Kinder:</b> Weinen ohne Tränen, trockene Windel, beim Säugling eingesunkene Fontanelle. Wird ein Kind teilnahmslos (Lethargie), ist es ein Notfall.</p>
@@ -56,10 +56,10 @@ STUDY_CONTENT.add({
 <tr><td>„Trinken Sie regelmäßig Alkohol?“</td><td>Vitamin-B1-Mangel</td></tr></table>
 <p>Bei verwirrten Patienten fragen Sie Angehörige oder Pflegeheim und nehmen das Trinkprotokoll.</p>
 <p class="kt"><b>Merke:</b> Immer drei Dinge fragen: Was kam hinein, was ging verloren, verträgt das Herz Volumen? Vor jeder Ernährung nach Gewichtsverlust fragen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Rekapillarisierung:</b> 5 Sekunden auf Fingernagel oder Brustbein drücken, loslassen. Rosa in höchstens 2 Sekunden ist normal; kalte Hände verfälschen.</li>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Rekapillarisierung:</b> 5 Sekunden auf Fingernagel oder Brustbein (Sternum) drücken, loslassen. Rosa in höchstens 2 Sekunden ist normal; kalte Hände verfälschen.</li>
 <li><b>Hautfalte:</b> über Brustbein oder Stirn anheben, nicht am Handrücken.</li>
 <li><b>Halsvenen:</b> Oberkörper 45° hoch, Kopf leicht zur Seite.</li>
-<li><b>Lunge und Herz</b> abhören, Beine und Kreuzbein auf Ödeme drücken.</li>
+<li><b>Lunge und Herz</b> abhören, Beine und Kreuzbein (Os sacrum) auf Ödeme drücken.</li>
 <li><b>Vitalwerte und Gewicht,</b> Urinmenge ansehen.</li></ol>
 <p><b>Passive Leg Raising</b> ist ein Probe-Bolus ohne Infusion:</p>
 <ul><li>Patient liegt mit 45° erhöhtem Oberkörper. Das Bett kippen: Oberkörper flach, Beine 45° hoch.</li>

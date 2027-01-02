@@ -58,7 +58,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<p>Vor dem Start brauchen Sie <b>Ausgangswerte</b>. Sonst wissen Sie später nicht, ob Fieber oder Luftnot neu sind.</p>
 <ul><li><b>Vitalwerte:</b> Temperatur, Puls, Blutdruck, Atemfrequenz, SpO₂. Hat er schon Fieber, notieren Sie das.</li>
 <li><b>Herz und Lunge:</b> gestaute Halsvenen, Rasselgeräusche, Beinödeme? Dann droht eine Volumenüberladung: langsam transfundieren.</li>
-<li><b>Haut:</b> Blässe der Bindehaut, vorhandener Ausschlag, Petechien (punktförmige Blutungen).</li>
+<li><b>Haut:</b> Blässe der Bindehaut (Konjunktiva), vorhandener Ausschlag, Petechien (punktförmige Blutungen).</li>
 <li><b>Zugang:</b> Läuft er gut, ist die Stelle reizlos? Möglichst ein eigener Zugang nur für das Blut.</li></ul>
 <p>Danach messen Sie erneut: in den ersten 10–15 Minuten, regelmäßig währenddessen und am Ende.</p>
 <p class="kt"><b>Merke:</b> Ohne Temperatur, Puls und Blutdruck vor dem Start keine Transfusion.</p>` },

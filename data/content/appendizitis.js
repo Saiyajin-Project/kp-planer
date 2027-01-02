@@ -9,14 +9,14 @@ STUDY_CONTENT.add({
     'S3-Leitlinie Perioperative und periinterventionelle Antibiotikaprophylaxe (AWMF 067-009, 2024)',
     'EAES-Konsensus Diagnostik und Therapie der akuten Appendizitis (2016)'
   ],
-  sources: ['Amboss-Zusammenfassung S. 346–350', 'Lernkarten S. 250–251', '444 S. 313–320', 'Lehrbuch KP Medizin S. 119, 258–259', 'APPAC-Studie, 10-Jahres-Daten (2026)', 'Fachinformationen Metamizol, Piperacillin/Tazobactam'],
+  sources: ['Amboss-Zusammenfassung S. 346–350', 'Lernkarten S. 250–251', '444 S. 313–320', 'Lehrbuch KP Medizin S. 119, 258–259', 'APPAC-Studie, 10-Jahres-Daten (2026)', 'WSES 2021 (Antibiotika bei intraabdominellen Infektionen)', 'Metaanalyse Kreuzallergie Penicillin/Carbapenem (2019)', 'Fachinformationen Metamizol, Piperacillin/Tazobactam'],
   lecture: [
     { h: '1. Einführung', html: `<p>Eine Studentin sagt: „Gestern Abend tat es um den Nabel weh, jetzt genau hier.“ Sie zeigt mit einem Finger auf den rechten Unterbauch. Dieser Satz ist fast schon die Diagnose.</p>
 <p><b>Appendizitis</b> ist die Entzündung des Wurmfortsatzes (Appendix vermiformis). Patienten sagen „Blinddarmentzündung“. Das ist ungenau: Der Blinddarm ist das Zäkum, entzündet ist nur sein Anhang.</p>
 <ul><li>häufigste chirurgische Ursache des akuten Abdomens</li><li>7–8 % aller Menschen bekommen sie, meist zwischen 10 und 30 Jahren</li><li>gefährlich wird sie durch den Durchbruch (Perforation)</li></ul>
 <p class="kt"><b>Merke:</b> Appendizitis ist häufig und gut heilbar. Gefährlich ist die übersehene Perforation, besonders bei Kindern und alten Menschen.</p>` },
     { h: '2. Grundlagen', html: `<p>Der Wurmfortsatz ist im Mittel etwa 7 cm lang und hängt am Zäkum. Er ist ein enger Schlauch mit nur einem Ausgang. Verstopft dieser, kann nichts abfließen.</p>
-<ul><li><b>Lage:</b> am häufigsten hinter dem Zäkum (<b>retrozäkal</b>), auch im kleinen Becken. In der Schwangerschaft kann sie höher rutschen.</li><li><b>Blutversorgung:</b> A. mesenterica superior → A. ileocolica → A. appendicularis. Das ist eine Endarterie: Schwillt die Wand, stirbt sie leicht ab.</li><li><b>Leitstruktur für den Chirurgen:</b> Die Taenia libera, ein Muskelstreifen des Dickdarms, führt direkt zum Abgang der Appendix.</li></ul>
+<ul><li><b>Lage:</b> am häufigsten hinter dem Zäkum (<b>retrozäkal</b>), auch im kleinen Becken. In der Schwangerschaft kann sie höher rutschen.</li><li><b>Blutversorgung:</b> A. mesenterica superior → A. ileocolica → A. appendicularis. Das ist eine Endarterie: Schwillt die Wand, stirbt sie leicht ab.</li><li><b>Leitstruktur für den Chirurgen:</b> Die Taenia libera, ein Muskelstreifen des Dickdarms (Kolon), führt direkt zum Abgang der Appendix.</li></ul>
 <p class="kt"><b>Merke:</b> Die Lage bestimmt die Beschwerden: hinter dem Zäkum Flankenschmerz und Psoas-Zeichen, im Becken Durchfall, Harndrang und Schmerz bei der rektalen Untersuchung.</p>` },
     { h: '3. Krankheitsverständnis', html: `<ol><li><b>Verstopfung:</b> Kotstein (Appendikolith), geschwollenes Lymphgewebe, Abknickung, selten Tumor oder Würmer.</li><li><b>Druck steigt:</b> Schleim staut sich, Bakterien vermehren sich.</li><li><b>Durchblutung sinkt:</b> Die Wand entzündet sich und stirbt ab.</li><li><b>Durchbruch:</b> Eiter und Stuhl gelangen in den Bauch.</li></ol>
 <table><tr><th>Stadium</th><th>Bedeutung</th></tr>
@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Verstopfung → Druck → Bakterien → schlechte Durchblutung → Perforation. Unkompliziert oder kompliziert entscheidet über Dringlichkeit und Antibiotikum.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Was der Patient spürt</th><th>Warum</th></tr>
 <tr><td>dumpfer Schmerz um den Nabel oder im Oberbauch</td><td>Der Wurmfortsatz ist gedehnt. Organnerven melden ungenau.</td></tr>
-<tr><td>nach 4–24 h scharfer Schmerz rechts unten</td><td>Das Bauchfell der Bauchwand ist mitentzündet.</td></tr>
+<tr><td>nach 4–24 h scharfer Schmerz rechts unten</td><td>Das Bauchfell (Peritoneum) der Bauchwand ist mitentzündet.</td></tr>
 <tr><td>kein Appetit, Übelkeit, Erbrechen</td><td>Reizung des vegetativen Nervensystems</td></tr>
 <tr><td>leichtes Fieber, Stuhl- und Windverhalt</td><td>Entzündung, Darm wird träge</td></tr></table>
 <p><b>Reihenfolge beachten:</b> Meist kommt erst der Schmerz, dann das Erbrechen. Umgekehrt denkt man eher an Gastroenteritis.</p>
@@ -40,7 +40,7 @@ STUDY_CONTENT.add({
 <tr><td>„Wo hat der Schmerz angefangen? Wo ist er jetzt?“</td><td>Wanderung spricht stark für Appendizitis</td></tr>
 <tr><td>„Seit wie vielen Stunden? Wird es stetig schlimmer?“</td><td>länger als 24–48 h: Perforation wahrscheinlicher</td></tr>
 <tr><td>„Haben Sie Appetit? Haben Sie erbrochen, vor oder nach dem Schmerz?“</td><td>guter Appetit spricht eher dagegen</td></tr>
-<tr><td>„Tut es beim Husten, Hüpfen oder Autofahren über Schwellen weh?“</td><td>Bauchfell gereizt</td></tr>
+<tr><td>„Tut es beim Husten, Hüpfen oder Autofahren über Schwellen weh?“</td><td>Bauchfell (Peritoneum) gereizt</td></tr>
 <tr><td>„Haben Sie Durchfall? Ist jemand in der Familie krank?“</td><td>eher Gastroenteritis; Durchfall auch bei Lage im Becken</td></tr>
 <tr><td>„Brennt es beim Wasserlassen? Ist der Urin rot?“</td><td>Harnwegsinfekt, Stein</td></tr>
 <tr><td>„Wann war Ihre letzte Regel? Haben Sie Ausfluss?“</td><td>Eileiterschwangerschaft, Adnexitis</td></tr>
@@ -50,10 +50,10 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Bei jeder Frau im gebärfähigen Alter: letzte Regel erfragen und β-HCG bestimmen, auch wenn sie eine Schwangerschaft für unmöglich hält.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<p>Beginnen Sie links unten, also weit weg vom Schmerz. Beine anwinkeln lassen und ins Gesicht schauen.</p>
 <table><tr><th>Zeichen</th><th>So prüfen Sie</th><th>Positiv, wenn</th></tr>
-<tr><td><b>McBurney-Punkt</b></td><td>Linie vom rechten vorderen Darmbeinstachel zum Nabel, erstes Drittel von außen</td><td>Druckschmerz</td></tr>
-<tr><td><b>Lanz-Punkt</b></td><td>Linie zwischen beiden Darmbeinstacheln, rechtes Drittel</td><td>Druckschmerz</td></tr>
+<tr><td><b>McBurney-Punkt</b></td><td>Linie von der rechten Spina iliaca anterior superior (SIAS, vorderer oberer Darmbeinstachel) zum Nabel, erstes Drittel von außen</td><td>Druckschmerz</td></tr>
+<tr><td><b>Lanz-Punkt</b></td><td>Linie zwischen beiden Spinae iliacae anteriores superiores, rechtes Drittel</td><td>Druckschmerz</td></tr>
 <tr><td><b>Blumberg</b></td><td>links unten langsam drücken, schnell loslassen</td><td>Schmerz rechts</td></tr>
-<tr><td><b>Rovsing</b></td><td>Dickdarm von links Richtung Zäkum ausstreichen</td><td>Schmerz rechts</td></tr>
+<tr><td><b>Rovsing</b></td><td>Dickdarm (Kolon) von links Richtung Zäkum ausstreichen</td><td>Schmerz rechts</td></tr>
 <tr><td><b>Psoas-Zeichen</b></td><td>rechtes Bein gegen Ihre Hand heben lassen</td><td>Schmerz: Lage hinter dem Zäkum</td></tr>
 <tr><td><b>Erschütterung</b></td><td>auf dem rechten Bein hüpfen lassen</td><td>Schmerz rechts unten</td></tr>
 <tr><td><b>Douglas-Schmerz</b></td><td>rektale Untersuchung</td><td>Schmerz: Eiter oder Lage im Becken</td></tr></table>
@@ -61,7 +61,7 @@ STUDY_CONTENT.add({
 <p><b>Temperatur axillar und rektal messen?</b> Ein Unterschied über 1 °C ist ein klassisches Prüfungszeichen, aber unzuverlässig.</p>
 <p class="kt"><b>Merke:</b> Kein einzelnes Zeichen beweist oder widerlegt die Appendizitis. Entscheidend ist die Summe aus Geschichte, Bauchbefund, Labor und Sono.</p>` },
     { h: '7. Diagnostik', html: `<p><b>1. Labor:</b> Blutbild, CRP, Kreatinin, Elektrolyte, Gerinnung, Urinstatus, β-HCG. Normale Werte in den ersten Stunden schließen nichts aus.</p>
-<p><b>Falle Urin:</b> Rote oder weiße Blutkörperchen können auftreten, weil die Appendix den Harnleiter reizt. Also nicht vorschnell „Harnwegsinfekt“ sagen.</p>
+<p><b>Falle Urin:</b> Rote oder weiße Blutkörperchen können auftreten, weil die Appendix den Harnleiter (Ureter) reizt. Also nicht vorschnell „Harnwegsinfekt“ sagen.</p>
 <p><b>2. Risiko schätzen:</b> Ein Score fasst Beschwerden, Befund und Labor zusammen. Bekannt ist der <b>Alvarado-Score</b>; genauer sind AIR- und Adult-Appendicitis-Score.</p>
 <table><tr><th>Risiko</th><th>Vorgehen</th></tr>
 <tr><td>niedrig</td><td>meist keine Bildgebung, Kontrolle nach 12–24 h</td></tr>
@@ -97,6 +97,13 @@ STUDY_CONTENT.add({
 <p><span class="tag new">NEU</span> Die Abszess-Regel stammt aus der WSES-Leitlinie 2025. Grund: Ab 35 steckt häufiger ein Tumor dahinter (bis etwa 14 %). Die Fassung von 2020 riet von der geplanten späteren OP ab und empfahl ab 40 Koloskopie und CT.</p>
 <p><b>Antibiotikum:</b></p>
 <ul><li><b>Vor jeder OP einmal:</b> Cefuroxim 1,5 g + Metronidazol 500 mg i. v., 30–60 min vor dem Schnitt. Bei schwerer Penicillinallergie Ciprofloxacin + Metronidazol.</li><li><b>Unkompliziert:</b> danach keines mehr.</li><li><b>Kompliziert:</b> z. B. Piperacillin/Tazobactam 4/0,5 g alle 8 h. Nach guter Herdsanierung reichen 2–3 Tage. Dosis bei Nierenschwäche senken.</li></ul>
+<p><b>Kompliziert und Penicillinallergie:</b> Piperacillin ist ein Penicillin. Fragen Sie zuerst: „Was ist damals passiert?“</p>
+<table><tr><th>Reaktion früher</th><th>Antibiotikum i. v.</th></tr>
+<tr><td><b>Nur Übelkeit, Durchfall</b></td><td>keine Allergie: Piperacillin/Tazobactam möglich</td></tr>
+<tr><td><b>Leichter Ausschlag</b></td><td>Ceftriaxon 2 g 1 × täglich + Metronidazol 500 mg alle 8 h</td></tr>
+<tr><td><b>Anaphylaxie</b> (Atemnot, Quaddeln, Schock)</td><td>Ciprofloxacin 400 mg alle 8–12 h + Metronidazol 500 mg alle 8 h</td></tr>
+<tr><td><b>Anaphylaxie und jetzt Sepsis</b></td><td>mit dem Oberarzt: Meropenem 1 g alle 8 h unter Überwachung; Kreuzallergie unter 1 %</td></tr></table>
+<p>Zu Ciprofloxacin und Ceftriaxon gehört immer Metronidazol, weil beide die Anaerobier des Darms nicht sicher treffen. Meropenem wirkt auch allein gegen Anaerobier.</p>
 <p><b>Laparoskopie Schritt für Schritt:</b> drei kleine Zugänge → ganzen Bauch ansehen → Gefäße durchtrennen → Basis verschließen (Schlinge oder Klammergerät) → Appendix im Beutel bergen → Histologie.</p>
 <p><b>Offen</b> über Wechselschnitt rechts unten, wenn Laparoskopie nicht möglich ist.</p>
 <p><b>Nur Antibiotikum?</b> Möglich bei gesicherter unkomplizierter Form ohne Kotstein. Nach 5–10 Jahren haben etwa 4 von 10 Patienten einen Rückfall. Nicht erste Wahl bei Schwangeren und Älteren.</p>
@@ -118,7 +125,7 @@ STUDY_CONTENT.add({
 <p><b>In der OP sieht die Appendix gesund aus?</b> Dann die letzten 100 cm des Ileums nach einem <b>Meckel-Divertikel</b> absuchen und das innere Genitale ansehen. Findet man nichts anderes, wird die Appendix meist trotzdem entfernt, weil das Auge frühe Entzündungen übersieht.</p>
 <p class="kt"><b>Merke:</b> Fieber und Durchfall einige Tage nach Appendektomie bedeuten Douglas-Abszess, bis das Gegenteil bewiesen ist. Rektal untersuchen und Bildgebung machen.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Schmerzwanderung → Zeichen am Körper zeigen → Labor mit β-HCG → Sono → Differenzialdiagnosen → unkompliziert oder kompliziert → OP und Antibiotikum → Komplikationen.</p>
-<ul><li>„Zeigen Sie McBurney und Lanz.“ – Zuerst die Darmbeinstacheln tasten, dann die Linie mit dem Finger zeigen.</li><li>„Warum laparoskopisch?“ – Weniger Schmerz und Wundinfekte, ganzer Bauch und Genitale sichtbar. Nachteil: Gasdruck, mehr Technik.</li><li>„Unauffälliges Labor – Appendizitis ausgeschlossen?“ – Nein. Befund nach Stunden wiederholen.</li><li>„Blutversorgung?“ – A. appendicularis aus der A. ileocolica.</li></ul>
+<ul><li>„Zeigen Sie McBurney und Lanz.“ – Zuerst beide Spinae iliacae anteriores superiores tasten, dann die Linie mit dem Finger zeigen.</li><li>„Warum laparoskopisch?“ – Weniger Schmerz und Wundinfekte, ganzer Bauch und Genitale sichtbar. Nachteil: Gasdruck, mehr Technik.</li><li>„Unauffälliges Labor – Appendizitis ausgeschlossen?“ – Nein. Befund nach Stunden wiederholen.</li><li>„Blutversorgung?“ – A. appendicularis aus der A. ileocolica.</li></ul>
 <p><b>Typische Fehler:</b> β-HCG vergessen, roten Urin als Stein deuten, nach unkomplizierter OP Antibiotikum weitergeben.</p>
 <p class="kt"><b>Merke:</b> In einem Satz: Schmerz wandert nach rechts unten, Sono über 6 mm, β-HCG negativ – laparoskopische Appendektomie innerhalb von 24 h.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>AIR</dt><dd>Appendicitis Inflammatory Response (Score)</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRU</dt><dd>digital-rektale Untersuchung</dd><dt>β-HCG</dt><dd>humanes Choriongonadotropin (Schwangerschaftstest)</dd><dt>i. v.</dt><dd>intravenös</dd><dt>MRT</dt><dd>Magnetresonanztomographie</dd><dt>OP</dt><dd>Operation, Operationssaal</dd><dt>WSES</dt><dd>World Society of Emergency Surgery (Fachgesellschaft für Notfallchirurgie)</dd></dl>` }
@@ -154,6 +161,7 @@ STUDY_CONTENT.add({
       'Gefäß: A. appendicularis aus A. ileocolica (A. mesenterica superior); Leitstruktur offen: Taenia libera zum Zäkum',
       'Unkomplizierte Appendizitis: OP innerhalb von ca. 24 h; präoperativ Single-Shot-Antibiose, postoperativ keine Antibiose',
       'Komplizierte Appendizitis: frühe Appendektomie, Eiter absaugen (Spülung und Drainage nicht routinemäßig), Antibiose (z. B. Piperacillin/Tazobactam oder Cefuroxim/Ceftriaxon + Metronidazol) nach sicherer Herdsanierung nur 2–3 Tage postoperativ',
+      'Komplizierte Appendizitis bei Penicillinallergie: leichter Ausschlag → Ceftriaxon + Metronidazol; Anaphylaxie → Ciprofloxacin + Metronidazol; bei Sepsis Meropenem mit dem Oberarzt',
       'Alternative bei unkomplizierter Appendizitis ohne Appendikolith: primär antibiotische Therapie nach Aufklärung (Rezidivrisiko ca. 40 % in 5–10 Jahren); engmaschige klinische Kontrollen – tritt Abwehrspannung auf, sofort appendektomieren',
       'Perityphlitischer Abszess (WSES 2025): < 35 Jahre frühe laparoskopische Appendektomie bei entsprechender Erfahrung; ≥ 35 Jahre Antibiose ± CT-/sonographisch gesteuerte Drainage, Tumorsuche (CT, Koloskopie) und Intervallappendektomie nach 6–12 Wochen'
     ] },
@@ -179,7 +187,7 @@ STUDY_CONTENT.add({
     'somatischer Schmerz': 'Scharfer, genau lokalisierbarer Schmerz, wenn das Bauchfell der Bauchwand entzündet ist. Bei Appendizitis sitzt er dann rechts unten und wird durch Bewegung stärker.',
     'retrozäkale Lage': 'Der Wurmfortsatz liegt hinter dem Blinddarm. Der Bauch ist dann oft weich, und der Schmerz sitzt in der Flanke. Das Psoas-Zeichen hilft weiter.',
     'Douglas-Schmerz': 'Schmerz im tiefsten Punkt des Bauchraums zwischen Rektum und Blase bzw. Gebärmutter, auslösbar bei der rektalen Untersuchung. Spricht für Entzündung oder Eiter im kleinen Becken.',
-    'Lanz-Punkt': 'Zweiter typischer Druckpunkt rechts unten, auf der Linie zwischen beiden vorderen Darmbeinstacheln. Er wird schmerzhaft, wenn der Wurmfortsatz tiefer liegt.',
+    'Lanz-Punkt': 'Zweiter typischer Druckpunkt rechts unten, auf der Linie zwischen beiden Spinae iliacae anteriores superiores (vordere obere Darmbeinstacheln). Er wird schmerzhaft, wenn der Wurmfortsatz tiefer liegt.',
     'Rovsing': 'Man streicht den Dickdarm von links unten in Richtung Blinddarm aus. Schmerzt es dabei rechts unten, ist das Zeichen positiv.',
     'Begleit-Erythrozyturie': 'Rote Blutkörperchen im Urin, weil die Entzündung den nahen Harnleiter reizt. Darum nicht vorschnell „Harnwegsinfekt“ oder „Nierenstein“ sagen.',
     'Alvarado': 'Punktescore aus Beschwerden, Tastbefund, Temperatur und Leukozyten (0–10). Er hilft einzuschätzen, wer Bildgebung oder OP braucht, ersetzt aber nicht die Untersuchung.',
@@ -213,7 +221,12 @@ STUDY_CONTENT.add({
     'Ovarialtorsion': 'Der Eierstock dreht sich um seinen Stiel und bekommt kein Blut mehr. Schlagartiger Schmerz und Erbrechen. Schnelle Laparoskopie kann den Eierstock retten.',
     'Adnexitis': 'Entzündung von Eileiter und Eierstock, meist durch aufsteigende Keime wie Chlamydien. Typisch sind Ausfluss, Fieber und Schmerz beim Bewegen des Muttermunds.',
     'lokaler Peritonismus': 'Das Bauchfell ist nur an einer Stelle gereizt. Dort spannen sich die Bauchmuskeln an, der übrige Bauch bleibt weich. Breitet es sich aus, ist das ein Notfall.',
-    'Single-Shot': 'Eine einzige Antibiotikagabe 30–60 Minuten vor dem Hautschnitt. So ist beim Schnitt genug Wirkstoff im Gewebe. Bei langer Operation wird die Dosis wiederholt.'
+    'Single-Shot': 'Eine einzige Antibiotikagabe 30–60 Minuten vor dem Hautschnitt. So ist beim Schnitt genug Wirkstoff im Gewebe. Bei langer Operation wird die Dosis wiederholt.',
+    'SIAS': 'Abkürzung für Spina iliaca anterior superior, den vorderen oberen Darmbeinstachel. Das ist der harte Knochenvorsprung vorn seitlich am Becken, den man gut tasten kann.',
+    'Ciprofloxacin': 'Antibiotikum aus der Gruppe der Fluorchinolone, kein Penicillin. Wirkt gut gegen gramnegative Darmkeime wie E. coli, aber nicht gegen Anaerobier. Vorsicht: Sehnenriss, Aortenaneurysma, QT-Verlängerung, Krampfanfälle. Dosis bei Nierenschwäche senken.',
+    'Ceftriaxon': 'Cephalosporin der 3. Generation. Seine Seitenkette ist anders als bei Penicillinen, deshalb ist eine Kreuzallergie selten (etwa 2 %). Nach einer Anaphylaxie trotzdem nur mit dem Oberarzt.',
+    'Meropenem': 'Carbapenem, ein Reserve-Antibiotikum mit sehr breiter Wirkung, auch gegen Anaerobier. Weniger als 1 % der Patienten mit Penicillinallergie reagieren auch darauf. Dosis bei Nierenschwäche senken.',
+    'Anaerobier': 'Bakterien, die ohne Sauerstoff leben, im Dickdarm sehr zahlreich, zum Beispiel Bacteroides. Metronidazol wirkt gegen sie.'
   },
   flashcards: [
     { q: 'Wo liegt der McBurney-Punkt?', a: 'Am Übergang vom lateralen zum mittleren Drittel der Linie zwischen Nabel und rechter Spina iliaca anterior superior.' },
@@ -226,7 +239,7 @@ STUDY_CONTENT.add({
     { q: 'Was tun Sie, wenn die Appendix bei der Operation gesund aussieht?', a: 'Dünndarm auf ein Meckel-Divertikel absuchen und das innere Genitale ansehen. Ohne andere Ursache wird die Appendix meist trotzdem entfernt.' },
     { q: 'Braucht man nach der Operation einer unkomplizierten Appendizitis weiter Antibiotika?', a: 'Nicht nötig; nur Single-Shot präoperativ.' },
     { q: 'Was ist die Pseudoappendizitis bei Yersiniose?', a: 'Lymphadenitis mesenterialis mit Schmerzen im rechten Unterbauch.' },
-    { q: 'Warum wandert der Schmerz bei Appendizitis?', a: 'Zuerst meldet das gedehnte Organ ungenau um den Nabel (viszeral). Ist das Bauchfell der Bauchwand entzündet, sitzt der Schmerz genau rechts unten (somatisch).' },
+    { q: 'Warum wandert der Schmerz bei Appendizitis?', a: 'Zuerst meldet das gedehnte Organ ungenau um den Nabel (viszeral). Ist das Bauchfell (Peritoneum) der Bauchwand entzündet, sitzt der Schmerz genau rechts unten (somatisch).' },
     { q: 'Wie entsteht eine Appendizitis in vier Schritten?', a: 'Verstopfung → Druck und Bakterien → schlechte Durchblutung der Wand → Perforation.' },
     { q: 'Aus welcher Arterie entspringt die A. appendicularis?', a: 'Aus der A. ileocolica (A. mesenterica superior).' },
     { q: 'Was macht eine Appendizitis „kompliziert“?', a: 'Gangrän, Perforation oder Abszess.' },
@@ -234,16 +247,17 @@ STUDY_CONTENT.add({
     { q: 'Wie lange gibt man nach der Appendektomie bei komplizierter Appendizitis ein Antibiotikum?', a: '2–3 Tage, wenn der Herd sicher entfernt ist (WSES 2025); früher 3–5 Tage oder länger.' },
     { q: 'Was ändert sich beim perityphlitischen Abszess in der Behandlung ab 35 Jahren?', a: 'Keine frühe OP, sondern Antibiotikum ± Drainage, Tumorsuche und Appendektomie nach 6–12 Wochen (WSES 2025), weil öfter ein Tumor dahintersteckt.' },
     { q: 'Wie hoch ist das Rückfallrisiko, wenn man eine Appendizitis nur mit Antibiotika behandelt?', a: 'Etwa 40 % in 5–10 Jahren (APPAC-Studie).' },
-    { q: 'Warum können bei Appendizitis Erythrozyten im Urin sein?', a: 'Die entzündete Appendix reizt den benachbarten rechten Harnleiter.' },
+    { q: 'Warum können bei Appendizitis Erythrozyten im Urin sein?', a: 'Die entzündete Appendix reizt den benachbarten rechten Harnleiter (Ureter).' },
     { q: 'Fieber, Durchfall und Douglas-Schmerz am 6. Tag nach Appendektomie – woran denken Sie?', a: 'Douglas-Abszess: Sonographie oder CT, Antibiotikum und Drainage.' },
-    { q: 'Welche zwei Befunde zählen im Alvarado-Score (Risiko für Appendizitis) je 2 Punkte?', a: 'Druckschmerz im rechten Unterbauch und Leukozytose; alle anderen zählen 1 Punkt (maximal 10).' }
+    { q: 'Welche zwei Befunde zählen im Alvarado-Score (Risiko für Appendizitis) je 2 Punkte?', a: 'Druckschmerz im rechten Unterbauch und Leukozytose; alle anderen zählen 1 Punkt (maximal 10).' },
+    { q: 'Komplizierte Appendizitis, früher Anaphylaxie auf Penicillin: Welches Antibiotikum statt Piperacillin/Tazobactam?', a: 'Ciprofloxacin 400 mg alle 8–12 h + Metronidazol 500 mg alle 8 h i. v.; bei Sepsis Meropenem mit dem Oberarzt.' }
   ],
   pruefung: [
     { q: 'Ein 22-jähriger Mann hat seit gestern Bauchschmerzen, die nun im rechten Unterbauch sitzen. Was ist Ihre Verdachtsdiagnose und wie gehen Sie vor?', a: 'Die Schmerzwanderung in den rechten Unterbauch spricht für eine akute Appendizitis. Ich untersuche auf Druckschmerz am McBurney-Punkt, Loslassschmerz, Blumberg-, Rovsing- und Psoas-Zeichen und mache eine rektale Untersuchung. Laborchemisch bestimme ich Blutbild und CRP sowie einen Urinstatus. Sonographisch suche ich eine verdickte, nicht komprimierbare Appendix über 6 mm mit Kokarde. Bei passendem Befund stelle ich die Indikation zur laparoskopischen Appendektomie nach Aufklärung und mit Single-Shot-Antibiose.' },
     { q: 'Welche Differenzialdiagnosen bedenken Sie bei einer jungen Frau mit Schmerzen im rechten Unterbauch?', a: 'Neben der Appendizitis muss ich bei einer jungen Frau zuerst eine Extrauteringravidität ausschließen, deshalb bestimme ich immer das β-HCG. Gynäkologisch kommen außerdem Adnexitis, Ovarialtorsion, rupturierte Ovarialzyste und Mittelschmerz infrage. Gastrointestinal denke ich an Gastroenteritis, Lymphadenitis mesenterialis, Morbus Crohn und Meckel-Divertikulitis. Urologisch sind Harnwegsinfekt, Pyelonephritis und Harnleiterstein möglich. Ich fordere daher ein gynäkologisches Konsil an; die Laparoskopie hat den Vorteil, dass das innere Genitale mitbeurteilt werden kann.' },
-    { q: 'Wie klären Sie über eine Appendektomie auf?', a: 'Ich erkläre den Eingriff, in der Regel laparoskopisch über drei kleine Schnitte, mit der Möglichkeit eines Umstiegs auf einen offenen Schnitt. Allgemeine Risiken sind Blutung, Wundinfektion, Thrombose und Verletzung benachbarter Organe wie Darm oder Harnleiter. Spezifisch nenne ich Abszess, Insuffizienz des Appendixstumpfs, späteren Verwachsungsbauch mit Ileus und Narbenhernien an den Trokarstellen. Ich erwähne die Alternative einer alleinigen Antibiotikatherapie bei unkomplizierter Form mit ihrem relevanten Rezidivrisiko.' },
+    { q: 'Wie klären Sie über eine Appendektomie auf?', a: 'Ich erkläre den Eingriff, in der Regel laparoskopisch über drei kleine Schnitte, mit der Möglichkeit eines Umstiegs auf einen offenen Schnitt. Allgemeine Risiken sind Blutung, Wundinfektion, Thrombose und Verletzung benachbarter Organe wie Darm oder Harnleiter (Ureter). Spezifisch nenne ich Abszess, Insuffizienz des Appendixstumpfs, späteren Verwachsungsbauch mit Ileus und Narbenhernien an den Trokarstellen. Ich erwähne die Alternative einer alleinigen Antibiotikatherapie bei unkomplizierter Form mit ihrem relevanten Rezidivrisiko.' },
     { q: 'Wie behandeln Sie einen perityphlitischen Abszess?', a: 'Ich gebe sofort ein Antibiotikum intravenös, etwa Piperacillin/Tazobactam, und sichere den Befund im CT. Danach entscheidet das Alter. Ab 35 Jahren behandle ich beim stabilen Patienten zuerst konservativ, wenn möglich mit CT- oder ultraschallgesteuerter Drainage, weil öfter ein Tumor dahintersteckt; ich veranlasse Koloskopie und CT und die Appendektomie nach 6 bis 12 Wochen. Unter 35 Jahren empfiehlt die WSES-Leitlinie 2025 eher die frühe laparoskopische Appendektomie, wenn das Team erfahren ist. Ist der Patient septisch oder die Drainage nicht möglich, wird sofort operiert. Früher galt die spätere Appendektomie als nicht routinemäßig nötig; diesen Unterschied nenne ich.' },
-    { q: 'Zeigen und erklären Sie mindestens fünf Appendizitiszeichen.', a: 'Ich lasse den Patienten die Beine anwinkeln und beginne weit weg vom Schmerz. Am McBurney-Punkt drücke ich auf das äußere Drittel der Linie zwischen rechtem vorderem Darmbeinstachel und Nabel, am Lanz-Punkt auf das rechte Drittel zwischen beiden Darmbeinstacheln. Für das Blumberg-Zeichen drücke ich links und lasse schnell los; positiv ist Schmerz rechts. Beim Rovsing-Zeichen streiche ich den Dickdarm in Richtung Zäkum aus. Das Psoas-Zeichen prüfe ich, indem der Patient das rechte Bein gegen meine Hand hebt, es spricht für eine retrozäkale Lage. Ergänzend prüfe ich Erschütterungsschmerz und Douglas-Schmerz.' },
+    { q: 'Zeigen und erklären Sie mindestens fünf Appendizitiszeichen.', a: 'Ich lasse den Patienten die Beine anwinkeln und beginne weit weg vom Schmerz. Am McBurney-Punkt drücke ich auf das äußere Drittel der Linie zwischen rechter Spina iliaca anterior superior und Nabel, am Lanz-Punkt auf das rechte Drittel zwischen beiden Spinae. Für das Blumberg-Zeichen drücke ich links und lasse schnell los; positiv ist Schmerz rechts. Beim Rovsing-Zeichen streiche ich den Dickdarm (Kolon) in Richtung Zäkum aus. Das Psoas-Zeichen prüfe ich, indem der Patient das rechte Bein gegen meine Hand hebt, es spricht für eine retrozäkale Lage. Ergänzend prüfe ich Erschütterungsschmerz und Douglas-Schmerz.' },
     { q: 'Ein Patient möchte lieber Antibiotika statt einer Operation. Was sagen Sie ihm?', a: 'Ich erkläre zuerst, dass die laparoskopische Entfernung der Standard ist. Antibiotika allein sind eine Möglichkeit, wenn die Bildgebung eine unkomplizierte Entzündung ohne Kotstein zeigt. Der Vorteil ist, dass er zunächst keine Operation und Narkose braucht. Der Nachteil ist, dass in fünf bis zehn Jahren etwa vier von zehn Patienten einen Rückfall haben und ein Tumor übersehen werden kann. Er muss engmaschig kontrolliert werden; bei stärkerem Schmerz, Fieber oder Abwehrspannung operieren wir sofort. Ich frage, was ihm wichtig ist, lasse ihn das Gesagte wiederholen und dokumentiere die gemeinsame Entscheidung.' },
     { q: 'Eine Schwangere in der 24. Woche hat Schmerzen rechts im Mittelbauch und Fieber. Wie gehen Sie vor?', a: 'Ich denke an eine Appendizitis, weil die Appendix in der Schwangerschaft höher liegen kann, und an Pyelonephritis, Cholezystitis und geburtshilfliche Ursachen. Ich rufe sofort Gynäkologie und Chirurgie dazu und lasse das Kind überwachen. Die Leukozyten sind in der Schwangerschaft ohnehin erhöht, deshalb achte ich auf CRP und Verlauf. Zuerst mache ich eine Sonographie, bei unklarem Befund eine MRT ohne Kontrastmittel. Bestätigt sich die Appendizitis, ist die laparoskopische Appendektomie die bevorzugte Behandlung. Zögern ist gefährlich, weil eine Perforation das Risiko für Fehl- oder Frühgeburt deutlich erhöht.' }
   ],

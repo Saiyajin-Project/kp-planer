@@ -23,7 +23,7 @@ STUDY_CONTENT.add({
 <tr><td>Hautgefäße werden weit und geben Wärme ab</td><td>Hautgefäße werden eng und halten Wärme</td></tr>
 <tr><td>Schwitzen: Verdunstung kühlt</td><td>Muskelzittern macht Wärme</td></tr></table>
 <p><b>Warum sind alte Menschen gefährdet?</b> Sie schwitzen weniger, haben weniger Durst, ein schwächeres Herz und nehmen Medikamente, die stören. Bei schwüler Luft verdunstet der Schweiß zudem schlecht.</p>
-<p><b>Kerntemperatur</b> misst man rektal, in der Blase oder in der Speiseröhre. Stirn und Achsel täuschen, weil die Haut anders warm ist als das Gehirn.</p>
+<p><b>Kerntemperatur</b> misst man rektal, in der Blase oder in der Speiseröhre (Ösophagus). Stirn und Achsel täuschen, weil die Haut anders warm ist als das Gehirn.</p>
 <p class="kt"><b>Merke:</b> Bei Verdacht auf Hitzschlag oder Unterkühlung immer die Kerntemperatur messen, am einfachsten rektal. Für Kälte braucht man ein Thermometer, das niedrig genug misst.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Hitze: eine Treppe nach oben</b></p>
 <table><tr><th>Bild</th><th>Was passiert?</th></tr>

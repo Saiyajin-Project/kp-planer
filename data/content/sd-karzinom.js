@@ -80,8 +80,8 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<p>Frühe Karzinome machen fast nie Beschwerden. Die Hormonwerte sind meist normal, weil das gesunde Gewebe weiterarbeitet.</p>
 <table><tr><th>Spätzeichen</th><th>Was dahintersteckt</th></tr>
 <tr><td>Heiserkeit</td><td>N. recurrens gelähmt</td></tr>
-<tr><td>Schluckstörung</td><td>Speiseröhre eingeengt</td></tr>
-<tr><td>Stridor (pfeifendes Einatmen)</td><td>Luftröhre eingeengt</td></tr>
+<tr><td>Schluckstörung</td><td>Speiseröhre (Ösophagus) eingeengt</td></tr>
+<tr><td>Stridor (pfeifendes Einatmen)</td><td>Luftröhre (Trachea) eingeengt</td></tr>
 <tr><td>enge Pupille, hängendes Lid</td><td>Sympathikus befallen: Horner-Syndrom</td></tr>
 <tr><td>geschwollenes Gesicht, gestaute Halsvenen</td><td>obere Einflussstauung</td></tr>
 <tr><td>Durchfall, Gesichtsrötung</td><td>medulläres Karzinom mit viel Calcitonin</td></tr></table>
@@ -97,7 +97,7 @@ STUDY_CONTENT.add({
 <tr><td>„Sind Sie nervös, schwitzen Sie, haben Sie abgenommen?“</td><td>heißer Knoten mit Überfunktion</td></tr>
 <tr><td>„Nehmen Sie Blutverdünner? Könnten Sie schwanger sein?“</td><td>Punktion; Szintigraphie und Radiojod</td></tr></table>
 <p class="kt"><b>Merke:</b> Drei Pflichtfragen: Bestrahlung? Familie? Stimme?</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ansehen von vorn:</b> Asymmetrie, Narbe, gestaute Venen. Patient trinkt einen Schluck Wasser: Steigt der Knoten mit?</li><li><b>Tasten von hinten:</b> „Ich stelle mich hinter Sie und taste Ihren Hals.“ Fingerkuppen beidseits der Luftröhre, unterhalb des Ringknorpels.</li><li><b>Schlucken lassen:</b> Größe, Härte, Knoten, Druckschmerz und Verschieblichkeit beurteilen.</li><li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein tasten.</li><li><b>Abhören:</b> Schwirren spricht für Morbus Basedow. Dabei auf Stimme und Stridor achten.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ansehen von vorn:</b> Asymmetrie, Narbe, gestaute Venen. Patient trinkt einen Schluck Wasser: Steigt der Knoten mit?</li><li><b>Tasten von hinten:</b> „Ich stelle mich hinter Sie und taste Ihren Hals.“ Fingerkuppen beidseits der Luftröhre (Trachea), unterhalb des Ringknorpels.</li><li><b>Schlucken lassen:</b> Größe, Härte, Knoten, Druckschmerz und Verschieblichkeit beurteilen.</li><li><b>Lymphknoten</b> am Hals und über dem Schlüsselbein (Clavicula) tasten.</li><li><b>Abhören:</b> Schwirren spricht für Morbus Basedow. Dabei auf Stimme und Stridor achten.</li></ol>
 <table><tr><th>Befund</th><th>Deutung</th></tr>
 <tr><td>weich, verschieblich</td><td>eher gutartig</td></tr>
 <tr><td>derb, fixiert</td><td>Krebsverdacht</td></tr>

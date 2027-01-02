@@ -17,7 +17,7 @@ STUDY_CONTENT.add({
 <ul><li>typisch: alte Frau mit Osteoporose, Sturz aus dem Stand</li><li>bei jungen Menschen nur durch große Gewalt</li><li>etwa jeder Fünfte bis Vierte stirbt im ersten Jahr</li></ul>
 <p><b>Warum so gefährlich?</b> Nicht der Knochen tötet, sondern das Liegen: Lungenentzündung, Thrombose, Druckgeschwür und Verwirrtheit.</p>
 <p class="kt"><b>Merke:</b> Verkürztes, außenrotiertes Bein nach Sturz ist eine hüftnahe Fraktur, bis das Röntgen das Gegenteil zeigt.</p>` },
-    { h: '2. Grundlagen', html: `<p>Der Femurkopf sitzt auf dem Schenkelhals. Darunter liegen zwei Rollhügel: <b>Trochanter major</b> (außen, tastbar) und <b>Trochanter minor</b> (innen).</p>
+    { h: '2. Grundlagen', html: `<p>Der Femurkopf sitzt auf dem Schenkelhals (Collum femoris). Darunter liegen zwei Rollhügel: <b>Trochanter major</b> (außen, tastbar) und <b>Trochanter minor</b> (innen).</p>
 <p><b>Die Schlüsselfrage lautet: Liegt der Bruch in der Gelenkkapsel oder außerhalb?</b></p>
 <table><tr><th>Bruch</th><th>Lage</th><th>Folge</th></tr>
 <tr><td><b>Schenkelhals, medial</b></td><td>in der Kapsel (intrakapsulär)</td><td>Gefäße zum Kopf reißen: Kopf kann absterben</td></tr>
@@ -75,7 +75,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Pertrochantäre Fraktur</b></td><td>Schmerz am Trochanter, Bluterguss, oft stärkere Außendrehung und Blutverlust</td></tr>
 <tr><td><b>Hintere Hüftluxation</b></td><td>Bein <b>innen</b>rotiert, gebeugt, angezogen; federnd fixiert; Autounfall oder Prothese</td></tr>
 <tr><td><b>Femurschaftfraktur</b></td><td>Schmerz und Schwellung in der Mitte des Oberschenkels</td></tr>
-<tr><td><b>Vordere Beckenringfraktur</b></td><td>Schmerz am Schambein, Bein gleich lang</td></tr>
+<tr><td><b>Vordere Beckenringfraktur</b></td><td>Schmerz am Schambein (Os pubis), Bein gleich lang</td></tr>
 <tr><td><b>Aktivierte Koxarthrose</b></td><td>kein Unfall, Anlaufschmerz, Innendrehung eingeschränkt</td></tr>
 <tr><td><b>Prellung</b></td><td>Bein lässt sich heben, Bildgebung normal</td></tr></table>
 <p class="kt"><b>Merke:</b> Außenrotiert und kurz: Fraktur. Innenrotiert, gebeugt und federnd fest: hintere Luxation, sofort einrenken.</p>` },
@@ -131,8 +131,8 @@ STUDY_CONTENT.add({
       'Blutversorgung des Femurkopfes v. a. über A. circumflexa femoris medialis (retinakuläre Gefäße) → bei dislozierter (intrakapsulärer) Schenkelhalsfraktur Gefahr der Femurkopfnekrose'
     ] },
     { h: 'Klassifikation', points: [
-      'Schenkelhals nach Lage: medial/subkapital (intrakapsulär, > 80 %), intermediär (ca. 10 %), lateral (meist extrakapsulär, wenige Prozent, bessere Heilung); nach Mechanismus Adduktionsfraktur (häufig, Varus, instabil) vs. Abduktionsfraktur (Valgus, eingestaucht, meist stabil)',
-      'AO 31-A trochantär (A1 einfach pertrochantär, A2 mehrfragmentär, A3 intertrochantär/reverse), 31-B Schenkelhals, 31-C Kopf',
+      'Schenkelhals (Collum femoris) nach Lage: medial/subkapital (intrakapsulär, > 80 %), intermediär (ca. 10 %), lateral (meist extrakapsulär, wenige Prozent, bessere Heilung); nach Mechanismus Adduktionsfraktur (häufig, Varus, instabil) vs. Abduktionsfraktur (Valgus, eingestaucht, meist stabil)',
+      'AO 31-A trochantär (A1 einfach pertrochantär, A2 mehrfragmentär, A3 intertrochantär/reverse), 31-B Schenkelhals (Collum femoris), 31-C Kopf',
       'Garden (Schenkelhals): I inkomplett/valgisch eingestaucht, II komplett nicht disloziert, III komplett teilweise disloziert, IV komplett vollständig disloziert; I–II stabil/kopferhaltend, III–IV hohes Nekroserisiko',
       'Pauwels (Winkel der Frakturlinie zur Horizontalen): I < 30° (Abduktionsfraktur, günstig), II 30–50°, III > 50° (Abscherfraktur, ungünstig)',
       'Pipkin I–IV: Femurkopffrakturen bei Hüftluxation (I kaudal des Lig. capitis femoris, II kranial davon mit Fragment am Band, III mit Schenkelhals-, IV mit Azetabulumfraktur); meist Reposition und Schraubenosteosynthese'

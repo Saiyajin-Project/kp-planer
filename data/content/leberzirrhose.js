@@ -26,7 +26,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Medikamente abbauen</b></td><td>Überdosierung, besonders Beruhigungsmittel</td></tr></table>
 <ul><li><b>Pfortader:</b> bringt Blut aus Magen, Darm, Pankreas und Milz zur Leber.</li>
 <li><b>Lebervenendruckgradient:</b> normal ≤ 5, bedeutsam ab 10, Varizenblutung möglich ab 12 mmHg.</li>
-<li><b>Umgehungswege:</b> Varizen in Speiseröhre und Magen, am Nabel <b>Caput medusae</b>, am Rektum. Ammoniak erreicht so ungefiltert das Gehirn.</li>
+<li><b>Umgehungswege:</b> Varizen in Speiseröhre (Ösophagus) und Magen, am Nabel <b>Caput medusae</b>, am Rektum. Ammoniak erreicht so ungefiltert das Gehirn.</li>
 <li><b>Hypersplenismus:</b> Die gestaute Milz hält Blutzellen zurück, die Thrombozyten fallen.</li></ul>
 <p class="kt"><b>Merke:</b> Albumin, INR und Bilirubin messen die Leistung; Transaminasen nur den Zellschaden, sie können fast normal sein.</p>` },
     { h: '3. Krankheitsverständnis', html: `<table><tr><th>Ursache</th><th>Hinweis, Test</th></tr>

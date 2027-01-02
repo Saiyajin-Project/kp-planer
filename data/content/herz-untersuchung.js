@@ -16,7 +16,7 @@ STUDY_CONTENT.add({
 <li><b>Visite:</b> Sie zeigt, ob die Behandlung wirkt.</li>
 <li><b>Diagnostik:</b> Ein neues Herzgeräusch führt zur Echokardiographie, ein fehlender Fußpuls zur Gefäßdiagnostik.</li></ul>
 <p class="kt"><b>Merke:</b> Erst schauen, dann tasten, zuletzt hören. Jeden Befund laut in Fachsprache benennen.</p>` },
-    { h: '2. Grundlagen', html: `<p>Die <b>rechte Kammer</b> liegt vorn hinter dem Brustbein. Die Spitze der <b>linken Kammer</b> zeigt nach links unten, dort tasten Sie den Herzspitzenstoß.</p>
+    { h: '2. Grundlagen', html: `<p>Die <b>rechte Kammer</b> liegt vorn hinter dem Brustbein (Sternum). Die Spitze der <b>linken Kammer</b> zeigt nach links unten, dort tasten Sie den Herzspitzenstoß.</p>
 <table><tr><th>Phase</th><th>Beginn</th><th>Offen</th><th>Geräusch entsteht durch</th></tr>
 <tr><td><b>Systole</b></td><td>1. Herzton: Segelklappen (AV-Klappen: Mitralis, Trikuspidalis) schließen</td><td>Taschenklappen (Aorta, Pulmonalis)</td><td>Enge Taschenklappe oder undichte AV-Klappe</td></tr>
 <tr><td><b>Diastole</b></td><td>2. Herzton: Taschenklappen schließen</td><td>AV-Klappen</td><td>Undichte Taschenklappe oder enge AV-Klappe</td></tr></table>
@@ -79,7 +79,7 @@ STUDY_CONTENT.add({
 <tr><td>Herzspitzenstoß im 5. ICR links in der Medioklavikularlinie (MCL), bis 2 cm</td><td>Normal</td></tr>
 <tr><td>Nach links unten verlagert, verbreitert</td><td>Linke Kammer erweitert</td></tr>
 <tr><td>Hebend an normaler Stelle</td><td>Wand verdickt</td></tr>
-<tr><td>Hebung links neben dem Brustbein</td><td>Rechte Kammer belastet</td></tr>
+<tr><td>Hebung links neben dem Brustbein (Sternum)</td><td>Rechte Kammer belastet</td></tr>
 <tr><td>Schwirren</td><td>Geräusch ab Grad 4/6</td></tr></table>
 <p><b>Auskultation:</b> „Anton Pullmann trinkt Milch um 22:45“ (2–2–4–5):</p>
 <table><tr><th>Klappe</th><th>Ort</th></tr>
@@ -95,7 +95,7 @@ STUDY_CONTENT.add({
 <li><b>Einatmen</b> macht Geräusche des rechten Herzens lauter, weil mehr Blut einströmt.</li></ul>
 <p><b>Lunge, Beine, Gefäße:</b></p>
 <ul><li>Lunge auf Rasselgeräusche abhören.</li>
-<li><b>Ödem:</b> 5–10 Sekunden auf das Schienbein drücken, bleibt eine Delle? Beim liegenden Patienten am Kreuzbein suchen.</li>
+<li><b>Ödem:</b> 5–10 Sekunden auf das Schienbein (Tibia) drücken, bleibt eine Delle? Beim liegenden Patienten am Kreuzbein (Os sacrum) suchen.</li>
 <li><b>Pulse beidseits:</b> A. carotis, radialis, femoralis, poplitea, tibialis posterior, dorsalis pedis.</li>
 <li><b>Knöchel-Arm-Index (ABI):</b> höherer Knöcheldruck je Bein geteilt durch höheren Armdruck. Normal etwa 1,0–1,4; <b>≤ 0,9 beweist eine pAVK</b>; über 1,4 nicht verwertbar (Mediasklerose).</li>
 <li><b>Allen-Test</b> vor Radialispunktion: Versorgt die A. ulnaris die Hand allein? Aussagekraft begrenzt.</li></ul>
@@ -315,7 +315,7 @@ STUDY_CONTENT.add({
     { q: 'Membran oder Trichter – womit hört man den 3. Herzton und die Mitralstenose?', a: 'Mit dem locker aufgesetzten Trichter (tiefe Frequenzen).' },
     { q: 'Wie unterscheidet man zentrale von peripherer Zyanose?', a: 'Zentral: Zunge und Lippen blau; peripher: nur Akren bei rosiger Zunge, bessert sich beim Erwärmen.' },
     { q: 'Ab welcher Höhe über dem Brustbeinwinkel gilt die Halsvenenfüllung (45°) als erhöht?', a: 'Mehr als 3 cm.' },
-    { q: 'Wo suchen Sie Ödeme beim bettlägerigen Patienten?', a: 'Am Kreuzbein und am Rücken (tiefster Punkt).' },
+    { q: 'Wo suchen Sie Ödeme beim bettlägerigen Patienten?', a: 'Am Kreuzbein (Os sacrum) und am Rücken (tiefster Punkt).' },
     { q: 'Wie lange zählen Sie einen unregelmäßigen Puls?', a: 'Volle 60 Sekunden, dabei auskultieren (Pulsdefizit).' },
     { q: 'Was ist die Beck-Trias?', a: 'Hypotonie, Halsvenenstauung, leise Herztöne – Herzbeuteltamponade.' },
     { q: 'Wie unterscheidet man Perikardreiben von Pleurareiben?', a: 'Patient hält die Luft an: Perikardreiben bleibt, Pleurareiben verschwindet.' },

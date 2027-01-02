@@ -16,7 +16,7 @@ STUDY_CONTENT.add({
 <ul><li><b>Nicht-invasive Beatmung (NIV):</b> über eine dichte Maske. Der Patient ist wach und atmet selbst mit.</li>
 <li><b>Invasive Beatmung:</b> über einen Tubus (Schlauch in der Luftröhre) oder eine Trachealkanüle, meist zunächst in Narkose.</li></ul>
 <p class="kt"><b>Merke:</b> Beatmung heilt nicht. Sie gewinnt Zeit, bis die Ursache behandelt ist. Wird ein Patient mit Atemnot plötzlich schläfrig, ist das ein Alarmzeichen.</p>` },
-    { h: '2. Grundlagen', html: `<p>Normal atmen wir mit <b>Unterdruck</b>: Das Zwerchfell zieht, Luft strömt ein. Das Gerät drückt Luft mit <b>Überdruck</b> hinein. Die Ausatmung bleibt passiv, weil die gedehnte Lunge sich zusammenzieht.</p>
+    { h: '2. Grundlagen', html: `<p>Normal atmen wir mit <b>Unterdruck</b>: Das Zwerchfell (Diaphragma) zieht, Luft strömt ein. Das Gerät drückt Luft mit <b>Überdruck</b> hinein. Die Ausatmung bleibt passiv, weil die gedehnte Lunge sich zusammenzieht.</p>
 <p>Überdruck im Brustkorb presst die Hohlvenen zusammen. Weniger Blut erreicht das Herz, der Blutdruck kann fallen. Das trifft besonders Patienten mit Volumenmangel.</p>
 <p>Zwei Aufgaben müssen Sie trennen:</p>
 <table><tr><th>Aufgabe</th><th>Gemessen an</th><th>Stellschrauben</th></tr>
@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Zeichen</th><th>Warum?</th></tr>
 <tr><td>Atemfrequenz &gt; 30/min</td><td>Der Körper gleicht aus; das hält er nicht lange durch</td></tr>
 <tr><td>Spricht nur einzelne Wörter</td><td>Keine Luft übrig für Sprache</td></tr>
-<tr><td>Atemhilfsmuskulatur, Einziehungen</td><td>Das Zwerchfell allein reicht nicht</td></tr>
+<tr><td>Atemhilfsmuskulatur, Einziehungen</td><td>Das Zwerchfell (Diaphragma) allein reicht nicht</td></tr>
 <tr><td>Paradoxe Atmung (Bauch geht beim Einatmen nach innen)</td><td>Das Zwerchfell ist erschöpft</td></tr>
 <tr><td>Zyanose, Unruhe</td><td>Sauerstoffmangel</td></tr>
 <tr><td>Schläfrig, warme Haut, flatternde Hände</td><td>CO₂ staut sich und wirkt wie ein Narkosemittel</td></tr></table>

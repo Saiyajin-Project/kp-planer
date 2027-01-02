@@ -17,7 +17,7 @@ STUDY_CONTENT.add({
     { h: '2. Grundlagen', html: `<ul><li><b>Wadenmuskelpumpe:</b> Jeder Schritt drückt das Blut nach oben. Wer liegt oder einen Gips trägt, schaltet sie ab.</li>
 <li><b>Venenklappen</b> lassen das Blut nur nach oben fließen.</li>
 <li><b>Etagen:</b> Unterschenkelvenen → V. poplitea (Kniekehle) → V. femoralis → V. iliaca (Becken) → V. cava inferior.</li>
-<li><b>Distal</b> heißt unterhalb der Kniekehle, <b>proximal</b> ab der V. poplitea. Proximale Thromben führen häufiger zur Lungenembolie.</li>
+<li><b>Distal</b> heißt unterhalb der Kniekehle (Fossa poplitea), <b>proximal</b> ab der V. poplitea. Proximale Thromben führen häufiger zur Lungenembolie.</li>
 <li><b>Falle:</b> Die alte „V. femoralis superficialis“ ist eine <b>tiefe</b> Vene.</li></ul>
 <p class="kt"><b>Merke:</b> Arterie = <b>weißer</b> Thrombus aus Plättchen = Plättchenhemmer. Vene = <b>roter</b> Thrombus aus Fibrin = Antikoagulation.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Die <b>Virchow-Trias</b> erklärt, warum ein Thrombus entsteht:</p>
@@ -59,7 +59,7 @@ STUDY_CONTENT.add({
 <li><b>Herz, Lunge, Bauch, Lymphknoten:</b> Embolie oder Tumor?</li></ol>
 <table><tr><th>Zeichen</th><th>Schmerz bei</th></tr>
 <tr><td><b>Meyer</b></td><td>Druck auf die Wade</td></tr>
-<tr><td><b>Homans</b></td><td>Fuß zum Schienbein beugen (Dorsalextension), Knie gestreckt</td></tr>
+<tr><td><b>Homans</b></td><td>Fuß zum Schienbein (Tibia) beugen (Dorsalextension), Knie gestreckt</td></tr>
 <tr><td><b>Payr</b></td><td>Druck auf die innere Fußsohle</td></tr></table>
 <p class="kt"><b>Merke:</b> Die drei Zeichen müssen Sie zeigen können. Sie beweisen aber nichts.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Wells-Score für die TVT</b>, noch vor der Blutabnahme. Die Wahrscheinlichkeit entscheidet, welcher Test etwas aussagt.</p>
@@ -88,7 +88,7 @@ STUDY_CONTENT.add({
 <tr><td><b>TVT</b></td><td>Schwellung über Tage, livide, warm</td><td>Kompressionssonographie</td></tr>
 <tr><td><b>Thrombophlebitis</b></td><td>Roter, schmerzhafter Strang</td><td>Ultraschall: Länge, Abstand zur tiefen Vene</td></tr>
 <tr><td><b>Erysipel</b></td><td>Scharf begrenzte Röte, Fieber, Eintrittspforte</td><td>CRP; Penicillin</td></tr>
-<tr><td><b>Rupturierte Baker-Zyste</b></td><td>Knieleiden, plötzlicher Schmerz in der Kniekehle</td><td>Ultraschall</td></tr>
+<tr><td><b>Rupturierte Baker-Zyste</b></td><td>Knieleiden, plötzlicher Schmerz in der Kniekehle (Fossa poplitea)</td><td>Ultraschall</td></tr>
 <tr><td><b>Muskelfaserriss, Hämatom</b></td><td>Stich bei Bewegung</td><td>Ultraschall; Antikoagulation schadet</td></tr>
 <tr><td><b>Kompartmentsyndrom</b></td><td>Brettharter Muskel, Schmerz bei passiver Dehnung</td><td>Sofort Fasziotomie</td></tr>
 <tr><td><b>Lymphödem</b></td><td>Schmerzlos, Zehen dick, Stemmer-Zeichen positiv</td><td>Lymphdrainage</td></tr>

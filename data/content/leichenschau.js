@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
 <li><b>Rumpf:</b> Hämatome, Wunden, Einstiche. Leiche drehen: Rücken und Gesäß.</li>
 <li><b>Genitale und After:</b> Blut, Verletzungen.</li>
 <li><b>Arme und Hände:</b> Einstiche, Strommarken, Abwehrverletzungen.</li></ol>
-<p><b>Warum die Lider?</b> Drückt jemand den Hals zu, staut sich Blut im Kopf. Kleine Gefäße platzen: Petechien in der Bindehaut.</p>
+<p><b>Warum die Lider?</b> Drückt jemand den Hals zu, staut sich Blut im Kopf. Kleine Gefäße platzen: Petechien in der Bindehaut (Konjunktiva).</p>
 <p><b>Wann stoppen?</b> Sobald ein Verdacht auf Gewalt entsteht. Der Tod muss sicher sein, danach nichts mehr verändern und nicht weiter entkleiden. Vermerken Sie das auf dem Formular.</p>
 <p class="kt"><b>Merke:</b> „Natürlich“ dürfen Sie nur nach Untersuchung der vollständig entkleideten Leiche ankreuzen, auch bei einer 95-Jährigen im Pflegeheim.</p>
 <p class="kt"><b>Merke:</b> Petechien in den Augenbindehäuten: an Druck auf den Hals denken und Polizei rufen.</p>` },

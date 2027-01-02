@@ -121,7 +121,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Bleibt beim Arzt</th><th>Kann übertragen werden</th></tr>
 <tr><td>Anamnese, Untersuchung, Diagnose</td><td>Blutentnahme, EKG schreiben</td></tr>
 <tr><td>Indikation, Entscheidung über die Therapie</td><td>Infusion durch geschulte Pflege</td></tr>
-<tr><td>Aufklärung und Beratung</td><td>Blasenkatheter durch die Harnröhre</td></tr>
+<tr><td>Aufklärung und Beratung</td><td>Blasenkatheter durch die Harnröhre (Urethra)</td></tr>
 <tr><td>erste intravenöse Gabe eines Mittels</td><td>Verbandwechsel</td></tr></table>
 <p><b>Ihre Pflichten dabei:</b> die richtige Person auswählen, anleiten, überwachen und erreichbar sein.</p>
 <p><b>Übergabe an den Nachtdienst:</b> „Drei Patienten sind stabil. Sorgen macht mir Herr T.: Wenn das Hämoglobin um 22 Uhr unter 7 liegt, bitte transfundieren und den Oberarzt rufen. Was ist noch unklar?“</p>

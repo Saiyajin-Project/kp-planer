@@ -53,7 +53,7 @@ STUDY_CONTENT.add({
 <p>Sagen Sie zum Patienten „Magengeschwür“ und „Magenkeim“, nicht „Ulkus“ und „Helicobacter-assoziiert“.</p>
 <p class="kt"><b>Merke:</b> Nach Schmerzmitteln immer mit Beispielen fragen: „Ibuprofen, Diclofenac, Aspirin, auch aus der Apotheke?“ Die Frage nach „Medikamenten“ reicht nicht.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<p>Beim unkomplizierten Ulkus finden Sie meist nur einen Druckschmerz in der Magengrube. Sie untersuchen, um <b>Komplikationen</b> zu erkennen.</p>
-<ol><li><b>Vitalwerte:</b> schneller Puls und niedriger Blutdruck sprechen für Blutung oder Peritonitis.</li><li><b>Ansehen:</b> blasse Bindehaut = Blutarmut; Gewichtsverlust?</li><li><b>Bauch tasten:</b> weich ist beruhigend. Bretthart = Perforation bis zum Beweis des Gegenteils.</li><li><b>Klopfen:</b> fehlende Leberdämpfung kann freie Luft bedeuten.</li><li><b>Schütteln:</b> Plätschern Stunden nach dem Essen passt zur Magenausgangsstenose.</li><li><b>Links über dem Schlüsselbein tasten:</b> harter Lymphknoten = Krebsverdacht.</li><li><b>Rektal untersuchen</b> (erklären, Einverständnis, Begleitperson): schwarzer Stuhl am Handschuh?</li></ol>
+<ol><li><b>Vitalwerte:</b> schneller Puls und niedriger Blutdruck sprechen für Blutung oder Peritonitis.</li><li><b>Ansehen:</b> blasse Bindehaut (Konjunktiva) = Blutarmut; Gewichtsverlust?</li><li><b>Bauch tasten:</b> weich ist beruhigend. Bretthart = Perforation bis zum Beweis des Gegenteils.</li><li><b>Klopfen:</b> fehlende Leberdämpfung kann freie Luft bedeuten.</li><li><b>Schütteln:</b> Plätschern Stunden nach dem Essen passt zur Magenausgangsstenose.</li><li><b>Links über dem Schlüsselbein (Clavicula) tasten:</b> harter Lymphknoten = Krebsverdacht.</li><li><b>Rektal untersuchen</b> (erklären, Einverständnis, Begleitperson): schwarzer Stuhl am Handschuh?</li></ol>
 <p class="kt"><b>Merke:</b> Ein normaler Bauchbefund schließt ein Ulkus nicht aus. Entscheidend sind Puls, Blutdruck, Bauchdecke und die Farbe des Stuhls.</p>` },
     { h: '7. Diagnostik', html: `<p><b>1. Gefährliches ausschließen:</b> EKG bei jedem akuten Oberbauchschmerz, bei Verdacht Troponin. Blutbild, Lipase, Leberwerte, Kreatinin, Gerinnung. Hb und Ferritin zeigen eine schleichende Blutung.</p>
 <p><b>2. Ösophagogastroduodenoskopie (ÖGD):</b> Sie sieht das Ulkus, entnimmt Gewebe und stillt Blutungen.</p>
@@ -73,7 +73,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Magenkarzinom</b></td><td>Völlegefühl, Gewichtsverlust</td><td>Biopsie</td></tr>
 <tr><td>Funktionelle Dyspepsie</td><td>chronisch, wechselnd</td><td>ÖGD unauffällig, Ausschlussdiagnose</td></tr>
 <tr><td>Gastritis</td><td>Druck, oft beschwerdefrei</td><td>ÖGD: kein tiefer Defekt</td></tr>
-<tr><td>Refluxkrankheit</td><td>brennt hinter dem Brustbein, im Liegen stärker</td><td>saures Aufstoßen</td></tr>
+<tr><td>Refluxkrankheit</td><td>brennt hinter dem Brustbein (Sternum), im Liegen stärker</td><td>saures Aufstoßen</td></tr>
 <tr><td>Gallenkolik, Cholezystitis</td><td>rechts oben, nach fettem Essen</td><td>Sonographie, Murphy-Zeichen</td></tr>
 <tr><td>Akute Pankreatitis</td><td>gürtelförmig in den Rücken</td><td>Lipase über 3-fach erhöht</td></tr></table>
 <p class="kt"><b>Merke:</b> Oberbauchschmerz ist nicht automatisch der Magen. Nennen Sie zuerst den Herzinfarkt, dann Karzinom, Galle und Pankreas.</p>` },
@@ -84,7 +84,7 @@ STUDY_CONTENT.add({
 <tr><td><b>1. Wahl:</b> Bismut-Quadrupeltherapie</td><td>Kombikapsel (Bismut 140 mg + Metronidazol 125 mg + Tetracyclin 125 mg) 3 Kapseln 4×/Tag <b>+</b> Omeprazol 20 mg 2×/Tag</td><td>10 Tage</td></tr>
 <tr><td>Bismut nicht möglich</td><td>Konkomitanztherapie: PPI + Clarithromycin + Amoxicillin + Metronidazol</td><td>14 Tage</td></tr>
 <tr><td>Zweitlinie, möglichst nach Resistenztestung</td><td>Tripeltherapie: PPI + zwei Antibiotika, z. B. Clarithromycin oder Levofloxacin + Amoxicillin</td><td>14 Tage</td></tr></table>
-<p><b>Bismut-Schema erklären:</b> Kapseln nach dem Essen und vor dem Schlafen, im Sitzen, mit einem großen Glas Wasser. Tetracyclin verletzt sonst die Speiseröhre. Keine Milch, kein Eisen dazu, denn sie binden den Wirkstoff.</p>
+<p><b>Bismut-Schema erklären:</b> Kapseln nach dem Essen und vor dem Schlafen, im Sitzen, mit einem großen Glas Wasser. Tetracyclin verletzt sonst die Speiseröhre (Ösophagus). Keine Milch, kein Eisen dazu, denn sie binden den Wirkstoff.</p>
 <p><b>Nicht geben bei:</b> Schwangerschaft, Stillzeit, Kindern unter 12, Nieren- oder Leberfunktionsstörung. Mit Metronidazol kein Alkohol. Unter Vitamin-K-Antagonisten die Gerinnung enger kontrollieren.</p>
 <p><b>NSAR absetzen.</b> Geht es nicht, dann nach der Abheilung nur mit dauerhaftem PPI oder als COX-2-Hemmer plus PPI. <b>ASS</b> nach Infarkt oder Stent nie eigenmächtig stoppen: Oberarzt und Kardiologie fragen.</p>
 <p><b>Operation</b> nur bei Komplikationen: Perforation übernähen, nicht stillbare Blutung umstechen. Magenresektion nach Billroth und Vagotomie sind heute Ausnahmen.</p>

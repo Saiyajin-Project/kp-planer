@@ -28,8 +28,8 @@ STUDY_CONTENT.add({
 <tr><td><b>Schulterblätter</b></td><td>außerhalb der Lungenfelder</td><td>über den Lungen</td></tr>
 <tr><td><b>Schlüsselbeine</b></td><td>eher V-förmig</td><td>eher waagerecht</td></tr></table>
 <p class="kt"><b>Merke:</b> Die Herzgröße beurteilt man nur im p.a.-Bild.</p>
-<p>Die Seitaufnahme zeigt, ob ein Befund vorn oder hinten liegt, und den Raum hinter Herz und Brustbein.</p>
-<p><b>Normale Unterschiede:</b> Das rechte Zwerchfell steht 1–3 cm höher (Leber), der linke Hilus 1–2 cm höher (linke Pulmonalarterie zieht über den Hauptbronchus). Umgekehrt? Dann die Ursache suchen.</p>
+<p>Die Seitaufnahme zeigt, ob ein Befund vorn oder hinten liegt, und den Raum hinter Herz und Brustbein (Sternum).</p>
+<p><b>Normale Unterschiede:</b> Das rechte Zwerchfell (Diaphragma) steht 1–3 cm höher (Leber), der linke Hilus 1–2 cm höher (linke Pulmonalarterie zieht über den Hauptbronchus). Umgekehrt? Dann die Ursache suchen.</p>
 <p><b>In welchem Lappen?</b> Das Silhouettenzeichen hilft: Berühren sich zwei gleich dichte Strukturen, verschwindet ihre Grenze. Bleibt der Herzrand scharf, liegt der Schatten davor oder dahinter.</p>
 <p class="kt"><b>Merke:</b> Rechter Herzrand ausgelöscht = Mittellappen, linker Herzrand = Lingula, Zwerchfellkontur = Unterlappen.</p>` },
     { h: '3. Indikation, Anforderung und Strahlenschutz', html: `<ul><li><b>Sinnvoll:</b> Verdacht auf Pneumonie, Erguss, Pneumothorax, Stauung, Tumor, freie Luft; Trauma; Lagekontrolle nach ZVK, Intubation, Magensonde, Drainage.</li>
@@ -68,7 +68,7 @@ STUDY_CONTENT.add({
 <p><b>Schritt 2 – von außen nach innen:</b></p>
 <ol><li><b>Weichteile:</b> dunkle Streifen (Hautemphysem)? Beide Brustschatten da?</li>
 <li><b>Knochen:</b> jede Rippe verfolgen: Bruch, Osteolyse?</li>
-<li><b>Zwerchfell:</b> glatt, rechts höher? Schwarze Sichel darunter = freie Luft.</li>
+<li><b>Zwerchfell (Diaphragma):</b> glatt, rechts höher? Schwarze Sichel darunter = freie Luft.</li>
 <li><b>Pleura:</b> Randwinkel spitz? Pleuralinie sichtbar?</li>
 <li><b>Mediastinum und Herz:</b> Trachea mittig? Oberes Mediastinum schmal? Herz-Thorax-Quotient unter 0,5 (nur p.a.)?</li>
 <li><b>Hili:</b> links höher, beide gleich groß und scharf?</li>
@@ -85,7 +85,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Pneumothorax</b></td><td>feine Pleuralinie, außen keine Gefäße; Abstand in cm angeben</td><td>Lunge zieht sich zurück</td></tr>
 <tr><td><b>Atelektase</b></td><td>Verschattung mit Volumenverlust, Zug zur kranken Seite</td><td>Bronchus zu, Luft dahinter wird resorbiert</td></tr>
 <tr><td><b>Lungenstauung</b></td><td>obere Gefäße breit → Kerley-B-Linien, unscharfe Hili → „Schmetterling“; großes Herz, Ergüsse</td><td>Druck presst Wasser ins Gerüst, dann in die Alveolen</td></tr>
-<tr><td><b>Emphysem</b></td><td>Zwerchfell tief und flach, Lunge zu schwarz, schmales Herz</td><td>gefangene Luft</td></tr>
+<tr><td><b>Emphysem</b></td><td>Zwerchfell (Diaphragma) tief und flach, Lunge zu schwarz, schmales Herz</td><td>gefangene Luft</td></tr>
 <tr><td><b>Rundherd</b></td><td>rundlich, bis 3 cm; spikuliert oder wachsend = verdächtig</td><td>Tumor, Metastase, Granulom</td></tr>
 <tr><td><b>Kaverne</b></td><td>Ring mit Aufhellung, evtl. Spiegel</td><td>Gewebe zerfällt: Tuberkulose, Abszess, Karzinom</td></tr>
 <tr><td><b>Freie Luft</b></td><td>schwarze Sichel unter dem Zwerchfell</td><td>Magen oder Darm perforiert</td></tr></table>
@@ -98,14 +98,14 @@ STUDY_CONTENT.add({
 <tr><td><b>Kardiales Ödem ↔ ARDS</b></td><td>großes Herz, Kerley-B-Linien, Ergüsse ↔ Herz meist normal groß, kaum Ergüsse</td></tr>
 <tr><td><b>Pneumothorax ↔ Hautfalte</b></td><td>außen keine Gefäße ↔ Linie läuft über den Thorax hinaus, außen Gefäße</td></tr>
 <tr><td><b>Kardiomegalie ↔ Pseudokardiomegalie</b></td><td>p.a. mit guter Inspiration ↔ a.p.-Bild, schlechte Inspiration, Adipositas</td></tr>
-<tr><td><b>Freie Luft ↔ Chilaiditi-Zeichen</b></td><td>glatte Sichel ↔ Dickdarm mit Falten (Haustren)</td></tr>
+<tr><td><b>Freie Luft ↔ Chilaiditi-Zeichen</b></td><td>glatte Sichel ↔ Dickdarm (Kolon) mit Falten (Haustren)</td></tr>
 <tr><td><b>Rundherd ↔ Mamille, Knopf</b></td><td>in der Lunge ↔ außen; im Zweifel mit Markierung wiederholen</td></tr></table>
 <p class="kt"><b>Merke:</b> Eine Lunge ist ganz weiß? Zuerst fragen: Wohin zeigt das Mediastinum? Weg = Erguss, hin = Atelektase oder Pneumonektomie.</p>` },
     { h: '9. Lagekontrolle von Kathetern, Tuben und Drainagen', html: `<p>Hier entscheiden oft Sie: Erst wenn die Lage stimmt, wird das Material benutzt.</p>
 <table><tr><th>Material</th><th>Richtig</th><th>Falsch – was tun?</th></tr>
 <tr><td><b>Tubus</b></td><td>3–5 cm über der Carina</td><td>zu tief, meist rechter Hauptbronchus: linke Lunge ohne Luft → zurückziehen</td></tr>
 <tr><td><b>ZVK</b></td><td>unteres Drittel der V. cava superior, etwa Höhe Carina</td><td>zu tief im Vorhof: Rhythmusstörungen → korrigieren; Pneumothorax ausschließen</td></tr>
-<tr><td><b>Magensonde</b></td><td>Spitze unter dem linken Zwerchfell, etwa 10 cm hinter dem Mageneingang</td><td>im Bronchus: nichts geben → ziehen, neu legen</td></tr>
+<tr><td><b>Magensonde</b></td><td>Spitze unter dem linken Zwerchfell (Diaphragma), etwa 10 cm hinter dem Mageneingang</td><td>im Bronchus: nichts geben → ziehen, neu legen</td></tr>
 <tr><td><b>Thoraxdrainage</b></td><td>alle Löcher im Thorax; bei Luft nach vorn oben, bei Erguss nach hinten unten</td><td>Loch außerhalb: zieht Luft → Oberarzt</td></tr>
 <tr><td><b>Schrittmacher</b></td><td>Elektroden im rechten Vorhof und/oder rechten Ventrikel; ICD mit dicker Schockwendel</td><td>verrutscht oder gebrochen → Kardiologie</td></tr></table>
 <p class="kt"><b>Merke:</b> Die Carina ist die Landmarke: Tubus 3–5 cm darüber, ZVK-Spitze etwa auf ihrer Höhe.</p>

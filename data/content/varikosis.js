@@ -17,8 +17,8 @@ STUDY_CONTENT.add({
 <li><b>Chronisch-venöse Insuffizienz (CVI):</b> Der gestaute Abfluss hat Gewebe und Haut geschädigt: Ödem, braune Haut, zuletzt das offene Bein (<b>Ulcus cruris venosum</b>).</li></ul>
 <p class="kt"><b>Merke:</b> Varikosis = kranke Vene. CVI = kranke Haut durch den dauerhaft hohen Venendruck.</p>` },
     { h: '2. Grundlagen', html: `<table><tr><th>Vene</th><th>Verlauf</th><th>Nachbarnerv</th></tr>
-<tr><td><b>V. saphena magna</b></td><td>Innenknöchel → Innenseite des Beins → Leiste, mündet in die V. femoralis</td><td>N. saphenus</td></tr>
-<tr><td><b>V. saphena parva</b></td><td>Außenknöchel → Wade → Kniekehle, mündet in die V. poplitea</td><td>N. suralis</td></tr>
+<tr><td><b>V. saphena magna</b></td><td>Innenknöchel (Malleolus medialis) → Innenseite des Beins → Leiste, mündet in die V. femoralis</td><td>N. saphenus</td></tr>
+<tr><td><b>V. saphena parva</b></td><td>Außenknöchel (Malleolus lateralis) → Wade → Kniekehle (Fossa poplitea), mündet in die V. poplitea</td><td>N. suralis</td></tr>
 <tr><td><b>Perforansvenen</b></td><td>Verbinden oberflächliche und tiefe Venen durch die Faszie</td><td>–</td></tr></table>
 <ul><li>Etwa 90 % des Blutes fließen über die <b>tiefen</b> Venen ab. Darum darf man eine kranke oberflächliche Vene ausschalten.</li>
 <li>Die <b>Wadenmuskelpumpe</b> drückt das Blut beim Gehen nach oben, die <b>Klappen</b> verhindern den Rückfluss.</li>
@@ -60,8 +60,8 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Immer nach früherer Thrombose fragen. Die Antwort entscheidet, ob die Varizen entfernt werden dürfen.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Im Stehen ansehen:</b> Schuhe, Socken und Hose aus, beide Beine von vorn und hinten. Im Liegen laufen Varizen leer und werden übersehen.</li>
 <li><b>Haut prüfen:</b> Knöchel, Innenseite des Unterschenkels, Fußrand. Braune Flecken, Ekzem, weiße Narben, Ulkus?</li>
-<li><b>Tasten:</b> Daumen 10 Sekunden auf das Schienbein drücken. Bleibt eine Delle, ist es ein Ödem. Harter, schmerzhafter Strang: Varikophlebitis.</li>
-<li><b>Pulsstatus</b> an Leiste, Kniekehle, Innenknöchel und Fußrücken, weil Kompression bei schlechter arterieller Durchblutung gefährlich ist.</li>
+<li><b>Tasten:</b> Daumen 10 Sekunden auf das Schienbein (Tibia) drücken. Bleibt eine Delle, ist es ein Ödem. Harter, schmerzhafter Strang: Varikophlebitis.</li>
+<li><b>Pulsstatus</b> an Leiste, Kniekehle (Fossa poplitea), Innenknöchel (Malleolus medialis) und Fußrücken, weil Kompression bei schlechter arterieller Durchblutung gefährlich ist.</li>
 <li><b>Ulkus beschreiben:</b> Ort, Größe in cm, Rand, Grund, Sekret, Schmerz; Foto mit Einverständnis.</li></ol>
 <p><b>Für die Prüfung:</b> zwei alte Tests mit Stauschlauch, heute durch Ultraschall ersetzt.</p>
 <table><tr><th>Test</th><th>So geht es</th><th>Krankhaft</th></tr>
@@ -77,8 +77,8 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Keine Kompression ohne Pulse (oder ABI), kein Eingriff ohne Duplexsonographie.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<p>Zuerst das Ulkus am Bein, danach das dicke Bein:</p>
 <table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th><th>Nächster Schritt</th></tr>
-<tr><td><b>Venöses Ulkus</b></td><td>Oberhalb des Innenknöchels, flach, nässend, unregelmäßig, meist wenig Schmerz, braune Haut</td><td>ABI, Duplex, Kompression</td></tr>
-<tr><td><b>Arterielles Ulkus</b></td><td>Zehen, Fußrand, Außenknöchel; wie ausgestanzt, trocken, sehr schmerzhaft, Pulse fehlen</td><td>Gefäßchirurgie, Revaskularisation</td></tr>
+<tr><td><b>Venöses Ulkus</b></td><td>Oberhalb des Innenknöchels (Malleolus medialis), flach, nässend, unregelmäßig, meist wenig Schmerz, braune Haut</td><td>ABI, Duplex, Kompression</td></tr>
+<tr><td><b>Arterielles Ulkus</b></td><td>Zehen, Fußrand, Außenknöchel (Malleolus lateralis); wie ausgestanzt, trocken, sehr schmerzhaft, Pulse fehlen</td><td>Gefäßchirurgie, Revaskularisation</td></tr>
 <tr><td><b>Diabetisches Fußulkus</b></td><td>Fußsohle an Druckstellen, schmerzlos, Haut warm</td><td>Druckentlastung, Monofilament</td></tr>
 <tr><td><b>Hautkrebs im Ulkus</b></td><td>Heilt trotz Therapie nicht, wulstiger Rand</td><td>Biopsie</td></tr>
 <tr><td><b>TVT</b></td><td>Schwellung über Stunden bis Tage, einseitig</td><td>Wells-Score, Ultraschall</td></tr>
@@ -124,7 +124,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Blutende Krampfader: hinlegen, hochlagern, drücken. Nie abbinden.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → primär oder sekundär → Untersuchung im Stehen → Pulse, ABI → Duplex → CEAP → Kompression → Eingriff bei offenen tiefen Venen → Komplikationen.</p>
 <ul><li>„Warum vor dem Stripping die tiefen Venen prüfen?“ – Sind sie verschlossen, sind die Varizen der letzte Abfluss.</li>
-<li>„Wo liegt das venöse Ulkus und warum?“ – Oberhalb des Innenknöchels, dort ist der Druck über die Perforansvenen am höchsten.</li>
+<li>„Wo liegt das venöse Ulkus und warum?“ – Oberhalb des Innenknöchels (Malleolus medialis), dort ist der Druck über die Perforansvenen am höchsten.</li>
 <li>„Welche Nerven sind gefährdet?“ – Magna: N. saphenus. Parva: N. suralis.</li></ul>
 <p><b>Häufige Fehler:</b> im Liegen untersuchen, Pulse vergessen, Trendelenburg und Perthes vertauschen, Blutung abbinden.</p>
 <p class="kt"><b>Merke:</b> Stehen → Pulse → Duplex → Kompression → Reflux ausschalten.</p>` },
@@ -172,7 +172,7 @@ STUDY_CONTENT.add({
     { h: 'Prüfungsfalle', points: [
       'Vor Kompression immer Pulse/ABI – Kompression bei kritischer pAVK kann eine Nekrose verursachen',
       'Vor Stripping/Ablation die tiefen Venen prüfen – bei Verschluss sind die Varizen der einzige Abfluss',
-      'Ulkus am Innenknöchel = venös, schmerzarm; Ulkus lateral/akral und schmerzhaft = arteriell („A wie Au“)'
+      'Ulkus am Innenknöchel (Malleolus medialis) = venös, schmerzarm; Ulkus lateral/akral und schmerzhaft = arteriell („A wie Au“)'
     ] }
   ],
   updates: [
@@ -291,7 +291,7 @@ STUDY_CONTENT.add({
     { q: 'Ein Patient hat ein Ulkus oberhalb des Innenknöchels. Wie behandeln Sie es?', a: 'Ich gehe von einem Ulcus cruris venosum aus, schließe aber mit Pulsstatus und Knöchel-Arm-Index eine arterielle Komponente aus. Grundlage der Therapie ist die Kompression, da sie die venöse Hypertonie senkt. Lokal führe ich eine phasengerechte, feuchte Wundbehandlung mit Débridement durch. Liegt ein behandelbarer oberflächlicher Reflux vor, wird er ausgeschaltet, was die Abheilung beschleunigt und Rezidive senkt. Heilt das Ulkus trotz adäquater Therapie nicht ab, entnehme ich eine Biopsie, um ein Malignom auszuschließen.' },
     { q: 'Welche Komplikationen hat eine Varikosis?', a: 'Die wichtigste chronische Komplikation ist die chronisch-venöse Insuffizienz mit Ödem, Hyperpigmentierung, Dermatoliposklerose und schließlich dem Ulcus cruris venosum. Akut kann eine Varikophlebitis auftreten, die sich in das tiefe System fortsetzen und zu Thrombose und Lungenembolie führen kann. Dünnwandige Varizen können spontan oder nach Bagatelltrauma stark bluten; dann helfen Hochlagern und Kompression. Daneben gibt es die Stauungsdermatitis mit Ekzem.' },
     { q: 'Zeigen und erklären Sie den Trendelenburg- und den Perthes-Test.', a: 'Beim Trendelenburg-Test lagere ich das Bein hoch, streiche die Venen aus, staue am Oberschenkel und lasse den Patienten aufstehen. Füllen sich die Varizen trotz Stau rasch, sind die Perforansvenen undicht. Füllen sie sich erst nach dem Lösen schnell von oben, ist die Mündungsklappe undicht. Beim Perthes-Test staue ich im Stehen und lasse den Patienten gehen. Leeren sich die Varizen nicht, sind die tiefen Venen nicht durchgängig. Heute entscheidet die Duplexsonographie, weil sie genauer ist.' },
-    { q: 'Wie klären Sie eine Patientin über das Stripping der V. saphena magna auf?', a: 'Ich erkläre zuerst den Grund: Die Vene ist undicht, das Blut staut sich und schädigt auf Dauer die Haut. Dann beschreibe ich den Eingriff: Über einen Schnitt in der Leiste wird die Vene an der Mündung unterbunden und der kranke Abschnitt herausgezogen. Das Blut fließt danach über die gesunden tiefen Venen ab. Als Risiken nenne ich Bluterguss, Infektion, Lymphfistel, Taubheit am Innenknöchel, Thrombose, Lungenembolie und Rückfall. Ich nenne auch die Alternativen Kompression, Laser oder Radiofrequenz und Sklerosierung. Das Gespräch führe ich spätestens am Vortag, frage nach offenen Punkten und dokumentiere es.' },
+    { q: 'Wie klären Sie eine Patientin über das Stripping der V. saphena magna auf?', a: 'Ich erkläre zuerst den Grund: Die Vene ist undicht, das Blut staut sich und schädigt auf Dauer die Haut. Dann beschreibe ich den Eingriff: Über einen Schnitt in der Leiste wird die Vene an der Mündung unterbunden und der kranke Abschnitt herausgezogen. Das Blut fließt danach über die gesunden tiefen Venen ab. Als Risiken nenne ich Bluterguss, Infektion, Lymphfistel, Taubheit am Innenknöchel (Malleolus medialis), Thrombose, Lungenembolie und Rückfall. Ich nenne auch die Alternativen Kompression, Laser oder Radiofrequenz und Sklerosierung. Das Gespräch führe ich spätestens am Vortag, frage nach offenen Punkten und dokumentiere es.' },
     { q: 'Wann ist eine Kompressionstherapie gefährlich, und wie schützen Sie den Patienten?', a: 'Gefährlich ist sie bei fortgeschrittener pAVK, weil der äußere Druck die letzte Durchblutung abdrücken kann. Auch bei dekompensierter Herzinsuffizienz, septischer Phlebitis und Phlegmasia coerulea dolens komprimiere ich nicht. Vorher taste ich die Fußpulse und messe bei Unsicherheit den Knöchel-Arm-Index. Grenzwerte sind ein Index unter 0,5 oder ein Knöcheldruck unter 60 mmHg. Bei Neuropathie polstere ich Knochenvorsprünge und kontrolliere die Haut engmaschig. Bei Schmerz, Blässe oder Taubheit muss der Verband sofort ab.' }
   ],
   mcqs: [

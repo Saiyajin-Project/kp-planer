@@ -11,20 +11,20 @@ STUDY_CONTENT.add({
   sources: ['Amboss-Zusammenfassung S. 474–475', 'Lernkarten S. 219–221', '444 S. 659–660', 'Lehrbuch KP Medizin S. 84, 280–281', 'BMJ 2019 und RODEO-Studie 2021 (Zusammenfassungen)'],
   lecture: [
     { h: '1. Einführung', html: `<p>Eine Frau übersieht die Bordsteinkante und knickt um. Der Knöchel ist dick. Ist nur ein Band gezerrt, oder ist die ganze Gelenkgabel auseinandergewichen? Diese Frage entscheidet über Schiene oder Operation.</p>
-<p>Bei der <b>Sprunggelenksfraktur</b> bricht die Knöchelgabel: Außenknöchel, Innenknöchel oder hintere Schienbeinkante. Sie ist einer der häufigsten Brüche am Bein.</p>
+<p>Bei der <b>Sprunggelenksfraktur</b> bricht die Knöchelgabel: Außenknöchel (Malleolus lateralis), Innenknöchel (Malleolus medialis) oder hintere Schienbeinkante. Sie ist einer der häufigsten Brüche am Bein.</p>
 <p>Wichtig ist sie, weil das ganze Körpergewicht auf einer kleinen Gelenkfläche steht. Schon eine kleine Verschiebung führt später zu Arthrose.</p>
 <p class="kt"><b>Merke:</b> Die Hauptfrage lautet nicht „gebrochen oder nicht?“, sondern „Ist die Gabel stabil?“. Davon hängt die Therapie ab.</p>` },
     { h: '2. Grundlagen', html: `<p>Das <b>obere Sprunggelenk</b> (OSG) besteht aus drei Knochen: Schienbein (Tibia), Wadenbein (Fibula) und Sprungbein (Talus). Innen- und Außenknöchel halten den Talus wie eine Zange.</p>
 <table><tr><th>Struktur</th><th>Aufgabe</th><th>Bei Verletzung</th></tr>
 <tr><td><b>Syndesmose</b></td><td>hält Tibia und Fibula zusammen</td><td>Die Gabel wird zu weit.</td></tr>
-<tr><td><b>Lig. deltoideum</b> (innen)</td><td>hält den Talus am Innenknöchel</td><td>Der Talus rutscht nach außen.</td></tr>
+<tr><td><b>Lig. deltoideum</b> (innen)</td><td>hält den Talus am Innenknöchel (Malleolus medialis)</td><td>Der Talus rutscht nach außen.</td></tr>
 <tr><td><b>Außenbänder</b></td><td>bremsen das Umknicken</td><td>Verstauchung oder Bandriss</td></tr>
 <tr><td><b>Membrana interossea</b></td><td>verbindet beide Knochen bis zum Knie</td><td>reißt bei hoher Fibulafraktur ein</td></tr>
 <tr><td><b>hintere Schienbeinkante</b></td><td>hier setzt die Syndesmose hinten an</td><td>bricht als Volkmann-Dreieck ab</td></tr></table>
 <p><b>Denken Sie an einen Ring:</b> Bricht er an einer Stelle, bleibt er meist stabil. Bricht oder reißt er an zwei Stellen, weicht der Talus aus.</p>
 <p class="kt"><b>Merke:</b> Tibia, Fibula und Talus bilden das OSG, die Syndesmose hält die Gabel. Außen und innen verletzt heißt instabil.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Der Fuß steht fest, der Körper dreht oder kippt weiter. Der Talus drückt wie ein Keil gegen die Knöchel, bis Knochen oder Bänder nachgeben.</p>
-<p><b>Einteilung nach Weber:</b> Wo bricht das Wadenbein im Vergleich zur Syndesmose?</p>
+<p><b>Einteilung nach Weber:</b> Wo bricht das Wadenbein (Fibula) im Vergleich zur Syndesmose?</p>
 <table><tr><th>Weber</th><th>Höhe</th><th>Syndesmose</th><th>Typischer Unfall</th></tr>
 <tr><td><b>A</b></td><td>darunter</td><td>intakt</td><td>Umknicken nach außen (Supination und Adduktion)</td></tr>
 <tr><td><b>B</b></td><td>auf Höhe</td><td>etwa jede zweite verletzt</td><td>Supination mit Außenrotation, häufigste Form</td></tr>
@@ -35,8 +35,8 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum</th></tr>
 <tr><td>Schwellung und Bluterguss am Knöchel</td><td>Knochen und Bänder bluten direkt unter der Haut.</td></tr>
 <tr><td>Auftreten nicht möglich</td><td>Das Gewicht drückt die Gabel auseinander.</td></tr>
-<tr><td>Schmerz auch innen</td><td>Innenknöchel oder Lig. deltoideum verletzt</td></tr>
-<tr><td>Schmerz oben am Wadenbein</td><td>Maisonneuve-Fraktur</td></tr>
+<tr><td>Schmerz auch innen</td><td>Innenknöchel (Malleolus medialis) oder Lig. deltoideum verletzt</td></tr>
+<tr><td>Schmerz oben am Wadenbein (Fibula)</td><td>Maisonneuve-Fraktur</td></tr>
 <tr><td>Fuß seitlich versetzt</td><td>Luxationsfraktur</td></tr>
 <tr><td>weiße, gespannte Haut</td><td>Knochen drückt von innen, Hautnekrose droht</td></tr></table>
 <p class="kt"><b>Merke:</b> Steht der Fuß schief und ist die Haut weiß gespannt, zählt jede Minute: einrichten, bevor die Haut abstirbt.</p>` },
@@ -51,15 +51,15 @@ STUDY_CONTENT.add({
 <tr><td>„Hatten Sie schon eine Thrombose?“</td><td>hohes Thromboserisiko</td></tr>
 <tr><td>„Wann haben Sie zuletzt gegessen? Allergien? Tetanusimpfung?“</td><td>Operation, Antibiotikum, Wunde</td></tr></table>
 <p class="kt"><b>Merke:</b> Drei Fragen vergisst man leicht: Schmerz innen, Schmerz am Knie, Diabetes.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ansehen:</b> Fehlstellung, Wunde, weiße Haut, Spannungsblasen.</li><li><b>pDMS:</b> Fußpulse, Zehen bewegen, Gefühl an Fußrücken, Sohle und Fußrändern.</li><li><b>Knochen tasten:</b> beide Knöchel hinten und an der Spitze, Syndesmose vorn, Basis Metatarsale V.</li><li><b>Ganzes Wadenbein</b> bis zum Köpfchen abtasten.</li><li><b>Frick-Test:</b> Fuß heben und nach außen drehen. Schmerz über der Syndesmose spricht für ihre Verletzung. Nicht bei Fehlstellung oder sichtbarem Bruch.</li><li><b>Achillessehne:</b> Lücke tastbar? Wade drücken: Der Fuß muss sich senken (Thompson-Test).</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ansehen:</b> Fehlstellung, Wunde, weiße Haut, Spannungsblasen.</li><li><b>pDMS:</b> Fußpulse, Zehen bewegen, Gefühl an Fußrücken, Sohle und Fußrändern.</li><li><b>Knochen tasten:</b> beide Knöchel hinten und an der Spitze, Syndesmose vorn, Basis Metatarsale V.</li><li><b>Ganzes Wadenbein</b> (Fibula) bis zum Köpfchen abtasten.</li><li><b>Frick-Test:</b> Fuß heben und nach außen drehen. Schmerz über der Syndesmose spricht für ihre Verletzung. Nicht bei Fehlstellung oder sichtbarem Bruch.</li><li><b>Achillessehne:</b> Lücke tastbar? Wade drücken: Der Fuß muss sich senken (Thompson-Test).</li></ol>
 <p><b>Ottawa Ankle Rules:</b> Bei Knöchelschmerz röntgen Sie, wenn mindestens eines zutrifft:</p>
 <ul><li>Druckschmerz an Hinterkante oder Spitze eines Knöchels (untere 6 cm),</li><li>vier Schritte waren weder nach dem Unfall noch in der Notaufnahme möglich.</li></ul>
 <p>Die Regel gilt nicht sicher bei Betrunkenen, Bewusstseinsstörung oder tauben Füßen. Dann röntgen Sie eher.</p>
 <p class="kt"><b>Merke:</b> Immer das ganze Wadenbein und die Basis des fünften Mittelfußknochens tasten.</p>
 <p class="kt"><b>Merke:</b> Druckschmerz am Knochen oder keine vier Schritte: röntgen.</p>` },
-    { h: '7. Diagnostik', html: `<p><b>Röntgen OSG in zwei Ebenen:</b> seitlich und von vorn mit etwa 20° Innenrotation (Mortise-Aufnahme). So liegt der Außenknöchel nicht über dem Gelenkspalt.</p>
+    { h: '7. Diagnostik', html: `<p><b>Röntgen OSG in zwei Ebenen:</b> seitlich und von vorn mit etwa 20° Innenrotation (Mortise-Aufnahme). So liegt der Außenknöchel (Malleolus lateralis) nicht über dem Gelenkspalt.</p>
 <p><b>So befunden Sie Schritt für Schritt:</b></p>
-<ol><li>Fibula: Bruch unter, auf oder über der Syndesmose?</li><li>Innenknöchel gebrochen?</li><li>Hintere Schienbeinkante im seitlichen Bild gebrochen?</li><li>Gelenkspalt rundum gleich breit? Innen über etwa 4 mm und breiter als oben spricht für Instabilität.</li><li>Talus mittig? Knorpelstück abgesprengt?</li></ol>
+<ol><li>Fibula: Bruch unter, auf oder über der Syndesmose?</li><li>Innenknöchel (Malleolus medialis) gebrochen?</li><li>Hintere Schienbeinkante im seitlichen Bild gebrochen?</li><li>Gelenkspalt rundum gleich breit? Innen über etwa 4 mm und breiter als oben spricht für Instabilität.</li><li>Talus mittig? Knorpelstück abgesprengt?</li></ol>
 <table><tr><th>Zusätzlich</th><th>Wann und warum</th></tr>
 <tr><td><b>Unterschenkel mit Knie</b></td><td>Schmerz an der oberen Fibula oder Spalt innen zu weit ohne Knöchelbruch</td></tr>
 <tr><td><b>Röntgen im Stehen</b></td><td>isolierte Weber B: Bleibt die Gabel unter Belastung normal?</td></tr>
@@ -71,7 +71,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Bei isolierter Weber-B-Fraktur zeigt das Röntgen unter Belastung, ob die Gabel hält.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
 <tr><td><b>Sprunggelenksfraktur</b></td><td>Druckschmerz am Knochen, Bruchlinie</td></tr>
-<tr><td><b>Außenbandriss</b></td><td>Schmerz vor und unter dem Außenknöchel, Röntgen normal</td></tr>
+<tr><td><b>Außenbandriss</b></td><td>Schmerz vor und unter dem Außenknöchel (Malleolus lateralis), Röntgen normal</td></tr>
 <tr><td><b>Syndesmosenriss ohne Bruch</b></td><td>Schmerz vorn über dem Gelenk, Frick-Test positiv, MRT</td></tr>
 <tr><td><b>Maisonneuve-Fraktur</b></td><td>Schmerz am Knöchel und am Wadenbeinköpfchen</td></tr>
 <tr><td><b>Pilon-tibiale-Fraktur</b></td><td>Sturz aus der Höhe, tragende Fläche der Tibia zerstört</td></tr>
@@ -91,7 +91,7 @@ STUDY_CONTENT.add({
 <tr><td></td><td>zwei oder drei Knöchel gebrochen, Luxation, offen</td></tr></table>
 <p><b>Ohne Operation:</b> Gips oder Orthese in Neutralstellung etwa 6 Wochen, meist mit Belastung nach Schmerz. Bei stabiler Weber B reichten in einer Studie auch 3 Wochen.</p>
 <p><b>Operation:</b></p>
-<ul><li><b>Außenknöchel:</b> Zugschraube und Platte. Die Länge muss stimmen, sonst passt die Gabel nicht.</li><li><b>Innenknöchel:</b> Schrauben oder Zuggurtung.</li><li><b>Volkmann-Dreieck:</b> verschrauben, wenn es groß oder für das Gelenk wichtig ist.</li><li><b>Syndesmose:</b> im OP mit dem Haken testen. Instabil: Stellschraube oder Fadenanker-System.</li></ul>
+<ul><li><b>Außenknöchel (Malleolus lateralis):</b> Zugschraube und Platte. Die Länge muss stimmen, sonst passt die Gabel nicht.</li><li><b>Innenknöchel (Malleolus medialis):</b> Schrauben oder Zuggurtung.</li><li><b>Volkmann-Dreieck:</b> verschrauben, wenn es groß oder für das Gelenk wichtig ist.</li><li><b>Syndesmose:</b> im OP mit dem Haken testen. Instabil: Stellschraube oder Fadenanker-System.</li></ul>
 <p><b>Wann operieren?</b> In den ersten 6–8 Stunden oder nach Abschwellen, oft nach 5–10 Tagen. Zeichen: Die Haut bildet wieder Falten. Bei Trümmern und schlechter Haut zuerst Fixateur externe.</p>
 <p><b>Danach:</b> Teilbelastung etwa 15–20 kg, solange der Operateur es vorgibt.</p>
 <p><b>Thromboseprophylaxe</b> bei mittlerem oder hohem Risiko, z. B. Enoxaparin 4.000 IE s. c. einmal täglich. Nach Operation mit Entlastung bis zur Vollbelastung. Vorher Blutung, Nierenfunktion und frühere Heparin-Thrombozytopenie prüfen.</p>
@@ -141,7 +141,7 @@ STUDY_CONTENT.add({
     { h: 'Therapie', points: [
       'Sofort: Luxationsfraktur am Unfallort/in der Notaufnahme grob reponieren (Längszug) und schienen – Haut- und Gefäßschaden; offene Wunde steril abdecken, Tetanus, Antibiose',
       'Konservativ: stabile Frakturen – nicht dislozierte Weber A, isolierte Weber B mit stabiler Gabel (unauffälliger medialer Gelenkspalt, auch unter Belastung): Unterschenkelgips/-orthese (z. B. Walker) in Neutralstellung ca. 6 Wochen, meist mit schmerzadaptierter Belastung',
-      'Operativ (offene Reposition und interne Fixation): dislozierte oder instabile Frakturen, Weber C, bi-/trimalleolär, Luxationsfraktur – Fibula mit Zugschraube und Platte (Drittelrohr-/winkelstabile Platte), Innenknöchel mit Zugschrauben/Zuggurtung',
+      'Operativ (offene Reposition und interne Fixation): dislozierte oder instabile Frakturen, Weber C, bi-/trimalleolär, Luxationsfraktur – Fibula mit Zugschraube und Platte (Drittelrohr-/winkelstabile Platte), Innenknöchel (Malleolus medialis) mit Zugschrauben/Zuggurtung',
       'Syndesmose: nach Fibulaosteosynthese intraoperativ prüfen (Haken-/Cotton-Test); bei Instabilität Stellschraube (Teilbelastung, Entfernung nach ca. 6–8 Wochen) oder dynamisches Fadenanker-System; größeres/gelenkrelevantes Volkmann-Fragment verschrauben',
       'OP-Zeitpunkt: früh (innerhalb von ca. 6–8 h) vor der Schwellung oder nach Abschwellung (Hautfältelung wieder sichtbar, oft 5–10 Tage); massiver Weichteilschaden/Trümmerbruch → zweizeitig mit Fixateur externe',
       'Nachbehandlung: Hochlagerung, nach Osteosynthese meist Teilbelastung (ca. 15–20 kg, mit Stellschraube bis zur Entfernung), Physiotherapie, Thromboseprophylaxe (NMH) bis Gips oder Orthese ab ist bzw. bis zur Vollbelastung, Röntgenkontrollen; Diabetes/Polyneuropathie → vorsichtige Belastung (Charcot-Gefahr)'
@@ -232,7 +232,7 @@ STUDY_CONTENT.add({
     { q: 'Was tun Sie sofort bei einer Luxationsfraktur des oberen Sprunggelenks (OSG)?', a: 'Grobe Reposition durch Längszug und Schienung (Hautnekrose vermeiden).' },
     { q: 'Woran erkennt man, dass eine geschwollene Sprunggelenksfraktur operiert werden kann?', a: 'Wenn die Haut wieder Fältelung zeigt (oft nach 5–10 Tagen).' },
     { q: 'Welche Knochen müssen Sie bei jedem Sprunggelenkstrauma zusätzlich zu den Knöcheln abtasten?', a: 'Die gesamte Fibula bis zum Köpfchen (Maisonneuve-Fraktur) und die Basis des Metatarsale V.' },
-    { q: 'Welches Röntgenzeichen spricht für eine instabile Malleolengabel am Sprunggelenk?', a: 'Erweiterter medialer Gelenkspalt (medial clear space) zwischen Innenknöchel und Talus.' },
+    { q: 'Welches Röntgenzeichen spricht für eine instabile Malleolengabel am Sprunggelenk?', a: 'Erweiterter medialer Gelenkspalt (medial clear space) zwischen Innenknöchel (Malleolus medialis) und Talus.' },
     { q: 'Welche Bänder stabilisieren das OSG?', a: 'Lateral Lig. fibulotalare anterius/posterius und Lig. fibulocalcaneare, medial Lig. deltoideum; Tibia und Fibula hält die Syndesmose zusammen.' },
     { q: 'Wie behandelt man eine nicht verschobene Weber-A-Fraktur?', a: 'Unterschenkelgips/Orthese in Neutralstellung ca. 6 Wochen.' },
     { q: 'Welche drei Knochen bilden das obere Sprunggelenk?', a: 'Tibia, Fibula und Talus.' },

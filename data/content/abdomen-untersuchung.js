@@ -38,7 +38,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Einverständnis, leere Blase, angewinkelte Beine, warme Hände, schmerzhafte Stelle zuletzt.</p>` },
     { h: '4. Leitsymptome des Bauches', html: `<table><tr><th>Beschwerde</th><th>Was passiert?</th><th>Worauf achten?</th></tr>
 <tr><td>Kolik (wellenförmig)</td><td>Hohlorgan zieht sich gegen ein Hindernis zusammen</td><td>Unruhe, klingende Darmgeräusche, Nierenlager, Murphy-Zeichen</td></tr>
-<tr><td>Dauerschmerz, schlimmer bei Bewegung</td><td>Äußeres Bauchfell gereizt</td><td>Abwehrspannung, Loslassschmerz</td></tr>
+<tr><td>Dauerschmerz, schlimmer bei Bewegung</td><td>Äußeres Bauchfell (Peritoneum) gereizt</td><td>Abwehrspannung, Loslassschmerz</td></tr>
 <tr><td>Kein Stuhl, keine Winde, Erbrechen</td><td><b>Ileus</b>: Darminhalt steht</td><td>Blähbauch, Narben, <b>alle Bruchpforten</b>, rektal</td></tr>
 <tr><td>Gelbe Augen, dunkler Urin, heller Stuhl</td><td>Bilirubin staut sich</td><td>Leberrand, Gallenblase, Leberhautzeichen</td></tr>
 <tr><td>Bauch wird dicker</td><td>Fünf F: Fett, Flüssigkeit, Flatus, Fäzes, Fetus; Tumor, volle Blase</td><td>Flankendämpfung, Tympanie, Resistenz</td></tr>
@@ -80,7 +80,7 @@ STUDY_CONTENT.add({
 <tr><td>„Totenstille“</td><td>Paralytischer Ileus, Peritonitis, später mechanischer Ileus</td></tr>
 <tr><td>Peritonismus an einer Stelle</td><td>Lokale Entzündung, z. B. Appendizitis</td></tr>
 <tr><td>Ganzer Bauch bretthart</td><td>Diffuse Peritonitis, Perforation</td></tr>
-<tr><td>Prall-teigig (Gummibauch)</td><td>Pankreatitis: Entzündung liegt hinter dem Bauchfell</td></tr>
+<tr><td>Prall-teigig (Gummibauch)</td><td>Pankreatitis: Entzündung liegt hinter dem Bauchfell (Peritoneum)</td></tr>
 <tr><td><b>Carnett-Zeichen:</b> Druckschmerz beim Kopfheben stärker</td><td>Ursache in der Bauchwand</td></tr>
 <tr><td>Leber weich, schmerzhaft / hart, knotig</td><td>Hepatitis, Rückstau / Zirrhose, Metastasen</td></tr>
 <tr><td>Tastbare Milz</td><td>Portale Hypertension, Mononukleose, Leukämie, Lymphom</td></tr>
@@ -90,10 +90,10 @@ STUDY_CONTENT.add({
 <li><b>Courvoisier-Zeichen:</b> Ein Tumor verschließt den Gallengang langsam, die Gallenblase dehnt sich schmerzlos. Bei Steinen ist sie meist narbig geschrumpft und kann das nicht.</li></ul>
 <p>Bei Appendizitis sind oft nicht alle Zeichen vorhanden:</p>
 <table><tr><th>Appendizitiszeichen</th><th>So prüfen Sie</th></tr>
-<tr><td>McBurney-Punkt</td><td>Linie rechter vorderer Darmbeinstachel–Nabel, äußeres Drittel drücken</td></tr>
-<tr><td>Lanz-Punkt</td><td>Linie zwischen beiden Darmbeinstacheln, rechter Drittelpunkt</td></tr>
+<tr><td>McBurney-Punkt</td><td>Linie rechte Spina iliaca anterior superior (SIAS, vorderer oberer Darmbeinstachel)–Nabel, äußeres Drittel drücken</td></tr>
+<tr><td>Lanz-Punkt</td><td>Linie zwischen beiden Spinae iliacae anteriores superiores, rechter Drittelpunkt</td></tr>
 <tr><td>Blumberg-Zeichen</td><td>Links eindrücken, loslassen: Schmerz rechts</td></tr>
-<tr><td>Rovsing-Zeichen</td><td>Dickdarm Richtung Zökum ausstreichen: Schmerz rechts</td></tr>
+<tr><td>Rovsing-Zeichen</td><td>Dickdarm (Kolon) Richtung Zökum ausstreichen: Schmerz rechts</td></tr>
 <tr><td>Psoaszeichen</td><td>Rechtes Bein gegen Widerstand heben (retrozökale Lage)</td></tr>
 <tr><td>Baldwin-Zeichen</td><td>Gehobenes rechtes Bein fallen lassen: Flankenschmerz (retrozökale Lage)</td></tr>
 <tr><td>Douglas-Schmerz</td><td>Schmerz vorn oben bei der DRU</td></tr></table>
@@ -104,7 +104,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Murphy:</b> Schmerz stoppt Einatmung, Cholezystitis</td><td><b>Courvoisier:</b> pralle, schmerzlose Gallenblase, Ikterus, Tumorverdacht</td></tr>
 <tr><td><b>Aszites:</b> Flanken gedämpft, Dämpfung wandert</td><td><b>Meteorismus</b> (Luft): überall tympanitisch. <b>Adipositas:</b> Nabel eingezogen</td></tr>
 <tr><td><b>Milz:</b> atemverschieblich, kein Spalt zum Rippenbogen, gedämpft</td><td><b>Linke Niere:</b> von hinten und vorn tastbar, darüber Tympanie</td></tr>
-<tr><td><b>Leistenhernie:</b> oberhalb des Leistenbandes, meist Männer</td><td><b>Schenkelhernie:</b> unterhalb, ältere Frauen, klemmt häufig ein</td></tr>
+<tr><td><b>Leistenhernie:</b> oberhalb des Leistenbandes (Lig. inguinale), meist Männer</td><td><b>Schenkelhernie:</b> unterhalb, ältere Frauen, klemmt häufig ein</td></tr>
 <tr><td><b>Indirekte Leistenhernie:</b> seitlich der Vasa epigastrica inferiora, Anprall Fingerspitze</td><td><b>Direkte:</b> innen davon, Anprall Fingerbeere, erworben</td></tr>
 <tr><td><b>Bauchursache:</b> passender Tastbefund</td><td><b>Hinterwandinfarkt, Pneumonie:</b> Bauch meist weich; EKG, Troponin, Lunge abhören</td></tr>
 <tr><td><b>Volle Blase:</b> nach Entleerung weg</td><td><b>Tumor, Schwangerschaft:</b> bleibt; Schwangerschaftstest</td></tr></table>
@@ -192,7 +192,7 @@ STUDY_CONTENT.add({
       'DRU: Linksseitenlage mit angezogenen Beinen (alternativ Steinschnittlage); Inspektion (Fisteln, Hämorrhoiden, Fissuren), Sphinktertonus, Prostata, Raumforderungen, Douglas-Schmerz, Blut am Fingerling; Lageangabe nach der Uhr in Steinschnittlage (12 Uhr = Richtung Skrotum/Symphyse)',
       'Leistenhernie im Stehen: Inspektion beim Husten/Pressen; Kleinfinger über die Skrotalhaut in den äußeren Leistenring, Patient husten lassen',
       'Indirekte Hernie: Anprall an der Fingerspitze (Bruchpforte lateral der Vasa epigastrica inferiora, innerer Leistenring, oft angeboren) · direkte Hernie: Anprall an der Fingerbeere (medial der epigastrischen Gefäße, Hinterwand, erworben)',
-      'Schenkelhernie: Vorwölbung unterhalb des Leistenbandes, medial der Femoralgefäße, v. a. ältere Frauen; hohes Inkarzerationsrisiko',
+      'Schenkelhernie: Vorwölbung unterhalb des Leistenbandes (Lig. inguinale), medial der Femoralgefäße, v. a. ältere Frauen; hohes Inkarzerationsrisiko',
       'Inkarzeration: schmerzhafte, nicht reponible, ggf. gerötete Vorwölbung + Ileuszeichen → Notfall-OP'
     ] },
     { h: 'Normalbefund & Prüfungsfalle', points: [
@@ -232,7 +232,7 @@ STUDY_CONTENT.add({
     'Courvoisier-Zeichen': 'Prall tastbare, nicht schmerzhafte Gallenblase mit Ikterus. Spricht für einen langsamen Tumorverschluss unterhalb der Gallenblase, nicht für Steine.',
     'Splenomegalie': 'Vergrößerte Milz. Normal ist sie nicht tastbar; ist sie tastbar, ist sie mindestens auf das Doppelte vergrößert.',
     'McBurney-Punkt': 'Druckpunkt im rechten Unterbauch über der typischen Lage des Wurmfortsatzes.',
-    'Lanz-Punkt': 'Weiterer Druckpunkt der Appendizitis auf der Linie zwischen beiden vorderen Darmbeinstacheln.',
+    'Lanz-Punkt': 'Weiterer Druckpunkt der Appendizitis auf der Linie zwischen beiden Spinae iliacae anteriores superiores (vordere obere Darmbeinstacheln).',
     'Blumberg': 'Kontralateraler Loslassschmerz: Beim Loslassen links bewegt sich das Bauchfell auch rechts, und dort schmerzt die entzündete Stelle.',
     'Rovsing': 'Schmerz rechts, wenn man den Dickdarm von links nach rechts Richtung Blinddarm ausstreicht. Die verdrängte Luft dehnt den entzündeten Bereich.',
     'retrograden Ausstreichen': 'Ausstreichen gegen die normale Transportrichtung des Darms, also vom Colon descendens zurück zum Zökum.',
@@ -280,7 +280,8 @@ STUDY_CONTENT.add({
     'Triage': 'Erste Einschätzung in der Notaufnahme, wer wie schnell einen Arzt braucht.',
     'Metamizol': 'Schmerz- und Fiebermittel, wirkt auch krampflösend. In Deutschland sehr gebräuchlich; seltene, gefährliche Nebenwirkung ist die Agranulozytose.',
     'Agranulozytose': 'Fast völliges Fehlen der neutrophilen Granulozyten. Warnzeichen: Fieber, Halsschmerzen, wunde Mundschleimhaut – Mittel absetzen, sofort Blutbild.',
-    'Piritramid': 'Starkes Opioid zum Spritzen, in deutschen Kliniken oft nach Operationen und in der Notaufnahme verwendet.'
+    'Piritramid': 'Starkes Opioid zum Spritzen, in deutschen Kliniken oft nach Operationen und in der Notaufnahme verwendet.',
+    'SIAS': 'Abkürzung für Spina iliaca anterior superior, den vorderen oberen Darmbeinstachel. Das ist der harte Knochenvorsprung vorn seitlich am Becken, den man gut tasten kann.'
   },
   flashcards: [
     { q: 'In welcher Reihenfolge wird das Abdomen untersucht?', a: 'Inspektion – Auskultation – Perkussion – Palpation.' },

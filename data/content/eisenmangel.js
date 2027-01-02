@@ -55,7 +55,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Immer fragen nach: Teerstuhl, Gewichtsverlust, Regelblutung, Schmerzmitteln, Blutverdünnern, Magenoperation, Ernährung.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<table><tr><th>Was und wie</th><th>Bedeutung</th></tr>
 <tr><td>Zuerst Puls, Blutdruck, Atemfrequenz, SpO₂</td><td>Tachykardie und niedriger Druck: akute Blutung möglich</td></tr>
-<tr><td>Unteres Augenlid herunterziehen, Bindehaut ansehen</td><td>blass = Anämie, auch bei dunkler Haut erkennbar</td></tr>
+<tr><td>Unteres Augenlid herunterziehen, Bindehaut (Konjunktiva) ansehen</td><td>blass = Anämie, auch bei dunkler Haut erkennbar</td></tr>
 <tr><td>Mund und Zunge mit Lampe, Nägel von der Seite</td><td>Rhagaden, glatte Zunge, Löffelnägel</td></tr>
 <tr><td>Herz abhören</td><td>leises Systolikum, weil dünneres Blut schneller fließt</td></tr>
 <tr><td>Bauch tasten, Lymphknoten prüfen</td><td>Resistenz oder Druckschmerz: Tumor, Ulkus</td></tr>

@@ -70,7 +70,7 @@ STUDY_CONTENT.add({
 <li><b>Beklopfen:</b> hypersonorer Klopfschall, tiefe Lungengrenzen – die Lunge ist überbläht.</li>
 <li><b>Abhören:</b> verlängerte Ausatmung, beidseits Giemen und Brummen. Im Intervall kräftig ausatmen lassen, dann hört man es manchmal.</li>
 <li><b>Seitenvergleich:</b> einseitig leise → Pneumothorax. Knistern unter der Halshaut → Luft im Mediastinum.</li>
-<li><b>Hals und Haut:</b> Stridor beim <i>Einatmen</i> → Kehlkopf; Quaddeln mit Blutdruckabfall → Anaphylaxie.</li></ul>
+<li><b>Hals und Haut:</b> Stridor beim <i>Einatmen</i> → Kehlkopf (Larynx); Quaddeln mit Blutdruckabfall → Anaphylaxie.</li></ul>
 <p><b>Dokumentation:</b> „AF 28/min, spricht in Satzteilen. Pulmo: hypersonorer KS bds., verlängertes Exspirium, ubiquitäres Giemen, AG seitengleich.“</p>
 <p class="kt"><b>Merke:</b> Spricht der Patient keine ganzen Sätze, ist der Anfall mindestens schwer. Ein normaler Befund im Intervall schließt Asthma nicht aus.</p>` },
     { h: '7. Diagnostik', html: `<p>Asthma braucht zwei Bausteine: typische Anamnese <b>und</b> objektiven Nachweis. Warum? Sonst inhalieren Menschen mit Herzinsuffizienz oder Kehlkopfproblem jahrelang unnötig Kortison.</p>
@@ -91,7 +91,7 @@ STUDY_CONTENT.add({
 <tr><td>Anaphylaxie</td><td>zusätzlich Haut oder Kreislauf → Adrenalin i.m.</td></tr>
 <tr><td>Hyperventilation</td><td>Kribbeln, Pfötchenstellung, Lunge frei, SpO₂ normal</td></tr>
 <tr><td>Husten anderer Ursache</td><td>ACE-Hemmer, Reflux, Postnasal-Drip, nach Infekt (→ Thema Akute Bronchitis)</td></tr></table>
-<p class="kt"><b>Merke:</b> Pfeifen beim Ausatmen + reversibel + jung = Asthma. Beim Einatmen = Kehlkopf. Einseitig = Fremdkörper, Tumor, Pneumothorax. Haut + Kreislauf = Anaphylaxie.</p>` },
+<p class="kt"><b>Merke:</b> Pfeifen beim Ausatmen + reversibel + jung = Asthma. Beim Einatmen = Kehlkopf (Larynx). Einseitig = Fremdkörper, Tumor, Pneumothorax. Haut + Kreislauf = Anaphylaxie.</p>` },
     { h: '9. Therapie', html: `<p><b>Zwei Arten von Sprays:</b> Das Notfallspray (SABA, Salbutamol) löst in Minuten den Krampf. Das Dauerspray (ICS, Budesonid) dämpft über Tage bis Wochen die Entzündung – täglich, auch wenn es gut geht.</p>
 <table><tr><th>Stufe</th><th>Erwachsene, NVL 2024</th></tr>
 <tr><td>1</td><td>nur bei Bedarf: ICS niedrig/Formoterol (oder SABA)</td></tr>

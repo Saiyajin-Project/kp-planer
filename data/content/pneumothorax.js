@@ -25,7 +25,7 @@ STUDY_CONTENT.add({
 <ul><li><b>Oberrand der unteren Rippe:</b> Hier einstechen, weil Vene, Arterie und Nerv am Unterrand jeder Rippe laufen.</li>
 <li><b>Rippen zählen:</b> Am <b>Angulus sterni</b> (Knick am Brustbein) setzt die 2. Rippe an. Darunter liegt der 2. Interkostalraum (ICR).</li>
 <li><b>Sicheres Dreieck:</b> zwischen M. latissimus dorsi, M. pectoralis major und einer Linie auf Höhe der Brustwarze (4.–5. ICR). Dort liegen keine großen Gefäße.</li>
-<li><b>2. ICR:</b> nie medial der Medioklavikularlinie (MCL) stechen, weil neben dem Brustbein die A. thoracica interna läuft.</li></ul>
+<li><b>2. ICR:</b> nie medial der Medioklavikularlinie (MCL) stechen, weil neben dem Brustbein (Sternum) die A. thoracica interna läuft.</li></ul>
 <p class="kt"><b>Merke:</b> Immer am Oberrand der Rippe einstechen, Drainagen im sicheren Dreieck.</p>` },
     { h: '3. Krankheitsverständnis', html: `<table><tr><th>Form</th><th>Ursache</th><th>Bedeutung</th></tr>
 <tr><td><b>Primärer Spontanpneumothorax (PSP)</b></td><td>Kleine Blasen (Blebs, Bullae) an der Lungenspitze platzen; meist junger, großer, schlanker Raucher</td><td>Gute Reserve; Rezidiv bei 20–30 %</td></tr>
@@ -42,7 +42,7 @@ STUDY_CONTENT.add({
 <p>Besonders gefährdet sind Beatmete, weil das Gerät bei jedem Hub Luft durch das Leck presst.</p>
 <p class="kt"><b>Merke:</b> Ventil → Überdruck → abgedrückte Hohlvenen → Schock. Volumen allein hilft nicht, nur Entlastung.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
-<tr><td>Plötzlicher, einseitiger, stechender Schmerz beim Einatmen, oft in Ruhe</td><td>Gereiztes Rippenfell</td></tr>
+<tr><td>Plötzlicher, einseitiger, stechender Schmerz beim Einatmen, oft in Ruhe</td><td>Gereiztes Rippenfell (Pleura parietalis)</td></tr>
 <tr><td>Atemnot, schnelle Atmung</td><td>Ein Teil der Lunge fällt aus</td></tr>
 <tr><td>Herzrasen, evtl. Zyanose</td><td>Sauerstoffmangel, Schmerz, Angst</td></tr>
 <tr><td>Knistern unter der Haut (Hautemphysem)</td><td>Luft tritt ins Unterhautgewebe</td></tr></table>
@@ -52,7 +52,7 @@ STUDY_CONTENT.add({
 <li>Tachykardie und <b>Hypotonie</b> bis zum Schock</li>
 <li><b>gestaute Halsvenen</b> (können bei Blutverlust fehlen)</li>
 <li>einseitig fehlendes Atemgeräusch, hypersonorer Klopfschall</li>
-<li>Luftröhre zur gesunden Seite verschoben: ein <b>Spätzeichen</b>, nicht darauf warten</li>
+<li>Luftröhre (Trachea) zur gesunden Seite verschoben: ein <b>Spätzeichen</b>, nicht darauf warten</li>
 <li>unter Beatmung: plötzlich steigender Beatmungsdruck</li></ul>
 <p class="kt"><b>Merke:</b> Atemnot + Hypotonie + gestaute Halsvenen + einseitig kein Atemgeräusch = Spannung, bis das Gegenteil bewiesen ist.</p>` },
     { h: '5. Anamnese', html: `<p>Bei schwerer Atemnot nur das Nötigste fragen und zuerst handeln.</p>
@@ -88,7 +88,7 @@ STUDY_CONTENT.add({
 <tr><td><b>EKG</b></td><td>Bei jedem akuten Thoraxschmerz: Herzinfarkt ausschließen</td></tr>
 <tr><td><b>Blutgasanalyse (BGA)</b></td><td>Bei SpO₂ &lt; 92 %, SSP, COPD. Steigendes paCO₂ = Erschöpfung: Oberarzt, Intensivstation erwägen</td></tr>
 <tr><td><b>Labor</b></td><td>Blutbild, Gerinnung (INR, PTT), Kreatinin vor jeder Drainage; im Notfall nicht darauf warten</td></tr></table>
-<ul><li><b>Zeichen der Spannung im Bild:</b> Mediastinum zur Gegenseite verschoben, Zwerchfell tief, Rippenzwischenräume weit.</li>
+<ul><li><b>Zeichen der Spannung im Bild:</b> Mediastinum zur Gegenseite verschoben, Zwerchfell (Diaphragma) tief, Rippenzwischenräume weit.</li>
 <li><b>Größe:</b> Abstand Lunge–Brustwand in cm messen. „Groß“ heißt britisch ≥ 2 cm auf Hilushöhe, amerikanisch ≥ 3 cm an der Spitze.</li>
 <li><b>Falle Hautfalte:</b> Außerhalb der Linie sieht man noch Gefäße.</li>
 <li><b>Falle Bulla:</b> Ihre Grenze ist zur Brustwand hin konkav. Im Zweifel CT, denn eine Drainage in eine Bulla ist gefährlich.</li></ul>
@@ -126,7 +126,7 @@ STUDY_CONTENT.add({
 <li><b>Ort:</b> 4.–5. ICR, vordere bis mittlere Axillarlinie (Bülau-Position). Steril abdecken.</li>
 <li><b>Betäuben</b> bis zur Pleura parietalis, vorher aspirieren. Lidocain 1 % höchstens 20 ml (200 mg) ohne Adrenalin.</li>
 <li><b>Hautschnitt</b> 2–3 cm am Oberrand der unteren Rippe, dann <b>stumpf</b> bis in den Pleuraraum.</li>
-<li><b>Finger</b> eintasten: Verwachsungen? Zwerchfell zu nah?</li>
+<li><b>Finger</b> eintasten: Verwachsungen? Zwerchfell (Diaphragma) zu nah?</li>
 <li><b>Schlauch ohne Trokar</b> (spitzer Metallstab) einführen: Luft nach vorn-oben, Flüssigkeit nach hinten-unten. Alle Löcher liegen im Thorax.</li>
 <li><b>Wasserschloss</b> anschließen, annähen, Tabaksbeutel- oder U-Naht vorlegen. Röntgen, Protokoll.</li></ol>
 <p>Kleine Drainagen (Seldinger-Technik über Draht) schmerzen weniger, verstopfen aber leichter.</p>
@@ -330,7 +330,7 @@ STUDY_CONTENT.add({
     { q: 'Ein 22-jähriger schlanker Raucher hat seit 2 Stunden stechende Schmerzen rechts thorakal und leichte Atemnot. Was vermuten Sie und wie gehen Sie vor?', a: 'Ich vermute einen primären Spontanpneumothorax. Ich erhebe die Vitalparameter und untersuche: typisch sind hypersonorer Klopfschall und abgeschwächtes Atemgeräusch rechts. Zur Sicherung mache ich ein Röntgen-Thorax p. a. im Stehen, alternativ eine Thoraxsonographie. Bei kleinem, kaum symptomatischem Befund reichen Sauerstoff, Analgesie und Verlaufskontrolle; ist er groß oder symptomatisch, führe ich eine Nadelaspiration oder eine kleinlumige Thoraxdrainage durch. Außerdem empfehle ich dringend einen Rauchstopp und kläre über das Rezidivrisiko auf.' },
     { q: 'Nach Anlage eines Subclavia-ZVK fällt die Sättigung, der Blutdruck sinkt, die Halsvenen sind gestaut. Was tun Sie?', a: 'Das spricht für einen iatrogenen Spannungspneumothorax. Das ist eine klinische Diagnose, ich warte nicht auf ein Röntgenbild. Ich rufe Hilfe, gebe hochdosiert Sauerstoff und entlaste sofort mit einer großlumigen Kanüle im 2. ICR in der Medioklavikularlinie oder im 4./5. ICR in der vorderen Axillarlinie am Rippenoberrand. Anschließend lege ich eine Thoraxdrainage und kontrolliere die Lage radiologisch.' },
     { q: 'Wie legen Sie eine Thoraxdrainage?', a: 'Nach Aufklärung, Lagerung mit erhobenem Arm und sonographischer Kontrolle wähle ich den 4. oder 5. ICR zwischen vorderer und mittlerer Axillarlinie. Unter sterilen Bedingungen und Lokalanästhesie inzidiere ich die Haut, präpariere stumpf über den Rippenoberrand und eröffne die Pleura stumpf, dann taste ich mit dem Finger auf Adhäsionen. Die Drainage wird ohne Trokar eingeführt, bei Luft nach apikal, bei Flüssigkeit nach dorsokaudal, angenäht und an ein Wasserschloss angeschlossen; Sog nehme ich nur bei anhaltendem Leck oder fehlender Entfaltung. Die Lage kontrolliere ich mit einem Röntgen-Thorax.' },
-    { q: 'Wie klären Sie einen Patienten über eine Thoraxdrainage auf?', a: 'Ich erkläre in einfachen Worten, dass sich Luft zwischen Lunge und Brustwand gesammelt hat und die Lunge deshalb zusammengefallen ist. In örtlicher Betäubung lege ich seitlich zwischen zwei Rippen einen Schlauch ein, über den die Luft abfließt, damit sich die Lunge wieder entfaltet. Als Alternativen nenne ich Beobachten oder eine einmalige Nadelabsaugung. Risiken sind Schmerzen, Blutungen, Infektionen, Verletzung von Lunge, Zwerchfell, Leber oder Milz, eine Fehllage mit Neuanlage, Hautemphysem und ein Lungenödem bei zu schneller Entfaltung. Ich beantworte Fragen, lasse den Bogen unterschreiben und gebe dem Patienten eine Kopie.' },
+    { q: 'Wie klären Sie einen Patienten über eine Thoraxdrainage auf?', a: 'Ich erkläre in einfachen Worten, dass sich Luft zwischen Lunge und Brustwand gesammelt hat und die Lunge deshalb zusammengefallen ist. In örtlicher Betäubung lege ich seitlich zwischen zwei Rippen einen Schlauch ein, über den die Luft abfließt, damit sich die Lunge wieder entfaltet. Als Alternativen nenne ich Beobachten oder eine einmalige Nadelabsaugung. Risiken sind Schmerzen, Blutungen, Infektionen, Verletzung von Lunge, Zwerchfell (Diaphragma), Leber oder Milz, eine Fehllage mit Neuanlage, Hautemphysem und ein Lungenödem bei zu schneller Entfaltung. Ich beantworte Fragen, lasse den Bogen unterschreiben und gebe dem Patienten eine Kopie.' },
     { q: 'Die Thoraxdrainage Ihres Patienten blubbert seit fünf Tagen bei jedem Atemzug. Wie gehen Sie vor?', a: 'Das ist ein persistierendes Luftleck, die Lungenfistel schließt sich nicht von selbst. Ich prüfe zuerst, ob das System dicht ist und die Seitenlöcher im Thorax liegen, und kontrolliere die Entfaltung im Röntgen. Ich klemme die Drainage auf keinen Fall ab, weil sonst ein Spannungspneumothorax droht. Ich bespreche den Patienten mit dem Oberarzt und melde ein Konsil bei der Thoraxchirurgie an, weil ein Luftleck über drei bis fünf Tage eine Indikation zur VATS mit Pleurodese ist. Ist der Patient nicht operabel, kommt eine Eigenblut- oder Talkum-Pleurodese über die Drainage infrage.' },
     { q: 'Ein 68-jähriger COPD-Patient hat plötzlich starke Atemnot; im Röntgen zeigt sich nur ein kleiner Pneumothorax rechts. Wie gehen Sie vor?', a: 'Es handelt sich um einen sekundären Spontanpneumothorax. Auch ein kleiner Befund ist hier gefährlich, weil die vorgeschädigte Lunge keine Reserve hat. Ich gebe Sauerstoff mit einem Zielbereich von 88 bis 92 Prozent, mache eine Blutgasanalyse wegen der Gefahr der Hyperkapnie und informiere den Oberarzt. Der Patient bekommt in der Regel eine kleinlumige Thoraxdrainage und wird stationär überwacht. Wegen des hohen Rezidivrisikos bespreche ich früh eine Rezidivprophylaxe mit der Thoraxchirurgie und empfehle den Rauchstopp.' }
   ],

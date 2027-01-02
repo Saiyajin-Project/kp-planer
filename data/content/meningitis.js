@@ -64,7 +64,7 @@ STUDY_CONTENT.add({
 <li><b>Brudzinski:</b> Beim Kopfbeugen zieht er die Beine an. <b>Kernig:</b> Hüfte und Knie gebeugt, das Strecken des Knies schmerzt.</li>
 <li><b>Haut:</b> ganz entkleiden, auch Füße, Gesäß und Bindehäute ansehen. Glas aufdrücken: Petechien bleiben sichtbar.</li>
 <li><b>Herdzeichen:</b> Sprache, Gesicht, Arme, Beine, Augenbewegungen, Hören.</li>
-<li><b>Ausgangsherd:</b> Trommelfell, Knochen hinter dem Ohr, Nebenhöhlen und Lunge untersuchen.</li></ol>
+<li><b>Ausgangsherd:</b> Trommelfell (Membrana tympani), Knochen hinter dem Ohr, Nebenhöhlen und Lunge untersuchen.</li></ol>
 <p class="kt"><b>Merke:</b> Drei Befunde bestimmen den Weg: Bewusstsein, Herdzeichen, Anfall. Ist einer davon auffällig, kommt das CT vor der Punktion.</p>
 <p class="kt"><b>Merke:</b> Brudzinski und Kernig sind selten positiv. Ein negativer Test schließt nichts aus.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Blut sofort:</b> zwei Paar Blutkulturen, Blutbild, C-reaktives Protein (CRP), Procalcitonin, Glukose, Laktat, Gerinnung, Nieren- und Leberwerte.</p>

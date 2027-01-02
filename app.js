@@ -420,6 +420,8 @@ function cardIds(uid) { const k = canon(uid), c = CONTENT[k]; return c && c.flas
 // Anki-Karten (privat, aus Ankizin/Ankiphil, nur KP-Themen; nie in der Freunde-Version):  <thema>:a<notiz>_<lücke>
 const ANKI = {};
 function ankiIds(uid) { const k = canon(uid), a = ANKI[k]; return a && !PUBLIC && S.settings.anki !== false ? a.filter(c => !c.d).map(c => k + ':a' + c.id) : []; }
+// weggelassene Anki-Karten (Feld d, tools/anki_doppelt.js) stehen bei der Karte, die stattdessen läuft
+const ankiMehr = cid => PUBLIC || S.settings.anki === false ? [] : Object.values(ANKI).flatMap(a => a.filter(c => c.d === cid)).map(c => c.a);
 function pruefIds(uid) { const k = canon(uid), c = CONTENT[k]; return c && c.pruefung ? c.pruefung.map((_, i) => k + ':p' + i) : []; }
 function cardData(cid) {
   const am = /^(.*):a(\d+_\d+)$/.exec(cid);
@@ -605,6 +607,20 @@ function ohneDoppelte(ids, rec) {
   for (const id of ids) { const g = GRUPPE[id], l = (rec[id] || {}).last || ''; if (g != null && (!best[g] || l > best[g][0])) best[g] = [l, id]; }
   return ids.filter(id => GRUPPE[id] == null || best[GRUPPE[id]][1] === id);
 }
+// Prüfungsplan: neue Fragen in der Reihenfolge wichtig (Stufe 1, 2, Rest), dann zuletzt gelerntes Thema zuerst
+function fragenRang(uid) {
+  const pp = S.settings.pruefplan, id = UNIT_ITEM[uid];
+  return (pp && pp.stufe[id] || 9) * 1e5 + diffDays((S.units[id] || {}).studied || '2000-01-01', today());
+}
+// So viele neue Fragen pro Tag braucht es, damit alle Fragen der wichtigen Themen bis zum Termin drankommen (nie unter der Einstellung)
+function neuProTag(art) {
+  const pp = S.settings.pruefplan, tage = S.settings.examDate ? diffDays(today(), S.settings.examDate) : 0, isP = art === 'pruefung';
+  const min = isP ? S.settings.newPruefPerDay : 0;
+  if (!pp || tage <= 0) return min;
+  const units = itemUnits(activeItems().map(i => i.id).filter(id => pp.stufe[id]));
+  const offen = isP ? ohneDoppelte(uniqCanon(units).flatMap(pruefIds), S.cards).filter(id => !S.cards[id]) : allMcqs(units).filter(x => !S.mcq[x.id]);
+  return Math.max(min, Math.ceil(offen.length / tage));
+}
 function dueOf(kind, limitNew) {
   const t = today(), due = [], fresh = [], freshAnki = [], isP = kind === 'pruefung', ids = isP ? pruefIds : cardIds;
   const units = uniqCanon(itemUnits(studiedIds())), eine = new Set(ohneDoppelte(units.flatMap(ids), S.cards));
@@ -613,10 +629,11 @@ function dueOf(kind, limitNew) {
     const wichtig = new Set((ANKI[canon(uid)] || []).filter(c => c.y).map(c => canon(uid) + ':a' + c.id));
     if (!isP) ankiIds(uid).forEach(cid => { const c = S.cards[cid]; if (!c) freshAnki.push([cid, wichtig.has(cid) ? 0 : 1, freshAnki.length]); else if (!c.due || c.due <= t) due.push(cid); });
   }
+  if (isP && S.settings.pruefplan) fresh.sort((a, b) => fragenRang(a.split(':')[0]) - fragenRang(b.split(':')[0]));
   // neue Karten: erst die eigenen der Themenpakete, dann Anki (prüfungsrelevante zuerst)
   freshAnki.sort((a, b) => a[1] - b[1] || a[2] - b[2]); fresh.push(...freshAnki.map(x => x[0]));
   const introducedToday = Object.entries(S.cards).filter(([k, c]) => c.firstSeen === t && (isP ? k.includes(':p') : /:[fa]/.test(k))).length;
-  const lim = limitNew == null ? (kind === 'pruefung' ? S.settings.newPruefPerDay : S.settings.newCardsPerDay) : limitNew;
+  const lim = limitNew == null ? (isP ? neuProTag('pruefung') : S.settings.newCardsPerDay) : limitNew;
   const room = Math.max(0, lim - introducedToday);
   return { due, fresh: fresh.slice(0, room), totalFresh: fresh.length };
 }
@@ -627,11 +644,16 @@ function allMcqs(unitIds) {
   const eine = new Set(ohneDoppelte(out.map(x => x.id), S.mcq));
   return out.filter(x => eine.has(x.id));
 }
-// fällige MCQs der gelernten Themen: falsch beantwortete zuerst, dann am längsten fällige, dann neue
+// fällige MCQs der gelernten Themen: falsch beantwortete zuerst, dann am längsten fällige, dann neue.
+// Mit Prüfungsplan abwechselnd Wiederholung und neu, sonst kämen vor lauter Wiederholungen keine neuen wichtigen Fragen dran
 function dueMcqs() {
   const t = today(), key = r => !r ? '2' : (r.lastOk ? '1' : '0') + mcqDue(r);
-  return shuffle(allMcqs(itemUnits(studiedIds()))).filter(x => !S.mcq[x.id] || mcqDue(S.mcq[x.id]) <= t)
+  const l = shuffle(allMcqs(itemUnits(studiedIds()))).filter(x => !S.mcq[x.id] || mcqDue(S.mcq[x.id]) <= t)
     .sort((a, b) => key(S.mcq[a.id]).localeCompare(key(S.mcq[b.id])));
+  if (!S.settings.pruefplan) return l;
+  const alt = l.filter(x => S.mcq[x.id]), neu = l.filter(x => !S.mcq[x.id]).sort((a, b) => fragenRang(a.uid) - fragenRang(b.uid)), out = [];
+  for (let i = 0; i < Math.max(alt.length, neu.length); i++) { if (alt[i]) out.push(alt[i]); if (neu[i]) out.push(neu[i]); }
+  return out;
 }
 
 // ---------- Lernreihenfolge: Kapitel für Kapitel ----------
@@ -697,6 +719,10 @@ function zahlenAuffrischen(d) {
     else if (x.k === 'mcq') x.jetzt = Math.min(x.n, dueMcqs().length);
   }
 }
+// MCQs eines Tages: Platz nach Lernzeit, in den letzten 14 Tagen vor dem Termin doppelt so viel
+function mcqAnzahl(cap, date) {
+  return Math.min(Math.max(S.settings.mcqPerDay, 2 * neuProTag('mcq')), Math.max(5, Math.floor(cap * (nurWiederholen(date) ? 0.25 : 0.12) / 1.5)));
+}
 function buildPlan(date) {
   const cap = capacity(date), tasks = [];
   let used = 0;
@@ -712,7 +738,7 @@ function buildPlan(date) {
   used += revUsed;
   for (const k of ['cards', 'pruefung']) { const f = faellig(k, cap); if (f.n && cap > 0) { tasks.push({ k, type: k, ...f }); used += f.min; } }
   const pool = dueMcqs();
-  if (pool.length && cap > 0) { const n = Math.min(pool.length, S.settings.mcqPerDay, Math.max(5, Math.floor(cap * 0.12 / 1.5))); tasks.push({ k: 'mcq', type: 'mcq', n, min: Math.round(n * 1.5) }); used += Math.round(n * 1.5); }
+  if (pool.length && cap > 0) { const n = Math.min(pool.length, mcqAnzahl(cap, date)); tasks.push({ k: 'mcq', type: 'mcq', n, min: Math.round(n * 1.5) }); used += Math.round(n * 1.5); }
   if (cap > 0 && !ende) pickNew(sequence(), 0, cap - used, cap).picked.forEach(it => tasks.push({ k: 'new:' + it.id, type: 'new', id: it.id, min: itemMinutes(it) }));
   return { cap, tasks, built: new Date().toISOString(), remainingDue: Math.max(0, due.length - tasks.filter(t => t.type === 'rev').length) };
 }
@@ -1069,10 +1095,10 @@ function taskRow(x) {
     title = `<b>Karteikarten</b> · ${n_(x.n, 'Karte', 'Karten')}`; meta = `~${x.min} Min.`;
     act = start(x.n);
   } else if (x.type === 'pruefung') {
-    title = `<b>Prüferfragen</b> · ${n_(x.n, 'Frage', 'Fragen')} laut beantworten`; meta = `~${x.min} Min. · antworte laut wie in der Prüfung, dann Musterantwort aufdecken`;
+    title = `<b>Prüferfragen</b> · ${n_(x.n, 'Frage', 'Fragen')} laut beantworten`; meta = `~${x.min} Min. · ${S.settings.pruefplan ? 'wichtige Prüfungsthemen zuerst, ' : ''}antworte laut wie in der Prüfung, dann Musterantwort aufdecken`;
     act = start(x.n);
   } else if (x.type === 'mcq') {
-    title = `<b>MCQs</b> · ${x.jetzt ?? x.n} Fragen aus gelernten Themen`; meta = `~${x.min} Min. · schwache und falsch beantwortete Fragen zuerst`;
+    title = `<b>MCQs</b> · ${x.jetzt ?? x.n} Fragen aus gelernten Themen`; meta = `~${x.min} Min. · ${S.settings.pruefplan ? 'Fehler und neue Fragen aus wichtigen Prüfungsthemen zuerst' : 'schwache und falsch beantwortete Fragen zuerst'}`;
     act = start(x.jetzt ?? x.n);
   }
   return `<div class="task ${done ? 'done' : ''}"><input type="checkbox" data-k="${esc(x.k)}" ${done ? 'checked' : ''} title="Als erledigt markieren">
@@ -1562,11 +1588,12 @@ function vCards(m, kind) {
   }
   const cid = s.list[s.i], card = cardData(cid);
   if (!card) { s.list.splice(s.i, 1); return vCards(m, kind); }
+  const ohne = x => x.replace(/<[^>]*>/g, ''), mehr = [...new Map(ankiMehr(cid).map(x => [ohne(x), x]))].filter(([t]) => t !== ohne(card.a)).map(([, x]) => x);
   const rec = S.cards[cid], nexts = nextStates(rec || {}, cid), rated = s.graded[s.i], shown = s.show || !!rated;
   const open = s.list.findIndex((_, i) => !s.graded[i]), last = s.i === s.list.length - 1;
   m.innerHTML = `<h1>${title}</h1><p class="sub">${esc(s.label)} · ${s.i + 1} von ${s.list.length} ${rec ? '' : '<span class="tag new">neu</span>'}${s.i >= s.base ? '<span class="tag late">Wiederholung</span>' : ''}</p>
   ${stripH}
-  <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div><div class="small muted" style="margin-bottom:.5rem">Thema: ${itemName(card.uid)}</div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
+  <div class="card flash ${rated ? 'seen' : ''}" id="fc" style="max-width:var(--readw);margin:0 auto 1rem"><div><div class="small muted" style="margin-bottom:.5rem">Thema: ${itemName(card.uid)}</div>${isP ? '<span class="tag">Prüfer fragt:</span> ' : ''}${card.anki ? '<span class="tag">Anki</span> ' : ''}${card.q}</div>${shown ? `<div class="a">${card.a}${card.ref ? `<div class="ref">${esc(card.ref)}</div>` : ''}${mehr.length ? `<details class="mehr"><summary>Mehr aus Anki (${mehr.length})</summary><ul>${mehr.map(x => `<li>${x}</li>`).join('')}</ul></details>` : ''}</div>` : `<div class="small muted" style="margin-top:18px">${isP ? 'Antworte laut in ganzen Sätzen, dann klicken oder Leertaste' : 'Antwort überlegen, dann klicken oder Leertaste'}</div>`}</div>
   <div class="row rates">${rated ? `<span class="rated r${rated}">Bewertet mit <b>${RATE[rated]}</b></span>`
     : shown ? [[1, 'bad'], [2, ''], [3, 'ok'], [4, 'primary']].map(([q, c]) => `<button class="btn ${c}" data-q="${q}">${RATE[q]} <span class="small">${ivlText(nexts[q])}</span></button>`).join('') : `<button class="btn primary" id="flip">${isP ? 'Musterantwort zeigen' : 'Antwort zeigen'}</button>`}</div>
   ${stepRow(s.i > 0, !last || open < 0, last && open < 0 ? 'Fertig' : 'Weiter', rated && open >= 0 ? `Weiter bei ${open + 1}` : '')}
@@ -1702,6 +1729,7 @@ function startQuiz(list, label, daily) {
   quiz.order = quiz.list.map(it => optionOrder(it.q, shuffle));
 }
 function mcqHome(m) {
+  const runde = Math.max(S.settings.mcqPerDay, mcqAnzahl(capacity(today()), today()));
   const studied = dueMcqs(), all = allMcqs(Object.keys(CONTENT));
   const wrong = all.filter(x => S.mcq[x.id] && !S.mcq[x.id].lastOk);
   const chs = CHAPTERS.filter(c => c.items.some(it => itemPacks(it).some(p => (p.mcqs || []).length)));
@@ -1709,13 +1737,13 @@ function mcqHome(m) {
   m.innerHTML = `<h1>MCQs</h1><p class="sub">${all.length} Fragen vorhanden · ${attempted.length} bearbeitet${acc != null ? ` · Trefferquote ${acc} %` : ''}. Lösung und Erklärung zu jeder Option erscheinen erst nach deiner Wahl.</p>
   ${lastQuiz && lastQuiz.i < lastQuiz.list.length ? `<div class="card row" style="justify-content:space-between"><span><b>Runde fortsetzen</b><span class="small muted" style="display:block">${esc(lastQuiz.label)} · Frage ${lastQuiz.i + 1} von ${lastQuiz.list.length}</span></span><button class="btn primary" id="cont">Fortsetzen</button></div>` : ''}
   <div class="grid g2">
-    <div class="card"><b>Tagesrunde</b><p class="small muted">${studied.length ? 'Heute fällige Fragen aus gelernten Themen, falsch beantwortete zuerst.' : 'Heute ist keine Frage fällig.'}</p><button class="btn primary" id="d" ${studied.length ? '' : 'disabled'}>Starten (${Math.min(studied.length, S.settings.mcqPerDay)})</button></div>
+    <div class="card"><b>Tagesrunde</b><p class="small muted">${studied.length ? 'Heute fällige Fragen aus gelernten Themen, falsch beantwortete zuerst.' : 'Heute ist keine Frage fällig.'}</p><button class="btn primary" id="d" ${studied.length ? '' : 'disabled'}>Starten (${Math.min(studied.length, runde)})</button></div>
     <div class="card"><b>Fehler wiederholen</b><p class="small muted">Fragen, deren letzte Antwort falsch war.</p><button class="btn" id="w" ${wrong.length ? '' : 'disabled'}>Starten (${wrong.length})</button></div>
     <div class="card"><b>Gemischter Test</b><p class="small muted">Zufällige Mischung aus allen Themen mit Fragen.</p><div class="row"><input type="number" id="en" value="50" min="5" style="width:80px"><button class="btn" id="e" ${all.length ? '' : 'disabled'}>Starten</button></div></div>
     <div class="card"><b>Nach Kapitel</b><div class="row" style="margin-top:6px">${chs.map(c => `<button class="btn small" data-c="${c.id}">${chIcon(c.id, 14)}${esc(c.title)}</button>`).join('') || '<span class="muted small">Noch keine Fragenpakete.</span>'}</div></div>
   </div>`;
   if ($('#cont')) $('#cont').onclick = () => { quiz = lastQuiz; go('mcq'); };
-  $('#d').onclick = () => { startQuiz(pickDaily(S.settings.mcqPerDay), 'Tagesrunde', true); go('mcq'); };
+  $('#d').onclick = () => { startQuiz(pickDaily(runde), 'Tagesrunde', true); go('mcq'); };
   $('#w').onclick = () => { startQuiz(wrong, 'Fehler wiederholen', false); go('mcq'); };
   $('#e').onclick = () => { startQuiz(shuffle(all).slice(0, +$('#en').value || 50), 'Gemischter Test', false); go('mcq'); };
   m.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { const c = CHAPTER[b.dataset.c]; startQuiz(allMcqs(c.items.flatMap(it => it.units)), c.title, false); go('mcq'); });
@@ -1887,10 +1915,10 @@ function vSettings(m) {
   <div class="card"><h2 style="margin-top:0">Umfang</h2><div class="row">
     <label class="small">Minuten pro neuem Thema<br><input type="number" id="ut" value="${st.unitMin.theory}" style="width:90px"></label>
     <label class="small">pro Wiederholung<br><input type="number" id="rm" value="${st.reviewMin}" style="width:90px"></label>
-    <label class="small">MCQs pro Tag<br><input type="number" id="mq" value="${st.mcqPerDay}" style="width:90px"></label>
+    <label class="small">MCQs pro Tag${st.pruefplan ? ' (mindestens)' : ''}<br><input type="number" id="mq" value="${st.mcqPerDay}" style="width:90px"></label>
     <label class="small">Neue Karteikarten pro Tag<br><input type="number" id="nc" value="${st.newCardsPerDay}" style="width:90px"></label>
     ${!PUBLIC && Object.keys(ANKI).length ? `<label class="small" title="Nur Karten zu den KP-Themen; zählen zu den neuen Karteikarten pro Tag"><input type="checkbox" id="ankiOn" ${st.anki !== false ? 'checked' : ''}> Anki-Karten mitlernen (Ankizin, Ankiphil: ${Object.values(ANKI).reduce((a, x) => a + x.length, 0)} Karten)</label>` : ''}
-    <label class="small">Neue Prüferfragen pro Tag<br><input type="number" id="np" value="${st.newPruefPerDay}" style="width:90px"></label>
+    <label class="small">Neue Prüferfragen pro Tag${st.pruefplan ? ' (mindestens)' : ''}<br><input type="number" id="np" value="${st.newPruefPerDay}" style="width:90px"></label>
     <label class="small">Simulation (Min.)<br><input type="number" id="sm" value="${st.simMin}" style="width:90px"></label></div></div>
   <div class="card"><h2 style="margin-top:0">Fächer im Plan</h2>${TRACKS.map(s => `<label class="row"><input type="checkbox" data-subj="${esc(s)}" ${st.disabledSubjects.includes(s) ? '' : 'checked'}> ${esc(s)} <span class="small muted">(${ITEMS.filter(it => it.track === s).length} Themen)</span></label>`).join('')}</div>
   <div class="card"><h2 style="margin-top:0">Gemeldete Fehler</h2>${reps.length ? reps.map(([id, r]) => `<label class="row" style="align-items:flex-start;padding:.3rem 0;border-top:1px dashed var(--line)"><input type="checkbox" data-rep="${id}" ${r.done ? 'checked' : ''}> <span><b>${itemName(r.uid)}</b> <span class="small muted">${fmtDate(r.date)}${r.done ? ' · bearbeitet' : ''}</span><br>${esc(r.text)}</span></label>`).join('') : '<p class="small muted">Noch keine Meldungen. Im Thema gibt es dafür den Knopf „Fehler melden“.</p>'}</div>

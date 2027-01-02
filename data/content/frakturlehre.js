@@ -68,7 +68,7 @@ STUDY_CONTENT.add({
     { h: '7. Diagnostik', html: `<p><b>1. Röntgen in zwei Ebenen mit beiden Nachbargelenken.</b> Sie ordnen es an, nachdem das Schmerzmittel wirkt und die Schiene sitzt. Eine Ebene reicht nicht: Von vorn kann ein verschobener Bruch gerade aussehen.</p>
 <p><b>Darauf achten Sie im Bild:</b> dunkle Linie, Stufe in der Kortikalis, gestörte Bälkchen, verdichtete Spongiosa bei Stauchung, einzelne Fragmente.</p>
 <p><b>2. CT:</b> bei Gelenkbeteiligung, Becken, Wirbelsäule oder unklarem Röntgen. Es zeigt Stufen im Gelenk und hilft bei der OP-Planung.</p>
-<p><b>3. MRT:</b> Röntgen unauffällig, Verdacht bleibt. Typisch sind Kahnbein, Schenkelhals und Ermüdungsfraktur.</p>
+<p><b>3. MRT:</b> Röntgen unauffällig, Verdacht bleibt. Typisch sind Kahnbein, Schenkelhals (Collum femoris) und Ermüdungsfraktur.</p>
 <p><b>4. Vor einer Operation:</b> Blutbild, Gerinnung, Elektrolyte, Kreatinin, Blutgruppe, EKG nach Alter und Vorerkrankung.</p>
 <p><b>Einteilungen für die Prüfung</b></p>
 <ul><li><b>AO:</b> Knochen (1 Oberarm, 2 Unterarm, 3 Femur, 4 Unterschenkel) – Abschnitt (1 oben, 2 Schaft, 3 unten) – Typ A, B, C.</li><li><b>Am Schaft:</b> A einfach, B Keil, C mehrfragmentär.</li><li><b>Am Gelenk:</b> A Gelenk frei, B teilweise, C ganz betroffen.</li></ul>
@@ -105,7 +105,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Zuggurtung</b></td><td>macht aus Zug Druck</td><td>Olekranon, Patella</td></tr>
 <tr><td><b>Kirschner-Draht</b></td><td>spießt kleine Stücke auf</td><td>Hand, Kind</td></tr>
 <tr><td><b>Fixateur externe</b></td><td>hält von außen, schont Weichteile</td><td>schwer offen, Polytrauma</td></tr>
-<tr><td><b>Endoprothese</b></td><td>ersetzt das Gelenk</td><td>Schenkelhals im Alter</td></tr></table>
+<tr><td><b>Endoprothese</b></td><td>ersetzt das Gelenk</td><td>Schenkelhals (Collum femoris) im Alter</td></tr></table>
 <p><b>Offene Fraktur – Infektion verhindern:</b></p>
 <ol><li>Groben Schmutz entfernen, Foto machen, steril abdecken. Verband erst im OP wieder öffnen, sonst kommen neue Keime hinein.</li><li>Einrichten und schienen, pDMS davor und danach.</li><li>Antibiotikum i. v. möglichst in der ersten Stunde.</li><li>Tetanusschutz prüfen (siehe Thema Tetanus).</li><li>Im OP: Débridement, Spülung, Stabilisierung.</li></ol>
 <table><tr><th>Typ</th><th>Antibiotikum</th><th>Dauer</th></tr>

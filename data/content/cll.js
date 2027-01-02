@@ -65,9 +65,9 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Drei Fragen genügen für die Dringlichkeit: B-Symptome? Infekte? Wie schnell steigen Lymphozyten und Knoten?</p>` },
     { h: '6. Körperliche Untersuchung',
       html: `<p>Das Stadium bestimmen Sie <b>mit den Händen</b> und dem Blutbild, nicht mit dem CT. Fünf Regionen zählen: Hals, Achseln, Leisten, Leber, Milz. Beide Seiten gelten als eine Region.</p>
-<ul><li><b>Hals:</b> hinter dem sitzenden Patienten stehen, mit kreisenden Fingerkuppen von Kinn über Kieferwinkel bis Schlüsselbein tasten.</li>
+<ul><li><b>Hals:</b> hinter dem sitzenden Patienten stehen, mit kreisenden Fingerkuppen von Kinn über Kieferwinkel bis Schlüsselbein (Clavicula) tasten.</li>
 <li><b>Achsel:</b> Arm des Patienten entspannt auf Ihren Unterarm legen, hoch in die Achsel greifen.</li>
-<li><b>Leiste:</b> im Liegen, entlang des Leistenbands.</li>
+<li><b>Leiste:</b> im Liegen, entlang des Leistenbands (Lig. inguinale).</li>
 <li><b>Bewerten:</b> Größe in cm (vergrößert ab über 1 cm), Festigkeit, Verschieblichkeit, Schmerz.</li>
 <li><b>Milz:</b> Abstand zum linken Rippenbogen in cm notieren.</li>
 <li><b>Außerdem:</b> Mund und Mandeln, Skleren (Ikterus), Petechien, Lunge, ganze Haut (Hautkrebs ist häufiger).</li></ul>

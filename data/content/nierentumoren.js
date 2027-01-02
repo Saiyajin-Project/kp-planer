@@ -19,10 +19,10 @@ STUDY_CONTENT.add({
 <tr><td><b>Neue Fälle in Deutschland</b></td><td>knapp 15.000 pro Jahr, Männer doppelt so oft</td><td>rund 17.000 invasive und 13.700 oberflächliche pro Jahr</td></tr>
 <tr><td><b>Entscheidende Frage</b></td><td>Kann die Niere erhalten bleiben?</td><td>Ist der Blasenmuskel befallen?</td></tr></table>
 <p class="kt"><b>Merke:</b> Niere = Zufallsbefund im Ultraschall. Blase = schmerzlose Makrohämaturie beim Raucher.</p>` },
-    { h: '2. Grundlagen', html: `<ul><li><b>Niere:</b> Sie liegt hinter dem Bauchfell und hat viel Platz. Ein Tumor wächst dort lange, ohne zu drücken. Darum fehlen frühe Beschwerden.</li>
-<li><b>Nierenvene und untere Hohlvene:</b> Das Nierenzellkarzinom wächst gern als Zapfen in die Vene. So gelangen Zellen direkt zur Lunge.</li>
+    { h: '2. Grundlagen', html: `<ul><li><b>Niere:</b> Sie liegt hinter dem Bauchfell (Peritoneum) und hat viel Platz. Ein Tumor wächst dort lange, ohne zu drücken. Darum fehlen frühe Beschwerden.</li>
+<li><b>Nierenvene und untere Hohlvene (V. cava inferior):</b> Das Nierenzellkarzinom wächst gern als Zapfen in die Vene. So gelangen Zellen direkt zur Lunge.</li>
 <li><b>Linke Hodenvene:</b> Sie mündet in die linke Nierenvene, die rechte direkt in die Hohlvene. Verlegt ein Tumor den Abfluss, entsteht eine Varikozele.</li>
-<li><b>Urothel:</b> Es kleidet Nierenbecken, Harnleiter, Blase und den Anfang der Harnröhre aus. </li>
+<li><b>Urothel:</b> Es kleidet Nierenbecken, Harnleiter (Ureter), Blase und den Anfang der Harnröhre (Urethra) aus. </li>
 <li><b>Blasenwand:</b> Schleimhaut, darunter Bindegewebe, dann der Muskel (Detrusor). Im Muskel liegen viele Gefäße, darum drohen ab dort Metastasen.</li></ul>
 <p class="kt"><b>Merke:</b> Die Nierenvene ist die Straße zur Lunge. Der Blasenmuskel ist die Grenze zwischen „abtragen“ und „Blase entfernen“.</p>` },
     { h: '3. Krankheitsverständnis', html: `<table><tr><th>Risikofaktor</th><th>Niere</th><th>Blase</th></tr>
@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<p><b>Nierenzellkarzinom:</b> meist keine Beschwerden. Die klassische Trias aus Flankenschmerz, Makrohämaturie und tastbarem Tumor ist selten (unter 1 %) und ein Spätzeichen.</p>
 <table><tr><th>Zeichen</th><th>Warum?</th></tr>
 <tr><td>Makrohämaturie</td><td>Der Tumor bricht ins Nierenbecken ein</td></tr>
-<tr><td>Flankenschmerz</td><td>Die Nierenkapsel wird gedehnt, oder Blutgerinnsel verstopfen den Harnleiter</td></tr>
+<tr><td>Flankenschmerz</td><td>Die Nierenkapsel wird gedehnt, oder Blutgerinnsel verstopfen den Harnleiter (Ureter)</td></tr>
 <tr><td>Neue Varikozele, die im Liegen bleibt</td><td>Tumorzapfen verlegt den Abfluss der Hodenvene</td></tr>
 <tr><td>Husten, Knochenschmerz, Bruch ohne Unfall</td><td>Metastasen</td></tr></table>
 <p><b>Paraneoplastisch</b> heißt: Der Tumor wirkt durch Botenstoffe, nicht durch seinen Platz. Etwa ein Drittel der Patienten mit Symptomen hat solche Zeichen:</p>
@@ -59,7 +59,7 @@ STUDY_CONTENT.add({
 <tr><td>„Nehmen Sie Blutverdünner? Welche Vorerkrankungen haben Sie?“</td><td>Operationsrisiko, Nierenfunktion</td></tr></table>
 <p class="kt"><b>Merke:</b> Bei rotem Urin vier Pflichtfragen: Schmerz, Rauchen, Beruf, Blutverdünner.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Blutdruck (oft hoch), Puls (Blutverlust), Temperatur.</li>
-<li><b>Haut und Bindehaut:</b> blass? Dann besteht vielleicht eine Anämie.</li>
+<li><b>Haut und Bindehaut (Konjunktiva):</b> blass? Dann besteht vielleicht eine Anämie.</li>
 <li><b>Flanke tasten mit beiden Händen:</b> Eine Hand schiebt von hinten, die andere tastet vorn bei tiefer Einatmung. Ein Tumor ist erst spät tastbar.</li>
 <li><b>Unterbauch:</b> prall und schmerzhaft? Die Blase könnte durch Gerinnsel verstopft sein.</li>
 <li><b>Hoden im Stehen und Liegen:</b> Eine Varikozele, die im Liegen nicht leer läuft, ist verdächtig.</li>
@@ -79,7 +79,7 @@ STUDY_CONTENT.add({
 <ol><li><b>Blasenspiegelung</b> (Zystoskopie), meist ambulant mit Gel zur Betäubung. Ein normaler Ultraschall ersetzt sie nicht.</li>
 <li><b>Urinzytologie:</b> findet vor allem aggressive Tumoren. Ein negatives Ergebnis schließt einen niedriggradigen Tumor nicht aus.</li>
 <li><b>TUR-B</b> (Abtragung durch die Harnröhre): liefert Histologie und Eindringtiefe. Dafür muss Muskel in der Probe sein.</li>
-<li><b>CT-Urographie:</b> bei mehreren, aggressiven oder am Blasendreieck gelegenen Tumoren, weil ein zweiter Tumor im Harnleiter sitzen kann.</li>
+<li><b>CT-Urographie:</b> bei mehreren, aggressiven oder am Blasendreieck gelegenen Tumoren, weil ein zweiter Tumor im Harnleiter (Ureter) sitzen kann.</li>
 <li><b>Bei Muskelbefall:</b> CT von Thorax, Bauch und Becken.</li></ol>
 <p><b>T-Stadien grob:</b></p>
 <table><tr><th>T</th><th>Niere</th><th>Blase</th></tr>
@@ -97,7 +97,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Komplizierte Zyste</b></td><td>Dicke Wand, Septen oder Knoten, die Kontrastmittel aufnehmen</td><td>Einteilung nach Bosniak, Urologie</td></tr>
 <tr><td><b>Angiomyolipom</b></td><td>Gutartig, enthält Fett (im CT dunkel); große können bluten</td><td>Kontrolle, bei Größe oder Blutung Verschluss der Gefäße</td></tr>
 <tr><td><b>Onkozytom</b></td><td>Gutartig, im CT vom Karzinom oft nicht zu trennen</td><td>Histologie</td></tr>
-<tr><td><b>Nierenbeckenkarzinom</b></td><td>Urothel, Füllungsdefekt im Nierenbecken, Raucher</td><td>Spiegelung von Blase und Harnleiter</td></tr>
+<tr><td><b>Nierenbeckenkarzinom</b></td><td>Urothel, Füllungsdefekt im Nierenbecken, Raucher</td><td>Spiegelung von Blase und Harnleiter (Ureter)</td></tr>
 <tr><td><b>Nierenabszess</b></td><td>Fieber, hohes CRP, Ringstruktur</td><td>Antibiotikum, Drainage</td></tr>
 </table>
 <p class="kt"><b>Merke:</b> Nierenzellkarzinom und Nierenbeckenkarzinom sind verschiedene Tumoren. Beim zweiten entfernt man Niere und Harnleiter, denn das Urothel ist auf ganzer Strecke gefährdet.</p>` },
@@ -127,7 +127,7 @@ STUDY_CONTENT.add({
 <li><b>Nebenwirkungen:</b> Brennen, Harndrang, leichtes Fieber. Fieber über 38,5 °C, das bleibt: BCG-Infektion möglich, sofort Klinik.</li></ul>
 <p><b>D. Blase mit Muskelbefall (ab T2, ohne Metastasen):</b></p>
 <ul><li><b>Zuerst Systemtherapie</b> mit Cisplatin-Kombination (3–4 Zyklen), wenn Niere, Herz und Gehör es erlauben. Ziel: unsichtbare Metastasen früh treffen.</li>
-<li><b>Dann radikale Zystektomie</b> mit Beckenlymphknoten. Ohne Vortherapie innerhalb von 12 Wochen. Mann: mit Prostata und Samenblasen. Frau: meist mit Gebärmutter und Teil der Scheidenwand.</li>
+<li><b>Dann radikale Zystektomie</b> mit Beckenlymphknoten. Ohne Vortherapie innerhalb von 12 Wochen. Mann: mit Prostata und Samenblasen. Frau: meist mit Gebärmutter (Uterus) und Teil der Scheidenwand.</li>
 <li><b>Alternative</b> bei ausgewählten Patienten: TUR-B plus Bestrahlung mit Chemotherapie.</li>
 <li><b>Harnableitung:</b> Ileumconduit (Beutel am Bauch) oder Neoblase aus Dünndarm.</li></ul>
 <p><span class="tag new">NEU</span> Die europäische Leitlinie ergänzt Cisplatin/Gemcitabin um Durvalumab und nennt ohne Cisplatin-Eignung Enfortumab-Vedotin plus Pembrolizumab. In der deutschen Version 3.1 steht dazu noch keine Empfehlung.</p>
@@ -152,7 +152,7 @@ STUDY_CONTENT.add({
     { h: '11. Komplikationen und Notfälle', html: `<p>Nachtdienst: Der Patient nach TUR-B hat stärkste Unterbauchschmerzen, der Katheter fördert nichts mehr. Was tun Sie zuerst?</p>
 <table><tr><th>Situation</th><th>Handeln und Warum</th></tr>
 <tr><td><b>Blasentamponade</b></td><td>Spülung <b>stoppen</b>, sonst platzt die Blase. Vitalwerte, Urologie rufen, Gerinnsel über dicken Katheter von Hand ausspülen. Hämoglobin, Blutgruppe</td></tr>
-<tr><td><b>Blasenperforation</b></td><td>Bauchschmerz, gespannter Bauch, Spülflüssigkeit fehlt: Oberarzt, Bildgebung mit Kontrast in der Blase; außerhalb des Bauchfells meist Katheter, innerhalb Operation</td></tr>
+<tr><td><b>Blasenperforation</b></td><td>Bauchschmerz, gespannter Bauch, Spülflüssigkeit fehlt: Oberarzt, Bildgebung mit Kontrast in der Blase; außerhalb des Bauchfells (Peritoneum) meist Katheter, innerhalb Operation</td></tr>
 <tr><td><b>Nachblutung nach Teilnephrektomie</b></td><td>Zugänge, Volumen, Kreuzblut, CT mit Kontrastmittel. Oft hilft der Verschluss des Gefäßes über einen Katheter</td></tr>
 <tr><td><b>Harnstau durch Tumor</b></td><td>Schiene oder Nephrostomie; mit Fieber sofort</td></tr>
 <tr><td><b>Hyperkalzämie</b></td><td>Verwirrt, viel Urin, Durst: Kalzium messen, EKG, Kochsalzinfusion, Bisphosphonat</td></tr>
@@ -279,7 +279,7 @@ STUDY_CONTENT.add({
     { q: 'Warum kann ein Nierentumor links eine Varikozele machen?', a: 'Die linke Hodenvene mündet in die linke Nierenvene. Ein Tumorzapfen staut den Abfluss.' },
     { q: 'Welche drei paraneoplastischen Zeichen kann ein Nierenzellkarzinom machen?', a: 'Zum Beispiel Polyglobulie, Hyperkalzämie, Hypertonie; auch Fieber und Stauffer-Syndrom.' },
     { q: 'Welche Bildgebung ist bei einer festen Nierenraumforderung entscheidend?', a: 'CT ohne und mit Kontrastmittel (arteriell und venös).' },
-    { q: 'Wann braucht man bei einem Nierentumor ein MRT?', a: 'Bei Verdacht auf Beteiligung der Nierenvene oder der unteren Hohlvene.' },
+    { q: 'Wann braucht man bei einem Nierentumor ein MRT?', a: 'Bei Verdacht auf Beteiligung der Nierenvene oder der unteren Hohlvene (V. cava inferior).' },
     { q: 'Wann wird ein Nierentumor biopsiert?', a: 'Nur wenn das Ergebnis die Therapie ändert: vor Überwachung, Ablation oder Systemtherapie.' },
     { q: 'Wo liegt beim Nierenzellkarzinom die Grenze zwischen T1 und T2?', a: '7 cm; beide sind auf die Niere begrenzt.' },
     { q: 'Welche Operation ist beim Nierenzellkarzinom im Stadium T1 Standard?', a: 'Partielle, also nierenerhaltende Nephrektomie.' },
@@ -303,7 +303,7 @@ STUDY_CONTENT.add({
   pruefung: [
     { q: 'Ein 68-jähriger Raucher berichtet über einmalig roten Urin ohne Schmerzen. Wie gehen Sie vor?', a: 'Eine schmerzlose Makrohämaturie ist für mich ein Tumorverdacht, bis das Gegenteil bewiesen ist. Ich frage nach Rauchen, allen früheren Berufen, Blutverdünnern, Infektzeichen und Gewichtsverlust und untersuche Bauch, Flanken, Genitale und Prostata. Ich veranlasse Urinstatus mit Sediment, Blutbild, Kreatinin, Gerinnung und einen Ultraschall von Nieren und gefüllter Blase. Danach stelle ich den Patienten in der Urologie zur Zystoskopie mit Urinzytologie vor. Ist die Blase unauffällig, folgt eine CT-Urographie für die oberen Harnwege. Ich erkläre dem Patienten, dass die Abklärung auch nötig ist, wenn der Urin wieder klar ist.' },
     { q: 'Im Ultraschall sehen Sie zufällig eine feste Raumforderung der rechten Niere. Woran denken Sie und was tun Sie?', a: 'Eine feste, echoreiche oder echoarme Raumforderung ist keine einfache Zyste. Ich denke zuerst an ein Nierenzellkarzinom, daneben an ein Angiomyolipom, ein Onkozytom oder ein Nierenbeckenkarzinom. Ich veranlasse ein CT des Bauchs ohne und mit Kontrastmittel und prüfe vorher Kreatinin, Allergie, Schilddrüse und Metformin. Bei einem Tumor über 3 cm gehört ein CT des Thorax dazu. Eine Biopsie brauche ich nur, wenn sie die Behandlung ändert. Danach wird der Patient in der Tumorkonferenz besprochen; bei einem T1-Tumor ist die nierenerhaltende Operation der Standard.' },
-    { q: 'Erklären Sie den Unterschied zwischen nicht-muskelinvasivem und muskelinvasivem Blasenkarzinom und die Folgen für die Therapie.', a: 'Entscheidend ist, ob der Tumor in den Detrusormuskel eingewachsen ist. Ta, T1 und Carcinoma in situ sind nicht muskelinvasiv. Sie werden durch die Harnröhre abgetragen, bei hohem Risiko folgen eine Nachresektion und BCG in die Blase. Ab T2 ist der Muskel befallen, und Metastasen werden wahrscheinlicher. Dann empfiehlt die Leitlinie bei geeigneten Patienten eine cisplatinbasierte Vortherapie und die radikale Zystektomie mit Entfernung der Beckenlymphknoten. Eine Alternative für ausgewählte Patienten ist der Blasenerhalt mit TUR-B und Radiochemotherapie.' },
+    { q: 'Erklären Sie den Unterschied zwischen nicht-muskelinvasivem und muskelinvasivem Blasenkarzinom und die Folgen für die Therapie.', a: 'Entscheidend ist, ob der Tumor in den Detrusormuskel eingewachsen ist. Ta, T1 und Carcinoma in situ sind nicht muskelinvasiv. Sie werden durch die Harnröhre (Urethra) abgetragen, bei hohem Risiko folgen eine Nachresektion und BCG in die Blase. Ab T2 ist der Muskel befallen, und Metastasen werden wahrscheinlicher. Dann empfiehlt die Leitlinie bei geeigneten Patienten eine cisplatinbasierte Vortherapie und die radikale Zystektomie mit Entfernung der Beckenlymphknoten. Eine Alternative für ausgewählte Patienten ist der Blasenerhalt mit TUR-B und Radiochemotherapie.' },
     { q: 'Worauf achten Sie in den ersten Tagen nach einer Teilentfernung der Niere?', a: 'Am wichtigsten ist die Nachblutung. Ich kontrolliere Puls, Blutdruck, Drainage und Hämoglobin und achte auf Flankenschmerz. Außerdem überwache ich Urinmenge, Kreatinin und Kalium, weil die Nierenfunktion vorübergehend sinken kann. Ich sorge für gute Schmerztherapie, damit der Patient tief atmet, für frühes Aufstehen und Thromboseprophylaxe. NSAR vermeide ich und passe Medikamente an die Nierenfunktion an. Bei Blutdruckabfall oder blutiger Drainage rufe ich sofort den Oberarzt und bereite ein CT mit Kontrastmittel und Kreuzblut vor.' },
     { q: 'Ein früherer Arbeiter der Farbenindustrie hat Blasenkrebs. Was bedeutet das für Sie als Arzt?', a: 'Aromatische Amine können nach Jahrzehnten Blasenkrebs auslösen, das ist die Berufskrankheit Nummer 1301. Ich erhebe darum eine genaue Berufsanamnese mit Tätigkeiten, Stoffen und Zeiträumen. Habe ich einen begründeten Verdacht, muss ich ihn nach Paragraf 202 SGB VII unverzüglich dem Unfallversicherungsträger anzeigen. Eine Zustimmung des Patienten brauche ich dafür nicht, ich informiere ihn aber. Auch Raucher können anerkannt werden, darum entscheide nicht ich über die Anerkennung, sondern der Unfallversicherungsträger. Für den Patienten kann das bessere Leistungen bedeuten.' },
     { q: 'Wie erklären Sie einem Patienten die Abtragung eines Blasentumors durch die Harnröhre (TUR-B)?', a: 'Ich sage: „In Ihrer Blase haben wir eine Wucherung gesehen. Wir entfernen sie durch die Harnröhre, ohne Schnitt am Bauch, in Teil- oder Vollnarkose. Das Gewebe wird untersucht, danach wissen wir, ob es bösartig ist und wie tief es reicht. Nach dem Eingriff haben Sie für einige Tage einen Katheter, der Urin kann blutig sein. Selten kommt es zu stärkerer Blutung, einer Infektion oder einem kleinen Loch in der Blase. Manchmal ist nach einigen Wochen ein zweiter Eingriff nötig.“ Danach frage ich, was der Patient verstanden hat, und dokumentiere das Gespräch. Die Operationsaufklärung führt ein Arzt, der den Eingriff kennt.' }

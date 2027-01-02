@@ -104,7 +104,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Exogen-allergische Alveolitis</b></td><td>Granulome, interstitiell</td><td>Vögel, Heu, Schimmel; Beschwerden Stunden nach Kontakt; CD4/CD8 eher <b>niedrig</b></td></tr>
 <tr><td><b>Idiopathische Lungenfibrose</b></td><td>Restriktion, DLCO niedrig</td><td>meist Männer über 60, Raucher; Honigwaben und Knistern basal</td></tr>
 <tr><td><b>Granulomatose mit Polyangiitis</b></td><td>Granulome</td><td>Nase, Niere, c-ANCA</td></tr>
-<tr><td><b>Erythema nodosum</b> anderer Ursache</td><td>Knoten am Schienbein</td><td>Streptokokken, Crohn, Colitis, Tuberkulose, Schwangerschaft, Pille; Hili normal</td></tr></table>
+<tr><td><b>Erythema nodosum</b> anderer Ursache</td><td>Knoten am Schienbein (Tibia)</td><td>Streptokokken, Crohn, Colitis, Tuberkulose, Schwangerschaft, Pille; Hili normal</td></tr></table>
 <p><b>Idiopathische Lungenfibrose behandeln:</b> <b>kein</b> Kortison. Nintedanib 150 mg 2×/d (Durchfall, Leberwerte) oder Pirfenidon bis 801 mg 3×/d (Übelkeit, Lichtempfindlichkeit) bremsen, heilen aber nicht. Früh an Transplantation denken.</p>
 <p class="kt"><b>Merke:</b> Verkäsend = Tuberkulose. Gleiche Granulome + Metallstaub = Berylliose. Basales Knistern + Honigwaben = Lungenfibrose.</p>` },
     { h: '9. Therapie', html: `<p><b>Behandeln oder abwarten?</b> Behandelt wird bei drohendem Organschaden oder Tod oder bei stark eingeschränkter Lebensqualität. Sonst abwarten, weil vieles von selbst heilt und Kortison viele Nebenwirkungen hat.</p>

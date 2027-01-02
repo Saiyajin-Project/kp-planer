@@ -21,7 +21,7 @@ STUDY_CONTENT.add({
 <tr><td><b>N. medianus</b></td><td>Beugeseite, im Karpaltunnel</td><td>wird durch Schwellung oder Bruchstück gedrückt</td></tr>
 <tr><td><b>Sehne des langen Daumenstreckers</b></td><td>Streckseite, in einer Knochenrinne</td><td>kann noch nach Wochen reißen</td></tr>
 <tr><td><b>Os scaphoideum</b> (Kahnbein)</td><td>unter der Tabatière</td><td>wird von seinem fingernahen Ende her durchblutet</td></tr></table>
-<p><b>Handwurzel, von der Daumenseite aus:</b> erste Reihe Kahnbein, Mondbein, Dreiecksbein, Erbsenbein. Zweite Reihe Trapezium, Trapezoideum, Capitatum, Hamatum.</p>
+<p><b>Handwurzel, von der Daumenseite aus:</b> erste Reihe Kahnbein, Mondbein (Os lunatum), Dreiecksbein, Erbsenbein. Zweite Reihe Trapezium, Trapezoideum, Capitatum, Hamatum.</p>
 <p><b>Normale Winkel im Röntgen:</b> Die Gelenkfläche der Speiche neigt sich etwa 22–23° zur Elle und etwa 10–12° zur Handfläche. Speiche und Elle sind fast gleich lang.</p>
 <p><b>Warum brauchen Sie diese Zahlen?</b> Sie zeigen, wie weit der Bruch verschoben ist. Davon hängt die Behandlung ab.</p>
 <p class="kt"><b>Merke:</b> Normal sind etwa 22–23° Neigung zur Elle und 10–12° zur Handfläche. Kippt die Gelenkfläche zum Handrücken, ist der Bruch verschoben.</p>` },
@@ -30,7 +30,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Colles</b> (häufig)</td><td>überstreckte Hand</td><td>zum Handrücken und zur Daumenseite</td></tr>
 <tr><td><b>Smith</b> (selten)</td><td>gebeugte Hand</td><td>zur Handfläche, meist instabil</td></tr>
 <tr><td><b>Barton</b></td><td>überstreckte Hand mit Scherkraft</td><td>nur die hintere Gelenkkante bricht ab; „reversed“: die vordere</td></tr>
-<tr><td><b>Chauffeur</b></td><td>Hand zur Daumenseite gedrückt</td><td>Griffelfortsatz der Speiche</td></tr></table>
+<tr><td><b>Chauffeur</b></td><td>Hand zur Daumenseite gedrückt</td><td>Griffelfortsatz der Speiche (Radius)</td></tr></table>
 <p><b>Zwei Altersgruppen:</b> Unter 40 Jahren ist es meist viel Gewalt, zum Beispiel ein Sportunfall. Bei Älteren genügt ein Sturz aus dem Stand, weil der Knochen dünner ist.</p>
 <p><b>AO-Einteilung:</b> A außerhalb des Gelenks, B ein Teil des Gelenks, C das ganze Gelenk betroffen.</p>
 <p><b>Warum heilt das Kahnbein schlecht?</b> Die Gefäße treten am fingernahen Ende ein und laufen zurück. Bricht es, verliert das unterarmnahe Stück sein Blut. Je näher der Bruch am Unterarm liegt, desto höher das Risiko.</p>
@@ -55,14 +55,14 @@ STUDY_CONTENT.add({
 <tr><td>„War es bei der Arbeit oder auf dem Weg dorthin?“</td><td>Arbeitsunfall: Vorstellung beim Durchgangsarzt</td></tr></table>
 <p>Fragen Sie außerdem nach Allergien, letzter Mahlzeit und bei einer Wunde nach der Tetanusimpfung.</p>
 <p class="kt"><b>Merke:</b> Fragen Sie immer, warum der Patient gestürzt ist. Hinter dem Handgelenk kann eine Herzrhythmusstörung stecken.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ringe sofort abnehmen.</b> Die Finger schwellen an, später schnürt der Ring ab.</li><li><b>Ansehen:</b> Fehlstellung, Wunde, Schwellung, gespannte Haut.</li><li><b>Durchblutung:</b> Radialispuls, Farbe, Wärme; Nagel drücken, er wird in etwa 2 Sekunden wieder rosa.</li><li><b>Gefühl:</b> Zeigefingerkuppe (N. medianus), Kleinfingerkuppe (N. ulnaris), Haut zwischen Daumen und Zeigefinger am Handrücken (N. radialis).</li><li><b>Bewegung:</b> Daumen und Zeigefinger zum „O“, Finger spreizen, Daumen strecken.</li><li><b>Nachbarn tasten:</b> Elle, Ellenbogen, Schulter.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Ringe sofort abnehmen.</b> Die Finger schwellen an, später schnürt der Ring ab.</li><li><b>Ansehen:</b> Fehlstellung, Wunde, Schwellung, gespannte Haut.</li><li><b>Durchblutung:</b> Radialispuls, Farbe, Wärme; Nagel drücken, er wird in etwa 2 Sekunden wieder rosa.</li><li><b>Gefühl:</b> Zeigefingerkuppe (N. medianus), Kleinfingerkuppe (N. ulnaris), Haut zwischen Daumen und Zeigefinger am Handrücken (N. radialis).</li><li><b>Bewegung:</b> Daumen und Zeigefinger zum „O“, Finger spreizen, Daumen strecken.</li><li><b>Nachbarn tasten:</b> Elle (Ulna), Ellenbogen, Schulter.</li></ol>
 <p><b>Drei Tests für das Kahnbein:</b></p>
 <ul><li>Druck in die Tabatière</li><li>Druck auf den Kahnbeinhöcker an der Beugeseite</li><li>Daumen in Längsrichtung stauchen</li></ul>
 <p>Punkte 3 bis 5 heißen <b>pDMS</b>. Sie prüfen sie vor und nach jeder Reposition und jedem Gips, immer mit Uhrzeit. Nur so ist klar, wann ein Schaden entstand.</p>
 <p class="kt"><b>Merke:</b> Bei jedem Handgelenkstrauma drei Dinge: Haut, pDMS mit N. medianus und Druck in die Tabatière.</p>` },
     { h: '7. Diagnostik', html: `<p>Sie geben zuerst ein Schmerzmittel und eine Schiene. Dann melden Sie das <b>Röntgen des Handgelenks in zwei Ebenen</b> an: von hinten nach vorn und streng seitlich.</p>
 <p><b>Instabil heißt:</b> Der Bruch rutscht im Gips wahrscheinlich wieder ab. Dafür sprechen laut Leitlinie:</p>
-<ul><li>Kippung zum Handrücken über 20°</li><li>Trümmerzone mit Verkürzung der Speiche</li><li>Elle über 4 mm länger als die Speiche</li><li>Neigung zur Elle unter 10°</li><li>abgebrochene Gelenkkante an der Beugeseite</li><li>hohes Alter</li></ul>
+<ul><li>Kippung zum Handrücken über 20°</li><li>Trümmerzone mit Verkürzung der Speiche (Radius)</li><li>Elle (Ulna) über 4 mm länger als die Speiche</li><li>Neigung zur Elle unter 10°</li><li>abgebrochene Gelenkkante an der Beugeseite</li><li>hohes Alter</li></ul>
 <table><tr><th>Untersuchung</th><th>Wann und warum</th></tr>
 <tr><td><b>CT</b></td><td>Gelenk betroffen oder viele Stücke: zeigt Stufen und hilft bei der Planung</td></tr>
 <tr><td><b>Kahnbeinserie</b></td><td>Tabatièreschmerz: mehrere Winkel, weil die Linie sonst verborgen bleibt</td></tr>
@@ -77,7 +77,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Skaphoidfraktur</b></td><td>Druckschmerz in der Tabatière, keine Fehlstellung, Röntgen oft normal</td></tr>
 <tr><td><b>Riss des Bandes zwischen Kahn- und Mondbein</b></td><td>Schmerz mitten auf dem Handrücken, Lücke zwischen beiden Knochen</td></tr>
 <tr><td><b>Perilunäre Luxation</b></td><td>viel Gewalt, starke Schwellung, oft Mediandruck; seitliches Bild zeigt die verrenkte Handwurzel; Notfall</td></tr>
-<tr><td><b>Galeazzi-Verletzung</b></td><td>Bruch höher im Speichenschaft, dazu Elle am Handgelenk verrenkt</td></tr>
+<tr><td><b>Galeazzi-Verletzung</b></td><td>Bruch höher im Speichenschaft, dazu Elle (Ulna) am Handgelenk verrenkt</td></tr>
 <tr><td>Prellung, Verstauchung</td><td>erst nach sicherem Ausschluss eines Bruchs</td></tr>
 <tr><td>Aktivierte Arthrose</td><td>ältere Person, alte Beschwerden, Gelenkspalt schmal</td></tr></table>
 <p class="kt"><b>Merke:</b> „Verstaucht“ ist eine Ausschlussdiagnose. Fehlstellung spricht für die Speiche, Tabatièreschmerz für das Kahnbein.</p>` },

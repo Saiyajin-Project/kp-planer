@@ -41,7 +41,7 @@ STUDY_CONTENT.add({
       'Hochgradige Neoplasie oder Frühkarzinom (T1a): endoskopische Resektion sichtbarer Läsionen, anschließend Ablation des Restbarretts'
     ] },
     { h: 'Hiatushernie', points: [
-      'Axiale Gleithernie (ca. 90 %): Kardia oberhalb des Zwerchfells, oft asymptomatisch oder Reflux → bei Refluxbeschwerden PPI, OP wie bei GERD',
+      'Axiale Gleithernie (ca. 90 %): Kardia oberhalb des Zwerchfells (Diaphragma), oft asymptomatisch oder Reflux → bei Refluxbeschwerden PPI, OP wie bei GERD',
       'Paraösophageale Hernie: Kardia an normaler Stelle, Fundus gleitet neben den Ösophagus; Extrem: Upside-down-Magen; Komplikationen: Inkarzeration, Volvulus, Cameron-Ulzera mit Anämie',
       'Mischhernie: axial + paraösophageal',
       'Symptomatische paraösophageale und Mischhernien: laparoskopische Reposition, Bruchsackresektion, Hiatoplastik (ggf. Netz) und Fundoplikatio/Gastropexie; akute Inkarzeration → Notfall',
@@ -59,9 +59,9 @@ STUDY_CONTENT.add({
 <ul><li><b>NERD:</b> Beschwerden, aber die Schleimhaut sieht normal aus. Das ist die häufigste Form.</li>
 <li><b>ERD:</b> sichtbare Schäden, die Refluxösophagitis.</li>
 <li><b>Komplikationen:</b> Engstelle, Blutung, Barrett-Ösophagus, Adenokarzinom.</li></ul>
-<p class="kt"><b>Merke:</b> Brennen hinter dem Brustbein ist erst dann Reflux, wenn das Herz ausgeschlossen ist. Eine normale Magenspiegelung schließt die Refluxkrankheit nicht aus.</p>` },
-    { h: '2. Grundlagen', html: `<p>Der Magen schützt sich mit Schleim vor seiner Säure. Die Speiseröhre hat nur dünnes Plattenepithel. Drei Dinge schützen sie:</p>
-<ol><li><b>Das Ventil:</b> unterer Schließmuskel, von außen unterstützt vom Zwerchfell. Der spitze His-Winkel zwischen Speiseröhre und Fundus wirkt wie eine Klappe.</li>
+<p class="kt"><b>Merke:</b> Brennen hinter dem Brustbein (Sternum) ist erst dann Reflux, wenn das Herz ausgeschlossen ist. Eine normale Magenspiegelung schließt die Refluxkrankheit nicht aus.</p>` },
+    { h: '2. Grundlagen', html: `<p>Der Magen schützt sich mit Schleim vor seiner Säure. Die Speiseröhre (Ösophagus) hat nur dünnes Plattenepithel. Drei Dinge schützen sie:</p>
+<ol><li><b>Das Ventil:</b> unterer Schließmuskel, von außen unterstützt vom Zwerchfell (Diaphragma). Der spitze His-Winkel zwischen Speiseröhre und Fundus wirkt wie eine Klappe.</li>
 <li><b>Die Reinigung (Clearance):</b> Peristaltik und Schwerkraft spülen Säure zurück, Speichel neutralisiert den Rest. Im Schlaf fehlt beides.</li>
 <li><b>Die Entleerung:</b> Ein leerer Magen drückt nicht nach oben.</li></ol>
 <p><b>Hiatushernie:</b> Der Hiatus ist die Zwerchfelllücke für die Speiseröhre. Rutscht der Magen hindurch, liegt der Schließmuskel im Brustkorb. Die Hilfe des Zwerchfells fehlt.</p>
@@ -74,12 +74,12 @@ STUDY_CONTENT.add({
 <tr><td>Kalziumantagonisten, Nitrate, Anticholinergika, Benzodiazepine</td><td>Muskel erschlafft</td></tr>
 <tr><td>Sklerodermie</td><td>Muskel und Peristaltik fallen aus</td></tr></table>
 <p><b>Vom Reflux zum Krebs:</b> Säure schädigt Plattenepithel → Zylinderepithel mit Becherzellen ersetzt es (<b>Barrett</b>) → niedriggradige, dann hochgradige Neoplasie → Adenokarzinom. Nur sehr wenige Patienten gehen diesen Weg.</p>
-<p><b>Engstelle:</b> Tiefe Entzündung heilt mit Narbe. Sie zieht die Speiseröhre zusammen, feste Speisen bleiben stecken.</p>
+<p><b>Engstelle:</b> Tiefe Entzündung heilt mit Narbe. Sie zieht die Speiseröhre (Ösophagus) zusammen, feste Speisen bleiben stecken.</p>
 <p class="kt"><b>Merke:</b> Säurehemmer machen den Rückfluss weniger sauer. Das defekte Ventil reparieren sie nicht, darum kommen Beschwerden oft wieder.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Symptom</th><th>Warum</th></tr>
 <tr><td><b>Sodbrennen,</b> nach dem Essen, im Liegen, beim Bücken</td><td>Säure reizt Nerven der Schleimhaut</td></tr>
 <tr><td><b>Saures Aufstoßen</b> (Regurgitation)</td><td>Mageninhalt steigt bis in den Mund</td></tr>
-<tr><td>Husten nachts, Heiserkeit am Morgen</td><td>Säure erreicht Kehlkopf und Bronchien</td></tr>
+<tr><td>Husten nachts, Heiserkeit am Morgen</td><td>Säure erreicht Kehlkopf (Larynx) und Bronchien</td></tr>
 <tr><td>Zahnschäden</td><td>Säure löst den Schmelz</td></tr></table>
 <p><b>Alarmzeichen – jedes einzelne braucht eine Magenspiegelung (ÖGD):</b></p>
 <ul><li>Schluckstörung (Dysphagie) oder Schmerz beim Schlucken (Odynophagie)</li>
@@ -103,8 +103,8 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<p>Der Befund ist beim Reflux oft normal. Sie untersuchen, um <b>andere</b> Ursachen zu finden.</p>
 <ol><li><b>Vitalzeichen:</b> Puls, Blutdruck, Sättigung. Auffällig? Dann zuerst an Herz und Lunge denken.</li>
 <li><b>Mund:</b> Zahnschäden, weiße Beläge. Abstreifbare Beläge sprechen für Soor.</li>
-<li><b>Bindehaut:</b> blass bei Blutarmut.</li>
-<li><b>Hals:</b> Lymphknoten über dem linken Schlüsselbein. Vergrößert: Verdacht auf Krebs.</li>
+<li><b>Bindehaut (Konjunktiva):</b> blass bei Blutarmut.</li>
+<li><b>Hals:</b> Lymphknoten über dem linken Schlüsselbein (Clavicula). Vergrößert: Verdacht auf Krebs.</li>
 <li><b>Herz und Lunge abhören:</b> Reiben, Geräusche, Giemen, Darmgeräusche im Brustkorb bei großer Hernie.</li>
 <li><b>Bauch:</b> Druckschmerz im Oberbauch, Resistenz.</li>
 <li><b>Haut:</b> straffe Finger, kalte weiße Finger in der Anamnese: Sklerodermie.</li></ol>
@@ -116,14 +116,14 @@ STUDY_CONTENT.add({
 <li><b>Befund:</b> Los-Angeles-Klassifikation (LA). A: bis 5 mm. B: über 5 mm. C: über mehrere Falten, unter 75 % des Umfangs. D: ab 75 %.</li>
 <li><b>Proben</b> bei Verdacht auf Barrett, Krebs oder eosinophile Ösophagitis.</li></ul>
 <p><b>Schritt 4 – ÖGD normal, Zweifel bleiben:</b> pH-Metrie mit Impedanz über 24 Stunden. Säurezeit über 6 % beweist Reflux, unter 4 % ist normal.</p>
-<p><b>Vor einer Operation zusätzlich:</b> Manometrie. Eine Achalasie muss ausgeschlossen sein, sonst verschließt die Manschette die Speiseröhre.</p>
+<p><b>Vor einer Operation zusätzlich:</b> Manometrie. Eine Achalasie muss ausgeschlossen sein, sonst verschließt die Manschette die Speiseröhre (Ösophagus).</p>
 <p><b>Hernie:</b> ÖGD und Breischluck, bei Verdacht auf Einklemmung CT.</p>
 <p class="kt"><b>Merke:</b> Ab LA B ist der Reflux bewiesen (Lyon 2.0). LA A allein reicht nicht, das findet man auch bei Gesunden.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th></tr>
 <tr><td><b>Refluxkrankheit</b></td><td>brennt nach Essen und im Liegen, sauer im Mund, besser unter PPI</td></tr>
 <tr><td>Akutes Koronarsyndrom</td><td>Druck, Ausstrahlung, Schweiß, Luftnot; EKG, Troponin</td></tr>
 <tr><td>Perikarditis</td><td>atemabhängig, besser im Vorbeugen, Reiben</td></tr>
-<tr><td>Ulkus</td><td>Oberbauch statt Brustbein, Ibuprofen oder Helicobacter</td></tr>
+<tr><td>Ulkus</td><td>Oberbauch statt Brustbein (Sternum), Ibuprofen oder Helicobacter</td></tr>
 <tr><td>Achalasie</td><td>Festes und Flüssiges bleiben stecken, unverdaute Speise kommt hoch</td></tr>
 <tr><td><b>Eosinophile Ösophagitis</b></td><td>junger Allergiker, Bissen steckt fest, mindestens 6 Biopsien</td></tr>
 <tr><td>Soor-, CMV-Ösophagitis</td><td>Immunschwäche, starker Schluckschmerz</td></tr>
@@ -134,7 +134,7 @@ STUDY_CONTENT.add({
 <tr><td>Kardia (Mageneingang)</td><td>rutscht nach oben</td><td>bleibt an ihrem Platz</td></tr>
 <tr><td>Problem</td><td>Reflux</td><td>Einklemmung, Drehung, Blutung</td></tr>
 <tr><td>Therapie</td><td>PPI, selten OP</td><td>bei Beschwerden OP</td></tr></table>
-<p class="kt"><b>Merke:</b> Besserung unter PPI oder Nitrospray beweist nichts. Nitro entspannt auch die Speiseröhre.</p>` },
+<p class="kt"><b>Merke:</b> Besserung unter PPI oder Nitrospray beweist nichts. Nitro entspannt auch die Speiseröhre (Ösophagus).</p>` },
     { h: '9. Therapie', html: `<p><b>1. Allgemein, mit Grund:</b></p>
 <ul><li>Abnehmen: senkt den Druck im Bauch.</li>
 <li>Drei Stunden vor dem Schlaf nichts essen, Kopfteil höher: Schwerkraft hilft.</li>
@@ -265,7 +265,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Untersuchungen sind vor einer Antirefluxoperation Pflicht?', a: 'ÖGD, pH-Metrie mit Impedanz (unbedingt bei NERD) und Manometrie (Achalasie ausschließen).' },
     { q: 'Welche Hiatushernie ist am häufigsten?', a: 'Axiale Gleithernie (ca. 90 %).' },
     { q: 'Was ist der häufigste Mechanismus der Refluxkrankheit?', a: 'Der untere Schließmuskel öffnet sich zu oft kurz ohne Schlucken.' },
-    { q: 'Warum verschlechtert Liegen den Reflux?', a: 'Die Schwerkraft fehlt, und im Schlaf schluckt man kaum. Säure bleibt länger in der Speiseröhre.' },
+    { q: 'Warum verschlechtert Liegen den Reflux?', a: 'Die Schwerkraft fehlt, und im Schlaf schluckt man kaum. Säure bleibt länger in der Speiseröhre (Ösophagus).' },
     { q: 'Warum nimmt man PPI vor dem Essen?', a: 'Sie blockieren nur aktive Säurepumpen. Das Essen aktiviert sie.' },
     { q: 'Was passiert nach plötzlichem Absetzen eines PPI?', a: 'Säure-Rebound: vorübergehend viel Säure durch erhöhtes Gastrin. Deshalb schrittweise reduzieren.' },
     { q: 'Welche Säureexpositionszeit in der pH-Metrie beweist eine Refluxkrankheit?', a: 'Über 6 %. Unter 4 % ist normal, dazwischen unklar.' },
@@ -280,7 +280,7 @@ STUDY_CONTENT.add({
     { q: 'Bei der ÖGD sehen Sie einen 4 cm langen Barrett-Ösophagus ohne Dysplasie. Wie geht es weiter?', a: 'Ich sichere den Befund mit Biopsien nach dem Seattle-Protokoll und beschreibe die Ausdehnung nach der Prag-Klassifikation. Der Patient erhält eine dauerhafte PPI-Therapie. Ohne Neoplasie wird bei dieser Länge laut ESGE alle drei Jahre endoskopisch kontrolliert; die deutsche Leitlinie empfiehlt die erste Kontrolle nach einem Jahr und danach alle drei bis fünf Jahre. Wird eine niedriggradige Neoplasie von einem zweiten Pathologen bestätigt, empfehle ich eine Radiofrequenzablation; bei hochgradiger Neoplasie oder Frühkarzinom erfolgt die endoskopische Resektion.' },
     { q: 'Ein 58-Jähriger kommt nachts mit Brennen hinter dem Brustbein. Er sagt, das sei sein Sodbrennen. Wie gehen Sie vor?', a: 'Ich verlasse mich nicht auf die Selbstdiagnose, sondern behandle ihn zuerst als Patienten mit akutem Brustschmerz. Innerhalb von zehn Minuten lasse ich ein Zwölf-Kanal-EKG schreiben, messe die Vitalzeichen und nehme Troponin mit Verlaufskontrolle ab. Gleichzeitig frage ich nach Ausstrahlung, Luftnot, Schweiß und Herzrisiken. Sind EKG und Troponin im Verlauf unauffällig und passen Auslöser wie Liegen und spätes Essen, ist Reflux wahrscheinlich. Dann frage ich nach Alarmsymptomen und beginne einen PPI oder veranlasse eine ÖGD. Auf eine Besserung durch Nitrospray oder Säureblocker verlasse ich mich nicht, denn sie beweist nichts.' },
     { q: 'Eine Patientin hat trotz Pantoprazol 40 mg weiter Sodbrennen. Was tun Sie?', a: 'Zuerst frage ich, wie sie die Tablette nimmt, denn oft wird sie nach dem Essen oder nur unregelmäßig geschluckt. Dann prüfe ich Lebensstil, Medikamente und Alarmsymptome. Stimmt die Einnahme, gebe ich die doppelte Dosis morgens und abends, ergänze ein Alginat oder wechsle das Präparat. Bleiben die Beschwerden nach acht Wochen, veranlasse ich eine ÖGD und bei normalem Befund eine pH-Metrie mit Impedanz. So unterscheide ich echten Reflux von funktionellem Sodbrennen, einer eosinophilen Ösophagitis oder einer Achalasie.' },
-    { q: 'Welche Hiatushernien kennen Sie, und wie behandeln Sie sie?', a: 'Am häufigsten ist mit etwa 90 Prozent die axiale Gleithernie, bei der die Kardia durch den Hiatus nach oben rutscht. Sie ist oft stumm oder macht Reflux und wird dann mit PPI behandelt. Bei der paraösophagealen Hernie bleibt die Kardia an ihrem Platz und der Fundus schiebt sich neben die Speiseröhre. Hier drohen Blutung, Einklemmung und Volvulus, deshalb operiere ich bei Beschwerden laparoskopisch mit Reposition, Hiatoplastik und Fundoplikatio. Daneben gibt es Mischhernien und als Extrem den Upside-down-Magen. Ohne Beschwerden wird bei älteren Patienten im Einzelfall entschieden.' }
+    { q: 'Welche Hiatushernien kennen Sie, und wie behandeln Sie sie?', a: 'Am häufigsten ist mit etwa 90 Prozent die axiale Gleithernie, bei der die Kardia durch den Hiatus nach oben rutscht. Sie ist oft stumm oder macht Reflux und wird dann mit PPI behandelt. Bei der paraösophagealen Hernie bleibt die Kardia an ihrem Platz und der Fundus schiebt sich neben die Speiseröhre (Ösophagus). Hier drohen Blutung, Einklemmung und Volvulus, deshalb operiere ich bei Beschwerden laparoskopisch mit Reposition, Hiatoplastik und Fundoplikatio. Daneben gibt es Mischhernien und als Extrem den Upside-down-Magen. Ohne Beschwerden wird bei älteren Patienten im Einzelfall entschieden.' }
   ],
   mcqs: [
     { q: 'Patient mit Dysphagie, Bolusobstruktion und allergischem Asthma, PPI ohne Wirkung. Wahrscheinlichste Diagnose?', options: ['NERD', 'Eosinophile Ösophagitis', 'Axiale Hiatushernie', 'Soorösophagitis', 'Barrett-Ösophagus'], answer: 1, explain: 'B richtig (junge Atopiker, Bolusobstruktion, ≥ 6 Biopsien). A ohne Dysphagie, C meist asymptomatisch/Reflux, D bei Immunsuppression mit Odynophagie, E asymptomatisch.' },

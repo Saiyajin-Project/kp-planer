@@ -17,7 +17,7 @@ STUDY_CONTENT.add({
 <p>Das <b>terminale Ileum</b> liegt rechts unten neben der Appendix. Nur hier nimmt der Darm Vitamin B₁₂ und Gallensäuren auf. Ist es krank oder entfernt, folgt:</p>
 <table><tr><th>Was fehlt</th><th>Folge</th></tr>
 <tr><td>Vitamin B₁₂</td><td>Makrozytäre Anämie, Kribbeln in den Füßen</td></tr>
-<tr><td>Wenig Gallensäuren verloren</td><td>Sie reizen den Dickdarm: wässrige „chologene Diarrhö“</td></tr>
+<tr><td>Wenig Gallensäuren verloren</td><td>Sie reizen den Dickdarm (Kolon): wässrige „chologene Diarrhö“</td></tr>
 <tr><td>Viel Gallensäuren verloren</td><td>Fettstuhl, Mangel an Vitamin A, D, E, K; Gallensteine</td></tr>
 <tr><td>Freies Calcium im Darm</td><td>Fett bindet Calcium, Oxalat wird aufgenommen: Nierensteine</td></tr></table>
 <p class="kt"><b>Merke:</b> Krankes Ileum = Mangel an B₁₂ und Gallensäuren.</p>` },
@@ -39,7 +39,7 @@ STUDY_CONTENT.add({
 <p><b>Außerhalb des Darms:</b></p>
 <table><tr><th>Organ</th><th>Läuft mit dem Schub</th><th>Eher unabhängig</th></tr>
 <tr><td>Gelenke</td><td>Arthritis großer Gelenke</td><td>Sakroiliitis: nächtlicher Rückenschmerz</td></tr>
-<tr><td>Haut</td><td>Erythema nodosum: rote Knoten am Schienbein</td><td>Pyoderma gangraenosum: schmerzhaftes Geschwür</td></tr>
+<tr><td>Haut</td><td>Erythema nodosum: rote Knoten am Schienbein (Tibia)</td><td>Pyoderma gangraenosum: schmerzhaftes Geschwür</td></tr>
 <tr><td>Auge</td><td>Episkleritis: rot, Sehen normal</td><td>Uveitis: Schmerz, schlechtes Sehen; <b>am selben Tag</b> zum Augenarzt</td></tr>
 <tr><td>Leber</td><td>–</td><td>PSC, häufiger bei Colitis</td></tr></table>
 <p class="kt"><b>Merke:</b> Junger Mensch, wochenlang unblutiger Durchfall, Schmerz rechts unten, Gewichtsverlust: an Crohn denken.</p>` },
@@ -87,7 +87,7 @@ STUDY_CONTENT.add({
 <p><b>Schritt 5 – Aktivität:</b> CDAI über 150 Punkte = aktiv, über 450 = schwer. Am Bett schneller: Harvey-Bradshaw-Index. Nach Therapiebeginn CRP, Calprotectin und Ultraschall innerhalb von drei Monaten kontrollieren.</p>
 <p class="kt"><b>Merke:</b> Calprotectin trennt Entzündung von Reizdarm, nicht Crohn von Infektion. ASCA und Gentests stellen keine Diagnose.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Merkmal</th><th>Morbus Crohn</th><th>Colitis ulcerosa</th></tr>
-<tr><td>Ort</td><td>Mund bis After, oft terminales Ileum</td><td>Nur Dickdarm, immer ab Rektum</td></tr>
+<tr><td>Ort</td><td>Mund bis After, oft terminales Ileum</td><td>Nur Dickdarm (Kolon), immer ab Rektum</td></tr>
 <tr><td>Muster</td><td>Herdförmig</td><td>Lückenlos</td></tr>
 <tr><td>Tiefe</td><td>Transmural</td><td>Mukosa, Submukosa</td></tr>
 <tr><td>Stuhl</td><td>Meist unblutig</td><td>Blutig-schleimig, Tenesmen</td></tr>

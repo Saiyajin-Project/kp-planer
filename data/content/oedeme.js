@@ -21,7 +21,7 @@ STUDY_CONTENT.add({
 <ul><li><b>Hydrostatischer Druck:</b> Der Blutdruck in der Kapillare drückt Wasser ins Gewebe.</li>
 <li><b>Onkotischer Druck:</b> Bluteiweiße, vor allem Albumin aus der Leber, halten Wasser im Gefäß.</li>
 <li><b>Lymphgefäße</b> bringen den Rest in die Venen zurück.</li></ul>
-<p><b>Warum die Knöchel?</b> Im Stehen ist der Venendruck unten am höchsten. Beim Liegenden ist das <b>Kreuzbein</b> der tiefste Punkt.</p>
+<p><b>Warum die Knöchel?</b> Im Stehen ist der Venendruck unten am höchsten. Beim Liegenden ist das <b>Kreuzbein</b> (Os sacrum) der tiefste Punkt.</p>
 <p>Beidseitige Beinödeme sieht man erst ab etwa 2–3 Litern Einlagerung, die Waage zeigt sie früher.</p>
 <p class="kt"><b>Merke:</b> Ödeme folgen der Schwerkraft: beim Gehenden Knöchel, beim Liegenden Kreuzbein.</p>` },
     { h: '3. Krankheitsverständnis', html: `<table><tr><th>Mechanismus</th><th>Was passiert</th><th>Beispiele</th></tr>
@@ -63,8 +63,8 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Die Medikamentenfrage ist Pflicht.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte und Gewicht:</b> Das Aufnahmegewicht ist der Vergleichswert für die Behandlung.</li>
 <li><b>Ansehen:</b> beide Beine frei; Umfang, Farbe, Haut und Füße vergleichen.</li>
-<li><b>Drücken:</b> nach Schmerz fragen, dann 5–10 Sekunden mit dem Daumen auf Innenknöchel und Schienbein. Bleibt eine <b>Delle</b>, ist das Ödem eindrückbar.</li>
-<li><b>Höhe notieren:</b> Knöchel, Unterschenkel, Oberschenkel, Rumpf. Beim Liegenden auch das Kreuzbein drücken.</li>
+<li><b>Drücken:</b> nach Schmerz fragen, dann 5–10 Sekunden mit dem Daumen auf Innenknöchel (Malleolus medialis) und Schienbein (Tibia). Bleibt eine <b>Delle</b>, ist das Ödem eindrückbar.</li>
+<li><b>Höhe notieren:</b> Knöchel, Unterschenkel, Oberschenkel, Rumpf. Beim Liegenden auch das Kreuzbein (Os sacrum) drücken.</li>
 <li><b>Umfang messen:</b> 10 cm unterhalb der Tuberositas tibiae. Mehr als 3 cm Unterschied ist ein TVT-Punkt.</li>
 <li><b>Stemmer-Zeichen:</b> Lässt sich an der 2. Zehe keine Hautfalte abheben, ist es positiv: Lymphödem. Negativ schließt ein frühes nicht aus.</li></ol>
 <table><tr><th>Befund</th><th>Bedeutung</th></tr>
@@ -98,9 +98,9 @@ STUDY_CONTENT.add({
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
 <tr><td>Tiefe Venenthrombose</td><td>Akut, einseitig, livide; Vene nicht komprimierbar</td></tr>
 <tr><td>Erysipel</td><td>Scharf begrenzte heiße Rötung, <b>Fieber, Schüttelfrost</b>, CRP ↑, oft Fußpilz</td></tr>
-<tr><td>Rupturierte Baker-Zyste</td><td>Plötzlicher Schmerz in der Kniekehle bei Arthrose oder Rheuma; Sonographie</td></tr>
+<tr><td>Rupturierte Baker-Zyste</td><td>Plötzlicher Schmerz in der Kniekehle (Fossa poplitea) bei Arthrose oder Rheuma; Sonographie</td></tr>
 <tr><td>Muskelfaserriss</td><td>Schmerz bei einer Bewegung, Bluterguss</td></tr>
-<tr><td>Chronisch-venöse Insuffizienz</td><td>Abends schlimmer, Krampfadern, braune Haut, Ulkus am Innenknöchel</td></tr>
+<tr><td>Chronisch-venöse Insuffizienz</td><td>Abends schlimmer, Krampfadern, braune Haut, Ulkus am Innenknöchel (Malleolus medialis)</td></tr>
 <tr><td>Lymphödem</td><td>Zehen und Fußrücken dick, <b>Stemmer positiv</b></td></tr>
 <tr><td>Lipödem</td><td>Fast nur Frauen, symmetrisch, Schmerz, blaue Flecken, <b>Füße frei</b>, Stemmer negativ</td></tr>
 <tr><td>Kardiales Ödem</td><td>Gestaute Halsvenen, Luftnot, NT-proBNP ↑</td></tr>
@@ -143,7 +143,7 @@ STUDY_CONTENT.add({
 <li><b>Arztbrief:</b> Ursache, Entlassungsgewicht, geänderte Medikamente mit Grund, Laborkontrolle in 5–7 Tagen.</li>
 <li><b>Entlassen:</b> „Wiegen Sie sich jeden Morgen. Bei mehr als zwei Kilo in drei Tagen gehen Sie zum Hausarzt.“</li></ol>
 <p><b>Oberarzt anrufen</b> bei:</p>
-<ul><li>Luftnot, Sättigungsabfall, Verdacht auf Lungenembolie, Schwellung an Zunge, Lippen oder Kehlkopf</li>
+<ul><li>Luftnot, Sättigungsabfall, Verdacht auf Lungenembolie, Schwellung an Zunge, Lippen oder Kehlkopf (Larynx)</li>
 <li>blauem, prallem, stark schmerzendem Bein</li>
 <li>Kalium &lt; 3,0 oder &gt; 5,5 mmol/l, Natrium &lt; 125 mmol/l</li>
 <li>Kreatininanstieg, Urin &lt; 0,5 ml/kg/h, Schwangeren mit hohem Blutdruck</li></ul>
@@ -166,7 +166,7 @@ STUDY_CONTENT.add({
 <li><b>Diuretika ohne Grund:</b> langsam ausschleichen, sonst droht ein <b>idiopathisches</b> Ödem.</li></ul>
 <p class="kt"><b>Merke:</b> Quaddeln = Histamin = Adrenalin. Keine Quaddeln und ACE-Hemmer = Bradykinin = Atemweg sichern, Icatibant.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Definition → vier Mechanismen → ein- oder beidseitig → Anamnese und Untersuchung → Labor mit Urin → Bildgebung → Therapie der Ursache. Akut einseitig: mit der TVT beginnen.</p>
-<p><b>Häufige Fehler:</b> Furosemid ohne geklärte Ursache, Urinstix vergessen, Kompression ohne Pulse, D-Dimere als Beweis, Lymphödem als „nie eindrückbar“, Kreuzbein nicht untersucht.</p>
+<p><b>Häufige Fehler:</b> Furosemid ohne geklärte Ursache, Urinstix vergessen, Kompression ohne Pulse, D-Dimere als Beweis, Lymphödem als „nie eindrückbar“, Kreuzbein (Os sacrum) nicht untersucht.</p>
 <p class="kt"><b>Merke:</b> Mechanismus → Seite → Ursache → Beweis → ursächliche Therapie.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>ACE</dt><dd>Angiotensin-konvertierendes Enzym</dd><dt>CPAP</dt><dd>kontinuierlicher positiver Atemwegsdruck (Atemmaske)</dd><dt>CRP</dt><dd>C-reaktives Protein</dd><dt>CT / MRT</dt><dd>Computertomographie / Magnetresonanztomographie</dd><dt>CVI</dt><dd>chronisch-venöse Insuffizienz</dd><dt>eGFR</dt><dd>geschätzte glomeruläre Filtrationsrate</dd><dt>EKG</dt><dd>Elektrokardiogramm</dd><dt>INR</dt><dd>International Normalized Ratio (Gerinnungswert)</dd><dt>NSAR</dt><dd>nichtsteroidale Antirheumatika</dd><dt>NT-proBNP</dt><dd>N-terminales pro-B-Typ natriuretisches Peptid</dd><dt>NYHA</dt><dd>New York Heart Association (Stadien der Herzinsuffizienz)</dd><dt>pAVK</dt><dd>periphere arterielle Verschlusskrankheit</dd><dt>RAAS</dt><dd>Renin-Angiotensin-Aldosteron-System</dd><dt>SBAR</dt><dd>Situation, Background, Assessment, Recommendation (Übergabeschema)</dd><dt>TSH</dt><dd>Thyreoidea-stimulierendes Hormon</dd><dt>TVT</dt><dd>tiefe Venenthrombose</dd></dl>` }
   ],
@@ -286,7 +286,7 @@ STUDY_CONTENT.add({
     { q: 'Warum helfen Diuretika beim Amlodipin-Ödem kaum?', a: 'Die Arteriolen sind erweitert, der Kapillardruck steigt; es liegt eine Umverteilung vor, keine Überwässerung.' },
     { q: 'Warum schwellen beim nephrotischen Syndrom morgens die Augenlider?', a: 'Eiweißmangel wirkt im ganzen Körper; im Liegen lagert sich das Wasser im lockeren Lidgewebe ein.' },
     { q: 'Wo suchen Sie beim bettlägerigen Patienten nach Ödemen?', a: 'Über dem Kreuzbein (tiefster Punkt im Liegen).' },
-    { q: 'Wie prüfen Sie die Eindrückbarkeit eines Ödems?', a: 'Mit dem Daumen 5–10 Sekunden auf Schienbeinkante und Innenknöchel drücken, loslassen, auf eine bleibende Delle achten; beide Seiten vergleichen.' },
+    { q: 'Wie prüfen Sie die Eindrückbarkeit eines Ödems?', a: 'Mit dem Daumen 5–10 Sekunden auf Schienbeinkante und Innenknöchel (Malleolus medialis) drücken, loslassen, auf eine bleibende Delle achten; beide Seiten vergleichen.' },
     { q: 'Was müssen Sie vor einer Kompressionstherapie prüfen?', a: 'Fußpulse, bei Zweifel Knöchel-Arm-Index; kontraindiziert bei Index < 0,5 und dekompensierter Herzinsuffizienz.' },
     { q: 'Welches Diuretikum ist die Basis bei Aszites durch Leberzirrhose, und mit welcher Dosis beginnt man?', a: 'Spironolacton 100 mg/Tag, bei Bedarf plus Furosemid 40 mg/Tag.' },
     { q: 'Wie schnell darf Aszites ohne Beinödeme ausgeschwemmt werden?', a: 'Höchstens 0,5 kg pro Tag (mit Beinödemen höchstens 1 kg pro Tag).' },
@@ -298,7 +298,7 @@ STUDY_CONTENT.add({
     { q: 'Eine Patientin hat seit zwei Tagen ein geschwollenes linkes Bein. Was ist Ihre Verdachtsdiagnose und was tun Sie?', a: 'Ein akutes einseitiges Beinödem spricht bis zum Beweis des Gegenteils für eine tiefe Beinvenenthrombose. Ich schätze die klinische Wahrscheinlichkeit mit dem Wells-Score ein. Bei niedriger Wahrscheinlichkeit bestimme ich die D-Dimere und kann bei negativem Ergebnis eine Thrombose weitgehend ausschließen; bei hoher Wahrscheinlichkeit oder positiven D-Dimeren folgt die Kompressionssonographie. Differenzialdiagnostisch denke ich an Erysipel, rupturierte Baker-Zyste, Muskelfaserriss und Lymphödem.' },
     { q: 'Welche Ursachen generalisierter Ödeme kennen Sie und wie unterscheiden Sie sie?', a: 'Die wichtigsten Ursachen sind Herzinsuffizienz, Niereninsuffizienz bzw. nephrotisches Syndrom, Leberzirrhose, Eiweißmangel durch Malnutrition oder enteralen Verlust und die Hypothyreose. Bei der Herzinsuffizienz finde ich Dyspnoe, Halsvenenstauung und ein erhöhtes NT-proBNP. Beim nephrotischen Syndrom stehen Lidödeme, massive Proteinurie und Hypalbuminämie im Vordergrund. Bei der Zirrhose sehe ich Leberhautzeichen, Aszites und eine eingeschränkte Syntheseleistung. Medikamente, vor allem Kalziumantagonisten, muss ich immer abfragen.' },
     { q: 'Erklären Sie, wie ein Ödem entsteht.', a: 'An der Kapillare stehen sich zwei Kräfte gegenüber: Der hydrostatische Druck drückt Wasser ins Gewebe, der onkotische Druck der Bluteiweiße hält es im Gefäß. Was übrig bleibt, transportieren die Lymphgefäße ab. Ein Ödem entsteht, wenn der hydrostatische Druck steigt, etwa bei Herzinsuffizienz oder Thrombose, oder wenn das Albumin sinkt, etwa bei Leberzirrhose oder nephrotischem Syndrom. Auch eine undichte Gefäßwand bei Entzündung oder Allergie und ein gestörter Lymphabfluss führen dazu. Bei Herz-, Leber- und Nierenerkrankungen hält die Niere über das RAAS zusätzlich Salz und Wasser zurück und verstärkt das Ödem.' },
-    { q: 'Zeigen Sie mir am Patienten, wie Sie Beinödeme untersuchen.', a: 'Ich bitte den Patienten, sich hinzulegen und beide Beine frei zu machen, und frage zuerst nach Schmerzen. Ich vergleiche beide Seiten: Schwellung, Farbe, Hautveränderungen und ob die Füße betroffen sind. Dann drücke ich am Innenknöchel und auf dem Schienbein etwa 5 bis 10 Sekunden und prüfe, ob eine Delle bleibt und wie weit das Ödem reicht. Ich prüfe das Stemmer-Zeichen an der zweiten Zehe, messe bei Seitendifferenz den Wadenumfang und taste die Fußpulse. Anschließend suche ich die Ursache: Halsvenen, hepatojugulärer Reflux, Lungenbasen, Leberhautzeichen und Aszites.' },
+    { q: 'Zeigen Sie mir am Patienten, wie Sie Beinödeme untersuchen.', a: 'Ich bitte den Patienten, sich hinzulegen und beide Beine frei zu machen, und frage zuerst nach Schmerzen. Ich vergleiche beide Seiten: Schwellung, Farbe, Hautveränderungen und ob die Füße betroffen sind. Dann drücke ich am Innenknöchel (Malleolus medialis) und auf dem Schienbein (Tibia) etwa 5 bis 10 Sekunden und prüfe, ob eine Delle bleibt und wie weit das Ödem reicht. Ich prüfe das Stemmer-Zeichen an der zweiten Zehe, messe bei Seitendifferenz den Wadenumfang und taste die Fußpulse. Anschließend suche ich die Ursache: Halsvenen, hepatojugulärer Reflux, Lungenbasen, Leberhautzeichen und Aszites.' },
     { q: 'Ein Patient mit geschwollenen Beinen bekommt vom Hausarzt seit Wochen Furosemid, ohne Besserung. Was überlegen Sie?', a: 'Zuerst stelle ich die Ursache infrage, denn Diuretika wirken nur bei Überwässerung. Ich prüfe, ob ein Medikamentenödem, zum Beispiel durch Amlodipin, eine venöse Insuffizienz, ein Lymph- oder ein Lipödem vorliegt; dort sind Diuretika nutzlos. Dann untersuche ich den Urin auf Eiweiß und bestimme Albumin, Kreatinin, NT-proBNP, Leberwerte und TSH. Bei echter Überwässerung kläre ich, ob die Dosis zu niedrig ist, der Patient die Tabletten nimmt, viel Salz isst oder NSAR einnimmt. Außerdem kontrolliere ich Kalium, Natrium und Kreatinin, weil die Behandlung schaden kann.' }
   ],
   fall: {

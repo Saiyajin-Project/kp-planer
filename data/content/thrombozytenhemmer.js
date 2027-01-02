@@ -97,7 +97,7 @@ STUDY_CONTENT.add({
 <tr><td>„Nehmen Sie Ibuprofen oder andere Schmerzmittel?“</td><td>Blutung, schwächere ASS-Wirkung</td></tr></table>
 <p class="kt"><b>Merke:</b> Bei jedem Plättchenhemmer drei Dinge klären: Warum? Seit wann? Bis wann? Ohne diese Antworten setzen Sie nichts ab.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Kreislauf:</b> Puls und Blutdruck. Schneller Puls und niedriger Druck sprechen für einen größeren Blutverlust.</li>
-<li><b>Haut und Schleimhaut:</b> Punktförmige Blutungen (Petechien), blaue Flecken, Zahnfleisch und Bindehaut ansehen.</li>
+<li><b>Haut und Schleimhaut:</b> Punktförmige Blutungen (Petechien), blaue Flecken, Zahnfleisch und Bindehaut (Konjunktiva) ansehen.</li>
 <li><b>Rektale Untersuchung</b> bei Verdacht: Schwarzer, klebriger Stuhl am Handschuh bedeutet Blutung, meist aus dem oberen Magen-Darm-Trakt.</li>
 <li><b>Neurologie</b> bei Kopfschmerz oder Sturz: Bewusstsein, Pupillen, Kraft in Armen und Beinen.</li>
 <li><b>Punktionsstelle</b> nach Herzkatheter: Schwellung, Strömungsgeräusch, Fußpulse oder Handpuls.</li></ul>

@@ -27,7 +27,7 @@ STUDY_CONTENT.add({
     { h: '3. Krankheitsverständnis', html: `<ol><li><b>Kontakt:</b> Das Allergen verbindet zwei IgE-Antikörper auf einer Mastzelle.</li>
 <li><b>Ausschüttung:</b> Mastzellen und Basophile entleeren sich schlagartig: Histamin, Tryptase, Leukotriene, PAF.</li>
 <li><b>Gefäße werden weit:</b> Der Blutdruck fällt.</li>
-<li><b>Gefäße werden undicht:</b> In Minuten verschwindet viel Flüssigkeit ins Gewebe. Haut und Kehlkopf schwellen an, im Gefäß fehlt Volumen.</li>
+<li><b>Gefäße werden undicht:</b> In Minuten verschwindet viel Flüssigkeit ins Gewebe. Haut und Kehlkopf (Larynx) schwellen an, im Gefäß fehlt Volumen.</li>
 <li><b>Bronchien verengen sich:</b> Der Patient giemt und bekommt keine Luft.</li></ol>
 <p><b>Ohne IgE geht es auch:</b> Kontrastmittel, NSAR und Opioide können Mastzellen direkt reizen. Klinik und Behandlung sind gleich, und es kann schon beim ersten Kontakt passieren.</p>
 <table><tr><th></th><th>Häufige Auslöser</th></tr>
@@ -69,7 +69,7 @@ STUDY_CONTENT.add({
 <li><b>C – Kreislauf:</b> Puls, Blutdruck, Rekapillarisierungszeit. Anfangs ist die Haut oft warm und rot trotz Schock.</li>
 <li><b>D – Bewusstsein:</b> ansprechbar? Blutzucker messen.</li>
 <li><b>E – Entkleiden:</b> Quaddeln an Bauch, Rücken und Leisten suchen, Stachel und Einstichstelle finden. Danach warmhalten.</li></ol>
-<p class="kt"><b>Merke:</b> Stridor beim Einatmen = Kehlkopf. Giemen beim Ausatmen = Bronchien. Beides verlangt sofort Adrenalin.</p>` },
+<p class="kt"><b>Merke:</b> Stridor beim Einatmen = Kehlkopf (Larynx). Giemen beim Ausatmen = Bronchien. Beides verlangt sofort Adrenalin.</p>` },
     { h: '7. Diagnostik', html: `<p>Die Anaphylaxie ist eine <b>klinische Diagnose</b>. Kein Test darf Adrenalin verzögern. Sie ist wahrscheinlich, wenn plötzlich eines davon auftritt:</p>
 <ul><li>Zwei oder mehr Organsysteme sind nach möglichem Allergenkontakt betroffen.</li>
 <li>Hautzeichen <b>plus</b> Atemnot oder Blutdruckabfall.</li>
@@ -294,7 +294,7 @@ STUDY_CONTENT.add({
     { q: 'Warum gibt man Adrenalin bei Anaphylaxie nicht subkutan (s. c.)?', a: 'Es verengt die Hautgefäße und wird zu langsam aufgenommen.' },
     { q: 'Blass, schwitzig, Puls 45/min nach einer Injektion, keine Quaddeln – was ist es?', a: 'Eher eine vasovagale Synkope: hinlegen, Beine hoch. Bei Anaphylaxie ist der Puls meist schnell.' },
     { q: 'Warum dürfen Patienten mit Anaphylaxie nicht aufstehen?', a: 'Das Blut versackt in den weiten Beingefäßen. Das Herz bekommt kein Volumen mehr, der Kreislauf kann stillstehen.' },
-    { q: 'Stridor oder Giemen bei Anaphylaxie: Wo ist jeweils die Enge?', a: 'Stridor beim Einatmen: Kehlkopf. Giemen beim Ausatmen: Bronchien.' },
+    { q: 'Stridor oder Giemen bei Anaphylaxie: Wo ist jeweils die Enge?', a: 'Stridor beim Einatmen: Kehlkopf (Larynx). Giemen beim Ausatmen: Bronchien.' },
     { q: 'Wie viel Volumen bekommt ein Erwachsener im anaphylaktischen Schock als Bolus?', a: '500–1000 ml balancierte Vollelektrolytlösung in etwa 5 Minuten, insgesamt oft 1–3 Liter.' }
   ],
   pruefung: [

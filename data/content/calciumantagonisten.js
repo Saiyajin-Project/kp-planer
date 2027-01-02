@@ -69,7 +69,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Puls</b></td><td>Gleich oder schneller</td><td>Langsamer</td><td>Langsamer</td></tr>
 <tr><td><b>Mit Betablocker?</b></td><td>Ja</td><td>Nein</td><td>Nein</td></tr></table>
 <p><b>Warum macht kurz wirksames Nifedipin Herzrasen?</b></p>
-<ol><li>Der Blutdruck fällt schlagartig.</li><li>Die Druckfühler in der Halsschlagader melden Gefahr.</li><li>Der Sympathikus treibt das Herz an: Reflextachykardie.</li><li>Das Herz verbraucht mehr Sauerstoff. Bei enger Herzkranzarterie droht ein Infarkt.</li></ol>
+<ol><li>Der Blutdruck fällt schlagartig.</li><li>Die Druckfühler in der Halsschlagader (A. carotis) melden Gefahr.</li><li>Der Sympathikus treibt das Herz an: Reflextachykardie.</li><li>Das Herz verbraucht mehr Sauerstoff. Bei enger Herzkranzarterie droht ein Infarkt.</li></ol>
 <p>Amlodipin flutet langsam an und wirkt über 24 Stunden. Der Körper bemerkt keinen plötzlichen Abfall und steuert kaum gegen.</p>
 <p class="kt"><b>Merke:</b> Nicht der niedrige Druck ist das Problem, sondern der schnelle Abfall. Darum lang wirksame Mittel bevorzugen und Nifedipin nie als schnelle „Notfallkapsel“ gegen hohen Blutdruck geben.</p>` },
     { h: '4. Klinik: Nebenwirkungen verstehen', html: `<table><tr><th>Beschwerde</th><th>Mittel</th><th>Warum?</th></tr>
@@ -91,7 +91,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Vor Verapamil oder Diltiazem immer drei Dinge klären: Betablocker? Herzschwäche? AV-Block?</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Blutdruck</b> nach 5 Minuten Ruhe im Sitzen, bei Älteren auch 1 und 3 Minuten nach dem Aufstehen. Ein Abfall um mindestens 20 mmHg systolisch erklärt Schwindel.</li>
 <li><b>Puls</b> 30 Sekunden tasten, bei unregelmäßigem Schlag eine Minute. Unter 50/min: EKG schreiben.</li>
-<li><b>Ödem prüfen:</b> Daumen etwa 10 Sekunden auf das Schienbein drücken. Eine bleibende Delle spricht für Wassereinlagerung.</li>
+<li><b>Ödem prüfen:</b> Daumen etwa 10 Sekunden auf das Schienbein (Tibia) drücken. Eine bleibende Delle spricht für Wassereinlagerung.</li>
 <li><b>Seitenvergleich:</b> Ein Bein dick und schmerzhaft spricht für eine Thrombose, nicht für Amlodipin.</li>
 <li><b>Halsvenen und Lunge:</b> Gestaute Venen und feuchte Rasselgeräusche sprechen für Herzschwäche.</li>
 <li><b>Herz abhören:</b> Ein raues Systolikum mit Fortleitung in den Hals kann eine Aortenstenose sein.</li></ul>

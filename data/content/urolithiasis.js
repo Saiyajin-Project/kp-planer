@@ -30,14 +30,14 @@ STUDY_CONTENT.add({
 <tr><td><b>Kalziumphosphat</b></td><td>Überfunktion der Nebenschilddrüse, renal-tubuläre Azidose</td><td>gut sichtbar</td></tr>
 <tr><td><b>Zystin</b> (selten)</td><td>Angeborener Transportfehler, junge Patienten</td><td>schwach sichtbar</td></tr></table>
 <p><b>Von der Blockade zum Schmerz:</b></p>
-<ol><li>Der Stein verschließt den Harnleiter, der Urin staut sich zurück.</li>
+<ol><li>Der Stein verschließt den Harnleiter (Ureter), der Urin staut sich zurück.</li>
 <li>Der Druck dehnt Nierenbecken und Nierenkapsel. <b>Prostaglandine</b> steigern die Durchblutung und damit den Druck weiter.</li>
 <li>Der Muskel zieht sich gegen das Hindernis zusammen. Darum kommt der Schmerz in Wellen.</li>
 <li>Bleibt der Stau, leidet die Niere. Bei Infektion gelangen Bakterien unter Druck ins Blut.</li></ol>
 <p class="kt"><b>Merke:</b> Harnsäuresteine sieht man im Röntgen nicht, im CT schon. Sie sind die einzigen häufigen Steine, die sich mit Tabletten auflösen lassen.</p>
 <p class="kt"><b>Merke:</b> NSAR wirken bei der Kolik besonders gut, weil sie Prostaglandine hemmen und so auch den Druck in der Niere senken.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Warum?</th></tr>
-<tr><td>Plötzlicher, stärkster Flankenschmerz in Wellen</td><td>Dehnung und Krampf des Harnleiters</td></tr>
+<tr><td>Plötzlicher, stärkster Flankenschmerz in Wellen</td><td>Dehnung und Krampf des Harnleiters (Ureter)</td></tr>
 <tr><td>Unruhe, der Patient läuft umher</td><td>Der Schmerz ist viszeral: Keine Lage hilft</td></tr>
 <tr><td>Übelkeit, Erbrechen, geblähter Bauch</td><td>Gemeinsame Nerven von Niere und Darm</td></tr>
 <tr><td>Blut im Urin, oft nur im Teststreifen</td><td>Der Stein verletzt die Schleimhaut</td></tr>
@@ -155,7 +155,7 @@ STUDY_CONTENT.add({
   ],
   summary: [
     { h: 'Definition & Steinarten', points: [
-      'Harnsteine in Niere (Nephrolithiasis), Harnleiter (Ureterolithiasis), Blase oder Harnröhre; Männer häufiger, Gipfel 30–60 Jahre, hohe Rezidivrate (etwa 50 % in 10 Jahren)',
+      'Harnsteine in Niere (Nephrolithiasis), Harnleiter (Ureterolithiasis), Blase oder Harnröhre (Urethra); Männer häufiger, Gipfel 30–60 Jahre, hohe Rezidivrate (etwa 50 % in 10 Jahren)',
       'Kalziumoxalat (ca. 70 %, röntgendicht): Hyperkalziurie, Hyperoxalurie (oxalatreiche Kost, enterale Hyperoxalurie bei Morbus Crohn/Kurzdarm durch Fettmalabsorption), Hypozitraturie, geringe Trinkmenge',
       'Harnsäure (ca. 10 %, im Röntgen nicht sichtbar, im CT sichtbar): saurer Urin-pH, Hyperurikosurie, Gicht, metabolisches Syndrom; einziger durch orale Litholyse auflösbarer Stein',
       'Infektsteine – Struvit/Magnesium-Ammonium-Phosphat (ca. 5–10 %): Urease-bildende Bakterien (Proteus, Klebsiella) → alkalischer Urin, oft Ausgusssteine',
@@ -292,7 +292,7 @@ STUDY_CONTENT.add({
     { q: 'Welche Trinkmenge empfehlen Sie zur Vorbeugung von Harnsteinen?', a: '2,5–3 l pro Tag (Urinvolumen ≥ 2–2,5 l).' },
     { q: 'Soll ein Kalziumoxalat-Steinpatient kalziumarm essen?', a: 'Nein – normale Kalziumzufuhr (1000–1200 mg/Tag), da Kalzium Oxalat im Darm bindet.' },
     { q: 'Welche drei physiologischen Engen hat der Harnleiter?', a: 'Nierenbecken-Harnleiter-Übergang, Kreuzung der Iliakalgefäße, Durchtritt durch die Blasenwand.' },
-    { q: 'Warum läuft ein Patient mit Nierenkolik umher, während ein Patient mit Peritonitis still liegt?', a: 'Kolik ist ein viszeraler Schmerz, keine Lage hilft. Bei Peritonitis reizt jede Bewegung das entzündete Bauchfell.' },
+    { q: 'Warum läuft ein Patient mit Nierenkolik umher, während ein Patient mit Peritonitis still liegt?', a: 'Kolik ist ein viszeraler Schmerz, keine Lage hilft. Bei Peritonitis reizt jede Bewegung das entzündete Bauchfell (Peritoneum).' },
     { q: 'Warum helfen NSAR bei der Nierenkolik so gut?', a: 'Sie hemmen Prostaglandine. Die Niere wird weniger durchblutet, und der Druck vor dem Stein sinkt.' },
     { q: 'Warum macht man das CT bei Steinverdacht ohne Kontrastmittel?', a: 'Kontrastmittel im Harnweg ist weiß wie der Stein und würde ihn verdecken.' },
     { q: 'Wann darf ein Patient mit Harnleiterstein nach Hause?', a: 'Schmerzfrei, kein Fieber, kleiner Stein, gute Nierenfunktion und zwei Nieren; dazu Urinsieb und urologischer Termin.' },
@@ -305,7 +305,7 @@ STUDY_CONTENT.add({
     { q: 'Ein 38-Jähriger mit Nierenkolik und bekanntem Harnstau hat plötzlich 39,2 °C Fieber und Schüttelfrost. Was tun Sie?', a: 'Das ist eine infizierte Harnstauungsniere und damit ein urologischer Notfall mit Gefahr der Urosepsis. Ich nehme Blut- und Urinkulturen ab und beginne sofort eine kalkulierte intravenöse Antibiose, etwa mit Ceftriaxon oder Piperacillin/Tazobactam. Entscheidend ist die umgehende Entlastung der Niere durch eine Ureterschiene oder eine perkutane Nephrostomie. Eine definitive Steinbehandlung erfolgt erst nach Ausheilung der Infektion. Der Patient wird engmaschig auf Sepsiszeichen überwacht.' },
     { q: 'Wie beraten Sie einen Patienten nach dem ersten Kalziumoxalatstein?', a: 'Ich erkläre, dass Harnsteine häufig wiederkehren und dass die allgemeine Metaphylaxe das Risiko deutlich senkt. Er sollte über den Tag verteilt 2,5 bis 3 Liter trinken, sodass mindestens 2 bis 2,5 Liter Urin entstehen. Ich empfehle eine kochsalzarme, ballaststoffreiche Ernährung mit wenig tierischem Eiweiß und normaler, nicht reduzierter Kalziumzufuhr sowie Gewichtsnormalisierung und Bewegung. Oxalatreiche Lebensmittel wie Spinat, Rhabarber und Nüsse sollte er nur maßvoll essen. Bei Rezidiven oder Hochrisikokriterien veranlasse ich eine erweiterte Stoffwechseldiagnostik mit 24-Stunden-Sammelurin.' },
     { q: 'Welche Differenzialdiagnosen kommen bei akutem Flankenschmerz infrage, und wie grenzen Sie sie ab?', a: 'Zuerst denke ich an die gefährlichen Ursachen. Ein rupturiertes Bauchaortenaneurysma schließe ich bei älteren Patienten sofort mit dem Ultraschall aus. Bei Frauen mache ich einen Schwangerschaftstest wegen einer Extrauteringravidität, bei Männern untersuche ich die Hoden wegen einer Torsion. Fieber und Dauerschmerz ohne Harnstau sprechen für eine Pyelonephritis, Abwehrspannung für eine Appendizitis oder Divertikulitis. Bei Vorhofflimmern denke ich auch an einen Niereninfarkt. Für den Harnstein sprechen der wellenförmige Schmerz, die Unruhe und Blut im Urin, gesichert wird er im Nativ-CT.' },
-    { q: 'Erklären Sie die Verfahren zur Entfernung von Harnsteinen. Wann nehmen Sie welches?', a: 'Es gibt drei wichtige Verfahren. Bei der Ureterorenoskopie gehe ich durch Harnröhre und Blase zum Stein und entferne oder lasere ihn unter Sicht; sie eignet sich besonders für Harnleitersteine. Die extrakorporale Stoßwellenlithotripsie zertrümmert den Stein von außen, die Teile müssen selbst abgehen; sie passt für Nierensteine bis 2 cm. Bei Nierensteinen über 2 cm ist die perkutane Nephrolitholapaxie über die Haut die erste Wahl. Die Stoßwelle ist unter anderem in der Schwangerschaft, bei Gerinnungsstörung und bei unbehandeltem Infekt verboten. Vor jedem Eingriff behandle ich eine Harnwegsinfektion.' },
+    { q: 'Erklären Sie die Verfahren zur Entfernung von Harnsteinen. Wann nehmen Sie welches?', a: 'Es gibt drei wichtige Verfahren. Bei der Ureterorenoskopie gehe ich durch Harnröhre (Urethra) und Blase zum Stein und entferne oder lasere ihn unter Sicht; sie eignet sich besonders für Harnleitersteine. Die extrakorporale Stoßwellenlithotripsie zertrümmert den Stein von außen, die Teile müssen selbst abgehen; sie passt für Nierensteine bis 2 cm. Bei Nierensteinen über 2 cm ist die perkutane Nephrolitholapaxie über die Haut die erste Wahl. Die Stoßwelle ist unter anderem in der Schwangerschaft, bei Gerinnungsstörung und bei unbehandeltem Infekt verboten. Vor jedem Eingriff behandle ich eine Harnwegsinfektion.' },
     { q: 'Klären Sie einen Patienten mit Harnleiterstein über die Einlage einer Ureterschiene auf.', a: '„Ein Stein versperrt den Abfluss Ihrer Niere. Wir legen einen dünnen Schlauch von der Blase in die Niere, damit der Urin wieder abfließt. Das geschieht durch die Harnröhre, ohne Schnitt, meist in kurzer Narkose. Möglich sind Blutungen, Infektionen und selten eine Verletzung des Harnleiters; häufig spüren Sie danach Harndrang, und der Urin ist etwas rötlich. Der Schlauch muss später wieder entfernt werden, den Termin bekommen Sie schriftlich. Ohne den Eingriff kann die Niere Schaden nehmen, und eine Infektion kann ins Blut gelangen. Haben Sie Fragen?“' }
   ],
   mcqs: [

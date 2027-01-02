@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Gastrinom</b></td><td>Mehrere oder tief sitzende Ulzera <b>plus Durchfall</b></td><td>Nüchterngastrin, Magen-pH</td></tr>
 <tr><td><b>Funktionelle Dyspepsie</b></td><td>Völlegefühl, Spiegelung unauffällig</td><td>Aufklären, Helicobacter testen</td></tr></table>
 <p><b>Rebound oder Rückfall?</b> Sodbrennen in den ersten zwei Wochen nach dem Absetzen ist oft nur überschießende Säure. Bleibt es länger, ist die Krankheit wahrscheinlich zurück.</p>
-<p class="kt"><b>Merke:</b> Brennen hinter dem Brustbein ist erst Reflux, wenn der Herzinfarkt ausgeschlossen ist.</p>` },
+<p class="kt"><b>Merke:</b> Brennen hinter dem Brustbein (Sternum) ist erst Reflux, wenn der Herzinfarkt ausgeschlossen ist.</p>` },
     { h: '9. Therapie', html: `<table><tr><th>Indikation</th><th>Pantoprazol</th><th>Dauer</th></tr>
 <tr><td><b>Refluxösophagitis</b></td><td>40 mg 1×/Tag</td><td>4 bis 8 Wochen, bei schwerer Form dauerhaft</td></tr>
 <tr><td><b>Ulcus duodeni, Ulcus ventriculi</b></td><td>40 mg 1×/Tag</td><td>4 bis 8 Wochen</td></tr>

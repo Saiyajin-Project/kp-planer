@@ -23,7 +23,7 @@ STUDY_CONTENT.add({
     { h: '3. Krankheitsverständnis', html: `<p><b>Chronisch:</b> In etwa 95 % engt Atherosklerose (Plaques) das Gefäß ein. Risiken: Rauchen (am stärksten), Diabetes, Hypertonie, hohes LDL, Alter, Nierenkrankheit.</p>
 <table><tr><th>Typ</th><th>Schmerz</th><th>Puls fehlt ab</th></tr>
 <tr><td><b>Beckentyp</b> (ca. 35 %), eher Raucher</td><td>Gesäß, Hüfte, Oberschenkel</td><td>Leiste</td></tr>
-<tr><td><b>Oberschenkeltyp</b> (ca. 50 %), eher Raucher</td><td>Wade</td><td>Kniekehle</td></tr>
+<tr><td><b>Oberschenkeltyp</b> (ca. 50 %), eher Raucher</td><td>Wade</td><td>Kniekehle (Fossa poplitea)</td></tr>
 <tr><td><b>Unterschenkeltyp</b> (ca. 15 %), eher Diabetiker</td><td>Fuß, Fußsohle</td><td>Fußpulse</td></tr></table>
 <p><b>Leriche-Syndrom:</b> Verschluss der Aortengabel. Gesäßschmerz beidseits beim Gehen, keine Leistenpulse, Erektionsstörung.</p>
 <p><b>Selten (jung, keine Risikofaktoren):</b> <b>Thrombangiitis obliterans</b> (starke Raucher, Finger und Zehen, Rauchstopp entscheidet), <b>Fibromuskuläre Dysplasie</b> (meist Frauen, Nieren- und Halsarterien).</p>
@@ -67,7 +67,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Gehstrecke immer in Metern aufschreiben, nur so ist der Verlauf vergleichbar.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Beide Beine frei machen, vergleichen:</b> blass, haarlos, dicke Nägel, dünne Wade, Wunden.</li>
 <li><b>Temperatur</b> mit dem Handrücken. <b>Rekapillarisierung:</b> Zehe drücken, Farbe kehrt normal in etwa 2 Sekunden zurück.</li>
-<li><b>Pulse</b> mit 2–3 Fingerkuppen, nicht mit dem Daumen (Eigenpuls): Leiste, Kniekehle bei leicht gebeugtem Knie, Fußrücken, hinter dem Innenknöchel.</li>
+<li><b>Pulse</b> mit 2–3 Fingerkuppen, nicht mit dem Daumen (Eigenpuls): Leiste, Kniekehle (Fossa poplitea) bei leicht gebeugtem Knie, Fußrücken, hinter dem Innenknöchel (Malleolus medialis).</li>
 <li><b>Abhören:</b> Aorta, Leiste, Oberschenkel, A. carotis. Systolisches Geräusch = Enge.</li>
 <li><b>Gefühl, Kraft, Herz, Bauch:</b> Vorhofflimmern? Aneurysma?</li></ol>
 <p><b>Ratschow-Lagerungsprobe:</b></p>
@@ -105,10 +105,10 @@ STUDY_CONTENT.add({
 <tr><td><b>Polyneuropathie</b></td><td>brennend, nachts, strumpfförmig</td><td>Fuß warm, Gefühl vermindert</td><td>Stimmgabel, Monofilament</td></tr>
 <tr><td><b>Arthrose</b></td><td>Anlaufschmerz</td><td>Pulse normal</td><td>Röntgen</td></tr>
 <tr><td><b>Bandscheibenvorfall</b></td><td>einschießend</td><td>Lasègue positiv</td><td>MRT</td></tr>
-<tr><td><b>Baker-Zyste</b></td><td>Druck in der Kniekehle</td><td>Schwellung</td><td>Sonographie</td></tr>
+<tr><td><b>Baker-Zyste</b></td><td>Druck in der Kniekehle (Fossa poplitea)</td><td>Schwellung</td><td>Sonographie</td></tr>
 <tr><td><b>Phlegmasia coerulea dolens</b></td><td>alle Venen verschlossen</td><td>massiv dick, blau</td><td>Notfall</td></tr></table>
 <table><tr><th>Wunde</th><th>Arteriell</th><th>Venös</th><th>Neuropathisch</th></tr>
-<tr><td>Ort</td><td>Zehen, Ferse, Außenknöchel</td><td>Innenknöchel</td><td>Fußsohle (Malum perforans)</td></tr>
+<tr><td>Ort</td><td>Zehen, Ferse, Außenknöchel (Malleolus lateralis)</td><td>Innenknöchel (Malleolus medialis)</td><td>Fußsohle (Malum perforans)</td></tr>
 <tr><td>Bild</td><td>ausgestanzt, trocken, schmerzt stark</td><td>flach, nässend</td><td>Hornhautrand, kaum Schmerz</td></tr>
 <tr><td>Therapie</td><td>Revaskularisation</td><td>Kompression</td><td>Druck wegnehmen</td></tr></table>
 <p><b>Vor jeder Kompression ABI messen.</b> Verboten (auch Thrombosestrümpfe) bei ABI unter 0,5 oder Knöcheldruck unter etwa 60 mmHg.</p>

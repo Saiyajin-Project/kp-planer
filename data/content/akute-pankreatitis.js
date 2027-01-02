@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
 <p>Bei den meisten Patienten heilt sie in etwa einer Woche. Bei einem kleineren Teil versagen Organe. Am ersten Tag weiß niemand sicher, wer dazugehört.</p>
 <p class="kt"><b>Merke:</b> Die akute Pankreatitis ist eine zunächst keimfreie Selbstverdauung des Pankreas. Gefährlich wird sie durch Volumenmangel und Organversagen, deshalb wird jeder Patient stationär überwacht.</p>` },
     { h: '2. Grundlagen', html: `<p>Drei Tatsachen erklären fast das ganze Krankheitsbild:</p>
-<ul><li><b>Lage:</b> Das Pankreas liegt hinter dem Bauchfell (retroperitoneal). Deshalb zieht der Schmerz in den Rücken, und die Bauchdecke bleibt meist elastisch.</li><li><b>Enzyme:</b> Es bildet Lipase, Amylase und Trypsinogen. Trypsinogen ist eine inaktive Vorstufe und wird normalerweise erst im Zwölffingerdarm zu Trypsin.</li><li><b>Mündung:</b> Gallengang und Pankreasgang enden meist gemeinsam an der Papille. Ein kleiner Gallenstein kann dort beide verschließen.</li></ul>
+<ul><li><b>Lage:</b> Das Pankreas liegt hinter dem Bauchfell (retroperitoneal). Deshalb zieht der Schmerz in den Rücken, und die Bauchdecke bleibt meist elastisch.</li><li><b>Enzyme:</b> Es bildet Lipase, Amylase und Trypsinogen. Trypsinogen ist eine inaktive Vorstufe und wird normalerweise erst im Zwölffingerdarm (Duodenum) zu Trypsin.</li><li><b>Mündung:</b> Gallengang und Pankreasgang enden meist gemeinsam an der Papille. Ein kleiner Gallenstein kann dort beide verschließen.</li></ul>
 <p class="kt"><b>Merke:</b> Gallengang und Pankreasgang haben meist eine gemeinsame Mündung. Darum kann ein Gallenstein eine Pankreatitis auslösen.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Die Kette:</b> Gangverschluss oder Zellschaden → Trypsin wird schon in der Drüse aktiv → Autodigestion → Botenstoffe → undichte Gefäße → Flüssigkeit verlässt den Kreislauf → Schock, Nierenversagen, Lungenversagen.</p>
 <p><b>Zwei gefährliche Phasen:</b> In der ersten Woche schadet die Entzündung des ganzen Körpers (SIRS). Ab etwa der zweiten Woche können Darmbakterien totes Gewebe besiedeln: infizierte Nekrose.</p>
@@ -29,7 +29,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Tumor</b></td><td>über 50 Jahre, keine andere Ursache</td></tr></table>
 <p class="kt"><b>Merke:</b> Gallensteine und Alkohol verursachen die meisten Fälle. Findet sich bei über 50-Jährigen keine Ursache, müssen Sie ein Pankreaskarzinom ausschließen.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Beschwerde</th><th>Warum?</th></tr>
-<tr><td><b>Plötzlicher, starker Oberbauchschmerz,</b> oft gürtelförmig in den Rücken</td><td>Nervengeflechte hinter dem Bauchfell sind gereizt</td></tr>
+<tr><td><b>Plötzlicher, starker Oberbauchschmerz,</b> oft gürtelförmig in den Rücken</td><td>Nervengeflechte hinter dem Bauchfell (Peritoneum) sind gereizt</td></tr>
 <tr><td>Übelkeit, Erbrechen</td><td>Magen und Darm sind mitgelähmt</td></tr>
 <tr><td>Geblähter Bauch, kaum Darmgeräusche</td><td>paralytischer Ileus durch die Entzündung daneben</td></tr>
 <tr><td>Fieber am ersten Tag</td><td>Botenstoffe, nicht unbedingt Bakterien</td></tr>
@@ -51,7 +51,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Immer fragen nach Gallensteinen, Alkohol (Menge und letzter Konsum), Medikamenten, kürzlicher ERCP und Gewichtsverlust.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte zuerst:</b> Puls, Blutdruck, Atemfrequenz, Sättigung, Temperatur, Bewusstsein. Sie zeigen Organversagen früher als der Bauch.</li><li><b>Volumenstatus:</b> trockene Zunge, stehende Hautfalte, Druck auf das Nagelbett. Über 2 Sekunden bis zur Rötung = schlechte Durchblutung.</li><li><b>Ansehen:</b> gelbe Skleren? Blaue Flecken am Nabel (Cullen-Zeichen) oder an der Flanke (Grey-Turner-Zeichen)?</li><li><b>Abhören:</b> spärliche Darmgeräusche; über der Lunge links unten oft leise (Pleuraerguss).</li><li><b>Tasten:</b> Knie anwinkeln, weit weg vom Schmerz beginnen. Typisch sind Druckschmerz im Epigastrium und „Gummibauch“.</li></ol>
 <p><b>Bretthart?</b> Dann passt der Befund eher zur Perforation. Sofort Chirurgie rufen und Bildgebung veranlassen.</p>
-<p class="kt"><b>Merke:</b> Der „Gummibauch“ ist prall-elastisch, weil das Pankreas hinter dem Bauchfell liegt. Ein brettharter Bauch spricht für eine Perforation.</p>` },
+<p class="kt"><b>Merke:</b> Der „Gummibauch“ ist prall-elastisch, weil das Pankreas hinter dem Bauchfell (Peritoneum) liegt. Ein brettharter Bauch spricht für eine Perforation.</p>` },
     { h: '7. Diagnostik', html: `<p class="kt"><b>Merke:</b> Diagnose bei 2 von 3 Kriterien: typischer Schmerz, Lipase über dem 3-Fachen der Norm, typische Bildgebung. Bei Schmerz plus hoher Lipase brauchen Sie kein CT.</p>
 <table><tr><th>Untersuchung</th><th>Warum?</th></tr>
 <tr><td><b>Lipase</b></td><td>Diagnose; nicht täglich wiederholen, die Höhe zeigt nicht die Schwere</td></tr>

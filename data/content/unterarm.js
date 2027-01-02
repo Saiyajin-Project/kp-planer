@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
 <ul><li><b>Olekranonfraktur:</b> die Spitze des Ellenbogens</li><li><b>Radiuskopffraktur:</b> das obere Ende der Speiche</li><li><b>Schaftfrakturen:</b> ein Knochen oder beide</li><li><b>Luxationsfrakturen:</b> Bruch plus verrenktes Gelenk, <b>Monteggia</b> und <b>Galeazzi</b></li></ul>
 <p>Der häufige Bruch am Handgelenk steht im Thema Distale Radiusfraktur.</p>
 <p class="kt"><b>Merke:</b> Ist nur ein Unterarmknochen gebrochen, suchen Sie immer die Verrenkung am Ellenbogen und am Handgelenk.</p>` },
-    { h: '2. Grundlagen', html: `<p>Elle und Speiche liegen wie ein Ring nebeneinander. Oben und unten verbinden sie Gelenke, dazwischen eine straffe Haut, die <b>Membrana interossea</b>.</p>
+    { h: '2. Grundlagen', html: `<p>Elle (Ulna) und Speiche liegen wie ein Ring nebeneinander. Oben und unten verbinden sie Gelenke, dazwischen eine straffe Haut, die <b>Membrana interossea</b>.</p>
 <p><b>Warum ist das wichtig?</b> Ein Ring bricht selten nur an einer Stelle. Verkürzt sich ein Knochen, muss der andere brechen oder aus dem Gelenk springen.</p>
 <table><tr><th>Struktur</th><th>Aufgabe</th></tr>
 <tr><td><b>Olekranon</b></td><td>Ansatz des Trizeps, streckt den Ellenbogen</td></tr>
@@ -24,7 +24,7 @@ STUDY_CONTENT.add({
 <tr><td><b>DRUG</b> (distales Radioulnargelenk)</td><td>Drehung am Handgelenk</td></tr></table>
 <p><b>Umwendbewegung</b> heißt: Handfläche nach unten (<b>Pronation</b>, „Brot schneiden“) und nach oben (<b>Supination</b>, „Suppe tragen“).</p>
 <p class="kt"><b>Merke:</b> Der Unterarm arbeitet wie ein einziges Gelenk. Schon kleine Fehlstellungen kosten die Drehung der Hand.</p>` },
-    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Olekranon:</b> Sturz auf den gebeugten Ellenbogen. Der Trizeps zieht das Stück nach oben, darum hält kein Gips.</li><li><b>Radiuskopf:</b> Sturz auf die gestreckte Hand. Der Kopf schlägt gegen den Oberarmknochen.</li><li><b>Parierfraktur:</b> Schlag auf den schützend erhobenen Arm, nur die Elle bricht.</li><li><b>Beide Knochen:</b> größere Gewalt, z. B. Motorrad oder Sturz aus der Höhe.</li></ul>
+    { h: '3. Krankheitsverständnis', html: `<ul><li><b>Olekranon:</b> Sturz auf den gebeugten Ellenbogen. Der Trizeps zieht das Stück nach oben, darum hält kein Gips.</li><li><b>Radiuskopf:</b> Sturz auf die gestreckte Hand. Der Kopf schlägt gegen den Oberarmknochen (Humerus).</li><li><b>Parierfraktur:</b> Schlag auf den schützend erhobenen Arm, nur die Elle (Ulna) bricht.</li><li><b>Beide Knochen:</b> größere Gewalt, z. B. Motorrad oder Sturz aus der Höhe.</li></ul>
 <table><tr><th></th><th>Monteggia</th><th>Galeazzi</th></tr>
 <tr><td><b>Gebrochen</b></td><td>Elle, oben oder Mitte</td><td>Speiche, unten</td></tr>
 <tr><td><b>Verrenkt</b></td><td>Radiuskopf am Ellenbogen</td><td>Elle am Handgelenk (DRUG)</td></tr>
@@ -36,7 +36,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Radiuskopf</b></td><td>Druckschmerz außen, Drehen der Hand schmerzt</td><td>der Kopf dreht sich bei jeder Umwendung</td></tr>
 <tr><td><b>Schaft</b></td><td>Schwellung, Fehlstellung, abnorme Beweglichkeit</td><td>beide Stützen sind unterbrochen</td></tr>
 <tr><td><b>Monteggia</b></td><td>dazu Schmerz und Vorwölbung am Ellenbogen</td><td>Radiuskopf steht falsch</td></tr>
-<tr><td><b>Galeazzi</b></td><td>dazu Schmerz am Handgelenk, Elle steht vor</td><td>DRUG ist gesprengt</td></tr></table>
+<tr><td><b>Galeazzi</b></td><td>dazu Schmerz am Handgelenk, Elle (Ulna) steht vor</td><td>DRUG ist gesprengt</td></tr></table>
 <p><b>Alarmzeichen:</b> Schmerz, der trotz Mittel zunimmt, harter Unterarm, taube oder kalte Finger, Wunde über dem Bruch.</p>
 <p class="kt"><b>Merke:</b> Kann der Patient den Ellenbogen nicht gegen die Schwerkraft strecken, ist der Streckapparat unterbrochen: meist Operation.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
@@ -58,7 +58,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> pDMS vor und nach jeder Schiene, Reposition und Operation prüfen und mit Uhrzeit dokumentieren.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Röntgen des Unterarms in zwei Ebenen mit Ellenbogen und Handgelenk.</b> Sie melden es an, nachdem Schmerzmittel und Schiene wirken. Sind die Gelenke nicht gut zu sehen, bestellen Sie eigene Aufnahmen.</p>
 <p><b>So lesen Sie das Bild:</b></p>
-<ol><li>Welcher Knochen, welches Drittel, wie weit verschoben oder verkürzt?</li><li><b>Ellenbogen:</b> Die Linie durch Speichenschaft und Radiuskopf muss in jeder Aufnahme die Mitte des Capitulum treffen, also der Gelenkrolle außen am Oberarm.</li><li><b>Handgelenk:</b> Steht die Elle vor, ist das DRUG breit?</li><li><b>Fettpolsterzeichen</b> am Ellenbogen: Blut im Gelenk, oft versteckter Radiuskopfbruch.</li></ol>
+<ol><li>Welcher Knochen, welches Drittel, wie weit verschoben oder verkürzt?</li><li><b>Ellenbogen:</b> Die Linie durch Speichenschaft und Radiuskopf muss in jeder Aufnahme die Mitte des Capitulum treffen, also der Gelenkrolle außen am Oberarm.</li><li><b>Handgelenk:</b> Steht die Elle (Ulna) vor, ist das DRUG breit?</li><li><b>Fettpolsterzeichen</b> am Ellenbogen: Blut im Gelenk, oft versteckter Radiuskopfbruch.</li></ol>
 <table><tr><th>Einteilung</th><th>Bedeutung</th></tr>
 <tr><td><b>Mayo</b> (Olekranon)</td><td>I nicht verschoben, II verschoben und stabil, III verschoben und instabil</td></tr>
 <tr><td><b>Mason</b> (Radiuskopf)</td><td>I nicht verschoben, II ein Stück verschoben, III Trümmer, IV mit Ellenbogenluxation</td></tr>
@@ -66,7 +66,7 @@ STUDY_CONTENT.add({
 <p><b>CT:</b> bei Trümmerbruch am Gelenk oder Luxationsfraktur. Beim Schaftbruch des Kindes ist es nicht nötig. <b>Labor</b> (Blutbild, Gerinnung, Kreatinin) vor einer Operation.</p>
 <p class="kt"><b>Merke:</b> Isolierter Ellenbruch im Bild? Erst die Linie durch den Radiuskopf prüfen. Trifft sie das Capitulum nicht, ist es eine Monteggia-Fraktur.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheit</th><th>Unterscheidendes Merkmal</th></tr>
-<tr><td><b>Parierfraktur</b></td><td>nur Elle gebrochen, beide Gelenke normal</td></tr>
+<tr><td><b>Parierfraktur</b></td><td>nur Elle (Ulna) gebrochen, beide Gelenke normal</td></tr>
 <tr><td><b>Monteggia</b></td><td>Elle gebrochen, Radiuskopf steht neben dem Capitulum</td></tr>
 <tr><td><b>Galeazzi</b></td><td>Speiche unten gebrochen, DRUG gesprengt</td></tr>
 <tr><td><b>Essex-Lopresti-Verletzung</b></td><td>Radiuskopf gebrochen, dazu Schmerz am Handgelenk, Speiche verkürzt</td></tr>
@@ -84,7 +84,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Verletzung</th><th>Ohne Operation</th><th>Operation</th></tr>
 <tr><td><b>Olekranon</b></td><td>nicht verschoben, Strecken möglich</td><td>einfacher Querbruch: <b>Zuggurtung</b>; Trümmer, schräg, instabil: Platte</td></tr>
 <tr><td><b>Radiuskopf</b></td><td>Mason I: wenige Tage Schlinge, dann bewegen</td><td>II mit Blockade oder Stufe: Schrauben; III: Platte oder Prothese</td></tr>
-<tr><td><b>Nur Elle</b></td><td>kaum verschoben: Brace oder Gips</td><td>verschoben: Platte</td></tr>
+<tr><td><b>Nur Elle</b> (Ulna)</td><td>kaum verschoben: Brace oder Gips</td><td>verschoben: Platte</td></tr>
 <tr><td><b>Beide Knochen, Erwachsene</b></td><td>fast nie</td><td>je eine Platte</td></tr>
 <tr><td><b>Monteggia, Galeazzi, Erwachsene</b></td><td>nein</td><td>Platte, dann Gelenk prüfen</td></tr></table>
 <p><b>Warum Platte?</b> Länge, Drehung und Radiusbogen müssen genau stimmen. Im Gips verrutschen die Knochen, weil Muskeln daran ziehen.</p>
@@ -113,7 +113,7 @@ STUDY_CONTENT.add({
     { h: '12. Kenntnisprüfung', html: `<p><b>Antwortgerüst:</b> Unfall → pDMS und Logen → Röntgen mit beiden Gelenken → Bruch und Gelenk benennen → Kind oder Erwachsener → Therapie → Kompartmentsyndrom.</p>
 <ul><li>„Warum beide Gelenke röntgen?“ – Sonst übersieht man Monteggia und Galeazzi.</li><li>„Warum kein Gips beim verschobenen Olekranon?“ – Der Trizeps zieht das Stück weg.</li><li>„Wie wirkt die Zuggurtung?“ – Sie macht aus dem Zug des Trizeps Druck auf den Bruch.</li><li>„Finger hängen, Gefühl normal?“ – N. interosseus posterior.</li></ul>
 <p><b>Typische Fehler:</b> Monteggia und Galeazzi vertauschen, nur den Bruch beschreiben, beim Kind auf das Wachstum hoffen.</p>
-<p class="kt"><b>Merke:</b> In einem Satz: Elle oder Speiche gebrochen, Nachbargelenke prüfen, Erwachsene Platte, Kinder Gips oder ESIN, Logen überwachen.</p>` },
+<p class="kt"><b>Merke:</b> In einem Satz: Elle (Ulna) oder Speiche (Radius) gebrochen, Nachbargelenke prüfen, Erwachsene Platte, Kinder Gips oder ESIN, Logen überwachen.</p>` },
     { h: 'Abkürzungen', html: `<dl class="abbr"><dt>A.</dt><dd>Arteria</dd><dt>CT</dt><dd>Computertomographie</dd><dt>DRUG</dt><dd>distales Radioulnargelenk</dd><dt>ESIN</dt><dd>elastisch-stabile intramedulläre Nagelung</dd><dt>i. v.</dt><dd>intravenös</dd><dt>N.</dt><dd>Nervus</dd><dt>pDMS</dt><dd>periphere Durchblutung, Motorik, Sensibilität</dd></dl>` }
   ],
   summary: [
@@ -220,7 +220,7 @@ STUDY_CONTENT.add({
     { q: 'Warum verrutscht eine Olekranonfraktur?', a: 'Der Trizeps setzt dort an und zieht das Stück nach oben.' },
     { q: 'Wie wirkt die Zuggurtung bei der Olekranonfraktur?', a: 'Sie wandelt den Zug des Muskels in Druck auf den Bruchspalt um.' },
     { q: 'Ein Patient kann die Finger nicht strecken, das Handgelenk schon; das Gefühl ist normal. Welcher Nerv ist geschädigt?', a: 'N. interosseus posterior.' },
-    { q: 'Nach der Plattenversorgung einer Monteggia-Fraktur bleibt der Radiuskopf verrenkt. Woran denken Sie zuerst?', a: 'Die Elle steht noch nicht richtig (Länge, Achse).' },
+    { q: 'Nach der Plattenversorgung einer Monteggia-Fraktur bleibt der Radiuskopf verrenkt. Woran denken Sie zuerst?', a: 'Die Elle (Ulna) steht noch nicht richtig (Länge, Achse).' },
     { q: 'Ab welchem Achsfehler am Unterarmschaft ist beim Kind die Umwendbewegung gefährdet?', a: 'Ab etwa 15°.' },
     { q: 'Wann wird die Gipsstellung beim kindlichen Unterarmbruch geröntgt?', a: 'Nach etwa 7 Tagen; über 10° verrutscht: Operation abwägen.' },
     { q: 'Welches frühe Zeichen spricht für ein Kompartmentsyndrom am Unterarm?', a: 'Übermäßiger Schmerz, der beim passiven Strecken der Finger zunimmt; der Puls ist oft noch tastbar.' },

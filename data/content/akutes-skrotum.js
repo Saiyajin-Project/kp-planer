@@ -20,7 +20,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Jedes akute Skrotum gilt als Hodentorsion, bis das Gegenteil bewiesen ist.</p>
 <p class="kt"><b>Merke:</b> Schmerzloser, harter Knoten im Hoden gilt als Hodentumor, bis das Gegenteil bewiesen ist.</p>` },
     { h: '2. Grundlagen', html: `<ul><li><b>Samenstrang:</b> An ihm hängt der Hoden. Darin laufen Arterie, Venen, Samenleiter, Nerven und der Kremastermuskel. Dreht er sich, ist alles gleichzeitig abgeklemmt.</li>
-<li><b>Nebenhoden:</b> Er liegt hinten am Hoden und ist über den Samenleiter mit der Harnröhre verbunden. Bakterien wandern auf diesem Weg nach oben.</li>
+<li><b>Nebenhoden (Epididymis):</b> Er liegt hinten am Hoden und ist über den Samenleiter mit der Harnröhre (Urethra) verbunden. Bakterien wandern auf diesem Weg nach oben.</li>
 <li><b>Hydatide:</b> ein kleines, funktionsloses Anhängsel am oberen Hodenpol. Auch sie kann sich drehen.</li>
 <li><b>Tunica vaginalis:</b> doppelte Hülle um den Hoden. Sammelt sich darin Wasser, entsteht eine Hydrozele.</li>
 <li><b>Lymphabfluss:</b> Der Hoden entsteht im Bauch neben den Nieren. Seine Lymphe fließt darum zu den Lymphknoten an der Aorta, <b>nicht</b> in die Leiste.</li></ul>
@@ -32,7 +32,7 @@ STUDY_CONTENT.add({
 <li>Dann stoppt die Arterie: Das Gewebe stirbt. Nach etwa 4–6 Stunden drohen bleibende Schäden, bei starker Drehung früher.</li></ol>
 <p><b>Epididymitis:</b> Das Alter ist ein Hinweis auf den Erreger, das Sexualleben zählt aber mehr:</p>
 <table><tr><th>Patient</th><th>Typische Erreger</th><th>Weg</th></tr>
-<tr><td><b>Unter 35, sexuell aktiv</b></td><td>Chlamydien, Gonokokken</td><td>Sexuell übertragen, erst Harnröhre, dann Nebenhoden</td></tr>
+<tr><td><b>Unter 35, sexuell aktiv</b></td><td>Chlamydien, Gonokokken</td><td>Sexuell übertragen, erst Harnröhre (Urethra), dann Nebenhoden (Epididymis)</td></tr>
 <tr><td><b>Über 35</b></td><td>Escherichia coli und andere Darmbakterien</td><td>Prostatavergrößerung, Restharn, Katheter</td></tr>
 <tr><td><b>Kinder</b></td><td>Oft kein Bakterium</td><td>Bei Keimnachweis nach Fehlbildung suchen</td></tr></table>
 <p><b>Hodentumor:</b> Über 90 % sind Keimzelltumoren. Knapp zwei Drittel davon sind <b>Seminome</b>, der Rest <b>Nichtseminome</b>. Das mittlere Erkrankungsalter ist 39 Jahre.</p>
@@ -61,7 +61,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<p>Vorher erklären, Einverständnis holen, Begleitperson anbieten, warme Hände. <b>Immer mit der gesunden Seite beginnen.</b></p>
 <ol><li><b>Ansehen:</b> Steht ein Hoden höher oder quer? Rötung, dunkle Haut, blauer Punkt?</li>
 <li><b>Kremasterreflex:</b> Innenseite des Oberschenkels bestreichen. Normal zieht sich der Hoden derselben Seite hoch. Bei Torsion fehlt er fast immer, aber manchmal auch bei Gesunden.</li>
-<li><b>Tasten:</b> Hoden, dann getrennt den Nebenhoden dahinter. Nur Nebenhoden schmerzhaft: eher Epididymitis. Harter Knoten <b>im</b> Hoden: Tumorverdacht.</li>
+<li><b>Tasten:</b> Hoden, dann getrennt den Nebenhoden (Epididymis) dahinter. Nur Nebenhoden schmerzhaft: eher Epididymitis. Harter Knoten <b>im</b> Hoden: Tumorverdacht.</li>
 <li><b>Prehn-Zeichen:</b> Hoden sanft anheben. Wird es besser (positiv), spricht das für Epididymitis. Bleibt der Schmerz oder nimmt er zu (negativ), eher Torsion.</li>
 <li><b>Diaphanoskopie:</b> Lampe an den Hodensack. Leuchtet er rötlich, ist Wasser darin. Tumor, Blut und meist auch Darm leuchten nicht.</li>
 <li><b>Im Stehen mit Pressen:</b> Füllt sich ein „Beutel voller Würmer“, ist es eine Varikozele.</li>
@@ -84,9 +84,9 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Hohes AFP = nie ein reines Seminom.</p>` },
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th><th>Nächster Schritt</th></tr>
 <tr><td><b>Hodentorsion</b></td><td>Plötzlich, Erbrechen, Hoden hoch, Reflex fehlt</td><td>Sofort freilegen</td></tr>
-<tr><td><b>Epididymitis</b></td><td>Langsam, Fieber, Nebenhoden dick, Reflex erhalten</td><td>Urin, Antibiotikum</td></tr>
+<tr><td><b>Epididymitis</b></td><td>Langsam, Fieber, Nebenhoden (Epididymis) dick, Reflex erhalten</td><td>Urin, Antibiotikum</td></tr>
 <tr><td><b>Hydatidentorsion</b></td><td>Schmerzpunkt am oberen Pol, Reflex erhalten</td><td>Schmerzmittel; bei Zweifel Operation</td></tr>
-<tr><td><b>Mumps-Orchitis</b></td><td>Etwa eine Woche nach Schwellung der Ohrspeicheldrüse</td><td>Schonen, kühlen; Mumps ist meldepflichtig</td></tr>
+<tr><td><b>Mumps-Orchitis</b></td><td>Etwa eine Woche nach Schwellung der Ohrspeicheldrüse (Glandula parotis)</td><td>Schonen, kühlen; Mumps ist meldepflichtig</td></tr>
 <tr><td><b>Eingeklemmte Hernie</b></td><td>Schwellung reicht bis in die Leiste, nicht wegdrückbar, Erbrechen</td><td>Chirurgie sofort (Thema Leistenhernie)</td></tr>
 <tr><td><b>Fournier-Gangrän</b></td><td>Schmerz stärker als der Befund, Knistern, Diabetes</td><td>Sofort operieren</td></tr>
 <tr><td><b>Hodentumor</b></td><td>Schmerzlos, hart, im Hoden</td><td>Ultraschall, Marker</td></tr>
@@ -276,7 +276,7 @@ STUDY_CONTENT.add({
   ],
   pruefung: [
     { q: 'Ein 15-Jähriger kommt nachts mit plötzlichem Hodenschmerz und Erbrechen. Wie gehen Sie vor?', a: 'Ich behandle das als Hodentorsion, bis das Gegenteil bewiesen ist. Ich frage nach der genauen Uhrzeit des Beginns und untersuche beide Hoden: Lage, Schwellung, Kremasterreflex. Bei typischem Bild rufe ich sofort die Urologie und die Anästhesie und lasse den Patienten nüchtern. Er bekommt einen Zugang und ein Schmerzmittel. Ein Doppler ist nur erlaubt, wenn er nichts verzögert. Die Therapie ist die sofortige Freilegung mit Zurückdrehen und Pexie beider Hoden; die Sorgeberechtigten werden aufgeklärt, auch über eine mögliche Entfernung.' },
-    { q: 'Wie unterscheiden Sie Hodentorsion und Epididymitis?', a: 'Die Torsion beginnt plötzlich, oft mit Übelkeit und Erbrechen, meist bei Jugendlichen. Der Hoden steht hoch und quer, der Kremasterreflex fehlt. Die Epididymitis entwickelt sich über Stunden bis Tage, oft mit Fieber, Brennen beim Wasserlassen oder Ausfluss. Schmerzhaft ist zuerst der Nebenhoden, der Reflex ist erhalten, und das Anheben kann erleichtern. Der Doppler zeigt bei der Entzündung mehr und bei der Torsion meist weniger Durchblutung. Kein einzelnes Zeichen ist sicher; bleibt ein Zweifel, wird freigelegt.' },
+    { q: 'Wie unterscheiden Sie Hodentorsion und Epididymitis?', a: 'Die Torsion beginnt plötzlich, oft mit Übelkeit und Erbrechen, meist bei Jugendlichen. Der Hoden steht hoch und quer, der Kremasterreflex fehlt. Die Epididymitis entwickelt sich über Stunden bis Tage, oft mit Fieber, Brennen beim Wasserlassen oder Ausfluss. Schmerzhaft ist zuerst der Nebenhoden (Epididymis), der Reflex ist erhalten, und das Anheben kann erleichtern. Der Doppler zeigt bei der Entzündung mehr und bei der Torsion meist weniger Durchblutung. Kein einzelnes Zeichen ist sicher; bleibt ein Zweifel, wird freigelegt.' },
     { q: 'Ein 30-Jähriger hat eine schmerzlose Verhärtung im Hoden. Was veranlassen Sie?', a: 'Ich habe den Verdacht auf einen Hodentumor. Ich untersuche beide Hoden, Bauch, Brust und Lymphknoten und veranlasse einen Ultraschall beider Hoden. Vor der Operation bestimme ich AFP, β-hCG und LDH. Der Patient wird rasch in der Urologie vorgestellt; vor dem Eingriff bieten wir Kryokonservierung und eine Prothese an. Die Diagnose sichert die inguinale Freilegung mit Ablatio, niemals eine Punktion durch den Hodensack. Ein CT von Thorax, Bauch und Becken zeigt die Ausbreitung. Ich erkläre dem Patienten, dass die Heilungschancen sehr gut sind.' },
     { q: 'Wie behandeln Sie eine Epididymitis bei einem 25-jährigen und bei einem 70-jährigen Mann?', a: 'Beim 25-Jährigen denke ich an Chlamydien und Gonokokken. Ich nehme Urin für Kultur und PCR ab und gebe bei Verdacht auf Gonokokken Ceftriaxon 1 g einmalig plus Doxycyclin, zuerst 200 mg, dann zweimal täglich 100 mg für 10 bis 14 Tage. Die Partner müssen mitbehandelt werden. Beim 70-Jährigen ohne sexuelles Risiko sind Darmbakterien wahrscheinlich, zum Beispiel wegen einer großen Prostata. Dort gebe ich Levofloxacin 500 mg einmal täglich oder Cotrimoxazol und prüfe Restharn, Nierenfunktion und Wechselwirkungen. Bei beiden helfen Hochlagern, Kühlen und ein NSAR, und ich kontrolliere nach zwei bis drei Tagen.' },
     { q: 'Was unterscheidet Hydrozele, Varikozele und Hodentumor bei der Untersuchung?', a: 'Die Hydrozele ist prall, schmerzlos und leuchtet in der Diaphanoskopie durch. Die Varikozele fühlt sich wie ein Beutel voller Würmer an, liegt meist links, wird im Stehen und beim Pressen größer und im Liegen kleiner. Der Hodentumor ist ein harter, schmerzloser Knoten im Hoden selbst und leuchtet nicht. Ich mache in allen Fällen einen Ultraschall, denn hinter einer Hydrozele kann ein Tumor liegen. Eine neue Varikozele, die nur rechts besteht oder im Liegen bleibt, ist ein Grund, die Nieren zu schallen.' },

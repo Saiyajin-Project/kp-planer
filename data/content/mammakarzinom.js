@@ -62,7 +62,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Schmerzloser, derber Brustknoten heißt: Krebsverdacht bis zum Beweis des Gegenteils. Den Beweis liefert nur die Gewebeprobe.</p>` },
     { h: '2. Grundlagen', html: `<p><b>Aufbau der Brust:</b> Drüsenläppchen (Lobuli) bilden Milch, Milchgänge (Ductus) leiten sie zur Brustwarze (Mamille). Dazwischen liegen Fett und Bindegewebe.</p>
 <ul><li><b>Oben außen</b> liegt am meisten Drüsengewebe. Darum entsteht dort der meiste Krebs.</li>
-<li><b>Lymphe</b> fließt vor allem in die Achsel (Axilla), ein kleiner Teil neben das Brustbein. Darum tastet man immer die Achsel mit.</li>
+<li><b>Lymphe</b> fließt vor allem in die Achsel (Axilla), ein kleiner Teil neben das Brustbein (Sternum). Darum tastet man immer die Achsel mit.</li>
 <li><b>Östrogen</b> lässt Drüsenzellen wachsen. Vor den Wechseljahren kommt es aus den Eierstöcken, danach vor allem aus dem Fettgewebe (Enzym Aromatase).</li></ul>
 <p>Dieser Ortswechsel erklärt später die Therapie: Der Aromatasehemmer allein wirkt nur nach der Menopause.</p>
 <p class="kt"><b>Merke:</b> Drüse, Lymphe und Östrogen erklären fast alles: Ort des Tumors, erste Metastasen und die Antihormontherapie.</p>` },
@@ -104,7 +104,7 @@ STUDY_CONTENT.add({
 <li><b>Tasten im Liegen,</b> Arm hinter dem Kopf. Mit flachen Fingern alle vier Quadranten, dann hinter der Mamille. Gesunde Seite zuerst.</li>
 <li><b>Jackson-Zeichen:</b> Haut über dem Knoten zusammenschieben. Zieht sie sich ein, ist der Tumor mit ihr verbunden.</li>
 <li><b>Mamille:</b> auf Ekzem und Sekretion achten.</li>
-<li><b>Lymphknoten</b> in der Achsel (Arm entspannt halten), über und unter dem Schlüsselbein.</li>
+<li><b>Lymphknoten</b> in der Achsel (Arm entspannt halten), über und unter dem Schlüsselbein (Clavicula).</li>
 <li><b>Fernzeichen:</b> Wirbelsäule beklopfen, Lunge abhören, Leber tasten.</li></ol>
 <p><b>So beschreiben Sie:</b> „Linke Brust, oberer äußerer Quadrant, 2 Uhr, 4 cm von der Mamille, derb, 2 cm, unscharf begrenzt, nicht verschieblich.“</p>
 <p class="kt"><b>Merke:</b> Immer beide Brüste, beide Achseln und die Schlüsselbeingruben. Seite, Quadrant, Größe und Verschieblichkeit dokumentieren.</p>` },

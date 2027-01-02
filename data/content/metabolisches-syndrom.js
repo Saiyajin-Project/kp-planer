@@ -63,7 +63,7 @@ STUDY_CONTENT.add({
 <tr><td>„Schnarchen Sie? Schlafen Sie am Steuer ein?“</td><td>Schlafapnoe, Fahrtauglichkeit</td></tr>
 <tr><td>„Brustdruck beim Treppensteigen? Rauchen Sie? Früher Infarkt in der Familie?“</td><td>Gesamtrisiko</td></tr></table>
 <p class="kt"><b>Merke:</b> Erst um Erlaubnis bitten, dann Verlauf, Ernährung, Medikamente, Schlaf, Folgen und Familie erfragen. Schnelle Zunahme = Hormonstörung oder Medikament suchen.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Taille:</b> Patient steht und atmet normal aus. Maßband waagerecht genau in der Mitte zwischen unterster Rippe und Beckenkamm – nicht am Nabel, der hängt oft tiefer.</li>
+    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Taille:</b> Patient steht und atmet normal aus. Maßband waagerecht genau in der Mitte zwischen unterster Rippe und Beckenkamm (Crista iliaca) – nicht am Nabel, der hängt oft tiefer.</li>
 <li><b>Blutdruck:</b> Ab etwa 32 cm Oberarmumfang große Manschette nehmen; eine zu schmale misst falsch hoch.</li>
 <li><b>Cushing-Zeichen:</b> breite rote Striae, dünne Beine, Patient kommt schlecht aus der Hocke hoch.</li>
 <li><b>Hypothyreose:</b> kühle, trockene Haut, langsamer Puls.</li>
@@ -80,7 +80,7 @@ STUDY_CONTENT.add({
 <tr><td>Oberbauchsonographie</td><td>Fettleber = heller als die Nierenrinde</td></tr>
 <tr><td>EKG</td><td>alter Infarkt? Vorhofflimmern?</td></tr></table>
 <ul><li><b>Cushing-Verdacht:</b> 1 mg Dexamethason um 23 Uhr, Cortisol um 8 Uhr. Bleibt es hoch, ist der Test auffällig.</li>
-<li><b>EKG-Falle:</b> Hochstehendes Zwerchfell und Fett machen Linkstyp, Niedervoltage und verzögerte R-Progression. Sieht aus wie ein alter Vorderwandinfarkt → mit altem EKG vergleichen, sonst Echokardiographie.</li>
+<li><b>EKG-Falle:</b> Hochstehendes Zwerchfell (Diaphragma) und Fett machen Linkstyp, Niedervoltage und verzögerte R-Progression. Sieht aus wie ein alter Vorderwandinfarkt → mit altem EKG vergleichen, sonst Echokardiographie.</li>
 <li><b>Gesamtrisiko:</b> SCORE2 (40–69 Jahre) oder SCORE2-OP (ab 70) schätzt Infarkt und Schlaganfall in 10 Jahren. Bei Gefäßkrankheit, Diabetes oder Nierenkrankheit wird direkt eingestuft.</li></ul>
 <p class="kt"><b>Merke:</b> Basis: Glukose, HbA1c, Lipide, Niere mit Urin-Albumin, Leberwerte, Harnsäure, TSH, EKG, Sonographie.</p>
 <p class="kt"><b>Merke:</b> Nicht die Zahl der Kriterien, sondern das kardiovaskuläre Gesamtrisiko (SCORE2) bestimmt, wie streng behandelt wird.</p>` },
@@ -153,7 +153,7 @@ STUDY_CONTENT.add({
       'Bündel kardiovaskulärer Risikofaktoren auf dem Boden einer viszeralen Adipositas und Insulinresistenz („Wohlstandssyndrom“)',
       'Pflichtkriterium: zentrale (abdominelle) Adipositas – Taillenumfang ≥ 94 cm (Männer) bzw. ≥ 80 cm (Frauen) bei Europäern',
       'Plus mindestens 2 von 4: Triglyzeride ≥ 150 mg/dl (1,7 mmol/l) oder Therapie · HDL-Cholesterin < 40 mg/dl (Männer) bzw. < 50 mg/dl (Frauen) oder Therapie · Blutdruck ≥ 130/85 mmHg oder Therapie · Nüchternglukose ≥ 100 mg/dl (5,6 mmol/l) oder bekannter Typ-2-Diabetes',
-      'Taillenumfang wird in der Mitte zwischen unterem Rippenbogen und Beckenkamm im Stehen gemessen; er sagt das Risiko besser vorher als der BMI allein'
+      'Taillenumfang wird in der Mitte zwischen unterem Rippenbogen und Beckenkamm (Crista iliaca) im Stehen gemessen; er sagt das Risiko besser vorher als der BMI allein'
     ] },
     { h: 'BMI & Adipositas', points: [
       'BMI = Körpergewicht (kg) / Körpergröße (m)²',
@@ -273,7 +273,7 @@ STUDY_CONTENT.add({
     { q: 'Wie viel Gewichtsreduktion verbessert die Komponenten des metabolischen Syndroms bereits deutlich?', a: '5–10 % des Ausgangsgewichts.' },
     { q: 'Wann ist eine bariatrische Operation (Adipositaschirurgie) angezeigt?', a: 'BMI ≥ 40 oder ≥ 35 mit Begleiterkrankungen nach erfolgloser konservativer Therapie; bei Typ-2-Diabetes auch bei niedrigerem BMI.' },
     { q: 'Was muss nach Magenbypass lebenslang substituiert/kontrolliert werden?', a: 'Vitamin B₁₂, Eisen, Calcium, Vitamin D, Folsäure u. a.' },
-    { q: 'Wie misst man den Taillenumfang richtig?', a: 'Im Stehen nach normalem Ausatmen, waagerecht in der Mitte zwischen unterstem Rippenrand und Beckenkamm.' },
+    { q: 'Wie misst man den Taillenumfang richtig?', a: 'Im Stehen nach normalem Ausatmen, waagerecht in der Mitte zwischen unterstem Rippenrand und Beckenkamm (Crista iliaca).' },
     { q: 'Warum ist viszerales Fett gefährlicher als Fett unter der Haut?', a: 'Es gibt Fettsäuren und Entzündungsstoffe ab, die über die Pfortader direkt in die Leber fließen → Insulinresistenz.' },
     { q: 'Warum steigt bei Insulinresistenz der Blutdruck?', a: 'Viel Insulin lässt die Niere Natrium zurückhalten und regt den Sympathikus an.' },
     { q: 'Worin unterscheidet sich beim metabolischen Syndrom die gemeinsame Definition von 2009 von der IDF-Definition?', a: '3 von 5 gleichwertigen Kriterien genügen; der Taillenumfang ist keine Pflicht mehr.' },

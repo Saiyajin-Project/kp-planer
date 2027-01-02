@@ -20,7 +20,7 @@ STUDY_CONTENT.add({
 <tr><td>Kolon</td><td>über 16 cm</td><td>Pfortader → Leber</td></tr>
 <tr><td>Oberes Rektum</td><td>12–16 cm</td><td>Pfortader → Leber</td></tr>
 <tr><td>Mittleres Rektum</td><td>6 bis unter 12 cm</td><td>Leber und Lunge</td></tr>
-<tr><td>Unteres Rektum</td><td>unter 6 cm</td><td>untere Hohlvene → Lunge</td></tr></table>
+<tr><td>Unteres Rektum</td><td>unter 6 cm</td><td>untere Hohlvene (V. cava inferior) → Lunge</td></tr></table>
 <p><b>Warum ist das wichtig?</b> Das Rektum liegt eng im Becken zwischen Blase, Nerven und Schließmuskel. Dort kommt der Krebs leichter örtlich wieder. Deshalb wird oft vor der OP behandelt.</p>
 <p><b>Lymphknoten</b> liegen entlang der Arterien. Tiefe Rektumtumoren streuen auch zur Beckenwand und in die Leiste.</p>
 <p class="kt"><b>Merke:</b> Kolon streut zuerst in die Leber, tiefes Rektum auch direkt in die Lunge. Darum immer CT von Bauch und Thorax.</p>` },
@@ -28,7 +28,7 @@ STUDY_CONTENT.add({
 <p><b>Zweiter Weg:</b> flache, gezackte Polypen, oft rechts. Sie sind leicht zu übersehen.</p>
 <p><b>MSI-high:</b> Bei etwa 15 % ist die DNA-Reparatur defekt. Der Tumor sammelt viele Mutationen. Das Immunsystem erkennt ihn besser, darum wirkt Immuntherapie.</p>
 <table><tr><th>Erblich</th><th>Kennzeichen</th><th>Koloskopie ab</th></tr>
-<tr><td><b>Lynch-Syndrom</b></td><td>wenige Polypen, früher Krebs, auch Gebärmutter</td><td>20–25 Jahre (MLH1/MSH2), 30–35 Jahre (MSH6/PMS2)</td></tr>
+<tr><td><b>Lynch-Syndrom</b></td><td>wenige Polypen, früher Krebs, auch Gebärmutter (Uterus)</td><td>20–25 Jahre (MLH1/MSH2), 30–35 Jahre (MSH6/PMS2)</td></tr>
 <tr><td><b>FAP</b></td><td>über 100 Polypen, ohne OP fast immer Krebs</td><td>12–14 Jahre</td></tr></table>
 <p><b>Beeinflussbare Risiken:</b> Rauchen, Alkohol, Übergewicht, viel rotes und verarbeitetes Fleisch, wenig Bewegung. Dazu kommen Alter, Verwandte mit KRK und Colitis ulcerosa.</p>
 <p class="kt"><b>Merke:</b> Adenom entfernt heißt Krebs verhindert. Krebs vor dem 50. Lebensjahr: genetische Beratung anbieten.</p>` },
@@ -52,7 +52,7 @@ STUDY_CONTENT.add({
 <tr><td>„Nehmen Sie Blutverdünner?“</td><td>Koloskopie und OP planen</td></tr></table>
 <p><b>Alarm:</b> „Wann hatten Sie zuletzt Stuhl und Winde? Müssen Sie erbrechen?“ Fehlt beides, denken Sie an Ileus.</p>
 <p class="kt"><b>Merke:</b> Immer fragen: Blut, Stuhländerung, Gewicht, Familie, letzte Koloskopie.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Allgemein:</b> blasse Bindehäute (Anämie), Gelbfärbung (Leber), Gewicht.</li><li><b>Lymphknoten:</b> Leiste und links über dem Schlüsselbein.</li><li><b>Bauch:</b> Resistenz? Leber vergrößert oder höckrig? Aszites? Geblähter Bauch mit metallischen Geräuschen: Stenose.</li><li><b>Digital-rektale Untersuchung (DRU):</b> immer.</li></ol>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Allgemein:</b> blasse Bindehäute (Anämie), Gelbfärbung (Leber), Gewicht.</li><li><b>Lymphknoten:</b> Leiste und links über dem Schlüsselbein (Clavicula).</li><li><b>Bauch:</b> Resistenz? Leber vergrößert oder höckrig? Aszites? Geblähter Bauch mit metallischen Geräuschen: Stenose.</li><li><b>Digital-rektale Untersuchung (DRU):</b> immer.</li></ol>
 <p><b>So geht die DRU:</b> erklären, Einverständnis einholen, Begleitperson anbieten. Linksseitenlage, Handschuh, Gleitmittel. Rundum tasten: harter Knoten? Blut am Finger? Zuletzt Kneifen lassen, um den Schließmuskel zu prüfen.</p>
 <p><b>Was heißt das?</b> Etwa jedes zehnte KRK ist tastbar. Ein leerer, glatter Enddarm schließt also nichts aus.</p>
 <p class="kt"><b>Merke:</b> Die DRU gehört zu jeder Untersuchung bei Blut im Stuhl. Unauffällig heißt nicht krebsfrei.</p>` },

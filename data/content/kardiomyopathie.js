@@ -107,7 +107,7 @@ STUDY_CONTENT.add({
 <tr><td>Morbus Fabry</td><td>HCM</td><td>Niere, brennende Hände und Füße, kurze PQ-Zeit; behandelbar</td></tr>
 <tr><td>Ischämische Herzerkrankung</td><td>DCM</td><td>Angina, Infarkt, regionale Wandstörung</td></tr>
 <tr><td>Myokarditis</td><td>DCM, Takotsubo</td><td>Infekt davor, Troponin ↑, Ödem im MRT</td></tr>
-<tr><td>Pericarditis constrictiva</td><td>RCM</td><td>Herzbeutel dick oder verkalkt; nach Tuberkulose, Herz-OP, Bestrahlung; durch Operation heilbar</td></tr>
+<tr><td>Pericarditis constrictiva</td><td>RCM</td><td>Herzbeutel (Perikard) dick oder verkalkt; nach Tuberkulose, Herz-OP, Bestrahlung; durch Operation heilbar</td></tr>
 <tr><td>Akutes Koronarsyndrom (ACS)</td><td>Takotsubo</td><td>Anfangs nicht trennbar: immer Koronarangiographie</td></tr>
 <tr><td>Brugada-, Long-QT-Syndrom</td><td>HCM, ARVC</td><td>Echo normal, Diagnose im EKG</td></tr></table>
 <p class="kt"><b>Merke:</b> Brustschmerz nach Stress ist ein ACS, bis die Koronarien gesehen wurden.</p>` },

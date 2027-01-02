@@ -17,8 +17,8 @@ STUDY_CONTENT.add({
 <li><b>Oberer HWI:</b> Nierenbeckenentzündung (Pyelonephritis). Bakterien im Nierengewebe können ins Blut gelangen.</li>
 <li><b>Urosepsis:</b> lebensbedrohliche Organstörung durch den HWI.</li></ul>
 <p class="kt"><b>Merke:</b> Fieber, Flankenschmerz oder klopfschmerzhaftes Nierenlager = Pyelonephritis. Brennen ohne Fieber = Zystitis.</p>` },
-    { h: '2. Grundlagen', html: `<p>Urin fließt von der Niere über Harnleiter und Blase nach außen. Dieser Fluss schützt, denn er spült Keime weg.</p>
-<ul><li><b>Weg der Keime:</b> Darmbakterien wandern über den Damm in die Harnröhre und steigen auf. Der Weg über das Blut ist selten.</li>
+    { h: '2. Grundlagen', html: `<p>Urin fließt von der Niere über Harnleiter (Ureter) und Blase nach außen. Dieser Fluss schützt, denn er spült Keime weg.</p>
+<ul><li><b>Weg der Keime:</b> Darmbakterien wandern über den Damm in die Harnröhre (Urethra) und steigen auf. Der Weg über das Blut ist selten.</li>
 <li><b>Warum Frauen?</b> Die Harnröhre ist kurz und liegt nahe am After. Nach der Menopause fehlt Östrogen und damit die schützende Scheidenflora.</li>
 <li><b>Erreger:</b> E. coli in etwa 70–80 %, dazu Klebsiellen, Proteus, Enterokokken. Bei jungen Frauen auch Staphylococcus saprophyticus.</li>
 <li><b>Katheter und Krankenhaus:</b> eher Pseudomonas und ESBL-Bildner, deshalb andere Antibiotika.</li></ul>
@@ -34,7 +34,7 @@ STUDY_CONTENT.add({
     { h: '4. Klinik', html: `<table><tr><th>Zeichen</th><th>Zystitis</th><th>Pyelonephritis</th></tr>
 <tr><td>Brennen (Dysurie, Algurie)</td><td>ja</td><td>oft, kann fehlen</td></tr>
 <tr><td>häufig kleine Mengen (Pollakisurie), imperativer Harndrang</td><td>ja: gereizte Blase meldet früh „voll“</td><td>möglich</td></tr>
-<tr><td>Schmerz</td><td>über dem Schambein</td><td>Flanke, meist einseitig</td></tr>
+<tr><td>Schmerz</td><td>über dem Schambein (Os pubis)</td><td>Flanke, meist einseitig</td></tr>
 <tr><td>Fieber über 38 °C, Schüttelfrost</td><td>nein</td><td>ja: Entzündung im ganzen Körper</td></tr>
 <tr><td>Übelkeit, Erbrechen</td><td>nein</td><td>häufig</td></tr>
 <tr><td>Blut im Urin</td><td>möglich</td><td>möglich</td></tr></table>
@@ -53,7 +53,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Fünf Pflichtfragen: Fieber, Flanke, Ausfluss, Schwangerschaft, frühere Infekte und Antibiotika.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Temperatur, Puls, Blutdruck, Atemfrequenz, Bewusstsein. Atmung ab 22, systolisch bis 100 oder Verwirrtheit: an Sepsis denken.</li>
 <li><b>Nierenlager klopfen:</b> Patient sitzt. Eine Hand flach unter die 12. Rippe legen, mit der Faust <b>leicht</b> daraufklopfen. Gesunde Seite zuerst, vorher ankündigen.</li>
-<li><b>Bauch:</b> Druckschmerz über dem Schambein passt zur Zystitis. Eine prall tastbare Blase bedeutet Harnverhalt. Abwehrspannung spricht für eine andere Ursache.</li>
+<li><b>Bauch:</b> Druckschmerz über dem Schambein (Os pubis) passt zur Zystitis. Eine prall tastbare Blase bedeutet Harnverhalt. Abwehrspannung spricht für eine andere Ursache.</li>
 <li><b>Mann mit Fieber:</b> Prostata vom Enddarm aus vorsichtig tasten. Sehr schmerzhaft und geschwollen: Prostatitis. Nicht massieren, sonst droht Keimeinschwemmung ins Blut.</li></ol>
 <p class="kt"><b>Merke:</b> Nierenlager immer beidseits und sanft klopfen. Einseitiger Klopfschmerz plus Fieber ist bis zum Gegenbeweis eine Pyelonephritis.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Wer braucht was?</b></p>
@@ -72,7 +72,7 @@ STUDY_CONTENT.add({
     { h: '8. Differenzialdiagnosen – Nicht verwechseln', html: `<table class="mix"><tr><th>Krankheitsbild</th><th>Unterscheidendes Merkmal</th></tr>
 <tr><td><b>Asymptomatische Bakteriurie</b></td><td>Keime im Urin, aber keine Beschwerden → nicht behandeln</td></tr>
 <tr><td><b>Scheideninfektion (Kolpitis)</b></td><td>Ausfluss, Juckreiz, Brennen eher außen</td></tr>
-<tr><td><b>Urethritis</b> (Chlamydien, Gonokokken)</td><td>Ausfluss aus der Harnröhre, neue Partner, Kultur steril → PCR</td></tr>
+<tr><td><b>Urethritis</b> (Chlamydien, Gonokokken)</td><td>Ausfluss aus der Harnröhre (Urethra), neue Partner, Kultur steril → PCR</td></tr>
 <tr><td><b>Harnleiterstein</b></td><td>wellenförmige Kolik, unruhig, kein Fieber; mit Fieber: Notfall</td></tr>
 <tr><td><b>Prostatitis</b></td><td>Mann, Fieber, Dammschmerz, druckschmerzhafte Prostata</td></tr>
 <tr><td><b>Appendizitis, Adnexitis, Eileiterschwangerschaft</b></td><td>Schmerz im Unterbauch, Abwehrspannung; Schwangerschaftstest!</td></tr>
@@ -261,7 +261,7 @@ STUDY_CONTENT.add({
     { q: 'Welcher Erreger eines Harnwegsinfekts verursacht Struvitsteine?', a: 'Proteus mirabilis (Urease).' },
     { q: 'Wie wirkt Cotrimoxazol?', a: 'Sulfamethoxazol + Trimethoprim hemmen die Folsäuresynthese an zwei Stellen (synergistisch).' },
     { q: 'Mit welcher Untersuchung wird ein vesikoureteraler Reflux nachgewiesen, und wann?', a: 'Miktionszystourethrographie nach Ausheilung des Infekts.' },
-    { q: 'Warum bekommen Frauen häufiger einen Harnwegsinfekt als Männer?', a: 'Kurze Harnröhre nahe am After; nach der Menopause fehlt zusätzlich die östrogenabhängige Schutzflora.' },
+    { q: 'Warum bekommen Frauen häufiger einen Harnwegsinfekt als Männer?', a: 'Kurze Harnröhre (Urethra) nahe am After; nach der Menopause fehlt zusätzlich die östrogenabhängige Schutzflora.' },
     { q: 'Wann braucht eine Zystitis eine Urinkultur?', a: 'Bei Männern, Schwangeren, Rezidiven, Therapieversagen und kompliziertem HWI. Nicht bei der typischen Zystitis der jungen gesunden Frau.' },
     { q: 'Warum helfen Nitrofurantoin und orales Fosfomycin bei Pyelonephritis nicht?', a: 'Sie wirken fast nur im Urin; in Nierengewebe und Blut sind die Spiegel zu niedrig.' },
     { q: 'Wie dosiert man Ceftriaxon bei schwerer Pyelonephritis?', a: '(1–)2 g i. v. einmal täglich; nach Besserung oral nach Antibiogramm.' },
@@ -275,7 +275,7 @@ STUDY_CONTENT.add({
     { q: 'Ein 70-jähriger Patient mit Prostatahyperplasie hat 39,5 °C Fieber, Flankenschmerzen rechts und einen Blutdruck von 85/50 mmHg. Was tun Sie?', a: 'Ich vermute eine Urosepsis bei Pyelonephritis, möglicherweise durch einen Harnstau. Ich nehme sofort zwei Blutkulturpaare und eine Urinkultur ab und beginne innerhalb einer Stunde eine kalkulierte i. v.-Antibiose, zum Beispiel Piperacillin/Tazobactam, sowie eine Volumentherapie mit balancierter Kristalloidlösung. Mit der Sonographie prüfe ich auf Harnstau und Restharn; ein Harnstau wird sofort durch Ureterschiene oder Nephrostomie entlastet, ein Harnverhalt durch einen Katheter. Ich überwache Laktat, Diurese und Nierenfunktion und verlege bei fehlender Stabilisierung auf die Intensivstation. Nach Erhalt des Antibiogramms deeskaliere ich.' },
     { q: 'Wie beraten Sie eine Frau mit häufig wiederkehrenden Blasenentzündungen?', a: 'Zuerst sichere ich die Diagnose mit Urinkulturen und schließe Ursachen wie Restharn, Steine oder Fehlbildungen urologisch aus. Allgemein empfehle ich ausreichende Trinkmenge, Miktion nach dem Geschlechtsverkehr und den Verzicht auf Spermizide. Nach den Wechseljahren kann eine lokale Östrogentherapie helfen. Vor einer antibiotischen Prophylaxe biete ich nicht-antibiotische Maßnahmen an, etwa eine orale Immunprophylaxe mit E.-coli-Lysat über drei Monate oder D-Mannose. Erst wenn das nicht reicht, kommt eine antibiotische Langzeit- oder postkoitale Einmalprophylaxe infrage.' },
     { q: 'Eine 29-jährige Frau hat seit zwei Tagen 39 °C Fieber, Schüttelfrost und Schmerzen in der rechten Flanke. Wie gehen Sie vor?', a: 'Ich vermute eine akute Pyelonephritis rechts. Ich frage nach Dysurie, Erbrechen, Steinen, Schwangerschaft, früheren Infekten und Allergien, messe die Vitalwerte und klopfe beide Nierenlager. Ich veranlasse Urinstix, Urinkultur, Blutbild, CRP, Kreatinin und einen Schwangerschaftstest, bei Schüttelfrost auch Blutkulturen. Mit dem Ultraschall schließe ich einen Harnstau aus, denn er wäre ein Notfall. Ist sie stabil und kann trinken, behandle ich oral, zum Beispiel mit Cefpodoxim 200 mg zweimal täglich für 10 Tage. Bei Erbrechen oder instabilem Kreislauf nehme ich sie auf und gebe Ceftriaxon 2 g i. v. täglich. Nach 48 bis 72 Stunden prüfe ich Verlauf und Antibiogramm.' },
-    { q: 'Was ist bei Harnwegsinfekten in der Schwangerschaft anders?', a: 'In der Schwangerschaft weitet Progesteron die Harnleiter, und die Gebärmutter drückt darauf; deshalb steigen Keime leichter zur Niere auf. Jede symptomatische Zystitis bekommt eine Urinkultur, eine Behandlung und danach eine Kontrollkultur. Geeignet sind Penicilline, Cephalosporine und Fosfomycin; Fluorchinolone, Tetrazykline und Cotrimoxazol meide ich. Bei einer Pyelonephritis erwäge ich die stationäre Aufnahme und gebe ein Cephalosporin der Gruppe 3, etwa Ceftriaxon, gemeinsam mit der Geburtshilfe. Ein systematisches Screening auf Bakterien ohne Beschwerden empfiehlt die S3-Leitlinie 2024 nicht mehr.' },
+    { q: 'Was ist bei Harnwegsinfekten in der Schwangerschaft anders?', a: 'In der Schwangerschaft weitet Progesteron die Harnleiter (Ureter), und die Gebärmutter (Uterus) drückt darauf; deshalb steigen Keime leichter zur Niere auf. Jede symptomatische Zystitis bekommt eine Urinkultur, eine Behandlung und danach eine Kontrollkultur. Geeignet sind Penicilline, Cephalosporine und Fosfomycin; Fluorchinolone, Tetrazykline und Cotrimoxazol meide ich. Bei einer Pyelonephritis erwäge ich die stationäre Aufnahme und gebe ein Cephalosporin der Gruppe 3, etwa Ceftriaxon, gemeinsam mit der Geburtshilfe. Ein systematisches Screening auf Bakterien ohne Beschwerden empfiehlt die S3-Leitlinie 2024 nicht mehr.' },
     { q: 'Eine 84-jährige Pflegeheimbewohnerin mit Dauerkatheter hat trüben Urin und einen positiven Nitrit-Test, aber kein Fieber und keine Beschwerden. Die Pflege bittet um ein Antibiotikum. Was sagen Sie?', a: 'Ich sehe die Patientin an, messe Temperatur, Puls und Blutdruck und frage nach Veränderungen im Verhalten. Ohne Beschwerden ist das eine asymptomatische Bakteriurie, die bei Dauerkathetern fast immer auftritt. Ich gebe kein Antibiotikum, weil es nicht nützt, aber Resistenzen, Durchfall durch Clostridioides difficile und Nebenwirkungen fördert. Der Pflege erkläre ich das und nenne Warnzeichen: Fieber, Schüttelfrost, Flankenschmerz, neue Verwirrtheit oder Kreislaufprobleme. Außerdem prüfe ich, ob der Katheter noch nötig ist, denn der beste Schutz ist seine Entfernung.' },
     { q: 'Welche Komplikationen der Pyelonephritis kennen Sie und wie erkennen Sie sie?', a: 'Am gefährlichsten ist die Urosepsis mit Blutdruckabfall, schneller Atmung und Verwirrtheit; häufig steckt ein Harnstau dahinter. Einen Nierenabszess vermute ich, wenn das Fieber nach 72 Stunden trotz wirksamem Antibiotikum bleibt, und sichere ihn mit dem CT. Bei schlecht eingestelltem Diabetes denke ich an die emphysematöse Pyelonephritis mit Gas in der Niere. Langfristig drohen Narben, Schrumpfniere und Hypertonie, vor allem bei Reflux oder Steinen. Proteus kann außerdem Struvitsteine verursachen.' }
   ],

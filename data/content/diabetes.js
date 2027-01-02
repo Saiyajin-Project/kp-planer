@@ -56,7 +56,7 @@ STUDY_CONTENT.add({
 <tr><td>Bewusstsein, Atmung, Hautfalte, Blutdruck</td><td>tiefe Kussmaul-Atmung, Azetongeruch → Ketoazidose; stehende Falte → Austrocknung</td></tr>
 <tr><td>Gewicht, BMI, Bauchumfang</td><td>metabolisches Syndrom</td></tr>
 <tr><td>Spritzstellen tasten</td><td>Verdickung (Lipohypertrophie) → Insulin wirkt unzuverlässig</td></tr>
-<tr><td>Stimmgabel nach Rydel-Seiffer an der Großzehe, 10-g-Monofilament an der Sohle, Achillessehnenreflex</td><td>vermindert → Neuropathie</td></tr>
+<tr><td>Stimmgabel nach Rydel-Seiffer an der Großzehe (Hallux), 10-g-Monofilament an der Sohle, Achillessehnenreflex</td><td>vermindert → Neuropathie</td></tr>
 <tr><td>Fußpulse, Hautfarbe, Wunden zwischen den Zehen</td><td>Pulse fehlen → pAVK</td></tr></table>
 <table><tr><th></th><th>Neuropathischer Fuß</th><th>Ischämischer Fuß</th></tr>
 <tr><td>Haut</td><td>warm, trocken, rosig</td><td>kühl, blass</td></tr>

@@ -16,13 +16,13 @@ STUDY_CONTENT.add({
 <ul><li><b>Osteoklasten</b> bauen Knochen ab.</li><li><b>Osteoblasten</b> bauen Knochen auf.</li></ul>
 <p>Osteoblasten senden den Botenstoff RANKL. Er weckt die Osteoklasten. <b>Östrogen</b> bremst dieses Signal, auch beim Mann: Dort entsteht es aus Testosteron.</p>
 <p><b>Zwei Knochenarten:</b></p>
-<ul><li><b>Trabekulär</b> (schwammig): Wirbel, Handgelenk. Große Oberfläche, schneller Umbau, deshalb zuerst betroffen.</li><li><b>Kortikal</b> (fest): Röhrenknochen, Schenkelhals. Verliert langsamer.</li></ul>
+<ul><li><b>Trabekulär</b> (schwammig): Wirbel, Handgelenk. Große Oberfläche, schneller Umbau, deshalb zuerst betroffen.</li><li><b>Kortikal</b> (fest): Röhrenknochen, Schenkelhals (Collum femoris). Verliert langsamer.</li></ul>
 <p>Die höchste Knochenmasse hat man mit etwa 30 Jahren. Danach geht es langsam bergab, bei Frauen nach der Menopause schneller.</p>
 <p class="kt"><b>Merke:</b> Osteoklasten bauen ab, Osteoblasten bauen auf. Östrogen schützt den Knochen bei Frauen und Männern.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Überwiegt der Abbau, werden die Knochenbälkchen dünn und reißen. Der Wirbel verliert seine Querstreben und sinkt ein.</p>
 <table><tr><th>Form</th><th>Warum?</th><th>Typischer Bruch</th></tr>
 <tr><td><b>Primär Typ I</b> postmenopausal</td><td>Östrogen fehlt, Osteoklasten sind ungebremst</td><td>Wirbel, Handgelenk</td></tr>
-<tr><td><b>Primär Typ II</b> senil, ab etwa 70</td><td>Osteoblasten werden schwach, oft fehlt Vitamin D</td><td>Schenkelhals, Oberarm</td></tr>
+<tr><td><b>Primär Typ II</b> senil, ab etwa 70</td><td>Osteoblasten werden schwach, oft fehlt Vitamin D</td><td>Schenkelhals (Collum femoris), Oberarm</td></tr>
 <tr><td><b>Sekundär</b>, etwa 10 %</td><td>Krankheit oder Medikament</td><td>je nach Ursache</td></tr></table>
 <p><b>Sekundäre Ursachen, nach denen Prüfer fragen:</b></p>
 <ul><li><b>Medikamente:</b> Glukokortikoide (wichtigste), Aromatasehemmer, Hormonentzug bei Prostatakrebs, Protonenpumpenhemmer (PPI), Antiepileptika</li><li><b>Hormone:</b> Cushing-Syndrom, Hyperthyreose, primärer Hyperparathyreoidismus (pHPT), Hypogonadismus</li><li><b>Darm:</b> Zöliakie, chronisch-entzündliche Darmerkrankung (CED)</li><li><b>Sonst:</b> rheumatoide Arthritis, Diabetes, Immobilisation</li></ul>
@@ -34,8 +34,8 @@ STUDY_CONTENT.add({
 <tr><td>Rundrücken</td><td>Der Wirbel sinkt vorn stärker ein (Keilwirbel).</td></tr>
 <tr><td>kleiner geworden</td><td>Mehrere Wirbel haben Höhe verloren.</td></tr>
 <tr><td>Tannenbaumphänomen</td><td>Der Rumpf ist kürzer, die Haut hängt in schrägen Falten.</td></tr>
-<tr><td>Rippen berühren den Beckenkamm</td><td>Die Wirbelsäule ist stark verkürzt.</td></tr></table>
-<p><b>Typische Bruchorte:</b> Wirbelkörper, Schenkelhals, Handgelenk (distaler Radius), Oberarmkopf, Becken.</p>
+<tr><td>Rippen berühren den Beckenkamm (Crista iliaca)</td><td>Die Wirbelsäule ist stark verkürzt.</td></tr></table>
+<p><b>Typische Bruchorte:</b> Wirbelkörper, Schenkelhals (Collum femoris), Handgelenk (distaler Radius), Oberarmkopf, Becken.</p>
 <p class="kt"><b>Merke:</b> Osteoporose ist stumm, bis etwas bricht. Größenverlust und Rundrücken sind stille Hinweise auf alte Wirbelbrüche.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Warum wichtig?</th></tr>
 <tr><td>„Haben Sie sich schon einmal etwas gebrochen? Wie ist das passiert?“</td><td>stärkster Risikofaktor, besonders im letzten Jahr</td></tr>
@@ -126,7 +126,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Klinik', points: [
       'Lange stumm; erste Manifestation oft Fraktur nach Bagatelltrauma: Wirbelkörper (Keil-, Fisch-, Plattwirbel), proximaler Femur, distaler Radius, proximaler Humerus, Becken',
-      'Akute oder chronische Rückenschmerzen, Rundrücken (Kyphose), Größenverlust (> 4 cm verdächtig), Tannenbaumphänomen (schräge Hautfalten am Rücken), Rippen berühren den Beckenkamm',
+      'Akute oder chronische Rückenschmerzen, Rundrücken (Kyphose), Größenverlust (> 4 cm verdächtig), Tannenbaumphänomen (schräge Hautfalten am Rücken), Rippen berühren den Beckenkamm (Crista iliaca)',
       'Folgen: Immobilität, Sturzangst, Pflegebedürftigkeit, erhöhte Mortalität nach Hüftfraktur'
     ] },
     { h: 'Diagnostik', points: [
@@ -259,7 +259,7 @@ STUDY_CONTENT.add({
   ],
   pruefung: [
     { q: 'Eine 74-jährige Frau hatte vor zwei Monaten eine distale Radiusfraktur nach Sturz aus dem Stand. Wie gehen Sie weiter vor?', a: 'Eine Radiusfraktur nach Bagatelltrauma ist eine Fragilitätsfraktur und muss an eine Osteoporose denken lassen. Ich erhebe Risikofaktoren wie Vorfrakturen, Stürze, Glukokortikoide, Rauchen und Menopausenalter und führe eine DXA-Messung an LWS und Hüfte durch. Im Basislabor bestimme ich Blutbild, Entzündungswerte, Calcium, Phosphat, AP, γ-GT, Nierenwerte, Elektrophorese und TSH, um sekundäre Ursachen und Differenzialdiagnosen auszuschließen. Aus T-Score und Risikofaktoren berechne ich das Frakturrisiko und leite bei Erreichen der Schwelle eine spezifische Therapie ein, meist mit einem Bisphosphonat. Dazu kommen Bewegung, Sturzprophylaxe und ausreichende Versorgung mit Calcium und Vitamin D.' },
-    { q: 'Wie klären Sie eine Patientin über Alendronat auf?', a: 'Ich erkläre, dass das Medikament den Knochenabbau bremst und das Frakturrisiko senkt. Die Tablette wird einmal pro Woche morgens nüchtern mit einem großen Glas Leitungswasser eingenommen, danach soll sie mindestens 30 Minuten aufrecht bleiben und nichts essen oder andere Medikamente nehmen. So wird die Aufnahme gesichert und die Speiseröhre geschützt. Als seltene Nebenwirkungen nenne ich Kiefernekrosen, deshalb vorher zum Zahnarzt, und atypische Oberschenkelbrüche, die sich durch Leistenschmerzen ankündigen können.' },
+    { q: 'Wie klären Sie eine Patientin über Alendronat auf?', a: 'Ich erkläre, dass das Medikament den Knochenabbau bremst und das Frakturrisiko senkt. Die Tablette wird einmal pro Woche morgens nüchtern mit einem großen Glas Leitungswasser eingenommen, danach soll sie mindestens 30 Minuten aufrecht bleiben und nichts essen oder andere Medikamente nehmen. So wird die Aufnahme gesichert und die Speiseröhre (Ösophagus) geschützt. Als seltene Nebenwirkungen nenne ich Kiefernekrosen, deshalb vorher zum Zahnarzt, und atypische Oberschenkelbrüche, die sich durch Leistenschmerzen ankündigen können.' },
     { q: 'Welche Differenzialdiagnosen müssen Sie bei niedriger Knochendichte ausschließen?', a: 'Wichtig sind die Osteomalazie durch Vitamin-D-Mangel mit niedrigem Calcium und Phosphat und erhöhter AP, der primäre Hyperparathyreoidismus mit Hyperkalzämie sowie das multiple Myelom und Knochenmetastasen. Außerdem suche ich nach sekundären Ursachen wie Glukokortikoidtherapie, Hyperthyreose, Hypogonadismus, Malabsorption oder renaler Osteopathie. Dazu dienen gezieltes Labor mit Elektrophorese und gegebenenfalls Bildgebung.' },
     { q: 'Eine Patientin nimmt seit vier Monaten 10 mg Prednisolon täglich und soll es noch lange nehmen. Was bedeutet das für den Knochen, und was tun Sie?', a: 'Glukokortikoide hemmen die Osteoblasten, vermindern die Calciumaufnahme und schwächen die Muskulatur. Das Frakturrisiko steigt schon in den ersten Monaten. Ich veranlasse deshalb eine Basisdiagnostik mit DXA und Labor und frage nach Brüchen und Stürzen. Zuerst prüfe ich mit dem behandelnden Fachgebiet, ob die Dosis sinken kann, denn abrupt absetzen darf man Kortison nach dieser Zeit nicht. Calcium und Vitamin D stelle ich sicher. Bei einem T-Score von −1,5 oder niedriger oder bei Wirbelbrüchen ist ab 7,5 mg Prednisolon täglich eine spezifische Therapie angezeigt; bei hohem Risiko wird Teriparatid einem oralen Bisphosphonat vorgezogen.' },
     { q: 'Eine Patientin möchte Denosumab nach drei Jahren beenden, weil es ihr gut geht. Was sagen Sie?', a: 'Ich sage ihr, dass sie Denosumab nicht einfach weglassen darf. Die Wirkung endet nach etwa sechs Monaten, dann werden sehr viele Osteoklasten gleichzeitig aktiv. Dieser Rebound kann mehrere Wirbelbrüche auf einmal verursachen. Ich prüfe zuerst neu, wie hoch ihr Frakturrisiko ist. Bleibt es hoch, setzen wir die Therapie fort. Soll sie enden, beginnt sechs Monate nach der letzten Spritze ein Bisphosphonat, etwa Zoledronat, sofern Niere und Calcium es erlauben. Den Termin schreibe ich in den Arztbrief und in ihren Medikationsplan.' },

@@ -91,8 +91,8 @@ STUDY_CONTENT.add({
 <tr><td><b>ZVK ↔ PDK</b></td><td>PDK: dünner Schlauch vom Rücken, gelb markiert, mit Filter</td><td>Falsches Medikament am Rückenmark</td></tr>
 <tr><td><b>ZVK ↔ Port</b></td><td>Port: ganz unter der Haut, nur mit Spezialnadel nutzbar</td><td>Normale Nadel zerstört die Membran</td></tr>
 <tr><td><b>Magensonde ↔ PEG</b></td><td>PEG: Schlauch direkt durch die Bauchwand</td><td>PEG nie einfach ziehen</td></tr>
-<tr><td><b>Suprapubischer Katheter ↔ Robinson</b></td><td>Suprapubisch: Mittellinie über dem Schambein, Urin</td><td>Zu früh gezogen: Harnverhalt</td></tr>
-<tr><td><b>Tracheostoma ↔ Laryngektomie</b></td><td>Nach Entfernung des Kehlkopfs gibt es keinen Weg vom Mund zur Lunge</td><td>Sauerstoff über den Mund hilft dann nicht</td></tr></table>
+<tr><td><b>Suprapubischer Katheter ↔ Robinson</b></td><td>Suprapubisch: Mittellinie über dem Schambein (Os pubis), Urin</td><td>Zu früh gezogen: Harnverhalt</td></tr>
+<tr><td><b>Tracheostoma ↔ Laryngektomie</b></td><td>Nach Entfernung des Kehlkopfs (Larynx) gibt es keinen Weg vom Mund zur Lunge</td><td>Sauerstoff über den Mund hilft dann nicht</td></tr></table>
 <p class="kt"><b>Merke:</b> Vor jeder Injektion den Schlauch bis zur Haut zurückverfolgen. So vermeiden Sie die gefährlichste Verwechslung.</p>` },
     { h: '9. Therapie: legen, pflegen, ziehen', html: `<p><b>Bauch- und Wunddrainage ziehen</b></p>
 <ol><li>Anordnung, Menge der letzten 24 Stunden, Gerinnung prüfen. Patienten informieren, bei Bedarf Schmerzmittel.</li>
@@ -101,13 +101,13 @@ STUDY_CONTENT.add({
 <li>Spitze ansehen: vollständig? Steriler Verband, dokumentieren.</li></ol>
 <p>Beim Pigtail zuerst den Haltefaden im Schlauch lösen, damit sich die Spitze streckt. Eine herausgerutschte Drainage <b>nie zurückschieben</b>: Sie bringt Keime hinein.</p>
 <p><b>Magensonde</b> bei Ileus, Erbrechen oder Ernährung:</p>
-<ul><li><b>Länge</b> messen: Nase – Ohrläppchen – Schwertfortsatz, etwa 55 cm.</li>
+<ul><li><b>Länge</b> messen: Nase – Ohrläppchen – Schwertfortsatz (Processus xiphoideus), etwa 55 cm.</li>
 <li><b>Legen:</b> aufrecht, Gel, Kopf leicht nach vorn, schlucken lassen. Husten oder Atemnot: sofort zurück.</li>
 <li><b>Vorsicht:</b> bei Schädelbasisbruch nicht durch die Nase.</li>
 <li><b>Entfernen:</b> kaum Rücklauf, keine Übelkeit, Winde gehen ab. Sonde abklemmen, dann <b>Trinkversuch:</b> wacher Patient, aufrecht, Wasser schluckweise. Verträgt er es, Sonde ziehen.</li></ul>
 <p><b>Blasenkatheter</b></p>
 <ul><li><b>Indikation:</b> Harnverhalt, Bilanz bei schwer Kranken, lange oder urologische Operation, Wunden im Genitalbereich bei Inkontinenz, Wunsch am Lebensende. Inkontinenz allein reicht nicht.</li>
-<li><b>Legen:</b> steriles Lochtuch, Schleimhaut desinfizieren, Gleitgel, höchstens 18 Charrière (Ch). Beim Mann Penis strecken. Erst <b>blocken, wenn Urin fließt</b>, sonst reißt die Harnröhre.</li>
+<li><b>Legen:</b> steriles Lochtuch, Schleimhaut desinfizieren, Gleitgel, höchstens 18 Charrière (Ch). Beim Mann Penis strecken. Erst <b>blocken, wenn Urin fließt</b>, sonst reißt die Harnröhre (Urethra).</li>
 <li><b>Danach:</b> beim Mann Vorhaut zurückschieben, sonst droht eine Paraphimose. Beutel unter Blasenhöhe.</li>
 <li><b>Ziehen:</b> entblocken, ziehen, dann spontane Miktion und Restharn kontrollieren. <span class="tag new">NEU</span> Kein „Blasentraining“ durch Abklemmen.</li></ul>
 <p><b>Gefäßzugänge</b> (Anlage siehe „Infusionen“)</p>
@@ -117,7 +117,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Arteriell</b></td><td>Meist A. radialis: laufender Blutdruck, Blutgase</td><td>Nie Medikamente. Nach dem Ziehen mehrere Minuten drücken, Hand kontrollieren</td></tr>
 <tr><td><b>Port (Portkatheter)</b></td><td>Kammer unter der Haut, Spitze zentral: Chemotherapie</td><td>Steril mit Huber-Nadel, Spritze mindestens 10 ml, Nadel meist alle 5–7 Tage wechseln</td></tr></table>
 <p><b>PDK</b> lindert Schmerz nach großen Operationen. Vor dem Ziehen zählt die Uhrzeit der letzten Heparinspritze: niedermolekulares Heparin in Prophylaxedosis 12 Stunden vorher, nächste Dosis frühestens 4 Stunden danach (gesunde Niere).</p>
-<p><b>Tracheostoma:</b> Kanüle in der Luftröhre bei Langzeitbeatmung oder verlegten oberen Atemwegen. Absaugen, Luft befeuchten, Ersatzkanüle in gleicher und kleinerer Größe ans Bett.</p>
+<p><b>Tracheostoma:</b> Kanüle in der Luftröhre (Trachea) bei Langzeitbeatmung oder verlegten oberen Atemwegen. Absaugen, Luft befeuchten, Ersatzkanüle in gleicher und kleinerer Größe ans Bett.</p>
 <p class="kt"><b>Merke:</b> Der beste Infektionsschutz ist das frühe Ziehen. Fragen Sie bei jeder Visite für jeden Schlauch: „Brauchen wir ihn noch?“</p>
 <p class="kt"><b>Merke:</b> Blasenkatheter: erst Urin, dann blocken. PDK: erst Heparin-Uhrzeit, dann ziehen.</p>` },
     { h: '10. Klinischer Ablauf in Deutschland', html: `<ol><li><b>Übernahme aus dem Aufwachraum:</b> Operationsbericht lesen. Welche Drainage, wo, wie lange? Startmenge markieren.</li>
@@ -132,7 +132,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Dokumentieren: Datum, Art und Ort, Menge, Aussehen, vollständig entfernt, Verband, Befinden.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<p>Zwei Stunden nach einer Schilddrüsenoperation: Die Redon ist leer, der Hals schwillt an, die Patientin ringt nach Luft. Was zuerst?</p>
 <table><tr><th>Situation</th><th>Handeln und Warum</th></tr>
-<tr><td><b>Halsschwellung mit Atemnot</b></td><td>Hilfe rufen, Sauerstoff, Wunde sofort am Bett öffnen: Das Hämatom drückt die Luftröhre zu. Leere Drainage beruhigt nicht</td></tr>
+<tr><td><b>Halsschwellung mit Atemnot</b></td><td>Hilfe rufen, Sauerstoff, Wunde sofort am Bett öffnen: Das Hämatom drückt die Luftröhre (Trachea) zu. Leere Drainage beruhigt nicht</td></tr>
 <tr><td><b>Redon läuft rot voll, Puls steigt</b></td><td>Flach lagern, zwei große Zugänge, Hb, Kreuzblut, Operateur: meist Revision</td></tr>
 <tr><td><b>Thoraxdrainage herausgerutscht</b></td><td>Öffnung mit Folie abdecken, nur drei Seiten kleben: Luft kann hinaus, nicht hinein. Oberarzt, Atmung prüfen: Spannungspneumothorax möglich</td></tr>
 <tr><td><b>Bauchschmerz nach Ziehen des T-Drains</b></td><td>Galle im Bauch: nüchtern, Ultraschall, Chirurgie, ERCP</td></tr>
@@ -258,7 +258,7 @@ STUDY_CONTENT.add({
     { q: 'Eine Wunddrainage fördert plötzlich nichts mehr. Was prüfen Sie?', a: 'Zuerst den Patienten (Puls, Blutdruck, Bauch), dann Knick, Verstopfung und Lage.' },
     { q: 'Was tun Sie vor und beim Ziehen einer Redon-Drainage?', a: 'Vorher Fördermenge und Gerinnung prüfen. Dann Sog lösen, Haltefaden durchtrennen und gleichmäßig ziehen.' },
     { q: 'Eine Drainage ist halb herausgerutscht. Darf man sie zurückschieben?', a: 'Nein, sonst gelangen Keime hinein. Sichern, Operateur fragen.' },
-    { q: 'Wann blocken Sie den Blasenkatheter?', a: 'Erst wenn Urin fließt; sonst verletzt der Ballon die Harnröhre.' },
+    { q: 'Wann blocken Sie den Blasenkatheter?', a: 'Erst wenn Urin fließt; sonst verletzt der Ballon die Harnröhre (Urethra).' },
     { q: 'Ist Harninkontinenz allein eine Indikation für einen Dauerkatheter?', a: 'Nein. Sie allein rechtfertigt keinen Katheter.' },
     { q: 'Wie sichern Sie die Lage einer Magensonde vor der ersten Nahrung?', a: 'Röntgen oder pH des Magensafts; Abhören allein reicht nicht.' },
     { q: 'Wo soll die Spitze eines zentralen Venenkatheters (ZVK) liegen?', a: 'In der V. cava superior kurz vor dem rechten Vorhof.' },
@@ -270,8 +270,8 @@ STUDY_CONTENT.add({
     { q: 'Sie stehen am Bett eines Patienten nach Darmoperation. Beschreiben Sie bitte den Schlauch am Bauch.', a: 'Ich sehe im rechten Unterbauch einen weichen Silikonschlauch, der in einen geschlossenen Beutel ohne Sog führt, also eine Robinson-Drainage. Sie liegt vermutlich neben der Darmnaht, um eine Nachblutung oder ein Leck früh zu zeigen. Die Einstichstelle ist reizlos, der Schlauch angenäht und nicht geknickt. Im Beutel sind etwa 40 Milliliter seröses Sekret seit gestern, das ist normal. Ich vergleiche die Menge mit der Kurve und untersuche den Bauch. Geht es dem Patienten gut, bespreche ich mit dem Operateur das Ziehen.' },
     { q: 'Im Beutel ist heute grünliche Flüssigkeit, vor zwei Tagen wurde die Gallenblase entfernt. Was tun Sie?', a: 'Grünes Sekret spricht für ein Gallenleck, zum Beispiel am Stumpf des Ductus cysticus. Ich prüfe zuerst Vitalzeichen und Bauch auf Abwehrspannung und informiere den Oberarzt. Der Patient bleibt nüchtern. Ich bestimme Bilirubin im Sekret und im Serum, Blutbild, CRP und Leberwerte und mache einen Ultraschall. Die Drainage bleibt liegen, denn sie leitet die Galle ab. Häufig folgt eine ERCP mit Stent, bei Bauchfellentzündung eine Operation.' },
     { q: 'Wann und wie entfernen Sie eine Redon-Drainage?', a: 'Meist zwischen Tag 1 und 3, wenn sie nur noch wenig seröses Sekret fördert und der Operateur zustimmt. Ich prüfe Fördermenge und Blutverdünner und erkläre dem Patienten das Vorgehen. Dann desinfiziere ich, löse den Sog, durchtrenne den Haltefaden und ziehe gleichmäßig. Bei Widerstand höre ich auf und hole Hilfe. Ich prüfe, ob die Spitze vollständig ist, lege einen sterilen Verband an und dokumentiere. Später kontrolliere ich den Verband.' },
-    { q: 'Wie legen Sie bei einem Mann einen Blasenkatheter?', a: 'Zuerst prüfe ich die Indikation, zum Beispiel Harnverhalt, erkläre das Vorgehen und frage nach Prostata, früheren Verengungen und Latexallergie. Nach Händedesinfektion arbeite ich mit sterilen Handschuhen und Lochtuch, desinfiziere die Eichel und gebe betäubendes Gleitgel in die Harnröhre. Ich strecke den Penis und schiebe den Katheter ohne Gewalt vor. Erst wenn Urin fließt und der Katheter weit genug liegt, blocke ich den Ballon. Danach schiebe ich die Vorhaut zurück, hänge den Beutel unter Blasenhöhe und dokumentiere Größe, Menge und Aussehen des Urins.' },
-    { q: 'Welche Komplikationen hat ein ZVK, und wie vermeiden Sie sie?', a: 'Beim Legen drohen Arterienpunktion, Hämatom, Pneumothorax, Luftembolie und Rhythmusstörungen durch den Draht. Später kommen Thrombose und Infektion hinzu. Ich vermeide sie durch Ultraschall, sterile Technik mit großem Lochtuch, EKG-Überwachung und Lagekontrolle. Am Hals ist das Pneumothorax-Risiko kleiner als unter dem Schlüsselbein, in der Leiste ist das Infektionsrisiko höher. Jeden Tag sehe ich die Einstichstelle an und frage, ob der ZVK noch nötig ist.' },
+    { q: 'Wie legen Sie bei einem Mann einen Blasenkatheter?', a: 'Zuerst prüfe ich die Indikation, zum Beispiel Harnverhalt, erkläre das Vorgehen und frage nach Prostata, früheren Verengungen und Latexallergie. Nach Händedesinfektion arbeite ich mit sterilen Handschuhen und Lochtuch, desinfiziere die Eichel und gebe betäubendes Gleitgel in die Harnröhre (Urethra). Ich strecke den Penis und schiebe den Katheter ohne Gewalt vor. Erst wenn Urin fließt und der Katheter weit genug liegt, blocke ich den Ballon. Danach schiebe ich die Vorhaut zurück, hänge den Beutel unter Blasenhöhe und dokumentiere Größe, Menge und Aussehen des Urins.' },
+    { q: 'Welche Komplikationen hat ein ZVK, und wie vermeiden Sie sie?', a: 'Beim Legen drohen Arterienpunktion, Hämatom, Pneumothorax, Luftembolie und Rhythmusstörungen durch den Draht. Später kommen Thrombose und Infektion hinzu. Ich vermeide sie durch Ultraschall, sterile Technik mit großem Lochtuch, EKG-Überwachung und Lagekontrolle. Am Hals ist das Pneumothorax-Risiko kleiner als unter dem Schlüsselbein (Clavicula), in der Leiste ist das Infektionsrisiko höher. Jeden Tag sehe ich die Einstichstelle an und frage, ob der ZVK noch nötig ist.' },
     { q: 'Eine Patientin hat nach dem Ziehen des Periduralkatheters Rückenschmerzen und kann ein Bein kaum heben. Was denken Sie?', a: 'Ich denke an ein epidurales Hämatom, das das Rückenmark drückt; mit Fieber auch an einen Abszess. Das ist ein Notfall, denn nach wenigen Stunden bleibt die Lähmung. Ich untersuche Kraft, Gefühl, Reflexe und Blase und informiere sofort Oberarzt, Anästhesie und Neurochirurgie. Parallel melde ich ein Notfall-MRT an und stoppe Blutverdünner. Bestätigt es sich, wird sofort entlastet. Ich dokumentiere Uhrzeiten und die letzte Heparingabe.' }
   ],
   mcqs: [

@@ -71,7 +71,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Mit dem Patienten einfach sprechen, in Fachsprache dokumentieren.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> AF selbst zählen, SpO₂ immer mit Sauerstoffmenge notieren.</li>
 <li><b>Ansehen:</b> Lippenbremse, <b>Kutschersitz</b> (vorgebeugt, Arme auf den Knien), Atemhilfsmuskulatur, <b>Fassthorax</b>, blaue Zunge, Ödeme.</li>
-<li><b>Hoover-Zeichen:</b> Das flache Zwerchfell zieht den unteren Brustkorb beim Einatmen nach innen.</li>
+<li><b>Hoover-Zeichen:</b> Das flache Zwerchfell (Diaphragma) zieht den unteren Brustkorb beim Einatmen nach innen.</li>
 <li><b>Tasten:</b> Stimmfremitus abgeschwächt, weil Luft schlecht leitet.</li>
 <li><b>Klopfen:</b> hypersonor, Lungengrenzen tief und kaum verschieblich (normal etwa 4–6 cm).</li>
 <li><b>Abhören:</b> leises Atemgeräusch, verlängertes Exspirium, Giemen (hoch), Brummen (tief).</li>
@@ -197,7 +197,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Klinik & Diagnostik', points: [
       'AHA-Symptome: Auswurf (morgens), Husten, Atemnot (zuerst bei Belastung); Spätfolgen: Kachexie, Zyanose, Fassthorax, Cor pulmonale (Ödeme, Halsvenenstauung)',
-      'Befund: verlängertes Exspirium, Giemen/Brummen, hypersonorer Klopfschall, tiefstehendes, wenig verschiebliches Zwerchfell, leises Atemgeräusch beim Emphysem',
+      'Befund: verlängertes Exspirium, Giemen/Brummen, hypersonorer Klopfschall, tiefstehendes, wenig verschiebliches Zwerchfell (Diaphragma), leises Atemgeräusch beim Emphysem',
       'Spirometrie im stabilen Zustand (nicht in der Exazerbation), Bodyplethysmographie (RV/ITGV ↑), DLCO; BGA bei SpO₂ < 92 %',
       'Röntgen-Thorax (Überblähung, Ausschluss Tumor/Infiltrat), ggf. CT (Emphysemverteilung, Bronchiektasen, Lungenkrebs-Früherkennung), EKG/Echo (Cor pulmonale), Blut-Eosinophile, α₁-Antitrypsin',
       'Symptomlast: mMRC-Dyspnoeskala (≥ 2 = hoch) bzw. CAT (≥ 10 = hoch)'
@@ -372,7 +372,7 @@ STUDY_CONTENT.add({
     { q: 'Wie deuten Sie diese BGA bei COPD: pH 7,30, paCO₂ 66 mmHg, HCO₃⁻ 32 mmol/l?', a: 'Akut-auf-chronische hyperkapnische Azidose (hohes Bikarbonat = chronisch, niedriger pH = akut) → NIV-Indikation.' },
     { q: 'Warum betreibt man den Vernebler bei COPD mit Hyperkapnie mit Druckluft?', a: 'Ein Sauerstoffvernebler braucht 6–8 l/min O₂ und würde das CO₂ steigern; Sauerstoff gibt man getrennt nach Ziel-SpO₂ über die Nasenbrille.' },
     { q: 'Welches Antibiotikum ist bei COPD-Exazerbation mit eitrigem Auswurf erste Wahl?', a: 'Amoxicillin/Clavulansäure p.o. bzw. Ampicillin/Sulbactam i.v. für 5(–7) Tage; bei Pseudomonas-Risiko Piperacillin/Tazobactam.' },
-    { q: 'Was ist das Hoover-Zeichen bei COPD?', a: 'Der untere Rippenbogen zieht sich beim Einatmen nach innen – das tiefstehende, flache Zwerchfell zieht an den Rippen (Überblähung).' },
+    { q: 'Was ist das Hoover-Zeichen bei COPD?', a: 'Der untere Rippenbogen zieht sich beim Einatmen nach innen – das tiefstehende, flache Zwerchfell (Diaphragma) zieht an den Rippen (Überblähung).' },
     { q: 'Welche Voraussetzungen hat eine Langzeit-Sauerstofftherapie?', a: 'Messung im stabilen Zustand (nicht in der Exazerbation), BGA-Titration ohne relevanten CO₂-Anstieg und Rauchstopp (Brandgefahr).' },
     { q: 'Dürfen COPD-Patienten Betablocker bekommen?', a: 'Ja – kardioselektive Betablocker (Bisoprolol, Metoprolol) bei Herzinsuffizienz, KHK oder Vorhofflimmern; nicht selektive meiden.' },
     { q: 'Mit welchen Drücken startet man die nichtinvasive Beatmung (NIV) bei COPD-Exazerbation?', a: 'EPAP 4–6 cmH₂O, IPAP ab 10–12 cmH₂O rasch auf 16–20 cmH₂O steigern, Ziel-SpO₂ 88–92 %, BGA nach 1–2 h.' }

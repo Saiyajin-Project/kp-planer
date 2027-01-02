@@ -77,7 +77,7 @@ STUDY_CONTENT.add({
 <tr><td>MEN 1</td><td>Calcium ↑ plus Pankreas- oder Hypophysentumor; Calcitonin normal</td></tr>
 <tr><td>MEN 2A</td><td>Calcitonin ↑, Metanephrine oft ↑, Calcium manchmal ↑</td></tr>
 <tr><td>MEN 2B</td><td>Calcitonin ↑, Lippenknötchen, Calcium <b>normal</b></td></tr>
-<tr><td>Von-Hippel-Lindau-Syndrom</td><td>Phäochromozytom plus Gefäßtumoren in Kleinhirn und Netzhaut, Nierenkarzinom</td></tr>
+<tr><td>Von-Hippel-Lindau-Syndrom</td><td>Phäochromozytom plus Gefäßtumoren in Kleinhirn und Netzhaut (Retina), Nierenkarzinom</td></tr>
 <tr><td>Neurofibromatose Typ 1</td><td>Phäochromozytom plus Café-au-lait-Flecken und weiche Hautknoten</td></tr>
 <tr><td>Familiäre hypokalziurische Hyperkalzämie</td><td>Familie mit hohem Calcium, aber Urincalcium niedrig; harmlos, keine Operation</td></tr>
 <tr><td>Marfan-Syndrom</td><td>gleicher Körperbau, aber Aorta und Augenlinse betroffen, keine Hormontumoren</td></tr></table>

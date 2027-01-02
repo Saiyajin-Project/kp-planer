@@ -18,7 +18,7 @@ STUDY_CONTENT.add({
     { h: '2. Grundlagen', html: `<p>Das <b>Treitz-Band</b> am Übergang vom Duodenum zum Jejunum trennt oben und unten:</p>
 <table><tr><th></th><th>Obere Blutung</th><th>Untere Blutung</th></tr>
 <tr><td><b>Anteil</b></td><td>80–90 %</td><td>10–20 %</td></tr>
-<tr><td><b>Ort</b></td><td>Speiseröhre, Magen, Duodenum</td><td>Dünndarm dahinter, Kolon, Rektum, Anus</td></tr>
+<tr><td><b>Ort</b></td><td>Speiseröhre (Ösophagus), Magen, Duodenum</td><td>Dünndarm dahinter, Kolon, Rektum, Anus</td></tr>
 <tr><td><b>Untersuchung</b></td><td>Magenspiegelung (ÖGD)</td><td>Darmspiegelung (Koloskopie)</td></tr></table>
 <ul><li><b>Puls steigt vor dem Blutdruckabfall:</b> Der Körper verengt Gefäße in Haut und Darm, damit Herz und Gehirn genug Blut bekommen.</li>
 <li><b>Schockindex</b> = Puls geteilt durch systolischen Blutdruck. Normal 0,5–0,7, über 1 ist ein Warnzeichen.</li>

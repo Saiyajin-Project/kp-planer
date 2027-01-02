@@ -67,7 +67,7 @@ STUDY_CONTENT.add({
 <li><b>Lymphknoten:</b> Hals, Achseln, Leisten; schmerzlos, verbacken?</li>
 <li><b>Wirbelsäule:</b> Klopfschmerz, Kraft und Gefühl der Beine.</li>
 <li><b>Nerven:</b> Nackensteife, Bewusstsein, Augenbewegungen.</li>
-<li><b>Herz, Bauch, Nebenhoden, Haut:</b> Perikarderguss, große Leber und Milz, Erythema nodosum.</li></ol>
+<li><b>Herz, Bauch, Nebenhoden (Epididymis), Haut:</b> Perikarderguss, große Leber und Milz, Erythema nodosum.</li></ol>
 <p><b>Dokumentation:</b> „Kachektischer EZ. AF 18/min, SpO₂ 95 % RL. Rechts apikal feinblasige RG, sonst vesikuläres AG. Zervikal links zwei indolente LK ca. 2 cm. WS ohne Klopfschmerz.“</p>
 <p class="kt"><b>Merke:</b> Ein normaler Lungenbefund schließt eine Tbc nicht aus.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Röntgen-Thorax in zwei Ebenen.</b> Radiologie vorher anrufen, damit der Patient nicht im Wartebereich sitzt.</p>

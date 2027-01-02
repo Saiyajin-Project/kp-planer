@@ -15,7 +15,7 @@ STUDY_CONTENT.add({
 <li><b>Chronische Obstipation (Verstopfung):</b> Stuhlentleerung über mindestens drei Monate zu selten, zu hart oder zu mühsam.</li></ul>
 <p>Das RDS geht nicht in Krebs über, belastet aber stark. Sie dürfen keine gefährliche Krankheit übersehen und den Patienten nicht durch immer neue Untersuchungen verunsichern.</p>
 <p class="kt"><b>Merke:</b> Reizdarm ist gutartig, aber nicht eingebildet.</p>` },
-    { h: '2. Grundlagen', html: `<ul><li><b>Dickdarm:</b> entzieht dem Stuhl Wasser. Langsame Passage = harter Stuhl, schnelle = flüssiger.</li>
+    { h: '2. Grundlagen', html: `<ul><li><b>Dickdarm (Kolon):</b> entzieht dem Stuhl Wasser. Langsame Passage = harter Stuhl, schnelle = flüssiger.</li>
 <li><b>Normal</b> sind dreimal täglich bis dreimal pro Woche.</li>
 <li><b>Darm-Hirn-Achse:</b> Das Nervennetz der Darmwand (enterisches Nervensystem) ist mit dem Gehirn verbunden. Deshalb macht Prüfungsangst Durchfall.</li>
 <li><b>Serotonin (5-HT)</b> steuert den Darm: 5-HT₄ anregen → schneller, 5-HT₃ blockieren → langsamer.</li></ul>
@@ -26,7 +26,7 @@ STUDY_CONTENT.add({
 <tr><td>Gestörte Motilität</td><td>Durchfall, Verstopfung, Krämpfe</td></tr>
 <tr><td>Aktivierte Abwehr nach Darminfekt</td><td>Postinfektiöses RDS</td></tr>
 <tr><td>Bakterien vergären Zucker</td><td>Blähungen, weicher Stuhl</td></tr>
-<tr><td>Zu viele Gallensäuren im Dickdarm</td><td>Wässriger Durchfall</td></tr>
+<tr><td>Zu viele Gallensäuren im Dickdarm (Kolon)</td><td>Wässriger Durchfall</td></tr>
 <tr><td>Stress, Angst</td><td>Verstärken die Signale, sind nicht „die Ursache“</td></tr></table>
 <p><b>Diagnose RDS (S3-Leitlinie 2021), alle drei:</b></p>
 <ol><li>Darmbeschwerden über 3 Monate oder immer wieder, meist mit Stuhlveränderung</li>

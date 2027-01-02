@@ -50,7 +50,7 @@ STUDY_CONTENT.add({
     { h: '6. Körperliche Untersuchung', html: `<p>Ziel: Ist der Patient zu trocken, zu nass oder gestaut?</p>
 <table><tr><th>Zu trocken</th><th>Zu nass</th></tr>
 <tr><td>trockene Zunge und Achseln, leere Halsvenen</td><td>gestaute Halsvenen bei 45° Oberkörperhochlage</td></tr>
-<tr><td>Puls schnell, Blutdruck fällt im Stehen</td><td>feuchte Rasselgeräusche, Ödeme an Schienbein und Kreuzbein</td></tr>
+<tr><td>Puls schnell, Blutdruck fällt im Stehen</td><td>feuchte Rasselgeräusche, Ödeme an Schienbein (Tibia) und Kreuzbein (Os sacrum)</td></tr>
 <tr><td>Nagelbett füllt sich nach Druck erst nach über 2 Sekunden</td><td>Gewicht steigt</td></tr></table>
 <ul><li><b>Blase:</b> Unterbauch tasten und klopfen. Eine pralle, dumpf klingende Vorwölbung bedeutet Harnverhalt.</li><li><b>Nierenlager:</b> Klopfschmerz spricht für Stau oder Infektion.</li><li><b>Haut:</b> Purpura → Vaskulitis; Livedo nach Katheter → Cholesterinembolie.</li><li><b>Herz:</b> Perikardreiben → Dialyse besprechen.</li></ul>
 <p class="kt"><b>Merke:</b> Der Volumenstatus entscheidet über die Therapie: Trockene brauchen Flüssigkeit, Nasse nicht. Und immer die Blase tasten.</p>` },

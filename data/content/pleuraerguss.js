@@ -73,7 +73,7 @@ STUDY_CONTENT.add({
 <li><b>Luft anhalten:</b> Pleurareiben verschwindet, Perikardreiben bleibt.</li></ul>
 <p class="kt"><b>Merke:</b> Erguss: Dämpfung und Fremitus ↓. Infiltrat: Dämpfung und Fremitus ↑.</p>` },
     { h: '7. Diagnostik', html: `<table><tr><th>Verfahren</th><th>Was es zeigt</th></tr>
-<tr><td><b>Sonographie</b></td><td>Ab etwa 20 ml. Schwarzer Raum über dem Zwerchfell. Binnenechos: Eiter oder Blut. Septen: komplizierter Erguss</td></tr>
+<tr><td><b>Sonographie</b></td><td>Ab etwa 20 ml. Schwarzer Raum über dem Zwerchfell (Diaphragma). Binnenechos: Eiter oder Blut. Septen: komplizierter Erguss</td></tr>
 <tr><td><b>Röntgen im Stehen</b></td><td>Ab etwa 200 ml seitlich, 300 ml p. a. Randwinkel verschattet, Grenze steigt seitlich an (Ellis-Damoiseau-Linie)</td></tr>
 <tr><td><b>Röntgen bei Herzinsuffizienz</b></td><td>Zusätzlich großes Herz, gestaute Gefäße, Kerley-B-Linien</td></tr>
 <tr><td><b>CT mit Kontrastmittel</b></td><td>Sucht die Ursache: Tumor, Embolie, Empyem. Möglichst <b>vor</b> dem vollständigen Ablassen</td></tr></table>
@@ -112,7 +112,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Pneumonie (Infiltrat)</b></td><td>Dämpfung, Verschattung</td><td>Fremitus ↑, Bronchialatmen, Rasselgeräusche</td></tr>
 <tr><td><b>Atelektase</b></td><td>Verschattung, Atemgeräusch ↓</td><td>Mediastinum zur <b>kranken</b> Seite gezogen</td></tr>
 <tr><td><b>Pleuraschwarte</b></td><td>Randwinkel verschattet</td><td>Sono: verdickte Pleura, keine Flüssigkeit</td></tr>
-<tr><td><b>Zwerchfellhochstand</b></td><td>Dämpfung unten</td><td>Sono: Zwerchfell hoch, kein Erguss</td></tr>
+<tr><td><b>Zwerchfellhochstand</b></td><td>Dämpfung unten</td><td>Sono: Zwerchfell (Diaphragma) hoch, kein Erguss</td></tr>
 <tr><td><b>Mesotheliom, Metastasen</b></td><td>Erguss, oft blutig</td><td>Knotige Pleura im CT, Asbest; Biopsie</td></tr>
 <tr><td><b>Lungenabszess</b> statt Empyem</td><td>Fieber, Eiter, Spiegel</td><td>Rund im Lungengewebe; Empyem linsenförmig an der Brustwand</td></tr>
 <tr><td><b>Perikarditis</b> statt Pleuritis</td><td>Reiben, Thoraxschmerz</td><td>Im Vorbeugen besser, EKG mit ST-Hebungen in vielen Ableitungen</td></tr>

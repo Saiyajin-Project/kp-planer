@@ -25,7 +25,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Hämodialyse (HD)</b></td><td>Diffusion, Blut und Dialysat im Gegenstrom</td><td>Kleine Moleküle: Kalium, Harnstoff, Lithium</td></tr>
 <tr><td><b>Hämofiltration (HF)</b></td><td>Konvektion, verlorenes Wasser wird durch Substitutionslösung ersetzt</td><td>Mittelgroße Moleküle, viel Flüssigkeit</td></tr>
 <tr><td><b>Hämodiafiltration (HDF)</b></td><td>Beides</td><td>Kleine und mittelgroße Moleküle</td></tr>
-<tr><td><b>Peritonealdialyse (PD)</b></td><td>Bauchfell als Membran, Glucose in der Lösung zieht Wasser</td><td>Schonend, zu Hause, Restdiurese bleibt länger</td></tr></table>
+<tr><td><b>Peritonealdialyse (PD)</b></td><td>Bauchfell (Peritoneum) als Membran, Glucose in der Lösung zieht Wasser</td><td>Schonend, zu Hause, Restdiurese bleibt länger</td></tr></table>
 <p class="kt"><b>Merke:</b> Dialyse = Diffusion. Filtration = Konvektion. Bei lebensbedrohlicher Hyperkaliämie ist die Hämodialyse am schnellsten.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Was staut sich, wenn die Niere ausfällt?</b> Daraus ergeben sich die Gründe für die Dialyse, das Merkwort heißt <b>AEIOU</b>:</p>
 <table><tr><th></th><th>Was passiert?</th><th>Dialyse, wenn Medikamente nicht reichen</th></tr>
@@ -57,7 +57,7 @@ STUDY_CONTENT.add({
 <li>„Hatten Sie Fieber oder Schüttelfrost während der Dialyse?“ Verdacht auf Katheterinfektion.</li>
 <li>Bei PD: „Ist die Flüssigkeit aus dem Bauch klar oder trüb?“</li></ul>
 <p class="kt"><b>Merke:</b> Vier Fragen an jeden Dialysepatienten: letzte Dialyse, Trockengewicht, Restdiurese, Zugang.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Volumen:</b> Gewicht, Halsvenen, Rasselgeräusche, Ödeme an Schienbein und Kreuzbein, Blutdruck.</li>
+    { h: '6. Körperliche Untersuchung', html: `<ul><li><b>Volumen:</b> Gewicht, Halsvenen, Rasselgeräusche, Ödeme an Schienbein (Tibia) und Kreuzbein (Os sacrum), Blutdruck.</li>
 <li><b>Herz:</b> Perikardreiben, am besten im Sitzen nach vorn gebeugt hören.</li>
 <li><b>Nerven:</b> Bewusstsein und Flattertremor.</li></ul>
 <p><b>Den Shunt untersuchen Sie in drei Schritten:</b></p>

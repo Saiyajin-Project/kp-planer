@@ -44,7 +44,7 @@ STUDY_CONTENT.add({
 <table><tr><th>Krankheit</th><th>Typisches Bild</th></tr>
 <tr><td><b>Antiphospholipid-Syndrom (APS)</b></td><td>Thrombosen in Venen oder Arterien, wiederholte Fehlgeburten; allein oder bei Lupus</td></tr>
 <tr><td><b>Systemische Sklerose</b></td><td>Raynaud-Phänomen (weiß, blau, rot), dicke Finger, straffe Haut, kleiner Mund, Schluckstörung</td></tr>
-<tr><td><b>Sjögren-Syndrom</b></td><td>trockene Augen und trockener Mund über Monate, Müdigkeit, geschwollene Ohrspeicheldrüse</td></tr>
+<tr><td><b>Sjögren-Syndrom</b></td><td>trockene Augen und trockener Mund über Monate, Müdigkeit, geschwollene Ohrspeicheldrüse (Glandula parotis)</td></tr>
 <tr><td><b>Dermatomyositis</b></td><td>Schwäche an Schulter und Hüfte, lila Oberlider, rötliche Papeln über den Fingergelenken</td></tr>
 <tr><td><b>Axiale Spondyloarthritis</b></td><td>entzündlicher Rückenschmerz, Fersenschmerz, rotes schmerzhaftes Auge (Uveitis)</td></tr>
 <tr><td><b>Psoriasisarthritis</b></td><td>Endgelenke, Wurstfinger, Tüpfelnägel, Schuppenflechte bei Patient oder Familie</td></tr></table>
@@ -95,7 +95,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Endgelenke betroffen? Dann eher Psoriasis oder Arthrose, nicht rheumatoide Arthritis. Haut, Niere und Blutbild betroffen? Dann Lupus.</p>` },
     { h: '9. Therapie', html: `<p><b>Lupus: Hydroxychloroquin (HCQ) für alle</b>, ab der Diagnose und dauerhaft. Es senkt die Zahl der Schübe.</p>
 <ul><li><b>Dosis:</b> Ziel <b>5 mg/kg Körpergewicht am Tag</b>, höchstens 400 mg. Beispiel: 60 kg → 300 mg, also im Wechsel 200 und 400 mg. Bei eGFR unter 30 ml/min halbieren.</li>
-<li><b>Augen:</b> HCQ kann die Netzhaut bleibend schädigen. Basisuntersuchung in den ersten Monaten, ab dem 5. Jahr <b>jährlich</b>.</li>
+<li><b>Augen:</b> HCQ kann die Netzhaut (Retina) bleibend schädigen. Basisuntersuchung in den ersten Monaten, ab dem 5. Jahr <b>jährlich</b>.</li>
 <li><b>Jährlich von Anfang an:</b> bei Nierenschwäche, Tamoxifen, Makulaschaden oder zu hoher Dosis.</li>
 <li><b>Prednisolon:</b> nur zur Überbrückung. So schnell wie möglich auf höchstens <b>5 mg am Tag</b>, am besten ganz absetzen.</li>
 <li><b>Reicht das nicht:</b> Methotrexat, Azathioprin, Mycophenolat oder Belimumab.</li>
@@ -131,7 +131,7 @@ STUDY_CONTENT.add({
 <li><b>Schwangerschaft:</b> nur in ruhiger Phase planen. HCQ weitergeben. Mycophenolat, Methotrexat und Cyclophosphamid vorher absetzen. Bei Anti-Ro das Herz des Kindes überwachen.</li>
 <li><b>Bechterew nach Sturz:</b> Die steife Wirbelsäule bricht wie ein Stab. Auch bei kleinem Unfall ruhigstellen und CT oder MRT.</li>
 <li><b>Akute Uveitis:</b> rotes, schmerzhaftes, lichtscheues Auge. Am selben Tag zum Augenarzt.</li>
-<li><b>Sjögren:</b> Bleibt die Ohrspeicheldrüse dick, an ein Lymphom denken.</li></ul>
+<li><b>Sjögren:</b> Bleibt die Ohrspeicheldrüse (Glandula parotis) dick, an ein Lymphom denken.</li></ul>
 <p class="kt"><b>Merke:</b> Sklerodermie plus plötzlich hoher Blutdruck plus Kreatininanstieg = renale Krise. ACE-Hemmer sofort und nicht wegen des Kreatinins absetzen.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p>Prüfer fragen oft: „Was wissen Sie über Lupus?“ oder „Was wissen Sie über Morbus Bechterew?“ Antworten Sie in fester Reihenfolge:</p>
 <ol><li>Definition in einem Satz</li><li>typischer Patient</li><li>Leitsymptome</li><li>Labor und Bildgebung</li><li>Therapie in Stufen</li><li>ein Notfall</li></ol>

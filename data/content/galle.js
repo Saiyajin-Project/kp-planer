@@ -16,7 +16,7 @@ STUDY_CONTENT.add({
 <p>Etwa jeder fünfte Erwachsene hat Gallensteine. Nur etwa jeder fünfte davon bekommt Beschwerden.</p>
 <p class="kt"><b>Merke:</b> Vier Situationen unterscheiden: Stein in der Blase, entzündete Blase, Stein im Gang, infizierter Gang. Der Ort des Steins bestimmt die Behandlung.</p>` },
     { h: '2. Grundlagen', html: `<p>Die Leber bildet Galle, die Gallenblase speichert sie. Fett im Dünndarm setzt das Hormon Cholezystokinin frei: Die Gallenblase zieht sich zusammen. Darum kommt die Kolik oft nach fettem Essen.</p>
-<p><b>Weg der Galle:</b> Gallenblase → Ductus cysticus → Ductus choledochus → Papilla Vateri → Zwölffingerdarm. An der Papille mündet meist auch der Pankreasgang.</p>
+<p><b>Weg der Galle:</b> Gallenblase → Ductus cysticus → Ductus choledochus → Papilla Vateri → Zwölffingerdarm (Duodenum). An der Papille mündet meist auch der Pankreasgang.</p>
 <ul><li>Stein im <b>Ductus cysticus</b>: Nur die Blase staut sich, die Leber fließt weiter ab. Also kein Ikterus.</li><li>Stein im <b>Ductus choledochus</b>: Die Leber staut sich. Also Ikterus.</li><li>Stein an der <b>Papille</b>: Auch das Pankreas kann sich entzünden.</li></ul>
 <p class="kt"><b>Merke:</b> Stein im Zystikus = kein Ikterus. Stein im Choledochus = Ikterus. Stein an der Papille = zusätzlich Pankreatitis möglich.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p><b>Warum entstehen Steine?</b> Cholesterin löst sich nur mit genug Gallensäuren. Zu viel Cholesterin, zu wenig Gallensäuren oder eine träge Gallenblase: Es bilden sich Kristalle, dann Steine.</p>
@@ -30,10 +30,10 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Kurzer Verschluss = Kolik, dauerhafter Verschluss = Cholezystitis. Infizierte Galle unter Druck = Cholangitis mit Sepsisgefahr.</p>` },
     { h: '4. Klinik', html: `<table><tr><th>Bild</th><th>Was der Patient hat</th><th>Warum</th></tr>
 <tr><td><b>Gallenkolik</b></td><td>starker Schmerz rechts oben oder in der Magengrube, 15 min bis wenige Stunden, unruhig, kein Fieber</td><td>Die Blase drückt gegen den Stein</td></tr>
-<tr><td><b>Cholezystitis</b></td><td>Dauerschmerz über 5 Stunden, Fieber, liegt still</td><td>Wand und Bauchfell sind entzündet</td></tr>
+<tr><td><b>Cholezystitis</b></td><td>Dauerschmerz über 5 Stunden, Fieber, liegt still</td><td>Wand und Bauchfell (Peritoneum) sind entzündet</td></tr>
 <tr><td><b>Gangstein</b></td><td>Kolik, gelbe Augen, dunkler Urin, heller Stuhl, Juckreiz</td><td>Bilirubin gelangt ins Blut statt in den Darm</td></tr>
 <tr><td><b>Cholangitis</b></td><td>Schmerz, Fieber mit Schüttelfrost, Ikterus</td><td>Keime gelangen ins Blut</td></tr></table>
-<p><b>Schulterschmerz rechts:</b> Das gereizte Zwerchfell und die Schulter melden über dieselben Rückenmarksabschnitte.</p>
+<p><b>Schulterschmerz rechts:</b> Das gereizte Zwerchfell (Diaphragma) und die Schulter melden über dieselben Rückenmarksabschnitte.</p>
 <p><b>Achtung alte Menschen und Diabetiker:</b> Manchmal gibt es nur Verwirrtheit oder Schwäche, kaum Schmerz.</p>
 <p class="kt"><b>Merke:</b> Charcot-Trias = Schmerz rechts oben, Fieber, Ikterus = Cholangitis. Mit Schock und Verwirrtheit heißt sie Reynolds-Pentade: Lebensgefahr.</p>
 <p class="kt"><b>Merke:</b> Eine Kolik ist nach wenigen Stunden vorbei. Dauert sie über 5 Stunden oder kommt Fieber dazu, ist es keine einfache Kolik mehr.</p>` },
@@ -90,7 +90,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Cholangitis</b></td><td>sofort Antibiotikum, ERCP innerhalb von 24 h, bei Sepsis unverzüglich</td><td>Der Eiter muss abfließen</td></tr></table>
 <p><b>Ausnahmen – operieren auch ohne Beschwerden:</b> Porzellangallenblase, Stein über 3 cm, Polyp ab 1 cm. Grund ist das Krebsrisiko.</p>
 <p><b>Antibiotikum:</b></p>
-<ul><li><b>Ceftriaxon</b> 2 g 1 × täglich + <b>Metronidazol</b> 500 mg 3 × täglich i. v.</li><li>Bei Sepsis oder Infektion im Krankenhaus: <b>Piperacillin/Tazobactam</b> 4,5 g alle 6–8 h i. v. Vorher nach Penicillinallergie fragen, Dosis an die Niere anpassen.</li><li><b>Unkomplizierte Cholezystitis:</b> Der Nutzen ist nicht belegt. Nach der OP nicht weitergeben.</li></ul>
+<ul><li><b>Ceftriaxon</b> 2 g 1 × täglich + <b>Metronidazol</b> 500 mg 3 × täglich i. v.</li><li>Bei Sepsis oder Infektion im Krankenhaus: <b>Piperacillin/Tazobactam</b> 4,5 g alle 6–8 h i. v. Vorher nach Penicillinallergie fragen (Ersatz bei Anaphylaxie: Ciprofloxacin + Metronidazol, bei Sepsis Meropenem mit dem Oberarzt), Dosis an die Niere anpassen.</li><li><b>Unkomplizierte Cholezystitis:</b> Der Nutzen ist nicht belegt. Nach der OP nicht weitergeben.</li></ul>
 <p><b>Zu krank für die OP?</b> Antibiotikum und Drainage der Gallenblase durch die Haut. Später neu entscheiden.</p>
 <p class="kt"><b>Merke:</b> Cholezystitis: Gallenblase innerhalb von 24 h heraus. Gangstein: erst ERCP, dann innerhalb von 72 h die Gallenblase.</p>
 <p class="kt"><b>Merke:</b> Cholangitis heilt nicht durch Antibiotikum allein. Die Galle muss abfließen, bei Sepsis sofort.</p>` },

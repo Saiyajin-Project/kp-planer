@@ -14,7 +14,7 @@ STUDY_CONTENT.add({
   ],
   sources: ['Amboss-Zusammenfassung S. 101–102', '444 S. 166', 'EKG-Kurs S. 121–127', 'Radiologie und Strahlenschutz S. 18', '50 EKG-Fälle S. 45–48, 116–118, 143, 167, 176–179, 196–199'],
   lecture: [
-    { h: '1. Einführung', html: `<p>Ein <b>Herzschrittmacher</b> ist ein batteriebetriebenes Gerät unter der Haut am Schlüsselbein. <b>Sonden</b> („Kabel“) verbinden es mit dem Herzen. Er nimmt Eigenaktionen wahr (<i>Sensing</i>) und stimuliert bei zu langsamem Rhythmus oder Pausen (<i>Pacing</i>).</p>
+    { h: '1. Einführung', html: `<p>Ein <b>Herzschrittmacher</b> ist ein batteriebetriebenes Gerät unter der Haut am Schlüsselbein (Clavicula). <b>Sonden</b> („Kabel“) verbinden es mit dem Herzen. Er nimmt Eigenaktionen wahr (<i>Sensing</i>) und stimuliert bei zu langsamem Rhythmus oder Pausen (<i>Pacing</i>).</p>
 <p>Oberbegriff im Arztbrief: kardiales implantierbares elektronisches Gerät (<b>CIED</b>).</p>
 <p class="kt"><b>Merke:</b> Schrittmacher gegen zu langsam, Defibrillator (ICD) gegen lebensgefährlich schnell, Resynchronisation (CRT) gegen ungleichzeitige Kammern bei Herzschwäche.</p>` },
     { h: '2. Grundlagen', html: `<p><b>Reizleitung:</b> Sinusknoten (60–100/min) → AV-Knoten → His-Bündel → Tawara-Schenkel → Purkinje-Fasern. Fällt der Sinusknoten aus, springt ein <b>Ersatzrhythmus</b> ein: AV-Knoten etwa 40–60/min, QRS schmal; Kammer etwa 20–40/min, QRS breit.</p>
@@ -32,7 +32,7 @@ STUDY_CONTENT.add({
 <tr><td>VDD</td><td>Kammersonde mit Ringen im Vorhof</td><td>AV-Block, Sinusknoten gesund; selten</td></tr>
 <tr><td>CRT-P / CRT-D</td><td>Zusätzlich über Koronarsinus zur linken Kammer</td><td>LVEF ≤ 35 % und breiter Linksschenkelblock; D = mit Defibrillator</td></tr>
 <tr><td>ICD</td><td>Kammersonde mit Schockwendel</td><td>Schutz vor plötzlichem Herztod</td></tr>
-<tr><td>Subkutaner ICD</td><td>Neben dem Brustbein</td><td>Junge Patienten ohne Schrittmacherbedarf</td></tr>
+<tr><td>Subkutaner ICD</td><td>Neben dem Brustbein (Sternum)</td><td>Junge Patienten ohne Schrittmacherbedarf</td></tr>
 <tr><td>Sondenloser Schrittmacher</td><td>Keine; Kapsel in rechter Kammer</td><td>VVI-Indikation, hohes Infektionsrisiko</td></tr></table>
 <p><b>Conduction-System-Pacing:</b> Die Sonde sitzt im His-Bündel oder linken Tawara-Schenkel. Der QRS bleibt schmal, weil die Erregung natürlich läuft.</p>
 <p class="kt"><b>Merke:</b> Dauerhaftes Vorhofflimmern → VVI; AV-Block oder Sinusknotensyndrom im Sinusrhythmus → DDD.</p>` },

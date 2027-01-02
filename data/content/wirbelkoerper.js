@@ -44,7 +44,7 @@ STUDY_CONTENT.add({
 <tr><td>Rundrücken, kleiner geworden</td><td>Wirbel sind vorn eingesunken.</td></tr>
 <tr><td>Schluckstörung bei Halsverletzung</td><td>Bluterguss hinter dem Rachen</td></tr></table>
 <p><b>Neurologische Zeichen:</b></p>
-<ul><li><b>Eine Wurzel gedrückt:</b> Schmerz, Taubheit oder Schwäche in ihrem Gebiet.</li><li><b>Rückenmark verletzt:</b> Querschnitt. Unterhalb fehlen Kraft und Gefühl, die Blase entleert sich nicht.</li><li><b>Hohe Verletzung (C3–C5):</b> Das Zwerchfell fällt aus, der Patient kann ersticken.</li></ul>
+<ul><li><b>Eine Wurzel gedrückt:</b> Schmerz, Taubheit oder Schwäche in ihrem Gebiet.</li><li><b>Rückenmark verletzt:</b> Querschnitt. Unterhalb fehlen Kraft und Gefühl, die Blase entleert sich nicht.</li><li><b>Hohe Verletzung (C3–C5):</b> Das Zwerchfell (Diaphragma) fällt aus, der Patient kann ersticken.</li></ul>
 <p><b>Neurogener Schock:</b> Bei hoher Läsion fällt der Sympathikus aus. Gefäße werden weit, das Herz schlägt langsam: niedriger Blutdruck, langsamer Puls, warme Haut.</p>
 <p class="kt"><b>Merke:</b> Niedriger Blutdruck plus langsamer Puls plus warme Haut = neurogener Schock. Schneller Puls und kalte Haut = Blutung, bis das Gegenteil bewiesen ist.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>Ihre Frage</th><th>Was die Antwort bedeutet</th></tr>
@@ -101,7 +101,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Neurologie immer mit Uhrzeit dokumentieren und wiederholen. Jede neue Schwäche heißt: Oberarzt sofort, Bildgebung sofort.</p>` },
     { h: '11. Komplikationen und Notfälle', html: `<p>Die Pflege ruft: „Der Patient mit der L1-Fraktur kann sein Bein nicht mehr heben.“ Was tun Sie?</p>
 <ol><li>Hingehen, flach lagern, nicht aufstehen lassen.</li><li>Atmung, Blutdruck, Puls prüfen.</li><li>Kraft, Gefühl und Schließmuskel mit dem Vorbefund vergleichen.</li><li>Oberarzt anrufen, Notfall-CT oder -MRT, nüchtern lassen.</li></ol>
-<ul><li><b>Neurogener Schock:</b> vorsichtig Volumen, Noradrenalin, Intensivstation. Vorher Blutung ausschließen.</li><li><b>Atemversagen bei hoher Verletzung:</b> früh beatmen, Kopf dabei nicht überstrecken.</li><li><b>Darmlähmung:</b> Bluterguss hinter dem Bauchfell reizt die Nerven. Bauch abhören, Stuhl beobachten.</li><li><b>Zementaustritt nach Kyphoplastie:</b> Luftnot oder neue Lähmung sofort abklären.</li><li><b>Später:</b> Rundrücken, neue Brüche, Pseudarthrose, Schraubenlockerung.</li></ul>
+<ul><li><b>Neurogener Schock:</b> vorsichtig Volumen, Noradrenalin, Intensivstation. Vorher Blutung ausschließen.</li><li><b>Atemversagen bei hoher Verletzung:</b> früh beatmen, Kopf dabei nicht überstrecken.</li><li><b>Darmlähmung:</b> Bluterguss hinter dem Bauchfell (Peritoneum) reizt die Nerven. Bauch abhören, Stuhl beobachten.</li><li><b>Zementaustritt nach Kyphoplastie:</b> Luftnot oder neue Lähmung sofort abklären.</li><li><b>Später:</b> Rundrücken, neue Brüche, Pseudarthrose, Schraubenlockerung.</li></ul>
 <p class="kt"><b>Merke:</b> Neue Lähmung nach Wirbelbruch ist ein Notfall: flach lagern, untersuchen, Oberarzt, Bildgebung, Operation vorbereiten.</p>` },
     { h: '12. Kenntnisprüfung', html: `<p><b>So antworten Sie strukturiert:</b> Unfall oder Bagatelle → Neurologie → Bild → stabil oder instabil → konservativ oder Operation → Ursache behandeln.</p>
 <p><b>Drei Brüche der oberen Halswirbelsäule werden gern gefragt:</b></p>

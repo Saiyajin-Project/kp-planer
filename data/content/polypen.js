@@ -58,7 +58,7 @@ STUDY_CONTENT.add({
 <p><b>Warum wichtig?</b> Die meisten Polypen sind <b>Adenome</b>, gutartige Drüsentumoren. Aus einigen wird über Jahre Darmkrebs. Wer sie rechtzeitig entfernt, verhindert diesen Krebs.</p>
 <p class="kt"><b>Merke:</b> Polyp ist eine Form, keine Diagnose. Deshalb: entfernen, einschicken, nach der Histologie die nächste Koloskopie planen.</p>` },
     { h: '2. Grundlagen', html: `<p>Die Darmwand hat von innen nach außen vier Schichten: Mukosa, Submukosa, Muskel, Serosa. Am unteren Rektum fehlt die Serosa.</p>
-<ul><li><b>Mukosa:</b> Hier entstehen Polypen. Solange die Veränderung hier bleibt, streut sie im Dickdarm praktisch nicht.</li>
+<ul><li><b>Mukosa:</b> Hier entstehen Polypen. Solange die Veränderung hier bleibt, streut sie im Dickdarm (Kolon) praktisch nicht.</li>
 <li><b>Submukosa:</b> Hier liegen Lymph- und Blutgefäße. Wächst ein Tumor hinein, kann er streuen. Ab hier heißt er Karzinom.</li>
 <li><b>Muskel:</b> Er ist dünn, besonders im Zäkum. Verletzt ihn die Schlinge, droht ein Loch.</li></ul>
 <p><b>Form:</b> Ein gestielter Polyp hängt wie eine Kirsche, ein breitbasiger sitzt wie ein Hügel, ein flacher liegt wie ein Teppich. Im Stiel läuft ein Gefäß, darum kann er bluten.</p>
@@ -93,7 +93,7 @@ STUDY_CONTENT.add({
 <tr><td>„Schlafen Sie mit Atemaussetzern? Gab es Probleme bei einer Narkose?“</td><td>Risiko der Sedierung</td></tr>
 <tr><td>„Wer holt Sie ab?“</td><td>nach Sedierung kein Autofahren</td></tr></table>
 <p class="kt"><b>Merke:</b> Drei Fragen nie vergessen: Blutverdünner, Darmkrebs in der Familie mit Alter, letzter Koloskopiebefund.</p>` },
-    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Allgemein:</b> blasse Bindehaut? Hinweis auf Blutarmut.</li>
+    { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Allgemein:</b> blasse Bindehaut (Konjunktiva)? Hinweis auf Blutarmut.</li>
 <li><b>Lippen und Mundschleimhaut:</b> dunkle Flecken sprechen für das Peutz-Jeghers-Syndrom.</li>
 <li><b>Bauch:</b> abhören, dann tasten. Beim Polypen meist unauffällig. Eine Resistenz lässt an ein Karzinom denken.</li>
 <li><b>Digital-rektale Untersuchung (DRU):</b> Tasten des Enddarms mit dem Finger.</li></ol>

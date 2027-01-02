@@ -72,7 +72,7 @@ STUDY_CONTENT.add({
     { h: '7. Diagnostik', html: `<table><tr><th>Untersuchung</th><th>Wann?</th><th>Was folgt daraus?</th></tr>
 <tr><td><b>Rhythmusanalyse</b></td><td>Sobald die Elektroden kleben, dann alle 2 Minuten; Pause so kurz wie möglich</td><td>Schock ja oder nein</td></tr>
 <tr><td><b>Pulskontrolle</b></td><td>Nur wenn das EKG geordnete Komplexe zeigt</td><td>Puls: Kreislauf zurück. Kein Puls: PEA, weiter drücken</td></tr>
-<tr><td><b>Kapnographie</b> (CO₂ in der Ausatemluft)</td><td>Ab Atemwegssicherung ständig</td><td>Kurve: Tubus liegt in der Luftröhre. Plötzlicher Anstieg: Kreislauf kehrt wohl zurück</td></tr>
+<tr><td><b>Kapnographie</b> (CO₂ in der Ausatemluft)</td><td>Ab Atemwegssicherung ständig</td><td>Kurve: Tubus liegt in der Luftröhre (Trachea). Plötzlicher Anstieg: Kreislauf kehrt wohl zurück</td></tr>
 <tr><td><b>BGA</b></td><td>Früh, durch einen freien Helfer</td><td>Kalium, Hb, Glucose, Laktat, pH</td></tr>
 <tr><td><b>Ultraschall</b></td><td>Nur Geübte, Bild während der Rhythmusanalyse aufnehmen</td><td>Tamponade, großer rechter Ventrikel, Pneumothorax</td></tr></table>
 <p><b>Nach ROSC</b> (Rückkehr des Kreislaufs): 12-Kanal-EKG, Echokardiographie, Röntgen Thorax, Labor. Direkt nach ROSC kann das EKG ST-Hebungen vortäuschen. Wiederholen Sie es darum nach einigen Minuten.</p>
@@ -91,7 +91,7 @@ STUDY_CONTENT.add({
 <li><b>Feines Kammerflimmern oder Asystolie?</b> Im Zweifel keine lange Diskussion: weiter drücken, nach 2 Minuten neu ansehen. Gutes Drücken macht das Flimmern oft gröber.</li></ul>
 <p class="kt"><b>Merke:</b> Bewusstlos und atmet normal: stabile Seitenlage. Bewusstlos und atmet nicht normal: reanimieren. Zuckungen schließen einen Kreislaufstillstand nicht aus.</p>` },
     { h: '9. Therapie', html: `<p><b>Kammerflimmern oder pulslose VT:</b></p>
-<ol><li>Elektroden kleben: rechts unter das Schlüsselbein, links seitlich unter die Achsel. Dabei weiterdrücken.</li>
+<ol><li>Elektroden kleben: rechts unter das Schlüsselbein (Clavicula), links seitlich unter die Achsel. Dabei weiterdrücken.</li>
 <li>Rhythmus ansehen, weiterdrücken, während das Gerät lädt.</li>
 <li>„Alle weg vom Patienten!“ Offenen Sauerstoff entfernen, rundum schauen, <b>1 Schock</b> (biphasisch mindestens 150 Joule).</li>
 <li><b>Sofort 2 Minuten weiterdrücken</b>, ohne Puls zu tasten. Dann neu analysieren.</li>
@@ -103,7 +103,7 @@ STUDY_CONTENT.add({
 <tr><td><b>Lidocain</b></td><td>100 mg, dann 50 mg</td><td>Ersatz für Amiodaron, nicht zusätzlich</td></tr>
 <tr><td><b>Alteplase</b></td><td>50 mg als Bolus, evtl. weitere 50 mg nach 30 min</td><td>Nur bei Verdacht auf Lungenembolie; danach 60–90 min weiter reanimieren; Blutung</td></tr>
 <tr><td><b>Magnesium</b></td><td>2 g</td><td>Nur bei Torsade de pointes</td></tr></table>
-<p>Nach jedem Medikament 20 ml nachspülen und den Arm hochhalten. Zwei Venenversuche erfolglos: <b>intraossär</b>, z. B. am Schienbein.</p>
+<p>Nach jedem Medikament 20 ml nachspülen und den Arm hochhalten. Zwei Venenversuche erfolglos: <b>intraossär</b>, z. B. am Schienbein (Tibia).</p>
 <p><b>Atemweg:</b> erst Beutel und Maske mit 100 % Sauerstoff. Tubus oder Larynxmaske nur durch Geübte, Pause unter 5 Sekunden. Liegt der Atemweg sicher: durchgehend drücken und 10-mal pro Minute beatmen.</p>
 <p><b>Nach ROSC</b> geht es nach ABCDE weiter:</p>
 <table><tr><th>Ziel</th><th>Warum?</th></tr>
@@ -129,7 +129,7 @@ STUDY_CONTENT.add({
     { h: '11. Komplikationen und Notfälle', html: `<table><tr><th>Situation</th><th>Was ist anders?</th></tr>
 <tr><td><b>Kind</b></td><td>Meist Sauerstoffmangel: zuerst 5 Beatmungen, dann 15:2; Schock 4 J/kg, Adrenalin 0,01 mg/kg</td></tr>
 <tr><td><b>Neugeborenes</b></td><td>Beatmung ist das Wichtigste, Verhältnis 3:1</td></tr>
-<tr><td><b>Schwangere ab etwa 20 Wochen</b></td><td>Gebärmutter von Hand nach links schieben, weil sie die Hohlvene abdrückt; ohne Erfolg früh Notkaiserschnitt</td></tr>
+<tr><td><b>Schwangere ab etwa 20 Wochen</b></td><td>Gebärmutter (Uterus) von Hand nach links schieben, weil sie die Hohlvene abdrückt; ohne Erfolg früh Notkaiserschnitt</td></tr>
 <tr><td><b>Unterkühlung</b></td><td>Lange reanimieren und wärmen: „Niemand ist tot, bevor er warm und tot ist“; Zentrum mit eCPR</td></tr>
 <tr><td><b>Kammerflimmern trotz mehrerer Schocks</b></td><td>Elektroden vorn und hinten, früh an Herzkatheter und eCPR denken</td></tr></table>
 <p><b>Folgen der Reanimation:</b></p>
@@ -305,10 +305,10 @@ STUDY_CONTENT.add({
     { q: 'Warum wird nach dem Schock sofort weitergedrückt statt der Puls getastet?', a: 'Auch nach erfolgreichem Schock pumpt das Herz zunächst zu schwach. Die Kompressionen überbrücken diese Zeit, die Pulssuche kostet nur Blutfluss.' },
     { q: 'Warum hilft ein Schock bei Asystolie nicht?', a: 'Der Schock löscht ungeordnete Erregung. Bei Asystolie gibt es keine Erregung, die man ordnen könnte.' },
     { q: 'Reanimation: Der Monitor zeigt geordnete Komplexe. Was prüfen Sie als Nächstes?', a: 'Den Karotispuls: Mit Puls ist es ROSC, ohne Puls eine PEA, dann weiter drücken.' },
-    { q: 'Reanimation: Zwei Versuche für einen Venenzugang sind gescheitert. Was nun?', a: 'Intraossärer Zugang, z. B. am Schienbein. Medikamente und Dosen bleiben gleich.' },
+    { q: 'Reanimation: Zwei Versuche für einen Venenzugang sind gescheitert. Was nun?', a: 'Intraossärer Zugang, z. B. am Schienbein (Tibia). Medikamente und Dosen bleiben gleich.' },
     { q: 'Wie beatmen Sie bei der Reanimation, sobald der Tubus sicher liegt?', a: '10-mal pro Minute, ohne die Herzdruckmassage zu unterbrechen.' },
     { q: 'Wie beginnt Fachpersonal die Reanimation eines Kindes, und welches Verhältnis gilt dann?', a: '5 initiale Beatmungen, dann 15:2.' },
-    { q: 'Was machen Sie bei der Reanimation einer Hochschwangeren zusätzlich?', a: 'Gebärmutter von Hand nach links schieben, damit die untere Hohlvene frei wird, und früh an den Notkaiserschnitt denken.' }
+    { q: 'Was machen Sie bei der Reanimation einer Hochschwangeren zusätzlich?', a: 'Gebärmutter (Uterus) von Hand nach links schieben, damit die untere Hohlvene (V. cava inferior) frei wird, und früh an den Notkaiserschnitt denken.' }
   ],
   pruefung: [
     { q: 'Ein Patient auf Station ist plötzlich bewusstlos. Wie gehen Sie vor?', a: 'Ich spreche ihn laut an und rüttle an den Schultern. Reagiert er nicht, lasse ich sofort das Reanimationsteam alarmieren und den Defibrillator bringen. Dabei öffne ich den Atemweg und prüfe höchstens 10 Sekunden die Atmung. Atmet er nicht normal, beginne ich sofort mit 30 Kompressionen zu 2 Beatmungen. Sobald der Defibrillator da ist, klebe ich die Elektroden und analysiere den Rhythmus. Bei Kammerflimmern gebe ich einen Schock und setze die CPR sofort für 2 Minuten fort; bei Asystolie oder PEA gebe ich so früh wie möglich 1 mg Adrenalin. Parallel lege ich einen Zugang, sichere den Atemweg und suche die reversiblen Ursachen nach 4 H und HITS.' },

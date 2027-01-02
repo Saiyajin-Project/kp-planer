@@ -56,7 +56,7 @@ STUDY_CONTENT.add({
 <li><b>Haut und Mund:</b> Achsel fühlen, Zunge ansehen. Trocken: anticholinerg.</li>
 <li><b>Kreislauf:</b> Puls, Blutdruck, Temperatur, Rekapillarisierungszeit.</li>
 <li><b>Bauch:</b> Darmgeräusche abhören. Still: anticholinerg. Lebhaft: cholinerg.</li>
-<li><b>Blase:</b> über dem Schambein tasten und schallen. Volle Blase: Harnverhalt.</li></ol>
+<li><b>Blase:</b> über dem Schambein (Os pubis) tasten und schallen. Volle Blase: Harnverhalt.</li></ol>
 <p>Dazu Lunge abhören: Rasseln und Giemen passen zur Bronchorrhö beim cholinergen Bild. Bewusstsein und Orientierung dokumentieren.</p>
 <p class="kt"><b>Merke:</b> Pupille, Haut, Puls, Darm, Blase: Diese fünf Befunde ordnen fast jedes vegetative Vergiftungsbild.</p>` },
     { h: '7. Diagnostik', html: `<p>Die Diagnose ist klinisch. Untersuchungen suchen Gefahren und andere Ursachen.</p>

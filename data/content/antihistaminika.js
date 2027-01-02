@@ -52,7 +52,7 @@ STUDY_CONTENT.add({
 <tr><td>„Sind Sie schwanger, oder stillen Sie?“</td><td>Loratadin oder Cetirizin wählen</td></tr></table>
 <p class="kt"><b>Merke:</b> Vor jedem Antihistaminikum fragen: Luftnot? Beruf und Auto? Niere, Prostata, Auge? Schwangerschaft?</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte zuerst:</b> Puls, Blutdruck, Atemfrequenz, SpO₂. Ein niedriger Blutdruck macht aus „Ausschlag“ einen Notfall.</li>
-<li><b>Mund und Stimme:</b> Lippen, Zunge und Zäpfchen ansehen. Heiserkeit oder pfeifendes Einatmen (Stridor) bedeutet Schwellung am Kehlkopf.</li>
+<li><b>Mund und Stimme:</b> Lippen, Zunge und Zäpfchen ansehen. Heiserkeit oder pfeifendes Einatmen (Stridor) bedeutet Schwellung am Kehlkopf (Larynx).</li>
 <li><b>Lunge abhören:</b> Giemen spricht für verengte Bronchien.</li>
 <li><b>Haut:</b> Glas auf die Rötung drücken. Blasst sie ab, ist es eine Quaddel. Bleibt sie rot, ist Blut ausgetreten.</li>
 <li><b>Quaddel umranden:</b> mit Stift und Uhrzeit. So sieht man, ob sie nach 24 Stunden weg ist.</li>

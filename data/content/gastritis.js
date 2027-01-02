@@ -59,7 +59,7 @@ STUDY_CONTENT.add({
 <li>ungewollter Gewichtsverlust</li>
 <li>Blutarmut, Teerstuhl, Bluterbrechen</li>
 <li>wiederholtes Erbrechen</li>
-<li>tastbarer Tumor, Lymphknoten über dem linken Schlüsselbein</li>
+<li>tastbarer Tumor, Lymphknoten über dem linken Schlüsselbein (Clavicula)</li>
 <li>neue Beschwerden ab etwa 50–55 Jahren</li>
 <li>Magenkarzinom bei Eltern oder Geschwistern</li></ul>
 <p class="kt"><b>Merke:</b> Ein einziges Alarmzeichen genügt für eine zügige Magenspiegelung.</p>` },
@@ -76,16 +76,16 @@ STUDY_CONTENT.add({
 <tr><td>„Penicillinallergie? Schwanger? Welche Antibiotika hatten Sie schon?“</td><td>Wahl der Mittel, Resistenz</td></tr></table>
 <p class="kt"><b>Merke:</b> Gezielt nach Schmerztabletten ohne Rezept fragen, sonst fehlt der Auslöser.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Schneller Puls und niedriger Blutdruck sprechen für Blutung oder Perforation.</li>
-<li><b>Ansehen:</b> blasse Bindehaut = Anämie, glatte rote Zunge = B12-Mangel, weiße Hautflecken = Vitiligo.</li>
+<li><b>Ansehen:</b> blasse Bindehaut (Konjunktiva) = Anämie, glatte rote Zunge = B12-Mangel, weiße Hautflecken = Vitiligo.</li>
 <li><b>Bauch:</b> Knie anwinkeln, fern vom Schmerz beginnen. Weich passt zur Gastritis, <b>bretthart</b> heißt Perforation.</li>
 <li><b>Murphy-Zeichen:</b> Schmerzstopp beim Einatmen unter Druck rechts = Gallenblasenentzündung.</li>
-<li><b>Lymphknoten</b> über dem linken Schlüsselbein: Virchow-Knoten = Magenkarzinom.</li>
+<li><b>Lymphknoten</b> über dem linken Schlüsselbein (Clavicula): Virchow-Knoten = Magenkarzinom.</li>
 <li><b>Herz und Lunge</b> abhören: Infarkt? Pneumonie?</li>
-<li><b>Bei Verdacht auf Typ A:</b> Stimmgabel (128 Hz) am Innenknöchel, Lagesinn, Romberg-Versuch, Reflexe.</li>
+<li><b>Bei Verdacht auf Typ A:</b> Stimmgabel (128 Hz) am Innenknöchel (Malleolus medialis), Lagesinn, Romberg-Versuch, Reflexe.</li>
 <li><b>Rektal</b> nach Aufklärung: Teerstuhl = obere Blutung.</li></ol>
 <p class="kt"><b>Merke:</b> Ein harter Bauch ist keine Gastritis, sondern ein Notfall.</p>` },
     { h: '7. Diagnostik', html: `<p><b>Schritt 1 – Gefährliches ausschließen:</b></p>
-<ul><li><b>EKG innerhalb von 10 Minuten</b>, bei Risiko Troponin. Der Hinterwandinfarkt liegt auf dem Zwerchfell und schmerzt im Oberbauch.</li>
+<ul><li><b>EKG innerhalb von 10 Minuten</b>, bei Risiko Troponin. Der Hinterwandinfarkt liegt auf dem Zwerchfell (Diaphragma) und schmerzt im Oberbauch.</li>
 <li><b>Labor:</b> Blutbild mit MCV, CRP, Lipase, Leberwerte, Bilirubin, Kreatinin, Elektrolyte, ggf. Schwangerschaftstest.</li>
 <li><b>Sonographie:</b> Gallensteine?</li></ul>
 <p><b>Schritt 2 – Testen oder spiegeln?</b></p>

@@ -45,7 +45,7 @@ STUDY_CONTENT.add({
 <p><b>Nur beim Basedow:</b></p>
 <ul><li><b>Merseburger Trias:</b> Struma, Tachykardie, Exophthalmus (hervortretende Augen).</li>
 <li><b>Endokrine Orbitopathie:</b> Entzündung hinter dem Auge mit Fremdkörpergefühl, Lichtscheu, Doppelbildern. Rauchen verschlechtert sie stark.</li>
-<li><b>Prätibiales Myxödem:</b> teigige Schwellung am Schienbein, selten.</li></ul>
+<li><b>Prätibiales Myxödem:</b> teigige Schwellung am Schienbein (Tibia), selten.</li></ul>
 <p class="kt"><b>Merke:</b> Struma + Tachykardie + Exophthalmus = Merseburger Trias = Morbus Basedow.</p>
 <p class="kt"><b>Merke:</b> Alte Menschen zeigen oft nur Vorhofflimmern, Schwäche und Gewichtsverlust (apathische Hyperthyreose). Man denkt leicht an Krebs oder Depression.</p>
 <p class="kt"><b>Merke:</b> Orbitopathie mit schlechterem Sehen oder blassen Farben: Der Sehnerv wird gedrückt. Noch heute zum Augenarzt!</p>` },
@@ -61,10 +61,10 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Drei Fragen nie vergessen: Jod oder Kontrastmittel? Amiodaron oder Schilddrüsenhormon? Schwangerschaft?</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Puls eine ganze Minute zählen. Unregelmäßig → Vorhofflimmern? Temperatur messen: Fieber ist ein Warnzeichen für eine Krise.</li>
 <li><b>Hände:</b> warm und feucht? Arme vorstrecken, Finger spreizen, Papier auflegen: Es zeigt den feinen Tremor.</li>
-<li><b>Hals:</b> hinter dem sitzenden Patienten stehen, Fingerkuppen unterhalb des Kehlkopfs auflegen, schlucken lassen. Größe, Knoten, Schmerz? Eine gesunde Drüse steigt beim Schlucken mit.</li>
+<li><b>Hals:</b> hinter dem sitzenden Patienten stehen, Fingerkuppen unterhalb des Kehlkopfs (Larynx) auflegen, schlucken lassen. Größe, Knoten, Schmerz? Eine gesunde Drüse steigt beim Schlucken mit.</li>
 <li><b>Abhören:</b> Schwirren über der Drüse spricht für Basedow.</li>
 <li><b>Augen:</b> Exophthalmus von oben betrachten, dann Lidspalt, Blick nach unten, Augenbewegungen, Sehschärfe prüfen.</li>
-<li><b>Herz, Lunge, Beine:</b> Zeichen der Herzschwäche, Schwellung am Schienbein.</li></ol>
+<li><b>Herz, Lunge, Beine:</b> Zeichen der Herzschwäche, Schwellung am Schienbein (Tibia).</li></ol>
 <p class="kt"><b>Merke:</b> Graefe-Zeichen: Beim Blick nach unten bleibt das Oberlid zurück. Dalrymple-Zeichen: Weißer Streifen über der Iris beim Geradeausblick.</p>` },
     { h: '7. Diagnostik', html: `<table><tr><th>TSH</th><th>fT4, fT3</th><th>Deutung</th></tr>
 <tr><td>↓</td><td>↑ (eines oder beide)</td><td><b>manifeste</b> Hyperthyreose</td></tr>

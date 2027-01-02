@@ -30,7 +30,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Kreatinin steigt erst, wenn etwa die Hälfte der Filterleistung verloren ist. Ein normales Kreatinin schließt eine Nierenkrankheit nicht aus.</p>` },
     { h: '3. Krankheitsverständnis', html: `<p>Fragen Sie bei jedem Befund: <b>Woher kommt der Stoff?</b> Aus dem Blut (vor der Niere), aus der Niere oder aus den Harnwegen dahinter?</p>
 <ul><li><b>Blut aus dem Glomerulus:</b> Erythrozyten zwängen sich durch den kranken Filter und verformen sich (Akanthozyten). Im Tubulus backen sie zu Zylindern zusammen.</li>
-<li><b>Blut aus Blase, Harnleiter oder Nierenbecken:</b> Die Zellen behalten ihre normale Form (eumorph). Blutgerinnsel sprechen fast immer für diese Herkunft.</li></ul>
+<li><b>Blut aus Blase, Harnleiter (Ureter) oder Nierenbecken:</b> Die Zellen behalten ihre normale Form (eumorph). Blutgerinnsel sprechen fast immer für diese Herkunft.</li></ul>
 <table><tr><th>Proteinurie</th><th>Mechanismus</th><th>Beispiel</th></tr>
 <tr><td>prärenal (Überlauf)</td><td>zu viel kleines Eiweiß im Blut</td><td>Leichtketten beim Myelom, Myoglobin</td></tr>
 <tr><td>glomerulär selektiv</td><td>Filter verliert nur Albumin</td><td>Minimal Change, frühe diabetische Nephropathie</td></tr>
@@ -50,7 +50,7 @@ STUDY_CONTENT.add({
 <p class="kt"><b>Merke:</b> Schmerzlose Makrohämaturie ist ein Tumorzeichen, bis das Gegenteil bewiesen ist – auch wenn sie nur einmal auftrat.</p>
 <p class="kt"><b>Merke:</b> Oligurie unter 500 ml, Anurie unter 100 ml pro Tag. Zuerst immer prüfen, ob die Blase voll ist.</p>` },
     { h: '5. Anamnese', html: `<table><tr><th>So fragen Sie</th><th>Warum?</th></tr>
-<tr><td>„Seit wann ist der Urin rot? Nur am Anfang oder die ganze Zeit?“</td><td>am Anfang: Harnröhre; durchgehend: Blase oder höher</td></tr>
+<tr><td>„Seit wann ist der Urin rot? Nur am Anfang oder die ganze Zeit?“</td><td>am Anfang: Harnröhre (Urethra); durchgehend: Blase oder höher</td></tr>
 <tr><td>„Haben Sie Gerinnsel gesehen?“</td><td>Blutung aus den Harnwegen, Gefahr der Verstopfung</td></tr>
 <tr><td>„Brennt es? Haben Sie Fieber oder Flankenschmerzen?“</td><td>Infekt; kolikartig: Stein</td></tr>
 <tr><td>„Rauchen Sie? Haben Sie mit Farben oder Chemikalien gearbeitet?“</td><td>Risiko für Blasenkrebs, mögliche Berufskrankheit</td></tr>
@@ -60,7 +60,7 @@ STUDY_CONTENT.add({
 <tr><td>„Haben Sie gerade Ihre Periode? Könnten Sie schwanger sein?“</td><td>Verunreinigung; Präeklampsie</td></tr></table>
 <p class="kt"><b>Merke:</b> Blutverdünner erklären eine Hämaturie nicht ausreichend. Sie machen eine vorhandene Blutungsquelle nur früher sichtbar – immer abklären.</p>` },
     { h: '6. Körperliche Untersuchung', html: `<ol><li><b>Vitalwerte:</b> Hoher Blutdruck mit Hämaturie spricht für Glomerulonephritis. Fieber spricht für eine Infektion.</li>
-<li><b>Ödeme:</b> Schienbein etwa 5 Sekunden drücken. Bleibt eine Delle? Dazu Augenlider ansehen und wiegen.</li>
+<li><b>Ödeme:</b> Schienbein (Tibia) etwa 5 Sekunden drücken. Bleibt eine Delle? Dazu Augenlider ansehen und wiegen.</li>
 <li><b>Nierenlager:</b> Patient sitzt, Sie klopfen vorsichtig mit der Faust unter die 12. Rippe. Schmerz: Pyelonephritis oder Harnstau.</li>
 <li><b>Blase:</b> über der Symphyse tasten und klopfen. Dumpfer, praller Widerstand: Harnverhalt.</li>
 <li><b>Haut und Gelenke:</b> Punktblutungen oder Gelenkschmerz lassen an eine Vaskulitis denken.</li>
@@ -170,7 +170,7 @@ STUDY_CONTENT.add({
     ] },
     { h: 'Prüfungsfalle', points: [
       'Hämaturie bei älteren Patienten ohne Infekt → Urothelkarzinom ausschließen (Zystoskopie, Bildgebung); jede schmerzlose Makrohämaturie gilt als tumorverdächtig, bis das Gegenteil bewiesen ist',
-      'Zeitpunkt in der Miktion: initiale Hämaturie → Harnröhre; totale Hämaturie → Blase oder oberer Harntrakt (Niere, Harnleiter); Dreigläserprobe heute kaum noch üblich',
+      'Zeitpunkt in der Miktion: initiale Hämaturie → Harnröhre (Urethra); totale Hämaturie → Blase oder oberer Harntrakt (Niere, Harnleiter); Dreigläserprobe heute kaum noch üblich',
       'Therapie-Grundzüge: Harnblasenkarzinom nicht muskelinvasiv → transurethrale Resektion der Blase (TUR-B) + Instillation in die Blase (Mitomycin früh postoperativ, bei hohem Risiko Bacillus Calmette-Guérin (BCG)); muskelinvasiv → radikale Zystektomie mit Lymphadenektomie nach neoadjuvanter cisplatinhaltiger Chemotherapie. Nierenzellkarzinom → möglichst nierenerhaltende Teilresektion; metastasiert → Immuncheckpoint-Hemmer-Kombinationen (konventionelle Chemotherapie wirkungslos)',
       'Makrohämaturie mit Infekt der oberen Atemwege: IgA-Nephropathie (synpharyngitisch) vs. postinfektiöse GN (1–3 Wochen später)',
       'Normales Kreatinin schließt eine eingeschränkte Nierenfunktion bei Älteren mit wenig Muskelmasse nicht aus'
